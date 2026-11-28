@@ -1,0 +1,201 @@
+{
+ "id": "2026-11-28-b-trivia-liguilla",
+ "header": "TRIVIA · LIGUILLA",
+ "voice": "em_alex",
+ "kind": "noticia",
+ "captionMode": "words",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "scenes": [
+  {
+   "type": "headline",
+   "gap": 0.1,
+   "say": "Cinco preguntas de Liguilla… ¿cuántas contestas sin buscar en internet? Vamos.",
+   "captions": [
+    "<em>5</em> preguntas",
+    "de <em>Liguilla</em>…",
+    "¿cuántas contestas",
+    "<em>sin buscar</em>",
+    "en internet?",
+    "Vamos."
+   ],
+   "tag": "TRIVIA · LIGUILLA",
+   "title": "¿CUÁNTAS CONTESTAS\nSIN BUSCAR?",
+   "bg": "5"
+  },
+  {
+   "type": "headline",
+   "gap": 0.1,
+   "say": "Uno: ¿contra quién ganó Cruz Azul su décima liga?",
+   "captions": [
+    "Uno:",
+    "¿contra quién ganó",
+    "<em>Cruz Azul</em>",
+    "su <em>décima</em> liga?"
+   ],
+   "tag": "PREGUNTA 1",
+   "title": "¿CONTRA QUIÉN FUE\nLA DÉCIMA LIGA\nDE CRUZ AZUL?",
+   "bg": "1"
+  },
+  {
+   "type": "count",
+   "gap": 0.15,
+   "say": "Tres… dos… uno… ¡Contra Pumas, en el Clausura dos mil veintiséis!",
+   "captions": [
+    "Tres…",
+    "dos…",
+    "uno…",
+    "¡Contra <em>Pumas</em>,",
+    "en el Clausura <em>2026</em>!"
+   ],
+   "big": "3 · 2 · 1",
+   "dots": 3,
+   "sub": "PUMAS",
+   "subLabel": "CLAUSURA 2026",
+   "subColor": "green"
+  },
+  {
+   "type": "headline",
+   "gap": 0.1,
+   "say": "Dos: ¿cuántas ligas tiene Chivas?",
+   "captions": [
+    "Dos:",
+    "¿cuántas ligas",
+    "tiene <em>Chivas</em>?"
+   ],
+   "tag": "PREGUNTA 2",
+   "title": "¿CUÁNTAS LIGAS\nTIENE CHIVAS?",
+   "bg": "2"
+  },
+  {
+   "type": "count",
+   "gap": 0.15,
+   "say": "Tres… dos… uno… ¡Doce!",
+   "captions": [
+    "Tres…",
+    "dos…",
+    "uno…",
+    "¡<em>12</em>!"
+   ],
+   "big": "3 · 2 · 1",
+   "dots": 3,
+   "sub": "12",
+   "subLabel": "LIGAS",
+   "subColor": "green"
+  },
+  {
+   "type": "headline",
+   "gap": 0.1,
+   "say": "Tres: ¿qué portero remató de cabeza para empatar la final del dos mil trece?",
+   "captions": [
+    "Tres:",
+    "¿qué <em>portero</em>",
+    "remató de cabeza",
+    "para empatar",
+    "la final",
+    "del <em>2013</em>?"
+   ],
+   "tag": "PREGUNTA 3",
+   "title": "¿QUÉ PORTERO\nREMATÓ DE CABEZA\nEN LA FINAL 2013?",
+   "bg": "3"
+  },
+  {
+   "type": "count",
+   "gap": 0.15,
+   "say": "Tres… dos… uno… ¡Moisés Muñoz! Y el América fue campeón en penales.",
+   "captions": [
+    "Tres…",
+    "dos…",
+    "uno…",
+    "¡<em>Moisés Muñoz</em>!",
+    "Y el América",
+    "fue campeón",
+    "en <em>penales</em>."
+   ],
+   "big": "3 · 2 · 1",
+   "dots": 3,
+   "sub": "MOISÉS MUÑOZ",
+   "subLabel": "AMÉRICA 2-2 CRUZ AZUL",
+   "subColor": "green"
+  },
+  {
+   "type": "headline",
+   "gap": 0.1,
+   "say": "Y aquí se pone difícil… cuatro: ¿a quién le ganó el América la final de la temporada setenta, setenta y uno?",
+   "captions": [
+    "Y aquí",
+    "se pone <em>difícil</em>…",
+    "cuatro:",
+    "¿a quién le ganó",
+    "el <em>América</em>",
+    "la final",
+    "de la temporada",
+    "<em>70-71</em>?"
+   ],
+   "tag": "PREGUNTA 4",
+   "title": "¿A QUIÉN LE GANÓ\nEL AMÉRICA\nLA FINAL 70-71?",
+   "bg": "4"
+  },
+  {
+   "type": "count",
+   "gap": 0.15,
+   "say": "Tres… dos… uno… ¡Al Toluca!",
+   "captions": [
+    "Tres…",
+    "dos…",
+    "uno…",
+    "¡Al <em>Toluca</em>!"
+   ],
+   "big": "3 · 2 · 1",
+   "dots": 3,
+   "sub": "TOLUCA",
+   "subLabel": "FINAL 1970-71",
+   "subColor": "green"
+  },
+  {
+   "type": "question",
+   "gap": 0.3,
+   "say": "Y la cinco no te la digo: ¿cuántas ligas tiene el América? Escríbela en los comentarios… y dime cuántas sacaste de cinco.",
+   "captions": [
+    "Y la <em>cinco</em>",
+    "no te la digo:",
+    "¿cuántas ligas",
+    "tiene el <em>América</em>?",
+    "Escríbela",
+    "en los comentarios…",
+    "y dime",
+    "cuántas sacaste",
+    "de <em>5</em>."
+   ],
+   "pre": "PREGUNTA 5",
+   "q": "¿CUÁNTAS LIGAS\nTIENE EL AMÉRICA?",
+   "opts": [
+    "TU RESPUESTA",
+    "¿CUÁNTAS SACASTE?"
+   ]
+  }
+ ],
+ "post": "¿Cuántas contestas sin buscar en internet?\n\n1. ¿Contra quién ganó Cruz Azul su décima liga?\n2. ¿Cuántas ligas tiene Chivas?\n3. ¿Qué portero remató de cabeza para empatar la final de 2013?\n4. ¿A quién le ganó el América la final 1970-71?\n5. ¿Cuántas ligas tiene el América?\n\nLa 5 va en los comentarios. ¿Cuántas sacaste?",
+ "hashtags": [
+  "#LigaMX",
+  "#Liguilla",
+  "#Trivia"
+ ],
+ "sources": [
+  "https://www.adn40.mx/deportes/2026-05-26/no-solo-llego-la-decima-cruz-azul-ya-es-el-segundo-equipo-mas-ganador-por-arriba-de-chivas/",
+  "https://www.clarosports.com/futbol/liga-mx/cruz-azul-supera-a-chivas-y-ya-es-el-segundo-club-con-mas-titulos-oficiales-en-mexico",
+  "https://www.tudn.com/futbol/liga-mx/cruz-azul-vs-america-la-final-del-clausura-2013-el-peor-recuerdo-para-la-maquina",
+  "https://www.record.com.mx/futbol-liga-mx-america/america-vs-cruz-azul-de-2013-una-final-con-cierre-de-pelicula",
+  "https://www.excelsior.com.mx/adrenalina/2016/10/02/1120139",
+  "https://en.wikipedia.org/wiki/1970%E2%80%9371_Mexican_Primera_Divisi%C3%B3n_season"
+ ],
+ "redes_textos": {
+  "facebook": "¿Cuántas contestas sin buscar en internet?\n\n1. ¿Contra quién ganó Cruz Azul su décima liga?\n2. ¿Cuántas ligas tiene Chivas?\n3. ¿Qué portero remató de cabeza para empatar la final de 2013?\n4. ¿A quién le ganó el América la final 1970-71?\n5. ¿Cuántas ligas tiene el América?\n\nLa 5 va en los comentarios. ¿Cuántas sacaste?\n\n#LigaMX #Liguilla #Trivia",
+  "instagram": "5 preguntas de Liguilla. ¿Cuántas contestas sin buscar?\n\nLa quinta va en los comentarios. Mándaselo a tu compa que se cree experto.\n\n#LigaMX #Liguilla #Trivia",
+  "youtube": {
+   "titulo": "Trivia de Liguilla: ¿cuántas contestas sin buscar? #Shorts",
+   "descripcion": "5 preguntas de Liga MX: Cruz Azul, Chivas, Moisés Muñoz y la final de 1971. La quinta va en los comentarios.\n#LigaMX #Liguilla #Trivia #Shorts"
+  },
+  "tiktok": "5 preguntas de Liguilla… ¿cuántas sacas sin buscar? La 5 va en comentarios #LigaMX #Liguilla #Trivia #FutbolMexicano"
+ }
+}
