@@ -5,7 +5,8 @@
   python3 engine/build_post.py posts/<id>.json --preview  # igual (es instantáneo); revisa el JPG con Read
 
 Esquema (posts/<id>.json):
-  {"id": "2026-11-24-ir-post-tracy", "pagina": "impulsoreal" | "senorfutbol",
+  {"id": "2026-11-24-ir-post-tracy", "pagina": "impulsoreal" | "senorfutbol" | "alberto",
+   "firma": {"nombre": "Alberto García", "cargo": "Director Comercial"},  # solo pagina alberto (cargo opcional)
    "kicker": "BRIAN TRACY",                      # etiqueta pequeña arriba (opcional)
    "texto": "Escribe tus metas <em>a mano</em>.",  # frase o dato grande; <em> = acento de la marca
    "autor": "— Brian Tracy",                     # opcional, en itálica bajo la frase
@@ -27,6 +28,9 @@ MARCA = {
                         logo="impulso_logo.png", nombre="IMPULSO REAL", grid=True),
     "senorfutbol": dict(bg="#F2EFE8", fg="#151515", acc="#4F7A06", dim="#6F6A62", banda="#151515",
                         logo="senorfutbol_logo.png", nombre="SEÑOR FÚTBOL", grid=False),
+    # marca personal de Alberto (Facebook y LinkedIn personales): sin logo, monograma AG + firma
+    "alberto": dict(bg="#0D1117", fg="#ECE9E3", acc="#4EA8FF", dim="#8B93A1", banda="#151B25",
+                    logo=None, nombre="ALBERTO GARCÍA", grid=True, linea="#141A24", glow="#12263F"),
 }
 
 
@@ -47,8 +51,11 @@ def tokens(texto):
     out = []
     for parte in re.split(r"(<em>.*?</em>)", texto):
         em = parte.startswith("<em>")
-        for w in re.sub(r"</?em>", "", parte).split():
-            out.append((w, em))
+        for i, w in enumerate(re.sub(r"</?em>", "", parte).split()):
+            if i == 0 and out and not parte[:1].isspace() and re.fullmatch(r"[.,;:!?…»”)]+", w):
+                out[-1] = (out[-1][0] + w, out[-1][1])  # "</em>." pega el punto a la palabra anterior
+            else:
+                out.append((w, em))
     return out
 
 
@@ -82,11 +89,11 @@ def construir(path):
     d = ImageDraw.Draw(im)
     if m["grid"]:
         for x in range(0, W, 60):
-            d.line([(x, 0), (x, H)], fill="#17171A", width=1)
+            d.line([(x, 0), (x, H)], fill=m.get("linea", "#17171A"), width=1)
         for y in range(0, H, 60):
-            d.line([(0, y), (W, y)], fill="#17171A", width=1)
+            d.line([(0, y), (W, y)], fill=m.get("linea", "#17171A"), width=1)
         glow = Image.new("RGB", (W, H), m["bg"])
-        ImageDraw.Draw(glow).ellipse([W * 0.15, H * 0.12, W * 0.85, H * 0.62], fill="#2A1A14")
+        ImageDraw.Draw(glow).ellipse([W * 0.15, H * 0.12, W * 0.85, H * 0.62], fill=m.get("glow", "#2A1A14"))
         im = Image.blend(im, glow.filter(ImageFilter.GaussianBlur(160)), 0.55)
         d = ImageDraw.Draw(im)
     else:  # papel: marco de tinta y líneas de cuaderno tenues
@@ -139,15 +146,26 @@ def construir(path):
     fq = font("sb", 46)
     q = re.sub(r"[^\u0000-\u2FFF]", "", h.get("pregunta", "")).strip()  # sin emojis (la fuente no los tiene)
     qtoks = [(w, False) for w in q.split()]
-    ql, qsp = envolver(d, qtoks, fq, W - 330)
+    ql, qsp = envolver(d, qtoks, fq, W - (410 if m["logo"] is None else 330))
     qy = banda_y + bh // 2 - len(ql) * 29
     for ln in ql:
         d.text((x0, qy), " ".join(w for w, _, _ in ln), font=fq, fill="#F2EFE8")
         qy += 58
     ls = 120 if dib else 170
-    logo = Image.open(os.path.join(ROOT, "engine", "assets", m["logo"])).convert("RGBA").resize((ls, ls))
-    im.paste(logo, (W - 96 - ls, banda_y + (30 if dib else 40)), logo)
-    d.text((W - 96 - ls // 2, banda_y + (30 if dib else 40) + ls + 22), m["nombre"], font=font("sb", 22), fill="#F2EFE8", anchor="mm")
+    if m["logo"] is None:  # firma personal: monograma + nombre + cargo opcional ("firma": {"nombre", "cargo"})
+        fr = h.get("firma", {})
+        nombre, cargo = fr.get("nombre", m["nombre"]).upper(), fr.get("cargo", "").upper()
+        cx, r = W - 96 - 70, 52
+        cy = banda_y + (34 if cargo else 44) + r
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill="#0D1117", outline=m["acc"], width=4)
+        d.text((cx, cy + 2), fr.get("iniciales", "AG"), font=font("xb", 44), fill="#F2EFE8", anchor="mm")
+        d.text((cx, cy + r + 30), nombre, font=font("sb", 22), fill="#F2EFE8", anchor="mm")
+        if cargo:
+            d.text((cx, cy + r + 58), cargo, font=font("sb", 17), fill=m["acc"], anchor="mm")
+    else:
+        logo = Image.open(os.path.join(ROOT, "engine", "assets", m["logo"])).convert("RGBA").resize((ls, ls))
+        im.paste(logo, (W - 96 - ls, banda_y + (30 if dib else 40)), logo)
+        d.text((W - 96 - ls // 2, banda_y + (30 if dib else 40) + ls + 22), m["nombre"], font=font("sb", 22), fill="#F2EFE8", anchor="mm")
 
     out = os.path.join(ROOT, "salida", h["id"])
     os.makedirs(out, exist_ok=True)
