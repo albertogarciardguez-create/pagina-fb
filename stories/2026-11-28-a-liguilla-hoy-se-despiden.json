@@ -1,0 +1,190 @@
+{
+ "id": "2026-11-28-a-liguilla-hoy-se-despiden",
+ "header": "LIGUILLA · APERTURA 2026",
+ "voice": "em_alex",
+ "kind": "noticia",
+ "captionMode": "words",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "scenes": [
+  {
+   "type": "stats",
+   "bg": "HOY",
+   "gap": 0.12,
+   "say": "Hoy alguien se despide del torneo… y al final vas a ver quién la tiene más difícil.",
+   "captions": [
+    "Hoy alguien",
+    "se <em>despide</em>",
+    "del torneo…",
+    "y al final",
+    "vas a ver",
+    "quién la tiene",
+    "<em>más difícil</em>."
+   ],
+   "items": [
+    {
+     "n": "2",
+     "label": "SE VAN HOY",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "type": "scoreboard",
+   "bg": "2-0",
+   "gap": 0.12,
+   "say": "En la ida, Toluca le ganó dos a cero al Atlas, con doblete de Helinho.",
+   "captions": [
+    "En la ida,",
+    "<em>Toluca</em>",
+    "le ganó <em>2-0</em>",
+    "al Atlas,",
+    "con doblete",
+    "de <em>Helinho</em>."
+   ],
+   "tag": "IDA · NEMESIO DIEZ",
+   "home": "TOLUCA",
+   "away": "ATLAS",
+   "goals": [
+    {
+     "side": "home",
+     "at": 0.45
+    },
+    {
+     "side": "home",
+     "at": 0.7
+    }
+   ],
+   "note": "VUELTA HOY",
+   "noteHL": "ESTADIO JALISCO"
+  },
+  {
+   "type": "headline",
+   "bg": "+2",
+   "gap": 0.12,
+   "say": "El Atlas tiene que ganar por dos… porque si el global queda empatado, pasa el mejor de la tabla. Y ese es el Atlas.",
+   "captions": [
+    "El <em>Atlas</em>",
+    "tiene que ganar",
+    "por <em>2</em>…",
+    "porque si el global",
+    "queda <em>empatado</em>,",
+    "pasa el mejor",
+    "de la tabla.",
+    "Y ese",
+    "es el <em>Atlas</em>."
+   ],
+   "tag": "LO QUE NECESITA",
+   "title": "ATLAS DEBE\nGANAR POR 2",
+   "sub": "Global empatado = pasa el mejor de la tabla"
+  },
+  {
+   "type": "scoreboard",
+   "bg": "0-0",
+   "gap": 0.12,
+   "say": "Pero ojo… en Monterrey fue cero a cero, y Rayados jugó con diez desde el minuto doce.",
+   "captions": [
+    "Pero <em>ojo</em>…",
+    "en Monterrey",
+    "fue <em>0-0</em>,",
+    "y Rayados",
+    "jugó con <em>10</em>",
+    "desde el",
+    "minuto <em>12</em>."
+   ],
+   "tag": "IDA · ESTADIO BBVA",
+   "home": "RAYADOS",
+   "away": "AMÉRICA",
+   "goals": [],
+   "note": "EXPULSADO AL 12'",
+   "noteHL": "RICARDO CHÁVEZ"
+  },
+  {
+   "type": "headline",
+   "bg": "VS",
+   "gap": 0.12,
+   "say": "Al América le basta el empate en casa. Rayados está obligado a ganar… sí o sí.",
+   "captions": [
+    "Al <em>América</em>",
+    "le basta",
+    "el <em>empate</em>",
+    "en casa.",
+    "<em>Rayados</em>",
+    "está obligado",
+    "a ganar…",
+    "<em>sí o sí</em>."
+   ],
+   "tag": "VUELTA · HOY",
+   "title": "RAYADOS DEBE\nGANAR SÍ O SÍ",
+   "sub": "Al América le basta el empate en casa"
+  },
+  {
+   "type": "stats",
+   "bg": "6:00",
+   "gap": 0.12,
+   "say": "Atlas contra Toluca a las seis… y América contra Rayados a las ocho y diez, hora de Juárez.",
+   "captions": [
+    "<em>Atlas</em>",
+    "contra Toluca",
+    "a las <em>6</em>…",
+    "y <em>América</em>",
+    "contra Rayados",
+    "a las <em>8:10</em>,",
+    "hora de Juárez."
+   ],
+   "items": [
+    {
+     "n": "6:00",
+     "label": "ATLAS",
+     "color": "ink"
+    },
+    {
+     "n": "8:10",
+     "label": "AMÉRICA",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "gap": 0.3,
+   "say": "Entonces dime… ¿quién la tiene más difícil, el Atlas o Rayados? ¡Te leo en los comentarios!",
+   "captions": [
+    "Entonces dime…",
+    "¿quién la tiene",
+    "<em>más difícil</em>,",
+    "el <em>Atlas</em>",
+    "o <em>Rayados</em>?",
+    "¡Te leo",
+    "en los comentarios!"
+   ],
+   "pre": "HOY SE DEFINE…",
+   "q": "¿QUIÉN LA TIENE\nMÁS DIFÍCIL?",
+   "opts": [
+    "ATLAS",
+    "RAYADOS"
+   ]
+  }
+ ],
+ "post": "Hoy alguien se despide del torneo… ¿quién la tiene más difícil?\n\nToluca le ganó 2-0 al Atlas en la ida: el Atlas tiene que ganar por 2 en el Jalisco (6:00 pm, hora de Juárez). Rayados y América empataron 0-0: al América le basta el empate en casa (8:10 pm).\n\n¿Atlas o Rayados?",
+ "hashtags": [
+  "#LigaMX",
+  "#Liguilla",
+  "#Atlas"
+ ],
+ "sources": [
+  "https://www.adn40.mx/deportes/2026-11-27/se-define-la-liguilla-esto-necesita-cada-equipo-para-avanzar-a-semifinales-del-apertura-2026/",
+  "https://www.excelsior.com.mx/deportes/liga-mx-que-necesita-cada-equipo-para-avanzar-semifinales-apertura-2026",
+  "https://www.enjuegodeportes.com/liga-mx/monterrey-america-0-0-ida-cuartos-de-final-liguilla-apertura-2026-expulsion-chavez/",
+  "https://www.elfinanciero.com.mx/deportes/2026/11/25/toluca-vs-atlas-en-vivo-resultado-de-los-cuartos-de-final-ida-apertura-2026-de-liga-mx/"
+ ],
+ "redes_textos": {
+  "facebook": "Hoy alguien se despide del torneo… ¿quién la tiene más difícil?\n\nToluca 2-0 Atlas (doblete de Helinho): el Atlas tiene que ganar por 2 en el Jalisco, porque con el global empatado pasa el mejor de la tabla. 6:00 pm, hora de Juárez.\nRayados 0-0 América (Rayados con 10 desde el 12'): al América le basta el empate en casa. 8:10 pm.\n\n¿Atlas o Rayados?\n\n#LigaMX #Liguilla #Atlas",
+  "instagram": "Hoy alguien se despide del torneo. Atlas tiene que ganar por 2 y Rayados está obligado a ganar en casa del América.\n\n¿Quién la tiene más difícil? Mándaselo a tu compa rojinegro o rayado.\n\n#LigaMX #Liguilla #Atlas",
+  "youtube": {
+   "titulo": "¿Qué necesitan Atlas y Rayados para pasar a semifinales? Liguilla 2026 #Shorts",
+   "descripcion": "Toluca 2-0 Atlas y Rayados 0-0 América en la ida de cuartos. Hoy se define: ¿quién la tiene más difícil?\n#LigaMX #Liguilla #Atlas #Shorts"
+  },
+  "tiktok": "Hoy alguien se despide… ¿quién la tiene más difícil, Atlas o Rayados? #LigaMX #Liguilla #Atlas #Rayados"
+ }
+}
