@@ -1,0 +1,16 @@
+{
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "29828201353450827",
+   "url": "https://www.facebook.com/reel/29828201353450827",
+   "programado": true,
+   "fecha": "2026-11-28 09:09"
+  },
+  "youtube": {
+   "omitido": "faltan secretos: SF_YT_REFRESH"
+  }
+ },
+ "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-11-28-sf-trivia-liguilla.mp4",
+ "actualizado": "2026-11-28 09:09"
+}
