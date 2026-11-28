@@ -1,4 +1,4 @@
-# Indicadores — actualizado 2026-11-27 08:35
+# Indicadores — actualizado 2026-11-28 08:56
 Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×comentarios + guardados + 0.5×reacciones (FB+IG+YT).
 
 ## Señor Fútbol
@@ -10,21 +10,26 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | SF · Noticia | 0.8 | 8 |
 | SF · Debate/Top | 0.3 | 2 |
 | SF · Explica 3D | 0.3 | 2 |
-| SF · Pizarra F7 | 0.1 | 4 |
+| SF · Pizarra F7 | 0.1 | 5 |
 | SF · Jugada 3D | 0.1 | 2 |
-| SF · Post foto | 0.0 | 3 |
+| SF · Post foto | 0.0 | 4 |
 | SF · El día que | 0.0 | 1 |
+| SF · Noticia deportiva | 0.0 | 3 |
+| SF · Liguilla | 0.0 | 1 |
 
 ### Por hora
 
 | | Puntaje promedio | Publicaciones |
 |---|---|---|
-| 13:15 | 0.8 | 8 |
+| 13:15 | 0.7 | 9 |
 | 18:00 | 0.6 | 1 |
 | 20:30 | 0.2 | 4 |
 | 17:00 | 0.1 | 3 |
-| 19:00 | 0.1 | 3 |
-| 10:30 | 0.0 | 3 |
+| 19:00 | 0.1 | 4 |
+| 10:30 | 0.0 | 4 |
+| 17:30 | 0.0 | 1 |
+| 11:30 | 0.0 | 1 |
+| 15:30 | 0.0 | 1 |
 
 ### Por día
 
@@ -32,11 +37,11 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 |---|---|---|
 | Tue | 1.3 | 4 |
 | Sun | 0.6 | 1 |
-| Fri | 0.3 | 2 |
 | Mon | 0.2 | 3 |
 | Wed | 0.2 | 4 |
 | Sat | 0.1 | 2 |
 | Thu | 0.1 | 6 |
+| Fri | 0.1 | 8 |
 
 ### Top 5 publicaciones
 | Publicación | Puntaje | FB | IG | YT |
@@ -45,7 +50,7 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | 2026-11-20-sf-top5-candidatos | 0.6 | repr 2, repr 2, segu 0, seg_ 41.9, come 0, comp 0, reac 1 | – | – |
 | 2026-11-22-sf-noticia-superlider | 0.6 | repr 3, repr 3, segu 0, seg_ 4.1, come 0, comp 0, reac 1 | – | – |
 | 2026-11-23-sf-explica-medidas-cancha | 0.6 | repr 3, repr 3, segu 0, seg_ 31.6, come 0, comp 0, reac 1 | – | – |
-| 2026-11-25-sf-noticia-arranca-ida | 0.5 | repr 1, repr 1, segu 0, seg_ 41.8, come 0, comp 0, reac 1 | – | – |
+| 2026-11-26-sf-noticia-ida-resultados | 0.6 | repr 2, repr 2, segu 0, seg_ 21.8, come 0, comp 0, reac 1 | – | – |
 
 ## Impulso Real
 
@@ -56,8 +61,10 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | IR · Reflexión | 0.6 | 8 |
 | IR · Lección | 0.1 | 1 |
 | IR · Historia | 0.1 | 8 |
-| IR · Post foto | 0.0 | 2 |
+| IR · Post foto | 0.0 | 3 |
 | IR · Tecnología | 0.0 | 1 |
+| IR · Historia detrás | 0.0 | 1 |
+| IR · Historia estrella (papel) | 0.0 | 1 |
 
 ### Por hora
 
@@ -65,11 +72,11 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 |---|---|---|
 | 09:00 | 1.5 | 3 |
 | 11:30 | 0.1 | 1 |
-| 20:00 | 0.1 | 3 |
 | 07:30 | 0.1 | 4 |
-| 12:00 | 0.1 | 2 |
+| 20:00 | 0.1 | 4 |
 | 21:00 | 0.0 | 5 |
-| 15:00 | 0.0 | 2 |
+| 12:00 | 0.0 | 3 |
+| 15:00 | 0.0 | 3 |
 
 ### Por día
 
@@ -79,8 +86,8 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | Wed | 0.6 | 4 |
 | Mon | 0.1 | 2 |
 | Thu | 0.1 | 6 |
-| Fri | 0.1 | 2 |
 | Sat | 0.1 | 2 |
+| Fri | 0.0 | 5 |
 | Sun | 0.0 | 2 |
 
 ### Top 5 publicaciones
@@ -96,14 +103,14 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | Página | Publicación | Puntaje | Por qué |
 |---|---|---|---|
 | senorfutbol | 2026-11-24-sf-noticia-radiografia-bravos | 4.9 | 0 seguidores nuevos, 2 compartidos |
-| senorfutbol | 2026-11-20-sf-top5-candidatos | 0.6 | 0 seguidores nuevos, 0 compartidos |
+| senorfutbol | 2026-11-22-sf-noticia-superlider | 0.6 | 0 seguidores nuevos, 0 compartidos |
 | impulsoreal | 2026-11-24-ir-manana-uno-por-ciento | 2.2 | 0 seguidores nuevos, 1 compartidos |
 | impulsoreal | 2026-11-25-ir-manana-memento-mori | 2.1 | 0 seguidores nuevos, 1 compartidos |
 
 ## Camino a monetizar
 | Página | Meta | Actual | Avance |
 |---|---|---|---|
-| SF | Facebook: 2,500 seguidores (hito) | 1,619 | 65 % |
+| SF | Facebook: 2,500 seguidores (hito) | 1,618 | 65 % |
 | SF | YouTube Fan funding / Shopping: 500 subs + 3,000,000 vistas Shorts/90 d | 0 subs · 0 vistas | 0 % subs · 0 % vistas |
 | SF | YouTube Anuncios (YPP): 1,000 subs + 10,000,000 vistas Shorts/90 d | 0 subs · 0 vistas | 0 % subs · 0 % vistas |
 | SF | TikTok Creator Rewards (México): 10,000 seguidores + 100,000 vistas/30 d (videos ≥1 min) | (TikTok no da datos por API: revisa TikTok Studio) | – |
@@ -117,7 +124,6 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 ## Seguidores (últimos días)
 | Día | SF FB | SF IG | IR FB | IR IG |
 |---|---|---|---|---|
-| 2026-11-20 | 1628 | – | 40 | – |
 | 2026-11-21 | 1626 | – | 40 | – |
 | 2026-11-22 | 1626 | – | 40 | – |
 | 2026-11-23 | 1625 | – | 40 | – |
@@ -125,3 +131,4 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | 2026-11-25 | 1624 | – | 40 | – |
 | 2026-11-26 | 1619 | – | 41 | – |
 | 2026-11-27 | 1619 | – | 41 | – |
+| 2026-11-28 | 1618 | – | 41 | – |
