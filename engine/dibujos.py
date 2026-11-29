@@ -9,7 +9,7 @@ lista = [{"k": "gafas"}, {"k": "mazo"}, {"k": "prohibido"}]  (máx. 3 + marcas)
 Elementos: gafas, mazo, nube, candado, telefono, dinero, grafica, robot, chip, cohete, balon, trofeo,
   guante, auto, globo, edificio, avion, servidor, rayo, matraz, persona, gente, microfono, casa,
   satelite, bandera (genérica, sin país), reloj, documento, camiseta (color, franja), porteria,
-  tarjeta (color: roja|amarilla, n: 1|2).
+  tarjeta (color: roja|amarilla, n: 1|2), libro (color), raqueta.
 Prueba: python3 engine/dibujos.py  -> salida/dibujos-muestra.png con todos.
 """
 import math, random
@@ -374,6 +374,26 @@ def el_documento(p, T, s, bg, o):
     for j in range(6):
         p.pieza(T(rect(30, 30 + j * 10, 42 - (16 if j == 5 else 0), 3.5)), GRIS, sombra=False)
     p.pieza(T(circ(64, 82, 7)), ROJO, sombra=False)
+
+
+def el_libro(p, T, s, bg, o):  # libro abierto
+    p.pieza(T([(6, 30), (50, 38), (94, 30), (94, 80), (50, 88), (6, 80)]), o.get("color", AZUL))
+    p.pieza(T([(10, 26), (49, 33), (49, 82), (10, 75)]), CREMA)
+    p.pieza(T([(51, 33), (90, 26), (90, 75), (51, 82)]), BLANCO)
+    for j in range(5):
+        p.pieza(T([(16, 37 + j * 8), (43, 42 + j * 8), (43, 44.5 + j * 8), (16, 39.5 + j * 8)]), GRIS, sombra=False)
+        p.pieza(T([(57, 42 + j * 8), (84, 37 + j * 8), (84, 39.5 + j * 8), (57, 44.5 + j * 8)]), GRIS, sombra=False)
+
+
+def el_raqueta(p, T, s, bg, o):  # raqueta de tenis con pelota
+    p.pieza(T(barra((44, 62), (22, 94), 8)), CARB)
+    p.pieza(T(rot(circ(54, 36, 24, 40, 30), 54, 36, 0.6)), NAR)
+    p.pieza(T(rot(circ(54, 36, 18, 40, 24), 54, 36, 0.6)), BLANCO, sombra=False)
+    for j in range(-2, 3):
+        p.pieza(T(rot(rect(53 + j * 7, 14, 1.6, 44), 54, 36, 0.6)), GRIS, sombra=False)
+        p.pieza(T(rot(rect(38, 35 + j * 8, 32, 1.6), 54, 36, 0.6)), GRIS, sombra=False)
+    p.pieza(T(circ(84, 78, 11)), "#D7E34A")
+    p.pieza(T(barra((76, 72), (92, 84), 1.8)), BLANCO, sombra=False)
 
 
 # ---- marcas encima ----

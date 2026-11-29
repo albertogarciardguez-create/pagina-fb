@@ -1,0 +1,253 @@
+{
+ "id": "2026-11-29-ir-estrella-sueno-de-fuga-reel",
+ "titulo": "Sueño de fuga: el túnel del martillo (infografía)",
+ "plantilla": "infografia",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-DaliaNeural",
+ "voice": "em_alex",
+ "intensidad": 1.3,
+ "inicio": 0.2,
+ "speed": 1.08,
+ "pausaFrase": 0.28,
+ "pausaEscena": 0.4,
+ "cola": 3.8,
+ "scenes": [
+  {
+   "say": "Tardó casi veinte años en cavar… con un martillo diminuto. Y al final vas a entender cómo lo escondió.",
+   "vis": "tunel",
+   "crece": [0.4, 0.7],
+   "acto": 1,
+   "mus": "foso",
+   "tag": "Casi 20 años. Un martillito.",
+   "sfx": [
+    {
+     "k": "piedra",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.7
+    },
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Es la historia de Sueño de fuga. Andy, un banquero, entra a prisión en mil novecientos cuarenta y siete… condenado por un crimen que no cometió.",
+   "vis": "celda",
+   "acto": 1,
+   "mus": "foso",
+   "tag": "SUEÑO DE FUGA · 1994",
+   "cnt": [
+    {
+     "n": 2,
+     "l": "cadenas perpetuas",
+     "s": 1,
+     "at": 0.5,
+     "dur": 0.6,
+     "color": "red"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Su primer encargo adentro: un martillito para tallar piedras. Su amigo Red se rió… con eso, cavar un túnel te tomaría seiscientos años.",
+   "vis": "martillo",
+   "acto": 2,
+   "mus": "menor",
+   "tag": "EL MARTILLO",
+   "cnt": [
+    {
+     "n": 600,
+     "l": "años, según Red",
+     "s": 1,
+     "at": 0.75,
+     "dur": 1.0
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.75,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Andy colgó un póster en la pared de su celda. Y cada noche… raspaba un poquito detrás.",
+   "vis": "poster",
+   "levanta": 1,
+   "acto": 2,
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Una noche. Otra. Y otra. Así, durante diecinueve años, sin que nadie lo notara.",
+   "vis": "tunel",
+   "crece": [
+    0.5,
+    1.0
+   ],
+   "acto": 3,
+   "mus": "foso",
+   "cnt": [
+    {
+     "n": 19,
+     "l": "años cavando",
+     "s": 2,
+     "at": 0.1,
+     "dur": 1.6
+    }
+   ],
+   "sfx": [
+    {
+     "k": "piedra",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.6
+    },
+    {
+     "k": "piedra",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Pero lo más increíble no es el túnel… es dónde escondía el martillo. Dentro de su Biblia, en un hueco que empezaba en el libro del Éxodo.",
+   "vis": "biblia",
+   "acto": 3,
+   "mus": "foso",
+   "tag": "Éxodo = la salida",
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.6
+    },
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.85,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "En una noche de tormenta, cruzó el hueco… y se arrastró por casi medio kilómetro de drenaje.",
+   "vis": "tormenta",
+   "acto": 4,
+   "mus": "foso",
+   "tag": "CASI MEDIO KILÓMETRO",
+   "sfx": [
+    {
+     "k": "trueno",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.7
+    },
+    {
+     "k": "agua",
+     "s": 0,
+     "at": 0.8,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Salió del otro lado. Levantó los brazos bajo la lluvia… y por fin fue libre.",
+   "vis": "libre",
+   "acto": 4,
+   "mus": "mayor",
+   "sfx": [
+    {
+     "k": "trueno",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "¿Su destino? Una playa en Zihuatanejo, aquí en México.",
+   "vis": "zihua",
+   "acto": 5,
+   "mus": "mayor",
+   "tag": "ZIHUATANEJO, MÉXICO",
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Nadie vio las noches que cavó. Todos vieron el día que salió. ¿Tú habrías aguantado? Dime sí o no.",
+   "vis": "rayas",
+   "acto": 5,
+   "mus": "mayor",
+   "tag": "Lo que haces cada noche",
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 2,
+     "at": 0.1,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Todo empezó… con un martillo diminuto.",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Habrías aguantado?",
+    "Sí o no"
+   ]
+  }
+ ],
+ "post": "Tardó casi veinte años en cavar con un martillo diminuto.\n\nEn Sueño de fuga (Cadena perpetua en España, 1994), Andy entra a prisión en 1947 por un crimen que no cometió. Red le consigue un martillito para tallar piedras y le dice que con eso un túnel le tomaría 600 años. Andy lo hizo en menos de 20, detrás de un póster, y escondía el martillo en una Biblia ahuecada desde el libro del Éxodo.\n\nNadie vio las noches que cavó. Todos vieron el día que salió.\n\n¿Tú habrías aguantado? Sí o no.",
+ "hashtags": [
+  "#Historias",
+  "#SueñoDeFuga",
+  "#Películas"
+ ],
+ "sources": [
+  "https://filmsite.org/shawshankredemption.html",
+  "https://filmsite.org/shaw3.html",
+  "https://www.mentalfloss.com/article/57589/20-things-you-might-not-know-shawshank-redemption",
+  "https://scrapsfromtheloft.com/movies/shawshank-redemption-transcript/",
+  "https://www.sensacine.com.mx/peliculas/pelicula-11736/"
+ ],
+ "redes_textos": {
+  "facebook": "Tardó casi veinte años en cavar con un martillo diminuto.\n\nEn Sueño de fuga (1994), Andy, un banquero, entra a prisión en 1947 condenado por un crimen que no cometió. Su amigo Red le consigue un martillito para tallar piedras y se ríe: con eso, cavar un túnel tomaría 600 años.\n\nAndy colgó un póster y cada noche raspaba un poquito detrás. Escondía el martillo dentro de su Biblia, en un hueco que empezaba en el libro del Éxodo. Diecinueve años después, en una noche de tormenta, salió… rumbo a Zihuatanejo.\n\nNadie vio las noches que cavó. Todos vieron el día que salió.\n\n¿Tú habrías aguantado? Sí o no.\n\n#Historias #SueñoDeFuga #Películas",
+  "instagram": "Tardó casi veinte años en cavar con un martillo diminuto.\nGuárdalo para el día que sientas que tu esfuerzo no se ve.\n¿Tú habrías aguantado? Sí o no.\n#Historias #SueñoDeFuga #Películas",
+  "youtube": {
+   "titulo": "Sueño de fuga: casi 20 años cavando con un martillo diminuto #Shorts",
+   "descripcion": "Cómo Andy cavó su túnel en Sueño de fuga (The Shawshank Redemption, 1994) y dónde escondía el martillo.\n¿Tú habrías aguantado?\n#SueñoDeFuga #Historias #Shorts"
+  },
+  "tiktok": "Tardó casi 20 años en cavar con un martillo diminuto. ¿Tú habrías aguantado? #suenodefuga #peliculas #historias #disciplina"
+ }
+}

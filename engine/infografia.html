@@ -261,6 +261,86 @@ V.frase = (i, r, t) => {
   const p = ease((t - sentAt(i, 1, 0)) / 0.6); if (p > 0) { g.save(); g.globalAlpha = p; g.font = '800 130px MB'; g.textAlign = 'center'; g.fillStyle = CREAM; g.shadowColor = OR; g.shadowBlur = 40; g.fillText('DISCIPLINA', W / 2, 760 + (1 - p) * 30); g.restore(); }
 };
 
+// ---- Escenas de "Sueño de fuga" (prisión, túnel, tormenta, Zihuatanejo) ----
+const PRESO = { camisa: '#5D7088', short: '#4B5B70', medias: '#4B5B70' };
+function muroPiedra(y0, y1, c1, c2) { for (let y = y0, f = 0; y < y1; y += 70, f++) for (let x = -(f % 2) * 70; x < W; x += 140) {
+  const gr = g.createLinearGradient(0, y, 0, y + 64); gr.addColorStop(0, c1); gr.addColorStop(1, c2); g.fillStyle = gr; g.beginPath(); g.roundRect(x + 3, y + 3, 134, 64, 8); g.fill(); } }
+function martillo(x, y, s, ang) { g.save(); g.translate(x, y); g.rotate(ang); g.scale(s, s);
+  const mg = g.createLinearGradient(-14, 0, 14, 0); mg.addColorStop(0, '#5A3A1E'); mg.addColorStop(0.5, '#9A6A3A'); mg.addColorStop(1, '#4A2E16'); g.fillStyle = mg; g.beginPath(); g.roundRect(-13, -10, 26, 230, 10); g.fill();
+  const hg = g.createLinearGradient(0, -40, 0, 10); hg.addColorStop(0, '#E4E8EC'); hg.addColorStop(1, '#6E7680'); g.fillStyle = hg;
+  g.beginPath(); g.moveTo(-34, -42); g.lineTo(40, -38); g.lineTo(110, -18); g.lineTo(40, 6); g.lineTo(-34, 8); g.closePath(); g.fill(); g.fillStyle = '#9AA2AA'; g.fillRect(-60, -42, 28, 50); g.restore(); }
+function lluviaFx(t, n, a) { g.strokeStyle = `rgba(190,210,255,${a || 0.4})`; g.lineWidth = 3; for (let k = 0; k < n; k++) { const x = (rnd(k) * W * 1.2 + t * 160) % (W + 100) - 50, y = (rnd(k + 1) * H + t * 1500) % H; g.beginPath(); g.moveTo(x, y); g.lineTo(x - 10, y + 46); g.stroke(); } }
+function rayo(t, i) { const ph = (t * 0.45 + i * 0.3) % 1; if (ph < 0.06) { g.fillStyle = `rgba(230,240,255,${0.55 * (1 - ph / 0.06)})`; g.fillRect(0, 0, W, H); } }
+V.tunel = (i, r, t) => {
+  fondo('noche', t); muroPiedra(540, H, '#6B6359', '#4A433B');
+  const c = S.scenes[i].crece || [0.25, 1], p = lerp(c[0], c[1], ease(r / Math.max(1, winEnd(i) - T.cuts[i]))), R = 330 * p;
+  const hg = g.createRadialGradient(W / 2, 1180, R * 0.1, W / 2, 1180, R); hg.addColorStop(0, '#000'); hg.addColorStop(0.8, '#120E0A'); hg.addColorStop(1, '#2A2018');
+  g.fillStyle = hg; g.beginPath(); for (let k = 0; k <= 40; k++) { const a = k / 40 * 6.283, rr = R * (0.9 + 0.12 * rnd(k)); g.lineTo(W / 2 + Math.cos(a) * rr, 1180 + Math.sin(a) * rr * 1.1); } g.fill();
+  const golpe = (t * 2.2) % 1, sw = golpe < 0.3 ? -0.9 + golpe * 3 : 0.0 - 0.9 * (golpe - 0.3) / 0.7;
+  martillo(Math.min(W - 230, W / 2 + R * 0.75 + 110), 1180 + 150, 1.7, -0.6 + sw);
+  if (golpe < 0.45) for (let k = 0; k < 14; k++) { const q = golpe / 0.45, a = rnd(k + Math.floor(t * 2.2) * 7) * 6.28; g.fillStyle = k % 2 ? '#9A8F80' : '#C9BBA6';
+    g.fillRect(W / 2 + R * 0.8 + Math.cos(a) * q * 160, 1150 + Math.sin(a) * q * 160 + q * q * 120, 10, 10); }
+};
+V.celda = (i, r, t) => {
+  fondo('noche', t); muroPiedra(560, 1700, '#7A7064', '#5A5248'); g.fillStyle = '#2E2A26'; g.fillRect(0, 1680, W, 240);
+  const lz = g.createRadialGradient(W / 2, 700, 20, W / 2, 900, 700); lz.addColorStop(0, 'rgba(255,230,170,.35)'); lz.addColorStop(1, 'rgba(255,230,170,0)'); g.fillStyle = lz; g.fillRect(0, 0, W, H);
+  g.fillStyle = '#6A4E36'; g.fillRect(90, 1380, 380, 40); g.fillStyle = '#D8D2C4'; g.fillRect(100, 1350, 360, 34);
+  fig(640, 1720, 560, { ...PRESO, pose: 'stand', fase: t * 2 });
+  const cierra = ease((r - 0.4) / 1.2), bx = lerp(-W, 0, cierra);
+  for (let k = 0; k < 9; k++) { const x = bx + 60 + k * 125, gr = g.createLinearGradient(x - 14, 0, x + 14, 0); gr.addColorStop(0, '#2A2A2E'); gr.addColorStop(0.5, '#8E949C'); gr.addColorStop(1, '#2A2A2E'); g.fillStyle = gr; g.fillRect(x - 14, 520, 28, 1400); }
+  g.fillStyle = '#3A3C42'; g.fillRect(bx, 600, W, 30); g.fillRect(bx, 1600, W, 30);
+};
+V.martillo = (i, r, t) => {
+  fondo('calido', t); const p = back(r / 0.7), gl = g.createRadialGradient(W / 2, 1000, 20, W / 2, 1000, 560); gl.addColorStop(0, 'rgba(255,220,150,.35)'); gl.addColorStop(1, 'rgba(255,220,150,0)'); g.fillStyle = gl; g.fillRect(0, 0, W, H);
+  martillo(W / 2 - 30, 1000, 3 * p, 0.35 * Math.sin(t * 1.4) - 0.2);
+};
+V.poster = (i, r, t) => {
+  fondo('noche', t); muroPiedra(540, 1700, '#7A7064', '#5A5248'); g.fillStyle = '#2E2A26'; g.fillRect(0, 1680, W, 240);
+  const lev = S.scenes[i].levanta ? ease((t - sentAt(i, S.scenes[i].levanta, 0)) / 0.9) : 0, x0 = 300, y0 = 640, pw = 480, ph = 660;
+  g.fillStyle = '#050403'; g.beginPath(); g.ellipse(x0 + pw / 2, y0 + ph * 0.62, 150, 190, 0, 0, 7); g.fill();
+  g.save(); g.translate(x0, y0); g.transform(1, 0, 0, 1 - 0.75 * lev, 0, 0); g.rotate(Math.sin(t * 1.3) * 0.01);
+  const sg = g.createLinearGradient(0, 0, 0, ph); sg.addColorStop(0, '#F6A25A'); sg.addColorStop(0.55, '#F7D28A'); sg.addColorStop(0.56, '#2F7FA6'); sg.addColorStop(1, '#1D4E6E'); g.fillStyle = sg; g.fillRect(0, 0, pw, ph);
+  g.fillStyle = '#FFE6A8'; g.beginPath(); g.arc(pw / 2, ph * 0.55, 90, Math.PI, 0); g.fill(); g.strokeStyle = '#F4EEE0'; g.lineWidth = 14; g.strokeRect(0, 0, pw, ph);
+  g.fillStyle = '#D9D2C2'; g.beginPath(); g.arc(18, 18, 9, 0, 7); g.arc(pw - 18, 18, 9, 0, 7); g.fill(); g.restore();
+  fig(880, 1740, 500, { ...PRESO, pose: 'stand', fase: t });
+};
+V.biblia = (i, r, t) => {
+  fondo('calido', t); const ab = ease(r / 1.2), cx = W / 2, cy = 1080, w = 380, h = 560;
+  g.fillStyle = '#3A1E14'; g.beginPath(); g.roundRect(cx - w - 20, cy - h / 2 - 20, 2 * w + 40, h + 40, 18); g.fill();
+  g.fillStyle = '#F1E7D0'; g.fillRect(cx - w * ab, cy - h / 2, w * ab, h); g.fillStyle = '#E8DCC0'; g.fillRect(cx, cy - h / 2, w, h);
+  g.fillStyle = 'rgba(90,70,50,.45)'; for (let k = 0; k < 12; k++) { g.fillRect(cx + 40, cy - h / 2 + 120 + k * 34, w - 80 - (k % 3) * 30, 8); if (ab > 0.9) g.fillRect(cx - w + 40, cy - h / 2 + 120 + k * 34, w - 80 - (k % 4) * 25, 8); }
+  g.fillStyle = '#5A3A22'; g.font = '800 54px MB'; g.textAlign = 'center'; g.fillText('ÉXODO', cx + w / 2, cy - h / 2 + 80);
+  const hp = ease((t - sentAt(i, 1, 0)) / 0.8); if (hp > 0) { g.fillStyle = `rgba(30,20,12,${0.9 * hp})`; g.beginPath(); g.roundRect(cx + 70, cy - 150, 240, 360, 20); g.fill();
+    martillo(cx + 175, cy - 60, 0.95, 0.45); }
+};
+V.tormenta = (i, r, t) => {
+  fondo('noche', t); g.fillStyle = '#0B0F18'; g.fillRect(0, 0, W, H);
+  const py = 1150, gr = g.createLinearGradient(0, py - 170, 0, py + 170); gr.addColorStop(0, '#3E3A34'); gr.addColorStop(0.5, '#6A6258'); gr.addColorStop(1, '#2E2A26');
+  g.fillStyle = gr; g.fillRect(-20, py - 170, W + 40, 340); g.fillStyle = '#17130F'; g.fillRect(-20, py - 130, W + 40, 260);
+  for (let k = 0; k < 7; k++) { g.fillStyle = '#4A443C'; g.fillRect(((k * 200 - t * 160) % (W + 200) + W + 200) % (W + 200) - 100, py - 175, 26, 350); }
+  g.fillStyle = 'rgba(90,110,80,.5)'; g.fillRect(-20, py + 70, W + 40, 60);
+  g.save(); g.translate(lerp(160, 900, ease(r / Math.max(1, winEnd(i) - T.cuts[i]))), py + 30); g.rotate(Math.PI / 2); fig(0, 0, 300, { ...PRESO, pose: 'run', fase: t * 5 }); g.restore();
+  lluviaFx(t, 70, 0.25); rayo(t, i);
+};
+V.libre = (i, r, t) => {
+  fondo('noche', t); g.fillStyle = '#1E2A22'; g.fillRect(0, 1500, W, 420); rayo(t, i + 0.5);
+  const lz = g.createRadialGradient(W / 2, 1000, 30, W / 2, 1000, 700); lz.addColorStop(0, 'rgba(200,220,255,.28)'); lz.addColorStop(1, 'rgba(200,220,255,0)'); g.fillStyle = lz; g.fillRect(0, 0, W, H);
+  fig(W / 2, 1720, 760, { camisa: '#E8E4DA', short: '#4B5B70', medias: '#4B5B70', pose: 'arms', fase: t * 3 }); lluviaFx(t, 190, 0.45);
+};
+V.zihua = (i, r, t) => {
+  fondo('mar', t); const sg = g.createLinearGradient(0, 1500, 0, H); sg.addColorStop(0, '#E9CF9E'); sg.addColorStop(1, '#C9A672'); g.fillStyle = sg; g.beginPath(); g.moveTo(0, 1520); g.quadraticCurveTo(W / 2, 1470, W, 1540); g.lineTo(W, H); g.lineTo(0, H); g.fill();
+  const bx = 300 + Math.sin(t * 0.6) * 10, by = 1270 + Math.sin(t * 1.5) * 6; g.fillStyle = '#F4EEE0'; g.beginPath(); g.moveTo(bx - 130, by); g.lineTo(bx + 130, by); g.lineTo(bx + 90, by + 50); g.lineTo(bx - 90, by + 50); g.fill();
+  g.fillStyle = '#8A5A36'; g.fillRect(bx - 4, by - 190, 8, 190); g.fillStyle = '#FFF6E2'; g.beginPath(); g.moveTo(bx + 6, by - 180); g.lineTo(bx + 120, by - 20); g.lineTo(bx + 6, by - 20); g.fill();
+  const x = lerp(1180, 720, ease(r / 3)); fig(x, 1780, 420, { camisa: '#F4F1EA', short: '#C9B48A', medias: '#E0AC7E', pose: r < 3 ? 'run' : 'stand', fase: t * 6 });
+};
+V.rayas = (i, r, t) => {
+  fondo('noche', t); muroPiedra(540, 1700, '#5E564C', '#433C34'); const n = Math.floor(ease(r / Math.max(1, winEnd(i) - T.cuts[i] - 0.8)) * 190);
+  g.strokeStyle = '#EFE3C8'; g.lineWidth = 7; g.lineCap = 'round';
+  for (let k = 0; k < n; k++) { const grp = Math.floor(k / 5), j = k % 5, gx = 110 + (grp % 9) * 100, gy = 640 + Math.floor(grp / 9) * 52; g.beginPath();
+    if (j < 4) { g.moveTo(gx + j * 16, gy); g.lineTo(gx + j * 16, gy + 40); } else { g.moveTo(gx - 8, gy + 34); g.lineTo(gx + 58, gy + 6); } g.stroke(); }
+  g.lineCap = 'butt';
+};
+
 function cierre(i, t) {
   const sc = S.scenes[i], r = t - T.cuts[i], L = { cx: 540, cy: 900, sz: 1080, tx: 546, y1: 1530, y2: 1610 };
   g.fillStyle = logoBg; g.fillRect(0, 0, W, H);

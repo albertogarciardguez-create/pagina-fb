@@ -1,0 +1,570 @@
+{
+ "id": "2026-11-29-ir-fe-agar-reel",
+ "titulo": "Agar: el Dios que me ve (reel)",
+ "plantilla": "papel",
+ "tts": "edge",
+ "edge_voz": "es-MX-DaliaNeural",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.3,
+ "pausaEscena": 0.45,
+ "inicio": 0.1,
+ "cola": 3.5,
+ "thumb": [
+  "EL DIOS",
+  "QUE ME VE"
+ ],
+ "scenes": [
+  {
+   "say": "Si hoy sientes que nadie te ve… esta mujer pensó lo mismo. Al final vas a entender por qué.",
+   "acto": 1,
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.6
+    }
+   ],
+   "arma": {
+    "fondo": "desierto",
+    "figs": [
+     {
+      "x": 500,
+      "h": 340,
+      "o": {
+       "cam": "#B5523A",
+       "pan": "#E2C9A0",
+       "largo": true,
+       "pelo": "#2A1A12",
+       "piel": "#B98257",
+       "pose": "walk",
+       "triste": true,
+       "camina": null
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Si sientes que nadie te ve…",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 54
+     },
+     {
+      "t": "Ella pensó lo mismo",
+      "y": 300,
+      "col": "or",
+      "s": 0,
+      "f": 0.6,
+      "size": 54
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Se llamaba Agar. Era una esclava egipcia. Nadie le preguntaba lo que quería.",
+   "acto": 1,
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.5
+    }
+   ],
+   "arma": {
+    "fondo": "interior",
+    "figs": [
+     {
+      "x": 330,
+      "h": 320,
+      "o": {
+       "cam": "#B5523A",
+       "pan": "#E2C9A0",
+       "largo": true,
+       "pelo": "#2A1A12",
+       "piel": "#B98257",
+       "triste": true
+      }
+     },
+     {
+      "x": 720,
+      "h": 330,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#6A4A8A",
+       "largo": true,
+       "pelo": "#4A3020",
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Agar",
+      "y": 160,
+      "col": "or",
+      "s": 0,
+      "f": 0,
+      "size": 70
+     },
+     {
+      "t": "Una esclava egipcia",
+      "y": 300,
+      "col": "blanco",
+      "s": 1,
+      "f": 0
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Su señora no podía tener hijos… y se la entregó a Abram. Agar quedó embarazada.",
+   "acto": 2,
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.5
+    }
+   ],
+   "arma": {
+    "fondo": "interior",
+    "figs": [
+     {
+      "x": 250,
+      "h": 330,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#6A4A8A",
+       "largo": true,
+       "pelo": "#4A3020",
+       "pose": "offer"
+      }
+     },
+     {
+      "x": 520,
+      "h": 320,
+      "o": {
+       "cam": "#B5523A",
+       "pan": "#E2C9A0",
+       "largo": true,
+       "pelo": "#2A1A12",
+       "piel": "#B98257",
+       "triste": true
+      }
+     },
+     {
+      "x": 790,
+      "h": 350,
+      "o": {
+       "cam": "#7A6A50",
+       "pan": "#E9E1D0",
+       "barba": true,
+       "canas": true,
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Nadie le preguntó",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.2
+     },
+     {
+      "t": "Quedó embarazada",
+      "y": 300,
+      "col": "or",
+      "s": 1,
+      "f": 0
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Luego vinieron los malos tratos. Y Agar huyó al desierto. Sola. Embarazada.",
+   "acto": 2,
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.6
+    }
+   ],
+   "arma": {
+    "fondo": "desierto",
+    "figs": [
+     {
+      "x": 500,
+      "h": 300,
+      "o": {
+       "cam": "#B5523A",
+       "pan": "#E2C9A0",
+       "largo": true,
+       "pelo": "#2A1A12",
+       "piel": "#B98257",
+       "pose": "walk",
+       "triste": true
+      },
+      "camina": [
+       860,
+       380
+      ]
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Huyó al desierto",
+      "y": 160,
+      "col": "blanco",
+      "s": 1,
+      "f": 0
+     },
+     {
+      "t": "Sola",
+      "y": 300,
+      "col": "rojo",
+      "s": 2,
+      "f": 0,
+      "size": 66
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Pero lo que pasó junto a una fuente de agua… nadie se lo esperaba.",
+   "acto": 3,
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ],
+   "arma": {
+    "fondo": "desierto",
+    "props": [
+     {
+      "k": "manantial",
+      "x": 560,
+      "y": 880,
+      "s_": 1.2,
+      "s": 0,
+      "f": 0.3
+     }
+    ],
+    "figs": [
+     {
+      "x": 300,
+      "h": 310,
+      "o": {
+       "cam": "#B5523A",
+       "pan": "#E2C9A0",
+       "largo": true,
+       "pelo": "#2A1A12",
+       "piel": "#B98257",
+       "pose": "sit",
+       "triste": true
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Pero junto a una fuente…",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0
+     },
+     {
+      "t": "nadie lo esperaba",
+      "y": 300,
+      "col": "or",
+      "s": 0,
+      "f": 0.6
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Un ángel la encontró y le preguntó: Agar, ¿de dónde vienes… y a dónde vas?",
+   "acto": 3,
+   "mus": "mayor",
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.6
+    }
+   ],
+   "arma": {
+    "fondo": "desierto",
+    "luz": true,
+    "props": [
+     {
+      "k": "manantial",
+      "x": 500,
+      "y": 900,
+      "s_": 1.1
+     }
+    ],
+    "figs": [
+     {
+      "x": 330,
+      "h": 310,
+      "o": {
+       "cam": "#B5523A",
+       "pan": "#E2C9A0",
+       "largo": true,
+       "pelo": "#2A1A12",
+       "piel": "#B98257",
+       "pose": "ask"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "La llamó por su nombre",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.3,
+      "size": 52
+     },
+     {
+      "t": "«Agar…»",
+      "y": 300,
+      "col": "or",
+      "s": 0,
+      "f": 0.6,
+      "size": 70
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Le dijo que su hijo se llamaría Ismael: Dios oye. Porque Dios había oído su aflicción.",
+   "acto": 4,
+   "mus": "mayor",
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    }
+   ],
+   "arma": {
+    "fondo": "desierto",
+    "luz": true,
+    "props": [
+     {
+      "k": "corazon",
+      "x": 700,
+      "y": 620,
+      "s_": 0.8,
+      "s": 1,
+      "f": 0.2
+     }
+    ],
+    "figs": [
+     {
+      "x": 400,
+      "h": 330,
+      "o": {
+       "cam": "#B5523A",
+       "pan": "#E2C9A0",
+       "largo": true,
+       "pelo": "#2A1A12",
+       "piel": "#B98257",
+       "pose": "stand"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Ismael",
+      "y": 160,
+      "col": "or",
+      "s": 0,
+      "f": 0.4,
+      "size": 70
+     },
+     {
+      "t": "«Dios oye»",
+      "y": 300,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.6,
+      "size": 62
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Y ella, la esclava que nadie veía, le puso nombre a Dios: Tú eres el Dios que me ve.",
+   "acto": 5,
+   "mus": "mayor",
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.7
+    }
+   ],
+   "arma": {
+    "fondo": "amanecer",
+    "luz": true,
+    "figs": [
+     {
+      "x": 500,
+      "h": 350,
+      "o": {
+       "cam": "#B5523A",
+       "pan": "#E2C9A0",
+       "largo": true,
+       "pelo": "#2A1A12",
+       "piel": "#B98257",
+       "pose": "arms"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Le puso nombre a Dios",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.3,
+      "size": 52
+     },
+     {
+      "t": "«El Dios que me ve»",
+      "y": 300,
+      "col": "or",
+      "s": 0,
+      "f": 0.75,
+      "size": 60
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Si hoy nadie te ve… Él sí te ve. Escribe amén si lo necesitabas.",
+   "acto": 5,
+   "mus": "mayor",
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ],
+   "arma": {
+    "fondo": "amanecer",
+    "luz": true,
+    "props": [
+     {
+      "k": "manantial",
+      "x": 500,
+      "y": 900,
+      "s_": 1.0
+     }
+    ],
+    "figs": [
+     {
+      "x": 500,
+      "h": 320,
+      "o": {
+       "cam": "#B5523A",
+       "pan": "#E2C9A0",
+       "largo": true,
+       "pelo": "#2A1A12",
+       "piel": "#B98257",
+       "pose": "stand"
+      },
+      "y": 860
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Él sí te ve",
+      "y": 160,
+      "col": "or",
+      "s": 0,
+      "f": 0.4,
+      "size": 66
+     },
+     {
+      "t": "Escribe «amén»",
+      "y": 300,
+      "col": "blanco",
+      "s": 1,
+      "f": 0.3,
+      "size": 58
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Si hoy sientes que nadie te ve…",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "Escribe «amén»",
+    "si lo necesitabas"
+   ]
+  }
+ ],
+ "post": "Si hoy sientes que nadie te ve… esta mujer pensó lo mismo.\n\nAgar era una esclava egipcia. Huyó al desierto, sola y embarazada. Junto a una fuente de agua, Dios la llamó por su nombre, y ella le puso nombre a Dios: «Tú eres Dios que ve» (Génesis 16:13).\n\nEscribe «amén» si lo necesitabas.",
+ "hashtags": [
+  "#Fe",
+  "#Biblia",
+  "#Agar"
+ ],
+ "sources": [
+  "https://www.bible.com/bible/149/GEN.16.RVR1960",
+  "https://www.biblegateway.com/passage/?search=G%C3%A9nesis%2016&version=RVR1960"
+ ],
+ "redes_textos": {
+  "facebook": "Si hoy sientes que nadie te ve… esta mujer pensó lo mismo.\n\nAgar era una esclava egipcia. Su señora no podía tener hijos y se la entregó a Abram. Cuando quedó embarazada vinieron los malos tratos, y Agar huyó al desierto, sola.\n\nJunto a una fuente de agua, el ángel la llamó por su nombre: «Agar, ¿de dónde vienes tú, y a dónde vas?». Su hijo se llamaría Ismael, «Dios oye». Y ella, la esclava que nadie veía, le puso nombre a Dios: «Tú eres Dios que ve» (Génesis 16:13).\n\nEscribe «amén» si lo necesitabas.\n\n#Fe #Biblia #Agar",
+  "instagram": "Si hoy sientes que nadie te ve… esta mujer pensó lo mismo.\nGuárdalo para el día que te sientas invisible.\nEscribe «amén» si lo necesitabas.\n#Fe #Biblia #Agar",
+  "youtube": {
+   "titulo": "Si sientes que nadie te ve: la historia de Agar (Génesis 16) #Shorts",
+   "descripcion": "Agar, la esclava que huyó al desierto, y el Dios que la vio (Génesis 16).\nEscribe «amén» si lo necesitabas.\n#Fe #Biblia #Shorts"
+  },
+  "tiktok": "Si hoy sientes que nadie te ve… esta mujer pensó lo mismo. Escribe amén si lo necesitabas. #fe #biblia #dios #agar"
+ }
+}
