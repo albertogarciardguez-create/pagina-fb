@@ -1,4 +1,4 @@
-# Indicadores — actualizado 2026-11-28 08:56
+# Indicadores — actualizado 2026-11-29 08:52
 Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×comentarios + guardados + 0.5×reacciones (FB+IG+YT).
 
 ## Señor Fútbol
@@ -10,26 +10,27 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | SF · Noticia | 0.8 | 8 |
 | SF · Debate/Top | 0.3 | 2 |
 | SF · Explica 3D | 0.3 | 2 |
+| SF · Liguilla | 0.3 | 2 |
+| SF · Trivia | 0.1 | 1 |
 | SF · Pizarra F7 | 0.1 | 5 |
 | SF · Jugada 3D | 0.1 | 2 |
-| SF · Post foto | 0.0 | 4 |
+| SF · Post foto | 0.0 | 5 |
 | SF · El día que | 0.0 | 1 |
-| SF · Noticia deportiva | 0.0 | 3 |
-| SF · Liguilla | 0.0 | 1 |
+| SF · Noticia deportiva | 0.0 | 6 |
 
 ### Por hora
 
 | | Puntaje promedio | Publicaciones |
 |---|---|---|
-| 13:15 | 0.7 | 9 |
+| 13:15 | 0.7 | 10 |
 | 18:00 | 0.6 | 1 |
 | 20:30 | 0.2 | 4 |
 | 17:00 | 0.1 | 3 |
-| 19:00 | 0.1 | 4 |
-| 10:30 | 0.0 | 4 |
-| 17:30 | 0.0 | 1 |
-| 11:30 | 0.0 | 1 |
-| 15:30 | 0.0 | 1 |
+| 19:00 | 0.1 | 5 |
+| 10:30 | 0.0 | 5 |
+| 17:30 | 0.0 | 2 |
+| 11:30 | 0.0 | 2 |
+| 15:30 | 0.0 | 2 |
 
 ### Por día
 
@@ -39,9 +40,9 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | Sun | 0.6 | 1 |
 | Mon | 0.2 | 3 |
 | Wed | 0.2 | 4 |
-| Sat | 0.1 | 2 |
-| Thu | 0.1 | 6 |
 | Fri | 0.1 | 8 |
+| Thu | 0.1 | 6 |
+| Sat | 0.1 | 8 |
 
 ### Top 5 publicaciones
 | Publicación | Puntaje | FB | IG | YT |
@@ -61,10 +62,11 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | IR · Reflexión | 0.6 | 8 |
 | IR · Lección | 0.1 | 1 |
 | IR · Historia | 0.1 | 8 |
-| IR · Post foto | 0.0 | 3 |
+| IR · Post foto | 0.0 | 4 |
 | IR · Tecnología | 0.0 | 1 |
-| IR · Historia detrás | 0.0 | 1 |
-| IR · Historia estrella (papel) | 0.0 | 1 |
+| IR · Historia detrás | 0.0 | 2 |
+| IR · Historia estrella (papel) | 0.0 | 2 |
+| IR · Noticia del día | 0.0 | 2 |
 
 ### Por hora
 
@@ -73,10 +75,12 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | 09:00 | 1.5 | 3 |
 | 11:30 | 0.1 | 1 |
 | 07:30 | 0.1 | 4 |
-| 20:00 | 0.1 | 4 |
 | 21:00 | 0.0 | 5 |
-| 12:00 | 0.0 | 3 |
-| 15:00 | 0.0 | 3 |
+| 20:00 | 0.0 | 5 |
+| 12:00 | 0.0 | 4 |
+| 15:00 | 0.0 | 4 |
+| 17:30 | 0.0 | 1 |
+| 10:00 | 0.0 | 1 |
 
 ### Por día
 
@@ -86,8 +90,8 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | Wed | 0.6 | 4 |
 | Mon | 0.1 | 2 |
 | Thu | 0.1 | 6 |
-| Sat | 0.1 | 2 |
 | Fri | 0.0 | 5 |
+| Sat | 0.0 | 7 |
 | Sun | 0.0 | 2 |
 
 ### Top 5 publicaciones
@@ -124,7 +128,6 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 ## Seguidores (últimos días)
 | Día | SF FB | SF IG | IR FB | IR IG |
 |---|---|---|---|---|
-| 2026-11-21 | 1626 | – | 40 | – |
 | 2026-11-22 | 1626 | – | 40 | – |
 | 2026-11-23 | 1625 | – | 40 | – |
 | 2026-11-24 | 1625 | – | 40 | – |
@@ -132,3 +135,4 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | 2026-11-26 | 1619 | – | 41 | – |
 | 2026-11-27 | 1619 | – | 41 | – |
 | 2026-11-28 | 1618 | – | 41 | – |
+| 2026-11-29 | 1618 | – | 41 | – |
