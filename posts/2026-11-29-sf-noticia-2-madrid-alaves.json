@@ -1,0 +1,30 @@
+{
+ "id": "2026-11-29-sf-noticia-2-madrid-alaves",
+ "pagina": "senorfutbol",
+ "kicker": "ÚLTIMA HORA · LALIGA",
+ "texto": "El Alavés le ganó 2-1 al Real Madrid en el Bernabéu y <em>Bellingham fue expulsado por fingir un penal.</em>",
+ "dibujo": [
+  {
+   "k": "tarjeta",
+   "color": "roja"
+  },
+  {
+   "k": "balon"
+  },
+  {
+   "k": "roto"
+  }
+ ],
+ "autor": "Fuente: ESPN / Goal",
+ "pregunta": "¿Bien expulsado?",
+ "post": "El Alavés le ganó 2-1 al Real Madrid de Mourinho en el Bernabéu y Bellingham terminó expulsado.\n\nEl árbitro marcó penal por una falta sobre Bellingham, pero el VAR mostró que se tiró: le quitaron el penal y le sacaron la segunda amarilla. Toni Martínez y Ángel Pérez anotaron para el Alavés; Mbappé hizo el del Madrid, que se quedó con 33 puntos. El Barça tiene 36 y hoy visita al Deportivo.\n\n¿Bien expulsado?",
+ "hashtags": [
+  "#Fútbol",
+  "#LaLiga",
+  "#RealMadrid"
+ ],
+ "sources": [
+  "https://espndeportes.espn.com/futbol/espana/nota/_/id/17574636/real-madrid-vs-alaves-la-liga-2026-2027-fecha-14-tv-en-vivo",
+  "https://goal.com/es-mx/noticias/piscinazo-en-los-minutos-decisivos-jude-bellingham-expulsado-en-el-tropiezo-del-real-madrid/blt26d71c207b946739"
+ ]
+}
