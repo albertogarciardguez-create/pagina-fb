@@ -1,0 +1,12 @@
+{
+ "id": "2026-11-30-ir-noticia-1-huracanes-atlantico",
+ "pagina": "impulsoreal",
+ "motor": "post",
+ "historia": "posts/2026-11-30-ir-noticia-1-huracanes-atlantico.json",
+ "hora": "2026-11-30 10:00",
+ "redes": [
+  "facebook"
+ ],
+ "formato": "IR · Noticia del día",
+ "tema": "Temporada de huracanes del Atlántico cierra con un solo huracán"
+}

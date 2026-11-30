@@ -1,0 +1,695 @@
+{
+ "id": "2026-11-30-ir-estrella-33-atacama-reel",
+ "titulo": "Los 33 de Atacama · Parte 1 (reel)",
+ "plantilla": "papel",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-DaliaNeural",
+ "voice": "em_alex",
+ "speed": 1.0,
+ "pausaFrase": 0.32,
+ "pausaEscena": 0.45,
+ "inicio": 0.1,
+ "cola": 3.5,
+ "thumb": [
+  "LOS 33",
+  "PARTE 1"
+ ],
+ "scenes": [
+  {
+   "say": "Treinta y tres hombres. Casi setecientos metros bajo tierra. Y casi nada de comida.",
+   "acto": 1,
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0,
+     "g": 0.6
+    }
+   ],
+   "arma": {
+    "fondo": "mina",
+    "figs": [
+     {
+      "x": 260,
+      "h": 300,
+      "o": {
+       "cam": "#C8683D",
+       "pan": "#4A4A50",
+       "pelo": "#2A1A12",
+       "gorro": "casco",
+       "gorraCol": "#F2C14E",
+       "pose": "stand",
+       "mira": 1,
+       "triste": true
+      }
+     },
+     {
+      "x": 500,
+      "h": 320,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#4A4A50",
+       "pelo": "#2A1A12",
+       "gorro": "casco",
+       "gorraCol": "#F2C14E",
+       "pose": "stand",
+       "mira": 1,
+       "triste": true
+      }
+     },
+     {
+      "x": 740,
+      "h": 300,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#4A4A50",
+       "pelo": "#2A1A12",
+       "gorro": "casco",
+       "gorraCol": "#F2C14E",
+       "pose": "stand",
+       "mira": 1,
+       "triste": true
+      }
+     }
+    ],
+    "contador": {
+     "de": 0,
+     "a": 700,
+     "y": 300,
+     "suf": " metros",
+     "s": 1,
+     "f": 0,
+     "dur": 1.6,
+     "col": "or"
+    },
+    "carteles": [
+     {
+      "t": "33 hombres atrapados",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 56
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Chile, cinco de agosto de dos mil diez. Mina San José, en el desierto de Atacama. A las dos de la tarde… la montaña se vino abajo.",
+   "acto": 1,
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "rugido",
+     "s": 2,
+     "at": 0.3,
+     "g": 0.8
+    },
+    {
+     "k": "piedra",
+     "s": 2,
+     "at": 0.6,
+     "g": 0.7
+    }
+   ],
+   "arma": {
+    "fondo": "desierto",
+    "props": [
+     {
+      "k": "roca",
+      "x": 300,
+      "y": 860,
+      "s_": 1.4,
+      "s": 2,
+      "f": 0.4
+     },
+     {
+      "k": "roca",
+      "x": 560,
+      "y": 880,
+      "s_": 1.8,
+      "s": 2,
+      "f": 0.6
+     },
+     {
+      "k": "roca",
+      "x": 780,
+      "y": 860,
+      "s_": 1.3,
+      "s": 2,
+      "f": 0.8
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Atacama, Chile · 2010",
+      "y": 160,
+      "col": "or",
+      "s": 0,
+      "f": 0,
+      "size": 56
+     },
+     {
+      "t": "La montaña se vino abajo",
+      "y": 300,
+      "col": "rojo",
+      "s": 2,
+      "f": 0.3,
+      "size": 52
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "La única salida quedó tapada por una roca gigante. Arriba, sus familias no sabían si estaban vivos.",
+   "acto": 2,
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "piedra",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.7
+    }
+   ],
+   "arma": {
+    "fondo": "mina",
+    "props": [
+     {
+      "k": "roca",
+      "x": 500,
+      "y": 870,
+      "s_": 3.2,
+      "s": 0,
+      "f": 0.3
+     }
+    ],
+    "carteles": [
+     {
+      "t": "La salida, tapada",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.3,
+      "size": 58
+     },
+     {
+      "t": "¿Están vivos?",
+      "y": 300,
+      "col": "or",
+      "s": 1,
+      "f": 0.4,
+      "size": 62
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Abajo, en un refugio, había comida para muy pocos días… y eran treinta y tres.",
+   "acto": 2,
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.5
+    }
+   ],
+   "arma": {
+    "fondo": "mina",
+    "props": [
+     {
+      "k": "caja",
+      "x": 500,
+      "y": 880,
+      "t": "COMIDA",
+      "s_": 1.0,
+      "s": 0,
+      "f": 0.3
+     }
+    ],
+    "figs": [
+     {
+      "x": 170,
+      "h": 280,
+      "o": {
+       "cam": "#C8683D",
+       "pan": "#4A4A50",
+       "pelo": "#2A1A12",
+       "gorro": "casco",
+       "gorraCol": "#F2C14E",
+       "pose": "stand",
+       "mira": 1,
+       "triste": true
+      }
+     },
+     {
+      "x": 830,
+      "h": 280,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#4A4A50",
+       "pelo": "#2A1A12",
+       "gorro": "casco",
+       "gorraCol": "#F2C14E",
+       "pose": "stand",
+       "mira": -1,
+       "triste": true
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Comida para unos días",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.3
+     },
+     {
+      "t": "Y eran 33",
+      "y": 300,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.8,
+      "size": 64
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "El jefe de turno, Luis Urzúa, puso una regla: lo poco que hay… se reparte entre todos.",
+   "acto": 2,
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.6
+    }
+   ],
+   "arma": {
+    "fondo": "mina",
+    "figs": [
+     {
+      "x": 500,
+      "h": 340,
+      "o": {
+       "cam": "#B5523A",
+       "pan": "#4A4A50",
+       "pelo": "#2A1A12",
+       "gorro": "casco",
+       "gorraCol": "#F2C14E",
+       "pose": "arms",
+       "mira": 1
+      }
+     },
+     {
+      "x": 200,
+      "h": 270,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#4A4A50",
+       "pelo": "#2A1A12",
+       "gorro": "casco",
+       "gorraCol": "#F2C14E",
+       "pose": "stand",
+       "mira": 1
+      }
+     },
+     {
+      "x": 800,
+      "h": 270,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#4A4A50",
+       "pelo": "#2A1A12",
+       "gorro": "casco",
+       "gorraCol": "#F2C14E",
+       "pose": "stand",
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Luis Urzúa, jefe de turno",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.3,
+      "size": 50
+     },
+     {
+      "t": "Se reparte entre todos",
+      "y": 300,
+      "col": "or",
+      "s": 1,
+      "f": 0.3
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Dos cucharadas de atún, medio vaso de leche y media galleta… cada cuarenta y ocho horas.",
+   "acto": 3,
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.8,
+     "g": 0.5
+    }
+   ],
+   "arma": {
+    "fondo": "mina",
+    "props": [
+     {
+      "k": "lista",
+      "x": 500,
+      "y": 650,
+      "titulo": "Cada 48 horas",
+      "items": [
+       "2 cucharadas de atún",
+       "½ vaso de leche",
+       "½ galleta"
+      ],
+      "s": 0,
+      "f": 0
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Esto comían",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 58
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Bebían agua sucia de unos tambos, con aceite de motor. Y los días pasaban… cinco, diez, quince.",
+   "acto": 3,
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.5
+    }
+   ],
+   "arma": {
+    "fondo": "mina",
+    "figs": [
+     {
+      "x": 500,
+      "h": 300,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#4A4A50",
+       "pelo": "#2A1A12",
+       "gorro": "casco",
+       "gorraCol": "#F2C14E",
+       "pose": "sit",
+       "mira": 1,
+       "triste": true
+      }
+     }
+    ],
+    "contador": {
+     "de": 1,
+     "a": 15,
+     "y": 300,
+     "suf": " días",
+     "s": 1,
+     "f": 0.2,
+     "dur": 2.2,
+     "col": "rojo"
+    },
+    "carteles": [
+     {
+      "t": "Agua con aceite de motor",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.2,
+      "size": 52
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Pero el día diecisiete… escucharon un ruido en el techo de roca.",
+   "acto": 4,
+   "mus": "foso",
+   "corte": true,
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.8
+    }
+   ],
+   "arma": {
+    "fondo": "mina",
+    "figs": [
+     {
+      "x": 300,
+      "h": 300,
+      "o": {
+       "cam": "#C8683D",
+       "pan": "#4A4A50",
+       "pelo": "#2A1A12",
+       "gorro": "casco",
+       "gorraCol": "#F2C14E",
+       "pose": "ask",
+       "mira": 1
+      }
+     },
+     {
+      "x": 700,
+      "h": 300,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#4A4A50",
+       "pelo": "#2A1A12",
+       "gorro": "casco",
+       "gorraCol": "#F2C14E",
+       "pose": "ask",
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Día 17",
+      "y": 160,
+      "col": "or",
+      "s": 0,
+      "f": 0,
+      "size": 72
+     },
+     {
+      "t": "Un ruido en la roca…",
+      "y": 300,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.6
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Una sonda atravesó el refugio. ¡Habían dado con ellos!",
+   "acto": 4,
+   "mus": "mayor",
+   "sfx": [
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.6
+    },
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.6
+    }
+   ],
+   "arma": {
+    "fondo": "mina",
+    "luz": true,
+    "props": [
+     {
+      "k": "sonda",
+      "x": 500,
+      "y": 620,
+      "dur": 1.6,
+      "s": 0,
+      "f": 0.1
+     }
+    ],
+    "figs": [
+     {
+      "x": 220,
+      "h": 300,
+      "o": {
+       "cam": "#C8683D",
+       "pan": "#4A4A50",
+       "pelo": "#2A1A12",
+       "gorro": "casco",
+       "gorraCol": "#F2C14E",
+       "pose": "arms",
+       "mira": 1
+      }
+     },
+     {
+      "x": 780,
+      "h": 300,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#4A4A50",
+       "pelo": "#2A1A12",
+       "gorro": "casco",
+       "gorraCol": "#F2C14E",
+       "pose": "arms",
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "¡Los encontraron!",
+      "y": 160,
+      "col": "or",
+      "s": 1,
+      "f": 0,
+      "size": 60
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Entonces le amarraron un papel. Y lo que decía ese papel… lo leyó el mundo entero.",
+   "acto": 5,
+   "mus": "mayor",
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.6
+    }
+   ],
+   "arma": {
+    "fondo": "mina",
+    "luz": true,
+    "props": [
+     {
+      "k": "sonda",
+      "x": 500,
+      "y": 560,
+      "dur": 0.1,
+      "s": 0,
+      "f": 0
+     },
+     {
+      "k": "carta",
+      "x": 500,
+      "y": 780,
+      "s_": 1.3,
+      "s": 0,
+      "f": 0.4
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Le amarraron un papel",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.2
+     },
+     {
+      "t": "Lo leyó el mundo entero",
+      "y": 300,
+      "col": "or",
+      "s": 1,
+      "f": 0.3,
+      "size": 52
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Lo que decía, en la parte dos. Treinta y tres hombres… y un papel.",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Qué le habrías escrito",
+    "tú a tu familia?"
+   ]
+  }
+ ],
+ "post": "Treinta y tres hombres. Casi setecientos metros bajo tierra. Y casi nada de comida.\n\nEl 5 de agosto de 2010 se derrumbó la mina San José, en Atacama, Chile. El jefe de turno, Luis Urzúa, repartió lo poco que había: dos cucharadas de atún, medio vaso de leche y media galleta cada cuarenta y ocho horas. Diecisiete días después, una sonda llegó hasta el refugio… y ellos le amarraron un papel.\n\nParte 1 de 2. ¿Qué le habrías escrito tú a tu familia?",
+ "hashtags": [
+  "#Historias",
+  "#Los33",
+  "#Chile"
+ ],
+ "sources": [
+  "https://www.wikiwand.com/en/articles/2010_Copiapo_mining_accident",
+  "https://www.mch.cl/recordando-los-hitos-en-el-rescate-de-san-jose/",
+  "https://cooperativa.cl/noticias/pais/region-de-atacama/mineros-atrapados-san-jose/asi-sobrevivieron-los-mineros-atrapados-bajo-tierra-en-san-jo/2010-08-23/214458.html",
+  "https://www.irishtimes.com/news/how-did-the-chilean-miners-survive-1.865638",
+  "https://www.stabroeknews.com/2010/10/15/news/guyana/grim-details-surface-of-rescued-chile-miners-ordeal/"
+ ],
+ "redes_textos": {
+  "facebook": "Treinta y tres hombres. Casi setecientos metros bajo tierra. Y casi nada de comida.\n\nEl 5 de agosto de 2010 se derrumbó la mina San José, en Atacama, Chile. El jefe de turno, Luis Urzúa, repartió lo poco que había: dos cucharadas de atún, medio vaso de leche y media galleta cada cuarenta y ocho horas. Diecisiete días después, una sonda llegó hasta el refugio… y ellos le amarraron un papel.\n\nParte 1 de 2. ¿Qué le habrías escrito tú a tu familia?\n\n#Historias #Los33 #Chile",
+  "instagram": "Treinta y tres hombres. Casi setecientos metros bajo tierra. Y casi nada de comida.\nParte 1 de 2: sígueme para no perderte la segunda.\n¿Qué le habrías escrito tú a tu familia?\n#Historias #Los33 #Chile",
+  "youtube": {
+   "titulo": "Los 33 mineros de Chile: 17 días sin que nadie supiera si vivían (Parte 1) #Shorts",
+   "descripcion": "Mina San José, Atacama, 2010: 33 hombres atrapados a casi 700 metros y casi nada de comida.\n¿Qué le habrías escrito tú a tu familia?\n#Los33 #Historias #Shorts"
+  },
+  "tiktok": "33 hombres, casi 700 metros bajo tierra y casi nada de comida. Parte 1 de 2. #historiasreales #los33 #chile #parte1"
+ }
+}

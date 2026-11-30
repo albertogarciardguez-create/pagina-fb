@@ -1,0 +1,533 @@
+{
+ "id": "2026-11-30-ir-adviento-reel",
+ "titulo": "La historia detrás de la corona de Adviento (reel)",
+ "plantilla": "papel",
+ "tts": "edge",
+ "edge_voz": "es-MX-DaliaNeural",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.3,
+ "pausaEscena": 0.45,
+ "inicio": 0.1,
+ "cola": 3.5,
+ "thumb": [
+  "LA CORONA",
+  "DE ADVIENTO"
+ ],
+ "scenes": [
+  {
+   "say": "La viste en tu iglesia este domingo… y empezó con unos niños de la calle. Al final vas a entender sus cuatro velas.",
+   "acto": 1,
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0,
+     "g": 0.5
+    },
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.5
+    }
+   ],
+   "arma": {
+    "fondo": "noche",
+    "props": [
+     {
+      "k": "rueda",
+      "x": 500,
+      "y": 800,
+      "n": 4,
+      "verde": true,
+      "enc0": 1,
+      "enc": 4,
+      "dur": 3,
+      "s": 0,
+      "f": 0,
+      "esc": 1.4
+     }
+    ],
+    "carteles": [
+     {
+      "t": "La viste este domingo…",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 54
+     },
+     {
+      "t": "y empezó con niños de la calle",
+      "y": 300,
+      "col": "or",
+      "s": 0,
+      "f": 0.5,
+      "size": 48
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Hamburgo, mil ochocientos treinta y nueve. Un pastor, Johann Wichern, cuidaba a niños pobres.",
+   "acto": 1,
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.5
+    }
+   ],
+   "arma": {
+    "fondo": "ciudad",
+    "figs": [
+     {
+      "x": 300,
+      "h": 340,
+      "o": {
+       "cam": "#2A2A30",
+       "pan": "#2A2A30",
+       "pelo": "#4A3020"
+      }
+     },
+     {
+      "x": 560,
+      "h": 190,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#4A3A2A",
+       "pelo": "#3A2618",
+       "pose": "stand",
+       "mira": 1
+      }
+     },
+     {
+      "x": 700,
+      "h": 190,
+      "o": {
+       "cam": "#C8683D",
+       "pan": "#4A3A2A",
+       "pelo": "#3A2618",
+       "pose": "stand",
+       "mira": 1
+      }
+     },
+     {
+      "x": 840,
+      "h": 170,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#4A3A2A",
+       "pelo": "#3A2618",
+       "pose": "stand",
+       "mira": 1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Hamburgo, 1839",
+      "y": 160,
+      "col": "or",
+      "s": 0,
+      "f": 0,
+      "size": 64
+     },
+     {
+      "t": "Un pastor y niños pobres",
+      "y": 300,
+      "col": "blanco",
+      "s": 1,
+      "f": 0
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Y cada día, los niños le hacían la misma pregunta: ¿cuánto falta para Navidad?",
+   "acto": 2,
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    }
+   ],
+   "arma": {
+    "fondo": "interior",
+    "figs": [
+     {
+      "x": 250,
+      "h": 340,
+      "o": {
+       "cam": "#2A2A30",
+       "pan": "#2A2A30",
+       "pelo": "#4A3020",
+       "mira": 1
+      }
+     },
+     {
+      "x": 500,
+      "h": 190,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#4A3A2A",
+       "pelo": "#3A2618",
+       "pose": "ask",
+       "mira": -1
+      }
+     },
+     {
+      "x": 650,
+      "h": 190,
+      "o": {
+       "cam": "#C8683D",
+       "pan": "#4A3A2A",
+       "pelo": "#3A2618",
+       "pose": "ask",
+       "mira": -1
+      }
+     },
+     {
+      "x": 800,
+      "h": 170,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#4A3A2A",
+       "pelo": "#3A2618",
+       "pose": "ask",
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Todos los días…",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0
+     },
+     {
+      "t": "¿Cuánto falta para Navidad?",
+      "y": 300,
+      "col": "or",
+      "s": 1,
+      "f": 0,
+      "size": 52
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Pero lo que hizo Wichern… nadie lo esperaba. Tomó una vieja rueda de carreta.",
+   "acto": 2,
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.6
+    },
+    {
+     "k": "piedra",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ],
+   "arma": {
+    "fondo": "interior",
+    "props": [
+     {
+      "k": "rueda",
+      "x": 500,
+      "y": 700,
+      "n": 0,
+      "s": 1,
+      "f": 0.3,
+      "s_": 1.1
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Pero lo que hizo…",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0
+     },
+     {
+      "t": "Una vieja rueda de carreta",
+      "y": 300,
+      "col": "or",
+      "s": 1,
+      "f": 0.2
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Le puso una vela por cada día hasta Nochebuena… y cuatro más grandes, para los domingos.",
+   "acto": 3,
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.5
+    }
+   ],
+   "arma": {
+    "fondo": "interior",
+    "props": [
+     {
+      "k": "rueda",
+      "x": 500,
+      "y": 720,
+      "n": 23,
+      "enc": 0,
+      "s": 0,
+      "f": 0.1,
+      "s_": 1.1
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Una vela por cada día",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.2
+     },
+     {
+      "t": "Cuatro grandes: los domingos",
+      "y": 300,
+      "col": "or",
+      "s": 0,
+      "f": 0.7,
+      "size": 50
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Cada mañana encendían una vela más… y los niños veían llegar la Navidad.",
+   "acto": 3,
+   "mus": "mayor",
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.4
+    }
+   ],
+   "arma": {
+    "fondo": "noche",
+    "luz": true,
+    "props": [
+     {
+      "k": "rueda",
+      "x": 500,
+      "y": 720,
+      "n": 23,
+      "enc0": 1,
+      "enc": 16,
+      "dur": 5,
+      "s": 0,
+      "f": 0,
+      "s_": 1.1
+     }
+    ],
+    "figs": [
+     {
+      "x": 130,
+      "h": 180,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#4A3A2A",
+       "pelo": "#3A2618",
+       "pose": "stand",
+       "mira": 1
+      }
+     },
+     {
+      "x": 870,
+      "h": 180,
+      "o": {
+       "cam": "#C8683D",
+       "pan": "#4A3A2A",
+       "pelo": "#3A2618",
+       "pose": "stand",
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Una vela más cada mañana",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0
+     },
+     {
+      "t": "La Navidad se acercaba",
+      "y": 300,
+      "col": "or",
+      "s": 0,
+      "f": 0.6
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Luego le pusieron ramas de pino. Y como no cabía en las casas… se quedó con cuatro velas.",
+   "acto": 4,
+   "mus": "mayor",
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0.4,
+     "g": 0.5
+    }
+   ],
+   "arma": {
+    "fondo": "interior",
+    "props": [
+     {
+      "k": "rueda",
+      "x": 500,
+      "y": 740,
+      "n": 4,
+      "verde": true,
+      "enc": 0,
+      "s": 0,
+      "f": 0.2,
+      "esc": 1.3
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Ramas de pino",
+      "y": 160,
+      "col": "verde",
+      "s": 0,
+      "f": 0.2,
+      "size": 58
+     },
+     {
+      "t": "Solo cuatro velas",
+      "y": 300,
+      "col": "or",
+      "s": 1,
+      "f": 0.5,
+      "size": 58
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Hoy está en casas de todo el mundo. Y cada vela dice lo mismo: falta poco… no te rindas.",
+   "acto": 5,
+   "mus": "mayor",
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ],
+   "arma": {
+    "fondo": "noche",
+    "luz": true,
+    "props": [
+     {
+      "k": "iglesia",
+      "x": 200,
+      "y": 840,
+      "s_": 0.6
+     },
+     {
+      "k": "rueda",
+      "x": 560,
+      "y": 760,
+      "n": 4,
+      "verde": true,
+      "enc0": 1,
+      "enc": 4,
+      "dur": 3,
+      "s": 0,
+      "f": 0,
+      "esc": 1.3
+     }
+    ],
+    "carteles": [
+     {
+      "t": "En todo el mundo",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0
+     },
+     {
+      "t": "Falta poco… no te rindas",
+      "y": 300,
+      "col": "or",
+      "s": 1,
+      "f": 0.4,
+      "size": 54
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Y todo empezó con unos niños de la calle.",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿En tu casa ponen",
+    "corona de Adviento?"
+   ]
+  }
+ ],
+ "post": "La viste en tu iglesia este domingo… y empezó con unos niños de la calle.\n\nEn 1839, en Hamburgo, el pastor Johann Hinrich Wichern cuidaba a niños pobres que cada día le preguntaban cuánto faltaba para Navidad. Tomó una vieja rueda de carreta y le puso una vela por cada día hasta Nochebuena, con cuatro más grandes para los domingos. Cada día encendían una más.\n\nEn 1860 le agregaron ramas de pino, y con los años se quedó con cuatro velas.\n\n¿En tu casa ponen corona de Adviento?",
+ "hashtags": [
+  "#Historias",
+  "#Adviento",
+  "#Navidad"
+ ],
+ "sources": [
+  "https://www.evangelisch.de/inhalte/178946/27-11-2020/neue-erkenntnisse-zum-adventskranz",
+  "https://www.stuttgarter-zeitung.de/wissen/weihnachten-adventskranz-frueher-eine-ganze-wagenladung-voller-kerzen-79034545.html",
+  "https://www.sonntagsblatt.de/adventskranz-weihnachten-geschichte-erfindung"
+ ],
+ "redes_textos": {
+  "facebook": "La viste en tu iglesia este domingo… y empezó con unos niños de la calle.\n\nEn 1839, en Hamburgo, el pastor Johann Hinrich Wichern cuidaba a niños pobres que cada día le preguntaban cuánto faltaba para Navidad. Tomó una vieja rueda de carreta y le puso una vela por cada día hasta Nochebuena, con cuatro más grandes para los domingos. Cada día encendían una más.\n\nEn 1860 le agregaron ramas de pino, y con los años se quedó con cuatro velas.\n\n¿En tu casa ponen corona de Adviento?\n\n#Historias #Adviento #Navidad",
+  "instagram": "La viste en tu iglesia este domingo… y empezó con unos niños de la calle.\nGuárdalo para contárselo a tus hijos al encender la primera vela.\n¿En tu casa ponen corona de Adviento?\n#Historias #Adviento #Navidad",
+  "youtube": {
+   "titulo": "La historia detrás de la corona de Adviento #Shorts",
+   "descripcion": "Hamburgo, 1839: unos niños pobres, una rueda de carreta y una vela por cada día hasta Navidad.\n¿En tu casa ponen corona de Adviento?\n#Adviento #Navidad #Shorts"
+  },
+  "tiktok": "La viste este domingo… y empezó con unos niños de la calle. ¿En tu casa ponen corona? #adviento #navidad #historias"
+ }
+}
