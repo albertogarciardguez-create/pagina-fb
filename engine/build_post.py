@@ -14,6 +14,8 @@ Esquema (posts/<id>.json):
    "pregunta": "¿Las escribes o solo las piensas?",  # va en la banda de abajo
    "dibujo": [{"k": "gafas"}, {"k": "mazo"}, {"k": "prohibido"}],  # opcional: escena de papel recortado
         # arriba (engine/dibujos.py; elementos y marcas en su docstring; muestra: python3 engine/dibujos.py)
+   "columnas": [{"titulo": "SE VAN\nA QATAR", "sub": "según Récord", "grupos": [{"pos": "Defensas", "nombres": ["..."]}]},
+                {"titulo": "...", "grupos": [...]}],  # opcional: dos listas bajo el texto (alto del texto: "alto_texto")
    "post": "texto del post con pregunta 👇", "hashtags": ["#..."], "sources": ["https://..."]}
 Formato 1080×1350 (4:5, el que más ocupa en el feed). Sin fotos, escudos ni logos de terceros.
 """
@@ -127,10 +129,41 @@ def construir(path):
         d.text((x0 - 8, y - 20), str(h["dato"]), font=fd, fill=m["acc"], anchor="la")
         y += 270
     banda_y = H - bh
-    alto = banda_y - y - ((90 if dib else 110) if h.get("autor") else 50)
+    cols = h.get("columnas")
+    if cols:  # dos listas lado a lado bajo el texto (p. ej. quién se va / quién se queda, por posición)
+        bh = 220
+        banda_y = H - bh
+        alto_txt = h.get("alto_texto", 190)
+        cy0 = y + alto_txt + 20
+        cw = (ancho - 40) // 2
+        for i, c in enumerate(cols[:2]):
+            cx = x0 + i * (cw + 40)
+            col = m["acc"] if i == 0 else m["fg"]
+            yy = cy0
+            d.rectangle([cx, yy, cx + cw, yy + 6], fill=col)
+            yy += 22
+            for ln in c["titulo"].upper().split("\n"):
+                d.text((cx, yy), ln, font=font("xb", 40), fill=col)
+                yy += 46
+            if c.get("sub"):
+                d.text((cx, yy + 2), c["sub"], font=font("lora", 26), fill=m["dim"])
+                yy += 44
+            yy += 6
+            for g in c.get("grupos", []):
+                d.text((cx, yy), g["pos"].upper(), font=font("sb", 22), fill=m["acc"])
+                yy += 30
+                for n in g["nombres"]:
+                    d.text((cx, yy), n, font=font("sb", 29), fill=m["fg"])
+                    yy += 35
+                yy += 8
+            for j, ln in enumerate(c.get("nota", "").split("\n") if c.get("nota") else []):
+                d.text((cx, yy + 16 + j * 36), ln, font=font("lora", 28), fill=m["dim"])
+        alto = alto_txt
+    else:
+        alto = banda_y - y - ((90 if dib else 110) if h.get("autor") else 50)
     f, s, lineas, sp = ajustar(d, tokens(h["texto"]), ancho, alto, 84 if (h.get("dato") or dib) else 112, 44 if dib else 54)
     lh = s * 1.18
-    ty = y + max(0, (alto - len(lineas) * lh) / 2) if not h.get("dato") else y
+    ty = y + max(0, (alto - len(lineas) * lh) / 2) if not (h.get("dato") or cols) else y
     for ln in lineas:
         x = x0
         for w, em, lw in ln:
@@ -151,7 +184,7 @@ def construir(path):
     for ln in ql:
         d.text((x0, qy), " ".join(w for w, _, _ in ln), font=fq, fill="#F2EFE8")
         qy += 58
-    ls = 120 if dib else 170
+    ls = 120 if (dib or cols) else 170
     if m["logo"] is None:  # firma personal: monograma + nombre + cargo opcional ("firma": {"nombre", "cargo"})
         fr = h.get("firma", {})
         nombre, cargo = fr.get("nombre", m["nombre"]).upper(), fr.get("cargo", "").upper()
@@ -164,8 +197,8 @@ def construir(path):
             d.text((cx, cy + r + 58), cargo, font=font("sb", 17), fill=m["acc"], anchor="mm")
     else:
         logo = Image.open(os.path.join(ROOT, "engine", "assets", m["logo"])).convert("RGBA").resize((ls, ls))
-        im.paste(logo, (W - 96 - ls, banda_y + (30 if dib else 40)), logo)
-        d.text((W - 96 - ls // 2, banda_y + (30 if dib else 40) + ls + 22), m["nombre"], font=font("sb", 22), fill="#F2EFE8", anchor="mm")
+        im.paste(logo, (W - 96 - ls, banda_y + (30 if (dib or cols) else 40)), logo)
+        d.text((W - 96 - ls // 2, banda_y + (30 if (dib or cols) else 40) + ls + 22), m["nombre"], font=font("sb", 22), fill="#F2EFE8", anchor="mm")
 
     out = os.path.join(ROOT, "salida", h["id"])
     os.makedirs(out, exist_ok=True)
