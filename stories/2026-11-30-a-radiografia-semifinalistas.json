@@ -1,0 +1,255 @@
+{
+ "id": "2026-11-30-a-radiografia-semifinalistas",
+ "header": "LIGUILLA · APERTURA 2026",
+ "voice": "em_alex",
+ "kind": "noticia",
+ "captionMode": "words",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "scenes": [
+  {
+   "type": "stats",
+   "bg": "4",
+   "gap": 0.12,
+   "say": "Quedan cuatro… y solo uno perdió dos partidos en todo el torneo.",
+   "captions": [
+    "Quedan <em>cuatro</em>…",
+    "y solo uno",
+    "perdió <em>2 partidos</em>",
+    "en todo",
+    "el torneo."
+   ],
+   "items": [
+    {
+     "n": "4",
+     "label": "SIGUEN VIVOS",
+     "color": "ink"
+    },
+    {
+     "n": "2",
+     "label": "DERROTAS",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "gap": 0.12,
+   "say": "Es Chivas. Terminó líder con treinta y tres puntos… y Cruz Azul, a solo uno.",
+   "captions": [
+    "Es <em>Chivas</em>.",
+    "Terminó <em>líder</em>",
+    "con <em>33</em> puntos…",
+    "y Cruz Azul,",
+    "a solo <em>uno</em>."
+   ],
+   "title": "TABLA GENERAL",
+   "sub": "LOS 4 SEMIFINALISTAS",
+   "rows": [
+    {
+     "pos": "1",
+     "team": "CHIVAS",
+     "pts": "33",
+     "hl": true
+    },
+    {
+     "pos": "2",
+     "team": "CRUZ AZUL",
+     "pts": "32"
+    },
+    {
+     "pos": "5",
+     "team": "TOLUCA",
+     "pts": "27"
+    },
+    {
+     "pos": "6",
+     "team": "RAYADOS",
+     "pts": "27"
+    }
+   ]
+  },
+  {
+   "type": "compare",
+   "gap": 0.12,
+   "say": "Semifinal uno: el líder contra Rayados, el sexto… que perdió seis partidos.",
+   "captions": [
+    "Semifinal uno:",
+    "el <em>líder</em>",
+    "contra <em>Rayados</em>,",
+    "el sexto…",
+    "que perdió",
+    "<em>6 partidos</em>."
+   ],
+   "title": "SEMIFINAL",
+   "left": "CHIVAS 1°",
+   "right": "RAYADOS 6°",
+   "rows": [
+    {
+     "label": "PUNTOS",
+     "l": "33",
+     "r": "27"
+    },
+    {
+     "label": "VICTORIAS",
+     "l": "9",
+     "r": "8"
+    },
+    {
+     "label": "DERROTAS",
+     "l": "2",
+     "r": "6"
+    },
+    {
+     "label": "DIF. GOLES",
+     "l": "+12",
+     "r": "+4"
+    }
+   ]
+  },
+  {
+   "type": "scoreboard",
+   "bg": "5-3",
+   "gap": 0.12,
+   "say": "Y Chivas llega encendido: le metió cuatro a uno al Pachuca, para remontar el global.",
+   "captions": [
+    "Y Chivas",
+    "llega <em>encendido</em>:",
+    "le metió <em>4-1</em>",
+    "al Pachuca,",
+    "para <em>remontar</em>",
+    "el global."
+   ],
+   "tag": "VUELTA · ESTADIO AKRON",
+   "home": "CHIVAS",
+   "away": "PACHUCA",
+   "goals": [
+    {
+     "side": "home",
+     "at": 0.38
+    },
+    {
+     "side": "home",
+     "at": 0.44
+    },
+    {
+     "side": "away",
+     "at": 0.5
+    },
+    {
+     "side": "home",
+     "at": 0.56
+    },
+    {
+     "side": "home",
+     "at": 0.62
+    }
+   ],
+   "note": "GLOBAL",
+   "noteHL": "CHIVAS 5-3"
+  },
+  {
+   "type": "compare",
+   "gap": 0.12,
+   "say": "Semifinal dos: Cruz Azul ganó diez partidos, más que nadie de los cuatro… pero Toluca tiene mejor diferencia de goles.",
+   "captions": [
+    "Semifinal dos:",
+    "<em>Cruz Azul</em>",
+    "ganó <em>10</em> partidos,",
+    "más que nadie",
+    "de los cuatro…",
+    "pero <em>Toluca</em>",
+    "tiene mejor",
+    "diferencia de goles."
+   ],
+   "title": "SEMIFINAL",
+   "left": "CRUZ AZUL 2°",
+   "right": "TOLUCA 5°",
+   "rows": [
+    {
+     "label": "PUNTOS",
+     "l": "32",
+     "r": "27"
+    },
+    {
+     "label": "VICTORIAS",
+     "l": "10",
+     "r": "7"
+    },
+    {
+     "label": "DERROTAS",
+     "l": "5",
+     "r": "4"
+    },
+    {
+     "label": "DIF. GOLES",
+     "l": "+10",
+     "r": "+12"
+    }
+   ]
+  },
+  {
+   "type": "headline",
+   "bg": "2-2",
+   "gap": 0.12,
+   "say": "Y ojo… ayer León le ganaba dos a cero a Cruz Azul, con un hombre menos. La Máquina lo empató al final.",
+   "captions": [
+    "Y <em>ojo</em>…",
+    "ayer León",
+    "le ganaba <em>2-0</em>",
+    "a Cruz Azul,",
+    "con un hombre <em>menos</em>.",
+    "La Máquina",
+    "lo empató",
+    "al <em>final</em>."
+   ],
+   "tag": "EL SUSTO",
+   "title": "LEÓN IBA\nGANANDO 2-0",
+   "sub": "Con 10 hombres. Gabriel Fernández y Piovi lo empataron: global 6-2"
+  },
+  {
+   "type": "question",
+   "gap": 0.3,
+   "say": "Entonces dime… ¿final de líderes, Chivas contra Cruz Azul… o hay sorpresa? ¡Te leo en los comentarios!",
+   "captions": [
+    "Entonces dime…",
+    "¿final de <em>líderes</em>,",
+    "Chivas contra",
+    "Cruz Azul…",
+    "o hay <em>sorpresa</em>?",
+    "¡Te leo",
+    "en los comentarios!"
+   ],
+   "pre": "QUEDAN CUATRO",
+   "q": "¿QUIÉN JUEGA\nLA FINAL?",
+   "opts": [
+    "CHIVAS-CRUZ AZUL",
+    "HAY SORPRESA"
+   ]
+  }
+ ],
+ "post": "Quedan cuatro… y solo uno perdió dos partidos en todo el torneo.\n\nChivas (1º, 33 pts, 2 derrotas) contra Rayados (6º, 27 pts, 6 derrotas). Cruz Azul (2º, 32 pts, 10 victorias) contra Toluca (5º, 27 pts, +12 de diferencia). Chivas viene de golear 4-1 al Pachuca y Cruz Azul se salvó del susto: León le ganaba 2-0 con diez hombres y terminó 2-2.\n\n¿Final Chivas-Cruz Azul o hay sorpresa?",
+ "hashtags": [
+  "#LigaMX",
+  "#Liguilla",
+  "#Chivas"
+ ],
+ "sources": [
+  "https://www.elimparcial.com/deporte/2026/11/22/asi-quedo-la-liguilla-del-apertura-2026-de-la-liga-mx-tras-la-jornada-17-con-chivas-como-lider-y-los-cuatro-cruces-de-cuartos-de-final-definidos/",
+  "https://ovaciones.com/deportes/liga-mx/chivas-asegura-el-liderato-tras-vencer-a-cruz-azul/1016039",
+  "https://www.informador.mx/deportes/liga-mx-asi-finalizo-la-tabla-general-tras-la-jornada-17-del-apertura-2026-20261122-0101.html",
+  "https://www.infobae.com/mexico/deportes/2026/11/30/como-quedaron-las-semifinales-de-la-liga-mx-torneo-apertura-2026-partidos-confirmados/",
+  "https://www.adn40.mx/deportes/2026-11-30/semifinales-de-la-liga-mx-ya-definidas-asi-se-jugara-la-siguiente-fase-de-la-fiesta-grande-del-apertura-2026/",
+  "https://www.record.com.mx/historia/chivas-elimina-a-pachuca-con-goleada-incluida-2026113003435487962",
+  "https://www.clarosports.com/futbol/liga-mx/cruz-azul-supera-el-susto-ante-leon-y-se-cita-con-toluca-en-las-semifinales-del-apertura-2026/"
+ ],
+ "redes_textos": {
+  "facebook": "Quedan cuatro… y solo uno perdió dos partidos en todo el torneo.\n\nSemifinal 1: Chivas (1º, 33 pts, 2 derrotas) vs Rayados (6º, 27 pts, 6 derrotas).\nSemifinal 2: Cruz Azul (2º, 32 pts, 10 victorias) vs Toluca (5º, 27 pts, +12 de diferencia).\n\nChivas viene de golear 4-1 al Pachuca. Cruz Azul se salvó del susto: León le ganaba 2-0 con diez hombres y terminó 2-2.\n\n¿Final Chivas-Cruz Azul o hay sorpresa?\n\n#LigaMX #Liguilla #Chivas",
+  "instagram": "Quedan cuatro… y solo uno perdió dos partidos en todo el torneo. Chivas vs Rayados y Cruz Azul vs Toluca.\n\n¿Final de líderes o sorpresa? Mándaselo a tu compa que le va a uno de los cuatro.\n\n#LigaMX #Liguilla #Chivas",
+  "youtube": {
+   "titulo": "Semifinales Liga MX Apertura 2026: radiografía de los 4 que quedan #Shorts",
+   "descripcion": "Chivas vs Rayados y Cruz Azul vs Toluca: puntos, derrotas y diferencia de goles de cada semifinalista.\n#LigaMX #Liguilla #Chivas #Shorts"
+  },
+  "tiktok": "Quedan cuatro… y solo uno perdió dos partidos. ¿Final Chivas-Cruz Azul o sorpresa? #LigaMX #Liguilla #Chivas #CruzAzul"
+ }
+}
