@@ -1,0 +1,16 @@
+{
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "5415365225450376",
+   "url": "https://www.facebook.com/reel/5415365225450376",
+   "programado": true,
+   "fecha": "2026-11-30 11:37"
+  },
+  "youtube": {
+   "omitido": "faltan secretos: SF_YT_REFRESH"
+  }
+ },
+ "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-11-30-sf-liguilla-radiografia-semis.mp4",
+ "actualizado": "2026-11-30 11:37"
+}
