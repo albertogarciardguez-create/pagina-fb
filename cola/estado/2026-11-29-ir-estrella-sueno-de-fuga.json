@@ -9,9 +9,12 @@
   },
   "youtube": {
    "omitido": "faltan secretos: IR_YT_REFRESH"
+  },
+  "instagram": {
+   "omitido": "faltan secretos: IR_IG_ID"
   }
  },
  "aviso": "[diorama] AVISO: el video salió con la voz de prueba (kokoro), no con la de ElevenLabs.",
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-11-29-ir-estrella-sueno-de-fuga.mp4",
- "actualizado": "2026-11-29 05:42"
+ "actualizado": "2026-11-29 19:26"
 }
