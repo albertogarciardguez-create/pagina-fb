@@ -1,0 +1,12 @@
+{
+ "id": "2026-12-01-ir-noticia-1-slopaganda",
+ "pagina": "impulsoreal",
+ "motor": "post",
+ "historia": "posts/2026-12-01-ir-noticia-1-slopaganda.json",
+ "hora": "2026-12-01 10:00",
+ "redes": [
+  "facebook"
+ ],
+ "formato": "IR · Noticia del día",
+ "tema": "Oxford elige «slopaganda» palabra del año 2026"
+}

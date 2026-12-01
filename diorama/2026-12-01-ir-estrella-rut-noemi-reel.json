@@ -1,0 +1,687 @@
+{
+ "id": "2026-12-01-ir-estrella-rut-noemi-reel",
+ "titulo": "Rut y Noemí (reel)",
+ "plantilla": "papel",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-DaliaNeural",
+ "voice": "em_alex",
+ "speed": 1.0,
+ "pausaFrase": 0.3,
+ "pausaEscena": 0.42,
+ "inicio": 0.1,
+ "cola": 3.2,
+ "thumb": [
+  "A DONDE",
+  "TÚ VAYAS"
+ ],
+ "scenes": [
+  {
+   "say": "Lo había perdido todo… y aun así le dijo: vete.",
+   "acto": 1,
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    }
+   ],
+   "arma": {
+    "fondo": "atardecer",
+    "figs": [
+     {
+      "x": 300,
+      "h": 340,
+      "o": {
+       "cam": "#7A5232",
+       "pan": "#7A5232",
+       "largo": true,
+       "canas": true,
+       "pelo": "#A8A29A",
+       "piel": "#C99A6E",
+       "pose": "offer",
+       "triste": true
+      }
+     },
+     {
+      "x": 520,
+      "h": 330,
+      "o": {
+       "cam": "#E2D2B0",
+       "pan": "#E2D2B0",
+       "largo": true,
+       "pelo": "#1E1410",
+       "piel": "#B98257",
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Lo había perdido todo…",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 56
+     },
+     {
+      "t": "y le dijo: vete",
+      "y": 300,
+      "col": "or",
+      "s": 0,
+      "f": 0.6,
+      "size": 60
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Noemí enterró a su esposo y a sus dos hijos, lejos de casa.",
+   "acto": 1,
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "piedra",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.5
+    }
+   ],
+   "arma": {
+    "fondo": "desierto",
+    "props": [
+     {
+      "k": "roca",
+      "x": 250,
+      "y": 880,
+      "s_": 0.8,
+      "s": 0,
+      "f": 0.3
+     },
+     {
+      "k": "roca",
+      "x": 500,
+      "y": 890,
+      "s_": 0.8,
+      "s": 0,
+      "f": 0.55
+     },
+     {
+      "k": "roca",
+      "x": 750,
+      "y": 880,
+      "s_": 0.8,
+      "s": 0,
+      "f": 0.75
+     }
+    ],
+    "figs": [
+     {
+      "x": 500,
+      "h": 330,
+      "o": {
+       "cam": "#7A5232",
+       "pan": "#7A5232",
+       "largo": true,
+       "canas": true,
+       "pelo": "#A8A29A",
+       "piel": "#C99A6E",
+       "triste": true
+      },
+      "y": 760
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Noemí",
+      "y": 160,
+      "col": "or",
+      "s": 0,
+      "f": 0,
+      "size": 70
+     },
+     {
+      "t": "Su esposo y sus dos hijos",
+      "y": 300,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.4,
+      "size": 50
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Solo le quedaban sus nueras. Y les dijo: váyanse con sus madres.",
+   "acto": 2,
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.5
+    }
+   ],
+   "arma": {
+    "fondo": "atardecer",
+    "figs": [
+     {
+      "x": 180,
+      "h": 330,
+      "o": {
+       "cam": "#5E8C5A",
+       "pan": "#5E8C5A",
+       "largo": true,
+       "pelo": "#6A4A2A",
+       "piel": "#C99A6E"
+      }
+     },
+     {
+      "x": 400,
+      "h": 340,
+      "o": {
+       "cam": "#7A5232",
+       "pan": "#7A5232",
+       "largo": true,
+       "canas": true,
+       "pelo": "#A8A29A",
+       "piel": "#C99A6E",
+       "pose": "ask",
+       "triste": true
+      }
+     },
+     {
+      "x": 600,
+      "h": 330,
+      "o": {
+       "cam": "#E2D2B0",
+       "pan": "#E2D2B0",
+       "largo": true,
+       "pelo": "#1E1410",
+       "piel": "#B98257",
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Dos nueras",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 62
+     },
+     {
+      "t": "«Váyanse con sus madres»",
+      "y": 300,
+      "col": "or",
+      "s": 1,
+      "f": 0.3,
+      "size": 50
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Orfa lloró, la besó… y se fue.",
+   "acto": 2,
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.5
+    }
+   ],
+   "arma": {
+    "fondo": "atardecer",
+    "figs": [
+     {
+      "x": 260,
+      "h": 330,
+      "o": {
+       "cam": "#5E8C5A",
+       "pan": "#5E8C5A",
+       "largo": true,
+       "pelo": "#6A4A2A",
+       "piel": "#C99A6E",
+       "pose": "walk",
+       "triste": true,
+       "mira": -1
+      },
+      "camina": [
+       260,
+       -140
+      ]
+     },
+     {
+      "x": 420,
+      "h": 340,
+      "o": {
+       "cam": "#7A5232",
+       "pan": "#7A5232",
+       "largo": true,
+       "canas": true,
+       "pelo": "#A8A29A",
+       "piel": "#C99A6E",
+       "triste": true
+      }
+     },
+     {
+      "x": 610,
+      "h": 330,
+      "o": {
+       "cam": "#E2D2B0",
+       "pan": "#E2D2B0",
+       "largo": true,
+       "pelo": "#1E1410",
+       "piel": "#B98257",
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Orfa se fue",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.5,
+      "size": 62
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Pero Rut se aferró a ella: A donde tú vayas, iré yo. Tu pueblo será mi pueblo.",
+   "acto": 3,
+   "mus": "mayor",
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.6
+    }
+   ],
+   "arma": {
+    "fondo": "atardecer",
+    "luz": true,
+    "figs": [
+     {
+      "x": 360,
+      "h": 340,
+      "o": {
+       "cam": "#7A5232",
+       "pan": "#7A5232",
+       "largo": true,
+       "canas": true,
+       "pelo": "#A8A29A",
+       "piel": "#C99A6E"
+      }
+     },
+     {
+      "x": 540,
+      "h": 330,
+      "o": {
+       "cam": "#E2D2B0",
+       "pan": "#E2D2B0",
+       "largo": true,
+       "pelo": "#1E1410",
+       "piel": "#B98257",
+       "pose": "offer",
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "«A donde tú vayas,",
+      "y": 160,
+      "col": "blanco",
+      "s": 1,
+      "f": 0,
+      "size": 56
+     },
+     {
+      "t": "iré yo»",
+      "y": 300,
+      "col": "or",
+      "s": 1,
+      "f": 0.3,
+      "size": 66
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Llegaron a Belén sin nada. Y Noemí dijo: llámenme Mara… amargura.",
+   "acto": 3,
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.7,
+     "g": 0.5
+    }
+   ],
+   "arma": {
+    "fondo": "campo",
+    "figs": [
+     {
+      "x": 400,
+      "h": 330,
+      "o": {
+       "cam": "#7A5232",
+       "pan": "#7A5232",
+       "largo": true,
+       "canas": true,
+       "pelo": "#A8A29A",
+       "piel": "#C99A6E",
+       "pose": "walk",
+       "triste": true
+      },
+      "camina": [
+       120,
+       360
+      ]
+     },
+     {
+      "x": 600,
+      "h": 320,
+      "o": {
+       "cam": "#E2D2B0",
+       "pan": "#E2D2B0",
+       "largo": true,
+       "pelo": "#1E1410",
+       "piel": "#B98257",
+       "pose": "walk"
+      },
+      "camina": [
+       300,
+       560
+      ]
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Belén, sin nada",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 58
+     },
+     {
+      "t": "«Llámenme Mara»",
+      "y": 300,
+      "col": "rojo",
+      "s": 1,
+      "f": 0.4,
+      "size": 58
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Rut juntaba las espigas que caían en un campo. Y el dueño, Booz, mandó dejarle caer más.",
+   "acto": 4,
+   "mus": "mayor",
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0.4,
+     "g": 0.5
+    }
+   ],
+   "arma": {
+    "fondo": "campo",
+    "props": [
+     {
+      "k": "canasta",
+      "x": 420,
+      "y": 900,
+      "s_": 1.0,
+      "s": 0,
+      "f": 0.2
+     }
+    ],
+    "figs": [
+     {
+      "x": 280,
+      "h": 320,
+      "o": {
+       "cam": "#E2D2B0",
+       "pan": "#E2D2B0",
+       "largo": true,
+       "pelo": "#1E1410",
+       "piel": "#B98257",
+       "pose": "offer"
+      }
+     },
+     {
+      "x": 760,
+      "h": 350,
+      "o": {
+       "cam": "#3E5A3A",
+       "pan": "#D9C9A8",
+       "largo": true,
+       "barba": true,
+       "pelo": "#6A4A2A",
+       "piel": "#B98257",
+       "pose": "ask",
+       "mira": -1
+      },
+      "s": 1,
+      "f": 0
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Espigas que caían",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 56
+     },
+     {
+      "t": "Booz",
+      "y": 300,
+      "col": "or",
+      "s": 1,
+      "f": 0.1,
+      "size": 70
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Booz se casó con Rut. Y la extranjera sin nada… fue bisabuela del rey David.",
+   "acto": 5,
+   "mus": "mayor",
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.7
+    }
+   ],
+   "arma": {
+    "fondo": "amanecer",
+    "luz": true,
+    "props": [
+     {
+      "k": "corazon",
+      "x": 500,
+      "y": 520,
+      "s_": 0.8,
+      "s": 0,
+      "f": 0.4
+     }
+    ],
+    "figs": [
+     {
+      "x": 380,
+      "h": 330,
+      "o": {
+       "cam": "#E2D2B0",
+       "pan": "#E2D2B0",
+       "largo": true,
+       "pelo": "#1E1410",
+       "piel": "#B98257"
+      }
+     },
+     {
+      "x": 620,
+      "h": 350,
+      "o": {
+       "cam": "#3E5A3A",
+       "pan": "#D9C9A8",
+       "largo": true,
+       "barba": true,
+       "pelo": "#6A4A2A",
+       "piel": "#B98257",
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "La extranjera sin nada…",
+      "y": 160,
+      "col": "blanco",
+      "s": 1,
+      "f": 0,
+      "size": 52
+     },
+     {
+      "t": "bisabuela del rey David",
+      "y": 300,
+      "col": "or",
+      "s": 1,
+      "f": 0.6,
+      "size": 52
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Quedarte con alguien en su peor momento… puede cambiar la historia de los dos.",
+   "acto": 5,
+   "mus": "mayor",
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ],
+   "arma": {
+    "fondo": "amanecer",
+    "luz": true,
+    "figs": [
+     {
+      "x": 420,
+      "h": 340,
+      "o": {
+       "cam": "#7A5232",
+       "pan": "#7A5232",
+       "largo": true,
+       "canas": true,
+       "pelo": "#A8A29A",
+       "piel": "#C99A6E",
+       "pose": "arms"
+      }
+     },
+     {
+      "x": 600,
+      "h": 330,
+      "o": {
+       "cam": "#E2D2B0",
+       "pan": "#E2D2B0",
+       "largo": true,
+       "pelo": "#1E1410",
+       "piel": "#B98257",
+       "pose": "arms",
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Quedarte con alguien…",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 56
+     },
+     {
+      "t": "cambia la historia",
+      "y": 300,
+      "col": "or",
+      "s": 0,
+      "f": 0.7,
+      "size": 58
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "¿Alguien se quedó contigo cuando lo perdiste todo? Escribe sí o no.",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Alguien se quedó contigo",
+    "cuando lo perdiste todo?"
+   ]
+  }
+ ],
+ "post": "Lo había perdido todo… y aun así le dijo: vete.\n\nNoemí enterró a su esposo y a sus dos hijos en Moab. A sus nueras les dijo que volvieran con sus madres. Orfa se fue. Rut se quedó: «A dondequiera que tú fueres, iré yo… Tu pueblo será mi pueblo, y tu Dios mi Dios» (Rut 1:16).\n\nEn Belén, Rut juntó espigas en el campo de Booz, se casó con él y fue bisabuela del rey David (Rut 4:17).\n\n¿Alguien se quedó contigo cuando lo perdiste todo? Escribe sí o no.",
+ "hashtags": [
+  "#Fe",
+  "#Biblia",
+  "#Rut",
+  "#Historias",
+  "#Lealtad"
+ ],
+ "sources": [
+  "https://www.bible.com/bible/149/RUT.1.RVR1960",
+  "https://www.biblegateway.com/passage/?search=Rut%201-4&version=RVR1960"
+ ],
+ "redes_textos": {
+  "facebook": "Lo había perdido todo… y aun así le dijo: vete.\n\nNoemí enterró a su esposo y a sus dos hijos en Moab. A sus nueras les dijo que volvieran con sus madres. Orfa se fue. Rut se quedó: «A dondequiera que tú fueres, iré yo… Tu pueblo será mi pueblo, y tu Dios mi Dios» (Rut 1:16).\n\nEn Belén, Rut juntó espigas en el campo de Booz, se casó con él y fue bisabuela del rey David (Rut 4:17).\n\n¿Alguien se quedó contigo cuando lo perdiste todo? Escribe sí o no.\n\n#Fe #Biblia #Rut #Historias #Lealtad",
+  "instagram": "Lo había perdido todo… y aun así le dijo: vete.\nMándaselo a quien se quedó contigo.\n¿Alguien se quedó contigo cuando lo perdiste todo? Escribe sí o no.\n#Fe #Biblia #Rut #Historias #Lealtad",
+  "youtube": {
+   "titulo": "Rut y Noemí: «A donde tú vayas, iré yo» (la historia completa) #Shorts",
+   "descripcion": "Noemí lo perdió todo y Rut se quedó con ella (Rut 1–4). La extranjera sin nada fue bisabuela del rey David.\n¿Alguien se quedó contigo cuando lo perdiste todo?\n#Fe #Biblia #Shorts"
+  },
+  "tiktok": "Lo había perdido todo… y aun así le dijo: vete. ¿Alguien se quedó contigo? Escribe sí o no. #fe #biblia #rut #historias"
+ }
+}
