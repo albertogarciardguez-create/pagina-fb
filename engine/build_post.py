@@ -150,11 +150,12 @@ def construir(path):
                 yy += 44
             yy += 6
             for g in c.get("grupos", []):
-                d.text((cx, yy), g["pos"].upper(), font=font("sb", 22), fill=m["acc"])
-                yy += 30
+                tn = h.get("lista_tam", 29)  # tamaño de los nombres (listas largas: 26)
+                d.text((cx, yy), g["pos"].upper(), font=font("sb", round(tn * 0.76)), fill=m["acc"])
+                yy += round(tn * 1.03)
                 for n in g["nombres"]:
-                    d.text((cx, yy), n, font=font("sb", 29), fill=m["fg"])
-                    yy += 35
+                    d.text((cx, yy), n, font=font("sb", tn), fill=m["fg"])
+                    yy += round(tn * 1.2)
                 yy += 8
             for j, ln in enumerate(c.get("nota", "").split("\n") if c.get("nota") else []):
                 d.text((cx, yy + 16 + j * 36), ln, font=font("lora", 28), fill=m["dim"])
