@@ -217,6 +217,7 @@ En el texto del post: primera línea = el gancho (no el título), una pregunta p
 4. `git add` de las historias, `posts/` y `cola/*.json`, commit `Agente <página> AAAA-MM-DD` y push a `main` (reintenta con `git pull --rebase` si falla). El push dispara el publicador.
 5. En la hoja, J = `En cola · <hora>` y K = `https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/<id>.mp4` (el video aparece ahí ~10 min después).
 6. Mensaje final (corto, listo para leer en el celular): por cada publicación, hora, tema, redes, link del video y sus textos por red listos para copiar (sobre todo el de TikTok); y una línea con el resultado de ayer. Nada de explicar el proceso.
+   - **Lista para descargar (pedido de Alberto, 1 dic 2026):** al final del mensaje, una sección **“📥 Para subir a TikTok y YouTube Shorts”** con TODOS los videos del día de tu página (los reels, no los posts de foto), en orden de hora. Por cada video: hora · tema, el link de descarga del MP4 (`https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/<id>.mp4`), y en bloques de código separados, listos para copiar: el texto de TikTok (`redes_textos.tiktok`), el título de YouTube Shorts (`redes_textos.youtube.titulo`) y la descripción de YouTube (`redes_textos.youtube.descripcion`). Si el MP4 todavía no está en el release (el publicador tarda ~10 min), deja el link igual y dilo en una línea.
 
 ## 4 · Agente de anuncios (Meta Ads) — APAGADO hasta que Alberto genere ingresos
 
