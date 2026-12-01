@@ -1,0 +1,31 @@
+{
+ "id": "2026-12-01-sf-noticia-1-mexico-sub17-argentina",
+ "pagina": "senorfutbol",
+ "kicker": "ÚLTIMA HORA · MUNDIAL SUB-17",
+ "texto": "Argentina goleó 4-1 a México y lo eliminó del <em>Mundial Sub-17 de Qatar.</em>",
+ "dibujo": [
+  {
+   "k": "camiseta",
+   "color": "#006847",
+   "nombre": "México"
+  },
+  {
+   "k": "balon"
+  },
+  {
+   "k": "roto"
+  }
+ ],
+ "autor": "Fuente: ESPN / Récord",
+ "pregunta": "¿Te dolió esta eliminación?",
+ "post": "Argentina goleó 4-1 a México y lo eliminó en dieciseisavos del Mundial Sub-17 de Qatar.\n\nEl Tri de Jürgen Castañeda había pasado la fase de grupos invicto (dos victorias y un empate). Se fueron 1-1 al medio tiempo y Adán Sánchez falló un penal en el primer tiempo; después Argentina se despegó con goles de Baroni (tiro libre), Alcaraz, Escobar y Goytia.\n\n¿Te dolió esta eliminación?",
+ "hashtags": [
+  "#Fútbol",
+  "#MundialSub17",
+  "#SelecciónMexicana"
+ ],
+ "sources": [
+  "https://www.espn.com.mx/futbol/mundial/nota/_/id/17582908/mexico-vs-argentina-mundial-sub-17-goleada-eliminada",
+  "https://www.record.com.mx/historia/otra-vez-argentina-mexico-es-eliminado-del-mundial-sub-17-tras-caer-ante-la-albiceleste-2026113017053513084"
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "2026-12-01-sf-noticia-2-man-united-wilcox",
+ "pagina": "senorfutbol",
+ "kicker": "ÚLTIMA HORA · PREMIER LEAGUE",
+ "texto": "Crisis en el Manchester United: penúltimo de la Premier y, según ESPN y Sky, <em>se va su director deportivo.</em>",
+ "dibujo": [
+  {
+   "k": "camiseta",
+   "color": "#DA291C",
+   "nombre": "Man United"
+  },
+  {
+   "k": "grafica",
+   "color": "baja"
+  },
+  {
+   "k": "alerta"
+  }
+ ],
+ "autor": "Fuente: ESPN / Sky Sports",
+ "pregunta": "¿Se puede ir al descenso?",
+ "post": "Crisis en el Manchester United: es penúltimo de la Premier y, según ESPN y Sky Sports, Jason Wilcox deja su cargo de director deportivo. El club todavía no lo confirma.\n\nEl United es 19º con 8 puntos y una sola victoria en 12 partidos. Pochettino, que llegó en lugar de Michael Carrick, perdió 4-0 sus dos primeros partidos de liga (Liverpool y Brentford). Este miércoles visita al Newcastle.\n\n¿Se puede ir al descenso?",
+ "hashtags": [
+  "#Fútbol",
+  "#PremierLeague",
+  "#ManchesterUnited"
+ ],
+ "sources": [
+  "https://www.espn.com/soccer/story/_/id/50653029/jason-wilcox-man-united-director-football",
+  "https://www.skysports.com/football/news/13618716/jason-wilcox-leaves-manchester-united-director-of-football-role-with-the-club-in-the-premier-league-relegation-zone"
+ ]
+}

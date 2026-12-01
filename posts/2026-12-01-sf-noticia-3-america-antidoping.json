@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-01-sf-noticia-3-america-antidoping",
+ "pagina": "senorfutbol",
+ "kicker": "ÚLTIMA HORA · LIGA MX",
+ "texto": "El América confirma un resultado adverso en un control antidopaje de un jugador; <em>falta la muestra B.</em>",
+ "dibujo": [
+  {
+   "k": "documento"
+  },
+  {
+   "k": "matraz"
+  },
+  {
+   "k": "alerta"
+  }
+ ],
+ "autor": "Fuente: ESPN / Récord",
+ "pregunta": "¿Hay que esperar la muestra B?",
+ "post": "El América confirmó un resultado analítico adverso en la muestra A de un jugador de su primer equipo. El jugador pidió analizar la muestra B, como marca el reglamento de la FIFA, y ese resultado sigue pendiente.\n\nEl club no dará el nombre hasta que haya una resolución definitiva; ESPN y Récord reportan que se trata de un seleccionado mexicano y que el control fue en la concentración del Tri de marzo. Hoy no hay ninguna sanción.\n\n¿Hay que esperar la muestra B antes de juzgar?",
+ "hashtags": [
+  "#Fútbol",
+  "#LigaMX",
+  "#América"
+ ],
+ "sources": [
+  "https://www.espn.com.mx/futbol/mexico/nota/_/id/17584717/israel-reyes-doping-seleccion-mexicana-mundial-america",
+  "https://www.record.com.mx/historia/america-rompe-el-silencio-sobre-el-caso-de-antidoping-de-israel-reyes-esto-dijo-el-club-2026120103543154027"
+ ]
+}

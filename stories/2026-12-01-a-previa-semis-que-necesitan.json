@@ -1,0 +1,199 @@
+{
+ "id": "2026-12-01-a-previa-semis-que-necesitan",
+ "header": "LIGUILLA · APERTURA 2026",
+ "voice": "em_alex",
+ "kind": "noticia",
+ "captionMode": "words",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "scenes": [
+  {
+   "type": "headline",
+   "bg": "?",
+   "gap": 0.12,
+   "say": "¿Qué necesita cada uno para llegar a la final? A dos… les basta empatar.",
+   "captions": [
+    "¿Qué <em>necesita</em>",
+    "cada uno",
+    "para llegar",
+    "a la <em>final</em>?",
+    "A dos…",
+    "les basta",
+    "<em>empatar</em>."
+   ],
+   "tag": "SEMIFINALES",
+   "title": "¿QUÉ NECESITA\nCADA UNO?",
+   "sub": "Chivas-Rayados · Cruz Azul-Toluca"
+  },
+  {
+   "type": "stats",
+   "bg": "=",
+   "gap": 0.12,
+   "say": "La regla: si el global queda empatado, pasa el mejor de la tabla. Y esos son Chivas y Cruz Azul.",
+   "captions": [
+    "La <em>regla</em>:",
+    "si el global",
+    "queda <em>empatado</em>,",
+    "pasa el mejor",
+    "de la tabla.",
+    "Y esos son",
+    "<em>Chivas</em>",
+    "y <em>Cruz Azul</em>."
+   ],
+   "items": [
+    {
+     "n": "1°",
+     "label": "CHIVAS",
+     "color": "green"
+    },
+    {
+     "n": "2°",
+     "label": "CRUZ AZUL",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "type": "headline",
+   "bg": "2",
+   "gap": 0.12,
+   "say": "Y arranca mañana: Toluca recibe a Cruz Azul en el Nemesio Diez… a las ocho de la noche, hora del centro.",
+   "captions": [
+    "Y arranca",
+    "<em>mañana</em>:",
+    "Toluca recibe",
+    "a <em>Cruz Azul</em>",
+    "en el Nemesio Diez…",
+    "a las <em>8</em> de la noche,",
+    "hora del centro."
+   ],
+   "tag": "IDA · MIÉRCOLES 2",
+   "title": "TOLUCA vs\nCRUZ AZUL",
+   "sub": "20:00 centro · Vuelta: sábado 5, 21:00"
+  },
+  {
+   "type": "compare",
+   "gap": 0.12,
+   "say": "Toluca está obligado a ganar la serie. A Cruz Azul… el empate lo mete a la final.",
+   "captions": [
+    "<em>Toluca</em>",
+    "está obligado",
+    "a <em>ganar</em> la serie.",
+    "A Cruz Azul…",
+    "el <em>empate</em>",
+    "lo mete",
+    "a la final."
+   ],
+   "title": "SI EMPATAN, PASA CRUZ AZUL",
+   "left": "CRUZ AZUL",
+   "right": "TOLUCA",
+   "rows": [
+    {
+     "label": "PUNTOS",
+     "l": "32",
+     "r": "27"
+    },
+    {
+     "label": "VICTORIAS",
+     "l": "10",
+     "r": "7"
+    }
+   ]
+  },
+  {
+   "type": "headline",
+   "bg": "3",
+   "gap": 0.12,
+   "say": "El jueves, Chivas visita a Rayados en el BBVA… y cierra el domingo en el Akron.",
+   "captions": [
+    "El <em>jueves</em>,",
+    "Chivas visita",
+    "a <em>Rayados</em>",
+    "en el BBVA…",
+    "y cierra",
+    "el <em>domingo</em>",
+    "en el Akron."
+   ],
+   "tag": "IDA · JUEVES 3",
+   "title": "RAYADOS vs\nCHIVAS",
+   "sub": "21:00 centro · Vuelta: domingo 6, 20:07"
+  },
+  {
+   "type": "scoreboard",
+   "bg": "0-2",
+   "gap": 0.12,
+   "say": "Pero ojo… Rayados ya tumbó al tercero de la tabla: le ganó dos a cero al América, en su casa.",
+   "captions": [
+    "Pero <em>ojo</em>…",
+    "Rayados",
+    "ya tumbó",
+    "al <em>tercero</em>",
+    "de la tabla:",
+    "le ganó <em>2-0</em>",
+    "al América,",
+    "en su <em>casa</em>."
+   ],
+   "tag": "VUELTA DE CUARTOS",
+   "home": "AMÉRICA",
+   "away": "RAYADOS",
+   "goals": [
+    {
+     "side": "away",
+     "at": 0.55
+    },
+    {
+     "side": "away",
+     "at": 0.7
+    }
+   ],
+   "note": "A CHIVAS",
+   "noteHL": "LE BASTA EMPATAR"
+  },
+  {
+   "type": "question",
+   "gap": 0.3,
+   "say": "Entonces dime… ¿Chivas y Cruz Azul llegan a la final? Sí o no. ¡Te leo en los comentarios!",
+   "captions": [
+    "Entonces dime…",
+    "¿Chivas",
+    "y <em>Cruz Azul</em>",
+    "llegan",
+    "a la <em>final</em>?",
+    "<em>Sí</em> o <em>no</em>.",
+    "¡Te leo",
+    "en los comentarios!"
+   ],
+   "pre": "SEMIFINALES",
+   "q": "¿CHIVAS Y CRUZ AZUL\nA LA FINAL?",
+   "opts": [
+    "SÍ",
+    "NO"
+   ]
+  }
+ ],
+ "post": "¿Qué necesita cada uno para llegar a la final? A dos les basta empatar.\n\nSi el global queda empatado, pasa el mejor ubicado de la tabla: Chivas (1º) y Cruz Azul (2º).\n\nToluca vs Cruz Azul: ida miércoles 2, 20:00 (centro), Nemesio Diez; vuelta sábado 5, 21:00.\nRayados vs Chivas: ida jueves 3, 21:00, BBVA; vuelta domingo 6, 20:07, Akron.\n\nOjo: Rayados ya eliminó al América, tercero de la tabla, ganando 2-0 en su casa.\n\n¿Chivas y Cruz Azul llegan a la final? Sí o no.",
+ "hashtags": [
+  "#LigaMX",
+  "#Liguilla",
+  "#Chivas",
+  "#CruzAzul",
+  "#Toluca",
+  "#Rayados"
+ ],
+ "sources": [
+  "https://latinus.us/deportes/futbol-mexicano/2026/11/30/semifinales-liga-mx-chivas-vs-rayados-jueves-y-domingo-cruz-azul-vs-toluca-miercoles-y-sabado-183905.html",
+  "https://www.informador.mx/deportes/liga-mx-anuncia-horarios-de-las-semifinales-del-apertura-2026-20261130-0078.html",
+  "https://www.record.com.mx/historia/donde-ver-cuartos-de-final-ida-apertura-2026-fechas-horarios-canales-transmision-2026112421242072610",
+  "https://www.razon.com.mx/deportes/2026/11/28/america-es-eliminado-del-apertura-2026-por-monterrey-en-el-azteca-resumen-y-goles-de-la-vuelta-de-los-cuartos-de-final-de-la-liga-mx/",
+  "https://www.informador.mx/deportes/liga-mx-asi-finalizo-la-tabla-general-tras-la-jornada-17-del-apertura-2026-20261122-0101.html"
+ ],
+ "redes_textos": {
+  "facebook": "¿Qué necesita cada uno para llegar a la final? A dos les basta empatar.\n\nSi el global queda empatado, pasa el mejor ubicado de la tabla: Chivas (1º) y Cruz Azul (2º).\n\nToluca vs Cruz Azul: ida miércoles 2, 20:00 (centro), Nemesio Diez; vuelta sábado 5, 21:00.\nRayados vs Chivas: ida jueves 3, 21:00, BBVA; vuelta domingo 6, 20:07, Akron.\n\nOjo: Rayados ya eliminó al América, tercero de la tabla, ganando 2-0 en su casa.\n\n¿Chivas y Cruz Azul llegan a la final? Sí o no.\n\n#LigaMX #Liguilla #Chivas #CruzAzul #Toluca #Rayados",
+  "instagram": "A Chivas y a Cruz Azul les basta empatar la serie. Toluca y Rayados tienen que ganar.\n\n¿Llegan los dos de arriba a la final? SÍ o NO en los comentarios.\n\n#LigaMX #Liguilla #Chivas #CruzAzul #Toluca",
+  "youtube": {
+   "titulo": "¿Qué necesita cada equipo para llegar a la final? Semis Liga MX #Shorts",
+   "descripcion": "Chivas vs Rayados y Cruz Azul vs Toluca: fechas, horarios y por qué a dos les basta empatar.\n#LigaMX #Liguilla #Chivas #CruzAzul #Shorts"
+  },
+  "tiktok": "A dos les basta empatar. ¿Chivas y Cruz Azul llegan a la final? Sí o no #LigaMX #Liguilla #Chivas #CruzAzul"
+ }
+}

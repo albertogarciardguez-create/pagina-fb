@@ -1,0 +1,181 @@
+{
+ "id": "2026-12-01-b-polemica-ventaja-tabla",
+ "header": "LIGUILLA · APERTURA 2026",
+ "voice": "em_alex",
+ "kind": "noticia",
+ "captionMode": "words",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "scenes": [
+  {
+   "type": "headline",
+   "bg": "?",
+   "gap": 0.12,
+   "say": "Empatas la serie… y pasa el otro. ¿Es justo?",
+   "captions": [
+    "<em>Empatas</em>",
+    "la serie…",
+    "y pasa",
+    "el <em>otro</em>.",
+    "¿Es <em>justo</em>?"
+   ],
+   "tag": "POLÉMICA",
+   "title": "EMPATAS…\n¿Y TE VAS?",
+   "sub": "La ventaja de la tabla en la Liguilla"
+  },
+  {
+   "type": "stats",
+   "bg": "0",
+   "gap": 0.12,
+   "say": "En cuartos y semis de Liga MX, no hay penales. Si el global queda igual, pasa el mejor de la tabla.",
+   "captions": [
+    "En cuartos",
+    "y semis",
+    "no hay <em>penales</em>.",
+    "Si el global",
+    "queda <em>igual</em>,",
+    "pasa el mejor",
+    "de la <em>tabla</em>."
+   ],
+   "items": [
+    {
+     "n": "0",
+     "label": "PENALES",
+     "color": "red"
+    },
+    {
+     "n": "1°",
+     "label": "AVANZA",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "headline",
+   "bg": "2025",
+   "gap": 0.12,
+   "say": "Y no es teoría. Hace un año, las dos semifinales terminaron empatadas… y pasaron Toluca y Tigres, por la tabla.",
+   "captions": [
+    "Y no es <em>teoría</em>.",
+    "Hace un año,",
+    "las <em>2</em> semifinales",
+    "terminaron <em>empatadas</em>…",
+    "y pasaron",
+    "Toluca y Tigres,",
+    "por la <em>tabla</em>."
+   ],
+   "tag": "APERTURA 2025 · SEMIS",
+   "title": "3-3 Y 2-2",
+   "sub": "Toluca-Monterrey y Tigres-Cruz Azul: pasaron Toluca y Tigres, por la tabla"
+  },
+  {
+   "type": "headline",
+   "bg": "A",
+   "gap": 0.12,
+   "say": "Postura A: son diecisiete jornadas. El que fue mejor todo el torneo… se ganó esa ventaja.",
+   "captions": [
+    "Postura <em>A</em>:",
+    "son <em>17</em> jornadas.",
+    "El que fue mejor",
+    "todo el torneo…",
+    "se <em>ganó</em>",
+    "esa ventaja."
+   ],
+   "tag": "POSTURA A",
+   "title": "QUE SE\nQUEDE",
+   "sub": "La regularidad de 17 jornadas debe valer"
+  },
+  {
+   "type": "headline",
+   "bg": "B",
+   "gap": 0.12,
+   "say": "Postura B: en Liguilla todos empiezan de cero. Si empatas en la cancha… que se decida en la cancha.",
+   "captions": [
+    "Postura <em>B</em>:",
+    "en Liguilla",
+    "todos empiezan",
+    "de <em>cero</em>.",
+    "Si empatas",
+    "en la cancha…",
+    "que se decida",
+    "en la <em>cancha</em>."
+   ],
+   "tag": "POSTURA B",
+   "title": "QUE HAYA\nPENALES",
+   "sub": "Tiempo extra y penales, como en la final"
+  },
+  {
+   "type": "stats",
+   "bg": "3",
+   "gap": 0.12,
+   "say": "Pero lo curioso es esto: en la final, la tabla ya no vale. Ahí sí hay tiempo extra… y penales.",
+   "captions": [
+    "Pero lo <em>curioso</em>",
+    "es esto:",
+    "en la <em>final</em>,",
+    "la tabla",
+    "ya no vale.",
+    "Ahí sí hay",
+    "tiempo extra…",
+    "y <em>penales</em>."
+   ],
+   "items": [
+    {
+     "n": "30",
+     "label": "MIN. EXTRA",
+     "color": "ink"
+    },
+    {
+     "n": "5",
+     "label": "PENALES POR EQUIPO",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "gap": 0.3,
+   "say": "Entonces dime… ¿que se quede la ventaja de la tabla, o que haya penales? ¡Te leo en los comentarios!",
+   "captions": [
+    "Entonces dime…",
+    "¿que se quede",
+    "la ventaja",
+    "de la <em>tabla</em>,",
+    "o que haya",
+    "<em>penales</em>?",
+    "¡Te leo",
+    "en los comentarios!"
+   ],
+   "pre": "VOTA A O B",
+   "q": "¿VENTAJA DE LA TABLA\nO PENALES?",
+   "opts": [
+    "A: QUE SE QUEDE",
+    "B: PENALES"
+   ]
+  }
+ ],
+ "post": "Empatas la serie… y pasa el otro. ¿Es justo?\n\nEn cuartos y semifinales de Liga MX no hay penales: si el global queda empatado, avanza el mejor ubicado de la tabla. Hace un año, en el Apertura 2025, las dos semifinales terminaron empatadas (Toluca 3-3 Monterrey y Tigres 2-2 Cruz Azul) y los finalistas pasaron por la tabla. En la final, en cambio, la posición ya no cuenta: hay tiempo extra y penales.\n\nEsta semana, a Chivas y a Cruz Azul les basta empatar.\n\n¿A: que se quede la ventaja o B: que haya penales?",
+ "hashtags": [
+  "#LigaMX",
+  "#Liguilla",
+  "#Chivas",
+  "#CruzAzul",
+  "#Toluca",
+  "#Rayados"
+ ],
+ "sources": [
+  "https://latinus.us/deportes/futbol-mexicano/2026/11/30/semifinales-liga-mx-chivas-vs-rayados-jueves-y-domingo-cruz-azul-vs-toluca-miercoles-y-sabado-183905.html",
+  "https://www.informador.mx/deportes/liga-mx-anuncia-horarios-de-las-semifinales-del-apertura-2026-20261130-0078.html",
+  "https://www.excelsior.com.mx/adrenalina/liga-mx-tercera-vez-que-finalistas-llegan-por-posicion-en-la-tabla/1756316",
+  "https://www.clarosports.com/futbol/liga-mx/gol-de-visitante-tiempo-extra-o-penales-directos-estas-son-las-reglas-de-desempate-para-la-final-pumas-vs-cruz-azul/"
+ ],
+ "redes_textos": {
+  "facebook": "Empatas la serie… y pasa el otro. ¿Es justo?\n\nEn cuartos y semifinales de Liga MX no hay penales: si el global queda empatado, avanza el mejor ubicado de la tabla. En el Apertura 2025 las dos semifinales terminaron empatadas (Toluca 3-3 Monterrey y Tigres 2-2 Cruz Azul) y los finalistas pasaron por la tabla. En la final, en cambio, hay tiempo extra y penales.\n\nEsta semana, a Chivas y a Cruz Azul les basta empatar.\n\nVota: A, que se quede la ventaja. B, que haya penales.\n\n#LigaMX #Liguilla #Chivas #CruzAzul #Toluca #Rayados",
+  "instagram": "Empatas la serie y pasa el otro por la tabla. ¿Justo o no?\n\nVota en los comentarios: A (que se quede) o B (penales). Mándaselo al que siempre se queja de la regla.\n\n#LigaMX #Liguilla #Chivas #CruzAzul",
+  "youtube": {
+   "titulo": "¿Es justo que pase el mejor de la tabla si empatan? Liguilla Liga MX #Shorts",
+   "descripcion": "En cuartos y semis de Liga MX no hay penales: con empate global avanza el mejor ubicado. ¿Que se quede o que haya penales?\n#LigaMX #Liguilla #Chivas #CruzAzul #Shorts"
+  },
+  "tiktok": "Empatas la serie… y pasa el otro. ¿Justo? A: que se quede la tabla. B: penales #LigaMX #Liguilla #Chivas #CruzAzul"
+ }
+}
