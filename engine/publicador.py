@@ -17,7 +17,7 @@ archivo del release "cola" del repositorio, para que las corridas siguientes no 
   python3 engine/publicador.py               # genera y publica lo que toca
   python3 engine/publicador.py --simular     # igual, pero sin llamar a las API ni generar (prueba)
 """
-import glob, json, os, subprocess, sys, time
+import glob, json, os, re, subprocess, sys, time, unicodedata
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
@@ -166,11 +166,89 @@ def asegurar_video(item, est):
     return mp4, texto
 
 
-def textos_red(item):
+def leer_historia(item):
     try:
-        return json.load(open(os.path.join(ROOT, item["historia"]), encoding="utf-8")).get("redes_textos") or {}
+        return json.load(open(os.path.join(ROOT, item["historia"]), encoding="utf-8"))
     except Exception:
         return {}
+
+
+def textos_red(item):
+    return leer_historia(item).get("redes_textos") or {}
+
+
+# ---------------- Limpieza de títulos y hashtags para YouTube ----------------
+# Hashtags genéricos que no le dicen nada a YouTube sobre el tema (y se ven como spam).
+HASHTAGS_GENERICOS = {"viral", "videoviral", "viralvideo", "vídeoviral", "video", "videos", "shorts", "short", "shortvideo",
+                      "shortsvideo", "shortvideos", "shorstvideo", "shortsfeed", "shortsviral", "youtubeshorts", "fyp", "foryou",
+                      "parati", "paratii", "tendencia", "trending", "audiencia", "exito", "éxito", "motivacion", "motivación",
+                      "reels", "reel", "tiktok"}
+MAX_HASHTAGS = 4
+
+
+class Duplicado(Exception):
+    pass
+
+
+def es_short(item, historia=None):
+    """Vertical = Short. Los largos (motor "largo" o historia con "formato": "horizontal") no llevan #Shorts."""
+    historia = historia if historia is not None else leer_historia(item)
+    return item.get("motor") != "largo" and historia.get("formato") != "horizontal"
+
+
+def limpiar_titulo(titulo, short=True):
+    t = (titulo or "").strip().split("\n")[0]
+    t = re.sub(r"^\s*(t[ií]tulo|title)\s*[:：-]\s*", "", t, flags=re.I)   # "Título: ..." que se cuela del guion
+    t = re.sub(r"^\s*\d{1,2}\s*[.)\-]\s+", "", t)                        # "1. ..." numeración de lista
+    t = re.sub(r"(?<!\w)#[A-Za-z\u00C0-\u024F][\w\u00C0-\u024F]*", " ", t)   # todos los hashtags (no "#1")
+    t = re.sub(r"(?<!\S)#(?=\s|$)", " ", t)                                     # "#" sueltos
+    t = re.sub(r"\s+", " ", t).strip(" |·-–—,;:")
+    if len(t) > 90:
+        t = t[:90].rsplit(" ", 1)[0].rstrip(" |·-–—,;:") + "…"
+    return f"{t} #Shorts" if short else t
+
+
+def limpiar_hashtags(texto):
+    """Quita los "#" sueltos, los hashtags genéricos y los repetidos; deja máximo MAX_HASHTAGS del tema."""
+    vistos, n = set(), 0
+
+    def cambia(m):
+        nonlocal n
+        tag = m.group(2)
+        k = norm(tag)
+        if not tag or k in HASHTAGS_GENERICOS or k in vistos or n >= MAX_HASHTAGS:
+            return m.group(1)
+        vistos.add(k)
+        n += 1
+        return m.group(1) + "#" + tag
+
+    t = re.sub(r"(^|\s)#((?:[A-Za-z\u00C0-\u024F][\w\u00C0-\u024F]*)?)(?=\s|$)", cambia, texto or "")
+    return "\n".join(re.sub(r"[ \t]{2,}", " ", ln).strip() for ln in t.split("\n")).strip()
+
+
+def norm(s):
+    s = unicodedata.normalize("NFD", (s or "").lower())
+    return re.sub(r"[^a-z0-9]+", "", "".join(c for c in s if unicodedata.category(c) != "Mn"))
+
+
+def base_historia(ruta):
+    """diorama/2026-11-15-don-ernesto-reel.json y -youtube.json son la misma historia."""
+    b = os.path.splitext(os.path.basename(ruta or ""))[0]
+    return re.sub(r"-(reel|youtube|tiktok|facebook|ig|instagram|horizontal|vertical)$", "", b)
+
+
+def revisar_duplicado_youtube(item, titulo, short):
+    """YouTube castiga el contenido repetido: una historia va una sola vez como Short y una como video largo."""
+    base, clave = base_historia(item.get("historia")), norm(titulo.replace("#Shorts", ""))
+    for otro in items():
+        if otro["id"] == item["id"]:
+            continue
+        yt = cargar_estado(otro["id"]).get("redes", {}).get("youtube", {})
+        if not yt.get("ok") or es_short(otro) != short:
+            continue
+        previo = yt.get("titulo") or otro.get("titulo") or ""
+        if base_historia(otro.get("historia")) == base or (clave and norm(previo.replace("#Shorts", "")) == clave):
+            raise Duplicado(f"ya se publicó en YouTube como {otro['id']} ({yt.get('url') or 'sin liga'})")
 
 
 def publicar(red, item, mp4, texto, cred, ahora):
@@ -193,11 +271,14 @@ def publicar(red, item, mp4, texto, cred, ahora):
     if red == "instagram":
         return redes.instagram_reel(cred[0], cred[1], mp4, texto)
     if red == "youtube":
-        titulo = item.get("titulo") or texto.split("\n")[0]
-        titulo = titulo if "#shorts" in titulo.lower() else (titulo[:91].rstrip() + " #Shorts")
-        tags = [h.lstrip("#") for h in texto.split() if h.startswith("#")]
+        short = es_short(item)
+        titulo = limpiar_titulo(item.get("titulo") or texto.split("\n")[0], short)
+        revisar_duplicado_youtube(item, titulo, short)
+        texto = limpiar_hashtags(texto)
+        tags = [h.lstrip("#") for h in texto.split() if h.startswith("#") and len(h) > 1]
         when = datetime.fromtimestamp(ts, timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if futuro else None
-        return redes.youtube_short(*cred, mp4, titulo, texto, when, tags, "17" if item["pagina"] == "senorfutbol" else "22")
+        res = redes.youtube_short(*cred, mp4, titulo, texto, when, tags, "17" if item["pagina"] == "senorfutbol" else "22")
+        return {**res, "titulo": titulo}
     if red == "tiktok":
         res = redes.tiktok_borrador(*cred, mp4)
         return {**(res or {}), "texto_para_pegar": texto}
@@ -270,6 +351,9 @@ def main():
                 res = publicar(red, item, mp4, texto, cred, ahora)
                 est["redes"][red] = {"ok": True, **res, "fecha": datetime.now(TZ).strftime("%Y-%m-%d %H:%M")}
                 log(item["id"], red, "OK", res.get("url") or "")
+            except Duplicado as e:
+                est["redes"][red] = {"omitido": f"duplicado: {e}"}
+                log(item["id"], red, "omitido (duplicado)", e)
             except Exception as e:
                 est["redes"][red] = {"ok": False, "error": str(e)[:500], "intentos": r.get("intentos", 0) + 1}
                 log(item["id"], red, "ERROR", str(e)[:300])

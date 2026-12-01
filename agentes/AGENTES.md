@@ -152,7 +152,7 @@ En el texto del post: primera línea = el gancho (no el título), una pregunta p
 
 ## 1 · Planeador semanal (sábado)
 
-1. Lee esta guía y **`cola/metricas/RESUMEN.md`** (si existe): “Camino a monetizar”, formatos, horas y días con mejor y peor puntaje, Top 5 y tendencia de seguidores. Planea para cerrar la brecha más grande de ese avance (p. ej., si YouTube va lento en suscriptores, más series con “parte 2”). Revisa `git log --oneline -40` y los nombres de `stories/` y `diorama/` de los últimos 14 días para no repetir temas.
+1. Lee esta guía y **`cola/metricas/RESUMEN.md`** (si existe): “Camino a monetizar”, formatos, horas y días con mejor y peor puntaje, Top 5 y tendencia de seguidores. Planea para cerrar la brecha más grande de ese avance (p. ej., si YouTube va lento en suscriptores, más historias de personas conocidas y curiosidades, completas en un solo video; en YouTube Shorts nada de “Parte 1/2”, porque el feed los muestra sueltos y la gente desliza). Revisa `git log --oneline -40` y los nombres de `stories/` y `diorama/` de los últimos 14 días para no repetir temas.
 2. Busca en la web el calendario de Liga MX (o Liguilla) y de FC Juárez para la semana siguiente (lunes a domingo).
 3. Escribe en la hoja (añade filas debajo de las existentes, H vacío) **6 publicaciones por día**: por página 2 reels + 1 post de foto, con las franjas y formatos de “Pilares y formatos” y “Horarios”, la regla 70/20/10 y las fechas especiales:
 
@@ -205,6 +205,12 @@ En el texto del post: primera línea = el gancho (no el título), una pregunta p
    - **Textos para redes**: en cada historia agrega `"redes_textos"` con un texto por red (primera línea = gancho, pregunta para comentar, 3–5 hashtags):
      `{"facebook": "post completo con contexto", "instagram": "más corto, con llamado a guardar/compartir", "youtube": {"titulo": "≤ 90 caracteres + #Shorts", "descripcion": "2–3 líneas + hashtags"}, "tiktok": "≤ 150 caracteres + 3–4 hashtags"}`.
      El publicador usa el de cada red; el de TikTok queda en el estado para pegarlo al publicar el borrador.
+   - **Reglas de YouTube (pedido de Alberto, 1 dic 2026; salen del análisis de 50 Shorts de Impulso Real):**
+     - **Título**: el gancho con un nombre propio o un dato concreto, ≤ 70 caracteres antes de “ #Shorts”. Nunca “Título:”, numeración (“1.”), “Parte 1”, ni hashtags dentro del título. Lo que mejor funciona: persona conocida + giro (“RECHAZARON a Michael Jordan… y cambió su destino”) y curiosidad (“¿El arroz salva un celular mojado?”). Las listas (“5 lecciones”, “7 leyes”) y los filósofos sin gancho se quedan en ~100 vistas.
+     - **Descripción**: 2–3 líneas + 2–4 hashtags **del tema** (#KobeBryant #NBA #Disciplina). Nada de #viral, #videoviral, #shortvideo, #shortsfeed, #exito, #motivacion ni “#” sueltos: YouTube no los usa para recomendar y se ven como spam.
+     - **Una historia se sube una sola vez a YouTube** como Short (y, si funcionó, máximo una vez más como video largo con la historia completa). Nunca la misma historia como “-reel” y “-youtube” en Shorts, ni resubir un Short que no funcionó: cambia el gancho y el guion.
+     - Contenido infantil (volcanes para niños, cartas a Santa…) no va en Impulso Real.
+     - Antes del commit corre `python3 engine/textos_youtube.py <historias> <cola/*.json del día>`: limpia los títulos y descripciones con estas reglas y avisa con **AVISO** si una historia ya iba a YouTube. Si sale un AVISO, quita `"youtube"` de `"redes"` en ese item. El publicador aplica los mismos filtros y omite en YouTube lo repetido.
    - Horas: la de Facebook/YouTube es la columna B; si F dice “IG hh:mm · TikTok hh:mm”, van en `"horas"`; si no, usa la tabla de horarios.
    - Crea `cola/<id>.json`:
      ```json
