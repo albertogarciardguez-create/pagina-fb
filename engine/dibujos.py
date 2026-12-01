@@ -8,7 +8,7 @@ lista = [{"k": "gafas"}, {"k": "mazo"}, {"k": "prohibido"}]  (máx. 3 + marcas)
   - Marcas que van ENCIMA del elemento anterior: prohibido, alerta, roto (grietas), check.
 Elementos: gafas, mazo, nube, candado, telefono, dinero, grafica, robot, chip, cohete, balon, trofeo,
   guante, auto, globo, edificio, avion, servidor, rayo, matraz, persona, gente, microfono, casa,
-  satelite, bandera (genérica, sin país), reloj, documento, camiseta (color, franja), porteria,
+  satelite, bandera (genérica, sin país), reloj, documento, camiseta (color, franja, nombre, num, texto), porteria,
   tarjeta (color: roja|amarilla, n: 1|2), libro (color), raqueta.
 Prueba: python3 engine/dibujos.py  -> salida/dibujos-muestra.png con todos.
 """
@@ -211,11 +211,26 @@ def el_guante(p, T, s, bg, o):
     p.pieza(T(rect(30, 70, 36, 5)), "#B0342E", sombra=False)
 
 
-def el_camiseta(p, T, s, bg, o):  # playera genérica (sin escudo): "color" y "franja" opcionales
+def el_camiseta(p, T, s, bg, o):  # playera genérica (sin escudo): "color", "franja"; de espalda con "nombre" y/o "num"
     col, fr = o.get("color", VERDE), o.get("franja", BLANCO)
     p.pieza(T([(30, 12), (42, 8), (50, 16), (58, 8), (70, 12), (94, 30), (82, 46), (72, 40), (72, 92), (28, 92), (28, 40), (18, 46), (6, 30)]), col)
     p.pieza(T([(42, 8), (50, 16), (58, 8), (55, 6), (50, 11), (45, 6)]), fr, sombra=False)
-    p.pieza(T(rect(28, 56, 44, 8)), fr, sombra=False)
+    if not (o.get("nombre") or o.get("num")):
+        p.pieza(T(rect(28, 56, 44, 8)), fr, sombra=False)
+        return
+    import os
+    fx = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts", "Montserrat-ExtraBold.ttf")
+    tc = o.get("texto", BLANCO)
+    if o.get("nombre"):
+        n = str(o["nombre"]).upper()
+        tam = int(10 * s)
+        f = ImageFont.truetype(fx, tam)
+        while p.d.textlength(n, font=f) > 44 * s and tam > 8:
+            tam -= 2
+            f = ImageFont.truetype(fx, tam)
+        p.d.text(T([(50, 30)])[0], n, font=f, fill=tc, anchor="mm")
+    if o.get("num"):
+        p.d.text(T([(50, 63 if o.get("nombre") else 55)])[0], str(o["num"]), font=ImageFont.truetype(fx, int(30 * s)), fill=tc, anchor="mm")
 
 
 def el_porteria(p, T, s, bg, o):

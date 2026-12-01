@@ -158,6 +158,15 @@ def construir(path):
                 yy += 8
             for j, ln in enumerate(c.get("nota", "").split("\n") if c.get("nota") else []):
                 d.text((cx, yy + 16 + j * 36), ln, font=font("lora", 28), fill=m["dim"])
+            if c.get("nota"):
+                yy += 16 + len(c["nota"].split("\n")) * 36
+            if c.get("dibujo"):  # escena chica al pie de la columna (camiseta con nombre, avión, etc.)
+                import dibujos
+                dh = int(banda_y - 24 - (yy + 10))
+                if dh > 90:
+                    esc = dibujos.dibujar(c["dibujo"], cw, dh, None, seed=len(h["id"]) + i)
+                    im.paste(esc, (cx, int(yy + 10)), esc)
+                    d = ImageDraw.Draw(im)
         alto = alto_txt
     else:
         alto = banda_y - y - ((90 if dib else 110) if h.get("autor") else 50)

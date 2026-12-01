@@ -48,7 +48,22 @@
      ]
     }
    ],
-   "nota": "Lista no oficial:\nMohamed dice que\naún no decide quiénes."
+   "nota": "Lista no oficial: Mohamed\naún no decide quiénes.",
+   "dibujo": [
+    {
+     "k": "camiseta",
+     "color": "#C8102E",
+     "franja": "#F7F5F0",
+     "nombre": "Toluca",
+     "x": 0.28,
+     "s": 0.95
+    },
+    {
+     "k": "avion",
+     "x": 0.74,
+     "s": 0.8
+    }
+   ]
   },
   {
    "titulo": "Juegan la vuelta",
