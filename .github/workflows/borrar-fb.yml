@@ -1,0 +1,26 @@
+# Borra publicaciones de Facebook por ID (duplicados). Se corre a mano: Actions → Borrar en Facebook → Run workflow.
+name: Borrar en Facebook
+
+on:
+  workflow_dispatch:
+    inputs:
+      pagina:
+        description: "senorfutbol o impulsoreal"
+        default: "senorfutbol"
+      ids:
+        description: "IDs separados por coma"
+        required: true
+
+jobs:
+  borrar:
+    runs-on: ubuntu-latest
+    env:
+      SF_FB_PAGE_ID: ${{ secrets.SF_FB_PAGE_ID }}
+      SF_FB_TOKEN: ${{ secrets.SF_FB_TOKEN }}
+      IR_FB_PAGE_ID: ${{ secrets.IR_FB_PAGE_ID }}
+      IR_FB_TOKEN: ${{ secrets.IR_FB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 engine/borrar_fb.py "${{ inputs.pagina }}" "${{ inputs.ids }}"
