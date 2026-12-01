@@ -1,0 +1,152 @@
+{
+ "id": "2026-12-01-c-america-antidoping",
+ "header": "LIGA MX · ÚLTIMA HORA",
+ "voice": "em_alex",
+ "kind": "noticia",
+ "captionMode": "words",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "scenes": [
+  {
+   "type": "headline",
+   "bg": "?",
+   "gap": 0.12,
+   "say": "¿Un caso de dopaje en el América? Esto es lo que sí se sabe… y lo que no.",
+   "captions": [
+    "¿Un caso",
+    "de <em>dopaje</em>",
+    "en el <em>América</em>?",
+    "Esto es",
+    "lo que sí se sabe…",
+    "y lo que <em>no</em>."
+   ],
+   "tag": "ÚLTIMA HORA",
+   "title": "¿DOPAJE EN\nEL AMÉRICA?",
+   "sub": "Lo que se sabe y lo que no"
+  },
+  {
+   "type": "headline",
+   "bg": "A",
+   "gap": 0.12,
+   "say": "El club confirmó un resultado analítico adverso, en la muestra A de un jugador del primer equipo.",
+   "captions": [
+    "El club",
+    "<em>confirmó</em>",
+    "un resultado",
+    "analítico <em>adverso</em>,",
+    "en la muestra <em>A</em>",
+    "de un jugador",
+    "del primer equipo."
+   ],
+   "tag": "COMUNICADO DEL CLUB",
+   "title": "RESULTADO\nADVERSO",
+   "sub": "Muestra A de un jugador del primer equipo"
+  },
+  {
+   "type": "stats",
+   "bg": "B",
+   "gap": 0.12,
+   "say": "El jugador pidió analizar la muestra B, como marca el reglamento de la FIFA… y ese resultado todavía no llega.",
+   "captions": [
+    "El jugador",
+    "pidió analizar",
+    "la muestra <em>B</em>,",
+    "como marca",
+    "el reglamento",
+    "de la FIFA…",
+    "y ese resultado",
+    "todavía <em>no llega</em>."
+   ],
+   "items": [
+    {
+     "n": "A",
+     "label": "ADVERSA",
+     "color": "red"
+    },
+    {
+     "n": "B",
+     "label": "PENDIENTE",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "type": "headline",
+   "bg": "MX",
+   "gap": 0.12,
+   "say": "Según ESPN y Récord, es un seleccionado mexicano… y el control fue en la concentración del Tri de marzo.",
+   "captions": [
+    "Según ESPN",
+    "y Récord,",
+    "es un <em>seleccionado</em>",
+    "mexicano…",
+    "y el control",
+    "fue en la concentración",
+    "del <em>Tri</em>",
+    "de marzo."
+   ],
+   "tag": "SEGÚN ESPN Y RÉCORD",
+   "title": "UN\nSELECCIONADO",
+   "sub": "Control en la concentración del Tri de marzo"
+  },
+  {
+   "type": "headline",
+   "bg": "0",
+   "gap": 0.12,
+   "say": "Pero ojo… hoy no hay ninguna sanción. Y el América no dará el nombre hasta que haya una resolución definitiva.",
+   "captions": [
+    "Pero <em>ojo</em>…",
+    "hoy no hay",
+    "<em>ninguna</em> sanción.",
+    "Y el América",
+    "no dará",
+    "el <em>nombre</em>",
+    "hasta que haya",
+    "una resolución definitiva."
+   ],
+   "tag": "OJO",
+   "title": "NO HAY\nSANCIÓN",
+   "sub": "El club no dará el nombre hasta una resolución definitiva"
+  },
+  {
+   "type": "question",
+   "gap": 0.3,
+   "say": "Entonces dime… ¿hay que esperar la muestra B antes de juzgar? Sí o no. ¡Te leo en los comentarios!",
+   "captions": [
+    "Entonces dime…",
+    "¿hay que <em>esperar</em>",
+    "la muestra B",
+    "antes de <em>juzgar</em>?",
+    "<em>Sí</em> o <em>no</em>.",
+    "¡Te leo",
+    "en los comentarios!"
+   ],
+   "pre": "CASO AMÉRICA",
+   "q": "¿ESPERAR LA\nMUESTRA B?",
+   "opts": [
+    "SÍ",
+    "NO"
+   ]
+  }
+ ],
+ "post": "¿Un caso de dopaje en el América? Esto es lo que sí se sabe… y lo que no.\n\nEl club confirmó un resultado analítico adverso en la muestra A de un jugador del primer equipo. El jugador pidió analizar la muestra B, como marca el reglamento de la FIFA, y ese resultado sigue pendiente. ESPN y Récord reportan que es un seleccionado mexicano y que el control fue en la concentración del Tri de marzo. Hoy no hay sanción y el América no dará el nombre hasta que haya una resolución definitiva.\n\n¿Hay que esperar la muestra B antes de juzgar? Sí o no.",
+ "hashtags": [
+  "#LigaMX",
+  "#América",
+  "#SelecciónMexicana",
+  "#Antidopaje"
+ ],
+ "sources": [
+  "https://www.espn.com.mx/futbol/mexico/nota/_/id/17584717/israel-reyes-doping-seleccion-mexicana-mundial-america",
+  "https://www.record.com.mx/historia/america-rompe-el-silencio-sobre-el-caso-de-antidoping-de-israel-reyes-esto-dijo-el-club-2026120103543154027"
+ ],
+ "redes_textos": {
+  "facebook": "¿Un caso de dopaje en el América? Esto es lo que sí se sabe… y lo que no.\n\nEl club confirmó un resultado analítico adverso en la muestra A de un jugador del primer equipo. El jugador pidió analizar la muestra B, como marca el reglamento de la FIFA, y ese resultado sigue pendiente. ESPN y Récord reportan que es un seleccionado mexicano y que el control fue en la concentración del Tri de marzo. Hoy no hay sanción y el América no dará el nombre hasta que haya una resolución definitiva.\n\n¿Hay que esperar la muestra B antes de juzgar? Sí o no.\n\n#LigaMX #América #SelecciónMexicana #Antidopaje",
+  "instagram": "¿Dopaje en el América? El club confirmó un resultado adverso en la muestra A; falta la B y no hay sanción.\n\n¿Esperar la muestra B antes de juzgar? SÍ o NO.\n\n#LigaMX #América #SelecciónMexicana",
+  "youtube": {
+   "titulo": "¿Caso de dopaje en el América? Lo que se sabe y lo que no #Shorts",
+   "descripcion": "El América confirmó un resultado analítico adverso en la muestra A de un jugador; la muestra B está pendiente y no hay sanción.\n#LigaMX #América #SelecciónMexicana #Shorts"
+  },
+  "tiktok": "¿Dopaje en el América? Falta la muestra B y no hay sanción. ¿Esperar antes de juzgar? #LigaMX #América #SelecciónMexicana"
+ }
+}
