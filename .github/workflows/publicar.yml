@@ -62,7 +62,12 @@ jobs:
       TIKTOK_CLIENT_SECRET: ${{ secrets.TIKTOK_CLIENT_SECRET }}
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
     steps:
+      # Siempre la punta de main, no el commit que disparó la corrida: si esta corrida esperó en la fila
+      # (concurrency) mientras otra publicaba, el commit que la disparó no trae el estado nuevo y volvería
+      # a publicar lo mismo (pasó el 30 nov 2026: 4 fotos y 2 reels duplicados en Facebook).
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: ¿Hay algo que publicar?
         id: rev
