@@ -1,5 +1,14 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1464049595187918",
+   "url": "https://www.facebook.com/reel/1464049595187918",
+   "programado": false,
+   "fecha": "2026-12-01 11:06"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-01-sf-noticia-america-antidoping.mp4",
- "actualizado": "2026-12-01 11:05"
+ "actualizado": "2026-12-01 11:06",
+ "estado": "completo"
 }
