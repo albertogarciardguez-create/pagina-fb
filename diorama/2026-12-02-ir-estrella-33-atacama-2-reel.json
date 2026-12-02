@@ -1,0 +1,649 @@
+{
+ "id": "2026-12-02-ir-estrella-33-atacama-2-reel",
+ "titulo": "Los 33 de Atacama · Parte 2 (reel)",
+ "plantilla": "papel",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-DaliaNeural",
+ "voice": "em_alex",
+ "speed": 1.0,
+ "pausaFrase": 0.3,
+ "pausaEscena": 0.4,
+ "inicio": 0.1,
+ "cola": 3.0,
+ "thumb": [
+  "ESTAMOS",
+  "BIEN"
+ ],
+ "scenes": [
+  {
+   "say": "Diecisiete días dados por muertos… y entonces, la sonda subió con un papel.",
+   "acto": 1,
+   "mus": "foso",
+   "arma": {
+    "fondo": "mina",
+    "props": [
+     {
+      "k": "sonda",
+      "x": 500,
+      "y": 600,
+      "dur": 1.4,
+      "nota": true,
+      "s": 0,
+      "f": 0
+     }
+    ],
+    "figs": [
+     {
+      "x": 220,
+      "h": 290,
+      "o": {
+       "cam": "#C8683D",
+       "pan": "#4A4A50",
+       "pelo": "#2A1A12",
+       "gorro": "casco",
+       "gorraCol": "#F2C14E",
+       "pose": "ask",
+       "mira": 1
+      }
+     },
+     {
+      "x": 780,
+      "h": 290,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#4A4A50",
+       "pelo": "#2A1A12",
+       "gorro": "casco",
+       "gorraCol": "#F2C14E",
+       "pose": "ask",
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "17 días dados por muertos",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 54
+     },
+     {
+      "t": "Y subió un papel…",
+      "y": 300,
+      "col": "or",
+      "s": 0,
+      "f": 0.6,
+      "size": 60
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.75,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Escrito con tinta roja, decía: «Estamos bien en el refugio los treinta y tres».",
+   "acto": 1,
+   "mus": "menor",
+   "arma": {
+    "fondo": "desierto",
+    "props": [
+     {
+      "k": "carta",
+      "x": 500,
+      "y": 720,
+      "s_": 1.6,
+      "s": 0,
+      "f": 0.1
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Escrito con tinta roja",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 54
+     },
+     {
+      "t": "«Estamos bien en el refugio los 33»",
+      "y": 300,
+      "col": "rojo",
+      "s": 1,
+      "f": 0.0,
+      "size": 42
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.6
+    },
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Arriba, las familias gritaron y lloraron. ¡Estaban vivos!",
+   "acto": 2,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "desierto",
+    "props": [
+     {
+      "k": "gente",
+      "x": 140,
+      "y": 880,
+      "n": 9,
+      "dx": 90,
+      "h": 210,
+      "pos": "arms",
+      "s": 0,
+      "f": 0.2
+     }
+    ],
+    "carteles": [
+     {
+      "t": "¡Están vivos!",
+      "y": 160,
+      "col": "or",
+      "s": 1,
+      "f": 0,
+      "size": 72
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Pero faltaba lo más difícil: sacarlos de casi setecientos metros bajo tierra.",
+   "acto": 2,
+   "mus": "foso",
+   "arma": {
+    "fondo": "mina",
+    "figs": [
+     {
+      "x": 300,
+      "h": 290,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#4A4A50",
+       "pelo": "#2A1A12",
+       "gorro": "casco",
+       "gorraCol": "#F2C14E",
+       "pose": "stand",
+       "mira": 1
+      }
+     },
+     {
+      "x": 700,
+      "h": 290,
+      "o": {
+       "cam": "#C8683D",
+       "pan": "#4A4A50",
+       "pelo": "#2A1A12",
+       "gorro": "casco",
+       "gorraCol": "#F2C14E",
+       "pose": "stand",
+       "mira": -1
+      }
+     }
+    ],
+    "contador": {
+     "de": 0,
+     "a": 700,
+     "y": 300,
+     "suf": " metros",
+     "s": 0,
+     "f": 0.5,
+     "dur": 1.4,
+     "col": "rojo"
+    },
+    "carteles": [
+     {
+      "t": "Faltaba lo más difícil",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 54
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Y lo que nadie imaginaba… es que saldrían uno por uno, en una cápsula pintada con los colores de Chile.",
+   "acto": 3,
+   "mus": "foso",
+   "arma": {
+    "fondo": "desierto",
+    "props": [
+     {
+      "k": "capsula",
+      "x": 500,
+      "y": 900,
+      "s_": 1.5,
+      "sube": true,
+      "alto": 120,
+      "dur": 3,
+      "s": 1,
+      "f": 0
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Lo que nadie imaginaba…",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 54
+     },
+     {
+      "t": "Uno por uno",
+      "y": 300,
+      "col": "or",
+      "s": 1,
+      "f": 0.2,
+      "size": 60
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.6
+    },
+    {
+     "k": "rugido",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Trece de octubre, doce y once de la madrugada. Sale el primero: Florencio Ávalos.",
+   "acto": 3,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "noche",
+    "props": [
+     {
+      "k": "capsula",
+      "x": 330,
+      "y": 880,
+      "s_": 1.3,
+      "s": 0,
+      "f": 0
+     }
+    ],
+    "figs": [
+     {
+      "x": 700,
+      "h": 340,
+      "o": {
+       "cam": "#C8683D",
+       "pan": "#4A4A50",
+       "pelo": "#2A1A12",
+       "gorro": "casco",
+       "gorraCol": "#F2C14E",
+       "pose": "arms",
+       "mira": -1,
+       "s": 1,
+       "f": 0.2
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "13 de octubre · 00:11",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 56
+     },
+     {
+      "t": "El primero: Florencio Ávalos",
+      "y": 300,
+      "col": "or",
+      "s": 1,
+      "f": 0.2,
+      "size": 48
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Durante casi un día entero, subieron uno tras otro.",
+   "acto": 4,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "noche",
+    "props": [
+     {
+      "k": "capsula",
+      "x": 500,
+      "y": 900,
+      "s_": 1.3,
+      "sube": true,
+      "alto": 160,
+      "dur": 2.5,
+      "s": 0,
+      "f": 0
+     }
+    ],
+    "contador": {
+     "de": 1,
+     "a": 33,
+     "y": 300,
+     "s": 0,
+     "f": 0,
+     "dur": 2.6,
+     "col": "or"
+    },
+    "carteles": [
+     {
+      "t": "Uno tras otro",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 58
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.9,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "¿Y el último? El mismo que repartió la comida: el jefe de turno, Luis Urzúa.",
+   "acto": 4,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "desierto",
+    "luz": true,
+    "figs": [
+     {
+      "x": 500,
+      "h": 360,
+      "o": {
+       "cam": "#B5523A",
+       "pan": "#4A4A50",
+       "pelo": "#2A1A12",
+       "gorro": "casco",
+       "gorraCol": "#F2C14E",
+       "pose": "arms",
+       "mira": 1,
+       "s": 1,
+       "f": 0
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "¿Y el último?",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 62
+     },
+     {
+      "t": "Luis Urzúa, el que repartió",
+      "y": 300,
+      "col": "or",
+      "s": 1,
+      "f": 0.3,
+      "size": 48
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.6
+    },
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Sesenta y nueve días bajo tierra… y salieron los treinta y tres.",
+   "acto": 5,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "atardecer",
+    "props": [
+     {
+      "k": "gente",
+      "x": 140,
+      "y": 880,
+      "n": 9,
+      "dx": 90,
+      "h": 210,
+      "pos": "arms",
+      "s": 0,
+      "f": 0.5
+     }
+    ],
+    "contador": {
+     "de": 1,
+     "a": 69,
+     "y": 300,
+     "suf": " días",
+     "s": 0,
+     "f": 0,
+     "dur": 1.6,
+     "col": "or"
+    },
+    "carteles": [
+     {
+      "t": "Bajo tierra",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 58
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.8,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Lo poco que había, lo repartieron entre todos. Y al final… salieron todos.",
+   "acto": 5,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "amanecer",
+    "figs": [
+     {
+      "x": 220,
+      "h": 290,
+      "o": {
+       "cam": "#C8683D",
+       "pan": "#4A4A50",
+       "pelo": "#2A1A12",
+       "gorro": "casco",
+       "gorraCol": "#F2C14E",
+       "pose": "arms",
+       "mira": 1
+      }
+     },
+     {
+      "x": 500,
+      "h": 320,
+      "o": {
+       "cam": "#B5523A",
+       "pan": "#4A4A50",
+       "pelo": "#2A1A12",
+       "gorro": "casco",
+       "gorraCol": "#F2C14E",
+       "pose": "arms",
+       "mira": 1
+      }
+     },
+     {
+      "x": 780,
+      "h": 290,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#4A4A50",
+       "pelo": "#2A1A12",
+       "gorro": "casco",
+       "gorraCol": "#F2C14E",
+       "pose": "arms",
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Lo repartieron entre todos",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 50
+     },
+     {
+      "t": "Y salieron todos",
+      "y": 300,
+      "col": "or",
+      "s": 1,
+      "f": 0.2,
+      "size": 62
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Diecisiete días dados por muertos… ¿Tú habrías aguantado? Escribe sí o no.",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Tú habrías aguantado",
+    "esos 17 días?"
+   ]
+  }
+ ],
+ "post": "Diecisiete días dados por muertos… y la sonda subió con un papel.\n\nEl 22 de agosto de 2010, los 33 mineros atrapados en la mina San José (Atacama, Chile) mandaron un mensaje escrito con tinta roja: «Estamos bien en el refugio los 33». El 13 de octubre, a las 00:11, salió el primero, Florencio Ávalos, en la cápsula Fénix. En casi un día salieron todos; el último fue el jefe de turno, Luis Urzúa, el que repartió la comida. 69 días bajo tierra y sobrevivieron los 33.\n\n¿Tú habrías aguantado esos 17 días? Escribe sí o no.",
+ "hashtags": [
+  "#Historias",
+  "#Los33",
+  "#Chile",
+  "#HistoriasReales"
+ ],
+ "sources": [
+  "https://www.npr.org/2010/10/13/130525146/rescuers-pull-last-trapped-chilean-miner-to-surface",
+  "https://www.wral.com/2010-chilean-mine-rescue-fast-facts/17356351/",
+  "https://www.a24.com/mundo/estamos-bien-el-refugio-los-33-la-historia-los-mineros-chilenos-atrapados-la-mina-san-jose-n1039078",
+  "https://cooperativa.cl/estamos-bien-en-el-refugio-los-33-el-hallazgo-del-historico-mensaje-cumple-dos-anos/prontus_nots/2012-08-22/123720.html"
+ ],
+ "redes_textos": {
+  "facebook": "Diecisiete días dados por muertos… y la sonda subió con un papel.\n\nEl 22 de agosto de 2010, los 33 mineros atrapados en la mina San José (Atacama, Chile) mandaron un mensaje escrito con tinta roja: «Estamos bien en el refugio los 33». El 13 de octubre, a las 00:11, salió el primero, Florencio Ávalos, en la cápsula Fénix. En casi un día salieron todos; el último fue el jefe de turno, Luis Urzúa, el que repartió la comida. 69 días bajo tierra y sobrevivieron los 33.\n\n¿Tú habrías aguantado esos 17 días? Escribe sí o no.\n\n#Historias #Los33 #Chile #HistoriasReales",
+  "instagram": "Diecisiete días dados por muertos… y la sonda subió con un papel.\nGuárdalo para el día que sientas que no hay salida.\n¿Tú habrías aguantado? Escribe sí o no.\n#Historias #Los33 #Chile #HistoriasReales",
+  "youtube": {
+   "titulo": "17 días dados por muertos: el papel que subió de la mina en Chile #Shorts",
+   "descripcion": "«Estamos bien en el refugio los 33»: el mensaje de los mineros de San José (2010) y el rescate en la cápsula Fénix, 69 días después.\n¿Tú habrías aguantado? Escribe sí o no.\n#Los33 #Chile #HistoriasReales"
+  },
+  "tiktok": "17 días dados por muertos… y subió un papel. ¿Tú habrías aguantado? #los33 #chile #historiasreales #historias"
+ }
+}

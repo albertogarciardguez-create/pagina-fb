@@ -9,7 +9,7 @@ lista = [{"k": "gafas"}, {"k": "mazo"}, {"k": "prohibido"}]  (máx. 3 + marcas)
 Elementos: gafas, mazo, nube, candado, telefono, dinero, grafica, robot, chip, cohete, balon, trofeo,
   guante, auto, globo, edificio, avion, servidor, rayo, matraz, persona, gente, microfono, casa,
   satelite, bandera (genérica, sin país), reloj, documento, camiseta (color, franja, nombre, num, texto), porteria,
-  tarjeta (color: roja|amarilla, n: 1|2), libro (color), raqueta.
+  tarjeta (color: roja|amarilla, n: 1|2), libro (color), raqueta, plato (color).
 Prueba: python3 engine/dibujos.py  -> salida/dibujos-muestra.png con todos.
 """
 import math, random
@@ -409,6 +409,19 @@ def el_raqueta(p, T, s, bg, o):  # raqueta de tenis con pelota
         p.pieza(T(rot(rect(38, 35 + j * 8, 32, 1.6), 54, 36, 0.6)), GRIS, sombra=False)
     p.pieza(T(circ(84, 78, 11)), "#D7E34A")
     p.pieza(T(barra((76, 72), (92, 84), 1.8)), BLANCO, sombra=False)
+
+
+def el_plato(p, T, s, bg, o):  # plato servido con tenedor y cuchillo (restaurantes, comida)
+    p.pieza(T(barra((10, 18), (10, 86), 5)), GRIS)
+    for x in (6, 10, 14):
+        p.pieza(T(rect(x - 1, 14, 2, 18)), GRIS, sombra=False)
+    p.pieza(T(rrect(86, 14, 8, 40, 4)), GRIS)
+    p.pieza(T(barra((90, 50), (90, 86), 5)), GRIS)
+    p.pieza(T(circ(50, 52, 34, 48)), BLANCO)
+    p.pieza(T(circ(50, 52, 25, 48)), CREMA, sombra=False)
+    p.pieza(T(circ(44, 54, 12)), o.get("color", "#C8423A"), sombra=False)
+    p.pieza(T(circ(58, 46, 9)), VERDE, sombra=False)
+    p.pieza(T(circ(57, 60, 6)), MOST, sombra=False)
 
 
 # ---- marcas encima ----

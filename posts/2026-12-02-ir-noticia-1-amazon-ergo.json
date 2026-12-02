@@ -1,0 +1,9 @@
+{"id": "2026-12-02-ir-noticia-1-amazon-ergo", "pagina": "impulsoreal",
+ "kicker": "ÚLTIMA HORA · TECNOLOGÍA",
+ "texto": "Amazon lanzó Ergo, una IA para programar que las empresas pueden <em>descargar y usar en sus propios servidores.</em>",
+ "dibujo": [{"k": "servidor"}, {"k": "robot"}, {"k": "candado"}],
+ "autor": "Fuente: TechCrunch e Infobae",
+ "pregunta": "¿Usarías una IA en tu trabajo?",
+ "post": "Amazon presentó Ergo, un modelo de inteligencia artificial de «pesos abiertos», según TechCrunch e Infobae: las empresas pueden descargarlo y correrlo en sus propios servidores, sin mandar sus datos a nadie más, o usarlo en la nube de Amazon.\n\nSegún TechCrunch, es el primer modelo de este tipo que Amazon desarrolla y tiene 1.1 billones de parámetros. Está hecho para programar y automatizar tareas largas, como ordenar correos o procesar facturas.\n\n¿Usarías una IA en tu trabajo?",
+ "hashtags": ["#Noticias", "#InteligenciaArtificial", "#Tecnología"],
+ "sources": ["https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/", "https://www.infobae.com/tecno/2026/12/02/ergo-la-nueva-ia-de-amazon-que-programa-software-y-ordena-correos-sin-intervencion-humana/"]}
