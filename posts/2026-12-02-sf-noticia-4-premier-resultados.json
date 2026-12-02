@@ -1,0 +1,71 @@
+{
+ "id": "2026-12-02-sf-noticia-4-premier-resultados",
+ "pagina": "senorfutbol",
+ "kicker": "RESULTADOS · PREMIER LEAGUE",
+ "texto": "El líder no pudo: Arsenal empató con Brentford y <em>el City se le acerca.</em>",
+ "autor": "Fuente: ESPN / Sky Sports",
+ "pregunta": "¿Arsenal aguanta hasta mayo?",
+ "alto_texto": 330,
+ "columnas": [
+  {
+   "titulo": "Miércoles 2",
+   "grupos": [
+    {
+     "pos": "Final",
+     "nombres": [
+      "Man City 2-0 Leeds",
+      "Liverpool 2-1 Sunderland",
+      "Chelsea 2-1 C. Palace",
+      "Hull 1-1 N. Forest"
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Miércoles 2",
+   "grupos": [
+    {
+     "pos": "Final",
+     "nombres": [
+      "Brentford 1-1 Arsenal",
+      "Newcastle 2-1 Man United",
+      "Aston Villa 2-1 Everton",
+      "Bournemouth 0-0 Brighton"
+     ]
+    },
+    {
+     "pos": "Martes 1",
+     "nombres": [
+      "Coventry 2-0 Ipswich"
+     ]
+    }
+   ]
+  }
+ ],
+ "lista_tam": 30,
+ "post": "El líder no pudo: Arsenal empató 1-1 con Brentford y el Manchester City, que le ganó 2-0 al Leeds, se le acerca.\n\nResultados de la Premier League:\nMiércoles 2\nMan City 2-0 Leeds\nLiverpool 2-1 Sunderland (Barcola, al 95)\nChelsea 2-1 Crystal Palace (remontada en el tiempo agregado: Colwill y Estêvão)\nHull 1-1 Nottingham Forest\nBrentford 1-1 Arsenal\nNewcastle 2-1 Manchester United\nAston Villa 2-1 Everton\nBournemouth 0-0 Brighton\nMartes 1\nCoventry 2-0 Ipswich\n\nArriba queda así: Arsenal 30, Man City 26, Liverpool 25, Brighton 23.\n\n¿Arsenal aguanta hasta mayo?",
+ "hashtags": [
+  "#Fútbol",
+  "#PremierLeague",
+  "#Arsenal"
+ ],
+ "sources": [
+  "https://www.espn.co.uk/football/match/_/gameId/401878750",
+  "https://www.skysports.com/football/brentford-vs-arsenal/7625378939100304232",
+  "https://www.espn.co.uk/football/match/_/gameId/401879218",
+  "https://www.tntsports.co.uk/football/premier-league/2026-2027/manchester-city-leeds-united_mtc21883098/live-commentary.shtml",
+  "https://www.espn.co.uk/football/match/_/gameId/401879219",
+  "https://www.flashscore.com/news/liverpool-sunderland-premier-league-report-december-2-2026/nBoF9OI7/",
+  "https://www.espn.co.uk/football/match/_/gameId/401879222",
+  "https://www.skysports.com/football/chelsea-vs-crystal-palace/8299111091161481232",
+  "https://www.espn.com/soccer/match/_/gameId/401879220",
+  "https://www.11v11.com/matches/hull-city-v-nottingham-forest-02-december-2026-396305/",
+  "https://www.espn.co.uk/football/match/_/lang/en/gameId/401879217/manchester-united-newcastle-united",
+  "https://www.nbcsports.com/soccer/live/newcastle-vs-manchester-united-live-updates-score-goals-highlights-stats-2026-december-2",
+  "https://www.espn.co.uk/football/match/_/gameId/401878751",
+  "https://www.vavel.com/en/football/2026/12/02/1281761-aston-villa-vs-everton-live-latest-score-goals-and-premier-league-updates.html",
+  "https://www.espn.co.uk/football/match/_/gameId/401879223",
+  "https://www.vavel.com/en/football/2026/12/02/1281764-bournemouth-vs-brighton-live-latest-score-goals-and-premier-league-updates.html",
+  "https://www.skysports.com/premier-league"
+ ]
+}
