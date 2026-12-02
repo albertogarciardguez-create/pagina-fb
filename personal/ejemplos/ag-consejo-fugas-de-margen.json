@@ -1,0 +1,15 @@
+{
+  "id": "ag-consejo-fugas-de-margen",
+  "pill": "HABLEMOS DE VENTAS · RENTABILIDAD",
+  "titulo": "4 fugas de margen que<br>nadie ve en tu <em>proceso<br>comercial</em>",
+  "sub": "Vendes más… y ganas menos. Casi siempre el dinero se va por aquí.",
+  "bloques": [
+    {"tipo": "tarjetas", "items": [
+      {"icono": "tag", "titulo": "Descuentos sin regla", "sintoma": "Cada vendedor negocia a su manera y el precio de lista ya nadie lo cobra.", "accion": "Tabla de descuentos por nivel y quién autoriza cada uno."},
+      {"icono": "puzzle", "titulo": "Extras que no se cotizan", "sintoma": "“Se lo incluimos” sin calcular cuánto cuesta entregarlo.", "accion": "Todo extra lleva precio, o se cambia por algo: volumen, plazo o pago."},
+      {"icono": "coins", "titulo": "Ventas que no se cobran", "sintoma": "Se cierra la venta, pero el dinero llega tarde o no llega.", "accion": "Crédito y condiciones de pago se negocian en el cierre, no después."},
+      {"icono": "clock", "titulo": "Seguimiento tarde", "sintoma": "Propuestas que se “enfrían” y terminan cerrándose con descuento.", "accion": "Nadie cuelga una llamada sin fecha para el siguiente paso."}]},
+    {"tipo": "frase", "texto": "Vender más no sirve si cada venta <em>deja menos.</em>"},
+    {"tipo": "pregunta", "texto": "¿Cuál de estas 4 fugas ves más seguido en tu empresa?"}
+  ]
+}

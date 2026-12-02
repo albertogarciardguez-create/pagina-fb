@@ -1,0 +1,15 @@
+{
+  "id": "ag-consejo-junta-30-minutos",
+  "pill": "HABLEMOS DE VENTAS · LIDERAZGO",
+  "titulo": "La junta comercial<br>que sí sirve dura<br><em>30 minutos</em>",
+  "sub": "Si tu junta de ventas dura dos horas, no es una junta: es un reporte en voz alta.",
+  "bloques": [
+    {"tipo": "agenda", "titulo": "LA AGENDA, MINUTO A MINUTO", "items": [
+      {"tiempo": "0–5", "icono": "flag", "titulo": "Resultados vs. meta", "texto": "Cuánto llevamos, cuánto falta y a qué ritmo vamos. Solo números, sin historias."},
+      {"tiempo": "5–15", "icono": "target", "titulo": "Lo que se cierra esta semana", "texto": "Oportunidades con fecha real de cierre: qué falta y quién lo consigue."},
+      {"tiempo": "15–25", "icono": "alert", "titulo": "Lo que está atorado", "texto": "Cada negocio detenido sale con una causa y una acción. No se discute: se destraba."},
+      {"tiempo": "25–30", "icono": "users", "titulo": "Compromisos", "texto": "Quién hace qué y para cuándo. Se revisan al inicio de la próxima junta."}]},
+    {"tipo": "reglas", "titulo": "3 REGLAS", "items": ["Empieza y termina a tiempo", "Datos del CRM, no opiniones", "Lo individual va en el uno a uno"]},
+    {"tipo": "pregunta", "texto": "¿Cuánto duran las juntas comerciales en tu empresa?"}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-02-ag-noticia-ia-carrito",
+  "pill": "NOTICIA · IA Y VENTAS · MÉXICO",
+  "titulo": "La IA ya no solo recomienda.<br><em>Ya arma el carrito.</em>",
+  "sub": "Tiendanube conectó sus tiendas en línea en México con asistentes de IA.",
+  "bloques": [
+    {"tipo": "pasos", "titulo": "¿QUÉ HACE EL ASISTENTE?", "items": [
+      {"icono": "box", "texto": "Consulta el inventario en tiempo real"},
+      {"icono": "truck", "texto": "Calcula las opciones de envío"},
+      {"icono": "cart", "texto": "Arma el carrito por el cliente"},
+      {"icono": "card", "texto": "El pago se cierra en la tienda"}]},
+    {"tipo": "datos", "titulo": "LOS NÚMEROS, SEGÚN TIENDANUBE", "items": [
+      {"icono": "up", "n": "135 → 902", "texto": "pedidos hechos por asistentes de IA", "nota": "1er semestre 2025 vs. 2026"},
+      {"icono": "ticket", "n": "$1,936", "texto": "ticket promedio con IA", "nota": "vs. $1,672 de toda la plataforma"},
+      {"icono": "globe", "n": "+1.5 M", "texto": "visitas al mes de agentes de IA", "nota": "a tiendas en Latinoamérica (oct. 2026)"},
+      {"icono": "pie", "n": "0.58%", "texto": "de los pedidos en octubre de 2026", "nota": "un año antes era 0.21%"}]},
+    {"tipo": "lectura", "titulo": "MI LECTURA COMO DIRECTOR COMERCIAL", "items": [
+      "<b>Tu catálogo es tu nuevo vendedor.</b> Fichas completas, precios y existencias al día, o la IA le compra a otro.",
+      "<b>Hoy es menos del 1%, pero con ticket más alto.</b> Es momento de prepararse, no de esperar.",
+      "<b>El vendedor no desaparece: se mueve.</b> A lo que la IA no hace: asesorar, negociar y cuidar la relación."]}
+  ],
+  "fuente": "Fuente: Infobae, comunicado de Tiendanube · 1 de diciembre de 2026"
+}

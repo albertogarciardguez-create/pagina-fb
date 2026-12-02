@@ -190,3 +190,9 @@ Imágenes/clips en `anime/img/<carpeta>/tNN.png|mp4` y audios propios en `anime/
 # Posts de foto para Facebook (no reels)
 
 `engine/build_post.py posts/<id>.json` → `salida/<id>/<id>.jpg` (1080×1350) + `post.txt`. Frase o dato grande (`texto` con `<em>`), `kicker`, `autor` o `dato`, y `pregunta` en la banda de abajo con el logo de la página (`pagina`: impulsoreal = negro/naranja; senorfutbol = papel/verde). En la cola van con `"motor": "post"` y `"redes": ["facebook"]`; el publicador los programa con `/photos` (`scheduled_publish_time`). Horarios y reglas en `agentes/AGENTES.md`.
+
+---
+
+# Marca personal de Alberto (LinkedIn / Facebook personal)
+
+`engine/build_infografia_ag.py personal/ejemplos/<id>.json` → `salida/<id>/<id>.png`: infografías azul marino/dorado con su firma de Director Comercial y Consultor. Ver `personal/README.md`. La usa la tarea programada "Noticias tech para FB y LinkedIn personal".
