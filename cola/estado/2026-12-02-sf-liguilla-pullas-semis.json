@@ -1,0 +1,16 @@
+{
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1182879280970912",
+   "url": "https://www.facebook.com/reel/1182879280970912",
+   "programado": true,
+   "fecha": "2026-12-02 09:15"
+  },
+  "youtube": {
+   "omitido": "faltan secretos: SF_YT_REFRESH"
+  }
+ },
+ "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-02-sf-liguilla-pullas-semis.mp4",
+ "actualizado": "2026-12-02 09:15"
+}
