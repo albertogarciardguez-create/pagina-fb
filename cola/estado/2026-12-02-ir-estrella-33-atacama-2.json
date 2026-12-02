@@ -1,0 +1,17 @@
+{
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1779492756471785",
+   "url": "https://www.facebook.com/reel/1779492756471785",
+   "programado": true,
+   "fecha": "2026-12-02 05:48"
+  },
+  "youtube": {
+   "omitido": "faltan secretos: IR_YT_REFRESH"
+  }
+ },
+ "aviso": "[diorama] AVISO: el video salió con la voz de prueba (kokoro), no con la de ElevenLabs.",
+ "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-02-ir-estrella-33-atacama-2.mp4",
+ "actualizado": "2026-12-02 05:48"
+}
