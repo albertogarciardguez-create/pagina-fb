@@ -1,0 +1,32 @@
+{
+ "id": "2026-12-02-sf-noticia-3-messi-once-ideal-mls",
+ "kicker": "ÚLTIMA HORA · MLS",
+ "texto": "Messi entra al Once Ideal de la MLS por tercer año seguido y hace algo que <em>nadie había logrado.</em>",
+ "dibujo": [
+  {
+   "k": "camiseta",
+   "color": "#F7B5CD",
+   "franja": "#231F20",
+   "nombre": "Messi"
+  },
+  {
+   "k": "trofeo"
+  },
+  {
+   "k": "balon"
+  }
+ ],
+ "autor": "Fuente: MLSsoccer.com / ESPN",
+ "pregunta": "¿El mejor en la historia de la MLS?",
+ "post": "Messi entra al Once Ideal de la MLS por tercer año seguido y hace algo que nadie había logrado: ganar el título de goleo dos temporadas seguidas.\n\nEn 2026 metió 26 goles y dio 17 asistencias en 31 partidos: 43 participaciones de gol, la cifra más alta de la liga. En el Once Ideal también está Griezmann (Orlando) y hay cinco jugadores del Nashville.\n\n¿Es el mejor jugador en la historia de la MLS?",
+ "hashtags": [
+  "#Fútbol",
+  "#MLS",
+  "#Messi"
+ ],
+ "sources": [
+  "https://www.mlssoccer.com/news/major-league-soccer-announces-2026-mls-best-xi",
+  "https://www.espn.com/soccer/story/_/id/50662265/lionel-messi-mls-best-xi-2026"
+ ],
+ "pagina": "senorfutbol"
+}

@@ -1,0 +1,187 @@
+{
+ "id": "2026-12-02-a-semis-pullas",
+ "header": "LIGUILLA · APERTURA 2026",
+ "voice": "em_alex",
+ "kind": "noticia",
+ "captionMode": "words",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "scenes": [
+  {
+   "type": "headline",
+   "bg": "VS",
+   "gap": 0.12,
+   "say": "Semifinales… y los cuatro ya se están echando pullas. Todas con datos reales.",
+   "captions": [
+    "<em>Semifinales</em>…",
+    "y los cuatro",
+    "ya se están",
+    "echando <em>pullas</em>.",
+    "Todas con",
+    "datos <em>reales</em>."
+   ],
+   "tag": "SEMIFINALES",
+   "title": "Los cuatro ya\nse echan pullas",
+   "sub": "Chivas · Rayados · Cruz Azul · Toluca"
+  },
+  {
+   "type": "headline",
+   "bg": "2",
+   "gap": 0.12,
+   "say": "Chivas le dice a Rayados: oye… yo perdí dos partidos en todo el torneo. Tú, seis.",
+   "captions": [
+    "<em>Chivas</em>",
+    "le dice a Rayados:",
+    "oye…",
+    "yo perdí <em>2</em> partidos",
+    "en todo el torneo.",
+    "Tú, <em>6</em>."
+   ],
+   "tag": "CHIVAS A RAYADOS",
+   "title": "\"Yo perdí dos.\nTú, seis.\"",
+   "sub": "Chivas, líder con 33 puntos"
+  },
+  {
+   "type": "scoreboard",
+   "bg": "0-2",
+   "gap": 0.12,
+   "say": "Rayados le contesta: pregúntale al América, el tercero de la tabla… le ganamos dos a cero en su casa.",
+   "captions": [
+    "<em>Rayados</em>",
+    "le contesta:",
+    "pregúntale",
+    "al <em>América</em>,",
+    "el tercero",
+    "de la tabla…",
+    "le ganamos <em>2-0</em>",
+    "en su <em>casa</em>."
+   ],
+   "tag": "RAYADOS RESPONDE",
+   "home": "AMÉRICA",
+   "away": "RAYADOS",
+   "goals": [
+    {
+     "side": "away",
+     "at": 0.6
+    },
+    {
+     "side": "away",
+     "at": 0.75
+    }
+   ],
+   "note": "CUARTOS DE FINAL",
+   "noteHL": "EN EL AZTECA"
+  },
+  {
+   "type": "stats",
+   "bg": "10",
+   "gap": 0.12,
+   "say": "Cruz Azul presume: diez victorias, más que nadie de los cuatro. Toluca ganó siete.",
+   "captions": [
+    "<em>Cruz Azul</em>",
+    "presume:",
+    "<em>10</em> victorias,",
+    "más que nadie",
+    "de los cuatro.",
+    "Toluca",
+    "ganó <em>7</em>."
+   ],
+   "items": [
+    {
+     "n": "10",
+     "label": "CRUZ AZUL",
+     "color": "green"
+    },
+    {
+     "n": "7",
+     "label": "TOLUCA",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "type": "headline",
+   "bg": "2-0",
+   "gap": 0.12,
+   "say": "Pero ojo… Toluca no se queda callado: el León te ganaba dos a cero, con un hombre menos. Y lo empataste hasta el final.",
+   "captions": [
+    "Pero <em>ojo</em>…",
+    "Toluca",
+    "no se queda <em>callado</em>:",
+    "el León",
+    "te ganaba <em>2-0</em>,",
+    "con un hombre <em>menos</em>.",
+    "Y lo empataste",
+    "hasta el <em>final</em>."
+   ],
+   "tag": "TOLUCA A CRUZ AZUL",
+   "title": "\"León te ganaba\n2-0… con diez\"",
+   "sub": "Cruz Azul lo empató 2-2 al final"
+  },
+  {
+   "type": "headline",
+   "bg": "HOY",
+   "gap": 0.12,
+   "say": "Y hoy se acaban las palabras: Toluca contra Cruz Azul, a las siete de la noche, hora de Juárez.",
+   "captions": [
+    "Y <em>hoy</em>",
+    "se acaban",
+    "las palabras:",
+    "<em>Toluca</em>",
+    "contra <em>Cruz Azul</em>,",
+    "a las <em>7</em> de la noche,",
+    "hora de Juárez."
+   ],
+   "tag": "IDA · HOY 7:00 PM JUÁREZ",
+   "title": "Toluca vs\nCruz Azul",
+   "sub": "Nemesio Diez · 8:00 pm del centro"
+  },
+  {
+   "type": "question",
+   "gap": 0.3,
+   "say": "Ahora tú dime… ¿quién tiene razón? A, los de arriba… o B, los que vienen de abajo. ¡Te leo en los comentarios!",
+   "captions": [
+    "Ahora tú dime…",
+    "¿quién tiene",
+    "<em>razón</em>?",
+    "<em>A</em>, los de arriba…",
+    "o <em>B</em>,",
+    "los que vienen",
+    "de <em>abajo</em>.",
+    "¡Te leo",
+    "en los comentarios!"
+   ],
+   "pre": "SEMIFINALES",
+   "q": "¿QUIÉN TIENE\nRAZÓN?",
+   "opts": [
+    "A · CHIVAS Y CRUZ AZUL",
+    "B · RAYADOS Y TOLUCA"
+   ]
+  }
+ ],
+ "post": "Semifinales… y los cuatro ya se están echando pullas. Todas con datos reales.\n\nChivas (líder, 33 pts) perdió solo 2 partidos; Rayados, 6. Pero Rayados le ganó 2-0 al América en el Azteca. Cruz Azul ganó 10 partidos, más que nadie de los cuatro (Toluca, 7)… aunque en cuartos el León le ganaba 2-0 con un hombre menos y lo empató al final.\n\nHoy, ida: Toluca vs Cruz Azul, 7:00 pm hora de Juárez (8:00 pm del centro), Nemesio Diez.\n\n¿Quién tiene razón? A) Chivas y Cruz Azul o B) Rayados y Toluca.",
+ "hashtags": [
+  "#LigaMX",
+  "#Liguilla",
+  "#Chivas",
+  "#CruzAzul",
+  "#Toluca",
+  "#Rayados"
+ ],
+ "sources": [
+  "https://www.informador.mx/deportes/liga-mx-asi-finalizo-la-tabla-general-tras-la-jornada-17-del-apertura-2026-20261122-0101.html",
+  "https://www.clarosports.com/futbol/liga-mx/cruz-azul-supera-el-susto-ante-leon-y-se-cita-con-toluca-en-las-semifinales-del-apertura-2026/",
+  "https://www.razon.com.mx/deportes/2026/11/28/america-es-eliminado-del-apertura-2026-por-monterrey-en-el-azteca-resumen-y-goles-de-la-vuelta-de-los-cuartos-de-final-de-la-liga-mx/",
+  "https://www.informador.mx/deportes/liga-mx-anuncia-horarios-de-las-semifinales-del-apertura-2026-20261130-0078.html",
+  "https://www.elimparcial.com/deporte/2026/11/22/asi-quedo-la-liguilla-del-apertura-2026-de-la-liga-mx-tras-la-jornada-17-con-chivas-como-lider-y-los-cuatro-cruces-de-cuartos-de-final-definidos/"
+ ],
+ "redes_textos": {
+  "facebook": "Semifinales… y los cuatro ya se están echando pullas. Todas con datos reales.\n\nChivas (líder, 33 pts) perdió solo 2 partidos; Rayados, 6. Pero Rayados le ganó 2-0 al América en el Azteca. Cruz Azul ganó 10 partidos (Toluca, 7)… aunque el León le ganaba 2-0 con un hombre menos y lo empató al final.\n\nHoy, ida: Toluca vs Cruz Azul, 7:00 pm Juárez / 8:00 pm centro.\n\n¿Quién tiene razón? A) Chivas y Cruz Azul o B) Rayados y Toluca.\n\n#LigaMX #Liguilla #Chivas #CruzAzul #Toluca #Rayados",
+  "instagram": "Los cuatro semifinalistas ya se echan pullas… con datos reales.\n\n¿Quién tiene razón? A) los de arriba o B) los que vienen de abajo. Mándaselo a tu compa del equipo rival.\n\n#LigaMX #Liguilla #Chivas #CruzAzul #Toluca #Rayados",
+  "youtube": {
+   "titulo": "Chivas, Rayados, Cruz Azul y Toluca se echan pullas: semis Liga MX #Shorts",
+   "descripcion": "Los cuatro semifinalistas del Apertura 2026 se echan pullas con datos reales. ¿Quién tiene razón?\n#LigaMX #Liguilla #CruzAzul #Toluca"
+  },
+  "tiktok": "Los 4 semifinalistas ya se echan pullas… ¿quién tiene razón, A o B? #LigaMX #Liguilla #CruzAzul #Chivas"
+ }
+}

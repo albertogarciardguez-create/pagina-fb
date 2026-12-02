@@ -1,0 +1,211 @@
+{
+ "id": "2026-12-02-b-el-dia-que-sismo-lozano",
+ "header": "EL DÍA QUE… · RUSIA 2018",
+ "voice": "em_alex",
+ "kind": "noticia",
+ "captionMode": "words",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "scenes": [
+  {
+   "type": "headline",
+   "bg": "35'",
+   "gap": 0.12,
+   "say": "Minuto treinta y cinco. Un gol… y la tierra tembló en la Ciudad de México.",
+   "captions": [
+    "Minuto <em>35</em>.",
+    "Un <em>gol</em>…",
+    "y la tierra",
+    "<em>tembló</em>",
+    "en la Ciudad",
+    "de <em>México</em>."
+   ],
+   "tag": "RUSIA 2018",
+   "title": "Un gol… y\ntembló la ciudad",
+   "sub": "¿Fue un sismo de verdad?"
+  },
+  {
+   "type": "headline",
+   "bg": "?",
+   "gap": 0.12,
+   "say": "¿Fue un sismo de verdad? Al final te digo qué respondió la UNAM.",
+   "captions": [
+    "¿Fue un <em>sismo</em>",
+    "de verdad?",
+    "Al final",
+    "te digo",
+    "qué respondió",
+    "la <em>UNAM</em>."
+   ],
+   "tag": "EL DÍA QUE…",
+   "title": "¿Sismo\nde verdad?",
+   "sub": "17 de junio de 2018 · Moscú"
+  },
+  {
+   "type": "scoreboard",
+   "bg": "17",
+   "gap": 0.12,
+   "say": "Moscú, dos mil dieciocho. México debuta en el Mundial… contra Alemania, el campeón del mundo.",
+   "captions": [
+    "<em>Moscú</em>,",
+    "<em>2018</em>.",
+    "México debuta",
+    "en el <em>Mundial</em>…",
+    "contra <em>Alemania</em>,",
+    "el campeón",
+    "del <em>mundo</em>."
+   ],
+   "tag": "MUNDIAL RUSIA 2018 · MOSCÚ",
+   "home": "ALEMANIA",
+   "away": "MÉXICO",
+   "goals": [],
+   "note": "EL RIVAL:",
+   "noteHL": "CAMPEÓN DEL MUNDO"
+  },
+  {
+   "type": "headline",
+   "bg": "!",
+   "gap": 0.1,
+   "speed": 1.1,
+   "say": "Contragolpe. Chicharito se la prepara a Lozano… se quita a Kimmich y a Özil… y dispara cruzado.",
+   "captions": [
+    "<em>Contragolpe</em>.",
+    "Chicharito",
+    "se la prepara",
+    "a <em>Lozano</em>…",
+    "se quita",
+    "a <em>Kimmich</em>",
+    "y a <em>Özil</em>…",
+    "y dispara",
+    "<em>cruzado</em>."
+   ],
+   "tag": "LA JUGADA",
+   "title": "El\ncontragolpe",
+   "sub": "Javier Hernández, el autor intelectual"
+  },
+  {
+   "type": "scoreboard",
+   "bg": "0-1",
+   "gap": 0.3,
+   "say": "¡Gol! Ni Neuer la alcanza. Alemania cero… México uno.",
+   "captions": [
+    "¡<em>Gol</em>!",
+    "Ni <em>Neuer</em>",
+    "la alcanza.",
+    "Alemania <em>0</em>…",
+    "México <em>1</em>."
+   ],
+   "tag": "MINUTO 35",
+   "home": "ALEMANIA",
+   "away": "MÉXICO",
+   "goals": [
+    {
+     "side": "away",
+     "at": 0.08
+    }
+   ],
+   "note": "GOL DE",
+   "noteHL": "LOZANO"
+  },
+  {
+   "type": "headline",
+   "bg": "2",
+   "gap": 0.12,
+   "say": "Y en la capital, la red SIMMSA reportó un sismo artificial: los saltos de la gente activaron dos sensores.",
+   "captions": [
+    "Y en la <em>capital</em>,",
+    "la red <em>SIMMSA</em>",
+    "reportó",
+    "un <em>sismo artificial</em>:",
+    "los <em>saltos</em>",
+    "de la gente",
+    "activaron",
+    "<em>2 sensores</em>."
+   ],
+   "tag": "CIUDAD DE MÉXICO",
+   "title": "Sismo\nartificial",
+   "sub": "Reporte de la red SIMMSA"
+  },
+  {
+   "type": "headline",
+   "bg": "UNAM",
+   "gap": 0.12,
+   "say": "Pero ojo… un investigador de la UNAM dijo que no. Los saltos se detectan… pero no son un temblor.",
+   "captions": [
+    "Pero <em>ojo</em>…",
+    "un investigador",
+    "de la <em>UNAM</em>",
+    "dijo que <em>no</em>.",
+    "Los saltos",
+    "se detectan…",
+    "pero no son",
+    "un <em>temblor</em>."
+   ],
+   "tag": "LA RESPUESTA",
+   "title": "La UNAM\ndijo que no",
+   "sub": "Arturo Iglesias, Instituto de Geofísica"
+  },
+  {
+   "type": "headline",
+   "bg": "1ª",
+   "gap": 0.12,
+   "say": "Lo que sí fue real: la primera vez que México le ganó a Alemania en un Mundial.",
+   "captions": [
+    "Lo que sí",
+    "fue <em>real</em>:",
+    "la <em>primera vez</em>",
+    "que México",
+    "le ganó",
+    "a <em>Alemania</em>",
+    "en un <em>Mundial</em>."
+   ],
+   "tag": "LO QUE CAMBIÓ",
+   "title": "Primera vez\nen un Mundial",
+   "sub": "Y Alemania perdió su debut como campeón"
+  },
+  {
+   "type": "question",
+   "gap": 0.3,
+   "say": "Ahora dime… ¿tú brincaste con ese gol? Sí o no. ¡Te leo en los comentarios! Y si te gustó… mándame una estrella.",
+   "captions": [
+    "Ahora dime…",
+    "¿tú <em>brincaste</em>",
+    "con ese gol?",
+    "<em>Sí</em> o <em>no</em>.",
+    "¡Te leo",
+    "en los comentarios!",
+    "Y si te gustó…",
+    "mándame una <em>estrella</em> ⭐"
+   ],
+   "pre": "MÉXICO 1-0 ALEMANIA · RUSIA 2018",
+   "q": "¿TÚ BRINCASTE\nCON ESE GOL?",
+   "opts": [
+    "SÍ",
+    "NO"
+   ]
+  }
+ ],
+ "post": "Minuto 35. Un gol… y la tierra tembló en la Ciudad de México.\n\n17 de junio de 2018, Moscú: México debutaba en Rusia 2018 contra Alemania, el campeón del mundo. Chicharito armó el contragolpe, Lozano se quitó a Kimmich y a Özil y la puso junto al poste de Neuer. En la capital, la red SIMMSA reportó un “sismo artificial”: los saltos de la gente activaron al menos dos sensores. Un investigador del Instituto de Geofísica de la UNAM dijo que no fue un sismo. Lo que sí fue real: la primera victoria de México sobre Alemania en un Mundial.\n\n¿Tú brincaste con ese gol? Sí o no. Y si te gustó, mándame una estrella ⭐",
+ "hashtags": [
+  "#FútbolMexicano",
+  "#SelecciónMexicana",
+  "#ChuckyLozano",
+  "#Rusia2018",
+  "#Mundial"
+ ],
+ "sources": [
+  "https://inside.fifa.com/es/news/ger-mex-summary-2959777",
+  "https://espndeportes.espn.com/futbol/reporte/_/juegoId/498193",
+  "https://www.xataka.com.mx/investigacion/que-sucedio-sismo-artificial-durante-partido-mexico-alemania/amp"
+ ],
+ "redes_textos": {
+  "facebook": "Minuto 35. Un gol… y la tierra tembló en la Ciudad de México.\n\n17 de junio de 2018, Moscú: México contra Alemania, el campeón del mundo. Chicharito armó el contragolpe y Lozano se quitó a Kimmich y a Özil. En la capital, la red SIMMSA reportó un “sismo artificial” por los saltos de la gente; un investigador de la UNAM dijo que no fue sismo. Lo que sí fue real: la primera victoria de México sobre Alemania en un Mundial.\n\n¿Tú brincaste con ese gol? Sí o no. Y si te gustó, mándame una estrella ⭐\n\n#FútbolMexicano #SelecciónMexicana #ChuckyLozano #Rusia2018",
+  "instagram": "Un gol… y la Ciudad de México “tembló”. ¿Fue sismo de verdad? La UNAM respondió.\n\n¿Tú brincaste con ese gol? Mándaselo a quien lo vio contigo.\n\n#FútbolMexicano #ChuckyLozano #Rusia2018 #SelecciónMexicana",
+  "youtube": {
+   "titulo": "El gol de Lozano a Alemania que hizo “temblar” a la CDMX #Shorts",
+   "descripcion": "Rusia 2018: México 1-0 Alemania, el reporte de un sismo artificial en la Ciudad de México… y lo que respondió la UNAM.\n#ChuckyLozano #SelecciónMexicana #Rusia2018"
+  },
+  "tiktok": "Un gol de Lozano… y la CDMX “tembló”. ¿Fue sismo de verdad? #ChuckyLozano #Rusia2018 #SelecciónMexicana #FútbolMexicano"
+ }
+}

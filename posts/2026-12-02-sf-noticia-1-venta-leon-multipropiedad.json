@@ -1,0 +1,31 @@
+{
+ "id": "2026-12-02-sf-noticia-1-venta-leon-multipropiedad",
+ "kicker": "ÚLTIMA HORA · LIGA MX",
+ "texto": "Aprobada la venta del León a un fondo de Estados Unidos: <em>se acaba la multipropiedad.</em>",
+ "dibujo": [
+  {
+   "k": "camiseta",
+   "color": "#00693E",
+   "nombre": "León"
+  },
+  {
+   "k": "documento"
+  },
+  {
+   "k": "check"
+  }
+ ],
+ "autor": "Fuente: ESPN / Excélsior",
+ "pregunta": "¿Es buena noticia para el León?",
+ "post": "Los dueños de la Liga MX aprobaron la venta del León al fondo estadounidense Avenue Capital, según ESPN y Excélsior. Con eso se acaba la multipropiedad en el futbol mexicano.\n\nGrupo Pachuca era el último con dos clubes (Pachuca y León) y la FIFA había dado plazo hasta 2027. Por la multipropiedad, el León se quedó fuera del Mundial de Clubes. No se dio a conocer el precio.\n\n¿Es buena noticia para el León?",
+ "hashtags": [
+  "#Fútbol",
+  "#LigaMX",
+  "#ClubLeón"
+ ],
+ "sources": [
+  "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17587845/multipropiedad-liga-mx-venta-leon-asamblea-dopaje-ascenso-descenso-dopaje",
+  "https://www.excelsior.com.mx/deportes/aprobada-venta-club-leon-avenue-capital-group-tras-asamblea-duenos"
+ ],
+ "pagina": "senorfutbol"
+}
