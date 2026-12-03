@@ -1,0 +1,16 @@
+{
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "4726963717576171",
+   "url": "https://www.facebook.com/reel/4726963717576171",
+   "programado": true,
+   "fecha": "2026-12-03 09:13"
+  },
+  "youtube": {
+   "omitido": "faltan secretos: SF_YT_REFRESH"
+  }
+ },
+ "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-03-sf-liguilla-gol-91-cruz-azul.mp4",
+ "actualizado": "2026-12-03 09:13"
+}
