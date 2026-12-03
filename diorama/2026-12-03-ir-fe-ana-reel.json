@@ -1,0 +1,583 @@
+{
+ "id": "2026-12-03-ir-fe-ana-reel",
+ "titulo": "Ana en el templo (reel)",
+ "plantilla": "papel",
+ "tts": "edge",
+ "edge_voz": "es-MX-DaliaNeural",
+ "voice": "em_alex",
+ "speed": 1.07,
+ "pausaFrase": 0.26,
+ "pausaEscena": 0.4,
+ "inicio": 0.1,
+ "cola": 3.0,
+ "thumb": [
+  "AÑOS PIDIENDO",
+  "LO MISMO"
+ ],
+ "scenes": [
+  {
+   "say": "Si llevas años pidiendo lo mismo… ella también.",
+   "acto": 1,
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ],
+   "arma": {
+    "fondo": "interior",
+    "props": [
+     {
+      "k": "vela",
+      "x": 200,
+      "y": 880,
+      "s_": 0.9
+     },
+     {
+      "k": "vela",
+      "x": 800,
+      "y": 880,
+      "s_": 0.9
+     }
+    ],
+    "figs": [
+     {
+      "x": 500,
+      "h": 340,
+      "o": {
+       "cam": "#3E6A8A",
+       "pan": "#3E6A8A",
+       "largo": true,
+       "pelo": "#1E1410",
+       "piel": "#C99A6E",
+       "pose": "sit",
+       "triste": true
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Si llevas años pidiendo lo mismo…",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 50
+     },
+     {
+      "t": "ella también",
+      "y": 300,
+      "col": "or",
+      "s": 0,
+      "f": 0.6,
+      "size": 62
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Se llamaba Ana. Quería un hijo… y cada año, nada.",
+   "acto": 1,
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.5
+    }
+   ],
+   "arma": {
+    "fondo": "campo",
+    "figs": [
+     {
+      "x": 500,
+      "h": 330,
+      "o": {
+       "cam": "#3E6A8A",
+       "pan": "#3E6A8A",
+       "largo": true,
+       "pelo": "#1E1410",
+       "piel": "#C99A6E",
+       "pose": "walk",
+       "triste": true
+      },
+      "camina": [
+       860,
+       380
+      ]
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Ana",
+      "y": 160,
+      "col": "or",
+      "s": 0,
+      "f": 0,
+      "size": 70
+     },
+     {
+      "t": "Cada año: nada",
+      "y": 300,
+      "col": "blanco",
+      "s": 1,
+      "f": 0.3
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Otra mujer se burlaba de ella. Ana lloraba… y no comía.",
+   "acto": 2,
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ],
+   "arma": {
+    "fondo": "interior",
+    "props": [
+     {
+      "k": "pan",
+      "x": 500,
+      "y": 900,
+      "s_": 0.9,
+      "s": 1,
+      "f": 0.5
+     }
+    ],
+    "figs": [
+     {
+      "x": 300,
+      "h": 330,
+      "o": {
+       "cam": "#3E6A8A",
+       "pan": "#3E6A8A",
+       "largo": true,
+       "pelo": "#1E1410",
+       "piel": "#C99A6E",
+       "pose": "sit",
+       "triste": true
+      }
+     },
+     {
+      "x": 720,
+      "h": 350,
+      "o": {
+       "cam": "#B5562F",
+       "pan": "#B5562F",
+       "largo": true,
+       "pelo": "#3A2618",
+       "piel": "#D9A87A",
+       "pose": "arms",
+       "mira": -1
+      },
+      "s": 0,
+      "f": 0.2
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Se burlaban de ella",
+      "y": 160,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.2,
+      "size": 56
+     },
+     {
+      "t": "Ya ni comía",
+      "y": 300,
+      "col": "blanco",
+      "s": 1,
+      "f": 0.4
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "En el templo oró sin voz. Solo se movían sus labios.",
+   "acto": 2,
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.4
+    }
+   ],
+   "arma": {
+    "fondo": "interior",
+    "luz": true,
+    "props": [
+     {
+      "k": "vela",
+      "x": 180,
+      "y": 880,
+      "s_": 0.9
+     },
+     {
+      "k": "vela",
+      "x": 330,
+      "y": 880,
+      "s_": 0.9
+     },
+     {
+      "k": "vela",
+      "x": 670,
+      "y": 880,
+      "s_": 0.9
+     },
+     {
+      "k": "vela",
+      "x": 820,
+      "y": 880,
+      "s_": 0.9
+     }
+    ],
+    "figs": [
+     {
+      "x": 500,
+      "h": 340,
+      "o": {
+       "cam": "#3E6A8A",
+       "pan": "#3E6A8A",
+       "largo": true,
+       "pelo": "#1E1410",
+       "piel": "#C99A6E",
+       "pose": "ask",
+       "triste": true
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Oró sin voz",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.1,
+      "size": 62
+     },
+     {
+      "t": "Solo movía los labios",
+      "y": 300,
+      "col": "or",
+      "s": 1,
+      "f": 0.2,
+      "size": 54
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Pero lo peor vino después: el sacerdote creyó que estaba borracha.",
+   "acto": 3,
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ],
+   "arma": {
+    "fondo": "interior",
+    "props": [
+     {
+      "k": "vela",
+      "x": 160,
+      "y": 880,
+      "s_": 0.9
+     }
+    ],
+    "figs": [
+     {
+      "x": 340,
+      "h": 330,
+      "o": {
+       "cam": "#3E6A8A",
+       "pan": "#3E6A8A",
+       "largo": true,
+       "pelo": "#1E1410",
+       "piel": "#C99A6E",
+       "pose": "ask",
+       "triste": true
+      }
+     },
+     {
+      "x": 720,
+      "h": 360,
+      "o": {
+       "cam": "#E2D2B0",
+       "pan": "#E2D2B0",
+       "largo": true,
+       "canas": true,
+       "barba": true,
+       "pelo": "#A8A29A",
+       "piel": "#C99A6E",
+       "mira": -1,
+       "pose": "arms"
+      },
+      "s": 0,
+      "f": 0.4
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Pero lo peor…",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 58
+     },
+     {
+      "t": "«Está borracha»",
+      "y": 300,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.6,
+      "size": 60
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Ella le dijo: No, señor. He derramado mi alma delante de Dios.",
+   "acto": 3,
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.5
+    }
+   ],
+   "arma": {
+    "fondo": "interior",
+    "luz": true,
+    "props": [
+     {
+      "k": "vela",
+      "x": 160,
+      "y": 880,
+      "s_": 0.9
+     }
+    ],
+    "figs": [
+     {
+      "x": 340,
+      "h": 340,
+      "o": {
+       "cam": "#3E6A8A",
+       "pan": "#3E6A8A",
+       "largo": true,
+       "pelo": "#1E1410",
+       "piel": "#C99A6E",
+       "pose": "offer"
+      }
+     },
+     {
+      "x": 720,
+      "h": 360,
+      "o": {
+       "cam": "#E2D2B0",
+       "pan": "#E2D2B0",
+       "largo": true,
+       "canas": true,
+       "barba": true,
+       "pelo": "#A8A29A",
+       "piel": "#C99A6E",
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "«No, señor»",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.1,
+      "size": 60
+     },
+     {
+      "t": "«He derramado mi alma»",
+      "y": 300,
+      "col": "or",
+      "s": 1,
+      "f": 0.1,
+      "size": 54
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Y aquí está lo que casi nadie nota: se fue… y ya no estaba triste.",
+   "acto": 4,
+   "mus": "mayor",
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.8,
+     "g": 0.6
+    }
+   ],
+   "arma": {
+    "fondo": "amanecer",
+    "luz": true,
+    "figs": [
+     {
+      "x": 500,
+      "h": 340,
+      "o": {
+       "cam": "#3E6A8A",
+       "pan": "#3E6A8A",
+       "largo": true,
+       "pelo": "#1E1410",
+       "piel": "#C99A6E",
+       "pose": "walk"
+      },
+      "camina": [
+       300,
+       640
+      ]
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Lo que casi nadie nota",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.1,
+      "size": 52
+     },
+     {
+      "t": "Ya no estaba triste",
+      "y": 300,
+      "col": "or",
+      "s": 0,
+      "f": 0.7,
+      "size": 58
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "Todavía no tenía la respuesta… pero ya tenía paz. Después nació Samuel.",
+   "acto": 5,
+   "mus": "mayor",
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.6
+    }
+   ],
+   "arma": {
+    "fondo": "amanecer",
+    "luz": true,
+    "props": [
+     {
+      "k": "corazon",
+      "x": 740,
+      "y": 560,
+      "s_": 0.8,
+      "s": 1,
+      "f": 0.3
+     }
+    ],
+    "figs": [
+     {
+      "x": 460,
+      "h": 350,
+      "o": {
+       "cam": "#3E6A8A",
+       "pan": "#3E6A8A",
+       "largo": true,
+       "pelo": "#1E1410",
+       "piel": "#C99A6E",
+       "pose": "arms"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Sin respuesta… con paz",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.2,
+      "size": 54
+     },
+     {
+      "t": "Después: Samuel",
+      "y": 300,
+      "col": "or",
+      "s": 1,
+      "f": 0.5,
+      "size": 60
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "¿Tú llevas años pidiendo lo mismo? Escribe sí o no.",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Llevas años",
+    "pidiendo lo mismo?"
+   ]
+  }
+ ],
+ "post": "Si llevas años pidiendo lo mismo… ella también.\n\nAna quería un hijo. Cada año subía a la casa de Dios y cada año volvía igual; otra mujer se burlaba de ella, y Ana «lloraba, y no comía» (1 Samuel 1:7). Oró sin voz, solo movía los labios, y el sacerdote Elí pensó que estaba ebria. Ella respondió: «He derramado mi alma delante de Jehová» (1 Samuel 1:15).\n\nLo que casi nadie nota: todavía sin respuesta, «se fue la mujer por su camino, y comió, y no estuvo más triste» (1 Samuel 1:18). Después nació Samuel.\n\n¿Tú llevas años pidiendo lo mismo? Escribe sí o no.",
+ "hashtags": [
+  "#Fe",
+  "#Biblia",
+  "#Oración",
+  "#Esperanza"
+ ],
+ "sources": [
+  "https://www.blueletterbible.org/rvr60/1sa/1",
+  "https://biblia.com/bible/rvr60/1%20Sam%201?culture=es"
+ ],
+ "redes_textos": {
+  "facebook": "Si llevas años pidiendo lo mismo… ella también.\n\nAna quería un hijo. Cada año subía a la casa de Dios y cada año volvía igual; otra mujer se burlaba de ella, y Ana «lloraba, y no comía» (1 Samuel 1:7). Oró sin voz, solo movía los labios, y el sacerdote Elí pensó que estaba ebria. Ella respondió: «He derramado mi alma delante de Jehová» (1 Samuel 1:15).\n\nLo que casi nadie nota: todavía sin respuesta, «se fue la mujer por su camino, y comió, y no estuvo más triste» (1 Samuel 1:18). Después nació Samuel.\n\n¿Tú llevas años pidiendo lo mismo? Escribe sí o no.\n\n#Fe #Biblia #Oración #Esperanza",
+  "instagram": "Si llevas años pidiendo lo mismo… ella también.\nGuárdalo para el día que lo necesites.\n¿Tú llevas años pidiendo lo mismo? Escribe sí o no.\n#Fe #Biblia #Oración #Esperanza",
+  "youtube": {
+   "titulo": "Ana pidió lo mismo durante años… y esto pasó antes de la respuesta #Shorts",
+   "descripcion": "Ana lloraba y no comía; el sacerdote creyó que estaba ebria. Pero se fue en paz antes de la respuesta (1 Samuel 1).\n¿Llevas años pidiendo lo mismo? Escribe sí o no.\n#Fe #Biblia #Oración"
+  },
+  "tiktok": "Si llevas años pidiendo lo mismo… ella también. ¿Te pasa? Escribe sí o no. #fe #biblia #oracion #esperanza"
+ }
+}

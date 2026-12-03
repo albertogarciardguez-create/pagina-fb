@@ -1026,7 +1026,7 @@ V2.libre = (i, r, t) => { dia(t); const gl = g.createRadialGradient(500, 500, 20
 
 // ---- V2.arma: escena armada con datos (sc.arma) para no escribir una función por tema ----
 // arma: {fondo: dia|noche|atardecer|amanecer|interior|ciudad|ring|campo|desierto, luz, figs:[{x, y, h, o:{fig}, guantes, s, f, camina:[x0,x1], cae:{s,f,dur}, sube:{s,f}}],
-//  props:[{k: manantial (agua con ondas)|pan|pez|roca|corazon|flor (nochebuena, color)|maceta|volcan {corte, nieve, color, erup:{s,f,dur}}|botella {t, color, nivel}|caja {t, banda}|burbujas {n,w,h,color}|milpa {n,dx}|planeta {r,color}|capas|bandeja|gotero|lista|escalera|cinturon|gente|cuerdas|campana|luna|sol|canasta, x, y, s, items, n, s_, f}],
+//  props:[{k: bambu {alto, n, dx, w, dur (crece)}|raices {w, prof, dur}|manantial (agua con ondas)|pan|pez|roca|corazon|flor (nochebuena, color)|maceta|volcan {corte, nieve, color, erup:{s,f,dur}}|botella {t, color, nivel}|caja {t, banda}|burbujas {n,w,h,color}|milpa {n,dx}|planeta {r,color}|capas|bandeja|gotero|lista|escalera|cinturon|gente|cuerdas|campana|luna|sol|canasta, x, y, s, items, n, s_, f}],
 //  carteles:[{t, x, y, col: or|blanco|rojo|marino|mostaza|verde|gris, size, s, f, tacha:{s,f}}], contador:{de, a, x, y, pre, suf, s, f, dur, col}}
 const ACOL = { or: OR, blanco: C.blanco, rojo: C.rojo, marino: C.marino, mostaza: C.mostaza, verde: C.verde, gris: C.gris, teal: C.teal };
 const ATC = c => (c === 'blanco' || c === 'mostaza' || !c) ? '#222' : '#FFF8EC';
@@ -1163,7 +1163,17 @@ function zorraP(x, y, s, sd, t, p) { g.save(); g.translate(x, y); g.scale(p.mira
   [-60, -25, 30, 62].forEach((lx, j) => papel(rectP(lx * s, -62 * s, 16 * s, 62 * s), '#3A2618', sd + 3 + j, { amt: 1, sb: 2 })); papel(ellP(0, -95 * s, 98 * s, 50 * s, 28), O, sd + 2, { amt: 2 });
   papel([[70 * s, -160 * s], [165 * s, -115 * s], [80 * s, -80 * s]], O, sd + 10, { amt: 1.5 }); papel([[74 * s, -158 * s], [84 * s, -210 * s], [106 * s, -148 * s]], O2, sd + 11, { amt: 1 });
   papel([[100 * s, -146 * s], [122 * s, -196 * s], [132 * s, -134 * s]], O2, sd + 12, { amt: 1 }); papel(circP(163 * s, -115 * s, 9 * s), '#222', sd + 13, { amt: 0.5, sb: 0 }); papel(circP(108 * s, -128 * s, 7 * s), '#222', sd + 14, { amt: 0.5, sb: 0 }); g.restore(); }
+// bambú (crece de 0 a alto en dur s) y raíces bajo tierra (corte transversal)
+function bambuP(x, y, s, sd, t, p, t0) { const n = p.n || 1, dx = (p.dx || 70) * s, A = (p.alto || 700) * s, d = p.dur ? Math.min(1, Math.max(0, (t - t0) / p.dur)) : 1, e = 1 - Math.pow(1 - d, 3), hh = Math.max(30 * s, A * e);
+  for (let k = 0; k < n; k++) { const cx = x + (k - (n - 1) / 2) * dx, h = hh * (1 - 0.12 * (k % 2)), w = (p.w || 26) * s, sw = Math.sin(t * 1.3 + k) * 4 * s, seg = 90 * s, ns = Math.max(1, Math.ceil(h / seg));
+    for (let j = 0; j < ns; j++) { const y0 = y - j * seg, y1 = Math.max(y - h, y0 - seg), o = sw * j / ns; papel([[cx - w / 2 + o, y0], [cx - w / 2 + o, y1], [cx + w / 2 + o, y1], [cx + w / 2 + o, y0]], ['#6E9A3E', '#7BAA48'][j % 2], sd + k * 40 + j, { amt: 1, sb: 2 }); papel(rectP(cx - w / 2 - 3 * s + o, y1 - 2 * s, w + 6 * s, 7 * s), '#4F7A2C', sd + k * 40 + j + 20, { amt: 0.5, sb: 0 }); }
+    const tx = cx + sw; [[-1, 0.0], [1, 0.12], [-1, 0.3], [1, 0.45]].forEach(([dr, f], q) => { const ly = y - h + 20 * s + f * Math.min(h, 300 * s); papel([[tx, ly], [tx + dr * 95 * s, ly - 26 * s], [tx + dr * 20 * s, ly + 10 * s]], ['#5E8C3A', '#6FA046'][q % 2], sd + k * 40 + 30 + q, { amt: 1, sb: 0 }); }); } }
+function raicesP(x, y, s, sd, t, p, t0) { const d = p.dur ? Math.min(1, Math.max(0, (t - t0) / p.dur)) : 1, w = (p.w || 900) * s, prof = (p.prof || 420) * s;
+  papel(rectP(x - w / 2, y, w, prof + 40), '#5A3E26', sd, { amt: 3 }); for (let k = 0; k < 14; k++) papel(circP(x - w / 2 + rnd(k + 90) * w, y + 30 + rnd(k + 91) * prof, 6 + rnd(k + 92) * 8), '#4A321E', sd + 1 + k, { amt: 1, sb: 0 });
+  g.strokeStyle = '#E8D3A0'; g.lineCap = 'round'; const R = (x0, y0, ang, len, wd, lv, k) => { const L = len * d; const x1 = x0 + Math.cos(ang) * L, y1 = y0 + Math.sin(ang) * L; g.lineWidth = wd; g.beginPath(); g.moveTo(x0, y0); g.quadraticCurveTo((x0 + x1) / 2 + Math.sin(k) * 20 * s, (y0 + y1) / 2, x1, y1); g.stroke(); if (lv > 0) { R(x1, y1, ang - 0.5, len * 0.6, wd * 0.65, lv - 1, k + 1); R(x1, y1, ang + 0.45, len * 0.55, wd * 0.65, lv - 1, k + 2); } };
+  for (let k = 0; k < 5; k++) R(x + (k - 2) * 18 * s, y, Math.PI / 2 + (k - 2) * 0.45, prof * 0.55, 9 * s, 3, k * 3); }
 function extraP(p, s, sd, t, i, t0) { const x = p.x, y = p.y;
+  if (p.k === 'bambu') { bambuP(x, y, s, sd, t, p, t0); return true; } if (p.k === 'raices') { raicesP(x, y, s, sd, t, p, t0); return true; }
   if (p.k === 'muro') muroP(x, y, s, sd, t, p, i, t0); else if (p.k === 'guitarra') guitarraP(x, y, s, sd); else if (p.k === 'iglesia') iglesiaP(x, y, s, sd, p); else if (p.k === 'alambre') alambreP(x, y, s, sd, p);
   else if (p.k === 'sacos') sacosP(x, y, s, sd, p); else if (p.k === 'vela') velaP(x, y, s, sd, t); else if (p.k === 'notas') notasP(x, y, s, sd, t, p); else if (p.k === 'copa') copaP(x, y, s, sd);
   else if (p.k === 'espada') espadaP(x, y, s, sd);

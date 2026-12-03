@@ -425,6 +425,23 @@ def el_plato(p, T, s, bg, o):  # plato servido con tenedor y cuchillo (restauran
 
 
 # ---- marcas encima ----
+def el_luna(p, T, s, bg, o):  # luna llena con cráteres
+    p.pieza(T(circ(50, 50, 40)), o.get("color", "#F2E6B8"))
+    for cx, cy, r in ((36, 38, 8), (60, 58, 10), (58, 32, 5), (38, 64, 6)):
+        p.pieza(T(circ(cx, cy, r)), "#DCCB92", sombra=False)
+
+
+def el_estrella(p, T, s, bg, o):  # estrella fugaz con estela
+    for k, (w, c) in enumerate(((14, "#F6D58A"), (9, "#F2C14E"))):
+        p.pieza(T(barra((10 + k * 6, 88 - k * 4), (52, 48), w)), c, sombra=False)
+    pts = []
+    for k in range(10):
+        a = -math.pi / 2 + k * math.pi / 5
+        r = 26 if k % 2 == 0 else 11
+        pts.append((64 + r * math.cos(a), 38 + r * math.sin(a)))
+    p.pieza(T(pts), o.get("color", "#F2C14E"))
+
+
 def mk_prohibido(p, T, s, bg, o):
     pts_o, pts_i = circ(50, 50, 48, 48), circ(50, 50, 39, 48)
     anillo = Image.new("L", p.im.size, 0)
