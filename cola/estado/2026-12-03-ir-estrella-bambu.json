@@ -1,0 +1,17 @@
+{
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "29352255017734710",
+   "url": "https://www.facebook.com/reel/29352255017734710",
+   "programado": true,
+   "fecha": "2026-12-03 05:37"
+  },
+  "youtube": {
+   "omitido": "faltan secretos: IR_YT_REFRESH"
+  }
+ },
+ "aviso": "[diorama] AVISO: el video salió con la voz de prueba (kokoro), no con la de ElevenLabs.",
+ "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-03-ir-estrella-bambu.mp4",
+ "actualizado": "2026-12-03 05:37"
+}
