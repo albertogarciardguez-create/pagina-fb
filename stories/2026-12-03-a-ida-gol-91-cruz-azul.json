@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-03-a-ida-gol-91-cruz-azul",
+ "header": "LIGUILLA · APERTURA 2026",
+ "voice": "em_alex",
+ "kind": "noticia",
+ "captionMode": "words",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "scenes": [
+  {
+   "type": "headline",
+   "bg": "91'",
+   "gap": 0.12,
+   "say": "¿Qué necesita Cruz Azul para llegar a la final? Un gol en el minuto noventa y uno… lo cambió todo.",
+   "captions": [
+    "¿Qué <em>necesita</em>",
+    "Cruz Azul",
+    "para llegar",
+    "a la <em>final</em>?",
+    "Un gol",
+    "en el minuto <em>91</em>…",
+    "lo cambió <em>todo</em>."
+   ],
+   "tag": "SEMIFINAL · IDA",
+   "title": "¿Qué necesita\nCruz Azul?",
+   "sub": "Un gol al 91' cambió la serie"
+  },
+  {
+   "type": "scoreboard",
+   "bg": "2-1",
+   "gap": 0.12,
+   "say": "Toluca lo pasaba por encima en el Nemesio Diez. Paulinho al nueve… Nico Castro al cuarenta y cinco… y al noventa y uno, Ibáñez descuenta.",
+   "captions": [
+    "<em>Toluca</em>",
+    "lo pasaba por encima",
+    "en el Nemesio Diez.",
+    "<em>Paulinho</em> al 9…",
+    "Nico <em>Castro</em> al 45…",
+    "y al <em>91</em>,",
+    "<em>Ibáñez</em> descuenta."
+   ],
+   "tag": "IDA · NEMESIO DIEZ",
+   "home": "TOLUCA",
+   "away": "CRUZ AZUL",
+   "goals": [
+    {
+     "side": "home",
+     "at": 0.3
+    },
+    {
+     "side": "home",
+     "at": 0.58
+    },
+    {
+     "side": "away",
+     "at": 0.9
+    }
+   ],
+   "note": "FINAL:",
+   "noteHL": "TOLUCA 2-1"
+  },
+  {
+   "type": "headline",
+   "bg": "=",
+   "gap": 0.12,
+   "say": "¿Por qué pesa tanto ese gol? Porque si el global queda empatado… pasa Cruz Azul, por ser segundo de la tabla.",
+   "captions": [
+    "¿Por qué <em>pesa</em>",
+    "tanto ese gol?",
+    "Porque si el global",
+    "queda <em>empatado</em>…",
+    "pasa <em>Cruz Azul</em>,",
+    "por ser <em>segundo</em>",
+    "de la tabla."
+   ],
+   "tag": "LA REGLA",
+   "title": "Si empatan,\npasa Cruz Azul",
+   "sub": "Mejor lugar en la tabla general"
+  },
+  {
+   "type": "stats",
+   "gap": 0.12,
+   "say": "Así que el sábado, en el Banorte, a Cruz Azul le basta ganar por un gol. A Toluca… le basta no perder.",
+   "captions": [
+    "Así que el <em>sábado</em>,",
+    "en el Banorte,",
+    "a Cruz Azul",
+    "le basta ganar",
+    "por <em>1 gol</em>.",
+    "A Toluca…",
+    "le basta <em>no perder</em>."
+   ],
+   "bg": "+1",
+   "items": [
+    {
+     "n": "+1",
+     "label": "CRUZ AZUL",
+     "color": "green"
+    },
+    {
+     "n": "=",
+     "label": "TOLUCA",
+     "color": "ink"
+    }
+   ]
+  },
+  {
+   "type": "headline",
+   "bg": "!",
+   "gap": 0.12,
+   "say": "Y ojo… hoy en la noche Chivas visita a Rayados. Y a Chivas, que terminó primero, también le sirve el empate global.",
+   "captions": [
+    "Y <em>ojo</em>…",
+    "hoy en la noche",
+    "<em>Chivas</em> visita",
+    "a <em>Rayados</em>.",
+    "Y a Chivas,",
+    "que terminó <em>primero</em>,",
+    "también le sirve",
+    "el <em>empate</em> global."
+   ],
+   "tag": "HOY · IDA EN EL BBVA",
+   "title": "Rayados vs\nChivas, hoy",
+   "sub": "8:00 pm Juárez · 9:00 pm centro"
+  },
+  {
+   "type": "question",
+   "gap": 0.3,
+   "say": "Entonces dime… ¿Cruz Azul le da la vuelta en el Banorte? Sí o no. ¡Te leo en los comentarios!",
+   "captions": [
+    "Entonces <em>dime</em>…",
+    "¿Cruz Azul",
+    "le da <em>la vuelta</em>",
+    "en el Banorte?",
+    "¿<em>Sí</em> o <em>no</em>?",
+    "¡Te leo",
+    "en los comentarios!"
+   ],
+   "pre": "VUELTA: SÁBADO 5 · ESTADIO BANORTE",
+   "q": "¿CRUZ AZUL LE DA\nLA VUELTA?",
+   "opts": [
+    "SÍ",
+    "NO"
+   ]
+  }
+ ],
+ "post": "Un gol al minuto 91 cambió toda la serie.\n\nToluca le ganó 2-1 a Cruz Azul en la ida (Paulinho y Nico Castro; descontó Ibáñez al 91). Como Cruz Azul terminó segundo, si el global queda empatado pasa él: el sábado en el Banorte le basta ganar por un gol. Toluca necesita no perder. Y hoy: Rayados vs Chivas en el BBVA.\n\n¿Cruz Azul le da la vuelta? Sí o no 👇",
+ "hashtags": [
+  "#LigaMX",
+  "#Liguilla",
+  "#CruzAzul",
+  "#Toluca"
+ ],
+ "sources": [
+  "https://www.clarosports.com/futbol/liga-mx/toluca-pega-primero-ante-cruz-azul-y-toma-ventaja-antes-de-dividir-a-su-equipo-por-la-copa-intercontinental/",
+  "https://codigoqro.mx/nota/deportes/2026/12/02/toluca-vence-campeon-cruz-azul-ida-semifinal-apertura-2026",
+  "https://www.elimparcial.com/deporte/2026/12/02/toluca-vs-cruz-azul-en-vivo-sigue-el-minuto-a-minuto-de-la-semifinal-de-ida-del-apertura-2026-de-la-liga-mx/",
+  "https://www.unotv.com/deportes/semifinales-de-liga-mx-2026-fechas-y-horarios-para-el-cruz-azul-vs-toluca-y-el-chivas-vs-rayados/",
+  "https://www.tudn.com/futbol/partidos-hoy-jueves-3-diciembre-2026-liguilla-apertura-2026-y-mundial-sub-17"
+ ],
+ "redes_textos": {
+  "facebook": "Un gol al minuto 91 cambió toda la serie.\n\nToluca le ganó 2-1 a Cruz Azul en la ida (Paulinho y Nico Castro; descontó Ibáñez al 91). Como Cruz Azul terminó segundo, si el global queda empatado pasa él: el sábado en el Banorte le basta ganar por un gol. Toluca necesita no perder. Y hoy: Rayados vs Chivas en el BBVA.\n\n¿Cruz Azul le da la vuelta? Sí o no 👇\n\n#LigaMX #Liguilla #CruzAzul #Toluca",
+  "instagram": "Un gol al 91 cambió la semifinal: a Cruz Azul ahora le basta ganar por uno en el Banorte. ¿Le da la vuelta? Mándaselo a tu compa de la Máquina.\n\n#LigaMX #Liguilla #CruzAzul #Toluca",
+  "youtube": {
+   "titulo": "¿Qué necesita Cruz Azul para eliminar a Toluca? #Shorts",
+   "descripcion": "Toluca ganó 2-1 la ida, pero el gol de Ibáñez al 91 cambió la serie: a Cruz Azul le basta ganar por uno en el Banorte.\n#LigaMX #CruzAzul #Toluca"
+  },
+  "tiktok": "El gol del 91 que cambió la semifinal: a Cruz Azul le basta ganar por uno. ¿Le da la vuelta? #LigaMX #Liguilla #CruzAzul #Toluca"
+ }
+}

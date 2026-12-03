@@ -1,0 +1,337 @@
+{
+ "id": "2026-12-03-b-polemica-robo-semis-2024",
+ "header": "ROBOS DE LIGUILLA · #1",
+ "voice": "em_alex",
+ "kind": "noticia",
+ "captionMode": "words",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "scenes": [
+  {
+   "type": "headline",
+   "bg": "?",
+   "gap": 0.12,
+   "say": "Este es uno de los robos más polémicos de la Liguilla… o no. Al final, tú decides.",
+   "captions": [
+    "Este es",
+    "uno de los <em>robos</em>",
+    "más polémicos",
+    "de la <em>Liguilla</em>…",
+    "o <em>no</em>.",
+    "Al final,",
+    "<em>tú</em> decides."
+   ],
+   "tag": "ROBOS DE LIGUILLA #1",
+   "title": "¿Robo\no penal?",
+   "sub": "Semifinal · Apertura 2024"
+  },
+  {
+   "type": "scoreboard",
+   "bg": "0-0",
+   "gap": 0.12,
+   "say": "Semifinal de vuelta: Cruz Azul contra América. La ida fue cero a cero… y en la vuelta, América se pone tres a uno.",
+   "captions": [
+    "Semifinal",
+    "de <em>vuelta</em>,",
+    "Cruz Azul",
+    "contra <em>América</em>.",
+    "La ida fue <em>0-0</em>…",
+    "y en la vuelta,",
+    "el América",
+    "se pone <em>3-1</em>."
+   ],
+   "tag": "SEMIFINAL DE VUELTA · 2024",
+   "home": "CRUZ AZUL",
+   "away": "AMÉRICA",
+   "goals": [
+    {
+     "side": "away",
+     "at": 0.55
+    },
+    {
+     "side": "away",
+     "at": 0.68
+    },
+    {
+     "side": "home",
+     "at": 0.78
+    },
+    {
+     "side": "away",
+     "at": 0.9
+    }
+   ],
+   "note": "IDA:",
+   "noteHL": "0-0"
+  },
+  {
+   "type": "headline",
+   "bg": "3-3",
+   "gap": 0.12,
+   "say": "Pero Cruz Azul revive: Fernández al ochenta, Morales al ochenta y seis. ¡Tres a tres! Y así… pasaba Cruz Azul.",
+   "captions": [
+    "Pero Cruz Azul",
+    "<em>revive</em>:",
+    "<em>Fernández</em> al 80,",
+    "<em>Morales</em> al 86.",
+    "¡<em>3-3</em>!",
+    "Y así…",
+    "pasaba <em>Cruz Azul</em>."
+   ],
+   "tag": "LA REMONTADA",
+   "title": "3-3: pasaba\nCruz Azul",
+   "sub": "Mejor lugar en la tabla"
+  },
+  {
+   "type": "board",
+   "bg": "!",
+   "gap": 0.12,
+   "view": "top",
+   "title": "LA JUGADA",
+   "say": "Pero ya casi en el final, Érick Sánchez entra al área… Rotondi lo empuja… y Adonai Escobedo marca penal.",
+   "captions": [
+    "Pero ya casi",
+    "en el <em>final</em>,",
+    "Érick <em>Sánchez</em>",
+    "entra al área…",
+    "<em>Rotondi</em>",
+    "lo empuja…",
+    "y el árbitro",
+    "marca <em>penal</em>."
+   ],
+   "team": [
+    {
+     "id": "ES",
+     "x": 64,
+     "y": 38
+    },
+    {
+     "id": "AG",
+     "x": 42,
+     "y": 30
+    },
+    {
+     "id": "ZE",
+     "x": 84,
+     "y": 34
+    },
+    {
+     "id": "MC",
+     "x": 50,
+     "y": 46
+    }
+   ],
+   "rival": [
+    {
+     "id": "R1",
+     "x": 50,
+     "y": 3
+    },
+    {
+     "id": "RO",
+     "label": "ROT",
+     "x": 74,
+     "y": 26
+    },
+    {
+     "id": "R2",
+     "x": 36,
+     "y": 20
+    },
+    {
+     "id": "R3",
+     "x": 46,
+     "y": 10
+    }
+   ],
+   "ball": "ES",
+   "steps": [
+    {
+     "at": 0.2,
+     "pos": {
+      "ES": [
+       60,
+       11
+      ]
+     },
+     "arrows": [
+      {
+       "from": "ES",
+       "to": [
+        60,
+        11
+       ],
+       "kind": "run"
+      }
+     ]
+    },
+    {
+     "at": 0.45,
+     "pos": {
+      "RO": [
+       68,
+       14
+      ]
+     },
+     "arrows": [
+      {
+       "from": "RO",
+       "to": [
+        68,
+        14
+       ],
+       "kind": "press"
+      }
+     ]
+    },
+    {
+     "at": 0.75,
+     "zone": {
+      "x": 52,
+      "y": 4,
+      "w": 30,
+      "h": 14,
+      "label": "PENAL",
+      "color": "red"
+     },
+     "zoneHold": true,
+     "hit": true
+    }
+   ]
+  },
+  {
+   "type": "scoreboard",
+   "bg": "4-3",
+   "gap": 0.12,
+   "say": "Rodrigo Aguirre lo cobra en el agregado… cuatro a tres. Cruz Azul, eliminado.",
+   "captions": [
+    "Rodrigo <em>Aguirre</em>",
+    "lo cobra",
+    "en el agregado…",
+    "<em>4-3</em>.",
+    "Cruz Azul,",
+    "<em>eliminado</em>."
+   ],
+   "tag": "TIEMPO AGREGADO",
+   "home": "CRUZ AZUL",
+   "away": "AMÉRICA",
+   "goals": [
+    {
+     "side": "home",
+     "at": 0.0
+    },
+    {
+     "side": "home",
+     "at": 0.0
+    },
+    {
+     "side": "home",
+     "at": 0.0
+    },
+    {
+     "side": "away",
+     "at": 0.0
+    },
+    {
+     "side": "away",
+     "at": 0.0
+    },
+    {
+     "side": "away",
+     "at": 0.0
+    },
+    {
+     "side": "away",
+     "at": 0.4
+    }
+   ],
+   "note": "GLOBAL:",
+   "noteHL": "AMÉRICA 4-3"
+  },
+  {
+   "type": "stats",
+   "gap": 0.12,
+   "say": "Para el cruzazulino, fue un robo: contacto mínimo y otro partido turbio. Para el americanista: empujón claro… y penal.",
+   "captions": [
+    "Para el <em>cruzazulino</em>,",
+    "fue un <em>robo</em>:",
+    "contacto mínimo",
+    "y otro partido turbio.",
+    "Para el <em>americanista</em>:",
+    "empujón claro…",
+    "y <em>penal</em>."
+   ],
+   "bg": "A/B",
+   "items": [
+    {
+     "n": "A",
+     "label": "FUE ROBO",
+     "color": "red"
+    },
+    {
+     "n": "B",
+     "label": "SÍ ERA PENAL",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "headline",
+   "bg": "VAR",
+   "gap": 0.12,
+   "say": "¿Y el experto? García Orozco dijo: sí era penal… pero venía de una reanudación que se debió repetir.",
+   "captions": [
+    "¿Y el <em>experto</em>?",
+    "García Orozco dijo:",
+    "<em>sí era</em> penal…",
+    "pero venía",
+    "de una <em>reanudación</em>",
+    "que se debió",
+    "<em>repetir</em>."
+   ],
+   "tag": "EL ANÁLISIS ARBITRAL",
+   "title": "Sí era penal…\npero",
+   "sub": "Roberto García Orozco · Claro Sports"
+  },
+  {
+   "type": "question",
+   "gap": 0.3,
+   "say": "Ahora tú… ¿fue robo? Sí o no. ¡Te leo en los comentarios!",
+   "captions": [
+    "Ahora <em>tú</em>…",
+    "¿fue <em>robo</em>?",
+    "¿<em>Sí</em> o <em>no</em>?",
+    "¡Te leo",
+    "en los comentarios!"
+   ],
+   "pre": "CRUZ AZUL 3-4 AMÉRICA · SEMIFINAL 2024",
+   "q": "¿FUE ROBO?",
+   "opts": [
+    "SÍ",
+    "NO"
+   ]
+  }
+ ],
+ "post": "¿Robo o penal? Cruz Azul pasaba a la final… hasta el último minuto.\n\nSemifinal del Apertura 2024: ida 0-0. En la vuelta, el América ganaba 3-1 y Cruz Azul empató 3-3 al 86, resultado con el que avanzaba por su lugar en la tabla. Ya en el final, Adonai Escobedo marcó penal de Rotondi sobre Érick Sánchez y Rodrigo Aguirre lo convirtió en el agregado: 4-3. Roberto García Orozco dijo en Claro Sports que el penal sí era, pero que la jugada nació de una reanudación que debió repetirse.\n\n¿Fue robo? Sí o no 👇",
+ "hashtags": [
+  "#LigaMX",
+  "#Liguilla",
+  "#CruzAzul",
+  "#América"
+ ],
+ "sources": [
+  "https://www.elfinanciero.com.mx/deportes/2024/12/08/cruz-azul-vs-america-semifinales-vuelta-apertura-2024-liga-mx-donde-ver-en-vivo-resultado/",
+  "https://larepublica.pe/agencias/2024/12/08/america-elimina-con-drama-al-cruz-azul-y-avanza-a-la-final-del-futbol-mexicano-750317",
+  "https://www.clarosports.com/futbol/liga-mx/fue-correcto-el-arbitraje-de-adonai-escobedo-en-el-cruz-azul-vs-america-el-analisis-de-roberto-garcia-orozco/",
+  "https://espndeportes.espn.com/futbol/mexico/nota/_/id/14545494/cruz-azul-jugadores-reclaman-adonai-escobedo-arbitraje-polemicas"
+ ],
+ "redes_textos": {
+  "facebook": "¿Robo o penal? Cruz Azul pasaba a la final… hasta el último minuto.\n\nSemifinal del Apertura 2024: ida 0-0. En la vuelta, el América ganaba 3-1 y Cruz Azul empató 3-3 al 86, resultado con el que avanzaba. Ya en el final, Adonai Escobedo marcó penal de Rotondi sobre Érick Sánchez y Rodrigo Aguirre lo metió en el agregado: 4-3. Roberto García Orozco dijo que el penal sí era, pero que la jugada nació de una reanudación que debió repetirse.\n\n¿Fue robo? Sí o no 👇\n\n#LigaMX #Liguilla #CruzAzul #América",
+  "instagram": "Cruz Azul pasaba a la final… y un penal en el agregado lo dejó fuera. ¿Robo o penal? Mándaselo a tu amigo americanista.\n\n#LigaMX #Liguilla #CruzAzul #América",
+  "youtube": {
+   "titulo": "¿Le robaron la final a Cruz Azul? El penal del América en 2024 #Shorts",
+   "descripcion": "Semifinal Apertura 2024: Cruz Azul empató 3-3 y pasaba… hasta el penal de Rotondi sobre Érick Sánchez. ¿Fue robo?\n#CruzAzul #ClubAmérica #LigaMX"
+  },
+  "tiktok": "Cruz Azul pasaba a la final… hasta el penal del agregado. ¿Fue robo? Sí o no #CruzAzul #ClubAmérica #LigaMX #Liguilla"
+ }
+}
