@@ -26,7 +26,10 @@ def _tokens(linea):
     for parte in re.split(r"(<em>.*?</em>)", linea):
         em = parte.startswith("<em>")
         for w in re.sub(r"</?em>", "", parte).split():
-            out.append((w, em))
+            if out and re.fullmatch(r"[.,;:!?¡¿…»)\]]+", w) and not w.startswith(("¡", "¿")):
+                out[-1] = (out[-1][0] + w, out[-1][1])  # la puntuación va pegada a la palabra anterior
+            else:
+                out.append((w, em))
     return out
 
 
