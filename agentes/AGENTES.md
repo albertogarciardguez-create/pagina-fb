@@ -24,6 +24,34 @@ Columnas: A Fecha (AAAA-MM-DD) · B Hora (HH:MM, Ciudad Juárez) · C Página (`
 - Nunca pongas tokens ni llaves en el repositorio, en la hoja ni en mensajes. Los secretos viven solo en GitHub.
 - Clona con `git clone --depth 30 https://github.com/albertogarciardguez-create/pagina-fb ~/pagina-fb` (tiempo de espera generoso) y corre `bash setup.sh` antes de generar.
 
+## ⚠️ PLAN 4 DIC 2026 — manda sobre todo lo demás de esta guía y sobre el prompt de tu tarea
+
+**Diagnóstico (capturas de Alberto, 4 dic):**
+- **Facebook dejó de repartir.** SF: 5,821 vistas en 28 días (−49 %); desde el 21 nov casi cero y desde el 27 nov cada publicación tiene 0–2 impresiones. La página NO tiene infracciones y las recomendaciones están activas: no es castigo, es que publicamos 6 piezas al día (noticias en foto de Europa, posts de foto) que nadie toca y Facebook aprendió a no mostrarlas. IR: 211 publicaciones en 28 días, ~40 vistas y 0.13 seguidores por pieza; monetización de IR: “no cumple los requisitos”.
+- **Lo que sí da vistas:** TikTok SF “Medio Toluca se va a Qatar… y el otro medio juega la vuelta” = **26 K** (Liguilla + conflicto + lista concreta de nombres). TikTok IR: el 3D cinematográfico = **31.4 K** y 572. YouTube Shorts IR: leyendas del deporte que lo tenían todo en contra (Viegavani 1.9 K, Kobe 1 K, Jordan 1 K), “¿qué pasaría si…?” (piso 100, elevador, arroz y celular ≈1 K), Starship 1.3 K, Interestelar 934. **Lo que no:** frases estoicas sueltas (14–200), noticias en foto (0), posts de foto (0).
+- **Portadas vacías:** en TikTok casi todos los videos de 2–150 vistas tienen de primer cuadro un fondo vacío (cielo, papel liso, negro). Sin gancho escrito en el cuadro 0 nadie se detiene.
+
+**Decisiones (desde el 4 dic):**
+1. **Volumen: 2 reels al día por página y nada más.** Quedan SUSPENDIDOS: `SF · Noticia deportiva`, `IR · Noticia del día` y `Post foto` (las dos páginas). Aunque la hoja diga “Sí”, no se producen: en Estado escribe `Suspendido (plan 4 dic)`. El planeador ya no los pone. Horarios que quedan: SF 13:15 y 19:00; IR 12:00 y 20:00.
+2. **Formatos que se planean desde la semana del 8 dic** (los demás de la tabla de abajo quedan fuera salvo que Alberto los pida):
+
+| Página | Formato | Duración | Qué es | Gancho 0–2 s |
+|---|---|---|---|---|
+| SF | **SF · Liguilla** / **SF · Polémica** (13:15) | 30–40 s | Como el de 26 K: el conflicto en una frase y la **lista concreta en pantalla** (quién se va, quién juega, qué necesita, cifras). Solo Liga MX, Selección y FC Juárez: nada de ligas europeas. | “Medio Toluca se va a Qatar… y el otro medio juega la vuelta.” |
+| SF | **SF · Leyenda** (19:00) — reemplaza “El día que…” | 45–60 s | Historia real de un futbolista o equipo que lo tenía todo en contra (rechazado, sin dinero, una injusticia), estilo “Hilos del Tiempo”: cada escena con año y lugar, una cifra grande, giro final y cierre de serie. Mexicanos y Liga MX primero. Verificado con 2 fuentes. | Contraste imposible: “Lo rechazaron 3 veces… y terminó en un Mundial.” |
+| SF | **SF · Pizarra F7** (viernes 19:00) | 50–60 s | Igual que antes; cierra con “El libro completo de jugadas está en el enlace del perfil”. | Igual que antes. |
+| IR | **IR · ¿Qué pasaría si…?** (12:00, alterna) | 35–45 s | Situación imposible o dato curioso con giro (como “No subas al piso 100”, el elevador, el arroz y el celular). Datos verificados; si es hipotético, se dice. | “Imagina un elevador que nunca se detiene…” |
+| IR | **IR · Historia detrás** (12:00, alterna) | 35–50 s | Se queda (canciones, símbolos, tradiciones; diciembre: villancicos, Posadas, Guadalupe). | Igual que antes. |
+| IR | **IR · Leyenda** (20:00, L-M-V) | 45–60 s | Leyendas del deporte que NO son fútbol (básquet, box, F1, tenis) o personajes reales rechazados que ganaron: Kobe, Jordan, Canelo… Verificado. | “Rechazaron a Michael Jordan… y el entrenador tenía razón.” |
+| IR | **IR · Historia estrella** (20:00, M-J-S-D) | 61–75 s | Sigue la prueba A/B; si hay imágenes de Alberto, va en 3D/imágenes (es lo que ganó 31.4 K). | Igual que antes. |
+
+   Fuera: frases estoicas sueltas, “Fe que consuela” con “escribe amén” y cualquier tema de tecnología en foto.
+3. **Cuadro 0 obligatorio (se revisa en el preview antes del commit):** el primer cuadro muestra el **gancho escrito grande (máx. 7 palabras, 2 líneas)** sobre el personaje u objeto principal. Nunca fondo vacío, cielo solo ni negro. En diorama/papel/infografía/iso: la escena 1 lleva `titles`/`titulo`/`tag` con `at: 0` y la figura principal visible desde el inicio. Si el cuadro 0 de `revision.png` no tiene el gancho, se corrige antes de publicar.
+4. **Cierre único, sin pedir interacción:** prohibido “escribe amén”, “comparte”, “etiqueta a”, “dale like” (Facebook baja el alcance de las páginas que lo hacen, también si va en el audio). El cierre es una pregunta fácil A/B + **gancho de serie** (“Mañana: el portero que nadie quería…”), y la última imagen conecta con la primera para que el video se repita.
+5. **Ritmo:** cambio visual cada 1.5–2.5 s y una etiqueta de contexto arriba (año, lugar, “LIGUILLA · VUELTA”) en las escenas que cambian de momento.
+6. **Dinero que se activa esta semana:** el **Libro de Jugadas F7** ya se genera (`python3 libro/build_libro.py`, 31 páginas). Cuando Alberto cargue la liga de pago en `config/ligas.json`, va en el post de la Pizarra y en el perfil; nunca dentro del video. Estrellas de Facebook en SF: solo en la Pizarra y en la Leyenda del viernes, una frase al final.
+7. **Medición de la semana 5–11 dic** (la revisa el Radar del viernes 11): impresiones > 0 en todas las publicaciones de FB desde el 6 dic, mediana de vistas por reel y seguidores nuevos por publicación. Si el 11 dic SF sigue con < 50 vistas por reel en FB, Facebook se queda solo con la estrella y el resto se prioriza para TikTok y YouTube.
+
 ## Objetivo número 1: MONETIZAR — plan de choque (desde el 27 nov 2026)
 
 **Diagnóstico (datos del 28 oct al 26 nov 2026):**
@@ -90,21 +118,16 @@ Cada publicación se mide en FB, IG y YouTube (TikTok no da datos sin auditoría
 - Un formato con mediana por debajo de la de su página **dos semanas seguidas** (≥4 publicaciones) se deja de planear. Un video que pase de 3× la mediana se convierte en **serie** (parte 2, mismo tipo de tema) en la semana siguiente.
 - Los agentes diarios copian la **estructura y el tipo de gancho** del Top 5 (no el tema).
 
-## Horarios (Ciudad Juárez) — 6 piezas al día + 2 noticias de IR + 3 noticias de SF
+## Horarios (Ciudad Juárez) — desde el 4 dic: 4 reels al día (2 por página), nada más
 
 | Franja | Facebook / YouTube | Instagram | TikTok |
 |---|---|---|---|
-| IR · Noticia del día #1 (solo FB) | 10:00 | – | – |
-| SF · Post foto (solo FB) | 10:30 | – | – |
-| IR · Historia detrás / Fe que consuela | 12:00 | 12:00 | 12:00 |
-| SF · Noticia deportiva #1 (solo FB) | 11:30 | – | – |
-| SF · Liguilla / noticia | 13:15 | 12:30 | 14:00 |
-| SF · Noticia deportiva #2 (solo FB) | 15:30 | – | – |
-| IR · Post foto (solo FB) | 15:00 | – | – |
-| IR · Noticia del día #2 (solo FB) | 17:30 | – | – |
-| SF · Noticia deportiva #3 (solo FB) | 17:30 | – | – |
-| SF · Estrella (El día que / Polémica / Trivia / Pizarra viernes) | 19:00 | 19:00 | 19:00 |
-| IR · Historia estrella | 20:00 | 19:30 | 20:00 |
+| IR · ¿Qué pasaría si…? / Historia detrás | 12:00 | 12:00 | 12:00 |
+| SF · Liguilla / Polémica | 13:15 | 12:30 | 14:00 |
+| SF · Leyenda (Pizarra F7 los viernes) | 19:00 | 19:00 | 19:00 |
+| IR · Leyenda (L-M-V) / Historia estrella (M-J-S-D) | 20:00 | 19:30 | 20:00 |
+
+Suspendidas desde el 4 dic (no se planean ni se producen): IR · Noticia del día, SF · Noticia deportiva y Post foto de las dos páginas.
 
 ### Prueba A/B del video estrella de Impulso Real (30 nov – 13 dic 2026)
 
