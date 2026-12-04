@@ -1,0 +1,795 @@
+{
+ "id": "2026-12-04-ir-estrella-wilma-reel",
+ "titulo": "Wilma Rudolph (reel)",
+ "plantilla": "papel",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-DaliaNeural",
+ "voice": "em_alex",
+ "speed": 1.0,
+ "pausaFrase": 0.3,
+ "pausaEscena": 0.4,
+ "inicio": 0.1,
+ "cola": 3.0,
+ "thumb": [
+  "NUNCA IBA",
+  "A CAMINAR"
+ ],
+ "scenes": [
+  {
+   "say": "Los doctores dijeron que nunca iba a caminar.",
+   "acto": 1,
+   "mus": "foso",
+   "arma": {
+    "fondo": "interior",
+    "figs": [
+     {
+      "x": 330,
+      "h": 250,
+      "o": {
+       "cam": "#E0B040",
+       "pan": "#E0B040",
+       "largo": true,
+       "pelo": "#1A120C",
+       "piel": "#7A4E2E",
+       "aparato": true,
+       "triste": true
+      }
+     },
+     {
+      "x": 720,
+      "h": 360,
+      "o": {
+       "cam": "#F4F1EA",
+       "pan": "#5A5A62",
+       "canas": true,
+       "piel": "#E2B48A",
+       "pose": "offer",
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Los doctores dijeron:",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 50
+     },
+     {
+      "t": "nunca va a caminar",
+      "y": 300,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.5,
+      "size": 60
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Si te dijeron que no puedes… escucha a Wilma Rudolph.",
+   "acto": 1,
+   "mus": "menor",
+   "arma": {
+    "fondo": "campo",
+    "figs": [
+     {
+      "x": 300,
+      "h": 250,
+      "o": {
+       "cam": "#E0B040",
+       "pan": "#E0B040",
+       "largo": true,
+       "pelo": "#1A120C",
+       "piel": "#7A4E2E",
+       "aparato": true
+      },
+      "camina": [
+       260,
+       560
+      ]
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Si te dijeron «no puedes»…",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 50
+     },
+     {
+      "t": "Wilma Rudolph",
+      "y": 300,
+      "col": "or",
+      "s": 0,
+      "f": 0.55,
+      "size": 66
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "De niña le dio polio… y le pusieron un aparato de metal en la pierna.",
+   "acto": 1,
+   "mus": "foso",
+   "arma": {
+    "fondo": "interior",
+    "figs": [
+     {
+      "x": 500,
+      "h": 300,
+      "o": {
+       "cam": "#E0B040",
+       "pan": "#E0B040",
+       "largo": true,
+       "pelo": "#1A120C",
+       "piel": "#7A4E2E",
+       "aparato": true,
+       "triste": true
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Polio",
+      "y": 160,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.15,
+      "size": 72
+     },
+     {
+      "t": "Un aparato de metal",
+      "y": 300,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.6,
+      "size": 56
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Cada semana, su mamá la llevaba a terapia: ciento sesenta kilómetros en autobús.",
+   "acto": 2,
+   "mus": "menor",
+   "arma": {
+    "fondo": "campo",
+    "figs": [
+     {
+      "x": 420,
+      "h": 360,
+      "o": {
+       "cam": "#7A4A8A",
+       "pan": "#4A3A5A",
+       "largo": true,
+       "pelo": "#1A120C",
+       "piel": "#6B4428"
+      },
+      "camina": [
+       200,
+       520
+      ]
+     },
+     {
+      "x": 560,
+      "h": 250,
+      "o": {
+       "cam": "#E0B040",
+       "pan": "#E0B040",
+       "largo": true,
+       "pelo": "#1A120C",
+       "piel": "#7A4E2E",
+       "aparato": true
+      },
+      "camina": [
+       330,
+       660
+      ]
+     }
+    ],
+    "contador": {
+     "de": 0,
+     "a": 160,
+     "suf": " km",
+     "y": 170,
+     "s": 0,
+     "f": 0.55,
+     "dur": 1.5
+    },
+    "carteles": [
+     {
+      "t": "Cada semana",
+      "y": 320,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 56
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.55,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "El doctor decía que no. Su mamá, que sí. Wilma le creyó a su mamá.",
+   "acto": 2,
+   "mus": "foso",
+   "arma": {
+    "fondo": "interior",
+    "figs": [
+     {
+      "x": 230,
+      "h": 340,
+      "o": {
+       "cam": "#F4F1EA",
+       "pan": "#5A5A62",
+       "canas": true,
+       "piel": "#E2B48A",
+       "pose": "arms"
+      }
+     },
+     {
+      "x": 760,
+      "h": 340,
+      "o": {
+       "cam": "#7A4A8A",
+       "pan": "#4A3A5A",
+       "largo": true,
+       "pelo": "#1A120C",
+       "piel": "#6B4428",
+       "mira": -1,
+       "pose": "offer"
+      }
+     },
+     {
+      "x": 560,
+      "h": 240,
+      "o": {
+       "cam": "#E0B040",
+       "pan": "#E0B040",
+       "largo": true,
+       "pelo": "#1A120C",
+       "piel": "#7A4E2E",
+       "aparato": true,
+       "mira": 1
+      },
+      "s": 2,
+      "f": 0
+     }
+    ],
+    "carteles": [
+     {
+      "t": "No",
+      "y": 180,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.2,
+      "size": 90,
+      "x": 230
+     },
+     {
+      "t": "Sí",
+      "y": 180,
+      "col": "or",
+      "s": 1,
+      "f": 0.2,
+      "size": 90,
+      "x": 760
+     },
+     {
+      "t": "Le creyó a su mamá",
+      "y": 330,
+      "col": "blanco",
+      "s": 2,
+      "f": 0.3,
+      "size": 54
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.4
+    },
+    {
+     "k": "campana",
+     "s": 2,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "A los nueve años se quitó el aparato… y caminó.",
+   "acto": 3,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "amanecer",
+    "luz": true,
+    "figs": [
+     {
+      "x": 250,
+      "h": 280,
+      "o": {
+       "cam": "#E0B040",
+       "pan": "#E0B040",
+       "largo": true,
+       "pelo": "#1A120C",
+       "piel": "#7A4E2E"
+      },
+      "camina": [
+       250,
+       700
+      ]
+     }
+    ],
+    "carteles": [
+     {
+      "t": "9 años",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.1,
+      "size": 64
+     },
+     {
+      "t": "y caminó",
+      "y": 300,
+      "col": "or",
+      "s": 0,
+      "f": 0.7,
+      "size": 66
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Pero caminar no le bastó. Empezó a correr.",
+   "acto": 3,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "dia",
+    "figs": [
+     {
+      "x": 150,
+      "h": 330,
+      "o": {
+       "cam": "#2F5FA8",
+       "pan": "#F4F1EA",
+       "largo": true,
+       "pelo": "#1A120C",
+       "piel": "#7A4E2E",
+       "lean": 0.15
+      },
+      "camina": [
+       120,
+       880
+      ]
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Caminar no le bastó",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.1,
+      "size": 56
+     },
+     {
+      "t": "Empezó a correr",
+      "y": 300,
+      "col": "or",
+      "s": 1,
+      "f": 0,
+      "size": 62
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Roma, mil novecientos sesenta. Un día antes, se torció el tobillo.",
+   "acto": 4,
+   "mus": "foso",
+   "arma": {
+    "fondo": "ciudad",
+    "figs": [
+     {
+      "x": 500,
+      "h": 340,
+      "o": {
+       "cam": "#2F5FA8",
+       "pan": "#F4F1EA",
+       "largo": true,
+       "pelo": "#1A120C",
+       "piel": "#7A4E2E"
+      },
+      "cae": {
+       "s": 1,
+       "f": 0.6,
+       "dur": 1.4
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Roma, 1960",
+      "y": 160,
+      "col": "or",
+      "s": 0,
+      "f": 0,
+      "size": 64
+     },
+     {
+      "t": "Tobillo torcido",
+      "y": 300,
+      "col": "rojo",
+      "s": 1,
+      "f": 0.6,
+      "size": 58
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.65,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Aun así… ganó tres medallas de oro.",
+   "acto": 4,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "ciudad",
+    "luz": true,
+    "props": [
+     {
+      "k": "gente",
+      "x": 100,
+      "y": 930,
+      "n": 9,
+      "dx": 100,
+      "h": 200,
+      "pose": "arms"
+     },
+     {
+      "k": "trofeo",
+      "x": 800,
+      "y": 760,
+      "s_": 1.1,
+      "s": 0,
+      "f": 0.6
+     }
+    ],
+    "figs": [
+     {
+      "x": 450,
+      "h": 360,
+      "o": {
+       "cam": "#2F5FA8",
+       "pan": "#F4F1EA",
+       "largo": true,
+       "pelo": "#1A120C",
+       "piel": "#7A4E2E"
+      },
+      "salta": true
+     }
+    ],
+    "contador": {
+     "de": 0,
+     "a": 3,
+     "suf": " oros",
+     "y": 170,
+     "s": 0,
+     "f": 0.5,
+     "dur": 1.0
+    },
+    "carteles": [
+     {
+      "t": "Aun así…",
+      "y": 320,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 56
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.4
+    },
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Al volver, querían un festejo separado por razas. Ella se negó.",
+   "acto": 4,
+   "mus": "foso",
+   "arma": {
+    "fondo": "ciudad",
+    "figs": [
+     {
+      "x": 500,
+      "h": 360,
+      "o": {
+       "cam": "#2F5FA8",
+       "pan": "#F4F1EA",
+       "largo": true,
+       "pelo": "#1A120C",
+       "piel": "#7A4E2E",
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Festejo separado",
+      "y": 160,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.4,
+      "size": 56,
+      "tacha": {
+       "s": 1,
+       "f": 0.4
+      }
+     },
+     {
+      "t": "Ella se negó",
+      "y": 300,
+      "col": "or",
+      "s": 1,
+      "f": 0.1,
+      "size": 62
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Y su desfile fue el primer evento integrado de su ciudad.",
+   "acto": 5,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "ciudad",
+    "luz": true,
+    "props": [
+     {
+      "k": "gente",
+      "x": 90,
+      "y": 930,
+      "n": 9,
+      "dx": 102,
+      "h": 210
+     }
+    ],
+    "figs": [
+     {
+      "x": 500,
+      "h": 340,
+      "o": {
+       "cam": "#2F5FA8",
+       "pan": "#F4F1EA",
+       "largo": true,
+       "pelo": "#1A120C",
+       "piel": "#7A4E2E",
+       "pose": "arms"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Su desfile:",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.1,
+      "size": 56
+     },
+     {
+      "t": "todos juntos",
+      "y": 300,
+      "col": "or",
+      "s": 0,
+      "f": 0.6,
+      "size": 64
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Le dijeron que nunca iba a caminar… y cambió su ciudad.",
+   "acto": 5,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "atardecer",
+    "figs": [
+     {
+      "x": 380,
+      "h": 330,
+      "o": {
+       "cam": "#2F5FA8",
+       "pan": "#F4F1EA",
+       "largo": true,
+       "pelo": "#1A120C",
+       "piel": "#7A4E2E"
+      }
+     },
+     {
+      "x": 600,
+      "h": 330,
+      "o": {
+       "cam": "#7A4A8A",
+       "pan": "#4A3A5A",
+       "largo": true,
+       "pelo": "#1A120C",
+       "piel": "#6B4428",
+       "mira": -1
+      }
+     }
+    ],
+    "props": [
+     {
+      "k": "corazon",
+      "x": 490,
+      "y": 520,
+      "s_": 0.8,
+      "s": 0,
+      "f": 0.7
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Nunca iba a caminar…",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 52,
+      "tacha": {
+       "s": 0,
+       "f": 0.65
+      }
+     },
+     {
+      "t": "y cambió su ciudad",
+      "y": 300,
+      "col": "or",
+      "s": 0,
+      "f": 0.65,
+      "size": 58
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "¿Alguna vez les demostraste que se equivocaban? Escribe sí o no.",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Les demostraste",
+    "que se equivocaban?"
+   ]
+  }
+ ],
+ "post": "Los doctores dijeron que nunca iba a caminar.\n\nWilma Rudolph tuvo polio de niña y usó un aparato de metal en la pierna. El hospital de su ciudad no la atendía por la segregación, así que su mamá la llevaba en autobús a Nashville cada semana. El doctor decía que no; su mamá, que sí. «Le creí a mi mamá», dijo Wilma. A los nueve años caminó sin aparato.\n\nEn Roma 1960, con un tobillo torcido el día anterior, ganó tres medallas de oro: la primera estadounidense con tres oros de atletismo en unos mismos Juegos. Al volver, le preparaban un festejo separado por razas y se negó a ir. Su desfile fue el primer evento integrado de su ciudad.\n\n¿Alguna vez les demostraste que se equivocaban? Escribe sí o no.",
+ "hashtags": [
+  "#Historias",
+  "#WilmaRudolph",
+  "#NoTeRindas",
+  "#Olímpicos"
+ ],
+ "sources": [
+  "https://www.womenshistory.org/education-resources/biographies/wilma-rudolph",
+  "https://worldathletics.org/heritage/news/wilma-rudolph-1960-olympics-100m-usa"
+ ],
+ "redes_textos": {
+  "facebook": "Los doctores dijeron que nunca iba a caminar.\n\nWilma Rudolph tuvo polio de niña y usó un aparato de metal en la pierna. El hospital de su ciudad no la atendía por la segregación, así que su mamá la llevaba en autobús a Nashville cada semana. El doctor decía que no; su mamá, que sí. «Le creí a mi mamá», dijo Wilma. A los nueve años caminó sin aparato.\n\nEn Roma 1960, con un tobillo torcido el día anterior, ganó tres medallas de oro: la primera estadounidense con tres oros de atletismo en unos mismos Juegos. Al volver, le preparaban un festejo separado por razas y se negó a ir. Su desfile fue el primer evento integrado de su ciudad.\n\n¿Alguna vez les demostraste que se equivocaban? Escribe sí o no.\n\n#Historias #WilmaRudolph #NoTeRindas #Olímpicos",
+  "instagram": "Los doctores dijeron que nunca iba a caminar.\nSígueme: cada noche una historia que no te contaron.\n¿Les demostraste que se equivocaban? Sí o no.\n#Historias #WilmaRudolph #NoTeRindas #Olímpicos",
+  "youtube": {
+   "titulo": "Le dijeron que nunca caminaría… y Wilma Rudolph ganó 3 oros #Shorts",
+   "descripcion": "Polio, un aparato de metal en la pierna y una mamá que dijo que sí. La historia de Wilma Rudolph, de Tennessee a Roma 1960.\n¿Alguna vez les demostraste que se equivocaban? Sí o no.\n#WilmaRudolph #Olímpicos #NoTeRindas"
+  },
+  "tiktok": "Los doctores dijeron que nunca iba a caminar. ¿Les demostraste que se equivocaban? Sí o no. #wilmarudolph #historias #noterindas"
+ }
+}

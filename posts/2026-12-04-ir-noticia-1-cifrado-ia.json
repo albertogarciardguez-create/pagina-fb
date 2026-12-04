@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-04-ir-noticia-1-cifrado-ia",
+ "pagina": "impulsoreal",
+ "kicker": "ÚLTIMA HORA · TECNOLOGÍA",
+ "texto": "Apple, Google, Microsoft, OpenAI y otras grandes empresas piden <em>cambiar ya el cifrado</em> que protege internet, por avances de la IA.",
+ "dibujo": [
+  {
+   "k": "candado"
+  },
+  {
+   "k": "robot"
+  },
+  {
+   "k": "alerta"
+  }
+ ],
+ "autor": "Fuente: Al Jazeera y Fortune",
+ "pregunta": "¿Te preocupa?",
+ "post": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI y Oracle firmaron una declaración conjunta poco común: piden a las organizaciones pasarse «lo antes posible» a un cifrado más fuerte, llamado poscuántico, según Al Jazeera y Fortune.\n\nLlega después de que la NSA de Estados Unidos avisó que empresas de IA revelaron hallazgos que afectan la seguridad de parte del cifrado que se usa hoy. El aviso oficial aclara que no ven una amenaza «inmediata y generalizada».\n\n¿Te preocupa?",
+ "hashtags": [
+  "#Noticias",
+  "#InteligenciaArtificial",
+  "#Ciberseguridad"
+ ],
+ "sources": [
+  "https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning",
+  "https://fortune.com/2026/12/03/amazon-apple-openai-anthropic-and-other-top-ai-and-tech-companies-urge-moving-to-stronger-encryption-as-soon-as-possible-in-rare-joint-statement/"
+ ]
+}

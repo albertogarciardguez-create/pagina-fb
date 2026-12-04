@@ -1,0 +1,642 @@
+{
+ "id": "2026-12-04-ir-detras-jingle-bells-reel",
+ "titulo": "La historia detrás de Jingle Bells (reel)",
+ "plantilla": "papel",
+ "tts": "edge",
+ "edge_voz": "es-MX-DaliaNeural",
+ "voice": "em_alex",
+ "speed": 1.07,
+ "pausaFrase": 0.26,
+ "pausaEscena": 0.4,
+ "inicio": 0.1,
+ "cola": 3.0,
+ "thumb": [
+  "NO ES DE",
+  "NAVIDAD"
+ ],
+ "scenes": [
+  {
+   "say": "La cantas cada Navidad… y no es una canción de Navidad.",
+   "acto": 1,
+   "mus": "menor",
+   "arma": {
+    "fondo": "interior",
+    "luz": true,
+    "props": [
+     {
+      "k": "arbolnav",
+      "x": 800,
+      "y": 900,
+      "s_": 1.0
+     },
+     {
+      "k": "regalo",
+      "x": 640,
+      "y": 910,
+      "s_": 0.8
+     },
+     {
+      "k": "notas",
+      "x": 330,
+      "y": 640,
+      "s_": 0.9
+     }
+    ],
+    "figs": [
+     {
+      "x": 330,
+      "h": 330,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#4A3A2A",
+       "largo": true,
+       "pelo": "#2A1E16",
+       "piel": "#C99A6E",
+       "pose": "offer"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "La cantas cada Navidad…",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 52
+     },
+     {
+      "t": "y no es de Navidad",
+      "y": 300,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.6,
+      "size": 60
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Al final vas a saber cómo se coló en diciembre.",
+   "acto": 1,
+   "mus": "menor",
+   "arma": {
+    "fondo": "noche",
+    "props": [
+     {
+      "k": "campana",
+      "x": 330,
+      "y": 620,
+      "s_": 1.4
+     },
+     {
+      "k": "campana",
+      "x": 470,
+      "y": 660,
+      "s_": 1.1
+     }
+    ],
+    "carteles": [
+     {
+      "t": "¿Cómo se coló",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.1,
+      "size": 58
+     },
+     {
+      "t": "en diciembre?",
+      "y": 300,
+      "col": "or",
+      "s": 0,
+      "f": 0.5,
+      "size": 62
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "James Lord Pierpont la publicó en Boston, en mil ochocientos cincuenta y siete.",
+   "acto": 1,
+   "mus": "menor",
+   "arma": {
+    "fondo": "ciudad",
+    "figs": [
+     {
+      "x": 330,
+      "h": 340,
+      "o": {
+       "cam": "#2A2E3A",
+       "pan": "#2A2E3A",
+       "barba": "#4A3426",
+       "pelo": "#4A3426",
+       "piel": "#E2B48A",
+       "pose": "offer"
+      }
+     }
+    ],
+    "props": [
+     {
+      "k": "notas",
+      "x": 620,
+      "y": 700,
+      "s_": 0.8
+     }
+    ],
+    "contador": {
+     "de": 1800,
+     "a": 1857,
+     "y": 170,
+     "s": 0,
+     "f": 0.55,
+     "dur": 1.2
+    },
+    "carteles": [
+     {
+      "t": "James Lord Pierpont",
+      "y": 320,
+      "col": "or",
+      "s": 0,
+      "f": 0.1,
+      "size": 54
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Y no se llamaba Jingle Bells… sino El trineo de un caballo.",
+   "acto": 2,
+   "mus": "foso",
+   "arma": {
+    "fondo": "dia",
+    "props": [
+     {
+      "k": "trineo",
+      "x": 520,
+      "y": 880,
+      "s_": 1.3
+     }
+    ],
+    "figs": [
+     {
+      "x": 470,
+      "h": 260,
+      "y": 800,
+      "o": {
+       "cam": "#2F6A8A",
+       "pan": "#3A3A4A",
+       "pelo": "#3A2618",
+       "piel": "#D9A87A",
+       "gorro": "gorra",
+       "gorraCol": "#B5362F"
+      }
+     },
+     {
+      "x": 600,
+      "h": 250,
+      "y": 800,
+      "o": {
+       "cam": "#B5362F",
+       "pan": "#4A3A2A",
+       "largo": true,
+       "pelo": "#5A3A22",
+       "piel": "#E2B48A"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "«Jingle Bells»",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 58,
+      "tacha": {
+       "s": 0,
+       "f": 0.35
+      }
+     },
+     {
+      "t": "El trineo de un caballo",
+      "y": 300,
+      "col": "or",
+      "s": 0,
+      "f": 0.6,
+      "size": 56
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.35,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "La letra no dice ni una vez Navidad.",
+   "acto": 2,
+   "mus": "foso",
+   "arma": {
+    "fondo": "interior",
+    "props": [
+     {
+      "k": "carta",
+      "x": 500,
+      "y": 760,
+      "s_": 1.4
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Ni una vez:",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.1,
+      "size": 54
+     },
+     {
+      "t": "Navidad",
+      "y": 310,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.55,
+      "size": 80,
+      "tacha": {
+       "s": 0,
+       "f": 0.85
+      }
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Habla de carreras de trineo en la nieve… y de acabar volcados.",
+   "acto": 2,
+   "mus": "foso",
+   "arma": {
+    "fondo": "dia",
+    "props": [
+     {
+      "k": "trineo",
+      "x": 700,
+      "y": 900,
+      "s_": 1.0
+     }
+    ],
+    "figs": [
+     {
+      "x": 330,
+      "h": 300,
+      "o": {
+       "cam": "#2F6A8A",
+       "pan": "#3A3A4A",
+       "pelo": "#3A2618",
+       "piel": "#D9A87A",
+       "gorro": "gorra",
+       "gorraCol": "#B5362F"
+      },
+      "cae": {
+       "s": 0,
+       "f": 0.65,
+       "dur": 1.4
+      }
+     },
+     {
+      "x": 520,
+      "h": 290,
+      "o": {
+       "cam": "#B5362F",
+       "pan": "#4A3A2A",
+       "largo": true,
+       "pelo": "#5A3A22",
+       "piel": "#E2B48A"
+      },
+      "cae": {
+       "s": 0,
+       "f": 0.7,
+       "dur": 1.4
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Carreras en trineo",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0,
+      "size": 56
+     },
+     {
+      "t": "y volcados",
+      "y": 300,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.65,
+      "size": 62
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.65,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Pero lo que nadie sabe… es que sonó en el espacio.",
+   "acto": 3,
+   "mus": "foso",
+   "arma": {
+    "fondo": "noche",
+    "props": [
+     {
+      "k": "planeta",
+      "x": 740,
+      "y": 620,
+      "r": 170,
+      "color": "#3E6A8A"
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Lo que nadie sabe…",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.05,
+      "size": 56
+     },
+     {
+      "t": "sonó en el espacio",
+      "y": 300,
+      "col": "or",
+      "s": 0,
+      "f": 0.6,
+      "size": 60
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "En mil novecientos sesenta y cinco, dos astronautas la tocaron con armónica y cascabeles.",
+   "acto": 3,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "noche",
+    "props": [
+     {
+      "k": "planeta",
+      "x": 800,
+      "y": 900,
+      "r": 260,
+      "color": "#3E6A8A"
+     },
+     {
+      "k": "campana",
+      "x": 420,
+      "y": 640,
+      "s_": 1.2,
+      "s": 0,
+      "f": 0.7
+     },
+     {
+      "k": "campana",
+      "x": 560,
+      "y": 680,
+      "s_": 1.0,
+      "s": 0,
+      "f": 0.75
+     },
+     {
+      "k": "notas",
+      "x": 500,
+      "y": 560,
+      "s_": 0.9
+     }
+    ],
+    "contador": {
+     "de": 1965,
+     "a": 1965,
+     "y": 170,
+     "s": 0,
+     "f": 0,
+     "dur": 0.5
+    },
+    "carteles": [
+     {
+      "t": "Armónica y cascabeles",
+      "y": 320,
+      "col": "or",
+      "s": 0,
+      "f": 0.6,
+      "size": 56
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "La cantaron cada invierno… hasta que diciembre se la quedó.",
+   "acto": 4,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "interior",
+    "luz": true,
+    "props": [
+     {
+      "k": "arbolnav",
+      "x": 820,
+      "y": 900,
+      "s_": 0.9
+     },
+     {
+      "k": "gente",
+      "x": 120,
+      "y": 900,
+      "n": 5,
+      "dx": 120,
+      "h": 230
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Cada invierno…",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.05,
+      "size": 58
+     },
+     {
+      "t": "diciembre se la quedó",
+      "y": 300,
+      "col": "or",
+      "s": 0,
+      "f": 0.6,
+      "size": 56
+     }
+    ]
+   },
+   "vis": "arma"
+  },
+  {
+   "say": "No nació para la Navidad. La Navidad la adoptó.",
+   "acto": 5,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "interior",
+    "luz": true,
+    "props": [
+     {
+      "k": "arbolnav",
+      "x": 760,
+      "y": 900,
+      "s_": 1.0
+     },
+     {
+      "k": "corazon",
+      "x": 330,
+      "y": 560,
+      "s_": 0.9,
+      "s": 1,
+      "f": 0.3
+     }
+    ],
+    "figs": [
+     {
+      "x": 330,
+      "h": 320,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#4A3A2A",
+       "largo": true,
+       "pelo": "#2A1E16",
+       "piel": "#C99A6E",
+       "pose": "offer"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "No nació navideña",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.1,
+      "size": 56
+     },
+     {
+      "t": "La Navidad la adoptó",
+      "y": 300,
+      "col": "or",
+      "s": 1,
+      "f": 0.2,
+      "size": 58
+     }
+    ]
+   },
+   "vis": "arma",
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "¿Sabías que no era de Navidad? Escribe sí o no.",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Sabías que no",
+    "era de Navidad?"
+   ]
+  }
+ ],
+ "post": "La cantas cada Navidad… y no es una canción de Navidad.\n\n«Jingle Bells» la escribió James Lord Pierpont y salió en Boston en 1857 con otro nombre: «The One Horse Open Sleigh» (El trineo de un caballo). La letra no menciona la Navidad: habla de carreras de trineo en la nieve. Se volvió navideña a principios del siglo XX, de tanto cantarla cada invierno. Y el 16 de diciembre de 1965, dos astronautas del Gemini 6 la tocaron en el espacio con una armónica y cascabeles.\n\n¿Sabías que no era de Navidad? Escribe sí o no.",
+ "hashtags": [
+  "#Historias",
+  "#JingleBells",
+  "#Navidad",
+  "#HistoriaDeLasCanciones"
+ ],
+ "sources": [
+  "https://www.history.com/articles/8-things-you-may-not-know-about-jingle-bells",
+  "https://www.bu.edu/today/2016/jingle-bells-history/",
+  "https://airandspace.si.edu/stories/editorial/tom-staffords-jingle-bells-and-wally-schirras-harmonica"
+ ],
+ "redes_textos": {
+  "facebook": "La cantas cada Navidad… y no es una canción de Navidad.\n\n«Jingle Bells» la escribió James Lord Pierpont y salió en Boston en 1857 con otro nombre: «The One Horse Open Sleigh» (El trineo de un caballo). La letra no menciona la Navidad: habla de carreras de trineo en la nieve. Se volvió navideña a principios del siglo XX, de tanto cantarla cada invierno. Y el 16 de diciembre de 1965, dos astronautas del Gemini 6 la tocaron en el espacio con una armónica y cascabeles.\n\n¿Sabías que no era de Navidad? Escribe sí o no.\n\n#Historias #JingleBells #Navidad #HistoriaDeLasCanciones",
+  "instagram": "La cantas cada Navidad… y no es una canción de Navidad.\nGuárdalo para contarlo en la cena.\n¿Sabías que no era de Navidad? Sí o no.\n#Historias #JingleBells #Navidad #HistoriaDeLasCanciones",
+  "youtube": {
+   "titulo": "Jingle Bells no se escribió para Navidad… y sonó en el espacio #Shorts",
+   "descripcion": "La historia detrás de «Jingle Bells»: James Lord Pierpont, Boston, 1857, y el día que dos astronautas la tocaron en órbita.\n¿Sabías que no era de Navidad? Escribe sí o no.\n#JingleBells #Navidad #HistoriaDeLasCanciones"
+  },
+  "tiktok": "La cantas cada Navidad… y no es de Navidad. ¿Lo sabías? Sí o no. #jinglebells #navidad #historias #canciones"
+ }
+}

@@ -81,7 +81,7 @@ function cartel(txt, x, y, col, size, seed, tc) {  // tira de papel con texto
 function cinta(x, y, a) { g.save(); g.translate(x, y); g.rotate(a || -0.2); g.fillStyle = 'rgba(240,230,200,.75)'; g.fillRect(-45, -16, 90, 32); g.restore(); }
 
 // ---------- personaje de papel genérico ----------
-// o: {cam, pan, pose: stand|pull|tug|sit|walk|arms|offer|ask, venda, lean, fase, triste, mira}
+// o: {cam, pan, pose: stand|pull|tug|sit|walk|arms|offer|ask, venda, aparato (férula de metal en una pierna), lean, fase, triste, mira}
 function fig(x, y, h, o, seed) {
   o = o || {}; const u = h / 10, s = seed || 1, f = o.fase || 0, cam = o.cam || C.teal, pan = o.pan || C.marino;
   g.save(); g.translate(x, y); g.rotate(o.lean || 0); if (o.mira < 0) g.scale(-1, 1);
@@ -91,6 +91,7 @@ function fig(x, y, h, o, seed) {
   let l1 = 0, l2 = 0; if (o.pose === 'walk') { l1 = 0.45 * Math.sin(f); l2 = -l1; } if (o.pose === 'pull' || o.pose === 'tug') { l1 = 0.45; l2 = 0.1; }
   if (sit) { limb(-0.6 * u, hip, 2.4 * u, 0.95 * u, -1.5, pan, 1); limb(0.6 * u, hip, 2.4 * u, 0.95 * u, -1.5, pan, 2); limb(2.4 * u, hip, 3.2 * u, 0.95 * u, 0, pan, 3); limb(2.9 * u, hip, 3.2 * u, 0.95 * u, 0, pan, 4); }
   else { limb(-0.6 * u, hip, 4.5 * u, 1 * u, l1, pan, 1); limb(0.6 * u, hip, 4.5 * u, 1 * u, l2, pan, 2); }
+  if (o.aparato && !sit) { g.save(); g.translate(-0.6 * u, hip); g.rotate(l1); g.fillStyle = '#9AA3AB'; g.fillRect(-0.68 * u, 0.4 * u, 0.18 * u, 4.1 * u); g.fillRect(0.5 * u, 0.4 * u, 0.18 * u, 4.1 * u); g.fillStyle = '#5A4632'; [1.0, 2.6, 3.9].forEach(k => g.fillRect(-0.72 * u, k * u, 1.44 * u, 0.3 * u)); g.restore(); } // aparato ortopédico de metal (o.aparato)
   const top = hip - 3.7 * u;
   let a1 = 0.18, a2 = -0.18;
   if (o.pose === 'arms') { a1 = 2.6; a2 = -2.6; }
