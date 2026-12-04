@@ -1,0 +1,551 @@
+{
+ "id": "2026-12-04-b-pizarra-trampa-banda",
+ "header": "PIZARRA · FÚTBOL 7",
+ "voice": "em_alex",
+ "kind": "pizarra",
+ "captionMode": "words",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "scenes": [
+  {
+   "type": "headline",
+   "bg": "F7",
+   "gap": 0.1,
+   "tag": "ASÍ PRESIONA EL COMO",
+   "title": "¿Tu rival\nsale jugando?",
+   "sub": "Déjalo… y ciérrale la banda",
+   "say": "¿Tu rival siempre sale jugando? Déjalo… y ciérrale la banda.",
+   "captions": [
+    "¿Tu rival",
+    "siempre sale",
+    "<em>jugando</em>?",
+    "<em>Déjalo</em>…",
+    "y ciérrale",
+    "la <em>banda</em>."
+   ]
+  },
+  {
+   "type": "board",
+   "bg": "1",
+   "title": "1 · TAPA EL CENTRO",
+   "gap": 0.1,
+   "say": "Así presiona el Como de Cesc Fàbregas. Paso uno: tu delantero no va al portero… se para en medio y tapa el pase al centro.",
+   "captions": [
+    "Así presiona",
+    "el <em>Como</em>",
+    "de Cesc <em>Fàbregas</em>.",
+    "Paso <em>1</em>:",
+    "tu delantero",
+    "no va al portero…",
+    "se para <em>en medio</em>",
+    "y tapa el pase",
+    "al <em>centro</em>."
+   ],
+   "team": [
+    {
+     "id": "PO",
+     "x": 50,
+     "y": 94
+    },
+    {
+     "id": "CI",
+     "label": "DF",
+     "x": 32,
+     "y": 76
+    },
+    {
+     "id": "CD",
+     "label": "DF",
+     "x": 68,
+     "y": 76
+    },
+    {
+     "id": "MC",
+     "x": 52,
+     "y": 58
+    },
+    {
+     "id": "EI",
+     "x": 20,
+     "y": 44
+    },
+    {
+     "id": "ED",
+     "x": 80,
+     "y": 44
+    },
+    {
+     "id": "DC",
+     "x": 50,
+     "y": 32
+    }
+   ],
+   "rival": [
+    {
+     "id": "R1",
+     "x": 50,
+     "y": 5
+    },
+    {
+     "id": "R2",
+     "x": 28,
+     "y": 15
+    },
+    {
+     "id": "R3",
+     "x": 72,
+     "y": 15
+    },
+    {
+     "id": "R4",
+     "x": 50,
+     "y": 23
+    },
+    {
+     "id": "R5",
+     "x": 14,
+     "y": 32
+    },
+    {
+     "id": "R6",
+     "x": 86,
+     "y": 32
+    },
+    {
+     "id": "R7",
+     "x": 40,
+     "y": 50
+    }
+   ],
+   "ball": "R1",
+   "steps": [
+    {
+     "at": 0.4,
+     "pos": {
+      "DC": [
+       50,
+       13
+      ]
+     },
+     "arrows": [
+      {
+       "from": "DC",
+       "to": [
+        50,
+        13
+       ],
+       "kind": "run"
+      }
+     ]
+    },
+    {
+     "at": 0.62,
+     "pos": {
+      "MC": [
+       60,
+       31
+      ]
+     },
+     "arrows": [
+      {
+       "from": "MC",
+       "to": [
+        60,
+        31
+       ],
+       "kind": "run"
+      }
+     ],
+     "zone": {
+      "x": 36,
+      "y": 16,
+      "w": 28,
+      "h": 20,
+      "label": "CENTRO CERRADO",
+      "color": "red"
+     },
+     "zoneHold": true,
+     "hit": true
+    }
+   ]
+  },
+  {
+   "type": "board",
+   "bg": "2",
+   "title": "2 · DEJA LIBRE LA BANDA",
+   "inherit": true,
+   "gap": 0.1,
+   "say": "Paso dos: deja libre el pase a la banda. Ese es el anzuelo.",
+   "captions": [
+    "Paso <em>2</em>:",
+    "deja <em>libre</em>",
+    "el pase",
+    "a la banda.",
+    "Ese es",
+    "el <em>anzuelo</em>."
+   ],
+   "steps": [
+    {
+     "at": 0.3,
+     "ball": "R3",
+     "arrows": [
+      {
+       "from": "R1",
+       "to": "R3",
+       "kind": "pass"
+      }
+     ]
+    },
+    {
+     "at": 0.6,
+     "zone": {
+      "x": 60,
+      "y": 4,
+      "w": 38,
+      "h": 24,
+      "label": "EL ANZUELO",
+      "color": "green"
+     },
+     "zoneHold": true
+    }
+   ]
+  },
+  {
+   "type": "board",
+   "bg": "3",
+   "title": "3 · SALTA Y ENCIERRA",
+   "inherit": true,
+   "gap": 0.1,
+   "say": "Paso tres: cuando la toca, tu extremo salta, el delantero le cierra el regreso… y la línea de banda hace de defensa.",
+   "captions": [
+    "Paso <em>3</em>:",
+    "cuando la toca,",
+    "tu extremo <em>salta</em>,",
+    "el delantero",
+    "le cierra",
+    "el <em>regreso</em>…",
+    "y la línea de banda",
+    "hace de <em>defensa</em>."
+   ],
+   "steps": [
+    {
+     "at": 0.18,
+     "pos": {
+      "ED": [
+       78,
+       20
+      ]
+     },
+     "arrows": [
+      {
+       "from": "ED",
+       "to": [
+        78,
+        20
+       ],
+       "kind": "press"
+      }
+     ]
+    },
+    {
+     "at": 0.42,
+     "pos": {
+      "DC": [
+       62,
+       10
+      ],
+      "MC": [
+       64,
+       25
+      ]
+     },
+     "arrows": [
+      {
+       "from": "DC",
+       "to": [
+        62,
+        10
+       ],
+       "kind": "press"
+      },
+      {
+       "from": "MC",
+       "to": [
+        64,
+        25
+       ],
+       "kind": "press"
+      }
+     ]
+    },
+    {
+     "at": 0.78,
+     "ball": "ED",
+     "zone": {
+      "x": 58,
+      "y": 3,
+      "w": 42,
+      "h": 30,
+      "label": "TRAMPA",
+      "color": "red"
+     },
+     "zoneHold": true,
+     "hit": true
+    }
+   ]
+  },
+  {
+   "type": "board",
+   "bg": "!",
+   "title": "OJO: EL OTRO EXTREMO, ADENTRO",
+   "inherit": true,
+   "gap": 0.1,
+   "say": "Pero ojo… el extremo del otro lado no se queda abierto: se mete al centro. Si no, el rival juega por dentro… y se acabó la trampa.",
+   "captions": [
+    "Pero <em>ojo</em>…",
+    "el extremo",
+    "del otro lado",
+    "no se queda <em>abierto</em>:",
+    "se mete",
+    "al <em>centro</em>.",
+    "Si no,",
+    "el rival juega",
+    "por <em>dentro</em>…",
+    "y se acabó",
+    "la trampa."
+   ],
+   "steps": [
+    {
+     "at": 0.3,
+     "pos": {
+      "EI": [
+       34,
+       34
+      ]
+     },
+     "arrows": [
+      {
+       "from": "EI",
+       "to": [
+        34,
+        34
+       ],
+       "kind": "run"
+      }
+     ],
+     "zone": {
+      "x": 22,
+      "y": 28,
+      "w": 26,
+      "h": 16,
+      "label": "CIERRA ADENTRO",
+      "color": "green"
+     },
+     "zoneHold": true,
+     "hit": true
+    }
+   ]
+  },
+  {
+   "type": "board",
+   "bg": "+1",
+   "title": "EJERCICIO: ROBA EN LA BANDA",
+   "note": "EJERCICIO",
+   "gap": 0.1,
+   "say": "Ejercicio: el rival sale desde su portero, y tu equipo solo puede robar en la banda. Cada robo ahí… es un punto.",
+   "captions": [
+    "<em>Ejercicio</em>:",
+    "el rival sale",
+    "desde su <em>portero</em>,",
+    "y tu equipo",
+    "solo puede robar",
+    "en la <em>banda</em>.",
+    "Cada robo ahí…",
+    "es un <em>punto</em>."
+   ],
+   "team": [
+    {
+     "id": "PO",
+     "x": 50,
+     "y": 94
+    },
+    {
+     "id": "CI",
+     "label": "DF",
+     "x": 32,
+     "y": 76
+    },
+    {
+     "id": "CD",
+     "label": "DF",
+     "x": 68,
+     "y": 76
+    },
+    {
+     "id": "MC",
+     "x": 52,
+     "y": 58
+    },
+    {
+     "id": "EI",
+     "x": 20,
+     "y": 44
+    },
+    {
+     "id": "ED",
+     "x": 80,
+     "y": 44
+    },
+    {
+     "id": "DC",
+     "x": 50,
+     "y": 32
+    }
+   ],
+   "rival": [
+    {
+     "id": "R1",
+     "x": 50,
+     "y": 5
+    },
+    {
+     "id": "R2",
+     "x": 28,
+     "y": 15
+    },
+    {
+     "id": "R3",
+     "x": 72,
+     "y": 15
+    },
+    {
+     "id": "R4",
+     "x": 50,
+     "y": 23
+    },
+    {
+     "id": "R5",
+     "x": 14,
+     "y": 32
+    },
+    {
+     "id": "R6",
+     "x": 86,
+     "y": 32
+    },
+    {
+     "id": "R7",
+     "x": 40,
+     "y": 50
+    }
+   ],
+   "ball": "R1",
+   "steps": [
+    {
+     "at": 0.15,
+     "ball": "R2",
+     "arrows": [
+      {
+       "from": "R1",
+       "to": "R2",
+       "kind": "pass"
+      }
+     ],
+     "zone": {
+      "x": 0,
+      "y": 0,
+      "w": 24,
+      "h": 50,
+      "label": "ROBA AQUÍ",
+      "color": "green"
+     }
+    },
+    {
+     "at": 0.45,
+     "pos": {
+      "EI": [
+       21,
+       22
+      ],
+      "DC": [
+       40,
+       10
+      ]
+     },
+     "arrows": [
+      {
+       "from": "EI",
+       "to": [
+        21,
+        22
+       ],
+       "kind": "press"
+      },
+      {
+       "from": "DC",
+       "to": [
+        40,
+        10
+       ],
+       "kind": "press"
+      }
+     ]
+    },
+    {
+     "at": 0.75,
+     "ball": "EI",
+     "zone": {
+      "x": 0,
+      "y": 0,
+      "w": 24,
+      "h": 50,
+      "label": "+1",
+      "color": "green"
+     },
+     "zoneHold": true,
+     "hit": true
+    }
+   ]
+  },
+  {
+   "type": "question",
+   "bg": "¿?",
+   "gap": 0.3,
+   "pre": "GUÁRDALO PARA TU ENTRENAMIENTO",
+   "q": "¿TU EQUIPO PRESIONA\nO ESPERA ATRÁS?",
+   "opts": [
+    "ARRIBA",
+    "ATRÁS"
+   ],
+   "say": "Y tú dime… ¿tu equipo presiona arriba, o espera atrás? Te leo en los comentarios.",
+   "captions": [
+    "Y tú <em>dime</em>…",
+    "¿tu equipo presiona",
+    "<em>arriba</em>,",
+    "o espera <em>atrás</em>?",
+    "Te leo",
+    "en los comentarios."
+   ]
+  }
+ ],
+ "post": "¿Tu rival siempre sale jugando? Déjalo… y ciérrale la banda.\n\nAsí presiona el Como de Cesc Fàbregas, aplicado a fútbol 7:\n1. Tu delantero no va al portero: se para en medio y tapa el pase al centro.\n2. Deja libre el pase a la banda: ese es el anzuelo.\n3. Cuando la toca, tu extremo salta, el delantero le cierra el regreso y la línea de banda hace de defensa.\nOjo: el extremo del otro lado se mete al centro.\n\nEjercicio: el rival sale desde su portero y tu equipo solo puede robar en la banda; cada robo ahí es un punto.\n\nGuárdalo para tu próximo entrenamiento. ¿Tu equipo presiona arriba o espera atrás?",
+ "hashtags": [
+  "#Fútbol7",
+  "#PizarraTáctica",
+  "#Entrenador"
+ ],
+ "sources": [
+  "https://learning.coachesvoice.com/cv/cesc-fabregas-tactics-como/",
+  "https://totalfootballanalysis.com/head-coach-analysis/cesc-fabregas-como-tactics-202425-tactical-analysis"
+ ],
+ "redes_textos": {
+  "facebook": "¿Tu rival siempre sale jugando? Déjalo… y ciérrale la banda.\n\nAsí presiona el Como de Cesc Fàbregas, aplicado a fútbol 7:\n1. Tu delantero no va al portero: se para en medio y tapa el pase al centro.\n2. Deja libre el pase a la banda: es el anzuelo.\n3. Cuando la toca, tu extremo salta y el delantero le cierra el regreso. La línea de banda hace de defensa.\nOjo: el extremo del otro lado se mete al centro.\n\nEjercicio: el rival sale desde su portero y tu equipo solo puede robar en la banda; cada robo ahí es un punto.\n\nGuárdalo para tu próximo entrenamiento. ¿Tu equipo presiona arriba o espera atrás?\n\n#Fútbol7 #PizarraTáctica #Entrenador",
+  "instagram": "¿Tu rival siempre sale jugando? Déjalo… y ciérrale la banda. La trampa del Como de Fàbregas en fútbol 7, con ejercicio.\n\nGuárdalo para tu próximo entrenamiento. ¿Presionas arriba o esperas atrás?\n\n#Fútbol7 #PizarraTáctica #Entrenador",
+  "youtube": {
+   "titulo": "La trampa en la banda del Como de Fàbregas, en fútbol 7 #Shorts",
+   "descripcion": "Cómo presionar la salida del rival en fútbol 7: tapa el centro, deja el pase a la banda y enciérralo. Con ejercicio.\n#Fútbol7 #PizarraTáctica #Entrenador"
+  },
+  "tiktok": "Tu rival sale jugando… déjalo y ciérrale la banda. ¿Presionas arriba o esperas? #Fútbol7 #PizarraTáctica #Entrenador"
+ }
+}

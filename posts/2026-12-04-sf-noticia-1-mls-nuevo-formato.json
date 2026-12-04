@@ -1,0 +1,37 @@
+{
+ "id": "2026-12-04-sf-noticia-1-mls-nuevo-formato",
+ "kicker": "ÚLTIMA HORA · MLS",
+ "texto": "La MLS elimina sus conferencias: desde 2027-28 habrá cinco divisiones y <em>una sola tabla general.</em>",
+ "dibujo": [
+  {
+   "k": "camiseta",
+   "color": "#F7B5CD",
+   "franja": "#231F20",
+   "texto": "#231F20",
+   "nombre": "Inter Miami"
+  },
+  {
+   "k": "documento"
+  },
+  {
+   "k": "check"
+  },
+  {
+   "k": "trofeo"
+  }
+ ],
+ "autor": "Fuente: MLSsoccer.com / Yahoo Sports",
+ "pregunta": "¿Te gusta el nuevo formato?",
+ "post": "La MLS anunció el cambio más grande de su formato: adiós a las conferencias Este y Oeste. Desde la temporada 2027-28, que arranca en julio de 2027, los 30 equipos se repartirán en cinco divisiones de seis y habrá una sola tabla general.\n\nSerán 34 partidos por equipo y 16 clasificados a playoffs: los cinco líderes de división y los 11 mejores de la tabla. El Inter Miami de Messi quedará en la División Sureste.\n\n¿Te gusta el nuevo formato?",
+ "hashtags": [
+  "#Fútbol",
+  "#MLS",
+  "#InterMiami"
+ ],
+ "sources": [
+  "https://www.mlssoccer.com/news/mls-new-competition-format-divisions-playoffs-structure-2027-28",
+  "https://sports.yahoo.com/soccer/article/mls-announces-new-divisions-playoff-format-beginning-with-2027-28-season-194530273.html",
+  "https://www.mlssoccer.com/news/mls-divisions-every-team-location-info-new-competition-format"
+ ],
+ "pagina": "senorfutbol"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "2026-12-04-sf-noticia-3-lamine-yamal-lesion",
+ "kicker": "ÚLTIMA HORA · LALIGA",
+ "texto": "El Barcelona confirma la lesión de Lamine Yamal en el muslo derecho: <em>estará fuera hasta enero.</em>",
+ "dibujo": [
+  {
+   "k": "camiseta",
+   "color": "#A50044",
+   "franja": "#004D98",
+   "texto": "#FFFFFF",
+   "nombre": "Yamal"
+  },
+  {
+   "k": "documento"
+  },
+  {
+   "k": "alerta"
+  },
+  {
+   "k": "reloj"
+  }
+ ],
+ "autor": "Fuente: ESPN / UPI",
+ "pregunta": "¿Sin Lamine, el Barça aguanta?",
+ "post": "El Barcelona confirmó que Lamine Yamal tiene una pequeña lesión en el bíceps femoral del muslo derecho y estará fuera hasta enero.\n\nSe perderá, entre otros, el duelo de LaLiga ante el Celta y el de Champions contra el Manchester City. La baja llega justo después de que anotó en el 2-1 sobre el Atlético, triunfo que dejó al Barça como líder con 42 puntos, seis más que el Real Madrid.\n\n¿Sin Lamine, el Barça aguanta?",
+ "hashtags": [
+  "#Fútbol",
+  "#LamineYamal",
+  "#Barça"
+ ],
+ "sources": [
+  "https://www.espn.com.mx/futbol/espana/nota/_/id/17595055/lamine-yamal-barcelona-confirma-lesion-fuera-hasta-2027",
+  "https://sports.yahoo.com/soccer/articles/barcelonas-lamine-yamal-until-january-183052694.html",
+  "https://www.espn.in/football/report/_/gameId/401882700"
+ ],
+ "pagina": "senorfutbol"
+}
