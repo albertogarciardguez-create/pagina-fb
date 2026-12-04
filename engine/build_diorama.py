@@ -447,8 +447,11 @@ def main():
     from playwright.sync_api import sync_playwright
     with sync_playwright() as pw:
         br, pg = abrir(pw, story, timing, imgs, clips(story, out))
+        from gancho import Gancho
+        g = Gancho(story, "senorfutbol" if story.get("marca") == "senorfutbol" else "impulso")
         if not solo_mini:
             revision(pg, story, timing, out)
+            open(os.path.join(out, "cuadro0.jpg"), "wb").write(g.aplicar(cuadro(pg, 0.05), 0.05))
         if story.get("formato") == "horizontal" or solo_mini:
             miniatura(pg, story, timing, out)
         if preview or solo_mini:
@@ -460,7 +463,7 @@ def main():
                                "-i", audio, "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p",
                                "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", mp4], stdin=subprocess.PIPE)
         for f in range(nf):
-            ff.stdin.write(cuadro(pg, f / FPS))
+            ff.stdin.write(g.aplicar(cuadro(pg, f / FPS), f / FPS))
             if f % 300 == 0:
                 log(f"  cuadro {f}/{nf}")
         ff.stdin.close(); ff.wait(); br.close()

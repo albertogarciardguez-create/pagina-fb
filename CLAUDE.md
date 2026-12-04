@@ -13,7 +13,7 @@ Cada mañana se entregan **2 videos distintos**:
 | **A — La noticia** (`"kind": "noticia"`) | Lo más fuerte de Liga MX en las últimas 24 h: resultado, polémica, crisis o racha, fichaje, declaración. Prioridad a FC Juárez. | 25–35 s, 6–8 escenas | **1:00–2:00 pm** |
 | **B — La Pizarra Señor Fútbol** (`"kind": "pizarra"`) | Táctica de **fútbol 7** para entrenadores y jugadores de ligas amateur, con ideas del juego de posición y la presión estilo **PSG de Luis Enrique** (presión alta, regla de 5 segundos, salida desde atrás, defensas por dentro, falso 9, tercer hombre, amplitud, bloque junto, balón parado, sistemas 2-3-1 / 3-2-1 / 3-1-2 / 2-1-2-1). Usa escenas `board`. Incluye un ejercicio para entrenarlo. | 45–65 s, 8–10 escenas | **8:00–9:30 pm** |
 
-Reglas de la Pizarra: es contenido que no caduca, no necesita noticia ni fuentes (solo verifica cualquier dato real que menciones); termina con "Guarda este video para tu próximo entrenamiento" y una pregunta; la penúltima escena puede anunciar el **Libro de Jugadas de Fútbol 7**. Ejemplo completo: `stories/2026-10-16-pizarra-presion-psg.json`. Nunca uses escudos ni logos de clubes.
+Reglas de la Pizarra: es contenido que no caduca, no necesita noticia ni fuentes (solo verifica cualquier dato real que menciones); termina con "Guarda este video para tu próximo entrenamiento" y una pregunta. Ejemplo completo: `stories/2026-10-16-pizarra-presion-psg.json`. Nunca uses escudos ni logos de clubes.
 
 Todos los videos usan `"captionMode": "words"` (subtítulos de 1–2 palabras a la vez).
 
@@ -24,7 +24,7 @@ Los dos videos no deben repetir tema, equipo protagonista ni gancho. Revisa `sto
 3. **Verificar datos.** Cada número y cada hecho debe salir de una fuente confiable (Mediotiempo, ESPN, Récord, TUDN, Claro Sports, El Informador, sitio oficial de la Liga MX, etc.). Usa WebFetch para leer la nota, no solo el titular. **Nunca inventes ni estimes un dato.** Si no puedes confirmarlo, no lo uses. Anota las URL en `sources`.
 4. **Escribir las dos historias** en `stories/AAAA-MM-DD-a-tema-corto.json` (noticia) y `stories/AAAA-MM-DD-b-pizarra-tema.json` (pizarra). Ejemplos: `stories/2026-10-15-juarez-ultimo.json` y `stories/2026-10-16-pizarra-presion-psg.json`.
    - Duración y número de escenas según la tabla de arriba.
-   - Escena 1 = gancho fuerte (dato impactante en los primeros 3 s).
+   - Escena 1 = gancho fuerte (dato impactante en los primeros 3 s) y campo `"gancho"` en la historia (máx. 7 palabras, `<em>` resalta): `engine/gancho.py` lo pone en etiquetas grandes desde el cuadro 0 (portada). Revisa `salida/<id>/cuadro0.jpg`.
    - Última escena = tipo `question`, con una pregunta polémica y "¡Te leo en los comentarios!" en la voz.
    - `say`: lo que dice la voz. Español mexicano, frases cortas, exclamaciones y preguntas para darle energía. **Números con letra** ("ochenta y cuatro"), nunca dígitos.
    - `captions`: el mismo texto partido en trozos de 2–5 palabras, con dígitos ("84") y `<em>palabra</em>` para resaltar en verde las palabras clave.

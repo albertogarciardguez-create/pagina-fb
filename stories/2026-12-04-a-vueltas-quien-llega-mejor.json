@@ -1,207 +1,208 @@
 {
- "id": "2026-12-04-a-vueltas-quien-llega-mejor",
- "header": "LIGUILLA · APERTURA 2026",
- "voice": "em_alex",
- "kind": "noticia",
- "captionMode": "words",
- "tts": "edge",
- "edge_voz": "es-MX-JorgeNeural",
- "scenes": [
-  {
-   "type": "headline",
-   "bg": "?",
-   "gap": 0.12,
-   "tag": "SEMIFINALES · VUELTA",
-   "title": "¿Quién llega\nmejor?",
-   "sub": "Dos series, dos historias",
-   "say": "¿Quién llega mejor a la vuelta? Dos series, dos historias… y en una, al líder le basta empatar.",
-   "captions": [
-    "¿Quién llega",
-    "<em>mejor</em>",
-    "a la vuelta?",
-    "Dos series,",
-    "dos <em>historias</em>…",
-    "y en una,",
-    "al <em>líder</em>",
-    "le basta <em>empatar</em>."
-   ]
-  },
-  {
-   "type": "scoreboard",
-   "bg": "0-0",
-   "gap": 0.12,
-   "tag": "IDA · ESTADIO BBVA",
-   "home": "RAYADOS",
-   "away": "CHIVAS",
-   "goals": [],
-   "note": "FINAL:",
-   "noteHL": "0-0",
-   "say": "Anoche en Monterrey, Rayados y Chivas no se hicieron daño. Cero a cero… y todo se decide en el Akron.",
-   "captions": [
-    "Anoche",
-    "en <em>Monterrey</em>,",
-    "Rayados y Chivas",
-    "no se hicieron <em>daño</em>.",
-    "<em>0 a 0</em>…",
-    "y todo se decide",
-    "en el <em>Akron</em>."
-   ]
-  },
-  {
-   "type": "stats",
-   "bg": "DOM",
-   "gap": 0.12,
-   "items": [
+  "id": "2026-12-04-a-vueltas-quien-llega-mejor",
+  "header": "LIGUILLA · APERTURA 2026",
+  "voice": "em_alex",
+  "kind": "noticia",
+  "captionMode": "words",
+  "tts": "edge",
+  "edge_voz": "es-MX-JorgeNeural",
+  "scenes": [
     {
-     "n": "=",
-     "label": "CHIVAS",
-     "color": "green"
+      "type": "headline",
+      "bg": "?",
+      "gap": 0.12,
+      "tag": "SEMIFINALES · VUELTA",
+      "title": "¿Quién llega\nmejor?",
+      "sub": "Dos series, dos historias",
+      "say": "¿Quién llega mejor a la vuelta? Dos series, dos historias… y en una, al líder le basta empatar.",
+      "captions": [
+        "¿Quién llega",
+        "<em>mejor</em>",
+        "a la vuelta?",
+        "Dos series,",
+        "dos <em>historias</em>…",
+        "y en una,",
+        "al <em>líder</em>",
+        "le basta <em>empatar</em>."
+      ]
     },
     {
-     "n": "+1",
-     "label": "RAYADOS",
-     "color": "red"
+      "type": "scoreboard",
+      "bg": "0-0",
+      "gap": 0.12,
+      "tag": "IDA · ESTADIO BBVA",
+      "home": "RAYADOS",
+      "away": "CHIVAS",
+      "goals": [],
+      "note": "FINAL:",
+      "noteHL": "0-0",
+      "say": "Anoche en Monterrey, Rayados y Chivas no se hicieron daño. Cero a cero… y todo se decide en el Akron.",
+      "captions": [
+        "Anoche",
+        "en <em>Monterrey</em>,",
+        "Rayados y Chivas",
+        "no se hicieron <em>daño</em>.",
+        "<em>0 a 0</em>…",
+        "y todo se decide",
+        "en el <em>Akron</em>."
+      ]
+    },
+    {
+      "type": "stats",
+      "bg": "DOM",
+      "gap": 0.12,
+      "items": [
+        {
+          "n": "=",
+          "label": "CHIVAS",
+          "color": "green"
+        },
+        {
+          "n": "+1",
+          "label": "RAYADOS",
+          "color": "red"
+        }
+      ],
+      "say": "El domingo, a Chivas le sirve ganar o empatar, por ser el líder. Rayados… está obligado a ganar.",
+      "captions": [
+        "El <em>domingo</em>,",
+        "a Chivas",
+        "le sirve ganar",
+        "o <em>empatar</em>,",
+        "por ser el <em>líder</em>.",
+        "Rayados…",
+        "está <em>obligado</em>",
+        "a ganar."
+      ]
+    },
+    {
+      "type": "scoreboard",
+      "bg": "91'",
+      "gap": 0.12,
+      "tag": "IDA · NEMESIO DIEZ",
+      "home": "TOLUCA",
+      "away": "CRUZ AZUL",
+      "goals": [
+        {
+          "side": "home",
+          "at": 0.32
+        },
+        {
+          "side": "home",
+          "at": 0.45
+        },
+        {
+          "side": "away",
+          "at": 0.85
+        }
+      ],
+      "note": "FINAL:",
+      "noteHL": "TOLUCA 2-1",
+      "say": "En la otra serie, Toluca le ganó dos a uno a Cruz Azul… pero el gol de Ibáñez al noventa y uno dejó la puerta abierta.",
+      "captions": [
+        "En la otra serie,",
+        "<em>Toluca</em>",
+        "le ganó <em>2 a 1</em>",
+        "a Cruz Azul…",
+        "pero el gol",
+        "de <em>Ibáñez</em>",
+        "al <em>91</em>",
+        "dejó la puerta",
+        "<em>abierta</em>."
+      ]
+    },
+    {
+      "type": "stats",
+      "bg": "SÁB",
+      "gap": 0.12,
+      "items": [
+        {
+          "n": "+1",
+          "label": "CRUZ AZUL",
+          "color": "green"
+        },
+        {
+          "n": "=",
+          "label": "TOLUCA",
+          "color": "ink"
+        }
+      ],
+      "say": "El sábado, en el Banorte, a Cruz Azul le basta ganar por un gol, por ser segundo de la tabla. A Toluca… no perder.",
+      "captions": [
+        "El <em>sábado</em>,",
+        "en el Banorte,",
+        "a Cruz Azul",
+        "le basta ganar",
+        "por <em>1 gol</em>,",
+        "por ser <em>segundo</em>",
+        "de la tabla.",
+        "A Toluca…",
+        "<em>no perder</em>."
+      ]
+    },
+    {
+      "type": "headline",
+      "bg": "!",
+      "gap": 0.12,
+      "tag": "Y OJO",
+      "title": "Toluca, con un\ngrupo en Doha",
+      "sub": "Intercontinental · 9 de diciembre",
+      "say": "Y ojo… Toluca ya mandó a un grupo de jugadores a Doha, para la Intercontinental contra Palmeiras. Defiende la ventaja… sin ellos.",
+      "captions": [
+        "Y <em>ojo</em>…",
+        "Toluca ya mandó",
+        "a un grupo",
+        "de jugadores",
+        "a <em>Doha</em>,",
+        "para la Intercontinental",
+        "contra <em>Palmeiras</em>.",
+        "Defiende la ventaja…",
+        "<em>sin ellos</em>."
+      ]
+    },
+    {
+      "type": "question",
+      "gap": 0.3,
+      "pre": "VUELTAS: SÁBADO Y DOMINGO",
+      "q": "¿QUIÉN SÍ\nLA VOLTEA?",
+      "opts": [
+        "CRUZ AZUL",
+        "RAYADOS"
+      ],
+      "say": "Entonces dime… ¿quién sí la voltea: Cruz Azul o Rayados? Te leo en los comentarios.",
+      "captions": [
+        "Entonces <em>dime</em>…",
+        "¿quién sí",
+        "la <em>voltea</em>:",
+        "<em>Cruz Azul</em>",
+        "o <em>Rayados</em>?",
+        "Te leo",
+        "en los comentarios."
+      ]
     }
-   ],
-   "say": "El domingo, a Chivas le sirve ganar o empatar, por ser el líder. Rayados… está obligado a ganar.",
-   "captions": [
-    "El <em>domingo</em>,",
-    "a Chivas",
-    "le sirve ganar",
-    "o <em>empatar</em>,",
-    "por ser el <em>líder</em>.",
-    "Rayados…",
-    "está <em>obligado</em>",
-    "a ganar."
-   ]
-  },
-  {
-   "type": "scoreboard",
-   "bg": "91'",
-   "gap": 0.12,
-   "tag": "IDA · NEMESIO DIEZ",
-   "home": "TOLUCA",
-   "away": "CRUZ AZUL",
-   "goals": [
-    {
-     "side": "home",
-     "at": 0.32
+  ],
+  "post": "¿Quién llega mejor a la vuelta?\n\nRayados y Chivas empataron 0-0 en Monterrey: el domingo en el Akron a Chivas, el líder, le sirve ganar o empatar; Rayados está obligado a ganar. Toluca le ganó 2-1 a Cruz Azul, pero el gol de Ibáñez al 91 deja viva la serie: el sábado en el Banorte a Cruz Azul le basta ganar por un gol. Y Toluca juega la vuelta con un grupo de jugadores ya en Doha.\n\n¿Quién sí la voltea: Cruz Azul o Rayados?",
+  "hashtags": [
+    "#LigaMX",
+    "#Liguilla",
+    "#Chivas",
+    "#CruzAzul"
+  ],
+  "sources": [
+    "https://www.elfinanciero.com.mx/deportes/2026/12/03/monterrey-vs-guadalajara-en-vivo-resultados-de-la-semifinal-de-ida-apertura-2026/",
+    "https://www.publimetro.com.mx/deportes/2026/12/04/rayados-y-chivas-empatan-en-monterrey-en-una-batalla-que-definira-al-finalista-en-guadalajara/",
+    "https://www.clarosports.com/futbol/liga-mx/monterrey-vs-chivas-en-vivo-semifinales-del-apertura-2026-resultado-y-goles-del-partido-de-ida-hoy-3-de-diciembre/",
+    "https://www.clarosports.com/futbol/liga-mx/toluca-pega-primero-ante-cruz-azul-y-toma-ventaja-antes-de-dividir-a-su-equipo-por-la-copa-intercontinental/",
+    "https://www.tudn.com/futbol/liga-mx/toluca-dividira-al-equipo-en-semifinales-para-viajar-a-la-copa-intercontinental-2026"
+  ],
+  "redes_textos": {
+    "facebook": "¿Quién llega mejor a la vuelta? En una serie, al líder le basta empatar.\n\nRayados 0-0 Chivas en Monterrey: el domingo en el Akron a Chivas le sirve ganar o empatar; Rayados tiene que ganar.\nToluca 2-1 Cruz Azul: el gol de Ibáñez al 91 deja viva la serie. El sábado en el Banorte a Cruz Azul le basta ganar por un gol (fue segundo de la tabla). Y Toluca la juega con un grupo ya en Doha para la Intercontinental.\n\n¿Quién sí la voltea: Cruz Azul o Rayados?\n\n#LigaMX #Liguilla #Chivas #CruzAzul",
+    "instagram": "Dos series, dos historias… y en una al líder le basta empatar. ¿Quién sí la voltea: Cruz Azul o Rayados?\n\n#LigaMX #Liguilla #Chivas #CruzAzul",
+    "youtube": {
+      "titulo": "¿Qué necesitan Cruz Azul y Rayados para llegar a la final? #Shorts",
+      "descripcion": "Rayados 0-0 Chivas y Toluca 2-1 Cruz Azul: lo que necesita cada uno en las vueltas de semifinales del Apertura 2026.\n#LigaMX #Liguilla #CruzAzul #Chivas"
     },
-    {
-     "side": "home",
-     "at": 0.45
-    },
-    {
-     "side": "away",
-     "at": 0.85
-    }
-   ],
-   "note": "FINAL:",
-   "noteHL": "TOLUCA 2-1",
-   "say": "En la otra serie, Toluca le ganó dos a uno a Cruz Azul… pero el gol de Ibáñez al noventa y uno dejó la puerta abierta.",
-   "captions": [
-    "En la otra serie,",
-    "<em>Toluca</em>",
-    "le ganó <em>2 a 1</em>",
-    "a Cruz Azul…",
-    "pero el gol",
-    "de <em>Ibáñez</em>",
-    "al <em>91</em>",
-    "dejó la puerta",
-    "<em>abierta</em>."
-   ]
+    "tiktok": "A Chivas le basta empatar… ¿quién sí la voltea: Cruz Azul o Rayados? #LigaMX #Liguilla #Chivas #CruzAzul"
   },
-  {
-   "type": "stats",
-   "bg": "SÁB",
-   "gap": 0.12,
-   "items": [
-    {
-     "n": "+1",
-     "label": "CRUZ AZUL",
-     "color": "green"
-    },
-    {
-     "n": "=",
-     "label": "TOLUCA",
-     "color": "ink"
-    }
-   ],
-   "say": "El sábado, en el Banorte, a Cruz Azul le basta ganar por un gol, por ser segundo de la tabla. A Toluca… no perder.",
-   "captions": [
-    "El <em>sábado</em>,",
-    "en el Banorte,",
-    "a Cruz Azul",
-    "le basta ganar",
-    "por <em>1 gol</em>,",
-    "por ser <em>segundo</em>",
-    "de la tabla.",
-    "A Toluca…",
-    "<em>no perder</em>."
-   ]
-  },
-  {
-   "type": "headline",
-   "bg": "!",
-   "gap": 0.12,
-   "tag": "Y OJO",
-   "title": "Toluca, con un\ngrupo en Doha",
-   "sub": "Intercontinental · 9 de diciembre",
-   "say": "Y ojo… Toluca ya mandó a un grupo de jugadores a Doha, para la Intercontinental contra Palmeiras. Defiende la ventaja… sin ellos.",
-   "captions": [
-    "Y <em>ojo</em>…",
-    "Toluca ya mandó",
-    "a un grupo",
-    "de jugadores",
-    "a <em>Doha</em>,",
-    "para la Intercontinental",
-    "contra <em>Palmeiras</em>.",
-    "Defiende la ventaja…",
-    "<em>sin ellos</em>."
-   ]
-  },
-  {
-   "type": "question",
-   "gap": 0.3,
-   "pre": "VUELTAS: SÁBADO Y DOMINGO",
-   "q": "¿QUIÉN SÍ\nLA VOLTEA?",
-   "opts": [
-    "CRUZ AZUL",
-    "RAYADOS"
-   ],
-   "say": "Entonces dime… ¿quién sí la voltea: Cruz Azul o Rayados? Te leo en los comentarios.",
-   "captions": [
-    "Entonces <em>dime</em>…",
-    "¿quién sí",
-    "la <em>voltea</em>:",
-    "<em>Cruz Azul</em>",
-    "o <em>Rayados</em>?",
-    "Te leo",
-    "en los comentarios."
-   ]
-  }
- ],
- "post": "¿Quién llega mejor a la vuelta?\n\nRayados y Chivas empataron 0-0 en Monterrey: el domingo en el Akron a Chivas, el líder, le sirve ganar o empatar; Rayados está obligado a ganar. Toluca le ganó 2-1 a Cruz Azul, pero el gol de Ibáñez al 91 deja viva la serie: el sábado en el Banorte a Cruz Azul le basta ganar por un gol. Y Toluca juega la vuelta con un grupo de jugadores ya en Doha.\n\n¿Quién sí la voltea: Cruz Azul o Rayados?",
- "hashtags": [
-  "#LigaMX",
-  "#Liguilla",
-  "#Chivas",
-  "#CruzAzul"
- ],
- "sources": [
-  "https://www.elfinanciero.com.mx/deportes/2026/12/03/monterrey-vs-guadalajara-en-vivo-resultados-de-la-semifinal-de-ida-apertura-2026/",
-  "https://www.publimetro.com.mx/deportes/2026/12/04/rayados-y-chivas-empatan-en-monterrey-en-una-batalla-que-definira-al-finalista-en-guadalajara/",
-  "https://www.clarosports.com/futbol/liga-mx/monterrey-vs-chivas-en-vivo-semifinales-del-apertura-2026-resultado-y-goles-del-partido-de-ida-hoy-3-de-diciembre/",
-  "https://www.clarosports.com/futbol/liga-mx/toluca-pega-primero-ante-cruz-azul-y-toma-ventaja-antes-de-dividir-a-su-equipo-por-la-copa-intercontinental/",
-  "https://www.tudn.com/futbol/liga-mx/toluca-dividira-al-equipo-en-semifinales-para-viajar-a-la-copa-intercontinental-2026"
- ],
- "redes_textos": {
-  "facebook": "¿Quién llega mejor a la vuelta? En una serie, al líder le basta empatar.\n\nRayados 0-0 Chivas en Monterrey: el domingo en el Akron a Chivas le sirve ganar o empatar; Rayados tiene que ganar.\nToluca 2-1 Cruz Azul: el gol de Ibáñez al 91 deja viva la serie. El sábado en el Banorte a Cruz Azul le basta ganar por un gol (fue segundo de la tabla). Y Toluca la juega con un grupo ya en Doha para la Intercontinental.\n\n¿Quién sí la voltea: Cruz Azul o Rayados?\n\n#LigaMX #Liguilla #Chivas #CruzAzul",
-  "instagram": "Dos series, dos historias… y en una al líder le basta empatar. ¿Quién sí la voltea: Cruz Azul o Rayados?\n\n#LigaMX #Liguilla #Chivas #CruzAzul",
-  "youtube": {
-   "titulo": "¿Qué necesitan Cruz Azul y Rayados para llegar a la final? #Shorts",
-   "descripcion": "Rayados 0-0 Chivas y Toluca 2-1 Cruz Azul: lo que necesita cada uno en las vueltas de semifinales del Apertura 2026.\n#LigaMX #Liguilla #CruzAzul #Chivas"
-  },
-  "tiktok": "A Chivas le basta empatar… ¿quién sí la voltea: Cruz Azul o Rayados? #LigaMX #Liguilla #Chivas #CruzAzul"
- }
+  "gancho": "Al líder le basta <em>empatar</em>…"
 }

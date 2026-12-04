@@ -222,6 +222,10 @@ def main():
             pass
         if errors or not pg.evaluate("window.READY===true"):
             sys.exit("Error en la plantilla: " + "; ".join(errors))
+        from gancho import Gancho
+        g = Gancho(story, "senorfutbol")
+        pg.evaluate("renderAt(0.05)")
+        open(os.path.join(outdir, "cuadro0.jpg"), "wb").write(g.aplicar(pg.screenshot(type="jpeg", quality=92), 0.05))
         if preview:
             ts = []
             for L in timing["lines"]:
@@ -248,7 +252,7 @@ def main():
                               stdin=subprocess.PIPE)
         for f in range(n):
             pg.evaluate(f"renderAt({f / FPS})")
-            ff.stdin.write(pg.screenshot(type="jpeg", quality=92))
+            ff.stdin.write(g.aplicar(pg.screenshot(type="jpeg", quality=92), f / FPS))
             if f % 300 == 0:
                 log(f"cuadro {f}/{n}")
         ff.stdin.close(); ff.wait(); br.close()
