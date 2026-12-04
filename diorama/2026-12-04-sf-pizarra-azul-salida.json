@@ -1,0 +1,477 @@
+{
+ "id": "2026-12-04-sf-pizarra-azul-salida",
+ "plantilla": "iso",
+ "tema": "azul",
+ "marca": "senorfutbol",
+ "kind": "jugada",
+ "cancha": "f7",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "tts_respaldo": "kokoro",
+ "gancho": "Te presionan arriba…\ny la <em>revientas</em>",
+ "scenes": [
+  {
+   "vis": "jugada",
+   "mus": "mayor",
+   "tag": "EL ERROR · LA REVIENTAS",
+   "say": "Te presionan arriba… y tu portero la revienta. Balón perdido, otra vez.",
+   "cam": {
+    "rot": -24,
+    "e": 56,
+    "zoom": 30,
+    "t": [
+     0,
+     14
+    ],
+    "cy": 0.58
+   },
+   "team": [
+    {
+     "id": "PO",
+     "eq": "po",
+     "x": 50,
+     "y": 95
+    },
+    {
+     "id": "DI",
+     "x": 32,
+     "y": 82,
+     "eq": "l"
+    },
+    {
+     "id": "DD",
+     "x": 68,
+     "y": 82,
+     "eq": "l"
+    },
+    {
+     "id": "MC",
+     "x": 50,
+     "y": 60,
+     "eq": "l"
+    },
+    {
+     "id": "7",
+     "x": 20,
+     "y": 45,
+     "eq": "l"
+    },
+    {
+     "id": "11",
+     "x": 80,
+     "y": 45,
+     "eq": "l"
+    },
+    {
+     "id": "9",
+     "x": 50,
+     "y": 34,
+     "eq": "l"
+    }
+   ],
+   "rival": [
+    {
+     "id": "R1",
+     "eq": "po",
+     "x": 50,
+     "y": 4
+    },
+    {
+     "id": "RA",
+     "x": 38,
+     "y": 79,
+     "eq": "c"
+    },
+    {
+     "id": "RB",
+     "x": 62,
+     "y": 79,
+     "eq": "c"
+    },
+    {
+     "id": "RC",
+     "x": 50,
+     "y": 64,
+     "eq": "c"
+    },
+    {
+     "id": "RD",
+     "x": 26,
+     "y": 58,
+     "eq": "c"
+    },
+    {
+     "id": "RE",
+     "x": 74,
+     "y": 58,
+     "eq": "c"
+    }
+   ],
+   "ball": "PO",
+   "steps": [
+    {
+     "at": 0.08,
+     "pos": {
+      "RA": [
+       42,
+       86
+      ],
+      "RB": [
+       58,
+       86
+      ]
+     },
+     "arrows": [
+      {
+       "from": "RA",
+       "to": [
+        42,
+        86
+       ],
+       "kind": "press"
+      },
+      {
+       "from": "RB",
+       "to": [
+        58,
+        86
+       ],
+       "kind": "press"
+      }
+     ],
+     "marca": [
+      "PO"
+     ]
+    },
+    {
+     "at": 0.5,
+     "ball": [
+      52,
+      40
+     ],
+     "arrows": [
+      {
+       "from": "PO",
+       "to": [
+        52,
+        40
+       ],
+       "kind": "pass",
+       "curve": 0.1
+      }
+     ],
+     "cam": {
+      "t": [
+       0,
+       6
+      ],
+      "zoom": 28
+     }
+    },
+    {
+     "at": 0.78,
+     "pos": {
+      "RC": [
+       52,
+       42
+      ]
+     },
+     "ball": "RC",
+     "tags": {
+      "RC": "LA PIERDES"
+     }
+    }
+   ]
+  },
+  {
+   "vis": "jugada",
+   "inherit": true,
+   "mus": "mayor",
+   "tag": "PASO 1 · ÁBRETE A LA BANDA",
+   "say": "Paso uno: tus dos defensas se abren, pegados a la línea. Los delanteros rivales tienen que escoger.",
+   "cam": {
+    "rot": -24,
+    "e": 56,
+    "zoom": 30,
+    "t": [
+     0,
+     14
+    ],
+    "cy": 0.58
+   },
+   "steps": [
+    {
+     "at": 0.0,
+     "pos": {
+      "RC": [
+       50,
+       64
+      ],
+      "RA": [
+       42,
+       86
+      ],
+      "RB": [
+       58,
+       86
+      ]
+     },
+     "ball": "PO",
+     "dur": 0.3
+    },
+    {
+     "at": 0.2,
+     "pos": {
+      "DI": [
+       13,
+       84
+      ],
+      "DD": [
+       87,
+       84
+      ]
+     },
+     "arrows": [
+      {
+       "from": "DI",
+       "to": [
+        13,
+        84
+       ],
+       "kind": "run"
+      },
+      {
+       "from": "DD",
+       "to": [
+        87,
+        84
+       ],
+       "kind": "run"
+      }
+     ],
+     "tags": {
+      "DI": "ABIERTO",
+      "DD": "ABIERTO"
+     }
+    },
+    {
+     "at": 0.62,
+     "pos": {
+      "RA": [
+       27,
+       82
+      ],
+      "RB": [
+       73,
+       82
+      ]
+     },
+     "arrows": [
+      {
+       "from": "RA",
+       "to": [
+        27,
+        82
+       ],
+       "kind": "press"
+      },
+      {
+       "from": "RB",
+       "to": [
+        73,
+        82
+       ],
+       "kind": "press"
+      }
+     ],
+     "cam": {
+      "rot": -18,
+      "zoom": 29
+     }
+    }
+   ]
+  },
+  {
+   "vis": "jugada",
+   "inherit": true,
+   "mus": "mayor",
+   "tag": "PASO 2 · BAJA AL HUECO",
+   "say": "Paso dos: tu medio baja justo al hueco que dejaron. Ahí nadie lo marca.",
+   "cam": {
+    "rot": -18,
+    "e": 56,
+    "zoom": 29,
+    "t": [
+     0,
+     14
+    ],
+    "cy": 0.58
+   },
+   "steps": [
+    {
+     "at": 0.15,
+     "pos": {
+      "MC": [
+       50,
+       76
+      ],
+      "RC": [
+       50,
+       66
+      ]
+     },
+     "arrows": [
+      {
+       "from": "MC",
+       "to": [
+        50,
+        76
+       ],
+       "kind": "run"
+      }
+     ],
+     "quitaTags": [
+      "DI",
+      "DD"
+     ],
+     "marca": [
+      "MC"
+     ]
+    },
+    {
+     "at": 0.45,
+     "zone": {
+      "x": 36,
+      "y": 70,
+      "w": 28,
+      "h": 13,
+      "label": "HUECO",
+      "color": "green"
+     },
+     "zoneHold": true,
+     "cam": {
+      "zoom": 33,
+      "t": [
+       0,
+       18
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "vis": "jugada",
+   "inherit": true,
+   "mus": "mayor",
+   "tag": "LA CLAVE · TERCER HOMBRE",
+   "say": "La clave: el portero se la da al medio… el medio gira y encuentra al siete solo. Presión rota.",
+   "cam": {
+    "rot": -18,
+    "e": 56,
+    "zoom": 33,
+    "t": [
+     0,
+     18
+    ],
+    "cy": 0.58
+   },
+   "steps": [
+    {
+     "at": 0.1,
+     "ball": "MC",
+     "arrows": [
+      {
+       "from": "PO",
+       "to": "MC",
+       "kind": "pass"
+      }
+     ],
+     "tags": {
+      "MC": "GIRA"
+     }
+    },
+    {
+     "at": 0.45,
+     "pos": {
+      "7": [
+       22,
+       50
+      ]
+     },
+     "ball": "7",
+     "arrows": [
+      {
+       "from": "MC",
+       "to": [
+        22,
+        50
+       ],
+       "kind": "pass",
+       "curve": -0.15
+      },
+      {
+       "from": "7",
+       "to": [
+        22,
+        50
+       ],
+       "kind": "run"
+      }
+     ],
+     "tags": {
+      "7": "SOLO"
+     },
+     "quitaTags": [
+      "MC"
+     ],
+     "cam": {
+      "zoom": 27,
+      "t": [
+       -4,
+       6
+      ],
+      "rot": -26
+     }
+    },
+    {
+     "at": 0.8,
+     "pos": {
+      "7": [
+       24,
+       34
+      ]
+     },
+     "ball": "7",
+     "arrows": [
+      {
+       "from": "7",
+       "to": [
+        24,
+        34
+       ],
+       "kind": "run"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Tu equipo sale jugando… o la revienta? Mañana: cómo presionar tú la salida del rival.",
+   "q": [
+    "¿SALE JUGANDO",
+    "O LA REVIENTA?"
+   ],
+   "opts": [
+    "SALE JUGANDO",
+    "LA REVIENTA"
+   ]
+  }
+ ],
+ "post": "Te presionan arriba y la revientas: así sales jugando en fútbol 7 en tres pasos.\n¿Tu equipo sale jugando o la revienta?",
+ "hashtags": [
+  "#Futbol7",
+  "#FutbolAmateur",
+  "#Tactica"
+ ]
+}
