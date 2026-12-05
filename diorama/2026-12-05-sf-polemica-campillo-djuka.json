@@ -1,0 +1,406 @@
+{
+ "id": "2026-12-05-sf-polemica-campillo-djuka",
+ "plantilla": "iso",
+ "tema": "azul",
+ "marca": "senorfutbol",
+ "kind": "jugada",
+ "cancha": "f11",
+ "chip": "SEMIS · IDA",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "tts_respaldo": "kokoro",
+ "gancho": "¿Era penal?\nEl jalón que <em>nadie marcó</em>",
+ "scenes": [
+  {
+   "vis": "jugada",
+   "mus": "mayor",
+   "tag": "LA JUGADA · CERO A CERO",
+   "say": "Cierre en Monterrey. Cero a cero. Balón dividido en el área de Chivas…",
+   "cam": {
+    "rot": -20,
+    "e": 52,
+    "zoom": 32,
+    "t": [
+     0,
+     -38
+    ],
+    "cy": 0.55
+   },
+   "cam2": {
+    "rot": -12,
+    "e": 54,
+    "zoom": 40,
+    "t": [
+     0,
+     -42
+    ],
+    "cy": 0.55
+   },
+   "team": [
+    {
+     "id": "9",
+     "x": 46,
+     "y": 22,
+     "eq": "l"
+    },
+    {
+     "id": "11",
+     "x": 84,
+     "y": 17,
+     "eq": "l"
+    },
+    {
+     "id": "10",
+     "x": 62,
+     "y": 27,
+     "eq": "l"
+    },
+    {
+     "id": "7",
+     "x": 30,
+     "y": 20,
+     "eq": "l"
+    }
+   ],
+   "rival": [
+    {
+     "id": "PO",
+     "eq": "po",
+     "x": 50,
+     "y": 2
+    },
+    {
+     "id": "CA",
+     "x": 54,
+     "y": 13,
+     "eq": "c"
+    },
+    {
+     "id": "RA",
+     "x": 40,
+     "y": 11,
+     "eq": "c"
+    },
+    {
+     "id": "RB",
+     "x": 66,
+     "y": 12,
+     "eq": "c"
+    },
+    {
+     "id": "RC",
+     "x": 33,
+     "y": 16,
+     "eq": "c"
+    }
+   ],
+   "ball": "11",
+   "steps": [
+    {
+     "at": 0.15,
+     "pos": {
+      "9": [
+       49,
+       11
+      ],
+      "CA": [
+       53,
+       10
+      ]
+     },
+     "arrows": [
+      {
+       "from": "9",
+       "to": [
+        49,
+        11
+       ],
+       "kind": "run"
+      },
+      {
+       "from": "CA",
+       "to": [
+        53,
+        10
+       ],
+       "kind": "press"
+      }
+     ]
+    },
+    {
+     "at": 0.45,
+     "ball": [
+      51,
+      9
+     ],
+     "arrows": [
+      {
+       "from": "11",
+       "to": [
+        51,
+        9
+       ],
+       "kind": "pass",
+       "curve": -0.25
+      }
+     ],
+     "tags": {
+      "9": "DJUKA",
+      "CA": "CAMPILLO"
+     }
+    }
+   ]
+  },
+  {
+   "vis": "jugada",
+   "inherit": true,
+   "mus": "mayor",
+   "tag": "LO QUE SE VE",
+   "say": "Diego Campillo sujeta del brazo a Djuka… y Djuka no llega a la pelota. César Ramos deja seguir.",
+   "cam": {
+    "rot": -12,
+    "e": 54,
+    "zoom": 40,
+    "t": [
+     0,
+     -42
+    ],
+    "cy": 0.55
+   },
+   "cam2": {
+    "rot": 8,
+    "e": 60,
+    "zoom": 54,
+    "t": [
+     1,
+     -44
+    ],
+    "cy": 0.55
+   },
+   "steps": [
+    {
+     "at": 0.05,
+     "tags": {
+      "CA": "LO SUJETA"
+     },
+     "quitaTags": [
+      "9"
+     ],
+     "marca": [
+      "CA"
+     ],
+     "arrows": [
+      {
+       "from": "CA",
+       "to": "9",
+       "kind": "press"
+      }
+     ]
+    },
+    {
+     "at": 0.45,
+     "pos": {
+      "PO": [
+       51,
+       7
+      ]
+     },
+     "ball": "PO",
+     "pausa": true,
+     "tags": {
+      "9": "NO LLEGA"
+     }
+    },
+    {
+     "at": 0.8,
+     "zone": {
+      "x": 38,
+      "y": 3,
+      "w": 24,
+      "h": 12,
+      "label": "SIGA",
+      "color": "green"
+     }
+    }
+   ]
+  },
+  {
+   "vis": "jugada",
+   "inherit": true,
+   "mus": "mayor",
+   "tag": "POSTURA A · ERA PENAL",
+   "say": "El exárbitro Fernando Guerrero puso en duda que no se marcara: el jalón le quitó la jugada.",
+   "cam": {
+    "rot": 8,
+    "e": 60,
+    "zoom": 54,
+    "t": [
+     1,
+     -44
+    ],
+    "cy": 0.55
+   },
+   "cam2": {
+    "rot": 20,
+    "e": 56,
+    "zoom": 48,
+    "t": [
+     0,
+     -43
+    ],
+    "cy": 0.55
+   },
+   "steps": [
+    {
+     "at": 0.1,
+     "zone": {
+      "x": 40,
+      "y": 13,
+      "w": 22,
+      "h": 7,
+      "label": "¿PENAL?",
+      "color": "red"
+     },
+     "zoneHold": true,
+     "tags": {
+      "CA": "JALÓN"
+     },
+     "marca": [
+      "CA"
+     ]
+    }
+   ]
+  },
+  {
+   "vis": "jugada",
+   "inherit": true,
+   "mus": "mayor",
+   "tag": "POSTURA B · NO ERA NADA",
+   "say": "Pero hay un detalle que casi nadie vio: para el exárbitro Francisco Chacón, Djuka jaló primero… la camiseta.",
+   "cam": {
+    "rot": 20,
+    "e": 56,
+    "zoom": 48,
+    "t": [
+     0,
+     -43
+    ],
+    "cy": 0.55
+   },
+   "cam2": {
+    "rot": -6,
+    "e": 62,
+    "zoom": 56,
+    "t": [
+     1,
+     -44
+    ],
+    "cy": 0.55
+   },
+   "steps": [
+    {
+     "at": 0.35,
+     "quitaTags": [
+      "CA"
+     ],
+     "tags": {
+      "9": "¿JALÓ PRIMERO?"
+     },
+     "marca": [
+      "9"
+     ],
+     "arrows": [
+      {
+       "from": "9",
+       "to": "CA",
+       "kind": "press"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "vis": "jugada",
+   "inherit": true,
+   "mus": "mayor",
+   "tag": "EL REGLAMENTO · REGLA 12",
+   "titulo": "SUJETAR = FALTA",
+   "tituloAt": {
+    "at": 0.05
+   },
+   "say": "¿Y el reglamento? Sujetar a un rival es tiro libre directo… y dentro del área, penal. Caerse no es requisito.",
+   "cam": {
+    "rot": -6,
+    "e": 62,
+    "zoom": 56,
+    "t": [
+     1,
+     -44
+    ],
+    "cy": 0.55
+   },
+   "cam2": {
+    "rot": -22,
+    "e": 52,
+    "zoom": 34,
+    "t": [
+     0,
+     -38
+    ],
+    "cy": 0.55
+   },
+   "steps": [
+    {
+     "at": 0.45,
+     "zone": {
+      "x": 20,
+      "y": 0,
+      "w": 60,
+      "h": 16,
+      "label": "ÁREA = PENAL",
+      "color": "red"
+     },
+     "zoneHold": true,
+     "quitaTags": [
+      "9"
+     ],
+     "tags": {
+      "CA": "SUJETA",
+      "9": "SUJETA"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Era penal, o no era nada? Mañana, la vuelta en el Akron… y este jalón sigue sin marcarse.",
+   "q": [
+    "¿ERA PENAL",
+    "O NO ERA NADA?"
+   ],
+   "opts": [
+    "ERA PENAL",
+    "NO ERA NADA"
+   ]
+  }
+ ],
+ "post": "¿Era penal? El jalón que nadie marcó.\n\nCierre del Rayados 0-0 Chivas: Diego Campillo sujeta del brazo a Djuka dentro del área y César Ramos deja seguir. El exárbitro Fernando Guerrero puso en duda que no se marcara; Francisco Chacón dice que no era nada, porque Djuka jaló primero la camiseta. La Regla 12: sujetar es tiro libre directo y, en el área, penal.\n\n¿Era penal o no era nada?",
+ "hashtags": [
+  "#LigaMX",
+  "#Chivas",
+  "#Rayados"
+ ],
+ "sources": [
+  "https://www.record.com.mx/historia/asi-fue-la-polemica-jugada-de-la-semifinal-de-ida-2026120406023062679",
+  "https://soyreferee.com/futbolmx/2026/12/04/perdonaron-a-chivas-la-polemica-jugada-que-pudo-cambiar-el-rumbo-de-la-semifinal-61518.html"
+ ],
+ "redes_textos": {
+  "facebook": "¿Era penal? El jalón que nadie marcó.\n\nCierre del Rayados 0-0 Chivas en la ida de semifinales: en un balón dividido dentro del área, Diego Campillo sujeta del brazo a Djuka y César Ramos deja seguir.\nPostura A: el exárbitro Fernando Guerrero puso en duda que no se marcara.\nPostura B: para Francisco Chacón, también exárbitro, no era nada, porque Djuka jaló primero la camiseta.\nRegla 12: sujetar a un rival es tiro libre directo; dentro del área, penal. No hace falta caerse.\n\n¿Era penal o no era nada? Mañana se define en el Akron.\n\n#LigaMX #Chivas #Rayados",
+  "instagram": "¿Era penal? Campillo sujeta a Djuka en el área y César Ramos deja seguir. ¿Penal o nada?\n\n#LigaMX #Chivas #Rayados",
+  "youtube": {
+   "titulo": "¿Era penal de Campillo sobre Djuka? La polémica del Rayados vs Chivas #Shorts",
+   "descripcion": "Campillo sujeta a Djuka en el área en el cierre del 0-0 de la ida de semifinales. Dos exárbitros, dos posturas y lo que dice la Regla 12.\n#LigaMX #Chivas #Rayados"
+  },
+  "tiktok": "¿Era penal? Campillo sujeta a Djuka y César Ramos deja seguir. ¿Penal o nada? #LigaMX #Chivas #Rayados #Liguilla"
+ }
+}

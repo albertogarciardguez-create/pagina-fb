@@ -1,0 +1,260 @@
+{
+  "id": "2026-12-05-a-toluca-sin-nueve",
+  "header": "LIGUILLA · APERTURA 2026",
+  "voice": "em_alex",
+  "kind": "noticia",
+  "captionMode": "words",
+  "tts": "edge",
+  "edge_voz": "es-MX-JorgeNeural",
+  "gancho": "Toluca defiende el 2-1…\n<em>sin nueve</em>",
+  "scenes": [
+    {
+      "type": "headline",
+      "bg": "9",
+      "gap": 0.12,
+      "tag": "HOY · SEMIFINAL DE VUELTA",
+      "title": "Medio Toluca\nestá en Qatar",
+      "sub": "Y el otro medio juega hoy",
+      "say": "Medio Toluca ya está en Qatar… y el otro medio juega hoy la vuelta contra Cruz Azul.",
+      "captions": [
+        "Medio <em>Toluca</em>",
+        "ya está",
+        "en <em>Qatar</em>…",
+        "y el otro medio",
+        "juega <em>hoy</em>",
+        "la vuelta",
+        "contra <em>Cruz Azul</em>."
+      ]
+    },
+    {
+      "type": "table",
+      "gap": 0.12,
+      "title": "A DOHA",
+      "sub": "9 JUGADORES",
+      "rows": [
+        {
+          "pos": "1",
+          "team": "PAULINHO",
+          "pts": "GOL",
+          "hl": true
+        },
+        {
+          "pos": "2",
+          "team": "NICO CASTRO",
+          "pts": "GOL"
+        },
+        {
+          "pos": "3",
+          "team": "ALEXIS VEGA",
+          "pts": ""
+        },
+        {
+          "pos": "4",
+          "team": "HELINHO",
+          "pts": ""
+        },
+        {
+          "pos": "5",
+          "team": "LUIS GARCÍA",
+          "pts": "PO"
+        },
+        {
+          "pos": "6",
+          "team": "LUAN GARCÍA",
+          "pts": ""
+        }
+      ],
+      "stamp": "+3 MÁS",
+      "say": "Nueve se fueron a Doha: Vega, Helinho, el portero Luis García… y los dos que anotaron en la ida, Paulinho y Castro.",
+      "captions": [
+        "<em>9</em> se fueron",
+        "a <em>Doha</em>:",
+        "Vega, Helinho,",
+        "el portero",
+        "Luis García…",
+        "y los <em>2</em>",
+        "que anotaron",
+        "en la ida,",
+        "<em>Paulinho</em>",
+        "y <em>Castro</em>."
+      ]
+    },
+    {
+      "type": "table",
+      "gap": 0.12,
+      "title": "SE QUEDAN",
+      "sub": "PARA LA VUELTA",
+      "rows": [
+        {
+          "pos": "1",
+          "team": "HUGO GONZÁLEZ",
+          "pts": "PO"
+        },
+        {
+          "pos": "2",
+          "team": "JESÚS GALLARDO",
+          "pts": ""
+        },
+        {
+          "pos": "3",
+          "team": "FEDERICO PEREIRA",
+          "pts": ""
+        },
+        {
+          "pos": "4",
+          "team": "ERICK GUTIÉRREZ",
+          "pts": ""
+        },
+        {
+          "pos": "5",
+          "team": "FEDERICO VIÑAS",
+          "pts": "",
+          "hl": true
+        },
+        {
+          "pos": "6",
+          "team": "JESÚS ANGULO",
+          "pts": ""
+        }
+      ],
+      "say": "Se quedan a jugar la vuelta: Hugo González, Gallardo, Pereira, Erick Gutiérrez… y Viñas arriba.",
+      "captions": [
+        "Se <em>quedan</em>",
+        "a jugar la vuelta:",
+        "Hugo González,",
+        "<em>Gallardo</em>,",
+        "Pereira,",
+        "Erick Gutiérrez…",
+        "y <em>Viñas</em>",
+        "arriba."
+      ]
+    },
+    {
+      "type": "scoreboard",
+      "bg": "2-1",
+      "gap": 0.12,
+      "tag": "IDA · NEMESIO DIEZ",
+      "home": "TOLUCA",
+      "away": "CRUZ AZUL",
+      "goals": [
+        {
+          "side": "home",
+          "at": 0.3
+        },
+        {
+          "side": "home",
+          "at": 0.45
+        },
+        {
+          "side": "away",
+          "at": 0.85
+        }
+      ],
+      "note": "IBÁÑEZ:",
+      "noteHL": "91'",
+      "say": "En la ida, Toluca ganó dos a uno… pero Ibáñez descontó al noventa y uno.",
+      "captions": [
+        "En la ida,",
+        "<em>Toluca</em>",
+        "ganó <em>2 a 1</em>…",
+        "pero <em>Ibáñez</em>",
+        "descontó al <em>91</em>."
+      ]
+    },
+    {
+      "type": "stats",
+      "bg": "HOY",
+      "gap": 0.12,
+      "items": [
+        {
+          "n": "+1",
+          "label": "CRUZ AZUL",
+          "color": "green"
+        },
+        {
+          "n": "=",
+          "label": "TOLUCA",
+          "color": "red"
+        }
+      ],
+      "say": "A Cruz Azul le basta ganar por un gol, porque fue segundo de la tabla. A Toluca, quinto… le sirve el empate.",
+      "captions": [
+        "A Cruz Azul",
+        "le basta",
+        "ganar por <em>1 gol</em>,",
+        "porque fue",
+        "<em>segundo</em>",
+        "de la tabla.",
+        "A Toluca, quinto…",
+        "le sirve",
+        "el <em>empate</em>."
+      ]
+    },
+    {
+      "type": "headline",
+      "bg": "!",
+      "gap": 0.12,
+      "tag": "Y LA VUELTA YA ARDE",
+      "title": "\"No es\ncasualidad\"",
+      "sub": "Mohamed, sobre el arbitraje",
+      "say": "Y la vuelta ya arde: el Turco Mohamed dijo que no es casualidad que Cruz Azul no tuviera expulsados en todo el torneo.",
+      "captions": [
+        "Y la vuelta",
+        "ya <em>arde</em>:",
+        "el Turco <em>Mohamed</em>",
+        "dijo que",
+        "no es <em>casualidad</em>",
+        "que Cruz Azul",
+        "no tuviera",
+        "<em>expulsados</em>",
+        "en todo el torneo."
+      ]
+    },
+    {
+      "type": "question",
+      "gap": 0.3,
+      "pre": "HOY · 8 PM JUÁREZ · BANORTE",
+      "q": "¿LE ALCANZA\nA TOLUCA?",
+      "opts": [
+        "SÍ, PASA",
+        "LA VOLTEA CRUZ AZUL"
+      ],
+      "say": "¿Le alcanza a Toluca con medio equipo… o la voltea Cruz Azul? Mañana: Chivas y Rayados, por el otro boleto.",
+      "captions": [
+        "¿Le <em>alcanza</em>",
+        "a Toluca",
+        "con <em>medio equipo</em>…",
+        "o la <em>voltea</em>",
+        "Cruz Azul?",
+        "Mañana:",
+        "Chivas y Rayados,",
+        "por el otro <em>boleto</em>."
+      ]
+    }
+  ],
+  "post": "Medio Toluca ya está en Qatar… y el otro medio juega hoy la vuelta.\n\nNueve jugadores (Vega, Paulinho, Helinho, Nico Castro, Luis García…) viajaron a Doha para la Intercontinental. Toluca ganó 2-1 la ida: hoy en el Banorte (8 pm hora de Juárez) le sirve el empate; a Cruz Azul le basta ganar por un gol por ser segundo de la tabla.\n\n¿Le alcanza a Toluca o la voltea Cruz Azul?",
+  "hashtags": [
+    "#LigaMX",
+    "#Liguilla",
+    "#CruzAzul"
+  ],
+  "sources": [
+    "https://www.infobae.com/mexico/deportes/2026/12/03/toluca-confirma-bajas-para-el-partido-de-semifinales-contra-cruz-azul-lista-de-futbolistas-que-viajaran-a-qatar-desde-este-jueves/",
+    "https://www.record.com.mx/historia/se-van-los-goles-qatar-estos-son-los-jugadores-de-toluca-que-ya-viajan-a-la-intercontinental-2026120317084655060",
+    "https://www.espn.com.mx/futbol/mexico/nota/_/id/17598114/toluca-once-cruz-azul-palmeiras-copa-intercontinental",
+    "https://www.elfinanciero.com.mx/deportes/2026/12/05/cruz-azul-vs-toluca-en-vivo-resultados-de-la-semifinal-de-vuelta-apertura-2026/",
+    "https://www.publimetro.com.mx/deportes/2026/11/30/chivas-cruz-azul-toluca-y-rayados-ya-conocen-sus-horarios-para-las-semifinales-de-la-liga-mx/",
+    "https://www.infobae.com/mexico/2026/12/03/turco-mohamed-se-engancha-con-el-arbitraje-pese-a-sacar-ventaja-en-la-semifinal-de-ida-no-es-casualidad-que-cruz-azul-no-tuvo-ningun-expulsado/",
+    "https://www.tvazteca.com/aztecadeportes/liga-mx/antonio-mohamed-critica-el-arbitraje-en-la-ida-contra-cruz-azul-no-es-casualidad-que-no-tuvieron-expulsados-en-todo-el-torneo/",
+    "https://www.tudn.com/futbol/liga-mx/toluca-vs-cruz-azul-a-que-hora-y-donde-ver-el-partido-de-semifinales-ida-de-la-liga-mx-apertura-2026"
+  ],
+  "redes_textos": {
+    "facebook": "Medio Toluca ya está en Qatar… y el otro medio juega hoy la vuelta.\n\nNueve jugadores viajaron a Doha para la Intercontinental: Vega, Paulinho, Helinho, Nico Castro, Luis García, Luan García, Simón, Gacelo López y Beltrán. Se quedan Viñas, Pereira, Gallardo, Erick Gutiérrez y Hugo González.\nToluca ganó 2-1 la ida (los goles fueron de Paulinho y Castro, que ya están en Qatar). Hoy en el Banorte, 8 pm hora de Juárez: a Toluca le sirve el empate; a Cruz Azul le basta ganar por un gol por ser segundo de la tabla.\n\n¿Le alcanza a Toluca o la voltea Cruz Azul?\n\n#LigaMX #Liguilla #CruzAzul",
+    "instagram": "Medio Toluca está en Qatar… y el otro medio juega hoy. ¿Le alcanza o la voltea Cruz Azul?\n\n#LigaMX #Liguilla #CruzAzul",
+    "youtube": {
+      "titulo": "Toluca juega la semifinal sin 9 jugadores: ¿le alcanza ante Cruz Azul? #Shorts",
+      "descripcion": "Nueve jugadores de Toluca ya están en Doha para la Intercontinental. Con el 2-1 de la ida, esto necesita cada uno en la vuelta del Banorte.\n#LigaMX #CruzAzul #Toluca"
+    },
+    "tiktok": "Medio Toluca está en Qatar… y el otro medio juega hoy. ¿Le alcanza o la voltea Cruz Azul? #LigaMX #Liguilla #CruzAzul #Toluca"
+  }
+}
