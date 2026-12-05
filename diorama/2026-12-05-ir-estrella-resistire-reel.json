@@ -1,0 +1,708 @@
+{
+ "id": "2026-12-05-ir-estrella-resistire-reel",
+ "titulo": "Resistiré: no es de amor, es de rescate",
+ "plantilla": "papel",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-DaliaNeural",
+ "voice": "em_alex",
+ "speed": 1.0,
+ "pausaFrase": 0.26,
+ "pausaEscena": 0.38,
+ "inicio": 0.1,
+ "cola": 3.0,
+ "gancho": "No es de amor:\nes de <em>rescate</em>",
+ "thumb": [
+  "NO ES DE AMOR",
+  "ES DE RESCATE"
+ ],
+ "scenes": [
+  {
+   "say": "Hay canciones que no hablan de amor… hablan de rescate.",
+   "vis": "arma",
+   "acto": 1,
+   "mus": "foso",
+   "arma": {
+    "fondo": "noche",
+    "props": [
+     {
+      "k": "casa",
+      "x": 330,
+      "y": 900,
+      "s_": 1.0,
+      "luz": true
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Canción de amor",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.0,
+      "size": 70,
+      "tacha": {
+       "s": 0,
+       "f": 0.45
+      }
+     },
+     {
+      "t": "Canción de rescate",
+      "y": 310,
+      "col": "or",
+      "s": 0,
+      "f": 0.75,
+      "size": 56
+     }
+    ],
+    "figs": [
+     {
+      "x": 700,
+      "h": 300,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#26344D",
+       "pelo": "#5A4A3A",
+       "piel": "#E2B48A",
+       "canas": true,
+       "pose": "arms",
+       "mira": -1
+      }
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.75,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Seguro la has cantado alguna vez a todo pulmón: Resistiré.",
+   "vis": "arma",
+   "acto": 1,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "atardecer",
+    "props": [
+     {
+      "k": "gente",
+      "x": 180,
+      "y": 900,
+      "n": 8,
+      "dx": 95,
+      "h": 210
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Resistiré",
+      "y": 190,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.75,
+      "size": 80
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.8,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Suena a canción de desamor. Pero no nació de un corazón roto.",
+   "vis": "arma",
+   "acto": 1,
+   "mus": "menor",
+   "arma": {
+    "fondo": "interior",
+    "props": [
+     {
+      "k": "corazon",
+      "x": 500,
+      "y": 620,
+      "s_": 1.6
+     }
+    ],
+    "figs": [
+     {
+      "x": 820,
+      "h": 300,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#26344D",
+       "pelo": "#5A4A3A",
+       "piel": "#E2B48A",
+       "canas": true,
+       "pose": "ask",
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "¿Desamor?",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.3,
+      "size": 77
+     },
+     {
+      "t": "No",
+      "y": 310,
+      "col": "rojo",
+      "s": 1,
+      "f": 0.4,
+      "size": 80
+     }
+    ]
+   }
+  },
+  {
+   "say": "Nació de una frase. Manuel de la Calva, del Dúo Dinámico, vio en la tele una entrevista con Camilo José Cela.",
+   "vis": "arma",
+   "acto": 2,
+   "mus": "menor",
+   "arma": {
+    "fondo": "interior",
+    "props": [
+     {
+      "k": "caja",
+      "x": 620,
+      "y": 860,
+      "s_": 1.3,
+      "color": "#3A3430",
+      "banda": "#26282E"
+     }
+    ],
+    "figs": [
+     {
+      "x": 300,
+      "h": 270,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#26344D",
+       "pelo": "#5A4A3A",
+       "piel": "#E2B48A",
+       "canas": true,
+       "pose": "sit"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Nació de una frase",
+      "y": 160,
+      "col": "or",
+      "s": 0,
+      "f": 0.4,
+      "size": 56
+     },
+     {
+      "t": "Camilo José Cela",
+      "y": 300,
+      "col": "blanco",
+      "s": 1,
+      "f": 0.7,
+      "size": 65
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.7,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Al final, Cela dijo: el que resiste… gana. Y ahí empezó la canción.",
+   "vis": "arma",
+   "acto": 2,
+   "mus": "foso",
+   "arma": {
+    "fondo": "interior",
+    "carteles": [
+     {
+      "t": "«El que resiste…",
+      "y": 200,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.3,
+      "size": 80
+     },
+     {
+      "t": "…gana»",
+      "y": 350,
+      "col": "or",
+      "s": 0,
+      "f": 0.8,
+      "size": 80
+     }
+    ],
+    "props": [
+     {
+      "k": "caja",
+      "x": 700,
+      "y": 860,
+      "s_": 1.0,
+      "color": "#3A3430",
+      "banda": "#26282E"
+     }
+    ],
+    "figs": [
+     {
+      "x": 330,
+      "h": 260,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#26344D",
+       "pelo": "#5A4A3A",
+       "piel": "#E2B48A",
+       "canas": true,
+       "pose": "sit"
+      }
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.85,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Con el periodista Carlos Toro la escribieron como un grito de rebeldía. Salió en mil novecientos ochenta y ocho.",
+   "vis": "arma",
+   "acto": 2,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "dia",
+    "figs": [
+     {
+      "x": 320,
+      "h": 290,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#26344D",
+       "pelo": "#5A4A3A",
+       "piel": "#E2B48A",
+       "canas": true,
+       "pose": "arms"
+      }
+     },
+     {
+      "x": 560,
+      "h": 280,
+      "o": {
+       "cam": "#C8423A",
+       "pan": "#26344D",
+       "pelo": "#1E1410",
+       "piel": "#D8A880",
+       "pose": "arms",
+       "barba": true
+      }
+     }
+    ],
+    "props": [
+     {
+      "k": "placa",
+      "x": 820,
+      "y": 880,
+      "s_": 1.0,
+      "tipo": "oro",
+      "s": 1,
+      "f": 0.3
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Un grito de rebeldía",
+      "y": 160,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.5,
+      "size": 54
+     },
+     {
+      "t": "1988",
+      "y": 300,
+      "col": "blanco",
+      "s": 1,
+      "f": 0.5,
+      "size": 80
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Fue un éxito, y Almodóvar la puso en su película ¡Átame!",
+   "vis": "arma",
+   "acto": 2,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "ciudad",
+    "props": [
+     {
+      "k": "gente",
+      "x": 140,
+      "y": 900,
+      "n": 8,
+      "dx": 100,
+      "h": 200
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Almodóvar",
+      "y": 170,
+      "col": "or",
+      "s": 0,
+      "f": 0.5,
+      "size": 80
+     },
+     {
+      "t": "¡Átame!",
+      "y": 310,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.85,
+      "size": 80
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Pero lo que nadie imaginaba pasó treinta y dos años después.",
+   "vis": "arma",
+   "acto": 3,
+   "mus": "foso",
+   "arma": {
+    "fondo": "noche",
+    "props": [
+     {
+      "k": "despertador",
+      "x": 500,
+      "y": 700,
+      "s_": 1.4
+     }
+    ],
+    "carteles": [
+     {
+      "t": "32 años después…",
+      "y": 200,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.6,
+      "size": 80
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Marzo de dos mil veinte. España, encerrada por la pandemia.",
+   "vis": "arma",
+   "acto": 3,
+   "mus": "foso",
+   "arma": {
+    "fondo": "ciudad",
+    "props": [
+     {
+      "k": "casa",
+      "x": 300,
+      "y": 900,
+      "s_": 0.9,
+      "luz": false
+     },
+     {
+      "k": "casa",
+      "x": 720,
+      "y": 900,
+      "s_": 0.9,
+      "luz": false
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Marzo 2020",
+      "y": 160,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.3,
+      "size": 80
+     },
+     {
+      "t": "Todos encerrados",
+      "y": 300,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.8,
+      "size": 67
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Y desde los balcones, la gente empezó a cantarla, para darles ánimo a médicos y enfermeras.",
+   "vis": "arma",
+   "acto": 4,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "noche",
+    "props": [
+     {
+      "k": "casa",
+      "x": 260,
+      "y": 900,
+      "s_": 0.9,
+      "luz": true
+     },
+     {
+      "k": "casa",
+      "x": 740,
+      "y": 900,
+      "s_": 0.9,
+      "luz": true
+     },
+     {
+      "k": "gente",
+      "x": 420,
+      "y": 900,
+      "n": 3,
+      "dx": 90,
+      "h": 170,
+      "pose": "arms"
+     }
+    ],
+    "figs": [
+     {
+      "x": 880,
+      "h": 280,
+      "o": {
+       "cam": "#7FB8B0",
+       "pan": "#7FB8B0",
+       "pelo": "#1E1410",
+       "piel": "#D8A880",
+       "pose": "arms",
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Desde los balcones",
+      "y": 160,
+      "col": "or",
+      "s": 0,
+      "f": 0.5,
+      "size": 56
+     },
+     {
+      "t": "por los médicos",
+      "y": 300,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.85,
+      "size": 67
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Su autor lo dijo así: es, palabra tras palabra, lo que se siente en la lucha por la vida.",
+   "vis": "arma",
+   "acto": 4,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "amanecer",
+    "figs": [
+     {
+      "x": 500,
+      "h": 320,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#26344D",
+       "pelo": "#5A4A3A",
+       "piel": "#E2B48A",
+       "canas": true,
+       "pose": "offer"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "La lucha por la vida",
+      "y": 170,
+      "col": "or",
+      "s": 0,
+      "f": 0.8,
+      "size": 56
+     }
+    ]
+   }
+  },
+  {
+   "say": "Una canción que nació de una frase… terminó rescatando el ánimo de un país entero.",
+   "vis": "arma",
+   "acto": 4,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "amanecer",
+    "props": [
+     {
+      "k": "gente",
+      "x": 140,
+      "y": 920,
+      "n": 8,
+      "dx": 100,
+      "h": 200,
+      "pose": "arms"
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Rescató a un país",
+      "y": 170,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.75,
+      "size": 60
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Porque a veces lo que te rescata no es una persona… es una frase que llega a tiempo.",
+   "vis": "arma",
+   "acto": 5,
+   "mus": "menor",
+   "arma": {
+    "fondo": "noche",
+    "props": [
+     {
+      "k": "casa",
+      "x": 330,
+      "y": 900,
+      "s_": 1.0,
+      "luz": true
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Una frase",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.6,
+      "size": 75
+     },
+     {
+      "t": "que llega a tiempo",
+      "y": 310,
+      "col": "or",
+      "s": 0,
+      "f": 0.9,
+      "size": 56
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Una canción te sacó de un momento difícil? Sí o no. Mañana: el hombre más odiado de su pueblo… y un árbol.",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Una canción",
+    "te rescató?"
+   ]
+  }
+ ],
+ "post": "Hay canciones que no hablan de amor… hablan de rescate.\n\n«Resistiré» suena a desamor, pero nació de una frase: Manuel de la Calva, del Dúo Dinámico, vio una entrevista en la que Camilo José Cela terminó diciendo «el que resiste… gana». Con Carlos Toro la escribieron como un grito de rebeldía y salió en 1988; Almodóvar la puso en ¡Átame! y le dio su gran empujón.\n\nEn 2020, con España encerrada por la pandemia, la gente la cantó desde los balcones para animar a médicos y enfermeras. «Es, palabra tras palabra, lo que se siente en la lucha por la vida», dijo su autor.\n\n¿Una canción te sacó de un momento difícil? Sí o no.",
+ "hashtags": [
+  "#Historias",
+  "#Resistiré",
+  "#HistoriaDeUnaCanción"
+ ],
+ "sources": [
+  "https://www.diariolibre.com/actualidad/internacional/duo-dinamico-resistire-es-lo-que-se-siente-en-la-lucha-por-la-vida-JF17740090",
+  "https://theobjective.com/further/sociedad/2020-03-29/resistire-himno-espanol-en-tiempos-de-coronavirus/",
+  "https://en.wikipedia.org/wiki/Resistir%C3%A9_(D%C3%BAo_Din%C3%A1mico_song)"
+ ],
+ "redes_textos": {
+  "facebook": "Hay canciones que no hablan de amor… hablan de rescate.\n\n«Resistiré» suena a desamor, pero nació de una frase: Manuel de la Calva, del Dúo Dinámico, vio una entrevista en la que Camilo José Cela terminó diciendo «el que resiste… gana». Con Carlos Toro la escribieron como un grito de rebeldía y salió en 1988; Almodóvar la puso en ¡Átame! y le dio su gran empujón.\n\nEn 2020, con España encerrada por la pandemia, la gente la cantó desde los balcones para animar a médicos y enfermeras. «Es, palabra tras palabra, lo que se siente en la lucha por la vida», dijo su autor.\n\n¿Una canción te sacó de un momento difícil? Sí o no.\n\n#Historias #Resistiré #HistoriaDeUnaCanción",
+  "instagram": "Hay canciones que no hablan de amor… hablan de rescate.\nSígueme: cada noche una historia que no te contaron.\n¿Una canción te rescató? Sí o no.\n#Historias #Resistiré #HistoriaDeUnaCanción",
+  "youtube": {
+   "titulo": "Resistiré no es de desamor: nació de una frase de Camilo José Cela #Shorts",
+   "descripcion": "La historia detrás de «Resistiré» del Dúo Dinámico: de una entrevista con Cela en la tele a los balcones de 2020.\n¿Una canción te sacó de un momento difícil? Sí o no.\n#Resistiré #DúoDinámico #HistoriaDeUnaCanción"
+  },
+  "tiktok": "No es de amor: es de rescate. La historia detrás de Resistiré. ¿Una canción te rescató? Sí o no. #resistire #historias #canciones"
+ }
+}

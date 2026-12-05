@@ -1,0 +1,746 @@
+{
+ "id": "2026-12-05-ir-fe-viuda-aceite-reel",
+ "titulo": "La viuda y el aceite (2 Reyes 4)",
+ "plantilla": "papel",
+ "tts": "edge",
+ "edge_voz": "es-MX-DaliaNeural",
+ "voice": "em_alex",
+ "speed": 1.0,
+ "pausaFrase": 0.24,
+ "pausaEscena": 0.35,
+ "inicio": 0.1,
+ "cola": 3.0,
+ "gancho": "Si las deudas\nno te dejan <em>dormir</em>…",
+ "scenes": [
+  {
+   "say": "Si hoy las deudas no te dejan dormir… a ella iban a quitarle a sus hijos.",
+   "vis": "arma",
+   "acto": 1,
+   "mus": "foso",
+   "arma": {
+    "fondo": "noche",
+    "props": [],
+    "figs": [
+     {
+      "x": 380,
+      "h": 300,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#6A4A8A",
+       "largo": true,
+       "pelo": "#1E1410",
+       "piel": "#B07A52",
+       "triste": true
+      }
+     },
+     {
+      "x": 560,
+      "h": 170,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#4A3A2A",
+       "pelo": "#1E1410",
+       "piel": "#B07A52"
+      }
+     },
+     {
+      "x": 680,
+      "h": 160,
+      "o": {
+       "cam": "#C98A4A",
+       "pan": "#4A3A2A",
+       "pelo": "#1E1410",
+       "piel": "#B07A52"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Le iban a quitar",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.5,
+      "size": 65
+     },
+     {
+      "t": "a sus hijos",
+      "y": 290,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.75,
+      "size": 77
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.8,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Su esposo había muerto, y el acreedor venía por sus dos hijos, como esclavos.",
+   "vis": "arma",
+   "acto": 1,
+   "mus": "foso",
+   "arma": {
+    "fondo": "interior",
+    "figs": [
+     {
+      "x": 230,
+      "h": 300,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#6A4A8A",
+       "largo": true,
+       "pelo": "#1E1410",
+       "piel": "#B07A52",
+       "triste": true
+      }
+     },
+     {
+      "x": 380,
+      "h": 170,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#4A3A2A",
+       "pelo": "#1E1410",
+       "piel": "#B07A52"
+      }
+     },
+     {
+      "x": 820,
+      "h": 330,
+      "o": {
+       "cam": "#26282E",
+       "pan": "#26282E",
+       "pelo": "#1E1410",
+       "piel": "#C89A72",
+       "pose": "offer",
+       "mira": -1
+      },
+      "camina": [
+       960,
+       820
+      ]
+     }
+    ],
+    "props": [
+     {
+      "k": "lista",
+      "x": 540,
+      "y": 470,
+      "s_": 0.6,
+      "titulo": "DEUDA",
+      "items": [
+       "Pagar ya",
+       "o los hijos"
+      ],
+      "s": 1,
+      "f": 0.0
+     }
+    ],
+    "carteles": [
+     {
+      "t": "El acreedor",
+      "y": 160,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.5,
+      "size": 70
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Fue con el profeta Eliseo. ¿Qué tienes en casa?, le preguntó.",
+   "vis": "arma",
+   "acto": 1,
+   "mus": "menor",
+   "arma": {
+    "fondo": "campo",
+    "figs": [
+     {
+      "x": 330,
+      "h": 300,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#6A4A8A",
+       "largo": true,
+       "pelo": "#1E1410",
+       "piel": "#B07A52",
+       "pose": "ask"
+      }
+     },
+     {
+      "x": 720,
+      "h": 340,
+      "o": {
+       "cam": "#8A6A4A",
+       "pan": "#8A6A4A",
+       "barba": true,
+       "canas": true,
+       "piel": "#C89A72",
+       "pose": "ask",
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "¿Qué tienes en casa?",
+      "y": 170,
+      "col": "mostaza",
+      "s": 1,
+      "f": 0.2,
+      "size": 54
+     }
+    ]
+   }
+  },
+  {
+   "say": "Nada… solo una vasija de aceite.",
+   "vis": "arma",
+   "acto": 1,
+   "mus": "menor",
+   "arma": {
+    "fondo": "interior",
+    "props": [
+     {
+      "k": "botella",
+      "x": 500,
+      "y": 860,
+      "s_": 1.6,
+      "vidrio": "#B9714A",
+      "color": "#E8B84A",
+      "tapa": "#7A4A2A",
+      "nivel": 0.25
+     }
+    ],
+    "figs": [
+     {
+      "x": 250,
+      "h": 280,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#6A4A8A",
+       "largo": true,
+       "pelo": "#1E1410",
+       "piel": "#B07A52",
+       "triste": true
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Solo una vasija",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.3,
+      "size": 72
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Y él le pidió algo rarísimo: vasijas vacías… y no pocas.",
+   "vis": "arma",
+   "acto": 2,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "dia",
+    "props": [
+     {
+      "k": "casa",
+      "x": 260,
+      "y": 900,
+      "s_": 0.9
+     },
+     {
+      "k": "botella",
+      "x": 560,
+      "y": 860,
+      "s_": 0.8,
+      "vidrio": "#B9714A",
+      "color": "#E8B84A",
+      "tapa": "#7A4A2A",
+      "nivel": 0.05,
+      "s": 1,
+      "f": 0.0
+     },
+     {
+      "k": "botella",
+      "x": 680,
+      "y": 860,
+      "s_": 0.8,
+      "vidrio": "#B9714A",
+      "color": "#E8B84A",
+      "tapa": "#7A4A2A",
+      "nivel": 0.05,
+      "s": 1,
+      "f": 0.3
+     },
+     {
+      "k": "botella",
+      "x": 800,
+      "y": 860,
+      "s_": 0.8,
+      "vidrio": "#B9714A",
+      "color": "#E8B84A",
+      "tapa": "#7A4A2A",
+      "nivel": 0.05,
+      "s": 2,
+      "f": 0.0
+     }
+    ],
+    "figs": [
+     {
+      "x": 420,
+      "h": 280,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#6A4A8A",
+       "largo": true,
+       "pelo": "#1E1410",
+       "piel": "#B07A52",
+       "pose": "walk"
+      },
+      "camina": [
+       380,
+       470
+      ]
+     },
+     {
+      "x": 860,
+      "h": 160,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#4A3A2A",
+       "pelo": "#1E1410",
+       "piel": "#B07A52"
+      },
+      "camina": [
+       940,
+       860
+      ]
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Vasijas vacías",
+      "y": 160,
+      "col": "or",
+      "s": 0,
+      "f": 0.6,
+      "size": 72
+     },
+     {
+      "t": "¡y no pocas!",
+      "y": 300,
+      "col": "rojo",
+      "s": 2,
+      "f": 0.1,
+      "size": 70
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.5
+    },
+    {
+     "k": "papel",
+     "s": 2,
+     "at": 0.0,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Cerró la puerta, sirvió… y el aceite no se acababa.",
+   "vis": "arma",
+   "acto": 2,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "interior",
+    "props": [
+     {
+      "k": "botella",
+      "x": 320,
+      "y": 860,
+      "s_": 1.0,
+      "vidrio": "#B9714A",
+      "color": "#E8B84A",
+      "tapa": "#7A4A2A",
+      "nivel": 0.25
+     },
+     {
+      "k": "botella",
+      "x": 460,
+      "y": 860,
+      "s_": 0.85,
+      "vidrio": "#B9714A",
+      "color": "#E8B84A",
+      "tapa": "#7A4A2A",
+      "nivel": 0.9,
+      "s": 0,
+      "f": 0.6
+     },
+     {
+      "k": "botella",
+      "x": 600,
+      "y": 860,
+      "s_": 0.85,
+      "vidrio": "#B9714A",
+      "color": "#E8B84A",
+      "tapa": "#7A4A2A",
+      "nivel": 0.9,
+      "s": 0,
+      "f": 0.8
+     },
+     {
+      "k": "botella",
+      "x": 740,
+      "y": 860,
+      "s_": 0.85,
+      "vidrio": "#B9714A",
+      "color": "#E8B84A",
+      "tapa": "#7A4A2A",
+      "nivel": 0.9,
+      "s": 0,
+      "f": 0.95
+     },
+     {
+      "k": "botella",
+      "x": 880,
+      "y": 860,
+      "s_": 0.85,
+      "vidrio": "#B9714A",
+      "color": "#E8B84A",
+      "tapa": "#7A4A2A",
+      "nivel": 0.6,
+      "s": 0,
+      "f": 1.0
+     }
+    ],
+    "figs": [
+     {
+      "x": 150,
+      "h": 280,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#6A4A8A",
+       "largo": true,
+       "pelo": "#1E1410",
+       "piel": "#B07A52",
+       "pose": "offer"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "No se acababa",
+      "y": 170,
+      "col": "or",
+      "s": 0,
+      "f": 0.55,
+      "size": 77
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Hasta que su hijo dijo: ya no hay más vasijas. Y el aceite se detuvo.",
+   "vis": "arma",
+   "acto": 3,
+   "mus": "menor",
+   "arma": {
+    "fondo": "interior",
+    "props": [
+     {
+      "k": "botella",
+      "x": 330,
+      "y": 860,
+      "s_": 0.8,
+      "vidrio": "#B9714A",
+      "color": "#E8B84A",
+      "tapa": "#7A4A2A",
+      "nivel": 0.9
+     },
+     {
+      "k": "botella",
+      "x": 450,
+      "y": 860,
+      "s_": 0.8,
+      "vidrio": "#B9714A",
+      "color": "#E8B84A",
+      "tapa": "#7A4A2A",
+      "nivel": 0.9
+     },
+     {
+      "k": "botella",
+      "x": 570,
+      "y": 860,
+      "s_": 0.8,
+      "vidrio": "#B9714A",
+      "color": "#E8B84A",
+      "tapa": "#7A4A2A",
+      "nivel": 0.9
+     },
+     {
+      "k": "botella",
+      "x": 690,
+      "y": 860,
+      "s_": 0.8,
+      "vidrio": "#B9714A",
+      "color": "#E8B84A",
+      "tapa": "#7A4A2A",
+      "nivel": 0.9
+     },
+     {
+      "k": "botella",
+      "x": 810,
+      "y": 860,
+      "s_": 0.8,
+      "vidrio": "#B9714A",
+      "color": "#E8B84A",
+      "tapa": "#7A4A2A",
+      "nivel": 0.9
+     }
+    ],
+    "figs": [
+     {
+      "x": 170,
+      "h": 180,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#4A3A2A",
+       "pelo": "#1E1410",
+       "piel": "#B07A52",
+       "pose": "ask"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "No hay más vasijas",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.4,
+      "size": 56
+     },
+     {
+      "t": "y se detuvo",
+      "y": 310,
+      "col": "rojo",
+      "s": 1,
+      "f": 0.3,
+      "size": 70
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Vendió el aceite, pagó la deuda… y le alcanzó para vivir.",
+   "vis": "arma",
+   "acto": 3,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "amanecer",
+    "figs": [
+     {
+      "x": 400,
+      "h": 300,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#6A4A8A",
+       "largo": true,
+       "pelo": "#1E1410",
+       "piel": "#B07A52",
+       "pose": "arms"
+      },
+      "salta": true
+     },
+     {
+      "x": 580,
+      "h": 170,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#4A3A2A",
+       "pelo": "#1E1410",
+       "piel": "#B07A52",
+       "pose": "arms"
+      }
+     },
+     {
+      "x": 700,
+      "h": 160,
+      "o": {
+       "cam": "#C98A4A",
+       "pan": "#4A3A2A",
+       "pelo": "#1E1410",
+       "piel": "#B07A52",
+       "pose": "arms"
+      }
+     }
+    ],
+    "props": [
+     {
+      "k": "lista",
+      "x": 800,
+      "y": 520,
+      "s_": 0.6,
+      "titulo": "DEUDA",
+      "items": [
+       "Pagada"
+      ],
+      "s": 0,
+      "f": 0.5
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Deuda pagada",
+      "y": 170,
+      "col": "verde",
+      "s": 0,
+      "f": 0.5,
+      "size": 77
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.55,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "El milagro fue del tamaño de las vasijas que se atrevió a pedir.",
+   "vis": "arma",
+   "acto": 4,
+   "mus": "menor",
+   "arma": {
+    "fondo": "noche",
+    "props": [
+     {
+      "k": "botella",
+      "x": 380,
+      "y": 860,
+      "s_": 1.2,
+      "vidrio": "#B9714A",
+      "color": "#E8B84A",
+      "tapa": "#7A4A2A",
+      "nivel": 0.9
+     },
+     {
+      "k": "botella",
+      "x": 620,
+      "y": 860,
+      "s_": 1.2,
+      "vidrio": "#B9714A",
+      "color": "#E8B84A",
+      "tapa": "#7A4A2A",
+      "nivel": 0.05
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Del tamaño",
+      "y": 160,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.3,
+      "size": 70
+     },
+     {
+      "t": "de tus vasijas",
+      "y": 290,
+      "col": "or",
+      "s": 0,
+      "f": 0.6,
+      "size": 77
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Hoy pedirías más vasijas? Sí o no. Mañana: el santo escondido detrás de Santa Claus.",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Pedirías más",
+    "vasijas hoy?"
+   ]
+  }
+ ],
+ "post": "Si las deudas no te dejan dormir… a ella iban a quitarle a sus hijos.\n\nUna viuda, un acreedor y una sola vasija de aceite. El profeta Eliseo le pidió algo rarísimo: juntar vasijas vacías, y no pocas. El aceite corrió hasta que ya no hubo más vasijas. Lo vendió, pagó la deuda y le alcanzó para vivir (2 Reyes 4:1-7).\n\n¿Hoy te atreverías a pedir más vasijas? Sí o no.",
+ "hashtags": [
+  "#Fe",
+  "#Biblia",
+  "#Deudas"
+ ],
+ "sources": [
+  "https://bibliaparalela.com/rvr/2_kings/4.htm",
+  "https://www.churchofjesuschrist.org/study/scriptures/ot/2-kgs/4?lang=spa"
+ ],
+ "redes_textos": {
+  "facebook": "Si las deudas no te dejan dormir… a ella iban a quitarle a sus hijos.\n\nUna viuda, un acreedor y una sola vasija de aceite. El profeta Eliseo le pidió algo rarísimo: juntar vasijas vacías, y no pocas. El aceite corrió hasta que ya no hubo más vasijas. Lo vendió, pagó la deuda y le alcanzó para vivir (2 Reyes 4:1-7).\n\n¿Hoy te atreverías a pedir más vasijas? Sí o no.\n\n#Fe #Biblia #Deudas",
+  "instagram": "Si las deudas no te dejan dormir… a ella iban a quitarle a sus hijos.\nSígueme: cada día una historia que no te contaron.\n¿Pedirías más vasijas hoy? Sí o no.\n#Fe #Biblia #Deudas",
+  "youtube": {
+   "titulo": "La viuda que iba a perder a sus hijos por una deuda (2 Reyes 4) #Shorts",
+   "descripcion": "Una viuda, un acreedor y una sola vasija de aceite. Lo que pasó cuando juntó vasijas vacías.\n¿Hoy te atreverías a pedir más vasijas? Sí o no.\n#Biblia #Fe #Deudas"
+  },
+  "tiktok": "Si las deudas no te dejan dormir… a ella iban a quitarle a sus hijos. ¿Pedirías más vasijas? Sí o no. #fe #biblia #deudas"
+ }
+}
