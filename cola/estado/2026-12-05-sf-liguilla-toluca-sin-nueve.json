@@ -1,0 +1,16 @@
+{
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1765961044468339",
+   "url": "https://www.facebook.com/reel/1765961044468339",
+   "programado": true,
+   "fecha": "2026-12-05 08:57"
+  },
+  "youtube": {
+   "omitido": "faltan secretos: SF_YT_REFRESH"
+  }
+ },
+ "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-05-sf-liguilla-toluca-sin-nueve.mp4",
+ "actualizado": "2026-12-05 08:57"
+}
