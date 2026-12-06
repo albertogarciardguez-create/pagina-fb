@@ -1,4 +1,4 @@
-# Indicadores — actualizado 2026-12-05 09:01
+# Indicadores — actualizado 2026-12-06 08:59
 Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×comentarios + guardados + 0.5×reacciones (FB+IG+YT).
 
 ## Señor Fútbol
@@ -10,11 +10,11 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | SF · Noticia | 0.7 | 9 |
 | SF · Debate/Top | 0.3 | 2 |
 | SF · Explica 3D | 0.3 | 2 |
-| SF · Liguilla | 0.2 | 8 |
+| SF · Liguilla | 0.2 | 9 |
 | SF · Trivia | 0.1 | 1 |
 | SF · Pizarra F7 | 0.1 | 6 |
 | SF · Jugada 3D | 0.1 | 2 |
-| SF · Polémica | 0.0 | 3 |
+| SF · Polémica | 0.1 | 4 |
 | SF · Post foto | 0.0 | 11 |
 | SF · El día que | 0.0 | 1 |
 | SF · Noticia deportiva | 0.0 | 22 |
@@ -25,10 +25,10 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | | Puntaje promedio | Publicaciones |
 |---|---|---|
 | 18:00 | 0.6 | 1 |
-| 13:15 | 0.5 | 16 |
+| 13:15 | 0.5 | 17 |
 | 20:30 | 0.2 | 5 |
 | 17:00 | 0.1 | 3 |
-| 19:00 | 0.0 | 11 |
+| 19:00 | 0.0 | 12 |
 | 10:30 | 0.0 | 10 |
 | 17:30 | 0.0 | 6 |
 | 11:30 | 0.0 | 7 |
@@ -45,8 +45,8 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | Fri | 0.1 | 10 |
 | Sun | 0.1 | 7 |
 | Mon | 0.1 | 10 |
-| Sat | 0.1 | 8 |
-| Thu | 0.0 | 12 |
+| Thu | 0.1 | 12 |
+| Sat | 0.1 | 10 |
 
 ### Top 5 publicaciones
 | Publicación | Puntaje | FB | IG | YT |
@@ -63,12 +63,12 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 
 | | Puntaje promedio | Publicaciones |
 |---|---|---|
-| IR · Historia detrás | 0.8 | 5 |
-| IR · Fe que consuela | 0.7 | 3 |
+| IR · Historia detrás | 0.9 | 5 |
 | IR · Reflexión | 0.6 | 8 |
+| IR · Fe que consuela | 0.5 | 4 |
 | IR · Lección | 0.1 | 1 |
 | IR · Historia | 0.1 | 8 |
-| IR · Historia estrella (papel) | 0.0 | 7 |
+| IR · Historia estrella (papel) | 0.0 | 8 |
 | IR · Post foto | 0.0 | 10 |
 | IR · Tecnología | 0.0 | 1 |
 | IR · Noticia del día | 0.0 | 15 |
@@ -79,11 +79,11 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | | Puntaje promedio | Publicaciones |
 |---|---|---|
 | 09:00 | 1.5 | 3 |
-| 12:00 | 0.6 | 10 |
+| 12:00 | 0.6 | 11 |
 | 11:30 | 0.1 | 1 |
 | 07:30 | 0.1 | 4 |
 | 21:00 | 0.0 | 5 |
-| 20:00 | 0.0 | 11 |
+| 20:00 | 0.0 | 12 |
 | 15:00 | 0.0 | 10 |
 | 17:30 | 0.0 | 7 |
 | 10:00 | 0.0 | 7 |
@@ -98,25 +98,25 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | Mon | 0.3 | 7 |
 | Thu | 0.0 | 11 |
 | Fri | 0.0 | 10 |
-| Sat | 0.0 | 7 |
+| Sat | 0.0 | 9 |
 | Sun | 0.0 | 7 |
 
 ### Top 5 publicaciones
 | Publicación | Puntaje | FB | IG | YT |
 |---|---|---|---|---|
+| 2026-12-02-ir-historia-te-para-tres | 2.5 | repr 0, repr 0, segu 0, seg_ 0.0, come 0, comp 1, reac 1 | – | – |
 | 2026-11-24-ir-manana-uno-por-ciento | 2.2 | repr 5, repr 5, segu 0, seg_ 13.3, come 0, comp 1, reac 0 | – | – |
 | 2026-11-25-ir-manana-memento-mori | 2.1 | repr 3, repr 3, segu 0, seg_ 1.5, come 0, comp 1, reac 0 | – | – |
 | 2026-11-30-ir-historia-adviento | 2.1 | repr 3, repr 3, segu 0, seg_ 1.9, come 0, comp 1, reac 0 | – | – |
 | 2026-12-01-ir-fe-elias | 2.1 | repr 2, repr 2, segu 0, seg_ 1.9, come 0, comp 1, reac 0 | – | – |
-| 2026-12-02-ir-historia-te-para-tres | 2.0 | repr 0, repr 0, segu 0, seg_ 0.0, come 0, comp 1, reac 0 | – | – |
 
 ## Candidatas a promoción (apagado: $0, solo sugerencia)
 | Página | Publicación | Puntaje | Por qué |
 |---|---|---|---|
 | senorfutbol | 2026-12-02-sf-liguilla-pullas-semis | 0.7 | 0 seguidores nuevos, 0 compartidos |
 | senorfutbol | 2026-12-01-sf-liguilla-previa-semis | 0.6 | 0 seguidores nuevos, 0 compartidos |
+| impulsoreal | 2026-12-02-ir-historia-te-para-tres | 2.5 | 0 seguidores nuevos, 1 compartidos |
 | impulsoreal | 2026-11-30-ir-historia-adviento | 2.1 | 0 seguidores nuevos, 1 compartidos |
-| impulsoreal | 2026-12-01-ir-fe-elias | 2.1 | 0 seguidores nuevos, 1 compartidos |
 
 ## Camino a monetizar
 | Página | Meta | Actual | Avance |
@@ -125,7 +125,7 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | SF | YouTube Fan funding / Shopping: 500 subs + 3,000,000 vistas Shorts/90 d | 0 subs · 0 vistas | 0 % subs · 0 % vistas |
 | SF | YouTube Anuncios (YPP): 1,000 subs + 10,000,000 vistas Shorts/90 d | 0 subs · 0 vistas | 0 % subs · 0 % vistas |
 | SF | TikTok Creator Rewards (México): 10,000 seguidores + 100,000 vistas/30 d (videos ≥1 min) | (TikTok no da datos por API: revisa TikTok Studio) | – |
-| IR | Facebook: 2,500 seguidores (hito) | 45 | 2 % |
+| IR | Facebook: 2,500 seguidores (hito) | 46 | 2 % |
 | IR | YouTube Fan funding / Shopping: 500 subs + 3,000,000 vistas Shorts/90 d | 0 subs · 0 vistas | 0 % subs · 0 % vistas |
 | IR | YouTube Anuncios (YPP): 1,000 subs + 10,000,000 vistas Shorts/90 d | 0 subs · 0 vistas | 0 % subs · 0 % vistas |
 | IR | TikTok Creator Rewards (México): 10,000 seguidores + 100,000 vistas/30 d (videos ≥1 min) | (TikTok no da datos por API: revisa TikTok Studio) | – |
@@ -135,7 +135,6 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 ## Seguidores (últimos días)
 | Día | SF FB | SF IG | IR FB | IR IG |
 |---|---|---|---|---|
-| 2026-11-28 | 1618 | – | 41 | – |
 | 2026-11-29 | 1618 | – | 41 | – |
 | 2026-11-30 | 1618 | – | 41 | – |
 | 2026-12-01 | 1618 | – | 41 | – |
@@ -143,3 +142,4 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | 2026-12-03 | 1617 | – | 42 | – |
 | 2026-12-04 | 1617 | – | 43 | – |
 | 2026-12-05 | 1616 | – | 45 | – |
+| 2026-12-06 | 1616 | – | 46 | – |

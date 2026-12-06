@@ -1,0 +1,16 @@
+{
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "2014441412863595",
+   "url": "https://www.facebook.com/reel/2014441412863595",
+   "programado": true,
+   "fecha": "2026-12-06 08:57"
+  },
+  "youtube": {
+   "omitido": "faltan secretos: SF_YT_REFRESH"
+  }
+ },
+ "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-06-sf-trivia-bravos.mp4",
+ "actualizado": "2026-12-06 08:57"
+}
