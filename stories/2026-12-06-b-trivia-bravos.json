@@ -1,0 +1,227 @@
+{
+ "id": "2026-12-06-b-trivia-bravos",
+ "header": "TRIVIA · FC JUÁREZ",
+ "voice": "em_alex",
+ "kind": "noticia",
+ "captionMode": "words",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "gancho": "Si eres de Juárez,\ncontesta las <em>cinco</em>",
+ "scenes": [
+  {
+   "type": "headline",
+   "gap": 0.08,
+   "tag": "PREGUNTA 1/5",
+   "title": "¿EN QUÉ AÑO\nNACIÓ\nFC JUÁREZ?",
+   "bg": "1",
+   "say": "Si eres de Juárez, contesta las cinco. Uno: ¿en qué año nació FC Juárez?",
+   "captions": [
+    "Si eres",
+    "de <em>Juárez</em>,",
+    "contesta las <em>5</em>.",
+    "Uno:",
+    "¿en qué <em>año</em>",
+    "nació <em>FC Juárez</em>?"
+   ],
+   "speed": 1.15
+  },
+  {
+   "type": "count",
+   "gap": 0.1,
+   "big": "3 · 2 · 1",
+   "dots": 3,
+   "sub": "2015",
+   "subLabel": "29 DE MAYO",
+   "subColor": "green",
+   "say": "Tres, dos, uno… ¡Dos mil quince!",
+   "captions": [
+    "Tres,",
+    "dos,",
+    "uno…",
+    "¡<em>2015</em>!"
+   ],
+   "speed": 1.15
+  },
+  {
+   "type": "headline",
+   "gap": 0.08,
+   "tag": "PREGUNTA 2/5",
+   "title": "¿QUIÉN LE DEJÓ\nSU LUGAR\nEN PRIMERA?",
+   "bg": "2",
+   "say": "Dos: ¿quién le dejó su lugar en Primera en dos mil diecinueve?",
+   "captions": [
+    "Dos:",
+    "¿quién le dejó",
+    "su <em>lugar</em>",
+    "en Primera",
+    "en <em>2019</em>?"
+   ],
+   "speed": 1.15
+  },
+  {
+   "type": "count",
+   "gap": 0.1,
+   "big": "3 · 2 · 1",
+   "dots": 3,
+   "sub": "LOBOS BUAP",
+   "subLabel": "JUNIO 2019",
+   "subColor": "green",
+   "say": "Tres, dos, uno… ¡Lobos BUAP!",
+   "captions": [
+    "Tres,",
+    "dos,",
+    "uno…",
+    "¡<em>Lobos BUAP</em>!"
+   ],
+   "speed": 1.15
+  },
+  {
+   "type": "headline",
+   "gap": 0.08,
+   "tag": "PREGUNTA 3/5",
+   "title": "¿QUIÉN JUGÓ\nEN PRIMERA ANTES\nQUE LOS BRAVOS?",
+   "bg": "3",
+   "say": "Tres: ¿qué equipo de Juárez jugó en Primera antes que los Bravos?",
+   "captions": [
+    "Tres:",
+    "¿qué equipo",
+    "de Juárez",
+    "jugó en <em>Primera</em>",
+    "antes que",
+    "los <em>Bravos</em>?"
+   ],
+   "speed": 1.15
+  },
+  {
+   "type": "count",
+   "gap": 0.1,
+   "big": "3 · 2 · 1",
+   "dots": 3,
+   "sub": "INDIOS",
+   "subLabel": "SUBIERON EN 2008",
+   "subColor": "green",
+   "say": "Tres, dos, uno… ¡Los Indios!",
+   "captions": [
+    "Tres,",
+    "dos,",
+    "uno…",
+    "¡Los <em>Indios</em>!"
+   ],
+   "speed": 1.15
+  },
+  {
+   "type": "headline",
+   "gap": 0.08,
+   "tag": "PREGUNTA 4/5",
+   "title": "¿CONTRA QUIÉN\nPERDIÓ LA FINAL\nDE COPA 2019?",
+   "bg": "4",
+   "say": "La difícil… cuatro: ¿contra quién perdió Juárez la final de Copa MX dos mil diecinueve?",
+   "captions": [
+    "La <em>difícil</em>…",
+    "cuatro:",
+    "¿contra quién",
+    "perdió Juárez",
+    "la final",
+    "de <em>Copa MX</em>",
+    "<em>2019</em>?"
+   ],
+   "speed": 1.15
+  },
+  {
+   "type": "count",
+   "gap": 0.1,
+   "big": "3 · 2 · 1",
+   "dots": 3,
+   "sub": "AMÉRICA",
+   "subLabel": "1-0 · EN JUÁREZ",
+   "subColor": "green",
+   "say": "Tres, dos, uno… ¡El América, uno a cero!",
+   "captions": [
+    "Tres,",
+    "dos,",
+    "uno…",
+    "¡El <em>América</em>,",
+    "<em>1 a 0</em>!"
+   ],
+   "speed": 1.15
+  },
+  {
+   "type": "headline",
+   "gap": 0.08,
+   "tag": "PREGUNTA 5/5",
+   "title": "¿CONTRA QUIÉN\nFUE SU PRIMERA\nLIGUILLA?",
+   "bg": "5",
+   "say": "Cinco: ¿contra quién jugó Juárez su primera Liguilla?",
+   "captions": [
+    "Cinco:",
+    "¿contra quién",
+    "jugó Juárez",
+    "su <em>primera</em>",
+    "<em>Liguilla</em>?"
+   ],
+   "speed": 1.15
+  },
+  {
+   "type": "count",
+   "gap": 0.1,
+   "big": "3 · 2 · 1",
+   "dots": 3,
+   "sub": "TOLUCA",
+   "subLabel": "APERTURA 2025",
+   "subColor": "green",
+   "say": "Tres, dos, uno… ¡Toluca, en el dos mil veinticinco!",
+   "captions": [
+    "Tres,",
+    "dos,",
+    "uno…",
+    "¡<em>Toluca</em>,",
+    "en el <em>2025</em>!"
+   ],
+   "speed": 1.15
+  },
+  {
+   "type": "question",
+   "gap": 0.3,
+   "pre": "¿CUÁNTAS SACASTE?",
+   "q": "¿5 DE 5\nO TE FALTÓ?",
+   "opts": [
+    "5 DE 5",
+    "ME FALTÓ"
+   ],
+   "say": "¿Cinco de cinco… o te faltó alguna? Mañana: el portero más bajito… que llegó a Mundiales.",
+   "captions": [
+    "¿<em>5 de 5</em>…",
+    "o te faltó alguna?",
+    "Mañana:",
+    "el portero",
+    "más <em>bajito</em>…",
+    "que llegó",
+    "a <em>Mundiales</em>."
+   ],
+   "speed": 1.15
+  }
+ ],
+ "post": "Si eres de Juárez, tienes que contestar estas cinco.\n\n1. ¿En qué año nació FC Juárez?\n2. ¿Qué equipo le dejó su lugar en Primera en 2019?\n3. ¿Qué equipo de Juárez jugó en Primera antes de los Bravos?\n4. ¿Contra quién perdió Juárez la final de Copa MX 2019?\n5. ¿Contra quién jugó su primera Liguilla?\n\n¿Sacaste 5 de 5 o te faltó alguna?",
+ "hashtags": [
+  "#FCJuárez",
+  "#Bravos",
+  "#LigaMX"
+ ],
+ "sources": [
+  "https://www.excelsior.com.mx/deportes/fc-juarez-informacion-historia-titulos-y-datos",
+  "https://en.wikipedia.org/wiki/FC_Ju%C3%A1rez",
+  "https://espndeportes.espn.com/futbol/mexico/nota/_/id/5719745/liga-mx-hace-oficial-mudanza-de-lobos-buap-a-juárez",
+  "https://en.wikipedia.org/wiki/Clausura_2019_Copa_MX_final",
+  "https://www.diariodemexico.com/arena-deportiva/america-conquista-copa-mx-y-es-el-maximo-campeon-del-futbol-mexicano",
+  "https://www.foxsports.com.mx/2025/11/23/juarez-vence-a-pachuca-y-jugara-su-primera-liguilla-sera-el-rival-del-toluca-en-cuartos-de-final/"
+ ],
+ "redes_textos": {
+  "facebook": "Si eres de Juárez, tienes que contestar estas cinco.\n\n1. ¿En qué año nació FC Juárez?\n2. ¿Qué equipo le dejó su lugar en Primera en 2019?\n3. ¿Qué equipo de Juárez jugó en Primera antes de los Bravos?\n4. ¿Contra quién perdió Juárez la final de Copa MX 2019?\n5. ¿Contra quién jugó su primera Liguilla?\n\nLas respuestas, en el video. ¿Sacaste 5 de 5 o te faltó alguna?\n\n#FCJuárez #Bravos #LigaMX",
+  "instagram": "5 preguntas de FC Juárez. Si eres de Juárez, tienes que contestarlas todas. ¿Sacaste 5 de 5?\n\n#FCJuárez #Bravos #LigaMX",
+  "youtube": {
+   "titulo": "Trivia FC Juárez: 5 preguntas que todo bravo debe contestar #Shorts",
+   "descripcion": "Lobos BUAP, los Indios, la final de Copa MX 2019 y la primera Liguilla de los Bravos. ¿Cuántas sacaste?\n#FCJuárez #Bravos #LigaMX"
+  },
+  "tiktok": "Si eres de Juárez, contesta las cinco… ¿5 de 5 o te faltó? #FCJuárez #Bravos #LigaMX #CiudadJuárez"
+ }
+}

@@ -1,0 +1,191 @@
+{
+  "id": "2026-12-06-a-cruz-azul-finalista",
+  "header": "LIGUILLA · APERTURA 2026",
+  "voice": "em_alex",
+  "kind": "noticia",
+  "captionMode": "words",
+  "tts": "edge",
+  "edge_voz": "es-MX-JorgeNeural",
+  "gancho": "Cruz Azul ya espera…\n<em>¿Chivas o Rayados?</em>",
+  "scenes": [
+    {
+      "type": "headline",
+      "bg": "1",
+      "gap": 0.12,
+      "tag": "LIGUILLA · YA HAY FINALISTA",
+      "title": "Cruz Azul\nya es finalista",
+      "sub": "Y hoy sale su rival",
+      "say": "Cruz Azul ya está en la final… y hoy, en el Akron, sale su rival.",
+      "captions": [
+        "<em>Cruz Azul</em>",
+        "ya está",
+        "en la <em>final</em>…",
+        "y hoy,",
+        "en el <em>Akron</em>,",
+        "sale su rival."
+      ]
+    },
+    {
+      "type": "scoreboard",
+      "bg": "2-0",
+      "gap": 0.12,
+      "tag": "VUELTA · ESTADIO BANORTE",
+      "home": "CRUZ AZUL",
+      "away": "TOLUCA",
+      "goals": [
+        {
+          "side": "home",
+          "at": 0.32
+        },
+        {
+          "side": "home",
+          "at": 0.5
+        }
+      ],
+      "note": "GLOBAL:",
+      "noteHL": "3-2",
+      "say": "Le ganó dos a cero a Toluca, con goles de Gabriel Fernández y Paradela… y la remontó tres a dos en el global.",
+      "captions": [
+        "Le ganó",
+        "<em>2 a 0</em>",
+        "a Toluca,",
+        "con goles de",
+        "<em>Gabriel Fernández</em>",
+        "y <em>Paradela</em>…",
+        "y la remontó",
+        "<em>3 a 2</em>",
+        "en el global."
+      ]
+    },
+    {
+      "type": "headline",
+      "bg": "!",
+      "gap": 0.12,
+      "tag": "Y OJO",
+      "title": "Va por algo\nque nunca logró",
+      "sub": "Bicampeón en torneos cortos",
+      "say": "Y ojo: va por algo que nunca ha logrado… ser bicampeón en torneos cortos.",
+      "captions": [
+        "Y <em>ojo</em>:",
+        "va por algo",
+        "que <em>nunca</em>",
+        "ha logrado…",
+        "ser <em>bicampeón</em>",
+        "en torneos cortos."
+      ]
+    },
+    {
+      "type": "compare",
+      "gap": 0.12,
+      "title": "HOY · ESTADIO AKRON",
+      "left": "CHIVAS",
+      "right": "RAYADOS",
+      "rows": [
+        {
+          "label": "PUNTOS EN LA TABLA",
+          "l": "33",
+          "r": "27"
+        },
+        {
+          "label": "GOLES EN LA IDA",
+          "l": "0",
+          "r": "0"
+        }
+      ],
+      "say": "Hoy, Chivas contra Rayados. La ida fue cero a cero… y a Chivas, líder general, le sirve hasta el empate.",
+      "captions": [
+        "Hoy, <em>Chivas</em>",
+        "contra <em>Rayados</em>.",
+        "La ida",
+        "fue <em>0 a 0</em>…",
+        "y a Chivas,",
+        "<em>líder</em> general,",
+        "le sirve",
+        "hasta el <em>empate</em>."
+      ]
+    },
+    {
+      "type": "stats",
+      "bg": "HOY",
+      "gap": 0.12,
+      "items": [
+        {
+          "n": "=",
+          "label": "CHIVAS PASA",
+          "color": "green"
+        },
+        {
+          "n": "+1",
+          "label": "RAYADOS NECESITA",
+          "color": "red"
+        }
+      ],
+      "say": "Rayados, sexto, no tiene de otra: tiene que ganar… por lo que sea.",
+      "captions": [
+        "<em>Rayados</em>,",
+        "sexto,",
+        "no tiene de otra:",
+        "tiene que <em>ganar</em>…",
+        "por lo que sea."
+      ]
+    },
+    {
+      "type": "headline",
+      "bg": "13",
+      "gap": 0.12,
+      "tag": "LA FINAL",
+      "title": "Jueves 10 y\ndomingo 13",
+      "sub": "De diciembre",
+      "say": "La final: jueves diez… y domingo trece de diciembre.",
+      "captions": [
+        "La <em>final</em>:",
+        "jueves <em>10</em>…",
+        "y domingo <em>13</em>",
+        "de diciembre."
+      ]
+    },
+    {
+      "type": "question",
+      "gap": 0.3,
+      "pre": "HOY · 7 PM JUÁREZ · AKRON",
+      "q": "¿QUIÉN VA\nCONTRA CRUZ AZUL?",
+      "opts": [
+        "CHIVAS",
+        "RAYADOS"
+      ],
+      "say": "¿Quién va contra Cruz Azul… Chivas o Rayados? Mañana: la final, y quién llega mejor.",
+      "captions": [
+        "¿Quién va",
+        "contra <em>Cruz Azul</em>…",
+        "<em>Chivas</em>",
+        "o <em>Rayados</em>?",
+        "Mañana:",
+        "la <em>final</em>,",
+        "y quién llega mejor."
+      ]
+    }
+  ],
+  "post": "Cruz Azul ya está en la final… y hoy sale su rival.\n\nLa Máquina le ganó 2-0 a Toluca en el Banorte (Gabriel Fernández y Paradela) y remontó 3-2 en el global. Va por su primer bicampeonato en torneos cortos.\nHoy en el Akron (7 pm hora de Juárez): la ida fue 0-0; a Chivas, líder general, le sirve el empate; Rayados, sexto, tiene que ganar. La final: jueves 10 y domingo 13 de diciembre.\n\n¿Quién va contra Cruz Azul: Chivas o Rayados?",
+  "hashtags": [
+    "#LigaMX",
+    "#Liguilla",
+    "#CruzAzul"
+  ],
+  "sources": [
+    "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17607229/cruz-azul-toluca-resultado-semifinal-apertura-2026",
+    "https://www.elfinanciero.com.mx/deportes/2026/12/05/cruz-azul-vs-toluca-en-vivo-resultados-de-la-semifinal-de-vuelta-apertura-2026/",
+    "https://www.clarosports.com/futbol/liga-mx/cruz-azul-vs-toluca-en-vivo-las-semifinales-del-apertura-2026-resultado-y-goles-del-partido-de-vuelta-hoy-5-de-diciembre/",
+    "https://www.clarosports.com/futbol/liga-mx/que-necesita-chivas-para-clasificar-a-la-final-de-la-liga-mx-2026-ante-monterrey/",
+    "https://www.aztecajalisco.com/deportes/chivas-vs-monterrey-que-necesita-chivas-para-llegar-a-la-final-de-la-liga-mx/",
+    "https://www.clarosports.com/futbol/liga-mx/la-final-del-apertura-2026-puede-cambiar-de-fecha-los-tres-escenarios-para-definir-al-campeon/"
+  ],
+  "redes_textos": {
+    "facebook": "Cruz Azul ya está en la final… y hoy sale su rival.\n\nLa Máquina le ganó 2-0 a Toluca en el Banorte (Gabriel Fernández y Paradela) y remontó 3-2 en el global. Va por su primer bicampeonato en torneos cortos.\nHoy en el Akron, 7 pm hora de Juárez: la ida fue 0-0. A Chivas, líder general con 33 puntos, le sirve el empate; Rayados, sexto, tiene que ganar por lo que sea. La final: jueves 10 y domingo 13 de diciembre.\n\n¿Quién va contra Cruz Azul: Chivas o Rayados?\n\n#LigaMX #Liguilla #CruzAzul",
+    "instagram": "Cruz Azul ya está en la final… y hoy sale su rival. A Chivas le sirve el empate; Rayados tiene que ganar. ¿Quién pasa?\n\n#LigaMX #Liguilla #CruzAzul",
+    "youtube": {
+      "titulo": "Cruz Azul ya es finalista: ¿Chivas o Rayados, quién va por él? #Shorts",
+      "descripcion": "Cruz Azul remontó 3-2 a Toluca y espera rival. Hoy en el Akron: a Chivas le sirve el empate, Rayados tiene que ganar.\n#LigaMX #CruzAzul #Chivas"
+    },
+    "tiktok": "Cruz Azul ya espera… ¿Chivas o Rayados? A Chivas le sirve el empate, Rayados tiene que ganar #LigaMX #Liguilla #CruzAzul #Chivas"
+  }
+}
