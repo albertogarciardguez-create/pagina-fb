@@ -1,0 +1,938 @@
+{
+ "id": "2026-12-06-ir-estrella-zaqueo-reel",
+ "titulo": "Zaqueo: el más odiado de Jericó",
+ "plantilla": "papel",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-DaliaNeural",
+ "voice": "em_alex",
+ "speed": 1.0,
+ "pausaFrase": 0.26,
+ "pausaEscena": 0.38,
+ "inicio": 0.1,
+ "cola": 3.0,
+ "gancho": "Todo el pueblo\n<em>lo odiaba</em>",
+ "thumb": [
+  "TODO EL PUEBLO",
+  "LO ODIABA"
+ ],
+ "scenes": [
+  {
+   "say": "Todo el pueblo lo odiaba… y se subió a un árbol para que nadie lo viera.",
+   "vis": "arma",
+   "acto": 1,
+   "mus": "foso",
+   "arma": {
+    "fondo": "desierto",
+    "props": [
+     {
+      "k": "arbol",
+      "x": 520,
+      "y": 880,
+      "s_": 1.5,
+      "s": 0,
+      "f": -0.15
+     },
+     {
+      "k": "gente",
+      "x": 110,
+      "y": 900,
+      "n": 3,
+      "dx": 85,
+      "h": 200,
+      "pose": "ask",
+      "s": 0,
+      "f": -0.15
+     }
+    ],
+    "figs": [
+     {
+      "x": 560,
+      "y": 560,
+      "h": 170,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#6A4A8A",
+       "pelo": "#1E1410",
+       "barba": "#1E1410",
+       "cinto": true,
+       "pose": "arms"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Lo odiaban",
+      "y": 170,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.2,
+      "size": 72
+     },
+     {
+      "t": "y se escondió",
+      "y": 310,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.6,
+      "size": 60
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Se llamaba Zaqueo, de Jericó. Y era rico. Muy rico.",
+   "vis": "arma",
+   "acto": 1,
+   "mus": "menor",
+   "arma": {
+    "fondo": "desierto",
+    "props": [
+     {
+      "k": "sacos",
+      "x": 700,
+      "y": 900,
+      "s_": 0.7,
+      "n": 3,
+      "s": 1,
+      "f": 0.6
+     }
+    ],
+    "figs": [
+     {
+      "x": 330,
+      "h": 240,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#6A4A8A",
+       "pelo": "#1E1410",
+       "barba": "#1E1410",
+       "cinto": true,
+       "pose": "arms"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Zaqueo",
+      "y": 170,
+      "col": "or",
+      "s": 0,
+      "f": 0.2,
+      "size": 80
+     },
+     {
+      "t": "Jericó",
+      "y": 310,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.7,
+      "size": 66
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.25,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Era jefe de los cobradores de impuestos… y cobraba para Roma.",
+   "vis": "arma",
+   "acto": 1,
+   "mus": "foso",
+   "arma": {
+    "fondo": "interior",
+    "props": [
+     {
+      "k": "caja",
+      "x": 500,
+      "y": 880,
+      "s_": 1.1,
+      "color": "#7A4A2A",
+      "banda": "#C9A24A"
+     },
+     {
+      "k": "bolsa",
+      "x": 500,
+      "y": 720,
+      "s_": 0.6,
+      "s": 0,
+      "f": 0.5
+     }
+    ],
+    "figs": [
+     {
+      "x": 260,
+      "h": 240,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#6A4A8A",
+       "pelo": "#1E1410",
+       "barba": "#1E1410",
+       "cinto": true,
+       "pose": "offer"
+      }
+     },
+     {
+      "x": 790,
+      "h": 290,
+      "o": {
+       "cam": "#8A6A4A",
+       "pan": "#4A3A2A",
+       "pose": "stand",
+       "triste": true,
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Jefe de cobradores",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.2,
+      "size": 56
+     },
+     {
+      "t": "para Roma",
+      "y": 310,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.7,
+      "size": 72
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.55,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Para su gente, era un traidor.",
+   "vis": "arma",
+   "acto": 1,
+   "mus": "foso",
+   "arma": {
+    "fondo": "ciudad",
+    "props": [
+     {
+      "k": "gente",
+      "x": 470,
+      "y": 900,
+      "n": 4,
+      "dx": 110,
+      "h": 230,
+      "pose": "ask"
+     }
+    ],
+    "figs": [
+     {
+      "x": 200,
+      "h": 240,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#6A4A8A",
+       "pelo": "#1E1410",
+       "barba": "#1E1410",
+       "cinto": true,
+       "pose": "stand",
+       "triste": true
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Traidor",
+      "y": 170,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.6,
+      "size": 80
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.65,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Un día llegó Jesús, el hombre del que todos hablaban.",
+   "vis": "arma",
+   "acto": 2,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "desierto",
+    "props": [
+     {
+      "k": "gente",
+      "x": 120,
+      "y": 900,
+      "n": 3,
+      "dx": 90,
+      "h": 220,
+      "pose": "arms"
+     }
+    ],
+    "figs": [
+     {
+      "x": 720,
+      "h": 320,
+      "o": {
+       "cam": "#F4F1EA",
+       "pan": "#F4F1EA",
+       "pelo": "#6B4A2A",
+       "largo": true,
+       "barba": "#6B4A2A",
+       "pose": "walk"
+      },
+      "camina": [
+       900,
+       720
+      ],
+      "s": 0,
+      "f": 0.3
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Llegó Jesús",
+      "y": 170,
+      "col": "or",
+      "s": 0,
+      "f": 0.45,
+      "size": 72
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.45,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Pero Zaqueo era bajito… y la multitud no lo dejaba ver.",
+   "vis": "arma",
+   "acto": 2,
+   "mus": "menor",
+   "arma": {
+    "fondo": "desierto",
+    "props": [
+     {
+      "k": "gente",
+      "x": 300,
+      "y": 900,
+      "n": 6,
+      "dx": 100,
+      "h": 280
+     }
+    ],
+    "figs": [
+     {
+      "x": 170,
+      "h": 190,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#6A4A8A",
+       "pelo": "#1E1410",
+       "barba": "#1E1410",
+       "cinto": true,
+       "pose": "arms"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Bajito",
+      "y": 170,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.55,
+      "size": 80
+     },
+     {
+      "t": "y sin lugar",
+      "y": 310,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.8,
+      "size": 62
+     }
+    ]
+   }
+  },
+  {
+   "say": "Así que se trepó a un sicómoro.",
+   "vis": "arma",
+   "acto": 2,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "desierto",
+    "props": [
+     {
+      "k": "arbol",
+      "x": 560,
+      "y": 880,
+      "s_": 1.6
+     }
+    ],
+    "figs": [
+     {
+      "x": 600,
+      "y": 540,
+      "h": 170,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#6A4A8A",
+       "pelo": "#1E1410",
+       "barba": "#1E1410",
+       "cinto": true,
+       "pose": "arms"
+      },
+      "s": 0,
+      "f": 0.3
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Al sicómoro",
+      "y": 170,
+      "col": "or",
+      "s": 0,
+      "f": 0.5,
+      "size": 72
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Pero lo que pasó después… nadie se lo esperaba.",
+   "vis": "arma",
+   "acto": 3,
+   "mus": "foso",
+   "arma": {
+    "fondo": "atardecer",
+    "props": [
+     {
+      "k": "arbol",
+      "x": 560,
+      "y": 880,
+      "s_": 1.6
+     }
+    ],
+    "figs": [
+     {
+      "x": 600,
+      "y": 540,
+      "h": 170,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#6A4A8A",
+       "pelo": "#1E1410",
+       "barba": "#1E1410",
+       "cinto": true,
+       "pose": "stand"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Nadie se lo esperaba",
+      "y": 200,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.5,
+      "size": 58
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Jesús se detuvo debajo, miró hacia arriba… y lo llamó por su nombre.",
+   "vis": "arma",
+   "acto": 3,
+   "mus": "foso",
+   "arma": {
+    "fondo": "atardecer",
+    "props": [
+     {
+      "k": "arbol",
+      "x": 600,
+      "y": 880,
+      "s_": 1.6
+     }
+    ],
+    "figs": [
+     {
+      "x": 640,
+      "y": 540,
+      "h": 170,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#6A4A8A",
+       "pelo": "#1E1410",
+       "barba": "#1E1410",
+       "cinto": true,
+       "pose": "stand",
+       "mira": -1
+      }
+     },
+     {
+      "x": 330,
+      "h": 320,
+      "o": {
+       "cam": "#F4F1EA",
+       "pan": "#F4F1EA",
+       "pelo": "#6B4A2A",
+       "largo": true,
+       "barba": "#6B4A2A",
+       "pose": "ask"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "«Zaqueo…»",
+      "y": 170,
+      "col": "or",
+      "s": 0,
+      "f": 0.85,
+      "size": 80
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.85,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Zaqueo, baja pronto: hoy me quedo en tu casa.",
+   "vis": "arma",
+   "acto": 3,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "atardecer",
+    "props": [
+     {
+      "k": "casa",
+      "x": 760,
+      "y": 900,
+      "s_": 0.9,
+      "luz": true,
+      "s": 0,
+      "f": 0.6
+     }
+    ],
+    "figs": [
+     {
+      "x": 260,
+      "h": 320,
+      "o": {
+       "cam": "#F4F1EA",
+       "pan": "#F4F1EA",
+       "pelo": "#6B4A2A",
+       "largo": true,
+       "barba": "#6B4A2A",
+       "pose": "offer"
+      }
+     },
+     {
+      "x": 480,
+      "h": 240,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#6A4A8A",
+       "pelo": "#1E1410",
+       "barba": "#1E1410",
+       "cinto": true,
+       "pose": "arms",
+       "mira": -1
+      },
+      "s": 0,
+      "f": 0.3
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Hoy, en tu casa",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.6,
+      "size": 66
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y todos murmuraron: ¿con un pecador?",
+   "vis": "arma",
+   "acto": 3,
+   "mus": "foso",
+   "arma": {
+    "fondo": "ciudad",
+    "props": [
+     {
+      "k": "gente",
+      "x": 140,
+      "y": 900,
+      "n": 7,
+      "dx": 115,
+      "h": 230,
+      "pose": "ask"
+     }
+    ],
+    "carteles": [
+     {
+      "t": "¿Con él?",
+      "y": 170,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.4,
+      "size": 80
+     },
+     {
+      "t": "¿Con un pecador?",
+      "y": 310,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.75,
+      "size": 60
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.75,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Zaqueo se puso de pie: la mitad de mis bienes, para los pobres.",
+   "vis": "arma",
+   "acto": 4,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "interior",
+    "props": [
+     {
+      "k": "sacos",
+      "x": 720,
+      "y": 900,
+      "s_": 0.7,
+      "n": 3
+     }
+    ],
+    "figs": [
+     {
+      "x": 330,
+      "h": 250,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#6A4A8A",
+       "pelo": "#1E1410",
+       "barba": "#1E1410",
+       "cinto": true,
+       "pose": "offer"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "La mitad",
+      "y": 170,
+      "col": "or",
+      "s": 0,
+      "f": 0.65,
+      "size": 80
+     },
+     {
+      "t": "a los pobres",
+      "y": 310,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.85,
+      "size": 64
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Y si a alguien le robé, le devuelvo cuatro veces más.",
+   "vis": "arma",
+   "acto": 4,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "interior",
+    "props": [
+     {
+      "k": "bolsa",
+      "x": 450,
+      "y": 880,
+      "s_": 0.6
+     },
+     {
+      "k": "bolsa",
+      "x": 560,
+      "y": 880,
+      "s_": 0.6,
+      "s": 0,
+      "f": 0.6
+     },
+     {
+      "k": "bolsa",
+      "x": 670,
+      "y": 880,
+      "s_": 0.6,
+      "s": 0,
+      "f": 0.7
+     },
+     {
+      "k": "bolsa",
+      "x": 780,
+      "y": 880,
+      "s_": 0.6,
+      "s": 0,
+      "f": 0.8
+     }
+    ],
+    "figs": [
+     {
+      "x": 230,
+      "h": 250,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#6A4A8A",
+       "pelo": "#1E1410",
+       "barba": "#1E1410",
+       "cinto": true,
+       "pose": "offer"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Cuatro veces más",
+      "y": 170,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.7,
+      "size": 64
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.8,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Nadie lo cambió a gritos. Lo cambió una mirada… cuando todos le daban la espalda.",
+   "vis": "arma",
+   "acto": 5,
+   "mus": "menor",
+   "arma": {
+    "fondo": "amanecer",
+    "props": [
+     {
+      "k": "arbol",
+      "x": 800,
+      "y": 880,
+      "s_": 1.2
+     }
+    ],
+    "figs": [
+     {
+      "x": 300,
+      "h": 320,
+      "o": {
+       "cam": "#F4F1EA",
+       "pan": "#F4F1EA",
+       "pelo": "#6B4A2A",
+       "largo": true,
+       "barba": "#6B4A2A",
+       "pose": "offer"
+      }
+     },
+     {
+      "x": 530,
+      "h": 240,
+      "o": {
+       "cam": "#6A4A8A",
+       "pan": "#6A4A8A",
+       "pelo": "#1E1410",
+       "barba": "#1E1410",
+       "cinto": true,
+       "pose": "arms",
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "No a gritos",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.5,
+      "size": 66,
+      "tacha": {
+       "s": 1,
+       "f": 0.1
+      }
+     },
+     {
+      "t": "Con una mirada",
+      "y": 310,
+      "col": "or",
+      "s": 1,
+      "f": 0.5,
+      "size": 64
+     }
+    ]
+   }
+  },
+  {
+   "say": "Jesús vino a buscar lo que estaba perdido.",
+   "vis": "arma",
+   "acto": 5,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "amanecer",
+    "props": [
+     {
+      "k": "corazon",
+      "x": 500,
+      "y": 620,
+      "s_": 1.6,
+      "s": 0,
+      "f": 0.4
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Lo que estaba perdido",
+      "y": 200,
+      "col": "or",
+      "s": 0,
+      "f": 0.6,
+      "size": 56
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "¿Alguien te vio cuando todos te daban la espalda? Sí o no. Mañana: lo eligieron en el lugar ciento noventa y nueve… y ganó siete anillos.",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Alguien te vio",
+    "cuando nadie te veía?"
+   ]
+  }
+ ],
+ "post": "Todo el pueblo lo odiaba… y se subió a un árbol para que nadie lo viera.\n\nZaqueo era el jefe de los cobradores de impuestos de Jericó y era rico. Cobraba para Roma, y para su gente era un traidor. Cuando Jesús pasó por la ciudad, Zaqueo era tan bajito que no lo alcanzaba a ver, así que se trepó a un sicómoro. Jesús se detuvo debajo, lo llamó por su nombre y le dijo que ese día se quedaría en su casa. Todos murmuraron.\n\nZaqueo dio la mitad de sus bienes a los pobres y prometió devolver cuatro veces lo que hubiera robado (Lucas 19, 1-10).\n\n¿Alguien te vio cuando todos te daban la espalda? Sí o no.",
+ "hashtags": [
+  "#Fe",
+  "#Zaqueo",
+  "#HistoriasDeLaBiblia"
+ ],
+ "sources": [
+  "https://www.blueletterbible.org/rvr09/luk/19",
+  "https://bible.usccb.org/es/bible/luke/19",
+  "https://www.gotquestions.org/espanol/Zaqueo-en-la-Biblia.html",
+  "https://www.worldhistory.org/trans/pt/1-20588/zaqueu/"
+ ],
+ "redes_textos": {
+  "facebook": "Todo el pueblo lo odiaba… y se subió a un árbol para que nadie lo viera.\n\nZaqueo era el jefe de los cobradores de impuestos de Jericó y era rico. Cobraba para Roma, y para su gente era un traidor. Cuando Jesús pasó por la ciudad, Zaqueo era tan bajito que no lo alcanzaba a ver, así que se trepó a un sicómoro. Jesús se detuvo debajo, lo llamó por su nombre y le dijo que ese día se quedaría en su casa. Todos murmuraron.\n\nZaqueo dio la mitad de sus bienes a los pobres y prometió devolver cuatro veces lo que hubiera robado (Lucas 19, 1-10).\n\n¿Alguien te vio cuando todos te daban la espalda? Sí o no.\n\n#Fe #Zaqueo #HistoriasDeLaBiblia",
+  "instagram": "Todo el pueblo lo odiaba… y se subió a un árbol para que nadie lo viera.\nSígueme: cada noche una historia que no te contaron.\n¿Alguien te vio cuando todos te daban la espalda? Sí o no.\n#Fe #Zaqueo #HistoriasDeLaBiblia",
+  "youtube": {
+   "titulo": "Zaqueo: el hombre más odiado de Jericó… y la mirada que lo cambió #Shorts",
+   "descripcion": "La historia de Zaqueo (Lucas 19): el jefe de los cobradores de impuestos que se subió a un sicómoro y lo llamaron por su nombre.\n¿Alguien te vio cuando todos te daban la espalda? Sí o no.\n#Zaqueo #Biblia #Fe"
+  },
+  "tiktok": "Todo el pueblo lo odiaba… y se subió a un árbol. ¿Alguien te vio cuando nadie más? #zaqueo #fe #biblia"
+ }
+}
