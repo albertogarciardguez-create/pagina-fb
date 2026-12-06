@@ -395,7 +395,7 @@ def revision(pg, story, timing, out):
     d = ImageDraw.Draw(hoja)
     for i, sc in enumerate(story["scenes"]):
         fin = cuts[i + 1] if i + 1 < len(cuts) else total
-        t = total - 0.4 if sc.get("tipo") == "cierre" else (cuts[i] + 0.85 * (fin - cuts[i])) if sc.get("tipo") == "recorte" or story.get("plantilla") == "iso" else min(fin - 0.35, max([cuts[i] + 0.8] + [x + 0.7 for x in ev[i]["titles"]] + ([ev[i]["dial"] + 2.3] if "dial" in ev[i] else [])))
+        t = total - 0.4 if sc.get("tipo") == "cierre" else (cuts[i] + 0.85 * (fin - cuts[i])) if sc.get("tipo") == "recorte" or story.get("plantilla") in ("iso", "explica") else min(fin - 0.35, max([cuts[i] + 0.8] + [x + 0.7 for x in ev[i]["titles"]] + ([ev[i]["dial"] + 2.3] if "dial" in ev[i] else [])))
         im = Image.open(io.BytesIO(cuadro(pg, t))).resize((tw, th))
         dd = ImageDraw.Draw(im)  # zona segura: 250 px abajo y 150 px a la derecha (botones de TikTok/Reels)
         if not hz:

@@ -1,0 +1,616 @@
+{
+ "id": "ejemplo-ir-consejo-aceite-sarten",
+ "titulo": "Si se prende el aceite del sartén",
+ "plantilla": "explica",
+ "tts": "edge",
+ "edge_voz": "es-MX-DaliaNeural",
+ "voice": "em_alex",
+ "speed": 1.0,
+ "pausaFrase": 0.2,
+ "pausaEscena": 0.3,
+ "inicio": 0.1,
+ "cola": 3.0,
+ "gancho": "Se prende el sartén:\n¿le echas <em>agua</em>?",
+ "scenes": [
+  {
+   "say": "Si se te prende el aceite del sartén… lo peor que puedes hacer es echarle agua.",
+   "fondo": "cocina",
+   "cam": {
+    "z": 1.3,
+    "x": 540,
+    "y": 1290
+   },
+   "cam2": {
+    "z": 1.4,
+    "x": 540,
+    "y": 1280
+   },
+   "obj": [
+    {
+     "k": "estufa",
+     "x": 560,
+     "y": 1560
+    },
+    {
+     "k": "sarten",
+     "x": 540,
+     "y": 1212,
+     "fuego": true
+    },
+    {
+     "k": "persona",
+     "x": 260,
+     "y": 1560,
+     "cara": "susto",
+     "pose": "brazos",
+     "ropa": "azul",
+     "s_": 1.2
+    },
+    {
+     "k": "vaso",
+     "x": 810,
+     "y": 1300,
+     "s": 0,
+     "at": 0.55,
+     "s_": 0.8
+    },
+    {
+     "k": "marca",
+     "tipo": "no",
+     "x": 810,
+     "y": 1040,
+     "s": 0,
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "say": "Los bomberos lo dicen claro: al aceite encendido, nunca agua.",
+   "fondo": "cocina",
+   "chip": {
+    "n": "OJO",
+    "t": "NUNCA AGUA",
+    "col": "rojo"
+   },
+   "cam": {
+    "z": 1.6,
+    "x": 560,
+    "y": 1260
+   },
+   "cam2": {
+    "z": 1.35,
+    "x": 560,
+    "y": 1240
+   },
+   "flash": {
+    "s": 0,
+    "at": 0.75,
+    "col": "rojo"
+   },
+   "tiembla": {
+    "s": 0,
+    "at": 0.75
+   },
+   "obj": [
+    {
+     "k": "estufa",
+     "x": 560,
+     "y": 1560
+    },
+    {
+     "k": "sarten",
+     "x": 540,
+     "y": 1212,
+     "fuego": true,
+     "hasta": {
+      "s": 0,
+      "at": 0.75
+     }
+    },
+    {
+     "k": "sarten",
+     "x": 540,
+     "y": 1212,
+     "fuego": "grande",
+     "s": 0,
+     "at": 0.75
+    },
+    {
+     "k": "vaso",
+     "x": 860,
+     "y": 1050,
+     "rot": -60,
+     "s_": 0.7,
+     "hasta": {
+      "s": 0,
+      "at": 0.7
+     }
+    },
+    {
+     "k": "flecha",
+     "de": [
+      800,
+      1000
+     ],
+     "a": [
+      620,
+      1150
+     ],
+     "curva": 0.15,
+     "col": "azul",
+     "s": 0,
+     "at": 0.4,
+     "dur": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Haz esto. Son solo tres pasos.",
+   "fondo": "oscuro",
+   "chip": {
+    "t": "SOLO 3 PASOS"
+   },
+   "obj": [
+    {
+     "k": "numero",
+     "t": 1,
+     "x": 300,
+     "y": 1100,
+     "r": 110,
+     "col": "amarillo",
+     "s": 0,
+     "at": 0.3
+    },
+    {
+     "k": "numero",
+     "t": 2,
+     "x": 540,
+     "y": 1100,
+     "r": 110,
+     "col": "azul",
+     "s": 0,
+     "at": 0.55
+    },
+    {
+     "k": "numero",
+     "t": 3,
+     "x": 780,
+     "y": 1100,
+     "r": 110,
+     "col": "verde",
+     "s": 0,
+     "at": 0.8
+    }
+   ],
+   "cam": {
+    "z": 1.0,
+    "x": 540,
+    "y": 1100
+   },
+   "cam2": {
+    "z": 1.12,
+    "x": 540,
+    "y": 1100
+   }
+  },
+  {
+   "say": "Uno: no muevas el sartén. Déjalo donde está.",
+   "fondo": "cocina",
+   "chip": {
+    "n": "PASO 1",
+    "t": "NO LO MUEVAS"
+   },
+   "cam": {
+    "z": 1.55,
+    "x": 600,
+    "y": 1280
+   },
+   "obj": [
+    {
+     "k": "estufa",
+     "x": 560,
+     "y": 1560
+    },
+    {
+     "k": "sarten",
+     "x": 540,
+     "y": 1212,
+     "fuego": true
+    },
+    {
+     "k": "zona",
+     "x": 540,
+     "y": 1130,
+     "w": 420,
+     "h": 300,
+     "col": "amarillo",
+     "t": "AHÍ SE QUEDA"
+    },
+    {
+     "k": "flecha",
+     "de": [
+      560,
+      1250
+     ],
+     "a": [
+      820,
+      1420
+     ],
+     "col": "rojo",
+     "punteada": true,
+     "s": 0,
+     "at": 0.3
+    },
+    {
+     "k": "marca",
+     "tipo": "no",
+     "x": 820,
+     "y": 1420,
+     "r": 60,
+     "s": 0,
+     "at": 0.55
+    }
+   ],
+   "cam2": {
+    "z": 1.65,
+    "x": 600,
+    "y": 1270
+   }
+  },
+  {
+   "say": "Dos: desliza una tapa encima… o una charola para hornear.",
+   "fondo": "cocina",
+   "chip": {
+    "n": "PASO 2",
+    "t": "TÁPALO"
+   },
+   "cam": {
+    "z": 1.6,
+    "x": 600,
+    "y": 1250
+   },
+   "cam2": {
+    "z": 1.75,
+    "x": 560,
+    "y": 1250
+   },
+   "obj": [
+    {
+     "k": "estufa",
+     "x": 560,
+     "y": 1560
+    },
+    {
+     "k": "sarten",
+     "x": 540,
+     "y": 1212,
+     "fuego": true,
+     "hasta": {
+      "s": 0,
+      "at": 0.55
+     }
+    },
+    {
+     "k": "sarten",
+     "x": 540,
+     "y": 1212,
+     "tapa": true,
+     "s": 0,
+     "at": 0.55
+    },
+    {
+     "k": "tapa",
+     "x": 900,
+     "y": 1000,
+     "mov": {
+      "a": [
+       520,
+       1160
+      ],
+      "s": 0,
+      "at": 0.25,
+      "dur": 0.5
+     },
+     "hasta": {
+      "s": 0,
+      "at": 0.55
+     }
+    },
+    {
+     "k": "marca",
+     "tipo": "ok",
+     "x": 700,
+     "y": 980,
+     "s": 0,
+     "at": 0.65
+    }
+   ],
+   "pie": {
+    "t": "TAPA O CHAROLA",
+    "col": "verde",
+    "s": 0,
+    "at": 0.6
+   }
+  },
+  {
+   "say": "Tres: apaga la estufa.",
+   "fondo": "cocina",
+   "chip": {
+    "n": "PASO 3",
+    "t": "APAGA LA ESTUFA"
+   },
+   "cam": {
+    "z": 1.5,
+    "x": 560,
+    "y": 1330
+   },
+   "obj": [
+    {
+     "k": "estufa",
+     "x": 560,
+     "y": 1560
+    },
+    {
+     "k": "sarten",
+     "x": 540,
+     "y": 1212,
+     "tapa": true
+    },
+    {
+     "k": "anillo",
+     "x": 595,
+     "y": 1255,
+     "r": 60,
+     "col": "verde",
+     "s": 0,
+     "at": 0.3
+    },
+    {
+     "k": "marca",
+     "tipo": "ok",
+     "x": 760,
+     "y": 1000,
+     "s": 0,
+     "at": 0.6
+    }
+   ],
+   "cam2": {
+    "z": 1.65,
+    "x": 580,
+    "y": 1300
+   }
+  },
+  {
+   "say": "Y no lo destapes hasta que se enfríe por completo.",
+   "fondo": "cocina",
+   "chip": {
+    "t": "DÉJALO TAPADO"
+   },
+   "cam": {
+    "z": 1.3,
+    "x": 540,
+    "y": 1300
+   },
+   "obj": [
+    {
+     "k": "estufa",
+     "x": 560,
+     "y": 1560
+    },
+    {
+     "k": "sarten",
+     "x": 540,
+     "y": 1212,
+     "tapa": true
+    },
+    {
+     "k": "reloj",
+     "x": 780,
+     "y": 1100,
+     "s_": 0.6,
+     "gira": 3
+    },
+    {
+     "k": "termometro",
+     "x": 230,
+     "y": 1150,
+     "nivel": 0.2,
+     "s_": 0.8
+    }
+   ],
+   "pie": {
+    "t": "HASTA QUE ENFRÍE",
+    "col": "azul"
+   },
+   "cam2": {
+    "z": 1.4,
+    "x": 540,
+    "y": 1280
+   }
+  },
+  {
+   "say": "Ni agua, ni sacarlo corriendo al patio.",
+   "fondo": "oscuro",
+   "chip": {
+    "n": "PROHIBIDO",
+    "t": "LOS DOS ERRORES",
+    "col": "rojo"
+   },
+   "obj": [
+    {
+     "k": "vaso",
+     "x": 320,
+     "y": 1250
+    },
+    {
+     "k": "tache",
+     "x": 320,
+     "y": 1140,
+     "r": 150,
+     "s": 0,
+     "at": 0.15
+    },
+    {
+     "k": "persona",
+     "x": 760,
+     "y": 1350,
+     "pose": "senala",
+     "cara": "susto",
+     "ropa": "naranja",
+     "s": 0,
+     "at": 0.4
+    },
+    {
+     "k": "sarten",
+     "x": 840,
+     "y": 1120,
+     "fuego": true,
+     "s_": 0.6,
+     "s": 0,
+     "at": 0.4
+    },
+    {
+     "k": "tache",
+     "x": 760,
+     "y": 1130,
+     "r": 170,
+     "s": 0,
+     "at": 0.7
+    }
+   ],
+   "cam": {
+    "z": 1.35,
+    "x": 540,
+    "y": 1250
+   },
+   "cam2": {
+    "z": 1.45,
+    "x": 540,
+    "y": 1240
+   }
+  },
+  {
+   "say": "Y si el fuego se sale de control: salgan todos, y llamen al nueve once desde afuera.",
+   "fondo": "noche",
+   "chip": {
+    "t": "SI SE SALE DE CONTROL",
+    "col": "rojo"
+   },
+   "obj": [
+    {
+     "k": "casa",
+     "x": 360,
+     "y": 1400,
+     "s_": 0.9
+    },
+    {
+     "k": "fuego",
+     "x": 300,
+     "y": 1300,
+     "w": 120,
+     "h": 120
+    },
+    {
+     "k": "persona",
+     "x": 720,
+     "y": 1420,
+     "ropa": "azul",
+     "s": 0,
+     "at": 0.35
+    },
+    {
+     "k": "persona",
+     "x": 840,
+     "y": 1420,
+     "nino": true,
+     "ropa": "verde",
+     "s": 0,
+     "at": 0.4
+    },
+    {
+     "k": "telefono",
+     "x": 820,
+     "y": 1080,
+     "t": "911",
+     "pantalla": "#2E8F55",
+     "s_": 0.7,
+     "s": 0,
+     "at": 0.75
+    }
+   ],
+   "cam": {
+    "z": 1.25,
+    "x": 600,
+    "y": 1300
+   },
+   "cam2": {
+    "z": 1.35,
+    "x": 620,
+    "y": 1290
+   }
+  },
+  {
+   "say": "Resumen: no lo muevas, tápalo, apaga… y nunca agua.",
+   "fondo": "oscuro",
+   "chip": {
+    "t": "GUÁRDALO"
+   },
+   "obj": [
+    {
+     "k": "resumen",
+     "x": 540,
+     "y": 1100,
+     "titulo": "SI SE PRENDE EL SARTÉN",
+     "items": [
+      "No lo muevas",
+      "Tápalo\ncon tapa o charola",
+      "Apaga la estufa",
+      "Nunca agua"
+     ],
+     "paso": 0.55
+    }
+   ],
+   "cam": {
+    "z": 1.0,
+    "x": 540,
+    "y": 1080
+   },
+   "cam2": {
+    "z": 1.05,
+    "x": 540,
+    "y": 1080
+   }
+  },
+  {
+   "say": "¿Sabías que el agua era lo peor? Sí o no. Mañana: otro consejo que te puede salvar.",
+   "tipo": "cierre",
+   "q": [
+    "¿Sabías que el agua",
+    "era lo peor?"
+   ],
+   "opts": [
+    "SÍ",
+    "NO"
+   ]
+  }
+ ],
+ "post": "Si se te prende el aceite del sartén… lo peor es echarle agua.\n\n1. No muevas el sartén.\n2. Desliza una tapa o una charola para hornear encima.\n3. Apaga la estufa y déjalo tapado hasta que se enfríe.\nSi el fuego se sale de control: salgan todos y llamen al 911 desde afuera.\n\n¿Sabías que el agua era lo peor? Sí o no.",
+ "hashtags": [
+  "#Consejos",
+  "#Seguridad",
+  "#Cocina"
+ ],
+ "sources": [
+  "https://www.usfa.fema.gov/downloads/fief/handouts/fief_cooking_safety_flyer.pdf",
+  "https://cambridgema.gov/en/cfd/News/2023/05/cookingfiresafety"
+ ],
+ "redes_textos": {
+  "facebook": "Si se te prende el aceite del sartén… lo peor es echarle agua.\n\n1. No muevas el sartén.\n2. Desliza una tapa o una charola para hornear encima.\n3. Apaga la estufa y déjalo tapado hasta que se enfríe.\nSi el fuego se sale de control: salgan todos y llamen al 911 desde afuera.\n\n¿Sabías que el agua era lo peor? Sí o no.\n\n#Consejos #Seguridad #Cocina",
+  "instagram": "Si se te prende el aceite del sartén… nunca agua.\nGuárdalo: 3 pasos que te pueden salvar la cocina.\n¿Lo sabías? Sí o no.\n#Consejos #Seguridad #Cocina",
+  "youtube": {
+   "titulo": "Si se prende el aceite del sartén, NUNCA le eches agua #Shorts",
+   "descripcion": "Los 3 pasos que recomiendan los bomberos: no lo muevas, tápalo y apaga la estufa.\n¿Sabías que el agua era lo peor? Sí o no.\n#Seguridad #Cocina #Consejos"
+  },
+  "tiktok": "Si se prende el aceite del sartén: nunca agua. Los 3 pasos de los bomberos. ¿Lo sabías? #consejos #seguridad #cocina"
+ }
+}
