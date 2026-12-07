@@ -1,0 +1,16 @@
+{
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1881228836366190",
+   "url": "https://www.facebook.com/reel/1881228836366190",
+   "programado": true,
+   "fecha": "2026-12-07 12:56"
+  },
+  "youtube": {
+   "omitido": "faltan secretos: SF_YT_REFRESH"
+  }
+ },
+ "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-12-sf-trayectoria-1.mp4",
+ "actualizado": "2026-12-07 12:56"
+}
