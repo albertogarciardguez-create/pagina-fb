@@ -1,0 +1,16 @@
+{
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1148290298110291",
+   "url": "https://www.facebook.com/reel/1148290298110291",
+   "programado": true,
+   "fecha": "2026-12-07 10:01"
+  },
+  "youtube": {
+   "omitido": "faltan secretos: SF_YT_REFRESH"
+  }
+ },
+ "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-09-sf-cuadricula-final.mp4",
+ "actualizado": "2026-12-07 10:01"
+}
