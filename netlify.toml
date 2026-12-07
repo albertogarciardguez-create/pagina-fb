@@ -1,0 +1,6 @@
+# Sitio público de los juegos de Señor Fútbol (sin el nombre de Alberto en la dirección).
+# Solo se publica la carpeta docs/ y solo cuando cambia (no gasta minutos con los demás commits).
+[build]
+  publish = "docs"
+  command = ""
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- docs/"
