@@ -4,9 +4,23 @@
  "motor": "reel",
  "historia": "stories/2026-12-09-b-cuadricula-final.json",
  "hora": "2026-12-09 19:00",
- "redes": ["facebook", "instagram", "youtube", "tiktok"],
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
  "formato": "SF · Cuadrícula",
  "tema": "Cuadrícula #1: América, Chivas y Cruz Azul vs Toluca, Mundial y Europa",
  "titulo": "Cuadrícula Liga MX: ¿llenas las 9 casillas sin buscar? #Shorts",
- "comentario": "🎮 Juega la Cuadrícula completa aquí (5 vidas): https://albertogarciardguez-create.github.io/pagina-fb/cuadricula/2026-12-09-b-cuadricula-final.html\nCuando termines, copia tu resultado y pégalo aquí abajo 👇"
+ "comentarios": [
+  {
+   "texto": "🎮 Juega la Cuadrícula completa aquí (5 vidas): https://albertogarciardguez-create.github.io/pagina-fb/cuadricula/2026-12-09-b-cuadricula-final.html\nAl terminar toca «Pegar mi resultado en el video» y pégalo aquí abajo 👇",
+   "horas": 0
+  },
+  {
+   "texto": "✅ Respuestas de la Cuadrícula #1:\nA1 Sambueza · A2 Vega · A3 Pepe Cardozo\nB1 Cuauhtémoc Blanco · B2 Chicharito o Vega · B3 Torrado o Cardozo\nC1 Cuauhtémoc Blanco · C2 Chicharito · C3 Torrado o Cardozo\n¿Cuántas te salieron? El próximo miércoles, la #2.",
+   "horas": 24
+  }
+ ]
 }

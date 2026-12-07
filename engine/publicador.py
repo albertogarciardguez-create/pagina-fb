@@ -285,27 +285,39 @@ def publicar(red, item, mp4, texto, cred, ahora):
     raise ValueError(red)
 
 
+def lista_comentarios(item):
+    """Comentarios de la página en su propio reel: "comentario" (texto, al salir) o "comentarios" [{"texto", "horas"}]
+    (horas después de la publicación; p. ej. el link del juego a las 0 h y las respuestas a las 24 h)."""
+    out = [{"texto": item["comentario"], "horas": 0}] if item.get("comentario") else []
+    return out + [c for c in item.get("comentarios", []) if c.get("texto")]
+
+
 def comentario_pendiente(item, est, ahora):
-    """Primer comentario de la página (p. ej. el link del juego de la Cuadrícula), en cuanto el reel ya está publicado."""
     fb = est.get("redes", {}).get("facebook", {})
-    c = est.get("comentario", {})
-    return bool(item.get("comentario") and fb.get("ok") and fb.get("id") and fb.get("id") != "simulado"
-                and not c.get("ok") and c.get("intentos", 0) < MAX_INTENTOS
-                and epoch(item["hora"]) + 120 <= ahora < epoch(item["hora"]) + CADUCA)
+    if not (fb.get("ok") and fb.get("id") and fb.get("id") != "simulado"):
+        return []
+    hechos = est.get("comentarios", {})
+    t0 = epoch(item["hora"])
+    return [k for k, c in enumerate(lista_comentarios(item))
+            if not hechos.get(str(k), {}).get("ok") and hechos.get(str(k), {}).get("intentos", 0) < MAX_INTENTOS
+            and t0 + 120 + 3600 * float(c.get("horas", 0)) <= ahora < t0 + CADUCA + 3600 * float(c.get("horas", 0))]
 
 
-def comentar(item, est):
+def comentar(item, est, ks):
     cred, _ = credenciales("facebook", item["pagina"])
     if not cred or SIMULAR:
         return
-    c = est.get("comentario", {})
-    try:
-        res = redes.facebook_comentario(cred[1], est["redes"]["facebook"]["id"], item["comentario"])
-        est["comentario"] = {"ok": True, **res, "fecha": datetime.now(TZ).strftime("%Y-%m-%d %H:%M")}
-        log(item["id"], "comentario OK")
-    except Exception as e:
-        est["comentario"] = {"ok": False, "error": str(e)[:300], "intentos": c.get("intentos", 0) + 1}
-        log(item["id"], "comentario ERROR", str(e)[:300])
+    lista = lista_comentarios(item)
+    hechos = est.setdefault("comentarios", {})
+    for k in ks:
+        prev = hechos.get(str(k), {})
+        try:
+            res = redes.facebook_comentario(cred[1], est["redes"]["facebook"]["id"], lista[k]["texto"])
+            hechos[str(k)] = {"ok": True, **res, "fecha": datetime.now(TZ).strftime("%Y-%m-%d %H:%M")}
+            log(item["id"], f"comentario {k} OK")
+        except Exception as e:
+            hechos[str(k)] = {"ok": False, "error": str(e)[:300], "intentos": prev.get("intentos", 0) + 1}
+            log(item["id"], f"comentario {k} ERROR", str(e)[:300])
     guardar_estado(item["id"], est)
 
 
@@ -336,10 +348,11 @@ def main():
     resumen = []
     for item in items():
         est = cargar_estado(item["id"])
-        if comentario_pendiente(item, est, ahora):
+        ks = comentario_pendiente(item, est, ahora)
+        if ks:
             trabajo = True
             if not revisar:
-                comentar(item, est)
+                comentar(item, est, ks)
         if est.get("estado") in ("completo", "caducado"):
             continue
         ts = epoch(item["hora"])

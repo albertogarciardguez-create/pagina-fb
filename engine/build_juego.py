@@ -17,6 +17,26 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE_URL = "https://albertogarciardguez-create.github.io/pagina-fb/cuadricula/"
 
 
+def tarjeta(html, png):
+    """Imagen 1200x630 que muestra Facebook al compartir el link (og:image)."""
+    from playwright.sync_api import sync_playwright
+    f = os.path.join(ROOT, "engine", "fonts")
+    css = (f"@font-face{{font-family:Anton;src:url(file://{f}/anton-latin-400-normal.woff2)}}"
+           f"@font-face{{font-family:'Barlow Condensed';font-weight:600;src:url(file://{f}/barlow-condensed-latin-600-normal.woff2)}}"
+           f"@font-face{{font-family:'Barlow Condensed';font-weight:800;src:url(file://{f}/barlow-condensed-latin-800-normal.woff2)}}")
+    with sync_playwright() as p:
+        b = p.chromium.launch()
+        pg = b.new_page(viewport={"width": 1200, "height": 630})
+        pg.route("**/fonts.googleapis.com/**", lambda r: r.abort())
+        pg.route("**/raw.githubusercontent.com/**", lambda r: r.abort())
+        pg.goto(f"file://{html}#card")
+        pg.add_style_tag(content=css)
+        pg.evaluate("document.fonts.ready")
+        pg.wait_for_timeout(600)
+        pg.screenshot(path=png)
+        b.close()
+
+
 def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
@@ -35,16 +55,24 @@ def main():
         cubiertas |= set(p["celdas"])
     if celdas - cubiertas:
         sys.exit(f"Casillas sin respuesta: {sorted(celdas - cubiertas)}")
-    datos = {"id": st["id"], "n": j.get("n"), "titulo": j.get("titulo") or "Cuadrícula Señor Fútbol",
+    cola = next((json.load(open(os.path.join(ROOT, "cola", f), encoding="utf-8")).get("id")
+                 for f in sorted(os.listdir(os.path.join(ROOT, "cola"))) if f.endswith(".json")
+                 and json.load(open(os.path.join(ROOT, "cola", f), encoding="utf-8")).get("historia", "").endswith(os.path.basename(ruta))), None)
+    url = BASE_URL + f"{st['id']}.html"
+    datos = {"id": st["id"], "url": url, "cola": cola, "n": j.get("n"), "titulo": j.get("titulo") or "Cuadrícula Señor Fútbol",
              "vidas": j.get("vidas", 5), "cols": grid["cols"], "rows": grid["rows"], "jugadores": j["jugadores"]}
     tpl = open(os.path.join(ROOT, "engine", "cuadricula.html"), encoding="utf-8").read()
     html = (tpl.replace("__DATOS__", json.dumps(datos, ensure_ascii=False).replace("</", "<\\/"))
-               .replace("__OGTITLE__", datos["titulo"]))
+               .replace("__OGTITLE__", datos["titulo"] + ": ¿llenas las 9?")
+               .replace("__URL__", url).replace("__IMG__", BASE_URL + f"{st['id']}.png"))
     out = os.path.join(ROOT, "docs", "cuadricula")
     os.makedirs(out, exist_ok=True)
     for nombre in (f"{st['id']}.html", "index.html"):
         open(os.path.join(out, nombre), "w", encoding="utf-8").write(html)
     open(os.path.join(ROOT, "docs", ".nojekyll"), "w").close()
+    tarjeta(os.path.join(out, f"{st['id']}.html"), os.path.join(out, f"{st['id']}.png"))
+    if not cola:
+        print("AVISO: no encontré el cola/*.json de esta historia; crea la cola y vuelve a correr esto para que el botón abra el reel.")
     print("juego listo:", os.path.join(out, f"{st['id']}.html"))
     print("enlace:", BASE_URL + f"{st['id']}.html")
 
