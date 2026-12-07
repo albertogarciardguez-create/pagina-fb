@@ -1,0 +1,17 @@
+{
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1408312857835458",
+   "url": "https://www.facebook.com/reel/1408312857835458",
+   "programado": true,
+   "fecha": "2026-12-07 09:01"
+  },
+  "youtube": {
+   "omitido": "faltan secretos: SF_YT_REFRESH"
+  }
+ },
+ "aviso": "[reel] AVISO: no se pudo usar la voz 'elevenlabs' (falta la llave de ElevenLabs (ELEVENLABS_API_KEY o ~/.config/senorfutbol/elevenlabs.key)). Uso 'edge'.",
+ "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-07-sf-leyenda-jorge-campos.mp4",
+ "actualizado": "2026-12-07 09:01"
+}
