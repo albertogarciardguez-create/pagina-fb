@@ -472,7 +472,7 @@ def main():
     post = story.get("post", "") + "\n\n" + " ".join(story.get("hashtags", []))
     open(os.path.join(out, "post.txt"), "w", encoding="utf-8").write(post.strip() + "\n")
     if timing.get("aviso_voz"):
-        log("AVISO: el video salió con la voz de prueba (kokoro), no con la de ElevenLabs.")
+        log(f"AVISO: la voz no salió con el motor elegido; se usó el respaldo ({timing['aviso_voz']}).")
     log("listo:", os.path.relpath(mp4, ROOT))
 
 

@@ -1,0 +1,690 @@
+{
+ "id": "2026-12-07-ir-leyenda-brady-reel",
+ "titulo": "Tom Brady: el lugar 199",
+ "plantilla": "papel",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-DaliaNeural",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.24,
+ "pausaEscena": 0.35,
+ "inicio": 0.1,
+ "cola": 3.0,
+ "gancho": "Lugar 199…\ny ganó <em>siete anillos</em>",
+ "thumb": [
+  "LUGAR 199",
+  "Y GANÓ SIETE ANILLOS"
+ ],
+ "scenes": [
+  {
+   "say": "Lo eligieron en el lugar ciento noventa y nueve… y ganó siete anillos.",
+   "vis": "arma",
+   "acto": 1,
+   "mus": "foso",
+   "arma": {
+    "fondo": "gimnasio",
+    "props": [
+     {
+      "k": "balonam",
+      "x": 330,
+      "y": 860,
+      "s_": 1.1
+     }
+    ],
+    "figs": [
+     {
+      "x": 700,
+      "h": 340,
+      "o": {
+       "cam": "#26344D",
+       "pan": "#C9C2B0",
+       "pelo": "#8A6A3A",
+       "piel": "#E8C4A0",
+       "pose": "arms"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Lugar 199",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.05,
+      "size": 76
+     },
+     {
+      "t": "7 anillos",
+      "y": 310,
+      "col": "or",
+      "s": 0,
+      "f": 0.65,
+      "size": 72
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.68,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Abril del año dos mil. El draft de la NFL.",
+   "vis": "arma",
+   "acto": 1,
+   "mus": "menor",
+   "arma": {
+    "fondo": "ciudad",
+    "props": [
+     {
+      "k": "gente",
+      "x": 500,
+      "y": 900,
+      "s_": 1
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Abril · 2000",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.1,
+      "size": 70
+     },
+     {
+      "t": "Draft de la NFL",
+      "y": 310,
+      "col": "or",
+      "s": 0,
+      "f": 0.5,
+      "size": 60
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Antes que él, eligieron a seis mariscales de campo.",
+   "vis": "arma",
+   "acto": 1,
+   "mus": "menor",
+   "arma": {
+    "fondo": "gimnasio",
+    "props": [
+     {
+      "k": "lista",
+      "x": 400,
+      "y": 520,
+      "s_": 1,
+      "titulo": "DRAFT 2000 · QB",
+      "items": [
+       "18 · Pennington",
+       "65 · Carmazzi",
+       "75 · Redman",
+       "163 · Martin",
+       "168 · Bulger",
+       "183 · Wynn"
+      ],
+      "s": 0,
+      "f": 0.05
+     }
+    ],
+    "figs": [
+     {
+      "x": 840,
+      "h": 280,
+      "o": {
+       "cam": "#26344D",
+       "pan": "#C9C2B0",
+       "pelo": "#8A6A3A",
+       "piel": "#E8C4A0",
+       "pose": "ask"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Seis antes que él",
+      "y": 170,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.5,
+      "size": 58
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "En las pruebas fue de los más lentos. Flaco, sin músculo… casi nadie creía en él.",
+   "vis": "arma",
+   "acto": 2,
+   "mus": "foso",
+   "arma": {
+    "fondo": "gimnasio",
+    "props": [
+     {
+      "k": "despertador",
+      "x": 260,
+      "y": 880,
+      "s_": 0.7,
+      "h": 5,
+      "m": 20
+     }
+    ],
+    "figs": [
+     {
+      "x": 680,
+      "h": 320,
+      "o": {
+       "cam": "#26344D",
+       "pan": "#C9C2B0",
+       "pelo": "#8A6A3A",
+       "piel": "#E8C4A0",
+       "pose": "stand",
+       "triste": true
+      },
+      "camina": [
+       620,
+       760
+      ]
+     }
+    ],
+    "carteles": [
+     {
+      "t": "De los más lentos",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.2,
+      "size": 58
+     },
+     {
+      "t": "Nadie creía en él",
+      "y": 310,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.7,
+      "size": 58
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ronda seis. Lugar ciento noventa y nueve. Por fin, Nueva Inglaterra lo llamó.",
+   "vis": "arma",
+   "acto": 2,
+   "mus": "menor",
+   "arma": {
+    "fondo": "noche",
+    "props": [
+     {
+      "k": "celular",
+      "x": 500,
+      "y": 800,
+      "s_": 1.1,
+      "s": 0,
+      "f": 0.55
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Ronda 6",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.05,
+      "size": 70
+     },
+     {
+      "t": "Lugar 199",
+      "y": 310,
+      "col": "or",
+      "s": 0,
+      "f": 0.35,
+      "size": 72
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Llegó como suplente. Y esperó.",
+   "vis": "arma",
+   "acto": 2,
+   "mus": "foso",
+   "arma": {
+    "fondo": "gimnasio",
+    "props": [
+     {
+      "k": "balonam",
+      "x": 300,
+      "y": 880,
+      "s_": 0.8
+     }
+    ],
+    "figs": [
+     {
+      "x": 620,
+      "h": 300,
+      "o": {
+       "cam": "#26344D",
+       "pan": "#C9C2B0",
+       "pelo": "#8A6A3A",
+       "piel": "#E8C4A0",
+       "pose": "stand"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Suplente",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.1,
+      "size": 72
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Pero en su segundo año, el titular se lesionó en pleno partido.",
+   "vis": "arma",
+   "acto": 3,
+   "mus": "foso",
+   "arma": {
+    "fondo": "gimnasio",
+    "figs": [
+     {
+      "x": 340,
+      "h": 300,
+      "o": {
+       "cam": "#26344D",
+       "pan": "#C9C2B0",
+       "pelo": "#3A2A20",
+       "piel": "#E8C4A0",
+       "pose": "stand"
+      },
+      "cae": {
+       "s": 0,
+       "f": 0.6,
+       "dur": 1.5
+      }
+     },
+     {
+      "x": 740,
+      "h": 300,
+      "o": {
+       "cam": "#26344D",
+       "pan": "#C9C2B0",
+       "pelo": "#8A6A3A",
+       "piel": "#E8C4A0",
+       "pose": "ask"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Septiembre 2001",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.1,
+      "size": 62
+     },
+     {
+      "t": "El titular, lesionado",
+      "y": 310,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.65,
+      "size": 54
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.62,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Y el suplente que casi nadie quería… entró a la cancha.",
+   "vis": "arma",
+   "acto": 3,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "gimnasio",
+    "props": [
+     {
+      "k": "gente",
+      "x": 500,
+      "y": 620,
+      "s_": 0.8
+     }
+    ],
+    "figs": [
+     {
+      "x": 500,
+      "h": 340,
+      "o": {
+       "cam": "#26344D",
+       "pan": "#C9C2B0",
+       "pelo": "#8A6A3A",
+       "piel": "#E8C4A0",
+       "pose": "arms"
+      },
+      "camina": [
+       300,
+       560
+      ]
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Entró él",
+      "y": 170,
+      "col": "or",
+      "s": 0,
+      "f": 0.6,
+      "size": 72
+     }
+    ]
+   }
+  },
+  {
+   "say": "Esa misma temporada ganó el Super Bowl… y lo nombraron el mejor del partido.",
+   "vis": "arma",
+   "acto": 4,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "gimnasio",
+    "props": [
+     {
+      "k": "trofeo",
+      "x": 300,
+      "y": 860,
+      "s_": 1.0,
+      "s": 0,
+      "f": 0.3
+     }
+    ],
+    "figs": [
+     {
+      "x": 680,
+      "h": 340,
+      "o": {
+       "cam": "#26344D",
+       "pan": "#C9C2B0",
+       "pelo": "#8A6A3A",
+       "piel": "#E8C4A0",
+       "pose": "arms"
+      },
+      "salta": true
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Campeón",
+      "y": 170,
+      "col": "or",
+      "s": 0,
+      "f": 0.3,
+      "size": 76
+     },
+     {
+      "t": "El mejor del partido",
+      "y": 310,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.75,
+      "size": 54
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.35,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Después vinieron cinco más con Nueva Inglaterra… y uno con Tampa Bay.",
+   "vis": "arma",
+   "acto": 4,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "gimnasio",
+    "props": [
+     {
+      "k": "trofeo",
+      "x": 130,
+      "y": 860,
+      "s_": 0.62,
+      "s": 0,
+      "f": 0.05
+     },
+     {
+      "k": "trofeo",
+      "x": 255,
+      "y": 860,
+      "s_": 0.62,
+      "s": 0,
+      "f": 0.15
+     },
+     {
+      "k": "trofeo",
+      "x": 380,
+      "y": 860,
+      "s_": 0.62,
+      "s": 0,
+      "f": 0.25
+     },
+     {
+      "k": "trofeo",
+      "x": 505,
+      "y": 860,
+      "s_": 0.62,
+      "s": 0,
+      "f": 0.35
+     },
+     {
+      "k": "trofeo",
+      "x": 630,
+      "y": 860,
+      "s_": 0.62,
+      "s": 0,
+      "f": 0.45
+     },
+     {
+      "k": "trofeo",
+      "x": 755,
+      "y": 860,
+      "s_": 0.62,
+      "s": 0,
+      "f": 0.55
+     },
+     {
+      "k": "trofeo",
+      "x": 880,
+      "y": 860,
+      "s_": 0.62,
+      "s": 0,
+      "f": 0.65
+     }
+    ],
+    "carteles": [
+     {
+      "t": "6 + 1",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.4,
+      "size": 76
+     },
+     {
+      "t": "Siete anillos",
+      "y": 310,
+      "col": "or",
+      "s": 0,
+      "f": 0.85,
+      "size": 66
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.15,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.45,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.75,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "El lugar donde te eligen no decide dónde terminas.",
+   "vis": "arma",
+   "acto": 5,
+   "mus": "menor",
+   "arma": {
+    "fondo": "noche",
+    "props": [
+     {
+      "k": "lista",
+      "x": 400,
+      "y": 520,
+      "s_": 1,
+      "titulo": "TU LISTA",
+      "items": [
+       "…",
+       "…",
+       "…"
+      ],
+      "s": 0,
+      "f": 0.05
+     }
+    ],
+    "figs": [
+     {
+      "x": 840,
+      "h": 280,
+      "o": {
+       "cam": "#26344D",
+       "pan": "#C9C2B0",
+       "pelo": "#8A6A3A",
+       "piel": "#E8C4A0",
+       "pose": "stand"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "No decide dónde terminas",
+      "y": 170,
+      "col": "or",
+      "s": 0,
+      "f": 0.3,
+      "size": 50
+     }
+    ]
+   }
+  },
+  {
+   "say": "Lugar ciento noventa y nueve. ¿Tú lo habrías elegido? Sí o no. Mañana: el hijo que lo gastó todo.",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Tú lo habrías",
+    "elegido?"
+   ]
+  }
+ ],
+ "post": "Lo eligieron en el lugar 199… y ganó siete anillos.\n\nEn el draft de la NFL de abril de 2000, Tom Brady salió en la sexta ronda, en el lugar 199. Antes que él eligieron a seis mariscales de campo. En las pruebas fue de los más lentos y casi nadie creía en él.\n\nEn su segundo año, en septiembre de 2001, el titular Drew Bledsoe se lesionó. Brady entró y esa misma temporada ganó el Super Bowl y fue el mejor del partido. Terminó con siete: seis con Nueva Inglaterra y uno con Tampa Bay.\n\n¿Tú lo habrías elegido? Sí o no.",
+ "hashtags": [
+  "#Historias",
+  "#TomBrady",
+  "#NFL"
+ ],
+ "sources": [
+  "https://www.si.com/nfl/patriots/news/new-england-history-tom-brady-draft",
+  "https://www.planetsport.com/american-football/news/nfl-draft-tom-brady-pick-199-who-went-ahead",
+  "https://www.cbsnews.com/amp/boston/news/tom-brady-patriots-draft-day-anniversary-nfl",
+  "https://www.nbcsportsboston.com/nfl/new-england-patriots/timeline-how-tom-brady-replaced-drew-bledsoe-sparked-patriots-dynasty/588737/",
+  "https://www.boston.com/sports/new-england-patriots-2/2020/03/17/tom-brady-patriots-career-highlights"
+ ],
+ "redes_textos": {
+  "facebook": "Lo eligieron en el lugar 199… y ganó siete anillos.\n\nEn el draft de la NFL de abril de 2000, Tom Brady salió en la sexta ronda, en el lugar 199. Antes que él eligieron a seis mariscales de campo. En las pruebas fue de los más lentos y casi nadie creía en él.\n\nEn su segundo año, en septiembre de 2001, el titular Drew Bledsoe se lesionó. Brady entró y esa misma temporada ganó el Super Bowl y fue el mejor del partido. Terminó con siete: seis con Nueva Inglaterra y uno con Tampa Bay.\n\n¿Tú lo habrías elegido? Sí o no.\n\n#Historias #TomBrady #NFL",
+  "instagram": "Lo eligieron en el lugar 199… y ganó siete anillos.\nSígueme: cada noche una leyenda que nadie quería.\n¿Tú lo habrías elegido? Sí o no.\n#Historias #TomBrady #NFL",
+  "youtube": {
+   "titulo": "Tom Brady: elegido en el lugar 199… y ganó siete Super Bowls #Shorts",
+   "descripcion": "Seis mariscales de campo salieron antes que él en el draft de 2000. Era de los más lentos, entró por una lesión del titular y terminó con siete Super Bowls.\n¿Tú lo habrías elegido? Sí o no.\n#TomBrady #NFL #SuperBowl"
+  },
+  "tiktok": "Lo eligieron en el lugar 199… y ganó siete anillos. ¿Tú lo habrías elegido? #tombrady #nfl #historias"
+ }
+}

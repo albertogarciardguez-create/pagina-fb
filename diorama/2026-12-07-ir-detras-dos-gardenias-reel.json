@@ -1,0 +1,662 @@
+{
+ "id": "2026-12-07-ir-detras-dos-gardenias-reel",
+ "titulo": "Dos gardenias: lo que de verdad dice la canción",
+ "plantilla": "papel",
+ "tts": "edge",
+ "edge_voz": "es-MX-DaliaNeural",
+ "voice": "em_alex",
+ "speed": 1.12,
+ "pausaFrase": 0.22,
+ "pausaEscena": 0.3,
+ "inicio": 0.1,
+ "cola": 2.5,
+ "gancho": "¿Canción de amor?\nHabla de <em>otra cosa</em>",
+ "thumb": [
+  "LA DEDICAS COMO DE AMOR",
+  "PERO HABLA DE OTRA COSA"
+ ],
+ "scenes": [
+  {
+   "say": "La dedicas como canción de amor… pero habla de otra cosa.",
+   "vis": "arma",
+   "acto": 1,
+   "mus": "foso",
+   "arma": {
+    "fondo": "noche",
+    "props": [
+     {
+      "k": "flor",
+      "x": 380,
+      "y": 640,
+      "s_": 0.75,
+      "color": "#F7F3E8"
+     },
+     {
+      "k": "flor",
+      "x": 640,
+      "y": 660,
+      "s_": 0.75,
+      "color": "#F7F3E8"
+     },
+     {
+      "k": "notas",
+      "x": 510,
+      "y": 880,
+      "s_": 1,
+      "n": 4
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Dos gardenias",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.05,
+      "size": 74
+     },
+     {
+      "t": "¿de amor?",
+      "y": 310,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.6,
+      "size": 66
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.62,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Es un bolero cubano, estrenado en la radio de La Habana en mil novecientos cuarenta y cinco.",
+   "vis": "arma",
+   "acto": 1,
+   "mus": "menor",
+   "arma": {
+    "fondo": "ciudad",
+    "props": [
+     {
+      "k": "notas",
+      "x": 300,
+      "y": 700,
+      "s_": 1,
+      "n": 3,
+      "color": "#F2C14E"
+     }
+    ],
+    "figs": [
+     {
+      "x": 680,
+      "h": 330,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#2A2A3A",
+       "pelo": "#1E1410",
+       "piel": "#7A4A2E",
+       "largo": true,
+       "pose": "arms"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "La Habana · 1945",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.45,
+      "size": 62
+     },
+     {
+      "t": "Bolero",
+      "y": 310,
+      "col": "or",
+      "s": 1,
+      "f": 0.2,
+      "size": 66
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "La escribió una pianista cubana: Isolina Carrillo.",
+   "vis": "arma",
+   "acto": 2,
+   "mus": "menor",
+   "arma": {
+    "fondo": "interior",
+    "props": [
+     {
+      "k": "notas",
+      "x": 500,
+      "y": 600,
+      "s_": 1,
+      "n": 5
+     }
+    ],
+    "figs": [
+     {
+      "x": 500,
+      "h": 360,
+      "o": {
+       "cam": "#2A2A3A",
+       "pan": "#2A2A3A",
+       "pelo": "#1E1410",
+       "piel": "#7A4A2E",
+       "largo": true,
+       "pose": "offer"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Isolina Carrillo",
+      "y": 170,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.55,
+      "size": 66
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.55,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Ella contó que no nació de un gran amor. Un alumno le regaló dos gardenias…",
+   "vis": "arma",
+   "acto": 2,
+   "mus": "menor",
+   "arma": {
+    "fondo": "interior",
+    "props": [
+     {
+      "k": "flor",
+      "x": 560,
+      "y": 560,
+      "s_": 0.5,
+      "color": "#F7F3E8",
+      "s": 0,
+      "f": 0.6
+     }
+    ],
+    "figs": [
+     {
+      "x": 300,
+      "h": 330,
+      "o": {
+       "cam": "#2A2A3A",
+       "pan": "#2A2A3A",
+       "pelo": "#1E1410",
+       "piel": "#7A4A2E",
+       "largo": true,
+       "pose": "stand"
+      }
+     },
+     {
+      "x": 800,
+      "h": 250,
+      "o": {
+       "cam": "#C8A060",
+       "pan": "#4A3A2A",
+       "pelo": "#3A2A20",
+       "pose": "offer",
+       "mira": -1
+      },
+      "s": 0,
+      "f": 0.5
+     }
+    ],
+    "carteles": [
+     {
+      "t": "¿Un gran amor?",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.1,
+      "size": 64,
+      "tacha": {
+       "s": 0,
+       "f": 0.4
+      }
+     },
+     {
+      "t": "Un alumno",
+      "y": 310,
+      "col": "or",
+      "s": 0,
+      "f": 0.6,
+      "size": 66
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.65,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "y ella la compuso ahí mismo, en la radio.",
+   "vis": "arma",
+   "acto": 2,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "interior",
+    "props": [
+     {
+      "k": "flor",
+      "x": 250,
+      "y": 560,
+      "s_": 0.45,
+      "color": "#F7F3E8"
+     },
+     {
+      "k": "flor",
+      "x": 380,
+      "y": 580,
+      "s_": 0.45,
+      "color": "#F7F3E8"
+     },
+     {
+      "k": "lapiz",
+      "x": 700,
+      "y": 860,
+      "s_": 1
+     },
+     {
+      "k": "notas",
+      "x": 680,
+      "y": 620,
+      "s_": 0.9,
+      "n": 3
+     }
+    ],
+    "figs": [
+     {
+      "x": 820,
+      "h": 320,
+      "o": {
+       "cam": "#2A2A3A",
+       "pan": "#2A2A3A",
+       "pelo": "#1E1410",
+       "piel": "#7A4A2E",
+       "largo": true,
+       "pose": "arms"
+      },
+      "s": 0,
+      "f": 0.1
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Ahí mismo",
+      "y": 170,
+      "col": "or",
+      "s": 0,
+      "f": 0.3,
+      "size": 70
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Pero casi nadie nota lo que pide.",
+   "vis": "arma",
+   "acto": 3,
+   "mus": "foso",
+   "arma": {
+    "fondo": "noche",
+    "props": [
+     {
+      "k": "flor",
+      "x": 500,
+      "y": 620,
+      "s_": 0.9,
+      "color": "#F7F3E8"
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Pero ojo…",
+      "y": 170,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.2,
+      "size": 72
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Le da dos flores a quien ama: su corazón… y el de ella.",
+   "vis": "arma",
+   "acto": 3,
+   "mus": "menor",
+   "arma": {
+    "fondo": "atardecer",
+    "props": [
+     {
+      "k": "flor",
+      "x": 320,
+      "y": 520,
+      "s_": 0.55,
+      "color": "#F7F3E8"
+     },
+     {
+      "k": "flor",
+      "x": 680,
+      "y": 520,
+      "s_": 0.55,
+      "color": "#F7F3E8"
+     },
+     {
+      "k": "corazon",
+      "x": 320,
+      "y": 800,
+      "s_": 0.8,
+      "s": 0,
+      "f": 0.5
+     },
+     {
+      "k": "corazon",
+      "x": 680,
+      "y": 800,
+      "s_": 0.8,
+      "s": 0,
+      "f": 0.8
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Su corazón",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.45,
+      "size": 64
+     },
+     {
+      "t": "y el de ella",
+      "y": 310,
+      "col": "or",
+      "s": 0,
+      "f": 0.8,
+      "size": 60
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y pone una prueba: si las flores se marchitan…",
+   "vis": "arma",
+   "acto": 4,
+   "mus": "foso",
+   "arma": {
+    "fondo": "noche",
+    "props": [
+     {
+      "k": "flor",
+      "x": 380,
+      "y": 700,
+      "s_": 0.6,
+      "color": "#9A9488"
+     },
+     {
+      "k": "flor",
+      "x": 620,
+      "y": 720,
+      "s_": 0.6,
+      "color": "#8A8478"
+     },
+     {
+      "k": "despertador",
+      "x": 800,
+      "y": 900,
+      "s_": 0.6,
+      "h": 6,
+      "m": 0
+     }
+    ],
+    "carteles": [
+     {
+      "t": "La prueba",
+      "y": 170,
+      "col": "mostaza",
+      "s": 0,
+      "f": 0.2,
+      "size": 72
+     },
+     {
+      "t": "flores marchitas",
+      "y": 310,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.75,
+      "size": 58
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "es que el amor se acabó… o hubo traición.",
+   "vis": "arma",
+   "acto": 4,
+   "mus": "foso",
+   "arma": {
+    "fondo": "noche",
+    "props": [
+     {
+      "k": "corazon",
+      "x": 500,
+      "y": 640,
+      "s_": 1.4
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Se acabó…",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.15,
+      "size": 66
+     },
+     {
+      "t": "o traición",
+      "y": 310,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.7,
+      "size": 76
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.72,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "No es promesa de amor eterno: es una advertencia.",
+   "vis": "arma",
+   "acto": 4,
+   "mus": "menor",
+   "arma": {
+    "fondo": "atardecer",
+    "props": [
+     {
+      "k": "flor",
+      "x": 500,
+      "y": 640,
+      "s_": 0.8,
+      "color": "#9A9488"
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Amor eterno",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.1,
+      "size": 66,
+      "tacha": {
+       "s": 0,
+       "f": 0.45
+      }
+     },
+     {
+      "t": "Advertencia",
+      "y": 310,
+      "col": "rojo",
+      "s": 1,
+      "f": 0.3,
+      "size": 70
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.35,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Daniel Santos la hizo famosa. El Buena Vista Social Club, mundial.",
+   "vis": "arma",
+   "acto": 5,
+   "mus": "mayor",
+   "arma": {
+    "fondo": "ciudad",
+    "props": [
+     {
+      "k": "gente",
+      "x": 500,
+      "y": 900,
+      "s_": 1
+     },
+     {
+      "k": "notas",
+      "x": 500,
+      "y": 620,
+      "s_": 1,
+      "n": 5,
+      "color": "#F2C14E"
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Daniel Santos",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.15,
+      "size": 62
+     },
+     {
+      "t": "Buena Vista Social Club",
+      "y": 310,
+      "col": "or",
+      "s": 0,
+      "f": 0.6,
+      "size": 48
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "¿Todavía la dedicarías? Sí o no. Mañana: el chavo que no durmió once días.",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Todavía",
+    "la dedicarías?"
+   ]
+  }
+ ],
+ "post": "La dedicas como canción de amor… pero habla de otra cosa.\n\n«Dos gardenias» es un bolero cubano de Isolina Carrillo, estrenado en la radio de La Habana en 1945. Ella contó que no salió de un gran amor: un alumno le regaló dos gardenias y la compuso ahí mismo, en la estación de radio.\n\nLo que casi nadie nota: la canción no promete amor eterno. Pone una prueba. Si las flores se marchitan, es que ese amor se acabó… o que hubo traición. Daniel Santos la hizo famosa y el Buena Vista Social Club la llevó al mundo.\n\n¿La dedicarías sabiendo esto? Sí o no.",
+ "hashtags": [
+  "#Historias",
+  "#DosGardenias",
+  "#Boleros"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dos_gardenias",
+  "https://www.periodicocubano.com/isolina-carrillo-mas-que-la-autora-de-dos-gardenias/",
+  "https://cuba50.org/2026/04/23/two-gardenias-the-history-of-the-famous-cuban-love-song/",
+  "https://www.pbs.org/buenavista/music/songs/dos_gardenias.html"
+ ],
+ "redes_textos": {
+  "facebook": "La dedicas como canción de amor… pero habla de otra cosa.\n\n«Dos gardenias» es un bolero cubano de Isolina Carrillo, estrenado en la radio de La Habana en 1945. Ella contó que no salió de un gran amor: un alumno le regaló dos gardenias y la compuso ahí mismo, en la estación de radio.\n\nLo que casi nadie nota: la canción no promete amor eterno. Pone una prueba. Si las flores se marchitan, es que ese amor se acabó… o que hubo traición. Daniel Santos la hizo famosa y el Buena Vista Social Club la llevó al mundo.\n\n¿La dedicarías sabiendo esto? Sí o no.\n\n#Historias #DosGardenias #Boleros",
+  "instagram": "La dedicas como canción de amor… pero habla de otra cosa.\nSígueme: cada día una historia que no te contaron.\n¿La dedicarías sabiendo esto? Sí o no.\n#Historias #DosGardenias #Boleros",
+  "youtube": {
+   "titulo": "Dos gardenias: la canción de amor que en realidad es una advertencia #Shorts",
+   "descripcion": "La historia detrás de «Dos gardenias», el bolero de Isolina Carrillo (La Habana, 1945): dos flores de un alumno y una prueba que casi nadie nota.\n¿La dedicarías sabiendo esto? Sí o no.\n#DosGardenias #Bolero #IsolinaCarrillo"
+  },
+  "tiktok": "La dedicas como canción de amor… pero habla de otra cosa. ¿La dedicarías sabiendo esto? #dosgardenias #boleros #historias"
+ }
+}
