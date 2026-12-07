@@ -32,7 +32,8 @@
     {
      "t": "CHIVAS",
      "c": "#C8102E",
-     "tc": "#FFFFFF"
+     "tc": "#FFFFFF",
+     "rayas": "#FFFFFF"
     },
     {
      "t": "CRUZ AZUL",
@@ -77,7 +78,7 @@
    "fill": [
     {
      "cell": "A2",
-     "t": "ALEXIS\nVEGA",
+     "t": "VEGA",
      "at": 0.62
     }
    ],

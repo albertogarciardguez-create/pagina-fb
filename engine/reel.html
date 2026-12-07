@@ -67,11 +67,13 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--paper)}
 /* grid (cuadrícula) */
 .gh{position:absolute;display:flex;align-items:center;justify-content:center;text-align:center;font:400 66px/1 Anton;letter-spacing:1px;border:6px solid var(--ink);padding:8px;overflow:hidden}
 .gh span{display:inline-block}
+.gh.ry span{color:#fff;-webkit-text-stroke:10px var(--ink);paint-order:stroke fill}
 .gh.cond{background:var(--ink);color:var(--lime);font:800 48px/1.02 Barlow;letter-spacing:2px}
 .gc{position:absolute;background:var(--paper);border:6px solid var(--ink);display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
 .gc .co{position:absolute;left:12px;top:8px;font:800 34px Barlow;color:var(--mute);letter-spacing:2px}
 .gc .qm{font:400 130px/1 Anton;color:#D9D3C6}
-.gc .an{position:absolute;left:10px;right:10px;top:50%;transform:translateY(-50%);font:400 52px/1.02 Anton;color:var(--ink);opacity:0}
+.gc .an{position:absolute;left:52px;right:52px;top:54%;transform:translateY(-50%);font:400 46px/1 Anton;color:#fff;-webkit-text-stroke:9px var(--ink);paint-order:stroke fill;opacity:0;letter-spacing:1px}
+.gc .an b{display:block;font-size:1.7em;line-height:1}
 .gc .lb{position:absolute;left:0;right:0;bottom:0;font:800 30px Barlow;letter-spacing:3px;color:var(--paper);background:var(--red);padding:4px 0 2px;opacity:0}
 .gfoot{left:60px;right:60px;top:1296px;text-align:center}
 .gfoot span{display:inline-block;background:var(--lime);border:6px solid var(--ink);font:800 46px Barlow;letter-spacing:3px;padding:8px 26px 4px}
@@ -274,17 +276,25 @@ board(s){
    hits(a,b){const d=b-a;return steps.filter(st=>st.zone||st.hit).map(st=>a+d*st.at);}};},
 grid(s,i){if(s.inherit&&window._lastGrid){const L=window._lastGrid;s.cols=s.cols||L.cols;s.rows=s.rows||L.rows;s.fill=[...(L.fill||[]).map(f=>Object.assign({},f,{at:-1})),...(s.fill||[])];}
   window._lastGrid=s;const X0=30,LW=225,CW=265,G=0,Y0=300,HH=170,CH=270;const cols=(s.cols||[]).slice(0,3),rows=(s.rows||[]).slice(0,3);
-  const e=el(`<div class="scene"></div>`);const lab=(o,x,y,w,h)=>{const c=o.c&&o.c!=='ink'?o.c:null;const d=el(`<div class="gh ${c?'':'cond'}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${c?`background:${c};color:${o.tc||'#fff'}`:''}"><span>${esc(o.t).replace(/\n/g,'<br>')}</span></div>`);e.appendChild(d);return d;};
+  const e=el(`<div class="scene"></div>`);const lab=(o,x,y,w,h)=>{const c=o.c&&o.c!=='ink'?o.c:null;const d=el(`<div class="gh ${c?'':'cond'}${o.rayas?' ry':''}" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;${c?`background:${o.rayas?`repeating-linear-gradient(90deg,${c} 0 34px,${o.rayas} 34px 52px)`:c};color:${o.tc||'#fff'}`:''}"><span>${esc(o.t).replace(/\n/g,'<br>')}</span></div>`);e.appendChild(d);return d;};
   const H=[];cols.forEach((o,k)=>H.push(lab(o,X0+LW+k*CW,Y0,CW+6,HH+6)));rows.forEach((o,k)=>H.push(lab(o,X0,Y0+HH+k*CH,LW+6,CH+6)));
-  const C={};const L='ABC';for(let r=0;r<3;r++)for(let c=0;c<3;c++){const id=L[c]+(r+1);const d=el(`<div class="gc" style="left:${X0+LW+c*CW}px;top:${Y0+HH+r*CH}px;width:${CW+6}px;height:${CH+6}px"><span class="co">${id}</span><span class="qm">?</span><span class="an"></span><span class="lb"></span></div>`);e.appendChild(d);C[id]=d;}
-  const F=(s.fill||[]).filter(f=>C[f.cell]);F.forEach(f=>{C[f.cell].querySelector('.an').innerHTML=esc(f.t).replace(/\n/g,'<br>');});
+  const JP='M33 9 L42 5 Q50 13 58 5 L67 9 L95 25 L85 43 L75 37 L75 97 L25 97 L25 37 L15 43 L5 25 Z';
+  const paint=(o,x,w,uid)=>{if(!o||!o.c||o.c==='ink')return '';let r=`<rect x="${x}" y="0" width="${w}" height="100" fill="${o.c}"/>`;if(o.rayas)for(let k=x+4;k<x+w;k+=12)r+=`<rect x="${k}" y="0" width="5" height="100" fill="${o.rayas}"/>`;return r;};
+  const C={};const L='ABC';for(let r=0;r<3;r++)for(let c=0;c<3;c++){const id=L[c]+(r+1);const uid=`g${i}${id}`;
+   const ro=rows[r]||{},co=cols[c]||{};const hasC=co.c&&co.c!=='ink';const kit=hasC?paint(ro,0,50,uid)+paint(co,50,50,uid):paint(ro,0,100,uid);
+   const d=el(`<div class="gc" style="left:${X0+LW+c*CW}px;top:${Y0+HH+r*CH}px;width:${CW+6}px;height:${CH+6}px"><span class="co">${id}</span>
+    <svg class="js" viewBox="0 0 100 100" width="200" height="200" style="position:absolute;left:${(CW+6-200)/2-3}px;top:${(CH+6-200)/2+8}px"><defs><clipPath id="cp${uid}"><path d="${JP}"/></clipPath></defs>
+    <path d="${JP}" fill="#E4DFD4" stroke="#A7A196" stroke-width="2.5" stroke-dasharray="5 4"/><text class="qm2" x="50" y="70" text-anchor="middle" font-family="Anton" font-size="44" fill="#BDB6A8">?</text>
+    <g class="kit" opacity="0"><g clip-path="url(#cp${uid})">${kit}</g><path d="${JP}" fill="none" stroke="#151515" stroke-width="3.5"/><path d="M42 5 Q50 13 58 5" fill="none" stroke="#151515" stroke-width="3"/></g></svg>
+    <span class="an"></span><span class="lb"></span></div>`);e.appendChild(d);C[id]=d;}
+  const F=(s.fill||[]).filter(f=>C[f.cell]);F.forEach(f=>{C[f.cell].querySelector('.an').innerHTML=esc(f.t).replace(/\n/g,'<br>')+(f.num?`<b>${esc(f.num)}</b>`:'');});
   const HL=(s.hl||[]).filter(h=>C[h.cell]);HL.forEach(h=>{if(h.label)C[h.cell].querySelector('.lb').textContent=h.label;});
   let ft=null;if(s.foot){ft=el(`<div class="abs gfoot"><span>${esc(s.foot)}</span></div>`);e.appendChild(ft);}
   const build=s.build!==false&&!s.inherit;
-  return {el:e,after(){H.forEach(h=>fit(h.firstChild,h.clientWidth-20,h.clientHeight-20,24));F.forEach(f=>{const a=C[f.cell].querySelector('.an');fit(a,CW-24,CH-60,26);});if(ft)fit(ft.firstChild,960,0);},
+  return {el:e,after(){H.forEach(h=>fit(h.firstChild,h.clientWidth-20,h.clientHeight-20,24));F.forEach(f=>{const a=C[f.cell].querySelector('.an');fit(a,CW-104,CH-90,24);});if(ft)fit(ft.firstChild,960,0);},
    anim(t,a,b){const d=b-a;H.forEach((h,k)=>{if(build)pop(h,t,a+0.1+k*Math.min(0.28,d*0.6/6),0.35,0.4,0);else h.style.opacity=1;});
     Object.values(C).forEach(c=>{c.style.opacity=1;c.style.transform='none';c.style.zIndex='';c.style.background='var(--paper)';});
-    F.forEach(f=>{const c=C[f.cell],an=c.querySelector('.an'),qm=c.querySelector('.qm');const t0=f.at<0?a-1:a+d*(f.at??0.5);const x=p(t,t0,0.35);an.style.opacity=x;an.style.transform=`translateY(-50%) scale(${0.6+0.4*eb(x)})`;qm.style.opacity=1-x;if(f.at>=0&&x>0)c.style.background=x<1?'var(--lime)':'#E9F5C2';else if(f.at<0)c.style.background='#E9F5C2';});
+    F.forEach(f=>{const c=C[f.cell],an=c.querySelector('.an');const t0=f.at<0?a-1:a+d*(f.at??0.5);const x=p(t,t0,0.35);an.style.opacity=x;an.style.transform=`translateY(-50%) scale(${0.6+0.4*eb(x)})`;const kt=c.querySelector('.kit');kt.setAttribute('opacity',x);c.querySelector('.qm2').setAttribute('opacity',1-x);const js=c.querySelector('.js');js.style.transform=`scale(${1+0.12*Math.sin(Math.PI*x)})`;});
     HL.forEach(h=>{const c=C[h.cell];const t0=a+d*(h.at??0.3);if(t<t0)return;const k=Math.sin((t-t0)*7)*0.5+0.5;c.style.background=h.color==='red'?`rgba(224,58,45,${0.25+0.35*k})`:`rgba(184,230,46,${0.5+0.5*k})`;c.style.transform=`scale(${1+0.04*k})`;c.style.zIndex=5;const lb=c.querySelector('.lb');if(lb.textContent)lb.style.opacity=cl((t-t0)*4);});
     if(ft)pop(ft,t,a+d*(s.footAt??0.5),0.4,0.7,30);},
    hits(a,b){const d=b-a;const h=[];if(build)h.push(a+0.1);F.filter(f=>f.at>=0).forEach(f=>h.push(a+d*(f.at??0.5)));HL.forEach(x=>h.push(a+d*(x.at??0.3)));return h;}};},
