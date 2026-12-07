@@ -14,7 +14,9 @@ Cada casilla debe tener al menos un jugador.
 import json, os, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BASE_URL = "https://albertogarciardguez-create.github.io/pagina-fb/cuadricula/"
+# Dirección pública (config/juego.json). Nunca la de GitHub Pages: lleva el nombre de Alberto.
+BASE_URL = (json.load(open(os.path.join(ROOT, "config", "juego.json"), encoding="utf-8")).get("base_url") or "").rstrip("/")
+BASE_URL = (BASE_URL + "/cuadricula/") if BASE_URL else "./"
 
 
 def tarjeta(html, png):
@@ -59,7 +61,7 @@ def main():
                  for f in sorted(os.listdir(os.path.join(ROOT, "cola"))) if f.endswith(".json")
                  and json.load(open(os.path.join(ROOT, "cola", f), encoding="utf-8")).get("historia", "").endswith(os.path.basename(ruta))), None)
     url = BASE_URL + f"{st['id']}.html"
-    datos = {"id": st["id"], "url": url, "cola": cola, "n": j.get("n"), "titulo": j.get("titulo") or "Cuadrícula Señor Fútbol",
+    datos = {"id": st["id"], "url": url if url.startswith("http") else None, "cola": cola, "n": j.get("n"), "titulo": j.get("titulo") or "Cuadrícula Señor Fútbol",
              "vidas": j.get("vidas", 5), "cols": grid["cols"], "rows": grid["rows"], "jugadores": j["jugadores"]}
     tpl = open(os.path.join(ROOT, "engine", "cuadricula.html"), encoding="utf-8").read()
     html = (tpl.replace("__DATOS__", json.dumps(datos, ensure_ascii=False).replace("</", "<\\/"))

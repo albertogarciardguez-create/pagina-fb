@@ -285,11 +285,21 @@ def publicar(red, item, mp4, texto, cred, ahora):
     raise ValueError(red)
 
 
+def base_juego():
+    try:
+        return (json.load(open(os.path.join(ROOT, "config", "juego.json"), encoding="utf-8")).get("base_url") or "").rstrip("/")
+    except Exception:
+        return ""
+
+
 def lista_comentarios(item):
     """Comentarios de la página en su propio reel: "comentario" (texto, al salir) o "comentarios" [{"texto", "horas"}]
     (horas después de la publicación; p. ej. el link del juego a las 0 h y las respuestas a las 24 h)."""
     out = [{"texto": item["comentario"], "horas": 0}] if item.get("comentario") else []
-    return out + [c for c in item.get("comentarios", []) if c.get("texto")]
+    out += [c for c in item.get("comentarios", []) if c.get("texto")]
+    base = base_juego()
+    # {juego} = dirección pública de los juegos; si no está configurada, ese comentario no se pone (no exponer la de GitHub)
+    return [{**c, "texto": c["texto"].replace("{juego}", base)} if "{juego}" not in c["texto"] or base else {**c, "omitir": True} for c in out]
 
 
 def comentario_pendiente(item, est, ahora):
@@ -299,7 +309,7 @@ def comentario_pendiente(item, est, ahora):
     hechos = est.get("comentarios", {})
     t0 = epoch(item["hora"])
     return [k for k, c in enumerate(lista_comentarios(item))
-            if not hechos.get(str(k), {}).get("ok") and hechos.get(str(k), {}).get("intentos", 0) < MAX_INTENTOS
+            if not c.get("omitir") and not hechos.get(str(k), {}).get("ok") and hechos.get(str(k), {}).get("intentos", 0) < MAX_INTENTOS
             and t0 + 120 + 3600 * float(c.get("horas", 0)) <= ahora < t0 + CADUCA + 3600 * float(c.get("horas", 0))]
 
 
