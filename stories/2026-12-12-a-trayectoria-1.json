@@ -1,0 +1,560 @@
+{
+ "id": "2026-12-12-a-trayectoria-1",
+ "header": "LA TRAYECTORIA · ¿QUIÉN ES?",
+ "voice": "em_alex",
+ "kind": "noticia",
+ "captionMode": "words",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "gancho": "¿Lo adivinas con\n<em>3 camisetas</em>?",
+ "scenes": [
+  {
+   "type": "trayecto",
+   "gap": 0.1,
+   "clubes": [
+    {
+     "club": "ATLAS",
+     "anio": 1996,
+     "c": "#C8102E",
+     "c2": "#000000",
+     "rayas": true
+    },
+    {
+     "club": "MÓNACO",
+     "anio": 1999,
+     "c": "#E2001A",
+     "c2": "#FFFFFF"
+    },
+    {
+     "club": "BARCELONA",
+     "anio": 2003,
+     "c": "#A50044",
+     "c2": "#004D98",
+     "rayas": true
+    },
+    {
+     "club": "NY RED BULLS",
+     "anio": 2010,
+     "c": "#FFFFFF",
+     "c2": "#ED1E36"
+    },
+    {
+     "club": "LEÓN",
+     "anio": 2013,
+     "c": "#00704A",
+     "c2": "#FFFFFF"
+    },
+    {
+     "club": "VERONA",
+     "anio": 2014,
+     "c": "#002F6C",
+     "c2": "#FFDD00"
+    },
+    {
+     "club": "ATLAS",
+     "anio": 2016,
+     "c": "#C8102E",
+     "c2": "#000000",
+     "rayas": true
+    }
+   ],
+   "vis": 0,
+   "hasta": 3,
+   "say": "¿Lo adivinas solo con sus camisetas? Uno: Atlas. Dos: Mónaco. Tres: Barcelona.",
+   "captions": [
+    "¿Lo <em>adivinas</em>",
+    "solo con",
+    "sus <em>camisetas</em>?",
+    "Uno: <em>Atlas</em>.",
+    "Dos: <em>Mónaco</em>.",
+    "Tres: <em>Barcelona</em>."
+   ]
+  },
+  {
+   "type": "trayecto",
+   "gap": 0.1,
+   "clubes": [
+    {
+     "club": "ATLAS",
+     "anio": 1996,
+     "c": "#C8102E",
+     "c2": "#000000",
+     "rayas": true
+    },
+    {
+     "club": "MÓNACO",
+     "anio": 1999,
+     "c": "#E2001A",
+     "c2": "#FFFFFF"
+    },
+    {
+     "club": "BARCELONA",
+     "anio": 2003,
+     "c": "#A50044",
+     "c2": "#004D98",
+     "rayas": true
+    },
+    {
+     "club": "NY RED BULLS",
+     "anio": 2010,
+     "c": "#FFFFFF",
+     "c2": "#ED1E36"
+    },
+    {
+     "club": "LEÓN",
+     "anio": 2013,
+     "c": "#00704A",
+     "c2": "#FFFFFF"
+    },
+    {
+     "club": "VERONA",
+     "anio": 2014,
+     "c": "#002F6C",
+     "c2": "#FFDD00"
+    },
+    {
+     "club": "ATLAS",
+     "anio": 2016,
+     "c": "#C8102E",
+     "c2": "#000000",
+     "rayas": true
+    }
+   ],
+   "vis": 3,
+   "hasta": 7,
+   "say": "¿Todavía no? Luego Nueva York, León, Verona… y regresó a Atlas.",
+   "captions": [
+    "¿Todavía <em>no</em>?",
+    "Luego <em>Nueva York</em>,",
+    "<em>León</em>,",
+    "<em>Verona</em>…",
+    "y regresó",
+    "a <em>Atlas</em>."
+   ]
+  },
+  {
+   "type": "count",
+   "gap": 0.1,
+   "big": "3 · 2 · 1",
+   "dots": 3,
+   "sub": "¿QUIÉN ES?",
+   "subLabel": "7 CAMISETAS",
+   "subColor": "green",
+   "say": "¿Ya sabes quién es? Tres, dos, uno…",
+   "captions": [
+    "¿Ya sabes",
+    "<em>quién es</em>?",
+    "Tres,",
+    "dos,",
+    "uno…"
+   ]
+  },
+  {
+   "type": "trayecto",
+   "gap": 0.15,
+   "clubes": [
+    {
+     "club": "ATLAS",
+     "anio": 1996,
+     "c": "#C8102E",
+     "c2": "#000000",
+     "rayas": true
+    },
+    {
+     "club": "MÓNACO",
+     "anio": 1999,
+     "c": "#E2001A",
+     "c2": "#FFFFFF"
+    },
+    {
+     "club": "BARCELONA",
+     "anio": 2003,
+     "c": "#A50044",
+     "c2": "#004D98",
+     "rayas": true
+    },
+    {
+     "club": "NY RED BULLS",
+     "anio": 2010,
+     "c": "#FFFFFF",
+     "c2": "#ED1E36"
+    },
+    {
+     "club": "LEÓN",
+     "anio": 2013,
+     "c": "#00704A",
+     "c2": "#FFFFFF"
+    },
+    {
+     "club": "VERONA",
+     "anio": 2014,
+     "c": "#002F6C",
+     "c2": "#FFDD00"
+    },
+    {
+     "club": "ATLAS",
+     "anio": 2016,
+     "c": "#C8102E",
+     "c2": "#000000",
+     "rayas": true
+    }
+   ],
+   "vis": 7,
+   "hasta": 7,
+   "nombre": {
+    "t": "RAFA MÁRQUEZ",
+    "sub": "CAPITÁN EN 5 MUNDIALES",
+    "at": 0.05
+   },
+   "say": "¡Rafa Márquez! Capitán de México en cinco Mundiales.",
+   "captions": [
+    "¡<em>Rafa Márquez</em>!",
+    "Capitán de México",
+    "en <em>5 Mundiales</em>."
+   ]
+  },
+  {
+   "type": "trayecto",
+   "gap": 0.1,
+   "clubes": [
+    {
+     "club": "AMÉRICA",
+     "anio": 2004,
+     "c": "#FFD200",
+     "c2": "#0A2240"
+    },
+    {
+     "club": "AJACCIO",
+     "anio": 2011,
+     "c": "#FFFFFF",
+     "c2": "#E30613"
+    },
+    {
+     "club": "MÁLAGA",
+     "anio": 2014,
+     "c": "#0088CE",
+     "c2": "#FFFFFF",
+     "rayas": true
+    },
+    {
+     "club": "GRANADA",
+     "anio": 2016,
+     "prestamo": true,
+     "c": "#C8102E",
+     "c2": "#FFFFFF"
+    },
+    {
+     "club": "STANDARD",
+     "anio": 2017,
+     "c": "#D6001C",
+     "c2": "#FFFFFF"
+    },
+    {
+     "club": "AMÉRICA",
+     "anio": 2019,
+     "c": "#FFD200",
+     "c2": "#0A2240"
+    },
+    {
+     "club": "SALERNITANA",
+     "anio": 2023,
+     "c": "#7A1F2B",
+     "c2": "#FFFFFF"
+    },
+    {
+     "club": "AVS",
+     "anio": 2024,
+     "c": "#E30613",
+     "c2": "#FFFFFF"
+    },
+    {
+     "club": "AEL LIMASSOL",
+     "anio": 2025,
+     "c": "#FFD200",
+     "c2": "#003DA5"
+    }
+   ],
+   "vis": 2,
+   "hasta": 2,
+   "say": "Pero este tiene nueve camisetas… y solo te enseño dos.",
+   "captions": [
+    "Pero este tiene",
+    "<em>9 camisetas</em>…",
+    "y solo",
+    "te enseño <em>dos</em>."
+   ]
+  },
+  {
+   "type": "question",
+   "gap": 0.35,
+   "pre": "¿CON CUÁNTAS LO SUPISTE?",
+   "q": "¿CON 3\nO HASTA EL FINAL?",
+   "opts": [
+    "CON 3",
+    "HASTA EL FINAL"
+   ],
+   "say": "Ese y otro más, en el juego del primer comentario. ¿Con cuántas supiste el de Rafa… con tres, o hasta el final?",
+   "captions": [
+    "Ese y otro más,",
+    "en el <em>juego</em>",
+    "del primer comentario.",
+    "¿Con cuántas",
+    "supiste el de <em>Rafa</em>…",
+    "con <em>3</em>,",
+    "o hasta el <em>final</em>?"
+   ]
+  }
+ ],
+ "post": "¿Lo adivinas solo con sus camisetas?\n\nAtlas, Mónaco, Barcelona… Juega las 3 trayectorias en el link del primer comentario: entre menos camisetas necesites, más puntos.\n\n¿Con cuántas lo supiste?",
+ "hashtags": [
+  "#FútbolMexicano",
+  "#Trivia",
+  "#RafaMárquez"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Rafael_M%C3%A1rquez",
+  "https://es.wikipedia.org/wiki/Rafael_M%C3%A1rquez",
+  "https://www.tvazteca.com/aztecadeportes/liga-mx/se-cumplen-24-anos-del-debut-de-rafa-marquez-con-el-atlas",
+  "https://us.soccerway.com/player/marquez-rafael/OKGkmvNG/transfers/",
+  "https://en.wikipedia.org/wiki/Hirving_Lozano",
+  "https://www.lagalaxy.com/news/la-galaxy-acquire-mexican-winger-hirving-chucky-lozano-on-loan-from-san-diego-fc",
+  "https://www.clarosports.com/futbol/mls/chucky-lozano-deja-al-galaxy-con-apenas-dos-goles-y-vuelve-a-san-diego-sin-un-futuro-definido/",
+  "https://en.wikipedia.org/wiki/Guillermo_Ochoa",
+  "https://www.flashscore.com/player/ochoa-guillermo/vRRQAdn3/transfers",
+  "https://www.tudn.com/futbol/guillermo-ochoa-hace-oficial-su-retiro-del-futbol-tras-el-mundial-2026-video"
+ ],
+ "juego": {
+  "tipo": "trayectoria",
+  "n": 1,
+  "titulo": "La Trayectoria #1",
+  "rondas": [
+   {
+    "n": "Rafael Márquez",
+    "alias": [
+     "Rafa Márquez",
+     "Rafa Marquez"
+    ],
+    "pista_final": "Capitán de México en cinco Mundiales",
+    "nivel": "FÁCIL",
+    "clubes": [
+     {
+      "club": "ATLAS",
+      "anio": 1996,
+      "c": "#C8102E",
+      "c2": "#000000",
+      "rayas": true
+     },
+     {
+      "club": "MÓNACO",
+      "anio": 1999,
+      "c": "#E2001A",
+      "c2": "#FFFFFF"
+     },
+     {
+      "club": "BARCELONA",
+      "anio": 2003,
+      "c": "#A50044",
+      "c2": "#004D98",
+      "rayas": true
+     },
+     {
+      "club": "NY RED BULLS",
+      "anio": 2010,
+      "c": "#FFFFFF",
+      "c2": "#ED1E36"
+     },
+     {
+      "club": "LEÓN",
+      "anio": 2013,
+      "c": "#00704A",
+      "c2": "#FFFFFF"
+     },
+     {
+      "club": "VERONA",
+      "anio": 2014,
+      "c": "#002F6C",
+      "c2": "#FFDD00"
+     },
+     {
+      "club": "ATLAS",
+      "anio": 2016,
+      "c": "#C8102E",
+      "c2": "#000000",
+      "rayas": true
+     }
+    ]
+   },
+   {
+    "n": "Hirving Lozano",
+    "alias": [
+     "Chucky Lozano",
+     "Chucky"
+    ],
+    "pista_final": "Su gol le ganó a Alemania en Rusia 2018",
+    "nivel": "MEDIO",
+    "clubes": [
+     {
+      "club": "PACHUCA",
+      "anio": 2014,
+      "c": "#003DA5",
+      "c2": "#FFFFFF",
+      "rayas": true
+     },
+     {
+      "club": "PSV",
+      "anio": 2017,
+      "c": "#ED1C24",
+      "c2": "#FFFFFF",
+      "rayas": true
+     },
+     {
+      "club": "NAPOLI",
+      "anio": 2019,
+      "c": "#12A0D7",
+      "c2": "#FFFFFF"
+     },
+     {
+      "club": "PSV",
+      "anio": 2023,
+      "c": "#ED1C24",
+      "c2": "#FFFFFF",
+      "rayas": true
+     },
+     {
+      "club": "SAN DIEGO",
+      "anio": 2025,
+      "c": "#041E42",
+      "c2": "#00A3E0"
+     },
+     {
+      "club": "LA GALAXY",
+      "anio": 2026,
+      "prestamo": true,
+      "c": "#FFFFFF",
+      "c2": "#00245D"
+     }
+    ]
+   },
+   {
+    "n": "Guillermo Ochoa",
+    "alias": [
+     "Memo Ochoa",
+     "Paco Memo"
+    ],
+    "pista_final": "Convocado a seis Mundiales, de 2006 a 2026",
+    "nivel": "DIFÍCIL",
+    "clubes": [
+     {
+      "club": "AMÉRICA",
+      "anio": 2004,
+      "c": "#FFD200",
+      "c2": "#0A2240"
+     },
+     {
+      "club": "AJACCIO",
+      "anio": 2011,
+      "c": "#FFFFFF",
+      "c2": "#E30613"
+     },
+     {
+      "club": "MÁLAGA",
+      "anio": 2014,
+      "c": "#0088CE",
+      "c2": "#FFFFFF",
+      "rayas": true
+     },
+     {
+      "club": "GRANADA",
+      "anio": 2016,
+      "prestamo": true,
+      "c": "#C8102E",
+      "c2": "#FFFFFF"
+     },
+     {
+      "club": "STANDARD",
+      "anio": 2017,
+      "c": "#D6001C",
+      "c2": "#FFFFFF"
+     },
+     {
+      "club": "AMÉRICA",
+      "anio": 2019,
+      "c": "#FFD200",
+      "c2": "#0A2240"
+     },
+     {
+      "club": "SALERNITANA",
+      "anio": 2023,
+      "c": "#7A1F2B",
+      "c2": "#FFFFFF"
+     },
+     {
+      "club": "AVS",
+      "anio": 2024,
+      "c": "#E30613",
+      "c2": "#FFFFFF"
+     },
+     {
+      "club": "AEL LIMASSOL",
+      "anio": 2025,
+      "c": "#FFD200",
+      "c2": "#003DA5"
+     }
+    ]
+   }
+  ],
+  "nombres": [
+   "Javier Hernández",
+   "Raúl Jiménez",
+   "Andrés Guardado",
+   "Carlos Vela",
+   "Héctor Herrera",
+   "Edson Álvarez",
+   "Santiago Giménez",
+   "Jorge Campos",
+   "Cuauhtémoc Blanco",
+   "Hugo Sánchez",
+   "Oswaldo Sánchez",
+   "Jesús Corona",
+   "Pável Pardo",
+   "Jared Borgetti",
+   "Omar Bravo",
+   "Giovani dos Santos",
+   "Jonathan dos Santos",
+   "Miguel Layún",
+   "Héctor Moreno",
+   "Carlos Salcido",
+   "Gerardo Torrado",
+   "Alexis Vega",
+   "Henry Martín",
+   "Julián Quiñones",
+   "Orbelín Pineda",
+   "Luis Chávez",
+   "Diego Lainez",
+   "Jesús Manuel Corona",
+   "Ricardo Osorio",
+   "Francisco Javier Rodríguez",
+   "Claudio Suárez",
+   "Luis Hernández",
+   "Alberto García Aspe",
+   "Ramón Ramírez",
+   "Oribe Peralta",
+   "Marco Fabián",
+   "Javier Aquino",
+   "César Montes",
+   "Johan Vásquez",
+   "Carlos Salcedo",
+   "Uriel Antuna",
+   "Roberto Alvarado"
+  ]
+ },
+ "redes_textos": {
+  "facebook": "¿Lo adivinas solo con sus camisetas?\n\nAtlas, Mónaco, Barcelona… Juega las 3 trayectorias en el link del primer comentario: entre menos camisetas necesites, más puntos.\n\n¿Con cuántas lo supiste?\n\n#FútbolMexicano #Trivia #RafaMárquez",
+  "instagram": "¿Lo adivinas solo con sus camisetas? Atlas, Mónaco, Barcelona…\n\n#FútbolMexicano #Trivia #RafaMárquez",
+  "youtube": {
+   "titulo": "¿Quién es? Atlas, Mónaco, Barcelona… adivina con sus camisetas #Shorts",
+   "descripcion": "Adivina al jugador solo con las camisetas de su carrera. Juega las 3 trayectorias: https://senorfubol.netlify.app/trayectoria/2026-12-12-a-trayectoria-1.html\n#FútbolMexicano #Trivia #RafaMárquez"
+  },
+  "tiktok": "¿Lo adivinas con 3 camisetas? Atlas, Mónaco, Barcelona… #FutbolMexicano #Trivia #QuienEs"
+ }
+}

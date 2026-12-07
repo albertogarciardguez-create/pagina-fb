@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>La Trayectoria · Señor Fútbol</title>
+__OG__
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@600;800&display=swap" rel="stylesheet">
+<!-- Juego "La Trayectoria": adivina al jugador por las camisetas de su carrera. Lo genera engine/build_juego.py. -->
+<style>
+__BASE_CSS__
+.bar{display:flex;justify-content:space-between;font:800 18px 'Barlow Condensed';letter-spacing:2px;margin-bottom:8px}
+.ronda{font:800 16px 'Barlow Condensed';letter-spacing:3px;color:var(--mute);text-align:center;margin-bottom:6px}
+.rail{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.cj{background:#fff;border:3px solid var(--ink);padding:6px 4px 8px;text-align:center;position:relative}
+.cj svg{width:76%;height:auto}
+.cj .n{position:absolute;left:6px;top:4px;font:800 15px 'Barlow Condensed';background:var(--ink);color:var(--paper);width:22px;height:22px;border-radius:50%;line-height:23px}
+.cj .cn{font:400 clamp(14px,4.2vw,20px)/1 Anton,sans-serif;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cj .yr{font:800 15px 'Barlow Condensed';color:var(--mute);letter-spacing:1px}
+.cj .pr{display:inline-block;font:800 11px 'Barlow Condensed';background:var(--red);color:#fff;padding:1px 5px;margin-left:4px;letter-spacing:1px}
+.cj.off{background:var(--soft);border-style:dashed;border-color:var(--line)}
+.cj.nuevo{animation:pop .35s}
+@keyframes pop{0%{transform:scale(.6);opacity:0}100%{transform:none;opacity:1}}
+.pts{text-align:center;font:800 18px 'Barlow Condensed';letter-spacing:2px;margin:12px 0 0}
+.pts b{background:var(--lime);padding:2px 8px}
+.res{margin-top:12px;border:3px solid var(--ink);background:var(--ink);color:var(--paper);text-align:center;padding:14px}
+.res .rn{font:400 40px/1 Anton;color:var(--lime)}
+.res p{font:600 17px 'Barlow Condensed';margin-top:6px}
+body.card .top,body.card .bar,body.card .ronda,body.card .pts,body.card #acciones,body.card .foot,body.card .end,body.card .res{display:none!important}
+body.card main{max-width:none;width:1200px;padding:40px;display:grid;grid-template-columns:480px 620px;column-gap:50px;align-items:start}
+body.card .brand{text-align:left;margin-top:30px} body.card .brand b{font-size:30px}
+body.card h1{text-align:left;font-size:92px;grid-column:1;margin-top:20px}
+body.card .sub{text-align:left;font-size:34px;grid-column:1}
+body.card .rail{grid-column:2;grid-row:1/5}
+body.card .cj:nth-child(n+7){display:none}
+body.card .cardtxt{display:block;grid-column:1;font:800 40px 'Barlow Condensed';margin-top:10px}
+body.card .cardtxt b{background:var(--lime);padding:2px 10px}
+</style></head>
+<body><div class="top"></div>
+<main>
+ <div class="brand"><b>SEÑOR FÚTBOL</b></div>
+ <h1>La Trayectoria</h1>
+ <div class="sub">¿Quién es? Solo ves las camisetas de su carrera. Entre menos necesites, más puntos.</div>
+ <div class="cardtxt"><b>¿LO ADIVINAS?</b></div>
+ <div class="bar"><span id="ptsTot">0 PUNTOS</span><span id="rnd"></span></div>
+ <div class="ronda" id="ronda"></div>
+ <div class="rail" id="rail"></div>
+ <div class="pts" id="pts"></div>
+ <div id="acciones">
+  <input class="q" id="q" placeholder="¿Quién es? Escribe su nombre…" autocomplete="off" style="margin-top:12px">
+  <div class="sug" id="sug"></div>
+  <div class="msg" id="msg"></div>
+  <button class="btn alt" id="otra">Ver otra camiseta (−1 punto)</button>
+ </div>
+ <div id="res"></div>
+ <div class="end" id="end"></div>
+ <div class="foot">Un juego de <a href="https://www.facebook.com/senorfutbol" target="_blank" rel="noopener">Señor Fútbol</a> · Trayectorias verificadas en medios deportivos</div>
+</main>
+<div class="toast" id="toast"></div>
+<script id="datos" type="application/json">__DATOS__</script>
+<script>
+__BASE_JS__
+const R=D.rondas;
+let S=cargar()||{i:0,vis:1,pts:[],fin:false,hecho:false};
+if(CARD)S={i:0,vis:2,pts:[],fin:false,hecho:false};
+const NOMBRES=[...new Set([...R.map(r=>r.n),...(D.nombres||[])])];
+function maxPts(r){return r.clubes.length;}
+function render(){const r=R[S.i];const tot=S.pts.reduce((a,b)=>a+b,0);
+ $('ptsTot').textContent=tot+' PUNTOS';$('rnd').textContent=S.fin?'':'JUGADOR '+(S.i+1)+' DE '+R.length;
+ $('ronda').textContent=S.fin?'':(r.nivel||'');
+ if(S.fin){$('rail').innerHTML='';$('pts').textContent='';$('acciones').style.display='none';$('res').innerHTML='';final();return;}
+ const vis=S.hecho?r.clubes.length:S.vis;
+ $('rail').innerHTML=r.clubes.map((c,k)=>{const on=k<vis;return `<div class="cj ${on?'':'off'} ${on&&k===vis-1&&!S.hecho?'nuevo':''}"><span class="n">${k+1}</span>${camiseta(c,!on)}<div class="cn">${on?esc(c.club):'?'}</div><div class="yr">${on?esc(c.anio||''):'&nbsp;'}${on&&c.prestamo?'<span class="pr">PRÉSTAMO</span>':''}</div></div>`;}).join('');
+ const p=Math.max(1,maxPts(r)-S.vis+1);$('pts').innerHTML=S.hecho?'':`Si lo adivinas ahora: <b>${p} PUNTOS</b>`;
+ $('acciones').style.display=S.hecho?'none':'block';$('otra').disabled=S.vis>=r.clubes.length;
+ $('res').innerHTML=S.hecho?`<div class="res"><div class="rn">${esc(r.n)}</div><p>${esc(r.pista_final||'')}</p><p><b>${S.pts[S.i]?'+'+S.pts[S.i]+' puntos':'0 puntos'}</b></p></div><button class="btn" id="sig">${S.i<R.length-1?'Siguiente jugador':'Ver mi resultado'}</button>`:'';
+ if(S.hecho)$('sig').onclick=()=>{if(S.i<R.length-1){S.i++;S.vis=1;S.hecho=false;}else S.fin=true;guardar(S);render();window.scrollTo(0,0);};}
+function cierra(ok){const r=R[S.i];S.pts[S.i]=ok?Math.max(1,maxPts(r)-S.vis+1):0;S.hecho=true;guardar(S);render();}
+$('otra').onclick=()=>{const r=R[S.i];if(S.vis<r.clubes.length){S.vis++;guardar(S);render();}};
+$('q').oninput=()=>{const v=norm($('q').value);$('msg').textContent='';if(v.length<3){$('sug').innerHTML='';return;}
+ const hits=NOMBRES.filter(n=>norm(n).split(' ').some(w=>w.startsWith(v))||norm(n).startsWith(v));
+ $('sug').innerHTML=hits.slice(0,6).map(n=>`<div>${esc(n)}</div>`).join('');$('sug').querySelectorAll('div').forEach(d=>d.onclick=()=>intento(d.textContent));};
+$('q').onkeydown=e=>{if(e.key==='Enter'){const f=$('sug').querySelector('div');if(f)intento(f.textContent);}};
+function intento(nombre){const r=R[S.i];$('q').value='';$('sug').innerHTML='';
+ const ok=[r.n,...(r.alias||[])].some(a=>norm(a)===norm(nombre));
+ if(ok){toast('¡Exacto! '+r.n);cierra(true);return;}
+ if(S.vis<r.clubes.length){S.vis++;guardar(S);render();$('msg').className='msg bad';$('msg').textContent=`No es ${nombre}. Te destapo otra camiseta.`;}
+ else{toast('Era '+r.n);cierra(false);}}
+function final(){const tot=S.pts.reduce((a,b)=>a+b,0),max=R.reduce((a,r)=>a+maxPts(r),0);
+ const lin=R.map((r,k)=>(S.pts[k]?'🟩':'🟥')+' '+(S.pts[k]?S.pts[k]+' pts':'no lo saqué')).join('\n');
+ const txt=`${D.titulo} — ${tot} puntos\n${lin}`;
+ $('end').innerHTML=`<div class="big">${tot} pts</div><p>de ${max} posibles</p><div class="emo">${lin.replace(/\n/g,'<br>')}</div>${botonesFinal(txt)}`;$('end').classList.add('on');activarFinal(txt);}
+render();
+</script>
+</body></html>

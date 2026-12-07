@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>Arma tu Once · Señor Fútbol</title>
+<meta property="og:title" content="Arma tu Once: Chivas vs Cruz Azul: arma el tuyo">
+<meta property="og:description" content="Elige un jugador por posición y compara tu once con el de los demás.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://senorfubol.netlify.app/once/2026-12-10-a-arma-tu-once-final.html">
+<meta property="og:image" content="https://senorfubol.netlify.app/once/2026-12-10-a-arma-tu-once-final.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@600;800&display=swap" rel="stylesheet">
+<!-- Juego "Arma tu Once": eliges un jugador por posición de una lista de leyendas. Lo genera engine/build_juego.py. -->
+<style>
+
+:root{--paper:#F2EFE8;--ink:#151515;--lime:#B8E62E;--red:#E03A2D;--soft:#E4DFD4;--mute:#6f6a62;--line:#A7A196}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{background:var(--paper);color:var(--ink);font-family:'Barlow Condensed',sans-serif;min-height:100vh}
+.top{height:8px;background:var(--lime);border-bottom:4px solid var(--ink)}
+main{max-width:520px;margin:0 auto;padding:16px 16px 40px}
+.brand{text-align:center;margin-top:6px}
+.brand b{display:inline-block;background:var(--ink);color:var(--lime);font:800 20px 'Barlow Condensed';letter-spacing:5px;padding:4px 12px 2px}
+h1{font:400 38px/1 Anton,sans-serif;text-align:center;margin:12px 0 4px;letter-spacing:.5px}
+.sub{text-align:center;font:600 18px/1.25 'Barlow Condensed';color:var(--mute);margin-bottom:14px}
+.btn{display:block;width:100%;border:3px solid var(--ink);background:var(--lime);color:var(--ink);font:800 21px 'Barlow Condensed';letter-spacing:2px;padding:12px;margin-top:12px;cursor:pointer;border-radius:0;text-align:center;text-decoration:none}
+.btn.alt{background:var(--paper)} .btn.dark{background:var(--ink);color:var(--lime)} .btn.fb{background:#1877F2;color:#fff}
+.btn:disabled{opacity:.45}
+.sheet{position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:4px solid var(--ink);padding:16px 16px 24px;transform:translateY(105%);transition:transform .25s;max-width:520px;margin:0 auto;z-index:5;box-shadow:0 -10px 30px rgba(0,0,0,.15);max-height:78vh;overflow:auto}
+.sheet.on{transform:none}
+.sheet:not(.on){visibility:hidden;transition:transform .25s,visibility 0s .25s}
+.sheet h2{font:400 24px/1.05 Anton,sans-serif;margin-bottom:10px;padding-right:30px}
+.sheet h2 small{display:block;font:800 15px 'Barlow Condensed';letter-spacing:2px;color:var(--mute);margin-bottom:3px}
+.x{position:absolute;right:14px;top:10px;font:400 28px Anton;background:none;border:none;cursor:pointer}
+input.q{width:100%;border:3px solid var(--ink);background:#fff;font:600 22px 'Barlow Condensed';padding:10px 12px;border-radius:0;outline:none}
+.sug{margin-top:6px;border:3px solid var(--ink);border-top:none;background:#fff;max-height:210px;overflow:auto}
+.sug:empty{display:none}
+.sug div{padding:10px 12px;font:800 20px 'Barlow Condensed';border-top:2px solid var(--soft);cursor:pointer}
+.sug div:first-child{border-top:none}
+.msg{min-height:22px;margin-top:8px;font:800 17px 'Barlow Condensed';letter-spacing:1px}
+.msg.bad{color:var(--red)} .msg.good{color:#4F7A06}
+.end{display:none;margin-top:16px;border:3px solid var(--ink);background:#fff;padding:16px;text-align:center}
+.end.on{display:block}
+.end .big{font:400 60px/1 Anton,sans-serif}
+.end .emo{font-size:22px;line-height:1.3;margin:8px 0}
+.end p{font:600 18px/1.3 'Barlow Condensed';color:var(--mute)}
+.foot{text-align:center;margin-top:22px;font:600 15px 'Barlow Condensed';color:var(--mute);letter-spacing:1px}
+.foot a{color:var(--ink)}
+.toast{position:fixed;left:50%;top:18px;transform:translate(-50%,-80px);background:var(--ink);color:var(--lime);font:800 18px 'Barlow Condensed';letter-spacing:1px;padding:10px 16px;transition:transform .25s;z-index:9;max-width:90vw;text-align:center}
+.toast.on{transform:translate(-50%,0)}
+.cardtxt{display:none}
+body.card{width:1200px;height:630px;overflow:hidden}
+
+.cnt{display:flex;gap:8px;justify-content:center;margin-bottom:10px}
+.cnt span{font:800 18px 'Barlow Condensed';letter-spacing:2px;padding:4px 10px;border:3px solid var(--ink)}
+.pitch{position:relative;width:100%;aspect-ratio:0.82;border:4px solid var(--ink);background:repeating-linear-gradient(0deg,#E8E3D6 0 10%,#EDE9DF 10% 20%)}
+.pitch .ln{position:absolute;left:0;right:0;top:50%;border-top:3px solid rgba(21,21,21,.4)}
+.pitch .cc{position:absolute;left:50%;top:50%;width:26%;aspect-ratio:1;border:3px solid rgba(21,21,21,.4);border-radius:50%;transform:translate(-50%,-50%)}
+.pitch .ar{position:absolute;left:25%;right:25%;height:14%;border:3px solid rgba(21,21,21,.4)}
+.slot{position:absolute;width:21%;transform:translate(-50%,-60%);text-align:center;cursor:pointer}
+.slot svg{width:70%;height:auto}
+.slot .pn{display:block;font:400 clamp(11px,3.3vw,16px)/1.05 Anton,sans-serif;background:var(--paper);border:2px solid var(--ink);padding:3px 3px 2px;margin-top:-4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.slot .ps{font:800 12px 'Barlow Condensed';letter-spacing:1px;color:var(--mute)}
+.slot.sel .pn{background:var(--lime)}
+.lista div{display:flex;align-items:center;gap:10px;padding:9px 8px;border-top:2px solid var(--soft);cursor:pointer}
+.lista div:first-child{border-top:none}
+.lista div.usado{opacity:.35;pointer-events:none}
+.lista i{display:block;width:34px;flex:none}
+.lista i svg{width:34px;height:34px}
+.lista b{font:800 20px 'Barlow Condensed';display:block;line-height:1.1}
+.lista small{font:600 15px 'Barlow Condensed';color:var(--mute)}
+.lista .tag{margin-left:auto;font:800 12px 'Barlow Condensed';letter-spacing:1px;padding:2px 6px;color:#fff;white-space:nowrap}
+body.card .top,body.card .cnt,body.card .foot,body.card .end,body.card #acc{display:none!important}
+body.card main{max-width:none;width:1200px;padding:36px 50px;display:grid;grid-template-columns:560px 460px;column-gap:80px;align-items:start}
+body.card .brand{text-align:left;margin-top:30px} body.card .brand b{font-size:30px}
+body.card h1{text-align:left;font-size:96px;grid-column:1;margin-top:24px}
+body.card .sub{text-align:left;font-size:34px;grid-column:1}
+body.card .pitch{grid-column:2;grid-row:1/5;width:460px}
+body.card .cardtxt{display:block;grid-column:1;font:800 40px 'Barlow Condensed';margin-top:10px}
+body.card .cardtxt b{background:var(--lime);padding:2px 10px}
+</style></head>
+<body><div class="top"></div>
+<main>
+ <div class="brand"><b>SEÑOR FÚTBOL</b></div>
+ <h1 id="titulo"></h1>
+ <div class="sub" id="sub"></div>
+ <div class="cardtxt"><b>¿A QUIÉN PONES?</b></div>
+ <div class="cnt" id="cnt"></div>
+ <div class="pitch" id="pitch"><div class="ln"></div><div class="cc"></div><div class="ar" style="top:0;border-top:none"></div><div class="ar" style="bottom:0;border-bottom:none"></div></div>
+ <div id="acc"><button class="btn alt" id="borrar">Empezar de nuevo</button></div>
+ <div class="end" id="end"></div>
+ <div class="foot">Un juego de <a href="https://www.facebook.com/senorfutbol" target="_blank" rel="noopener">Señor Fútbol</a> · Datos de cada jugador verificados en medios deportivos</div>
+</main>
+<div class="sheet" id="sheet"><button class="x" id="cerrar" aria-label="Cerrar">×</button><h2 id="shTit"></h2><div class="lista" id="lista"></div></div>
+<div class="toast" id="toast"></div>
+<script id="datos" type="application/json">{"id": "2026-12-10-a-arma-tu-once-final", "url": "https://senorfubol.netlify.app/once/2026-12-10-a-arma-tu-once-final.html", "cola": "2026-12-10-sf-arma-tu-once-final", "n": 1, "titulo": "Arma tu Once: Chivas vs Cruz Azul", "clubes": {"chivas": {"t": "CHIVAS", "c": "#C8102E", "c2": "#FFFFFF", "rayas": true, "emoji": "🔴⚪"}, "cruzazul": {"t": "CRUZ AZUL", "c": "#0047AB", "c2": "#FFFFFF", "rayas": false, "emoji": "🔵"}}, "jugadores": [{"n": "Salvador \"Chava\" Reyes", "ap": "CHAVA REYES", "club": "chivas", "pos": "DEL", "dato": "Siete títulos de Liga con Chivas"}, {"n": "Javier \"Chicharito\" Hernández", "ap": "CHICHARITO", "club": "chivas", "pos": "DEL", "dato": "Debutó con gol con Chivas en 2006"}, {"n": "Alan Pulido", "ap": "A. PULIDO", "club": "chivas", "pos": "DEL", "dato": "Campeón de Liga y Copa 2017"}, {"n": "Omar Bravo", "ap": "BRAVO", "club": "chivas", "pos": "DEL", "dato": "Máximo goleador histórico de Chivas", "club_t": "LOS DOS"}, {"n": "Carlos Hermosillo", "ap": "HERMOSILLO", "club": "cruzazul", "pos": "DEL", "dato": "Máximo goleador histórico de Cruz Azul", "club_t": "LOS DOS"}, {"n": "Jonathan \"Cabecita\" Rodríguez", "ap": "CABECITA", "club": "cruzazul", "pos": "DEL", "dato": "Mejor jugador de Liga MX 2020-21"}, {"n": "Horacio López Salgado", "ap": "H. LÓPEZ", "club": "cruzazul", "pos": "DEL", "dato": "133 goles con Cruz Azul"}, {"n": "Ramón Morales", "ap": "MORALES", "club": "chivas", "pos": "MED", "dato": "Campeón Apertura 2006 con Chivas"}, {"n": "Adolfo \"Bofo\" Bautista", "ap": "BOFO", "club": "chivas", "pos": "MED", "dato": "Gol del título Apertura 2006"}, {"n": "Ramón Ramírez", "ap": "RAMÍREZ", "club": "chivas", "pos": "MED", "dato": "Campeón Verano 1997 con Chivas"}, {"n": "Benjamín Galindo", "ap": "GALINDO", "club": "chivas", "pos": "MED", "dato": "Campeón con Chivas 1987 y Cruz Azul 1997", "club_t": "LOS DOS"}, {"n": "Héctor Pulido", "ap": "H. PULIDO", "club": "cruzazul", "pos": "MED", "dato": "496 partidos y cinco Ligas celestes"}, {"n": "Gerardo Torrado", "ap": "TORRADO", "club": "cruzazul", "pos": "MED", "dato": "Capitán en cuatro finales con Cruz Azul"}, {"n": "Christian \"Chaco\" Giménez", "ap": "CHACO", "club": "cruzazul", "pos": "MED", "dato": "Campeón de Concacaf 2014 con Cruz Azul"}, {"n": "Carlos Salcido", "ap": "SALCIDO", "club": "chivas", "pos": "DEF", "dato": "Capitán campeón con Chivas en 2017"}, {"n": "Héctor Reynoso", "ap": "H. REYNOSO", "club": "chivas", "pos": "DEF", "dato": "Defensa de Chivas de 2001 a 2013"}, {"n": "Jonny Magallón", "ap": "MAGALLÓN", "club": "chivas", "pos": "DEF", "dato": "Campeón Apertura 2006 con Chivas"}, {"n": "Claudio Suárez", "ap": "SUÁREZ", "club": "chivas", "pos": "DEF", "dato": "Campeón Verano 1997 con Chivas"}, {"n": "Alberto Quintano", "ap": "QUINTANO", "club": "cruzazul", "pos": "DEF", "dato": "Tres Ligas con Cruz Azul en los 70"}, {"n": "Javier \"Kalimán\" Guzmán", "ap": "KALIMÁN", "club": "cruzazul", "pos": "DEF", "dato": "Cuatro Ligas con Cruz Azul"}, {"n": "Julio César \"Cata\" Domínguez", "ap": "CATA", "club": "cruzazul", "pos": "DEF", "dato": "Campeón de Liga 2021 con Cruz Azul"}, {"n": "Juan Reynoso", "ap": "J. REYNOSO", "club": "cruzazul", "pos": "DEF", "dato": "Campeón 1997 como jugador de Cruz Azul"}, {"n": "Oswaldo Sánchez", "ap": "OSWALDO", "club": "chivas", "pos": "POR", "dato": "Capitán campeón del Apertura 2006"}, {"n": "Ignacio Calderón", "ap": "CALDERÓN", "club": "chivas", "pos": "POR", "dato": "Tres Ligas; Mundiales 1966 y 1970"}, {"n": "Jaime \"Tubo\" Gómez", "ap": "TUBO GÓMEZ", "club": "chivas", "pos": "POR", "dato": "Portero de Chivas de 1949 a 1964"}, {"n": "Jesús Corona", "ap": "CORONA", "club": "cruzazul", "pos": "POR", "dato": "Campeón 2021 con Cruz Azul", "club_t": "LOS DOS"}, {"n": "Miguel Marín", "ap": "MARÍN", "club": "cruzazul", "pos": "POR", "dato": "Cinco Ligas con Cruz Azul"}, {"n": "Óscar \"Conejo\" Pérez", "ap": "CONEJO", "club": "cruzazul", "pos": "POR", "dato": "Campeón Invierno 1997 con Cruz Azul"}], "sub": "Leyendas de los dos finalistas. Elige un jugador por posición… ¿de quién pones más?", "pregunta": "¿A quién dejaste fuera?"}</script>
+<script>
+
+const D=JSON.parse(document.getElementById('datos').textContent);
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+const JP='M33 9 L42 5 Q50 13 58 5 L67 9 L95 25 L85 43 L75 37 L75 97 L25 97 L25 37 L15 43 L5 25 Z';
+let _u=0;
+function camiseta(o,vacia){const u='k'+(_u++);if(vacia||!o)return `<svg viewBox="0 0 100 100"><path d="${JP}" fill="#E4DFD4" stroke="#A7A196" stroke-width="2.5" stroke-dasharray="5 4"/><text x="50" y="70" text-anchor="middle" font-family="Anton" font-size="44" fill="#BDB6A8">?</text></svg>`;
+ const c=o.c||'#777',c2=o.c2||'#fff';let k=`<rect width="100" height="100" fill="${c}"/>`;if(o.rayas)for(let x=10;x<100;x+=16)k+=`<rect x="${x}" y="0" width="7" height="100" fill="${c2}"/>`;else k+=`<path d="M5 25 L33 9 L33 20 L15 43 Z M95 25 L67 9 L67 20 L85 43 Z" fill="${c2}"/>`;
+ return `<svg viewBox="0 0 100 100"><defs><clipPath id="${u}"><path d="${JP}"/></clipPath></defs><g clip-path="url(#${u})">${k}</g><path d="${JP}" fill="none" stroke="#151515" stroke-width="3.5"/><path d="M42 5 Q50 13 58 5" fill="none" stroke="#151515" stroke-width="3"/></svg>`;}
+const KEY='sf-juego-'+D.id;
+const cargar=()=>{try{return JSON.parse(localStorage.getItem(KEY)||'null');}catch(e){return null;}};
+const guardar=S=>{try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}};
+const URL_JUEGO=D.url||location.href.split('#')[0];
+const shareUrl=()=>'https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(URL_JUEGO);
+let REEL='https://www.facebook.com/senorfutbol';
+if(D.cola&&location.hash!=='#card')fetch('https://raw.githubusercontent.com/albertogarciardguez-create/pagina-fb/main/cola/estado/'+D.cola+'.json',{cache:'no-store'})
+ .then(r=>r.ok?r.json():null).then(e=>{const u=e&&e.redes&&e.redes.facebook&&e.redes.facebook.url;if(u)REEL=u;}).catch(()=>{});
+let _tt;function toast(m){const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(_tt);_tt=setTimeout(()=>t.classList.remove('on'),2200);}
+function copiarYIr(txt){const ok=()=>toast('Copiado. Pégalo en los comentarios 👇');const ir=()=>setTimeout(()=>{location.href=REEL;},900);
+ const fb=()=>{const a=document.createElement('textarea');a.value=txt;document.body.appendChild(a);a.select();try{document.execCommand('copy');ok();}catch(e){prompt('Copia tu resultado:',txt);}a.remove();};
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(()=>{ok();ir();},()=>{fb();ir();});else{fb();ir();}}
+function botonesFinal(txt){return `<button class="btn" id="copiar">Pegar mi resultado en el video</button>
+ <p style="margin-top:8px">Se copia tu resultado y se abre el video: pégalo en los comentarios.</p>
+ <a class="btn fb" href="${shareUrl()}" target="_blank" rel="noopener">Retar a mis amigos en Facebook</a>
+ <a class="btn dark" href="https://www.facebook.com/senorfutbol" target="_blank" rel="noopener">Seguir a Señor Fútbol</a>`;}
+function activarFinal(txt){const b=$('copiar');if(b)b.onclick=()=>copiarYIr(txt);}
+const CARD=location.hash==='#card';if(CARD)document.body.classList.add('card');
+
+const SLOTS=[['POR',50,90],['DEF',13,69],['DEF',37,73],['DEF',63,73],['DEF',87,69],['MED',22,47],['MED',50,52],['MED',78,47],['DEL',18,23],['DEL',50,17],['DEL',82,23]];
+const NOMP={POR:'PORTERO',DEF:'DEFENSA',MED:'MEDIO',DEL:'DELANTERO'};
+let S=cargar()||{once:Array(11).fill(null)};
+if(CARD)S={once:SLOTS.map((_,k)=>[0,2,3,6,8,10].includes(k)?pick(k):null)};
+function pick(k){const pos=SLOTS[k][0];const cl=Object.keys(D.clubes);const want=cl[(k/3|0)%cl.length];const c=D.jugadores.findIndex(j=>j.pos===pos&&j.club===want);return c<0?null:c;}
+$('titulo').textContent=D.titulo;$('sub').textContent=D.sub||'Toca cada camiseta y elige un jugador por posición.';
+const club=j=>D.clubes[j.club]||{t:j.club,c:'#777'};
+function render(){const P=$('pitch');P.querySelectorAll('.slot').forEach(x=>x.remove());
+ SLOTS.forEach(([pos,x,y],k)=>{const v=S.once[k];const j=v!=null?D.jugadores[v]:null;const d=document.createElement('div');d.className='slot';d.style.left=x+'%';d.style.top=y+'%';
+  d.innerHTML=`${camiseta(j?club(j):null,!j)}<span class="pn">${j?esc(j.ap):pos}</span>`;d.onclick=()=>abrir(k);P.appendChild(d);});
+ const n=S.once.filter(v=>v!=null);const cs={};n.forEach(v=>{const c=D.jugadores[v].club;cs[c]=(cs[c]||0)+1;});
+ $('cnt').innerHTML=Object.entries(D.clubes).map(([k,c])=>`<span style="background:${c.c};color:${c.tc||'#fff'}">${esc(c.t)} ${cs[k]||0}</span>`).join('');
+ if(!CARD&&n.length===11)final(cs);else $('end').classList.remove('on');}
+let cur=null;
+function abrir(k){cur=k;const pos=SLOTS[k][0];$('shTit').innerHTML=`<small>${NOMP[pos]}</small>Elige a tu ${NOMP[pos].toLowerCase()}`;
+ $('lista').innerHTML=D.jugadores.map((j,i)=>({j,i})).filter(x=>x.j.pos===pos).map(({j,i})=>{const c=club(j);const usado=S.once.includes(i)&&S.once[k]!==i;
+  return `<div class="${usado?'usado':''}" data-i="${i}"><i>${camiseta(c)}</i><span><b>${esc(j.n)}</b><small>${esc(j.dato||'')}</small></span><span class="tag" style="background:${c.c};color:${c.tc||'#fff'}">${esc(j.club_t||c.t)}</span></div>`;}).join('');
+ $('lista').querySelectorAll('div[data-i]').forEach(d=>d.onclick=()=>{S.once[cur]=+d.dataset.i;guardar(S);cerrar();render();});
+ $('sheet').classList.add('on');}
+function cerrar(){$('sheet').classList.remove('on');cur=null;}
+$('cerrar').onclick=cerrar;
+$('borrar').onclick=()=>{if(confirm('¿Borrar tu once y empezar de nuevo?')){S={once:Array(11).fill(null)};guardar(S);render();}};
+function final(cs){const linea=Object.entries(D.clubes).map(([k,c])=>`${c.emoji||''} ${c.t} ${cs[k]||0}`).join(' · ');
+ const nombres=S.once.map(v=>D.jugadores[v].ap);
+ const txt=`${D.titulo}\n${linea}\nPOR ${nombres[0]} · DEF ${nombres.slice(1,5).join(', ')} · MED ${nombres.slice(5,8).join(', ')} · DEL ${nombres.slice(8).join(', ')}`;
+ $('end').innerHTML=`<div class="big">¡Listo!</div><div class="emo">${esc(linea)}</div><p>${esc(D.pregunta||'¿A quién dejaste fuera?')}</p>${botonesFinal(txt)}`;$('end').classList.add('on');activarFinal(txt);}
+render();
+</script>
+</body></html>

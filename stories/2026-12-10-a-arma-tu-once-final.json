@@ -1,0 +1,681 @@
+{
+ "id": "2026-12-10-a-arma-tu-once-final",
+ "header": "ARMA TU ONCE · LA FINAL",
+ "voice": "em_alex",
+ "kind": "noticia",
+ "captionMode": "words",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "gancho": "Un solo once:\n<em>¿Chivas o Cruz Azul?</em>",
+ "scenes": [
+  {
+   "type": "once",
+   "gap": 0.1,
+   "jug": [
+    {
+     "ap": "OSWALDO",
+     "c": "#C8102E",
+     "c2": "#FFFFFF",
+     "rayas": true
+    },
+    {
+     "ap": "SALCIDO",
+     "c": "#C8102E",
+     "c2": "#FFFFFF",
+     "rayas": true
+    },
+    {
+     "ap": "KALIMÁN",
+     "c": "#0047AB",
+     "c2": "#FFFFFF",
+     "rayas": false
+    },
+    {
+     "ap": "QUINTANO",
+     "c": "#0047AB",
+     "c2": "#FFFFFF",
+     "rayas": false
+    },
+    {
+     "ap": "MAGALLÓN",
+     "c": "#C8102E",
+     "c2": "#FFFFFF",
+     "rayas": true
+    },
+    {
+     "ap": "MORALES",
+     "c": "#C8102E",
+     "c2": "#FFFFFF",
+     "rayas": true
+    },
+    {
+     "ap": "TORRADO",
+     "c": "#0047AB",
+     "c2": "#FFFFFF",
+     "rayas": false
+    },
+    {
+     "ap": "CHACO",
+     "c": "#0047AB",
+     "c2": "#FFFFFF",
+     "rayas": false
+    },
+    {
+     "ap": "CHAVA REYES",
+     "c": "#C8102E",
+     "c2": "#FFFFFF",
+     "rayas": true
+    },
+    {
+     "ap": "HERMOSILLO",
+     "c": "#0047AB",
+     "c2": "#FFFFFF",
+     "rayas": false
+    },
+    {
+     "ap": "BRAVO",
+     "c": "#C8102E",
+     "c2": "#FFFFFF",
+     "rayas": true
+    }
+   ],
+   "say": "Hoy empieza la final, Chivas contra Cruz Azul… así que armé un solo once con leyendas de los dos.",
+   "captions": [
+    "Hoy empieza",
+    "la <em>final</em>,",
+    "<em>Chivas</em>",
+    "contra <em>Cruz Azul</em>…",
+    "así que armé",
+    "un <em>solo once</em>",
+    "con leyendas",
+    "de los dos."
+   ],
+   "speed": 1.12
+  },
+  {
+   "type": "once",
+   "gap": 0.1,
+   "jug": [
+    {
+     "ap": "OSWALDO",
+     "c": "#C8102E",
+     "c2": "#FFFFFF",
+     "rayas": true,
+     "at": -1
+    },
+    {
+     "ap": "SALCIDO",
+     "c": "#C8102E",
+     "c2": "#FFFFFF",
+     "rayas": true,
+     "at": -1
+    },
+    {
+     "ap": "KALIMÁN",
+     "c": "#0047AB",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "QUINTANO",
+     "c": "#0047AB",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "MAGALLÓN",
+     "c": "#C8102E",
+     "c2": "#FFFFFF",
+     "rayas": true,
+     "at": -1
+    },
+    {
+     "ap": "MORALES",
+     "c": "#C8102E",
+     "c2": "#FFFFFF",
+     "rayas": true,
+     "at": -1
+    },
+    {
+     "ap": "TORRADO",
+     "c": "#0047AB",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "CHACO",
+     "c": "#0047AB",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "CHAVA REYES",
+     "c": "#C8102E",
+     "c2": "#FFFFFF",
+     "rayas": true,
+     "at": -1
+    },
+    {
+     "ap": "HERMOSILLO",
+     "c": "#0047AB",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "BRAVO",
+     "c": "#C8102E",
+     "c2": "#FFFFFF",
+     "rayas": true,
+     "at": -1
+    }
+   ],
+   "hl": [
+    8,
+    9,
+    10
+   ],
+   "hlAt": 0.15,
+   "say": "Arriba: Chava Reyes, Omar Bravo, máximo goleador de Chivas… y Hermosillo, máximo goleador de Cruz Azul.",
+   "captions": [
+    "Arriba:",
+    "<em>Chava Reyes</em>,",
+    "<em>Omar Bravo</em>,",
+    "máximo goleador",
+    "de Chivas…",
+    "y <em>Hermosillo</em>,",
+    "máximo goleador",
+    "de Cruz Azul."
+   ],
+   "speed": 1.12
+  },
+  {
+   "type": "once",
+   "gap": 0.1,
+   "jug": [
+    {
+     "ap": "OSWALDO",
+     "c": "#C8102E",
+     "c2": "#FFFFFF",
+     "rayas": true,
+     "at": -1
+    },
+    {
+     "ap": "SALCIDO",
+     "c": "#C8102E",
+     "c2": "#FFFFFF",
+     "rayas": true,
+     "at": -1
+    },
+    {
+     "ap": "KALIMÁN",
+     "c": "#0047AB",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "QUINTANO",
+     "c": "#0047AB",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "MAGALLÓN",
+     "c": "#C8102E",
+     "c2": "#FFFFFF",
+     "rayas": true,
+     "at": -1
+    },
+    {
+     "ap": "MORALES",
+     "c": "#C8102E",
+     "c2": "#FFFFFF",
+     "rayas": true,
+     "at": -1
+    },
+    {
+     "ap": "TORRADO",
+     "c": "#0047AB",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "CHACO",
+     "c": "#0047AB",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "CHAVA REYES",
+     "c": "#C8102E",
+     "c2": "#FFFFFF",
+     "rayas": true,
+     "at": -1
+    },
+    {
+     "ap": "HERMOSILLO",
+     "c": "#0047AB",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "BRAVO",
+     "c": "#C8102E",
+     "c2": "#FFFFFF",
+     "rayas": true,
+     "at": -1
+    }
+   ],
+   "contador": "6 CHIVAS · 5 CRUZ AZUL",
+   "contadorAt": 0.15,
+   "say": "Me quedaron seis de Chivas y cinco de Cruz Azul… pero seguro dejé fuera a alguien.",
+   "captions": [
+    "Me quedaron",
+    "<em>6</em> de Chivas",
+    "y <em>5</em> de Cruz Azul…",
+    "pero seguro",
+    "dejé <em>fuera</em>",
+    "a alguien."
+   ],
+   "speed": 1.12
+  },
+  {
+   "type": "once",
+   "gap": 0.1,
+   "jug": [
+    {
+     "ap": "OSWALDO",
+     "c": "#C8102E",
+     "c2": "#FFFFFF",
+     "rayas": true,
+     "at": -1
+    },
+    {
+     "ap": "SALCIDO",
+     "c": "#C8102E",
+     "c2": "#FFFFFF",
+     "rayas": true,
+     "at": -1
+    },
+    {
+     "ap": "KALIMÁN",
+     "c": "#0047AB",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "QUINTANO",
+     "c": "#0047AB",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "MAGALLÓN",
+     "c": "#C8102E",
+     "c2": "#FFFFFF",
+     "rayas": true,
+     "at": -1
+    },
+    {
+     "ap": "MORALES",
+     "c": "#C8102E",
+     "c2": "#FFFFFF",
+     "rayas": true,
+     "at": -1
+    },
+    {
+     "ap": "TORRADO",
+     "c": "#0047AB",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "CHACO",
+     "c": "#0047AB",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "CHAVA REYES",
+     "c": "#C8102E",
+     "c2": "#FFFFFF",
+     "rayas": true,
+     "at": -1
+    },
+    {
+     "ap": "HERMOSILLO",
+     "c": "#0047AB",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "BRAVO",
+     "c": "#C8102E",
+     "c2": "#FFFFFF",
+     "rayas": true,
+     "at": -1
+    }
+   ],
+   "hl": [
+    0
+   ],
+   "hlAt": 0.1,
+   "contador": "¿OSWALDO O EL CONEJO?",
+   "contadorAt": 0.05,
+   "say": "Y en la portería… ¿Oswaldo, o el Conejo Pérez?",
+   "captions": [
+    "Y en la <em>portería</em>…",
+    "¿<em>Oswaldo</em>,",
+    "o el <em>Conejo</em> Pérez?"
+   ],
+   "speed": 1.12
+  },
+  {
+   "type": "question",
+   "gap": 0.35,
+   "pre": "HOY EMPIEZA LA FINAL",
+   "q": "¿DE QUIÉN\nPONDRÍAS MÁS?",
+   "opts": [
+    "CHIVAS",
+    "CRUZ AZUL"
+   ],
+   "say": "Arma el tuyo en el link del primer comentario. ¿De quién pondrías más: Chivas, o Cruz Azul?",
+   "captions": [
+    "Arma <em>el tuyo</em>",
+    "en el link",
+    "del <em>primer comentario</em>.",
+    "¿De quién",
+    "pondrías más:",
+    "<em>Chivas</em>,",
+    "o <em>Cruz Azul</em>?"
+   ],
+   "speed": 1.12
+  }
+ ],
+ "post": "Un solo once con leyendas de Chivas y Cruz Azul: ¿de quién pondrías más?\n\nEl mío quedó 6 de Chivas y 5 de Cruz Azul. Arma el tuyo en el link del primer comentario y pega tu resultado aquí.\n\n¿Oswaldo o el Conejo en la portería?",
+ "hashtags": [
+  "#LigaMX",
+  "#Chivas",
+  "#CruzAzul"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/%C3%93scar_P%C3%A9rez_(footballer,_born_1973)",
+  "https://en.wikipedia.org/wiki/Juan_Reynoso_(footballer)",
+  "https://en.wikipedia.org/wiki/Ram%C3%B3n_Morales",
+  "https://es.wikipedia.org/wiki/Adolfo_Bautista",
+  "https://es.wikipedia.org/wiki/Alan_Pulido",
+  "https://es.wikipedia.org/wiki/Alberto_Quintano",
+  "https://es.wikipedia.org/wiki/Benjamín_Galindo",
+  "https://es.wikipedia.org/wiki/Carlos_Hermosillo",
+  "https://es.wikipedia.org/wiki/Carlos_Salcido",
+  "https://es.wikipedia.org/wiki/Christian_Giménez",
+  "https://es.wikipedia.org/wiki/Claudio_Suárez",
+  "https://es.wikipedia.org/wiki/Gerardo_Torrado",
+  "https://es.wikipedia.org/wiki/Horacio_López_Salgado",
+  "https://es.wikipedia.org/wiki/Héctor_Pulido",
+  "https://es.wikipedia.org/wiki/Héctor_Reynoso",
+  "https://es.wikipedia.org/wiki/Ignacio_Calderón",
+  "https://es.wikipedia.org/wiki/Jaime_Gómez",
+  "https://es.wikipedia.org/wiki/Javier_Guzmán",
+  "https://es.wikipedia.org/wiki/Javier_Hernández_Balcázar",
+  "https://es.wikipedia.org/wiki/Jonny_Magallón",
+  "https://es.wikipedia.org/wiki/José_de_Jesús_Corona",
+  "https://es.wikipedia.org/wiki/Julio_César_Domínguez",
+  "https://es.wikipedia.org/wiki/Miguel_Marín",
+  "https://es.wikipedia.org/wiki/Omar_Bravo",
+  "https://es.wikipedia.org/wiki/Oswaldo_Sánchez",
+  "https://es.wikipedia.org/wiki/Ramón_Ramírez",
+  "https://es.wikipedia.org/wiki/Salvador_Reyes_Monteón",
+  "https://espndeportes.espn.com/futbol/mexico/nota/_/id/8924242/cruz-azul-jonathan-rodriguez-balon-de-oro-premios-mejor-jugador-delantero-goleador-liga-mx",
+  "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17607229/cruz-azul-toluca-resultado-semifinal-apertura-2026",
+  "https://www.clarosports.com/futbol/liga-mx/la-final-del-apertura-2026-puede-cambiar-de-fecha-los-tres-escenarios-para-definir-al-campeon/"
+ ],
+ "juego": {
+  "tipo": "once",
+  "n": 1,
+  "titulo": "Arma tu Once: Chivas vs Cruz Azul",
+  "sub": "Leyendas de los dos finalistas. Elige un jugador por posición… ¿de quién pones más?",
+  "pregunta": "¿A quién dejaste fuera?",
+  "clubes": {
+   "chivas": {
+    "t": "CHIVAS",
+    "c": "#C8102E",
+    "c2": "#FFFFFF",
+    "rayas": true,
+    "emoji": "🔴⚪"
+   },
+   "cruzazul": {
+    "t": "CRUZ AZUL",
+    "c": "#0047AB",
+    "c2": "#FFFFFF",
+    "rayas": false,
+    "emoji": "🔵"
+   }
+  },
+  "jugadores": [
+   {
+    "n": "Salvador \"Chava\" Reyes",
+    "ap": "CHAVA REYES",
+    "club": "chivas",
+    "pos": "DEL",
+    "dato": "Siete títulos de Liga con Chivas"
+   },
+   {
+    "n": "Javier \"Chicharito\" Hernández",
+    "ap": "CHICHARITO",
+    "club": "chivas",
+    "pos": "DEL",
+    "dato": "Debutó con gol con Chivas en 2006"
+   },
+   {
+    "n": "Alan Pulido",
+    "ap": "A. PULIDO",
+    "club": "chivas",
+    "pos": "DEL",
+    "dato": "Campeón de Liga y Copa 2017"
+   },
+   {
+    "n": "Omar Bravo",
+    "ap": "BRAVO",
+    "club": "chivas",
+    "pos": "DEL",
+    "dato": "Máximo goleador histórico de Chivas",
+    "club_t": "LOS DOS"
+   },
+   {
+    "n": "Carlos Hermosillo",
+    "ap": "HERMOSILLO",
+    "club": "cruzazul",
+    "pos": "DEL",
+    "dato": "Máximo goleador histórico de Cruz Azul",
+    "club_t": "LOS DOS"
+   },
+   {
+    "n": "Jonathan \"Cabecita\" Rodríguez",
+    "ap": "CABECITA",
+    "club": "cruzazul",
+    "pos": "DEL",
+    "dato": "Mejor jugador de Liga MX 2020-21"
+   },
+   {
+    "n": "Horacio López Salgado",
+    "ap": "H. LÓPEZ",
+    "club": "cruzazul",
+    "pos": "DEL",
+    "dato": "133 goles con Cruz Azul"
+   },
+   {
+    "n": "Ramón Morales",
+    "ap": "MORALES",
+    "club": "chivas",
+    "pos": "MED",
+    "dato": "Campeón Apertura 2006 con Chivas"
+   },
+   {
+    "n": "Adolfo \"Bofo\" Bautista",
+    "ap": "BOFO",
+    "club": "chivas",
+    "pos": "MED",
+    "dato": "Gol del título Apertura 2006"
+   },
+   {
+    "n": "Ramón Ramírez",
+    "ap": "RAMÍREZ",
+    "club": "chivas",
+    "pos": "MED",
+    "dato": "Campeón Verano 1997 con Chivas"
+   },
+   {
+    "n": "Benjamín Galindo",
+    "ap": "GALINDO",
+    "club": "chivas",
+    "pos": "MED",
+    "dato": "Campeón con Chivas 1987 y Cruz Azul 1997",
+    "club_t": "LOS DOS"
+   },
+   {
+    "n": "Héctor Pulido",
+    "ap": "H. PULIDO",
+    "club": "cruzazul",
+    "pos": "MED",
+    "dato": "496 partidos y cinco Ligas celestes"
+   },
+   {
+    "n": "Gerardo Torrado",
+    "ap": "TORRADO",
+    "club": "cruzazul",
+    "pos": "MED",
+    "dato": "Capitán en cuatro finales con Cruz Azul"
+   },
+   {
+    "n": "Christian \"Chaco\" Giménez",
+    "ap": "CHACO",
+    "club": "cruzazul",
+    "pos": "MED",
+    "dato": "Campeón de Concacaf 2014 con Cruz Azul"
+   },
+   {
+    "n": "Carlos Salcido",
+    "ap": "SALCIDO",
+    "club": "chivas",
+    "pos": "DEF",
+    "dato": "Capitán campeón con Chivas en 2017"
+   },
+   {
+    "n": "Héctor Reynoso",
+    "ap": "H. REYNOSO",
+    "club": "chivas",
+    "pos": "DEF",
+    "dato": "Defensa de Chivas de 2001 a 2013"
+   },
+   {
+    "n": "Jonny Magallón",
+    "ap": "MAGALLÓN",
+    "club": "chivas",
+    "pos": "DEF",
+    "dato": "Campeón Apertura 2006 con Chivas"
+   },
+   {
+    "n": "Claudio Suárez",
+    "ap": "SUÁREZ",
+    "club": "chivas",
+    "pos": "DEF",
+    "dato": "Campeón Verano 1997 con Chivas"
+   },
+   {
+    "n": "Alberto Quintano",
+    "ap": "QUINTANO",
+    "club": "cruzazul",
+    "pos": "DEF",
+    "dato": "Tres Ligas con Cruz Azul en los 70"
+   },
+   {
+    "n": "Javier \"Kalimán\" Guzmán",
+    "ap": "KALIMÁN",
+    "club": "cruzazul",
+    "pos": "DEF",
+    "dato": "Cuatro Ligas con Cruz Azul"
+   },
+   {
+    "n": "Julio César \"Cata\" Domínguez",
+    "ap": "CATA",
+    "club": "cruzazul",
+    "pos": "DEF",
+    "dato": "Campeón de Liga 2021 con Cruz Azul"
+   },
+   {
+    "n": "Juan Reynoso",
+    "ap": "J. REYNOSO",
+    "club": "cruzazul",
+    "pos": "DEF",
+    "dato": "Campeón 1997 como jugador de Cruz Azul"
+   },
+   {
+    "n": "Oswaldo Sánchez",
+    "ap": "OSWALDO",
+    "club": "chivas",
+    "pos": "POR",
+    "dato": "Capitán campeón del Apertura 2006"
+   },
+   {
+    "n": "Ignacio Calderón",
+    "ap": "CALDERÓN",
+    "club": "chivas",
+    "pos": "POR",
+    "dato": "Tres Ligas; Mundiales 1966 y 1970"
+   },
+   {
+    "n": "Jaime \"Tubo\" Gómez",
+    "ap": "TUBO GÓMEZ",
+    "club": "chivas",
+    "pos": "POR",
+    "dato": "Portero de Chivas de 1949 a 1964"
+   },
+   {
+    "n": "Jesús Corona",
+    "ap": "CORONA",
+    "club": "cruzazul",
+    "pos": "POR",
+    "dato": "Campeón 2021 con Cruz Azul",
+    "club_t": "LOS DOS"
+   },
+   {
+    "n": "Miguel Marín",
+    "ap": "MARÍN",
+    "club": "cruzazul",
+    "pos": "POR",
+    "dato": "Cinco Ligas con Cruz Azul"
+   },
+   {
+    "n": "Óscar \"Conejo\" Pérez",
+    "ap": "CONEJO",
+    "club": "cruzazul",
+    "pos": "POR",
+    "dato": "Campeón Invierno 1997 con Cruz Azul"
+   }
+  ]
+ },
+ "redes_textos": {
+  "facebook": "Un solo once con leyendas de Chivas y Cruz Azul: ¿de quién pondrías más?\n\nEl mío quedó 6 de Chivas y 5 de Cruz Azul. Arma el tuyo en el link del primer comentario y pega tu resultado aquí.\n\n¿Oswaldo o el Conejo en la portería?\n\n#LigaMX #Chivas #CruzAzul",
+  "instagram": "Un solo once con leyendas de Chivas y Cruz Azul. ¿De quién pondrías más?\n\n#LigaMX #Chivas #CruzAzul",
+  "youtube": {
+   "titulo": "Un solo once con leyendas de Chivas y Cruz Azul: ¿de quién pones más? #Shorts",
+   "descripcion": "La final es Chivas contra Cruz Azul. Arma tu once de leyendas aquí: https://senorfubol.netlify.app/once/2026-12-10-a-arma-tu-once-final.html\n#LigaMX #Chivas #CruzAzul"
+  },
+  "tiktok": "Un solo once con leyendas de Chivas y Cruz Azul… ¿de quién pones más? #LigaMX #Chivas #CruzAzul #Final"
+ }
+}

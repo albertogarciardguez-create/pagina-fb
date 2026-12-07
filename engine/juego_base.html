@@ -1,0 +1,66 @@
+<!-- Partes comunes de los juegos de Señor Fútbol (las inserta engine/build_juego.py). -->
+<!--CSS-->
+:root{--paper:#F2EFE8;--ink:#151515;--lime:#B8E62E;--red:#E03A2D;--soft:#E4DFD4;--mute:#6f6a62;--line:#A7A196}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{background:var(--paper);color:var(--ink);font-family:'Barlow Condensed',sans-serif;min-height:100vh}
+.top{height:8px;background:var(--lime);border-bottom:4px solid var(--ink)}
+main{max-width:520px;margin:0 auto;padding:16px 16px 40px}
+.brand{text-align:center;margin-top:6px}
+.brand b{display:inline-block;background:var(--ink);color:var(--lime);font:800 20px 'Barlow Condensed';letter-spacing:5px;padding:4px 12px 2px}
+h1{font:400 38px/1 Anton,sans-serif;text-align:center;margin:12px 0 4px;letter-spacing:.5px}
+.sub{text-align:center;font:600 18px/1.25 'Barlow Condensed';color:var(--mute);margin-bottom:14px}
+.btn{display:block;width:100%;border:3px solid var(--ink);background:var(--lime);color:var(--ink);font:800 21px 'Barlow Condensed';letter-spacing:2px;padding:12px;margin-top:12px;cursor:pointer;border-radius:0;text-align:center;text-decoration:none}
+.btn.alt{background:var(--paper)} .btn.dark{background:var(--ink);color:var(--lime)} .btn.fb{background:#1877F2;color:#fff}
+.btn:disabled{opacity:.45}
+.sheet{position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:4px solid var(--ink);padding:16px 16px 24px;transform:translateY(105%);transition:transform .25s;max-width:520px;margin:0 auto;z-index:5;box-shadow:0 -10px 30px rgba(0,0,0,.15);max-height:78vh;overflow:auto}
+.sheet.on{transform:none}
+.sheet:not(.on){visibility:hidden;transition:transform .25s,visibility 0s .25s}
+.sheet h2{font:400 24px/1.05 Anton,sans-serif;margin-bottom:10px;padding-right:30px}
+.sheet h2 small{display:block;font:800 15px 'Barlow Condensed';letter-spacing:2px;color:var(--mute);margin-bottom:3px}
+.x{position:absolute;right:14px;top:10px;font:400 28px Anton;background:none;border:none;cursor:pointer}
+input.q{width:100%;border:3px solid var(--ink);background:#fff;font:600 22px 'Barlow Condensed';padding:10px 12px;border-radius:0;outline:none}
+.sug{margin-top:6px;border:3px solid var(--ink);border-top:none;background:#fff;max-height:210px;overflow:auto}
+.sug:empty{display:none}
+.sug div{padding:10px 12px;font:800 20px 'Barlow Condensed';border-top:2px solid var(--soft);cursor:pointer}
+.sug div:first-child{border-top:none}
+.msg{min-height:22px;margin-top:8px;font:800 17px 'Barlow Condensed';letter-spacing:1px}
+.msg.bad{color:var(--red)} .msg.good{color:#4F7A06}
+.end{display:none;margin-top:16px;border:3px solid var(--ink);background:#fff;padding:16px;text-align:center}
+.end.on{display:block}
+.end .big{font:400 60px/1 Anton,sans-serif}
+.end .emo{font-size:22px;line-height:1.3;margin:8px 0}
+.end p{font:600 18px/1.3 'Barlow Condensed';color:var(--mute)}
+.foot{text-align:center;margin-top:22px;font:600 15px 'Barlow Condensed';color:var(--mute);letter-spacing:1px}
+.foot a{color:var(--ink)}
+.toast{position:fixed;left:50%;top:18px;transform:translate(-50%,-80px);background:var(--ink);color:var(--lime);font:800 18px 'Barlow Condensed';letter-spacing:1px;padding:10px 16px;transition:transform .25s;z-index:9;max-width:90vw;text-align:center}
+.toast.on{transform:translate(-50%,0)}
+.cardtxt{display:none}
+body.card{width:1200px;height:630px;overflow:hidden}
+<!--JS-->
+const D=JSON.parse(document.getElementById('datos').textContent);
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+const JP='M33 9 L42 5 Q50 13 58 5 L67 9 L95 25 L85 43 L75 37 L75 97 L25 97 L25 37 L15 43 L5 25 Z';
+let _u=0;
+function camiseta(o,vacia){const u='k'+(_u++);if(vacia||!o)return `<svg viewBox="0 0 100 100"><path d="${JP}" fill="#E4DFD4" stroke="#A7A196" stroke-width="2.5" stroke-dasharray="5 4"/><text x="50" y="70" text-anchor="middle" font-family="Anton" font-size="44" fill="#BDB6A8">?</text></svg>`;
+ const c=o.c||'#777',c2=o.c2||'#fff';let k=`<rect width="100" height="100" fill="${c}"/>`;if(o.rayas)for(let x=10;x<100;x+=16)k+=`<rect x="${x}" y="0" width="7" height="100" fill="${c2}"/>`;else k+=`<path d="M5 25 L33 9 L33 20 L15 43 Z M95 25 L67 9 L67 20 L85 43 Z" fill="${c2}"/>`;
+ return `<svg viewBox="0 0 100 100"><defs><clipPath id="${u}"><path d="${JP}"/></clipPath></defs><g clip-path="url(#${u})">${k}</g><path d="${JP}" fill="none" stroke="#151515" stroke-width="3.5"/><path d="M42 5 Q50 13 58 5" fill="none" stroke="#151515" stroke-width="3"/></svg>`;}
+const KEY='sf-juego-'+D.id;
+const cargar=()=>{try{return JSON.parse(localStorage.getItem(KEY)||'null');}catch(e){return null;}};
+const guardar=S=>{try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}};
+const URL_JUEGO=D.url||location.href.split('#')[0];
+const shareUrl=()=>'https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(URL_JUEGO);
+let REEL='https://www.facebook.com/senorfutbol';
+if(D.cola&&location.hash!=='#card')fetch('https://raw.githubusercontent.com/albertogarciardguez-create/pagina-fb/main/cola/estado/'+D.cola+'.json',{cache:'no-store'})
+ .then(r=>r.ok?r.json():null).then(e=>{const u=e&&e.redes&&e.redes.facebook&&e.redes.facebook.url;if(u)REEL=u;}).catch(()=>{});
+let _tt;function toast(m){const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(_tt);_tt=setTimeout(()=>t.classList.remove('on'),2200);}
+function copiarYIr(txt){const ok=()=>toast('Copiado. Pégalo en los comentarios 👇');const ir=()=>setTimeout(()=>{location.href=REEL;},900);
+ const fb=()=>{const a=document.createElement('textarea');a.value=txt;document.body.appendChild(a);a.select();try{document.execCommand('copy');ok();}catch(e){prompt('Copia tu resultado:',txt);}a.remove();};
+ if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(()=>{ok();ir();},()=>{fb();ir();});else{fb();ir();}}
+function botonesFinal(txt){return `<button class="btn" id="copiar">Pegar mi resultado en el video</button>
+ <p style="margin-top:8px">Se copia tu resultado y se abre el video: pégalo en los comentarios.</p>
+ <a class="btn fb" href="${shareUrl()}" target="_blank" rel="noopener">Retar a mis amigos en Facebook</a>
+ <a class="btn dark" href="https://www.facebook.com/senorfutbol" target="_blank" rel="noopener">Seguir a Señor Fútbol</a>`;}
+function activarFinal(txt){const b=$('copiar');if(b)b.onclick=()=>copiarYIr(txt);}
+const CARD=location.hash==='#card';if(CARD)document.body.classList.add('card');

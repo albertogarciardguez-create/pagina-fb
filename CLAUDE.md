@@ -89,8 +89,10 @@ Campos comunes de cada escena: `type`, `say`, `captions`, `bg` (palabra o númer
 | `headline` | titular de noticia (fichaje, declaración) | `tag`, `title` (usa \n), `sub` |
 | `compare` | cara a cara entre dos equipos/jugadores | `title`, `left`, `right`, `rows`: [{`label`, `l`, `r`}] (máx. 4) |
 | `ranking` | top con barras (goleo, puntos, etc.) | `title`, `sub`, `rows`: [{`name`, `team`, `val`, `hl`}] (máx. 5) |
-| `question` | cierre para comentarios | `pre`, `q` (usa \n), `opts`: [2 opciones] |
+| `question` | cierre para comentarios | `pre`, `q` (usa \n), `opts`: [2 opciones, o 3 para “¿Qué harías?”] |
 | `board` | **pizarra táctica de fútbol 7** (cancha completa) | ver abajo |
+| `trayecto` | **juego “La Trayectoria”**: camisetas de los clubes de un jugador en orden | `clubes` [{`club`, `anio`, `prestamo`, `c`, `c2`, `rayas`}] (máx. 9), `vis` (cuántas se ven desde el inicio), `hasta` (cuántas se ven al final; las demás salen como “?”), `nombre` {`t`, `sub`, `at`} (banda con la respuesta). Ejemplo: `stories/2026-12-12-a-trayectoria-1.json` |
+| `once` | **juego “Arma tu Once”**: cancha 4-3-3 con camisetas | `jug` [11 × {`ap`, `c`, `c2`, `rayas`, `at` (-1 = ya está)}] en orden POR, 4 DEF, 3 MED, 3 DEL; `hl` [índices que laten], `hlAt`, `contador` (chip arriba, p. ej. “6 CHIVAS · 5 CRUZ AZUL”), `contadorAt`. Ejemplo: `stories/2026-12-10-a-arma-tu-once-final.json` |
 | `grid` | **juego “Cuadrícula”** 3×3: un jugador por casilla que cumpla fila y columna | `cols` y `rows` [3 × {`t` (usa \n), `c` color del club, `tc` color del texto, `rayas` color de las rayas (Chivas)}; sin `c` = condición en negro]; cada casilla es una camiseta vacía con “?” y al llenarse toma los colores de su fila (izquierda) y su columna (derecha), `inherit` (copia la cuadrícula y lo ya llenado de la escena `grid` anterior), `fill` [{`cell` "A2", `t` (apellido, como en la espalda), `num` (dorsal, solo si está verificado), `at`}], `hl` [{`cell`, `at`, `color` red, `label` "DIFÍCIL"}], `foot` + `footAt` (pastilla abajo). Columnas A–C, filas 1–3. Ejemplo: `stories/ejemplo-sf-cuadricula.json` (guarda las respuestas en `respuestas`) |
 
 ### Escena `board` (pizarra)

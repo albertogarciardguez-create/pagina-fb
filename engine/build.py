@@ -17,7 +17,7 @@ CACHE = os.path.expanduser("~/.cache/senorfutbol")
 MODEL_URL = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
 FPS = 30
 SR = 44100
-SCENE_TYPES = {"stats", "table", "results", "scoreboard", "play", "count", "headline", "compare", "ranking", "question", "board", "grid"}
+SCENE_TYPES = {"stats", "table", "results", "scoreboard", "play", "count", "headline", "compare", "ranking", "question", "board", "grid", "trayecto", "once"}
 
 
 def log(*a):

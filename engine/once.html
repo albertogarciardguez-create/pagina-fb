@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>Arma tu Once · Señor Fútbol</title>
+__OG__
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@600;800&display=swap" rel="stylesheet">
+<!-- Juego "Arma tu Once": eliges un jugador por posición de una lista de leyendas. Lo genera engine/build_juego.py. -->
+<style>
+__BASE_CSS__
+.cnt{display:flex;gap:8px;justify-content:center;margin-bottom:10px}
+.cnt span{font:800 18px 'Barlow Condensed';letter-spacing:2px;padding:4px 10px;border:3px solid var(--ink)}
+.pitch{position:relative;width:100%;aspect-ratio:0.82;border:4px solid var(--ink);background:repeating-linear-gradient(0deg,#E8E3D6 0 10%,#EDE9DF 10% 20%)}
+.pitch .ln{position:absolute;left:0;right:0;top:50%;border-top:3px solid rgba(21,21,21,.4)}
+.pitch .cc{position:absolute;left:50%;top:50%;width:26%;aspect-ratio:1;border:3px solid rgba(21,21,21,.4);border-radius:50%;transform:translate(-50%,-50%)}
+.pitch .ar{position:absolute;left:25%;right:25%;height:14%;border:3px solid rgba(21,21,21,.4)}
+.slot{position:absolute;width:21%;transform:translate(-50%,-60%);text-align:center;cursor:pointer}
+.slot svg{width:70%;height:auto}
+.slot .pn{display:block;font:400 clamp(11px,3.3vw,16px)/1.05 Anton,sans-serif;background:var(--paper);border:2px solid var(--ink);padding:3px 3px 2px;margin-top:-4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.slot .ps{font:800 12px 'Barlow Condensed';letter-spacing:1px;color:var(--mute)}
+.slot.sel .pn{background:var(--lime)}
+.lista div{display:flex;align-items:center;gap:10px;padding:9px 8px;border-top:2px solid var(--soft);cursor:pointer}
+.lista div:first-child{border-top:none}
+.lista div.usado{opacity:.35;pointer-events:none}
+.lista i{display:block;width:34px;flex:none}
+.lista i svg{width:34px;height:34px}
+.lista b{font:800 20px 'Barlow Condensed';display:block;line-height:1.1}
+.lista small{font:600 15px 'Barlow Condensed';color:var(--mute)}
+.lista .tag{margin-left:auto;font:800 12px 'Barlow Condensed';letter-spacing:1px;padding:2px 6px;color:#fff;white-space:nowrap}
+body.card .top,body.card .cnt,body.card .foot,body.card .end,body.card #acc{display:none!important}
+body.card main{max-width:none;width:1200px;padding:36px 50px;display:grid;grid-template-columns:560px 460px;column-gap:80px;align-items:start}
+body.card .brand{text-align:left;margin-top:30px} body.card .brand b{font-size:30px}
+body.card h1{text-align:left;font-size:96px;grid-column:1;margin-top:24px}
+body.card .sub{text-align:left;font-size:34px;grid-column:1}
+body.card .pitch{grid-column:2;grid-row:1/5;width:460px}
+body.card .cardtxt{display:block;grid-column:1;font:800 40px 'Barlow Condensed';margin-top:10px}
+body.card .cardtxt b{background:var(--lime);padding:2px 10px}
+</style></head>
+<body><div class="top"></div>
+<main>
+ <div class="brand"><b>SEÑOR FÚTBOL</b></div>
+ <h1 id="titulo"></h1>
+ <div class="sub" id="sub"></div>
+ <div class="cardtxt"><b>¿A QUIÉN PONES?</b></div>
+ <div class="cnt" id="cnt"></div>
+ <div class="pitch" id="pitch"><div class="ln"></div><div class="cc"></div><div class="ar" style="top:0;border-top:none"></div><div class="ar" style="bottom:0;border-bottom:none"></div></div>
+ <div id="acc"><button class="btn alt" id="borrar">Empezar de nuevo</button></div>
+ <div class="end" id="end"></div>
+ <div class="foot">Un juego de <a href="https://www.facebook.com/senorfutbol" target="_blank" rel="noopener">Señor Fútbol</a> · Datos de cada jugador verificados en medios deportivos</div>
+</main>
+<div class="sheet" id="sheet"><button class="x" id="cerrar" aria-label="Cerrar">×</button><h2 id="shTit"></h2><div class="lista" id="lista"></div></div>
+<div class="toast" id="toast"></div>
+<script id="datos" type="application/json">__DATOS__</script>
+<script>
+__BASE_JS__
+const SLOTS=[['POR',50,90],['DEF',13,69],['DEF',37,73],['DEF',63,73],['DEF',87,69],['MED',22,47],['MED',50,52],['MED',78,47],['DEL',18,23],['DEL',50,17],['DEL',82,23]];
+const NOMP={POR:'PORTERO',DEF:'DEFENSA',MED:'MEDIO',DEL:'DELANTERO'};
+let S=cargar()||{once:Array(11).fill(null)};
+if(CARD)S={once:SLOTS.map((_,k)=>[0,2,3,6,8,10].includes(k)?pick(k):null)};
+function pick(k){const pos=SLOTS[k][0];const cl=Object.keys(D.clubes);const want=cl[(k/3|0)%cl.length];const c=D.jugadores.findIndex(j=>j.pos===pos&&j.club===want);return c<0?null:c;}
+$('titulo').textContent=D.titulo;$('sub').textContent=D.sub||'Toca cada camiseta y elige un jugador por posición.';
+const club=j=>D.clubes[j.club]||{t:j.club,c:'#777'};
+function render(){const P=$('pitch');P.querySelectorAll('.slot').forEach(x=>x.remove());
+ SLOTS.forEach(([pos,x,y],k)=>{const v=S.once[k];const j=v!=null?D.jugadores[v]:null;const d=document.createElement('div');d.className='slot';d.style.left=x+'%';d.style.top=y+'%';
+  d.innerHTML=`${camiseta(j?club(j):null,!j)}<span class="pn">${j?esc(j.ap):pos}</span>`;d.onclick=()=>abrir(k);P.appendChild(d);});
+ const n=S.once.filter(v=>v!=null);const cs={};n.forEach(v=>{const c=D.jugadores[v].club;cs[c]=(cs[c]||0)+1;});
+ $('cnt').innerHTML=Object.entries(D.clubes).map(([k,c])=>`<span style="background:${c.c};color:${c.tc||'#fff'}">${esc(c.t)} ${cs[k]||0}</span>`).join('');
+ if(!CARD&&n.length===11)final(cs);else $('end').classList.remove('on');}
+let cur=null;
+function abrir(k){cur=k;const pos=SLOTS[k][0];$('shTit').innerHTML=`<small>${NOMP[pos]}</small>Elige a tu ${NOMP[pos].toLowerCase()}`;
+ $('lista').innerHTML=D.jugadores.map((j,i)=>({j,i})).filter(x=>x.j.pos===pos).map(({j,i})=>{const c=club(j);const usado=S.once.includes(i)&&S.once[k]!==i;
+  return `<div class="${usado?'usado':''}" data-i="${i}"><i>${camiseta(c)}</i><span><b>${esc(j.n)}</b><small>${esc(j.dato||'')}</small></span><span class="tag" style="background:${c.c};color:${c.tc||'#fff'}">${esc(j.club_t||c.t)}</span></div>`;}).join('');
+ $('lista').querySelectorAll('div[data-i]').forEach(d=>d.onclick=()=>{S.once[cur]=+d.dataset.i;guardar(S);cerrar();render();});
+ $('sheet').classList.add('on');}
+function cerrar(){$('sheet').classList.remove('on');cur=null;}
+$('cerrar').onclick=cerrar;
+$('borrar').onclick=()=>{if(confirm('¿Borrar tu once y empezar de nuevo?')){S={once:Array(11).fill(null)};guardar(S);render();}};
+function final(cs){const linea=Object.entries(D.clubes).map(([k,c])=>`${c.emoji||''} ${c.t} ${cs[k]||0}`).join(' · ');
+ const nombres=S.once.map(v=>D.jugadores[v].ap);
+ const txt=`${D.titulo}\n${linea}\nPOR ${nombres[0]} · DEF ${nombres.slice(1,5).join(', ')} · MED ${nombres.slice(5,8).join(', ')} · DEL ${nombres.slice(8).join(', ')}`;
+ $('end').innerHTML=`<div class="big">¡Listo!</div><div class="emo">${esc(linea)}</div><p>${esc(D.pregunta||'¿A quién dejaste fuera?')}</p>${botonesFinal(txt)}`;$('end').classList.add('on');activarFinal(txt);}
+render();
+</script>
+</body></html>
