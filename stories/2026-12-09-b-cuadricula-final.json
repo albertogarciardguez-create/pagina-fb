@@ -1,0 +1,271 @@
+{
+ "id": "2026-12-09-b-cuadricula-final",
+ "header": "CUADRÍCULA · LIGA MX",
+ "voice": "em_alex",
+ "kind": "noticia",
+ "captionMode": "words",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "gancho": "¿Llenas las <em>nueve</em>?",
+ "scenes": [
+  {
+   "type": "grid",
+   "cols": [
+    {
+     "t": "TOLUCA",
+     "c": "#D6001C",
+     "tc": "#FFFFFF"
+    },
+    {
+     "t": "FUE A UN\nMUNDIAL"
+    },
+    {
+     "t": "JUGÓ EN\nEUROPA"
+    }
+   ],
+   "rows": [
+    {
+     "t": "AMÉRICA",
+     "c": "#FFD100",
+     "tc": "#0A2240"
+    },
+    {
+     "t": "CHIVAS",
+     "c": "#C8102E",
+     "tc": "#FFFFFF",
+     "rayas": "#FFFFFF"
+    },
+    {
+     "t": "CRUZ AZUL",
+     "c": "#0047AB",
+     "tc": "#FFFFFF"
+    }
+   ],
+   "gap": 0.15,
+   "say": "Nueve casillas… y solo los que de verdad saben de Liga MX las llenan todas.",
+   "captions": [
+    "<em>9</em> casillas…",
+    "y solo los que",
+    "de verdad saben",
+    "de <em>Liga MX</em>",
+    "las llenan <em>todas</em>."
+   ]
+  },
+  {
+   "type": "grid",
+   "inherit": true,
+   "gap": 0.1,
+   "hl": [
+    {
+     "cell": "A2",
+     "at": 0.15
+    }
+   ],
+   "say": "En cada casilla va un jugador que cumpla las dos: su fila y su columna.",
+   "captions": [
+    "En cada casilla",
+    "va un <em>jugador</em>",
+    "que cumpla",
+    "las <em>dos</em>:",
+    "su fila",
+    "y su columna."
+   ]
+  },
+  {
+   "type": "grid",
+   "inherit": true,
+   "gap": 0.12,
+   "fill": [
+    {
+     "cell": "A2",
+     "t": "VEGA",
+     "at": 0.62
+    }
+   ],
+   "say": "Por ejemplo, la A dos: jugó en Chivas y en Toluca… Alexis Vega.",
+   "captions": [
+    "Por ejemplo,",
+    "la <em>A2</em>:",
+    "jugó en <em>Chivas</em>",
+    "y en <em>Toluca</em>…",
+    "<em>Alexis Vega</em>."
+   ]
+  },
+  {
+   "type": "grid",
+   "inherit": true,
+   "gap": 0.12,
+   "hl": [
+    {
+     "cell": "A3",
+     "at": 0.12,
+     "color": "red",
+     "label": "DIFÍCIL"
+    }
+   ],
+   "say": "Pero ojo con la A tres… Cruz Azul y Toluca. Esa casi nadie la saca.",
+   "captions": [
+    "Pero <em>ojo</em>",
+    "con la <em>A3</em>…",
+    "Cruz Azul",
+    "y Toluca.",
+    "Esa casi <em>nadie</em>",
+    "la saca."
+   ]
+  },
+  {
+   "type": "grid",
+   "inherit": true,
+   "gap": 0.1,
+   "hl": [
+    {
+     "cell": "B1",
+     "at": 0.3
+    }
+   ],
+   "say": "Te quedan ocho. Pausa el video… o juégala completa, con vidas, en el link del primer comentario.",
+   "captions": [
+    "Te quedan <em>8</em>.",
+    "<em>Pausa</em> el video…",
+    "o juégala completa,",
+    "con <em>vidas</em>,",
+    "en el link",
+    "del <em>primer comentario</em>."
+   ]
+  },
+  {
+   "type": "grid",
+   "inherit": true,
+   "gap": 0.4,
+   "foot": "JUEGA: LINK EN EL 1er COMENTARIO",
+   "footAt": 0.35,
+   "say": "¿Cuántas llenas… más de cinco, o menos? Mañana: el equipo que pasó diez años en el infierno.",
+   "captions": [
+    "¿Cuántas <em>llenas</em>…",
+    "más de <em>5</em>,",
+    "o menos?",
+    "Mañana:",
+    "el equipo que pasó",
+    "<em>10 años</em>",
+    "en el <em>infierno</em>."
+   ]
+  }
+ ],
+ "post": "¿Llenas las nueve casillas?\n\nUn jugador por casilla que cumpla su fila y su columna. Ejemplo: A2 = Alexis Vega (Chivas y Toluca).\nJuégala completa, con vidas, en el link del primer comentario.\n\n¿Cuántas llenaste?",
+ "hashtags": [
+  "#LigaMX",
+  "#FútbolMexicano",
+  "#Trivia"
+ ],
+ "respuestas": {
+  "A1": "Rubens Sambueza",
+  "A2": "Alexis Vega",
+  "A3": "José Saturnino Cardozo",
+  "B1": "Cuauhtémoc Blanco",
+  "C1": "Cuauhtémoc Blanco",
+  "B2": "Javier Hernández, Alexis Vega",
+  "C2": "Javier Hernández",
+  "B3": "Gerardo Torrado, José Saturnino Cardozo",
+  "C3": "Gerardo Torrado, José Saturnino Cardozo"
+ },
+ "sources": [
+  "https://espndeportes.espn.com/futbol/mexico/nota/_/id/10806787/rubens-sambueza-afirma-que-le-molestaron-las-formas-de-su-salida-de-toluca",
+  "https://espndeportes.espn.com/futbol/mexico/nota/_/id/7243054/rubens-sambueza-el-genio-desdenado-por-el-america",
+  "https://espndeportes.espn.com/futbol/mexico/nota/_/id/13110720/alexis-vega-chivas-toluca-fichaje-clausura-2024",
+  "https://www.clarosports.com/futbol/liga-mx/toluca-hace-oficial-el-regreso-de-alexis-vega-que-paso-nunca-me-fui/",
+  "https://www.tvazteca.com/aztecadeportes/liga-mx/la-ocasion-que-el-idolo-de-toluca-se-puso-la-de-cruz-azul",
+  "https://www.clarosports.com/futbol/copa-libertadores/jose-cardozo-y-la-copa-libertadores-del-2001-con-cruz-azul-mereciamos-ser-campeones/",
+  "https://www.mediotiempo.com/futbol/cuauhtemoc-blanco-el-primer-mexicano-en-anotar-en-tres-mundiales",
+  "https://en.wikipedia.org/wiki/Cuauht%C3%A9moc_Blanco",
+  "https://espndeportes.espn.com/futbol/mexico/nota/_/id/6833520/pase-de-chicharito-hernandez-al-manchester-united-sorprendio-al-futbol-mexicano",
+  "https://en.wikipedia.org/wiki/Javier_Hern%C3%A1ndez",
+  "https://espndeportes.espn.com/futbol/espana/nota/_/id/6807564/sevilla-debut-sergio-ramos-cumpleanos-gerardo-torrado-entrevista",
+  "https://en.wikipedia.org/wiki/Gerardo_Torrado",
+  "https://en.wikipedia.org/wiki/Jos%C3%A9_Saturnino_Cardozo",
+  "https://espndeportes.espn.com/futbol/mundial/nota/_/id/11215869/seleccion-mexicana-convocatoria-qatar-2022-mundial-gerardo-martino-jimenez-funes-mori-lainez"
+ ],
+ "redes_textos": {
+  "facebook": "¿Llenas las nueve casillas?\n\nUn jugador por casilla que cumpla su fila y su columna. Ejemplo: A2 = Alexis Vega (Chivas y Toluca).\nJuégala completa, con vidas, en el link del primer comentario.\n\n¿Cuántas llenaste?\n\n#LigaMX #FútbolMexicano #Trivia",
+  "instagram": "¿Llenas las nueve? Un jugador por casilla que cumpla su fila y su columna.\n\n#LigaMX #FútbolMexicano #Trivia",
+  "youtube": {
+   "titulo": "Cuadrícula Liga MX: ¿llenas las 9 casillas sin buscar? #Shorts",
+   "descripcion": "Un jugador por casilla que cumpla su fila y su columna: América, Chivas, Cruz Azul, Toluca, Mundial y Europa. Juégala aquí: https://albertogarciardguez-create.github.io/pagina-fb/cuadricula/2026-12-09-b-cuadricula-final.html\n#LigaMX #FútbolMexicano #Trivia"
+  },
+  "tiktok": "¿Llenas las 9 casillas de Liga MX? Pon tu respuesta así: B1 + nombre #LigaMX #FutbolMexicano #Trivia #Cuadricula"
+ },
+ "juego": {
+  "n": 1,
+  "titulo": "Cuadrícula Señor Fútbol #1",
+  "vidas": 5,
+  "jugadores": [
+   {
+    "n": "Rubens Sambueza",
+    "ap": "SAMBUEZA",
+    "alias": [
+     "sambu"
+    ],
+    "celdas": [
+     "A1"
+    ]
+   },
+   {
+    "n": "Alexis Vega",
+    "ap": "VEGA",
+    "alias": [],
+    "celdas": [
+     "A2",
+     "B2"
+    ]
+   },
+   {
+    "n": "José Saturnino Cardozo",
+    "ap": "CARDOZO",
+    "alias": [
+     "pepe cardozo",
+     "saturnino"
+    ],
+    "celdas": [
+     "A3",
+     "B3",
+     "C3"
+    ]
+   },
+   {
+    "n": "Cuauhtémoc Blanco",
+    "ap": "BLANCO",
+    "alias": [
+     "cuau",
+     "temo",
+     "cuauh"
+    ],
+    "celdas": [
+     "B1",
+     "C1"
+    ]
+   },
+   {
+    "n": "Javier Hernández",
+    "ap": "CHICHARITO",
+    "alias": [
+     "chicharito",
+     "chicharo"
+    ],
+    "celdas": [
+     "B2",
+     "C2"
+    ]
+   },
+   {
+    "n": "Gerardo Torrado",
+    "ap": "TORRADO",
+    "alias": [
+     "borrego"
+    ],
+    "celdas": [
+     "B3",
+     "C3"
+    ]
+   }
+  ]
+ }
+}

@@ -59,6 +59,14 @@ def facebook_reel(page_id, token, mp4, texto, ts=None):
     return {"id": vid, "url": f"https://www.facebook.com/reel/{vid}", "programado": bool(ts)}
 
 
+def facebook_comentario(token, objeto_id, mensaje):
+    """Comentario de la página en su propia publicación (p. ej. el link del juego). Requiere pages_manage_engagement."""
+    r = http("POST", f"{GRAPH}/{objeto_id}/comments", {"message": mensaje, "access_token": token})
+    if not r.get("id"):
+        raise ErrorRed(f"Facebook no aceptó el comentario: {r}")
+    return {"id": r["id"]}
+
+
 def facebook_foto(page_id, token, jpg, texto, ts=None):
     """Publicación de foto en la página (no reel). ts = epoch para programar (>10 min); None = ya."""
     import uuid

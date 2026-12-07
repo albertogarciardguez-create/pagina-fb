@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<title>Cuadrícula Señor Fútbol</title>
+<meta property="og:title" content="__OGTITLE__">
+<meta property="og:description" content="Llena las 9 casillas: un jugador que cumpla su fila y su columna. ¿Cuántas sacas?">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@600;800&display=swap" rel="stylesheet">
+<!-- Juego "Cuadrícula" de Señor Fútbol. Lo genera engine/build_juego.py a partir de la historia (escena grid + bloque "juego"). -->
+<style>
+:root{--paper:#F2EFE8;--ink:#151515;--lime:#B8E62E;--red:#E03A2D;--soft:#E4DFD4;--mute:#6f6a62;--line:#A7A196}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{background:var(--paper);color:var(--ink);font-family:'Barlow Condensed',sans-serif;min-height:100vh}
+.top{height:8px;background:var(--lime);border-bottom:4px solid var(--ink)}
+main{max-width:520px;margin:0 auto;padding:16px 16px 40px}
+.brand{text-align:center;margin-top:6px}
+.brand b{display:inline-block;background:var(--ink);color:var(--lime);font:800 20px 'Barlow Condensed';letter-spacing:5px;padding:4px 12px 2px}
+h1{font:400 40px/1 Anton,sans-serif;text-align:center;margin:12px 0 4px;letter-spacing:.5px}
+.sub{text-align:center;font:600 18px/1.2 'Barlow Condensed';color:var(--mute);margin-bottom:14px}
+.bar{display:flex;justify-content:space-between;align-items:center;font:800 18px 'Barlow Condensed';letter-spacing:2px;margin-bottom:8px}
+.vidas i{display:inline-block;width:14px;height:14px;border-radius:50%;background:var(--red);margin-left:5px;border:2px solid var(--ink)}
+.vidas i.off{background:transparent;border-color:var(--line)}
+.grid{display:grid;grid-template-columns:0.85fr 1fr 1fr 1fr;grid-template-rows:auto 1fr 1fr 1fr;border:3px solid var(--ink);background:var(--ink);gap:3px}
+.hd{display:flex;align-items:center;justify-content:center;text-align:center;font:400 clamp(15px,4.6vw,24px)/1 Anton,sans-serif;padding:8px 4px;min-height:64px;overflow:hidden;word-break:break-word}
+.hd.cond{background:var(--ink);color:var(--lime);font:800 clamp(13px,3.8vw,18px)/1.05 'Barlow Condensed';letter-spacing:1px}
+.hd.ry span{color:#fff;-webkit-text-stroke:4px var(--ink);paint-order:stroke fill}
+.corner{background:var(--paper);display:flex;align-items:center;justify-content:center;font:800 13px 'Barlow Condensed';letter-spacing:2px;color:var(--mute);text-align:center}
+.cell{position:relative;background:var(--paper);aspect-ratio:1/1.05;cursor:pointer;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.cell .co{position:absolute;left:5px;top:3px;font:800 14px 'Barlow Condensed';color:var(--mute);letter-spacing:1px}
+.cell svg{width:78%;height:auto;transition:transform .25s}
+.cell .nm{position:absolute;left:6px;right:6px;top:52%;transform:translateY(-50%);text-align:center;font:400 clamp(12px,3.6vw,18px)/1 Anton,sans-serif;color:#fff;-webkit-text-stroke:4px var(--ink);paint-order:stroke fill;letter-spacing:.5px;pointer-events:none}
+.cell.sel{background:var(--lime)}
+.cell.ok{cursor:default}
+.cell.ok svg{transform:scale(1.04)}
+.cell.shake{animation:sh .35s}
+@keyframes sh{0%,100%{transform:none}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.cell.rev svg{filter:grayscale(1);opacity:.5}
+.cell.rev .nm{opacity:.75}
+.help{font:600 17px/1.3 'Barlow Condensed';color:var(--mute);text-align:center;margin:14px 6px 0}
+.btn{display:block;width:100%;border:3px solid var(--ink);background:var(--lime);color:var(--ink);font:800 22px 'Barlow Condensed';letter-spacing:2px;padding:12px;margin-top:12px;cursor:pointer;border-radius:0}
+.btn.alt{background:var(--paper)}
+.btn.dark{background:var(--ink);color:var(--lime)}
+.sheet{position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:4px solid var(--ink);padding:16px 16px 24px;transform:translateY(105%);transition:transform .25s;max-width:520px;margin:0 auto;z-index:5;box-shadow:0 -10px 30px rgba(0,0,0,.15)}
+.sheet.on{transform:none}
+.sheet:not(.on){visibility:hidden;transition:transform .25s,visibility 0s .25s}
+.sheet h2{font:400 24px/1.05 Anton,sans-serif;margin-bottom:10px}
+.sheet h2 small{display:block;font:800 15px 'Barlow Condensed';letter-spacing:2px;color:var(--mute);margin-bottom:3px}
+.sheet input{width:100%;border:3px solid var(--ink);background:#fff;font:600 22px 'Barlow Condensed';padding:10px 12px;border-radius:0;outline:none}
+.sug{margin-top:6px;border:3px solid var(--ink);border-top:none;background:#fff;max-height:210px;overflow:auto}
+.sug:empty{display:none}
+.sug div{padding:10px 12px;font:800 20px 'Barlow Condensed';border-top:2px solid var(--soft);cursor:pointer}
+.sug div:first-child{border-top:none}
+.sug div:active{background:var(--lime)}
+.msg{min-height:22px;margin-top:8px;font:800 17px 'Barlow Condensed';letter-spacing:1px}
+.msg.bad{color:var(--red)} .msg.good{color:#4F7A06}
+.x{position:absolute;right:14px;top:10px;font:400 28px Anton;background:none;border:none;cursor:pointer}
+.end{display:none;margin-top:16px;border:3px solid var(--ink);background:#fff;padding:16px;text-align:center}
+.end.on{display:block}
+.end .big{font:400 64px/1 Anton,sans-serif}
+.end .emo{font-size:26px;line-height:1.15;margin:8px 0;letter-spacing:2px}
+.end p{font:600 18px/1.3 'Barlow Condensed';color:var(--mute)}
+.foot{text-align:center;margin-top:22px;font:600 15px 'Barlow Condensed';color:var(--mute);letter-spacing:1px}
+.foot a{color:var(--ink)}
+.toast{position:fixed;left:50%;top:18px;transform:translate(-50%,-80px);background:var(--ink);color:var(--lime);font:800 18px 'Barlow Condensed';letter-spacing:1px;padding:10px 16px;transition:transform .25s;z-index:9;max-width:90vw;text-align:center}
+.toast.on{transform:translate(-50%,0)}
+</style></head>
+<body><div class="top"></div>
+<main>
+ <div class="brand"><b>SEÑOR FÚTBOL</b></div>
+ <h1 id="titulo"></h1>
+ <div class="sub">Un jugador por casilla que cumpla su fila <b>y</b> su columna.</div>
+ <div class="bar"><span id="cuenta">0 / 9</span><span class="vidas" id="vidas"></span></div>
+ <div class="grid" id="grid"></div>
+ <div class="help" id="help">Toca una camiseta y escribe al jugador.</div>
+ <div class="end" id="end"></div>
+ <button class="btn alt" id="rendir">Me rindo: ver respuestas</button>
+ <div class="foot">Un juego de <a href="https://www.facebook.com/senorfutbol" target="_blank" rel="noopener">Señor Fútbol</a> · Datos verificados en medios deportivos</div>
+</main>
+<div class="sheet" id="sheet"><button class="x" id="cerrar" aria-label="Cerrar">×</button>
+ <h2 id="shTit"></h2>
+ <input id="q" placeholder="Escribe un jugador…" autocomplete="off" autocapitalize="words">
+ <div class="sug" id="sug"></div>
+ <div class="msg" id="msg"></div>
+</div>
+<div class="toast" id="toast"></div>
+<script id="datos" type="application/json">__DATOS__</script>
+<script>
+const D=JSON.parse(document.getElementById('datos').textContent);
+const $=id=>document.getElementById(id);
+const L='ABC';
+const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
+const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const JP='M33 9 L42 5 Q50 13 58 5 L67 9 L95 25 L85 43 L75 37 L75 97 L25 97 L25 37 L15 43 L5 25 Z';
+const KEY='sf-cuadricula-'+D.id;
+let S={ok:{},vidas:D.vidas||5,fin:false,rendido:false,intentos:0};
+try{const g=JSON.parse(localStorage.getItem(KEY)||'null');if(g&&g.ok)S=g;}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}};
+$('titulo').textContent=D.titulo||'Cuadrícula';
+function paint(o,x,w){if(!o||!o.c||o.c==='ink')return '';let r=`<rect x="${x}" y="0" width="${w}" height="100" fill="${o.c}"/>`;if(o.rayas)for(let k=x+4;k<x+w;k+=12)r+=`<rect x="${k}" y="0" width="5" height="100" fill="${o.rayas}"/>`;return r;}
+function jersey(r,c,lleno){const ro=D.rows[r],co=D.cols[c];const hasC=co.c&&co.c!=='ink';const kit=hasC?paint(ro,0,50)+paint(co,50,50):paint(ro,0,100);const u='j'+r+c;
+ return lleno?`<svg viewBox="0 0 100 100"><defs><clipPath id="${u}"><path d="${JP}"/></clipPath></defs><g clip-path="url(#${u})">${kit}</g><path d="${JP}" fill="none" stroke="#151515" stroke-width="3.5"/><path d="M42 5 Q50 13 58 5" fill="none" stroke="#151515" stroke-width="3"/></svg>`
+ :`<svg viewBox="0 0 100 100"><path d="${JP}" fill="#E4DFD4" stroke="#A7A196" stroke-width="2.5" stroke-dasharray="5 4"/><text x="50" y="70" text-anchor="middle" font-family="Anton" font-size="44" fill="#BDB6A8">?</text></svg>`;}
+function head(o){const c=o.c&&o.c!=='ink'?o.c:null;const bg=c?(o.rayas?`repeating-linear-gradient(90deg,${c} 0 14px,${o.rayas} 14px 22px)`:c):'';
+ return `<div class="hd ${c?'':'cond'} ${o.rayas?'ry':''}" style="${c?`background:${bg};color:${o.tc||'#fff'}`:''}"><span>${esc(o.t).replace(/\n/g,'<br>')}</span></div>`;}
+function render(){const g=$('grid');let h=`<div class="corner">${D.n?'#'+D.n:''}</div>`;D.cols.forEach(o=>h+=head(o));
+ for(let r=0;r<3;r++){h+=head(D.rows[r]);for(let c=0;c<3;c++){const id=L[c]+(r+1);const p=S.ok[id];const rev=!p&&S.fin?D.jugadores.find(j=>j.celdas.includes(id)):null;
+  h+=`<div class="cell ${p?'ok':''} ${rev?'rev':''}" data-id="${id}" data-r="${r}" data-c="${c}"><span class="co">${id}</span>${jersey(r,c,!!(p||rev))}${p||rev?`<span class="nm">${esc((p?D.jugadores[p.j]:rev).ap)}</span>`:''}</div>`;}}
+ g.innerHTML=h;
+ g.querySelectorAll('.cell').forEach(el=>el.onclick=()=>abrir(el));
+ const n=Object.keys(S.ok).length;$('cuenta').textContent=n+' / 9';
+ $('vidas').innerHTML='VIDAS '+Array.from({length:D.vidas||5},(_,k)=>`<i class="${k<S.vidas?'':'off'}"></i>`).join('');
+ $('rendir').style.display=S.fin?'none':'block';$('help').style.display=S.fin?'none':'block';
+ if(S.fin)final();}
+let cur=null;
+function abrir(el){if(S.fin||el.classList.contains('ok'))return;document.querySelectorAll('.cell.sel').forEach(x=>x.classList.remove('sel'));el.classList.add('sel');
+ cur={id:el.dataset.id,r:+el.dataset.r,c:+el.dataset.c,el};const ro=D.rows[cur.r],co=D.cols[cur.c];
+ $('shTit').innerHTML=`<small>CASILLA ${cur.id}</small>${esc(ro.t.replace(/\n/g,' '))} + ${esc(co.t.replace(/\n/g,' '))}`;
+ $('q').value='';$('sug').innerHTML='';$('msg').textContent='';$('msg').className='msg';$('sheet').classList.add('on');setTimeout(()=>$('q').focus(),250);}
+function cerrar(){$('sheet').classList.remove('on');document.querySelectorAll('.cell.sel').forEach(x=>x.classList.remove('sel'));cur=null;$('q').blur();}
+$('cerrar').onclick=cerrar;
+const IDX=D.jugadores.map((j,k)=>({k,keys:[j.n,...(j.alias||[])].map(norm)}));
+$('q').oninput=()=>{const v=norm($('q').value);$('msg').textContent='';if(v.length<3){$('sug').innerHTML='';return;}
+ const hits=IDX.filter(x=>x.keys.some(k=>k.split(' ').some(w=>w.startsWith(v))||k.startsWith(v)||k.includes(' '+v)));
+ $('sug').innerHTML=hits.slice(0,6).map(x=>`<div data-k="${x.k}">${esc(D.jugadores[x.k].n)}</div>`).join('');
+ $('sug').querySelectorAll('div').forEach(d=>d.onclick=()=>intentar(+d.dataset.k));};
+$('q').onkeydown=e=>{if(e.key!=='Enter')return;const f=$('sug').querySelector('div');if(f)intentar(+f.dataset.k);else{$('msg').className='msg';$('msg').textContent='Ese no está en la lista de esta semana. Prueba con otro (no te quita vida).';}};
+function intentar(k){if(!cur)return;const j=D.jugadores[k];S.intentos++;
+ if(j.celdas.includes(cur.id)){S.ok[cur.id]={j:k};toast('¡Bien! '+j.n);cerrar();}
+ else{S.vidas--;const el=cur.el;$('msg').className='msg bad';$('msg').textContent=`${j.n} no cumple las dos. Te quedan ${S.vidas} vidas.`;el.classList.add('shake');setTimeout(()=>el.classList.remove('shake'),400);if(S.vidas<=0){cerrar();}}
+ if(Object.keys(S.ok).length===9||S.vidas<=0)S.fin=true;save();render();}
+$('rendir').onclick=()=>{if(!confirm('¿Seguro? Se muestran las respuestas y termina tu juego.'))return;S.fin=true;S.rendido=true;save();render();};
+function resultado(){let t='';for(let r=0;r<3;r++){for(let c=0;c<3;c++)t+=S.ok[L[c]+(r+1)]?'🟩':'⬜';t+='\n';}return t;}
+function final(){const n=Object.keys(S.ok).length;const e=$('end');
+ const txt=`${D.titulo} — ${n}/9\n${resultado()}`;
+ e.innerHTML=`<div class="big">${n} / 9</div><div class="emo">${resultado().replace(/\n/g,'<br>')}</div>
+ <p>${n===9?'¡Perfecta! Eres de los que saben.':n>=6?'Nada mal. Las que faltan ya están en gris.':'Las que faltaban ya están en gris: así se llenaban.'}</p>
+ <button class="btn" id="copiar">Copiar mi resultado</button>
+ <p style="margin-top:8px">Pégalo en los comentarios del video y compárate con los demás.</p>
+ <a class="btn dark" style="text-decoration:none" href="https://www.facebook.com/senorfutbol" target="_blank" rel="noopener">Ir a Señor Fútbol</a>`;
+ e.classList.add('on');
+ $('copiar').onclick=()=>{const ok=()=>toast('Copiado. Pégalo en los comentarios 👇');
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(ok,()=>fallback(txt,ok));else fallback(txt,ok);};}
+function fallback(t,ok){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy');ok();}catch(e){prompt('Copia tu resultado:',t);}a.remove();}
+let tt;function toast(m){const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2200);}
+render();
+</script>
+</body></html>
