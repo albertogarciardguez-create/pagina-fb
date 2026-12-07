@@ -1,0 +1,194 @@
+{
+ "id": "2026-12-07-a-chivas-final-sin-ganar",
+ "header": "LIGUILLA · APERTURA 2026",
+ "voice": "em_alex",
+ "kind": "noticia",
+ "captionMode": "words",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "gancho": "Chivas a la final…\n<em>sin ganar</em>",
+ "scenes": [
+  {
+   "type": "headline",
+   "bg": "0",
+   "gap": 0.12,
+   "tag": "LIGUILLA · YA HAY FINAL",
+   "title": "Chivas, a la final…\nsin ganar",
+   "sub": "Ni la ida ni la vuelta",
+   "say": "Chivas está en la final… sin ganar un solo partido.",
+   "captions": [
+    "<em>Chivas</em>",
+    "está en la <em>final</em>…",
+    "sin ganar",
+    "un <em>solo</em> partido."
+   ]
+  },
+  {
+   "type": "scoreboard",
+   "bg": "1-1",
+   "gap": 0.12,
+   "tag": "VUELTA · ESTADIO AKRON",
+   "home": "CHIVAS",
+   "away": "RAYADOS",
+   "goals": [
+    {
+     "side": "away",
+     "at": 0.62
+    },
+    {
+     "side": "home",
+     "at": 0.82
+    }
+   ],
+   "note": "GLOBAL:",
+   "noteHL": "1-1",
+   "say": "Cero a cero en Monterrey… y uno a uno en el Akron.",
+   "captions": [
+    "<em>0 a 0</em>",
+    "en Monterrey…",
+    "y <em>1 a 1</em>",
+    "en el Akron."
+   ]
+  },
+  {
+   "type": "headline",
+   "bg": "10",
+   "gap": 0.12,
+   "tag": "Y OJO",
+   "title": "Rayados jugó\ncon uno menos",
+   "sub": "Expulsado Fidel Ambriz, al inicio",
+   "say": "Y ojo: Rayados jugó casi todo el partido con uno menos.",
+   "captions": [
+    "Y <em>ojo</em>:",
+    "Rayados jugó",
+    "casi todo el partido",
+    "con <em>uno menos</em>."
+   ]
+  },
+  {
+   "type": "stats",
+   "bg": "1º",
+   "gap": 0.12,
+   "items": [
+    {
+     "n": "1º",
+     "label": "LUGAR EN LA TABLA",
+     "color": "green"
+    },
+    {
+     "n": "=",
+     "label": "LE BASTABA EMPATAR",
+     "color": "ink"
+    }
+   ],
+   "say": "Y pasa Chivas… por ser primero de la tabla.",
+   "captions": [
+    "Y pasa <em>Chivas</em>…",
+    "por ser",
+    "<em>primero</em>",
+    "de la tabla."
+   ]
+  },
+  {
+   "type": "compare",
+   "gap": 0.12,
+   "title": "LA FINAL",
+   "left": "CRUZ AZUL",
+   "right": "CHIVAS",
+   "rows": [
+    {
+     "label": "TÍTULOS DE LIGA",
+     "l": "10",
+     "r": "12"
+    },
+    {
+     "label": "VA POR LA",
+     "l": "11",
+     "r": "13"
+    }
+   ],
+   "say": "Cruz Azul va por su estrella once… y el primer bicampeonato de torneos cortos. Chivas, por la trece.",
+   "captions": [
+    "<em>Cruz Azul</em>",
+    "va por",
+    "su estrella <em>11</em>…",
+    "y el primer",
+    "<em>bicampeonato</em>",
+    "de torneos cortos.",
+    "<em>Chivas</em>,",
+    "por la <em>13</em>."
+   ]
+  },
+  {
+   "type": "headline",
+   "bg": "13",
+   "gap": 0.12,
+   "tag": "LAS FECHAS",
+   "title": "Jueves 10 y\ndomingo 13",
+   "sub": "Ida en CDMX · vuelta en el Akron",
+   "say": "Jueves diez en la capital… domingo trece en el Akron.",
+   "captions": [
+    "Jueves <em>10</em>",
+    "en la capital…",
+    "domingo <em>13</em>",
+    "en el <em>Akron</em>."
+   ]
+  },
+  {
+   "type": "headline",
+   "bg": "1987",
+   "gap": 0.12,
+   "tag": "SOLO UNA VEZ",
+   "title": "Su única final:\n1987",
+   "sub": "Ganó Chivas 4-2 en el global",
+   "say": "Su única final entre ellos: mil novecientos ochenta y siete… y ganó Chivas.",
+   "captions": [
+    "Su <em>única</em> final",
+    "entre ellos:",
+    "<em>1987</em>…",
+    "y ganó <em>Chivas</em>."
+   ]
+  },
+  {
+   "type": "question",
+   "gap": 0.3,
+   "pre": "FINAL · APERTURA 2026",
+   "q": "¿QUIÉN SE LLEVA\nLA COPA?",
+   "opts": [
+    "CRUZ AZUL",
+    "CHIVAS"
+   ],
+   "say": "¿Quién levanta la copa? Mañana: la jugada más polémica de las semis.",
+   "captions": [
+    "¿Quién levanta",
+    "la <em>copa</em>?",
+    "Mañana:",
+    "la jugada",
+    "más <em>polémica</em>",
+    "de las semis."
+   ]
+  }
+ ],
+ "post": "Chivas está en la final… sin ganar un solo partido de la semifinal.\n\n0-0 en Monterrey y 1-1 en el Akron (Stefan Medina para Rayados, José Castillo para Chivas), con Rayados jugando casi todo el partido con uno menos. Pasó Chivas por ser líder de la tabla.\nLa final: jueves 10 en la Ciudad de México y domingo 13 en el Akron. Cruz Azul va por su estrella 11 y el primer bicampeonato de torneos cortos; Chivas, por la 13. Solo se habían visto una vez en una final: 1987, y ganó Chivas.\n\n¿Quién levanta la copa: Cruz Azul o Chivas?",
+ "hashtags": [
+  "#LigaMX",
+  "#Chivas",
+  "#CruzAzul"
+ ],
+ "sources": [
+  "https://www.elfinanciero.com.mx/deportes/2026/12/05/chivas-vs-monterrey-en-vivo-quien-va-a-la-final-del-apertura-2026-en-la-liga-mx/",
+  "https://www.infobae.com/mexico/deportes/2026/12/07/chivas-vs-cruz-azul-la-final-de-la-liga-mx-apertura-2026-cuando-y-donde-se-juega/",
+  "https://www.razon.com.mx/deportes/2026/12/06/liga-mx-cuando-donde-y-como-se-juega-la-final-del-apertura-2026-entre-el-cruz-azul-y/",
+  "https://cinemedios.com/noticias/chivas-cruz-azul-final-apertura-2026-historial/",
+  "https://www.clarosports.com/futbol/liga-mx/chivas-vs-monterrey-en-vivo-horario-alineaciones-y-donde-ver-el-partido-de-vuelta-de-las-semifinales-de-la-liga-mx-2026-2/"
+ ],
+ "redes_textos": {
+  "facebook": "Chivas está en la final… sin ganar un solo partido de la semifinal.\n\n0-0 en Monterrey y 1-1 en el Akron (Stefan Medina para Rayados, José Castillo para Chivas), con Rayados jugando casi todo el partido con uno menos. Pasó Chivas por ser líder de la tabla.\nLa final: jueves 10 en la Ciudad de México y domingo 13 en el Akron. Cruz Azul va por su estrella 11 y el primer bicampeonato de torneos cortos; Chivas, por la 13. Solo se habían visto una vez en una final: 1987, y ganó Chivas.\n\n¿Quién levanta la copa: Cruz Azul o Chivas?\n\n#LigaMX #Chivas #CruzAzul",
+  "instagram": "Chivas a la final… sin ganar un partido de la semifinal. Cruz Azul va por la 11, Chivas por la 13. ¿Quién levanta la copa?\n\n#LigaMX #Chivas #CruzAzul",
+  "youtube": {
+   "titulo": "Chivas llegó a la final sin ganar: así queda vs Cruz Azul #Shorts",
+   "descripcion": "0-0 y 1-1 contra Rayados: Chivas pasó por ser líder. Final: jueves 10 en CDMX y domingo 13 en el Akron.\n#LigaMX #Chivas #CruzAzul"
+  },
+  "tiktok": "Chivas a la final… sin ganar. ¿Cruz Azul o Chivas? #LigaMX #Chivas #CruzAzul #Liguilla"
+ }
+}

@@ -1,0 +1,236 @@
+{
+ "id": "2026-12-07-b-leyenda-jorge-campos",
+ "header": "LEYENDA · FÚTBOL MEXICANO",
+ "voice": "em_alex",
+ "kind": "noticia",
+ "captionMode": "words",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "gancho": "Medía 1.68…\ny tapó en <em>dos Mundiales</em>",
+ "scenes": [
+  {
+   "type": "stats",
+   "bg": "1.68",
+   "gap": 0.12,
+   "items": [
+    {
+     "n": "1.68",
+     "label": "METROS",
+     "color": "red"
+    },
+    {
+     "n": "2",
+     "label": "MUNDIALES",
+     "color": "green"
+    }
+   ],
+   "say": "Uno sesenta y ocho de estatura… y fue el portero de México en dos Mundiales.",
+   "captions": [
+    "<em>1.68</em>",
+    "de estatura…",
+    "y fue el <em>portero</em>",
+    "de México",
+    "en <em>dos Mundiales</em>."
+   ]
+  },
+  {
+   "type": "headline",
+   "bg": "?",
+   "gap": 0.12,
+   "tag": "ACAPULCO, GUERRERO",
+   "title": "Nunca quiso\nser portero",
+   "sub": "Lo que quería era meter goles",
+   "say": "Jorge Campos, de Acapulco… nunca quiso ser portero. Quería meter goles.",
+   "captions": [
+    "<em>Jorge Campos</em>,",
+    "de <em>Acapulco</em>…",
+    "nunca quiso",
+    "ser <em>portero</em>.",
+    "Quería",
+    "meter <em>goles</em>."
+   ]
+  },
+  {
+   "type": "headline",
+   "bg": "1",
+   "gap": 0.12,
+   "tag": "PUMAS · CIUDAD UNIVERSITARIA",
+   "title": "No había\nlugar",
+   "sub": "El titular era Adolfo Ríos",
+   "say": "En Pumas no había lugar: el titular era Adolfo Ríos. ¿Y qué hizo? Pidió jugar… de delantero.",
+   "captions": [
+    "En <em>Pumas</em>",
+    "no había lugar:",
+    "el titular era",
+    "<em>Adolfo Ríos</em>.",
+    "¿Y qué hizo?",
+    "Pidió jugar…",
+    "de <em>delantero</em>."
+   ]
+  },
+  {
+   "type": "stats",
+   "bg": "14",
+   "gap": 0.12,
+   "items": [
+    {
+     "n": "14",
+     "label": "GOLES",
+     "color": "green"
+    },
+    {
+     "n": "1",
+     "label": "TEMPORADA",
+     "color": "ink"
+    }
+   ],
+   "say": "Y metió catorce goles en una temporada. El portero… convertido en goleador.",
+   "captions": [
+    "Y metió",
+    "<em>14 goles</em>",
+    "en una temporada.",
+    "El <em>portero</em>…",
+    "convertido",
+    "en <em>goleador</em>."
+   ]
+  },
+  {
+   "type": "headline",
+   "bg": "!",
+   "gap": 0.12,
+   "tag": "PERO OJO",
+   "title": "\"No tenía\nla estatura\"",
+   "sub": "Lo decía él mismo",
+   "say": "Pero su lugar era la portería… aunque él decía que no tenía estatura de portero.",
+   "captions": [
+    "Pero su lugar",
+    "era la <em>portería</em>…",
+    "aunque él decía",
+    "que <em>no tenía</em>",
+    "estatura",
+    "de portero."
+   ]
+  },
+  {
+   "type": "stats",
+   "bg": "5",
+   "gap": 0.12,
+   "items": [
+    {
+     "n": "5",
+     "label": "TEMPORADAS",
+     "color": "green"
+    },
+    {
+     "n": "1º",
+     "label": "DE LA LIGA",
+     "color": "ink"
+    }
+   ],
+   "say": "Y fue el mejor portero de la liga… cinco temporadas seguidas.",
+   "captions": [
+    "Y fue",
+    "el <em>mejor portero</em>",
+    "de la liga…",
+    "<em>5</em> temporadas",
+    "seguidas."
+   ]
+  },
+  {
+   "type": "headline",
+   "bg": "94",
+   "gap": 0.12,
+   "tag": "ESTADOS UNIDOS · 1994",
+   "title": "Uniformes\nde colores",
+   "sub": "Los diseñaba él mismo",
+   "say": "Llegó al Mundial de Estados Unidos noventa y cuatro… con uniformes de colores que él mismo diseñaba.",
+   "captions": [
+    "Llegó al <em>Mundial</em>",
+    "de Estados Unidos",
+    "<em>94</em>…",
+    "con uniformes",
+    "de <em>colores</em>",
+    "que él mismo",
+    "diseñaba."
+   ]
+  },
+  {
+   "type": "headline",
+   "bg": "1",
+   "gap": 0.12,
+   "tag": "USA 94 · VS BULGARIA",
+   "title": "Le atajó\nel primer penal",
+   "sub": "México se quedó fuera",
+   "say": "Contra Bulgaria, en penales, le atajó el primero… aunque México se quedó fuera.",
+   "captions": [
+    "Contra <em>Bulgaria</em>,",
+    "en <em>penales</em>,",
+    "le atajó",
+    "el <em>primero</em>…",
+    "aunque México",
+    "se quedó fuera."
+   ]
+  },
+  {
+   "type": "headline",
+   "bg": "99",
+   "gap": 0.12,
+   "tag": "FRANCIA 1998 · MÉXICO 1999",
+   "title": "Otro Mundial…\ny campeón",
+   "sub": "Copa Confederaciones 1999",
+   "say": "Cuatro años después, titular en Francia… y en el noventa y nueve, campeón de Confederaciones.",
+   "captions": [
+    "Cuatro años después,",
+    "<em>titular</em>",
+    "en <em>Francia</em>…",
+    "y en el <em>99</em>,",
+    "<em>campeón</em>",
+    "de Confederaciones."
+   ]
+  },
+  {
+   "type": "question",
+   "gap": 0.3,
+   "pre": "JORGE CAMPOS · 1994 Y 1998",
+   "q": "¿QUIÉN FUE\nMEJOR?",
+   "opts": [
+    "CAMPOS",
+    "OCHOA"
+   ],
+   "say": "¿Quién fue mejor: Campos u Ochoa? Mañana: el que casi deja el futbol… y terminó en el Manchester United.",
+   "captions": [
+    "¿Quién fue mejor:",
+    "<em>Campos</em>",
+    "u <em>Ochoa</em>?",
+    "Mañana:",
+    "el que casi",
+    "deja el futbol…",
+    "y terminó en el",
+    "<em>Manchester United</em>."
+   ]
+  }
+ ],
+ "post": "Medía 1.68… y fue el portero de México en dos Mundiales.\n\nJorge Campos nació en Acapulco y quería meter goles. En Pumas el titular era Adolfo Ríos, así que pidió jugar de delantero y metió 14 goles en una temporada. Luego volvió a la portería: cinco temporadas seguidas el mejor portero de la liga, titular en Estados Unidos 94 (con uniformes que él mismo diseñaba) y Francia 98, y campeón de la Confederaciones 1999.\n\n¿Quién fue mejor: Campos u Ochoa?",
+ "hashtags": [
+  "#FútbolMexicano",
+  "#JorgeCampos",
+  "#SelecciónMexicana"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Jorge_Campos",
+  "https://www.goal.com/en-au/news/jorge-campos-mexico-s-immortal-shot-stopping-style-icon/blt4e90fb0db5bdc064",
+  "https://www.vice.com/es/article/soy-leyenda-jorge-campos-mexico-portero-futbol/",
+  "https://espndeportes.espn.com/perfiles/columna/jorgecampos.html",
+  "https://www.record.com.mx/historia/a-21-dias-jorge-campos-rompio-paradigmas-al-ser-el-primer-portero-en-utilizar-un-uniforme-multicolor-en-un-mundial-lo-hizo-en-ee-uu-1994-2026052104103179816"
+ ],
+ "redes_textos": {
+  "facebook": "Medía 1.68… y fue el portero de México en dos Mundiales.\n\nJorge Campos nació en Acapulco y quería meter goles. En Pumas el titular era Adolfo Ríos, así que pidió jugar de delantero y metió 14 goles en una temporada. Luego volvió a la portería: cinco temporadas seguidas el mejor portero de la liga, titular en Estados Unidos 94 (con uniformes que él mismo diseñaba) y Francia 98, y campeón de la Confederaciones 1999.\n\n¿Quién fue mejor: Campos u Ochoa?\n\n#FútbolMexicano #JorgeCampos #SelecciónMexicana",
+  "instagram": "Medía 1.68… y tapó en dos Mundiales. De delantero con 14 goles a leyenda de la portería. ¿Campos u Ochoa?\n\n#FútbolMexicano #JorgeCampos #SelecciónMexicana",
+  "youtube": {
+   "titulo": "Jorge Campos medía 1.68… y fue portero en dos Mundiales #Shorts",
+   "descripcion": "Quería ser delantero, metió 14 goles en Pumas y terminó como el portero de México en USA 94 y Francia 98.\n#JorgeCampos #SelecciónMexicana #FútbolMexicano"
+  },
+  "tiktok": "Medía 1.68… y tapó en dos Mundiales. ¿Campos u Ochoa? #JorgeCampos #FútbolMexicano #SelecciónMexicana #LigaMX"
+ }
+}
