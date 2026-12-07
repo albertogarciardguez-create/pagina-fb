@@ -390,6 +390,15 @@ function subtitulos(i, t) {
     g.lineJoin = 'round'; g.lineWidth = 12; g.strokeStyle = INK; g.textAlign = 'center'; g.strokeText(w.w, 0, 2);
     g.fillStyle = on ? LIME : dim ? 'rgba(255,255,255,.55)' : '#fff'; g.fillText(w.w, 0, 2); g.restore(); x += wd[j] + sp; });
 }
+function opciones(sc, i, t) {  // "¿Qué harías?": tarjetas A/B/C sobre la cancha; `correcta` se ilumina desde `revela`
+  const o = sc.opciones; if (!o || !o.items) return; const t0 = tAt(i, o.s !== undefined || o.at !== undefined ? o : { at: 0.05 });
+  const tr = o.revela ? tAt(i, o.revela) : 1e9, y0 = o.y || (HZ ? 300 : 700), fuera = o.revela ? 1 - cl((t - tr - (o.dura || 1.8)) / 0.4, 0, 1) : 1; if (fuera <= 0) return;
+  o.items.forEach((txt, k) => { const p = back((t - t0 - k * 0.25) / 0.35); if (p <= 0) return; const y = y0 + k * 150, ok = k === o.correcta && t >= tr, off = t >= tr && k !== o.correcta;
+    g.save(); g.translate(HZ ? W / 2 : W / 2 - 45, y); g.scale(p, p); g.globalAlpha = (off ? 0.35 : 1) * fuera; g.fillStyle = ok ? LIME : 'rgba(255,255,255,.95)'; g.strokeStyle = INK; g.lineWidth = 6;
+    g.beginPath(); g.roundRect(-400, -58, 800, 116, 20); g.fill(); g.stroke();
+    g.fillStyle = INK; g.beginPath(); g.arc(-336, 0, 38, 0, 6.283); g.fill(); g.fillStyle = ok ? LIME : '#fff'; g.font = '800 46px MB'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('ABC'[k], -336, 3);
+    g.fillStyle = INK; g.font = '800 48px MB'; g.textAlign = 'left'; g.fillText(txt, -280, 4); g.restore(); }); }
+
 function titulo(sc, i, t) {  // cartel grande arriba (p. ej. "LAS GRADAS")
   if (!sc.titulo) return; const t0 = tAt(i, sc.tituloAt || { at: 0 }), a = back((t - t0) / 0.35); if (t < t0) return;
   g.save(); g.translate(W / 2, S.tituloY || (HZ ? 150 : 470)); g.scale(a, a); g.font = `800 ${HZ ? 70 : 84}px MB`; g.textAlign = 'center'; g.textBaseline = 'middle';
@@ -429,6 +438,7 @@ window.render = function (t) {
   if (sc.vis === 'jugada') jugada(i, t); else explica(i, t);
   const v = g.createRadialGradient(W / 2, H / 2, H * 0.4, W / 2, H / 2, H * 0.8); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,.25)'); g.fillStyle = v; g.fillRect(0, 0, W, H);
   titulo(sc, i, t);
+  opciones(sc, i, t);
   (sc.cnt || []).forEach(c => contador(c, t, i));
   if (sc.tag) chip(W / 2, HZ ? 230 : 560, sc.tag, LIME, INK, 34, ease(r / 0.4));
   subtitulos(i, t);

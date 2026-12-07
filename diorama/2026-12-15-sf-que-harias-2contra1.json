@@ -1,0 +1,566 @@
+{
+ "id": "2026-12-15-sf-que-harias-2contra1",
+ "plantilla": "iso",
+ "tema": "azul",
+ "marca": "senorfutbol",
+ "kind": "jugada",
+ "cancha": "f7",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "tts_respaldo": "kokoro",
+ "gancho": "2 contra 1…\ny estás <em>solo</em>",
+ "post": "2 contra 1… y estás solo. ¿Qué harías?\n\nA) Vas por el balón  B) Retrocedes y tapas el pase  C) Vas por el otro.\nLa respuesta y el error que te cuesta el gol, en el video.\n\n¿Tú te lanzas o temporizas?",
+ "hashtags": [
+  "#Futbol7",
+  "#FutbolAmateur",
+  "#Tactica"
+ ],
+ "redes_textos": {
+  "facebook": "2 contra 1… y estás solo. ¿Qué harías?\n\nA) Vas por el balón  B) Retrocedes y tapas el pase  C) Vas por el otro.\nLa respuesta y el error que te cuesta el gol, en el video.\n\n¿Tú te lanzas o temporizas?\n\n#Futbol7 #FutbolAmateur #Tactica",
+  "instagram": "2 contra 1 y estás solo: ¿A, B o C?\n\n#Futbol7 #FutbolAmateur #Tactica",
+  "youtube": {
+   "titulo": "2 contra 1 y estás solo: ¿qué harías? (fútbol 7) #Shorts",
+   "descripcion": "Contragolpe, te vienen dos y estás solo: ¿vas por el balón, retrocedes o vas por el otro? La respuesta y el error que te cuesta el gol.\n#Futbol7 #FutbolAmateur #Tactica"
+  },
+  "tiktok": "2 contra 1 y estás solo… ¿A, B o C? #Futbol7 #FutbolAmateur #Tactica #QueHarias"
+ },
+ "scenes": [
+  {
+   "vis": "jugada",
+   "mus": "mayor",
+   "tag": "EL PROBLEMA · 2 CONTRA 1",
+   "say": "Contragolpe: te vienen dos… y estás solo.",
+   "cam": {
+    "rot": -20,
+    "e": 56,
+    "zoom": 30,
+    "t": [
+     0,
+     18
+    ],
+    "cy": 0.58
+   },
+   "team": [
+    {
+     "id": "PO",
+     "eq": "po",
+     "x": 50,
+     "y": 95
+    },
+    {
+     "id": "TU",
+     "label": "TÚ",
+     "eq": "l",
+     "x": 50,
+     "y": 74
+    },
+    {
+     "id": "MC",
+     "eq": "l",
+     "x": 60,
+     "y": 46
+    },
+    {
+     "id": "7",
+     "eq": "l",
+     "x": 22,
+     "y": 40
+    },
+    {
+     "id": "11",
+     "eq": "l",
+     "x": 80,
+     "y": 42
+    },
+    {
+     "id": "9",
+     "eq": "l",
+     "x": 50,
+     "y": 28
+    },
+    {
+     "id": "DD",
+     "eq": "l",
+     "x": 72,
+     "y": 34
+    }
+   ],
+   "rival": [
+    {
+     "id": "R1",
+     "eq": "po",
+     "x": 50,
+     "y": 4
+    },
+    {
+     "id": "RA",
+     "eq": "c",
+     "x": 38,
+     "y": 52
+    },
+    {
+     "id": "RB",
+     "eq": "c",
+     "x": 68,
+     "y": 55
+    },
+    {
+     "id": "RC",
+     "eq": "c",
+     "x": 50,
+     "y": 30
+    },
+    {
+     "id": "RD",
+     "eq": "c",
+     "x": 24,
+     "y": 26
+    },
+    {
+     "id": "RE",
+     "eq": "c",
+     "x": 78,
+     "y": 24
+    }
+   ],
+   "ball": "RA",
+   "steps": [
+    {
+     "at": 0.05,
+     "pos": {
+      "RA": [
+       40,
+       63
+      ],
+      "RB": [
+       66,
+       65
+      ]
+     },
+     "ball": "RA",
+     "arrows": [
+      {
+       "from": "RA",
+       "to": [
+        40,
+        63
+       ],
+       "kind": "run"
+      },
+      {
+       "from": "RB",
+       "to": [
+        66,
+        65
+       ],
+       "kind": "run"
+      }
+     ]
+    },
+    {
+     "at": 0.55,
+     "marca": [
+      "TU"
+     ],
+     "tags": {
+      "TU": "SOLO"
+     },
+     "cam": {
+      "zoom": 34,
+      "t": [
+       0,
+       24
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "vis": "jugada",
+   "inherit": true,
+   "mus": "mayor",
+   "tag": "¿QUÉ HARÍAS?",
+   "say": "¿Qué harías? A: vas por el balón. B: retrocedes y tapas el pase. C: vas por el otro. Tres, dos, uno…",
+   "cam": {
+    "rot": -20,
+    "e": 56,
+    "zoom": 34,
+    "t": [
+     0,
+     24
+    ],
+    "cy": 0.58
+   },
+   "steps": [
+    {
+     "at": 0.0,
+     "pausa": true
+    }
+   ],
+   "opciones": {
+    "items": [
+     "VAS POR EL BALÓN",
+     "RETROCEDES Y TAPAS",
+     "VAS POR EL OTRO"
+    ],
+    "at": 0.04,
+    "correcta": 1
+   },
+   "cnt": [
+    {
+     "n": 1,
+     "desde": 3,
+     "dur": 2.0,
+     "l": "SEG",
+     "s": 4,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "vis": "jugada",
+   "inherit": true,
+   "mus": "mayor",
+   "tag": "LA RESPUESTA · B",
+   "say": "¡La B! No te lances: retrocede despacio y tapa el pase al otro. Cada segundo que ganas, llega tu compañero.",
+   "cam": {
+    "rot": -20,
+    "e": 56,
+    "zoom": 34,
+    "t": [
+     0,
+     24
+    ],
+    "cy": 0.58
+   },
+   "opciones": {
+    "items": [
+     "VAS POR EL BALÓN",
+     "RETROCEDES Y TAPAS",
+     "VAS POR EL OTRO"
+    ],
+    "at": 0,
+    "correcta": 1,
+    "revela": {
+     "at": 0
+    }
+   },
+   "steps": [
+    {
+     "at": 0.3,
+     "pos": {
+      "TU": [
+       47,
+       81
+      ],
+      "RA": [
+       41,
+       69
+      ]
+     },
+     "arrows": [
+      {
+       "from": "TU",
+       "to": [
+        47,
+        81
+       ],
+       "kind": "run"
+      }
+     ],
+     "tags": {
+      "TU": "TAPA EL PASE"
+     },
+     "quitaTags": []
+    },
+    {
+     "at": 0.62,
+     "pos": {
+      "MC": [
+       60,
+       70
+      ]
+     },
+     "arrows": [
+      {
+       "from": "MC",
+       "to": [
+        60,
+        70
+       ],
+       "kind": "run",
+       "curve": 0.1
+      }
+     ],
+     "tags": {
+      "MC": "AYUDA"
+     }
+    }
+   ]
+  },
+  {
+   "vis": "jugada",
+   "inherit": true,
+   "mus": "mayor",
+   "tag": "Y LLEGA LA AYUDA",
+   "say": "Tu compañero llega, marca al otro… y ya son dos contra dos.",
+   "cam": {
+    "rot": -20,
+    "e": 56,
+    "zoom": 32,
+    "t": [
+     0,
+     26
+    ],
+    "cy": 0.58
+   },
+   "steps": [
+    {
+     "at": 0.15,
+     "pos": {
+      "MC": [
+       63,
+       74
+      ],
+      "RB": [
+       66,
+       71
+      ]
+     },
+     "arrows": [
+      {
+       "from": "MC",
+       "to": [
+        63,
+        74
+       ],
+       "kind": "run"
+      }
+     ],
+     "quitaTags": [
+      "TU",
+      "MC"
+     ],
+     "marca": [
+      "MC"
+     ]
+    },
+    {
+     "at": 0.5,
+     "pos": {
+      "TU": [
+       43,
+       74
+      ]
+     },
+     "arrows": [
+      {
+       "from": "TU",
+       "to": [
+        43,
+        74
+       ],
+       "kind": "press"
+      }
+     ],
+     "zone": {
+      "x": 32,
+      "y": 64,
+      "w": 40,
+      "h": 16,
+      "label": "2 CONTRA 2",
+      "color": "green"
+     },
+     "zoneHold": true
+    }
+   ]
+  },
+  {
+   "vis": "jugada",
+   "mus": "mayor",
+   "tag": "EL ERROR · TE LANZAS",
+   "say": "El error: te lanzas al balón… un pase al otro, y es gol.",
+   "cam": {
+    "rot": -20,
+    "e": 56,
+    "zoom": 30,
+    "t": [
+     0,
+     18
+    ],
+    "cy": 0.58
+   },
+   "team": [
+    {
+     "id": "PO",
+     "eq": "po",
+     "x": 50,
+     "y": 95
+    },
+    {
+     "id": "TU",
+     "label": "TÚ",
+     "eq": "l",
+     "x": 50,
+     "y": 74
+    },
+    {
+     "id": "MC",
+     "eq": "l",
+     "x": 60,
+     "y": 46
+    },
+    {
+     "id": "7",
+     "eq": "l",
+     "x": 22,
+     "y": 40
+    },
+    {
+     "id": "11",
+     "eq": "l",
+     "x": 80,
+     "y": 42
+    },
+    {
+     "id": "9",
+     "eq": "l",
+     "x": 50,
+     "y": 28
+    },
+    {
+     "id": "DD",
+     "eq": "l",
+     "x": 72,
+     "y": 34
+    }
+   ],
+   "rival": [
+    {
+     "id": "R1",
+     "eq": "po",
+     "x": 50,
+     "y": 4
+    },
+    {
+     "id": "RA",
+     "eq": "c",
+     "x": 40,
+     "y": 63
+    },
+    {
+     "id": "RB",
+     "eq": "c",
+     "x": 66,
+     "y": 65
+    },
+    {
+     "id": "RC",
+     "eq": "c",
+     "x": 50,
+     "y": 30
+    },
+    {
+     "id": "RD",
+     "eq": "c",
+     "x": 24,
+     "y": 26
+    },
+    {
+     "id": "RE",
+     "eq": "c",
+     "x": 78,
+     "y": 24
+    }
+   ],
+   "ball": "RA",
+   "steps": [
+    {
+     "at": 0.12,
+     "pos": {
+      "TU": [
+       41,
+       66
+      ]
+     },
+     "arrows": [
+      {
+       "from": "TU",
+       "to": [
+        41,
+        66
+       ],
+       "kind": "press"
+      }
+     ],
+     "tags": {
+      "TU": "SE LANZA"
+     }
+    },
+    {
+     "at": 0.45,
+     "ball": "RB",
+     "arrows": [
+      {
+       "from": "RA",
+       "to": "RB",
+       "kind": "pass"
+      }
+     ]
+    },
+    {
+     "at": 0.7,
+     "pos": {
+      "RB": [
+       58,
+       86
+      ]
+     },
+     "ball": [
+      52,
+      98
+     ],
+     "arrows": [
+      {
+       "from": "RB",
+       "to": [
+        58,
+        86
+       ],
+       "kind": "run"
+      },
+      {
+       "from": [
+        58,
+        86
+       ],
+       "to": [
+        52,
+        98
+       ],
+       "kind": "pass"
+      }
+     ],
+     "tags": {
+      "RB": "GOL"
+     },
+     "quitaTags": [
+      "TU"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Tú qué haces: temporizas… o te lanzas? Mañana: la Cuadrícula de la semana.",
+   "q": [
+    "¿TÚ QUÉ HACES?",
+    "¿TEMPORIZAS O TE LANZAS?"
+   ],
+   "opts": [
+    "TEMPORIZO",
+    "ME LANZO"
+   ]
+  }
+ ]
+}
