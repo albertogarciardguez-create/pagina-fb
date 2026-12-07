@@ -91,6 +91,7 @@ Campos comunes de cada escena: `type`, `say`, `captions`, `bg` (palabra o númer
 | `ranking` | top con barras (goleo, puntos, etc.) | `title`, `sub`, `rows`: [{`name`, `team`, `val`, `hl`}] (máx. 5) |
 | `question` | cierre para comentarios | `pre`, `q` (usa \n), `opts`: [2 opciones] |
 | `board` | **pizarra táctica de fútbol 7** (cancha completa) | ver abajo |
+| `grid` | **juego “Cuadrícula”** 3×3: un jugador por casilla que cumpla fila y columna | `cols` y `rows` [3 × {`t` (usa \n), `c` color del club, `tc` color del texto}; sin `c` = condición en negro], `inherit` (copia la cuadrícula y lo ya llenado de la escena `grid` anterior), `fill` [{`cell` "A2", `t`, `at`}], `hl` [{`cell`, `at`, `color` red, `label` "DIFÍCIL"}], `foot` + `footAt` (pastilla abajo). Columnas A–C, filas 1–3. Ejemplo: `stories/ejemplo-sf-cuadricula.json` (guarda las respuestas en `respuestas`) |
 
 ### Escena `board` (pizarra)
 
