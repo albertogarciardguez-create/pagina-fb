@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-08-b-leyenda-chicharito",
+ "header": "LEYENDA · FÚTBOL MEXICANO",
+ "voice": "em_alex",
+ "kind": "noticia",
+ "captionMode": "words",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "gancho": "Casi deja el futbol…\ny llegó al <em>Manchester United</em>",
+ "scenes": [
+  {
+   "type": "stats",
+   "bg": "17",
+   "gap": 0.12,
+   "items": [
+    {"n": "17", "label": "AÑOS", "color": "red"}
+   ],
+   "say": "A los diecisiete años… quería dejar el futbol. Y terminó en el Manchester United.",
+   "captions": ["A los <em>17 años</em>…", "quería", "<em>dejar el futbol</em>.", "Y terminó", "en el <em>Manchester United</em>."]
+  },
+  {
+   "type": "headline",
+   "bg": "05",
+   "gap": 0.12,
+   "tag": "PERÚ · 2005",
+   "title": "Fuera del\nMundial Sub-17",
+   "sub": "Y México fue campeón sin él",
+   "say": "No lo llevaron al Mundial Sub diecisiete de Perú… y México salió campeón sin él.",
+   "captions": ["No lo llevaron", "al <em>Mundial Sub-17</em>", "de Perú…", "y México", "salió <em>campeón</em>", "<em>sin él</em>."]
+  },
+  {
+   "type": "headline",
+   "bg": "06",
+   "gap": 0.12,
+   "tag": "GUADALAJARA · 2006",
+   "title": "Debuta…\ny a la banca",
+   "sub": "Javier Hernández casi no jugaba en Chivas",
+   "say": "En dos mil seis debuta con Chivas… pero casi no juega. Banca, banca… y más banca.",
+   "captions": ["En <em>2006</em>", "debuta con <em>Chivas</em>…", "pero casi", "<em>no juega</em>.", "Banca, banca…", "y más <em>banca</em>."]
+  },
+  {
+   "type": "headline",
+   "bg": "09",
+   "gap": 0.12,
+   "tag": "CLAUSURA 2009",
+   "title": "Por fin\ntitular",
+   "sub": "Tres años después de su debut",
+   "say": "Hasta el dos mil nueve se gana un lugar de titular.",
+   "captions": ["Hasta el <em>2009</em>", "se gana", "un lugar", "de <em>titular</em>."]
+  },
+  {
+   "type": "headline",
+   "bg": "?",
+   "gap": 0.12,
+   "tag": "PERO OJO",
+   "title": "Alguien lo\nestaba viendo",
+   "sub": "El jefe de visores del Manchester United",
+   "say": "Pero lo que él no sabía… es que el jefe de visores del Manchester United lo estaba viendo.",
+   "captions": ["Pero lo que", "él <em>no sabía</em>…", "es que el jefe", "de visores", "del <em>Manchester United</em>", "lo estaba <em>viendo</em>."]
+  },
+  {
+   "type": "stats",
+   "bg": "10",
+   "gap": 0.12,
+   "items": [
+    {"n": "10", "label": "GOLES", "color": "green"},
+    {"n": "1º", "label": "EN GOLEO", "color": "ink"}
+   ],
+   "say": "En el Bicentenario dos mil diez mete diez goles… y termina arriba en la tabla de goleo.",
+   "captions": ["En el <em>Bicentenario</em>", "<em>2010</em>", "mete <em>10 goles</em>…", "y termina arriba", "en la tabla", "de <em>goleo</em>."]
+  },
+  {
+   "type": "headline",
+   "bg": "8",
+   "gap": 0.12,
+   "tag": "8 DE ABRIL · 2010",
+   "title": "Al Manchester\nUnited",
+   "sub": "Nadie lo vio venir",
+   "say": "Y el ocho de abril de dos mil diez… se anuncia: Chicharito, al Manchester United.",
+   "captions": ["Y el <em>8 de abril</em>", "de 2010…", "se anuncia:", "<em>Chicharito</em>,", "al <em>Manchester United</em>."]
+  },
+  {
+   "type": "headline",
+   "bg": "54",
+   "gap": 0.12,
+   "tag": "SUDÁFRICA · 2010",
+   "title": "Gol a Francia…\ncomo su abuelo",
+   "sub": "Tomás Balcázar le anotó a Francia en 1954",
+   "say": "En el Mundial le mete gol a Francia… igual que su abuelo, en mil novecientos cincuenta y cuatro.",
+   "captions": ["En el <em>Mundial</em>", "le mete gol", "a <em>Francia</em>…", "igual que", "su <em>abuelo</em>,", "en <em>1954</em>."]
+  },
+  {
+   "type": "stats",
+   "bg": "52",
+   "gap": 0.12,
+   "items": [
+    {"n": "52", "label": "GOLES CON MÉXICO", "color": "green"},
+    {"n": "1º", "label": "EN LA HISTORIA", "color": "ink"}
+   ],
+   "say": "Hoy es el máximo goleador en la historia de la Selección: cincuenta y dos goles.",
+   "captions": ["Hoy es", "el <em>máximo goleador</em>", "en la historia", "de la Selección:", "<em>52 goles</em>."]
+  },
+  {
+   "type": "question",
+   "gap": 0.3,
+   "pre": "EL QUE CASI LO DEJA A LOS 17",
+   "q": "¿EL MEJOR\n9 MEXICANO?",
+   "opts": ["CHICHARITO", "HUGO SÁNCHEZ"],
+   "say": "El que quería dejar el futbol a los diecisiete… ¿es el mejor nueve mexicano? ¿Chicharito o Hugo? Mañana, un juego: ¿llenas las nueve casillas?",
+   "captions": ["El que quería", "<em>dejar el futbol</em>", "a los 17…", "¿es el mejor", "<em>9 mexicano</em>?", "¿<em>Chicharito</em>", "o <em>Hugo</em>?", "Mañana, un juego:", "¿llenas las", "<em>9 casillas</em>?"]
+  }
+ ],
+ "post": "A los 17 años quería dejar el futbol… y terminó en el Manchester United.\n\nJavier Hernández no fue al Mundial Sub-17 de Perú 2005, que México ganó sin él. Debutó con Chivas en 2006 pero casi no jugaba; fue titular hasta 2009. En el Bicentenario 2010 metió 10 goles, el jefe de visores del United ya lo había visto, y el 8 de abril de 2010 se anunció su fichaje. En Sudáfrica le marcó a Francia, como su abuelo Tomás Balcázar en 1954. Hoy es el máximo goleador de la Selección con 52 goles.\n\n¿El mejor 9 mexicano: Chicharito o Hugo?",
+ "hashtags": ["#FútbolMexicano", "#Chicharito", "#Chivas"],
+ "sources": [
+  "https://www.sdpnoticias.com/deportes/la-abuela-del-chicharito-hernandez-evito-que-se-retirara-a-los-17-anos-cual-fue-la-razon/",
+  "https://global.espn.com/football/story/_/id/37582797/how-chicharito-manchester-united-move-shocked-mexican-soccer",
+  "https://espndeportes.espn.com/futbol/selecciones/nota/_/id/6837485/seleccion-mexicana-chicharito-mundial-peru-sub-17-jugadores-estadisticas",
+  "https://espndeportes.espn.com/futbol/mexico/nota/_/id/6833791/chicharito-hernandez-manchester-united-asi-fue-su-fichaje-historia",
+  "https://www.telemundo.com/deportes/futbol-estelar-chivas/la-huella-imborrable-del-chicharito-en-chivas-antes-de-ir-a-europa-rcna132525",
+  "https://www.manutd.com/en/news/detail/javier-chicharito-hernandez-tells-utd-podcast-about-his-transfer-from-chivas",
+  "https://en.wikipedia.org/wiki/Javier_Hernandez",
+  "https://espndeportes.espn.com/futbol/selecciones/nota/_/id/15065456/chicharito-hernandez-seleccion-mexicana-record-goles-raul-jimenez"
+ ],
+ "redes_textos": {
+  "facebook": "A los 17 años quería dejar el futbol… y terminó en el Manchester United.\n\nJavier Hernández no fue al Mundial Sub-17 de Perú 2005, que México ganó sin él. Debutó con Chivas en 2006 pero casi no jugaba; fue titular hasta 2009. En el Bicentenario 2010 metió 10 goles, el jefe de visores del United ya lo había visto, y el 8 de abril de 2010 se anunció su fichaje. En Sudáfrica le marcó a Francia, como su abuelo Tomás Balcázar en 1954. Hoy es el máximo goleador de la Selección con 52 goles.\n\n¿El mejor 9 mexicano: Chicharito o Hugo?\n\n#FútbolMexicano #Chicharito #Chivas",
+  "instagram": "A los 17 quería dejar el futbol… y terminó en el Manchester United. Hoy es el máximo goleador de México. ¿Chicharito o Hugo?\n\n#FútbolMexicano #Chicharito #Chivas",
+  "youtube": {
+   "titulo": "Chicharito casi deja el futbol… y terminó en el Manchester United #Shorts",
+   "descripcion": "Lo dejaron fuera del Mundial Sub-17, casi no jugaba en Chivas y en 2010 firmó con el Manchester United. Hoy es el máximo goleador de México.\n#Chicharito #SelecciónMexicana #FútbolMexicano"
+  },
+  "tiktok": "A los 17 quería dejar el futbol… y llegó al Manchester United. ¿Chicharito o Hugo? #Chicharito #FútbolMexicano #Chivas #LigaMX"
+ }
+}

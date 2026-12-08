@@ -1,0 +1,185 @@
+{
+ "id": "2026-12-08-a-polemica-roja-ambriz",
+ "header": "LIGUILLA · SEMIFINAL DE VUELTA",
+ "voice": "em_alex",
+ "kind": "noticia",
+ "captionMode": "words",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "gancho": "¿Era <em>roja</em>…\no fue un regalo?",
+ "scenes": [
+  {
+   "type": "stats",
+   "bg": "10",
+   "gap": 0.12,
+   "items": [
+    {
+     "n": "5",
+     "label": "MINUTOS",
+     "color": "ink"
+    },
+    {
+     "n": "10",
+     "label": "RAYADOS",
+     "color": "red"
+    }
+   ],
+   "say": "Ni cinco minutos… y Rayados ya tenía diez. ¿Roja… o regalo?",
+   "captions": [
+    "Ni <em>5 minutos</em>…",
+    "y Rayados",
+    "ya tenía <em>diez</em>.",
+    "¿<em>Roja</em>…",
+    "o <em>regalo</em>?"
+   ]
+  },
+  {
+   "type": "headline",
+   "bg": "!",
+   "gap": 0.12,
+   "tag": "CHIVAS VS RAYADOS · AKRON",
+   "title": "Ambriz derriba\nal Piojo",
+   "sub": "Alvarado iba rumbo a la portería",
+   "say": "Fidel Ambriz derriba al Piojo Alvarado… que iba rumbo a la portería.",
+   "captions": [
+    "<em>Fidel Ambriz</em>",
+    "derriba",
+    "al <em>Piojo Alvarado</em>…",
+    "que iba rumbo",
+    "a la <em>portería</em>."
+   ]
+  },
+  {
+   "type": "headline",
+   "bg": "VAR",
+   "gap": 0.12,
+   "tag": "EL VAR LO LLAMA",
+   "title": "Falta…\ny luego roja",
+   "sub": "El árbitro cambió su decisión",
+   "say": "El árbitro marca falta. El VAR lo llama… y cambia todo: roja directa.",
+   "captions": [
+    "El árbitro",
+    "marca <em>falta</em>.",
+    "El <em>VAR</em>",
+    "lo llama…",
+    "y cambia todo:",
+    "<em>roja directa</em>."
+   ]
+  },
+  {
+   "type": "headline",
+   "bg": "?",
+   "gap": 0.12,
+   "tag": "Y OJO",
+   "title": "El penal\nque nadie revisó",
+   "sub": "Chivas también reclamó una jugada sobre Castillo",
+   "say": "Ojo: Chivas también reclamó un penal sobre José Castillo… y ni lo revisaron.",
+   "captions": [
+    "<em>Ojo</em>:",
+    "Chivas también",
+    "reclamó un <em>penal</em>",
+    "sobre <em>José Castillo</em>…",
+    "y ni lo <em>revisaron</em>."
+   ]
+  },
+  {
+   "type": "headline",
+   "bg": "A",
+   "gap": 0.12,
+   "tag": "POSTURA A",
+   "title": "Roja\nclarísima",
+   "sub": "Le quitó una ocasión de gol",
+   "say": "Unos dicen: roja clarísima. Le quitó una ocasión de gol.",
+   "captions": [
+    "Unos dicen:",
+    "<em>roja clarísima</em>.",
+    "Le quitó",
+    "una <em>ocasión de gol</em>."
+   ]
+  },
+  {
+   "type": "stats",
+   "bg": "B",
+   "gap": 0.12,
+   "items": [
+    {
+     "n": "1-1",
+     "label": "GLOBAL",
+     "color": "ink"
+    },
+    {
+     "n": "FUERA",
+     "label": "",
+     "color": "red"
+    }
+   ],
+   "say": "Otros dicen: era amarilla… y con diez, Rayados empató el global y se quedó fuera por la tabla.",
+   "captions": [
+    "Otros dicen:",
+    "era <em>amarilla</em>…",
+    "y con diez,",
+    "Rayados empató",
+    "el global",
+    "y se quedó <em>fuera</em>",
+    "por la tabla."
+   ]
+  },
+  {
+   "type": "headline",
+   "bg": "12",
+   "gap": 0.12,
+   "tag": "REGLA 12 · IFAB",
+   "title": "Ocasión manifiesta\n= ROJA",
+   "sub": "Distancia · dirección · balón · defensores",
+   "say": "¿El reglamento? Cortar con falta una ocasión manifiesta de gol fuera del área… es roja.",
+   "captions": [
+    "¿El <em>reglamento</em>?",
+    "Cortar con falta",
+    "una ocasión",
+    "<em>manifiesta de gol</em>",
+    "fuera del área…",
+    "es <em>roja</em>."
+   ]
+  },
+  {
+   "type": "question",
+   "gap": 0.3,
+   "pre": "AMBRIZ · SEMIFINAL DE VUELTA",
+   "q": "¿ERA\nROJA?",
+   "opts": [
+    "SÍ",
+    "NO"
+   ],
+   "say": "¿Era roja: sí o no? El jueves, la final: Cruz Azul contra Chivas.",
+   "captions": [
+    "¿Era <em>roja</em>:",
+    "<em>sí</em> o <em>no</em>?",
+    "El jueves,",
+    "la <em>final</em>:",
+    "<em>Cruz Azul</em>",
+    "contra <em>Chivas</em>."
+   ]
+  }
+ ],
+ "post": "Ni cinco minutos… y Rayados ya jugaba con diez.\n\nEn la vuelta de la semifinal en el Akron, Fidel Ambriz derribó al Piojo Alvarado rumbo a la portería. El árbitro marcó falta, el VAR lo llamó y la cambió por roja directa. Rayados empató 1-1 el global y se quedó fuera por la tabla. Chivas también reclamó un penal sobre José Castillo que no se revisó.\n\nEl reglamento: cortar con falta una ocasión manifiesta de gol fuera del área es roja, según distancia, dirección, control del balón y defensores.\n\n¿Era roja: sí o no?",
+ "hashtags": [
+  "#LigaMX",
+  "#Chivas",
+  "#Rayados"
+ ],
+ "sources": [
+  "https://www.excelsior.com.mx/deportes/chivas-elimina-rayados-avanza-gran-final-apertura-2026-y-enfrentara-cruz-azul",
+  "https://es-us.noticias.yahoo.com/deportes/chivas-rayados-definen-finalista-apertura-013100300.html",
+  "https://soyreferee.com/futbolmx/2026/12/07/hubo-algo-detras-la-razon-del-polemico-arbitraje-del-chivas-vs-rayados-61628.html",
+  "https://theifab.com/es/laws/latest/fouls-and-misconduct/"
+ ],
+ "redes_textos": {
+  "facebook": "Ni cinco minutos… y Rayados ya jugaba con diez.\n\nEn la vuelta de la semifinal en el Akron, Fidel Ambriz derribó al Piojo Alvarado rumbo a la portería. El árbitro marcó falta, el VAR lo llamó y la cambió por roja directa. Rayados empató 1-1 el global y se quedó fuera por la tabla. Chivas también reclamó un penal sobre José Castillo que no se revisó.\n\nEl reglamento: cortar con falta una ocasión manifiesta de gol fuera del área es roja, según distancia, dirección, control del balón y defensores.\n\n¿Era roja: sí o no?\n\n#LigaMX #Chivas #Rayados",
+  "instagram": "Ni cinco minutos… y Rayados ya jugaba con diez. Falta de Ambriz al Piojo, el VAR la cambió por roja. ¿Era roja: sí o no?\n\n#LigaMX #Chivas #Rayados",
+  "youtube": {
+   "titulo": "¿Era roja para Ambriz? La jugada que dejó fuera a Rayados #Shorts",
+   "descripcion": "Falta de Fidel Ambriz al Piojo Alvarado, el VAR la cambia por roja y Rayados se queda fuera de la final. Esto dice el reglamento.\n#LigaMX #Chivas #Rayados"
+  },
+  "tiktok": "Ni 5 minutos y Rayados ya jugaba con 10. ¿Era roja para Ambriz: sí o no? #LigaMX #Chivas #Rayados #Liguilla"
+ }
+}
