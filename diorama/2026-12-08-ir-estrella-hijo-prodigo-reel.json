@@ -1,0 +1,831 @@
+{
+ "id": "2026-12-08-ir-estrella-hijo-prodigo-reel",
+ "titulo": "El hijo pródigo: su papá corrió",
+ "plantilla": "papel",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-DaliaNeural",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.24,
+ "pausaEscena": 0.35,
+ "inicio": 0.5,
+ "cola": 3.0,
+ "gancho": "Lo gastó todo…\ny su papá <em>corrió</em>",
+ "thumb": [
+  "LO GASTÓ TODO",
+  "Y SU PAPÁ CORRIÓ"
+ ],
+ "scenes": [
+  {
+   "say": "Lo gastó todo… y su papá corrió hacia él.",
+   "vis": "arma",
+   "acto": 1,
+   "mus": "foso",
+   "arma": {
+    "fondo": "atardecer",
+    "figs": [
+     {
+      "x": 300,
+      "h": 320,
+      "o": {
+       "cam": "#C98A4B",
+       "pan": "#5A4632",
+       "pelo": "#3A2818",
+       "triste": true
+      }
+     },
+     {
+      "x": 820,
+      "h": 340,
+      "o": {
+       "cam": "#F2EEE6",
+       "pan": "#8A6A4A",
+       "largo": true,
+       "canas": true,
+       "mira": -1,
+       "camina": [
+        860,
+        620
+       ]
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Sin nada",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.3,
+      "size": 72
+     },
+     {
+      "t": "Corrió",
+      "y": 310,
+      "col": "or",
+      "s": 0,
+      "f": 0.7,
+      "size": 72
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.05,
+     "g": 0.6
+    },
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Al final vas a entender por qué ese abrazo lo cambió todo.",
+   "vis": "arma",
+   "acto": 1,
+   "mus": "menor",
+   "arma": {
+    "fondo": "campo",
+    "props": [
+     {
+      "k": "corazon",
+      "x": 500,
+      "y": 560,
+      "s_": 0.9,
+      "s": 1,
+      "f": 0.5
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Lucas 15",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.1,
+      "size": 66
+     },
+     {
+      "t": "Ese abrazo",
+      "y": 310,
+      "col": "or",
+      "s": 1,
+      "f": 0.3,
+      "size": 64
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.5
+    },
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Jesús lo contó así: un hombre tenía dos hijos. El menor le pidió su parte de la herencia.",
+   "vis": "arma",
+   "acto": 2,
+   "mus": "menor",
+   "arma": {
+    "fondo": "interior",
+    "props": [
+     {
+      "k": "bolsa",
+      "x": 520,
+      "y": 860,
+      "s_": 0.9,
+      "s": 1,
+      "f": 0.4
+     }
+    ],
+    "figs": [
+     {
+      "x": 300,
+      "h": 350,
+      "o": {
+       "cam": "#F2EEE6",
+       "pan": "#8A6A4A",
+       "largo": true,
+       "canas": true,
+       "pose": "offer"
+      }
+     },
+     {
+      "x": 740,
+      "h": 330,
+      "o": {
+       "cam": "#C98A4B",
+       "pan": "#5A4632",
+       "pelo": "#3A2818",
+       "mira": -1,
+       "pose": "ask"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Dos hijos",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.2,
+      "size": 66
+     },
+     {
+      "t": "Dame mi parte",
+      "y": 310,
+      "col": "or",
+      "s": 1,
+      "f": 0.2,
+      "size": 64
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.5
+    },
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.4,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Se fue a un país lejano… y lo gastó todo viviendo sin control.",
+   "vis": "arma",
+   "acto": 2,
+   "mus": "foso",
+   "arma": {
+    "fondo": "ciudad",
+    "figs": [
+     {
+      "x": 200,
+      "h": 320,
+      "o": {
+       "cam": "#C98A4B",
+       "pan": "#5A4632",
+       "pelo": "#3A2818",
+       "camina": [
+        200,
+        620
+       ]
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Un país lejano",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.1,
+      "size": 62,
+      "x": 520
+     },
+     {
+      "t": "Lo gastó todo",
+      "y": 310,
+      "col": "mostaza",
+      "s": 0,
+      "f": 0.55,
+      "size": 64,
+      "x": 520,
+      "tacha": {
+       "s": 0,
+       "f": 0.85
+      }
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Llegó el hambre. Terminó cuidando cerdos… y quería comer lo mismo que ellos.",
+   "vis": "arma",
+   "acto": 2,
+   "mus": "foso",
+   "arma": {
+    "fondo": "campo",
+    "figs": [
+     {
+      "x": 420,
+      "h": 330,
+      "o": {
+       "cam": "#C98A4B",
+       "pan": "#5A4632",
+       "pelo": "#3A2818",
+       "triste": true
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Cuidando cerdos",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.3,
+      "size": 62
+     },
+     {
+      "t": "Hambre",
+      "y": 310,
+      "col": "rojo",
+      "s": 1,
+      "f": 0.3,
+      "size": 70
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "En el lodo volvió en sí: en casa de mi padre, hasta a los trabajadores les sobra el pan.",
+   "vis": "arma",
+   "acto": 3,
+   "mus": "foso",
+   "arma": {
+    "fondo": "noche",
+    "props": [
+     {
+      "k": "pan",
+      "x": 800,
+      "y": 800,
+      "s_": 0.8,
+      "s": 1,
+      "f": 0.5
+     }
+    ],
+    "figs": [
+     {
+      "x": 460,
+      "h": 340,
+      "o": {
+       "cam": "#C98A4B",
+       "pan": "#5A4632",
+       "pelo": "#3A2818",
+       "pose": "ask"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Volvió en sí",
+      "y": 170,
+      "col": "or",
+      "s": 0,
+      "f": 0.25,
+      "size": 66
+     },
+     {
+      "t": "Pan de sobra",
+      "y": 310,
+      "col": "blanco",
+      "s": 1,
+      "f": 0.5,
+      "size": 62
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Regresó descalzo, ensayando su disculpa: ya no soy digno de ser tu hijo.",
+   "vis": "arma",
+   "acto": 3,
+   "mus": "menor",
+   "arma": {
+    "fondo": "amanecer",
+    "figs": [
+     {
+      "x": 160,
+      "h": 320,
+      "o": {
+       "cam": "#C98A4B",
+       "pan": "#5A4632",
+       "pelo": "#3A2818",
+       "triste": true,
+       "camina": [
+        160,
+        540
+       ]
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Ya no soy digno",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.45,
+      "size": 62,
+      "x": 540
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Pero lo que nadie esperaba… todavía estaba lejos, y su padre ya lo había visto.",
+   "vis": "arma",
+   "acto": 4,
+   "mus": "foso",
+   "nivel": 1.1,
+   "arma": {
+    "fondo": "atardecer",
+    "figs": [
+     {
+      "x": 220,
+      "h": 290,
+      "o": {
+       "cam": "#C98A4B",
+       "pan": "#5A4632",
+       "pelo": "#3A2818",
+       "triste": true
+      }
+     },
+     {
+      "x": 860,
+      "h": 340,
+      "o": {
+       "cam": "#F2EEE6",
+       "pan": "#8A6A4A",
+       "largo": true,
+       "canas": true,
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Todavía lejos",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.45,
+      "size": 64
+     },
+     {
+      "t": "Ya lo había visto",
+      "y": 310,
+      "col": "or",
+      "s": 0,
+      "f": 0.8,
+      "size": 58
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.05,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Corrió hacia él, lo abrazó y lo besó. Ni siquiera lo dejó terminar su disculpa.",
+   "vis": "arma",
+   "acto": 4,
+   "mus": "mayor",
+   "nivel": 1.15,
+   "arma": {
+    "fondo": "atardecer",
+    "figs": [
+     {
+      "x": 780,
+      "h": 340,
+      "o": {
+       "cam": "#F2EEE6",
+       "pan": "#8A6A4A",
+       "largo": true,
+       "canas": true,
+       "mira": -1,
+       "camina": [
+        800,
+        560
+       ]
+      }
+     },
+     {
+      "x": 380,
+      "h": 320,
+      "o": {
+       "cam": "#C98A4B",
+       "pan": "#5A4632",
+       "pelo": "#3A2818",
+       "triste": true
+      }
+     }
+    ],
+    "props": [
+     {
+      "k": "corazon",
+      "x": 470,
+      "y": 560,
+      "s_": 0.9,
+      "s": 0,
+      "f": 0.6
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Corrió",
+      "y": 170,
+      "col": "or",
+      "s": 0,
+      "f": 0.05,
+      "size": 76
+     },
+     {
+      "t": "Lo abrazó",
+      "y": 310,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.45,
+      "size": 64
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.45,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Pidió el mejor vestido, un anillo, sandalias… y una fiesta.",
+   "vis": "arma",
+   "acto": 4,
+   "mus": "mayor",
+   "nivel": 1.2,
+   "arma": {
+    "fondo": "dia",
+    "luz": true,
+    "figs": [
+     {
+      "x": 330,
+      "h": 350,
+      "o": {
+       "cam": "#F2EEE6",
+       "pan": "#8A6A4A",
+       "largo": true,
+       "canas": true,
+       "pose": "arms"
+      }
+     },
+     {
+      "x": 640,
+      "h": 330,
+      "o": {
+       "cam": "#F2EEE6",
+       "pan": "#C9A06A",
+       "pelo": "#3A2818",
+       "mira": -1,
+       "pose": "arms"
+      }
+     }
+    ],
+    "props": [
+     {
+      "k": "gente",
+      "x": 60,
+      "y": 860,
+      "n": 11,
+      "dx": 88,
+      "h": 130
+     }
+    ],
+    "carteles": [
+     {
+      "t": "El mejor vestido",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.2,
+      "size": 60
+     },
+     {
+      "t": "Fiesta",
+      "y": 310,
+      "col": "or",
+      "s": 0,
+      "f": 0.8,
+      "size": 72
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.8,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Pero el hermano mayor se enojó… y no quiso entrar.",
+   "vis": "arma",
+   "acto": 4,
+   "mus": "foso",
+   "arma": {
+    "fondo": "noche",
+    "props": [
+     {
+      "k": "casa",
+      "x": 300,
+      "y": 860,
+      "s_": 1
+     }
+    ],
+    "figs": [
+     {
+      "x": 720,
+      "h": 340,
+      "o": {
+       "cam": "#5E6B3A",
+       "pan": "#4A3A2A",
+       "pelo": "#6A4A2A",
+       "barba": "#6A4A2A",
+       "triste": true,
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "El hermano mayor",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.1,
+      "size": 58
+     },
+     {
+      "t": "No quiso entrar",
+      "y": 310,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.55,
+      "size": 62
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.55,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Y el padre salió también por él: tu hermano estaba perdido… y lo encontramos.",
+   "vis": "arma",
+   "acto": 5,
+   "mus": "mayor",
+   "nivel": 1.2,
+   "arma": {
+    "fondo": "noche",
+    "figs": [
+     {
+      "x": 330,
+      "h": 350,
+      "o": {
+       "cam": "#F2EEE6",
+       "pan": "#8A6A4A",
+       "largo": true,
+       "canas": true,
+       "pose": "offer"
+      }
+     },
+     {
+      "x": 720,
+      "h": 340,
+      "o": {
+       "cam": "#5E6B3A",
+       "pan": "#4A3A2A",
+       "pelo": "#6A4A2A",
+       "barba": "#6A4A2A",
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Salió por él",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.15,
+      "size": 62
+     },
+     {
+      "t": "Lo encontramos",
+      "y": 310,
+      "col": "or",
+      "s": 1,
+      "f": 0.4,
+      "size": 62
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "No importa qué tan lejos te fuiste. Alguien te sigue esperando en el camino.",
+   "vis": "arma",
+   "acto": 5,
+   "mus": "mayor",
+   "nivel": 1.25,
+   "arma": {
+    "fondo": "amanecer",
+    "figs": [
+     {
+      "x": 250,
+      "h": 320,
+      "o": {
+       "cam": "#C98A4B",
+       "pan": "#5A4632",
+       "pelo": "#3A2818",
+       "camina": [
+        250,
+        480
+       ]
+      }
+     },
+     {
+      "x": 860,
+      "h": 340,
+      "o": {
+       "cam": "#F2EEE6",
+       "pan": "#8A6A4A",
+       "largo": true,
+       "canas": true,
+       "mira": -1
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Qué tan lejos",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.2,
+      "size": 62,
+      "x": 520
+     },
+     {
+      "t": "Te esperan",
+      "y": 310,
+      "col": "or",
+      "s": 1,
+      "f": 0.3,
+      "size": 66,
+      "x": 520
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "¿Tú habrías corrido a abrazarlo? Mañana: el niño de un pueblo sin pavimento que paralizó Los Ángeles.",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Tú habrías corrido",
+    "a abrazarlo?"
+   ]
+  }
+ ],
+ "post": "Lo gastó todo… y su papá corrió hacia él.\n\nJesús lo contó en Lucas 15: el hijo menor pidió su herencia, se fue lejos y la gastó toda. Terminó cuidando cerdos, con hambre. Volvió ensayando una disculpa: «ya no soy digno de ser tu hijo».\n\nTodavía estaba lejos cuando su padre lo vio, corrió, lo abrazó y le hizo fiesta. Y cuando el hermano mayor se enojó, el padre salió a buscarlo también.\n\n¿Tú habrías corrido a abrazarlo? Sí o no.",
+ "hashtags": [
+  "#Fe",
+  "#HijoPródigo",
+  "#Biblia"
+ ],
+ "sources": [
+  "https://www.biblegateway.com/passage/?search=Lucas%2015%3A11-32&version=RVR1960",
+  "https://www.blueletterbible.org/rvr60/luk/15"
+ ],
+ "redes_textos": {
+  "facebook": "Lo gastó todo… y su papá corrió hacia él.\n\nJesús lo contó en Lucas 15: el hijo menor pidió su herencia, se fue lejos y la gastó toda. Terminó cuidando cerdos, con hambre. Volvió ensayando una disculpa: «ya no soy digno de ser tu hijo».\n\nTodavía estaba lejos cuando su padre lo vio, corrió, lo abrazó y le hizo fiesta. Y cuando el hermano mayor se enojó, el padre salió a buscarlo también.\n\n¿Tú habrías corrido a abrazarlo? Sí o no.\n\n#Fe #HijoPródigo #Biblia",
+  "instagram": "Lo gastó todo… y su papá corrió hacia él.\nSígueme: cada noche una historia que te cambia el día.\n¿Tú habrías corrido a abrazarlo? Sí o no.\n#Fe #HijoPródigo #Biblia",
+  "youtube": {
+   "titulo": "El hijo pródigo: lo gastó todo… y su papá corrió hacia él #Shorts",
+   "descripcion": "La parábola de Lucas 15 en un minuto: el hijo que pidió su herencia, la perdió y volvió sin nada… y el padre que lo vio de lejos y corrió.\n¿Tú habrías corrido a abrazarlo?\n#HijoPródigo #Biblia #Fe"
+  },
+  "tiktok": "Lo gastó todo… y su papá corrió hacia él. ¿Tú habrías corrido a abrazarlo? #hijoprodigo #biblia #fe"
+ }
+}

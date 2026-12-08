@@ -1,0 +1,660 @@
+{
+ "id": "2026-12-08-ir-que-pasaria-gardner-reel",
+ "titulo": "Once días sin dormir: Randy Gardner",
+ "plantilla": "papel",
+ "tts": "edge",
+ "edge_voz": "es-MX-DaliaNeural",
+ "voice": "em_alex",
+ "speed": 1.15,
+ "pausaFrase": 0.22,
+ "pausaEscena": 0.25,
+ "inicio": 0.1,
+ "cola": 2.0,
+ "gancho": "No durmió <em>once días</em>…\ny esto pasó",
+ "thumb": [
+  "ONCE DÍAS SIN DORMIR",
+  "Y ESTO PASÓ"
+ ],
+ "scenes": [
+  {
+   "say": "Este chavo no durmió once días… y esto le pasó.",
+   "vis": "arma",
+   "acto": 1,
+   "mus": "foso",
+   "arma": {
+    "fondo": "noche",
+    "props": [
+     {
+      "k": "luna",
+      "x": 800,
+      "y": 300,
+      "s_": 0.9
+     },
+     {
+      "k": "despertador",
+      "x": 300,
+      "y": 860,
+      "s_": 1
+     }
+    ],
+    "figs": [
+     {
+      "x": 600,
+      "h": 350,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#26344D",
+       "pelo": "#8A6A3A",
+       "piel": "#E8C4A0",
+       "pose": "arms"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "11 días",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.05,
+      "size": 78
+     },
+     {
+      "t": "sin dormir",
+      "y": 310,
+      "col": "or",
+      "s": 0,
+      "f": 0.55,
+      "size": 66
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.6
+    },
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "San Diego, diciembre de mil novecientos sesenta y tres. Randy Gardner tenía diecisiete años.",
+   "vis": "arma",
+   "acto": 1,
+   "mus": "menor",
+   "arma": {
+    "fondo": "ciudad",
+    "figs": [
+     {
+      "x": 500,
+      "h": 360,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#26344D",
+       "pelo": "#8A6A3A",
+       "piel": "#E8C4A0",
+       "pose": "walk"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "San Diego · 1963",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.1,
+      "size": 62
+     },
+     {
+      "t": "17 años",
+      "y": 310,
+      "col": "or",
+      "s": 1,
+      "f": 0.3,
+      "size": 66
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Quería ganar la feria de ciencias. Su reto: aguantar despierto más que nadie.",
+   "vis": "arma",
+   "acto": 2,
+   "mus": "menor",
+   "arma": {
+    "fondo": "interior",
+    "props": [
+     {
+      "k": "trofeo",
+      "x": 760,
+      "y": 820,
+      "s_": 0.9,
+      "s": 0,
+      "f": 0.4
+     },
+     {
+      "k": "lapiz",
+      "x": 260,
+      "y": 860,
+      "s_": 0.9
+     }
+    ],
+    "figs": [
+     {
+      "x": 480,
+      "h": 350,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#26344D",
+       "pelo": "#8A6A3A",
+       "piel": "#E8C4A0",
+       "pose": "offer"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Feria de ciencias",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.2,
+      "size": 60
+     },
+     {
+      "t": "No dormir",
+      "y": 310,
+      "col": "rojo",
+      "s": 1,
+      "f": 0.3,
+      "size": 66
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Dos amigos lo vigilaban día y noche, para que no cerrara los ojos.",
+   "vis": "arma",
+   "acto": 2,
+   "mus": "foso",
+   "arma": {
+    "fondo": "noche",
+    "props": [
+     {
+      "k": "luna",
+      "x": 820,
+      "y": 260,
+      "s_": 0.7
+     }
+    ],
+    "figs": [
+     {
+      "x": 500,
+      "h": 340,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#26344D",
+       "pelo": "#8A6A3A",
+       "piel": "#E8C4A0",
+       "pose": "sit"
+      }
+     },
+     {
+      "x": 220,
+      "h": 320,
+      "o": {
+       "cam": "#C98A4B",
+       "pan": "#5A4632",
+       "pelo": "#3A2818",
+       "pose": "pull"
+      }
+     },
+     {
+      "x": 800,
+      "h": 320,
+      "o": {
+       "cam": "#7A3A3A",
+       "pan": "#2A2A3A",
+       "pelo": "#1E1410",
+       "mira": -1,
+       "pose": "ask"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Día y noche",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.3,
+      "size": 66
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "A los pocos días se puso de mal humor… y empezó a olvidar cosas.",
+   "vis": "arma",
+   "acto": 3,
+   "mus": "foso",
+   "arma": {
+    "fondo": "interior",
+    "props": [
+     {
+      "k": "garabatos",
+      "x": 500,
+      "y": 600,
+      "s_": 1,
+      "s": 0,
+      "f": 0.6
+     }
+    ],
+    "figs": [
+     {
+      "x": 500,
+      "h": 350,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#26344D",
+       "pelo": "#8A6A3A",
+       "piel": "#E8C4A0",
+       "triste": true
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Mal humor",
+      "y": 170,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.3,
+      "size": 66
+     },
+     {
+      "t": "Olvidos",
+      "y": 310,
+      "col": "mostaza",
+      "s": 0,
+      "f": 0.75,
+      "size": 66
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.35,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Pero lo peor vino después: empezó a ver cosas que no existían.",
+   "vis": "arma",
+   "acto": 3,
+   "mus": "foso",
+   "nivel": 1.1,
+   "arma": {
+    "fondo": "polonoche",
+    "props": [
+     {
+      "k": "garabatos",
+      "x": 300,
+      "y": 520,
+      "s_": 1.2
+     },
+     {
+      "k": "globo",
+      "x": 780,
+      "y": 520,
+      "s_": 0.9,
+      "s": 0,
+      "f": 0.6
+     }
+    ],
+    "figs": [
+     {
+      "x": 520,
+      "h": 350,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#26344D",
+       "pelo": "#8A6A3A",
+       "piel": "#E8C4A0",
+       "pose": "ask"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Lo peor",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.1,
+      "size": 70
+     },
+     {
+      "t": "Alucinaciones",
+      "y": 310,
+      "col": "rojo",
+      "s": 0,
+      "f": 0.6,
+      "size": 60
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.05,
+     "g": 0.6
+    },
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "El ocho de enero llegó a doscientas sesenta y cuatro horas despierto. Récord mundial.",
+   "vis": "arma",
+   "acto": 4,
+   "mus": "mayor",
+   "nivel": 1.15,
+   "arma": {
+    "fondo": "dia",
+    "props": [
+     {
+      "k": "despertador",
+      "x": 260,
+      "y": 860,
+      "s_": 1
+     },
+     {
+      "k": "trofeo",
+      "x": 780,
+      "y": 860,
+      "s_": 1,
+      "s": 1,
+      "f": 0.2
+     }
+    ],
+    "figs": [
+     {
+      "x": 520,
+      "h": 340,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#26344D",
+       "pelo": "#8A6A3A",
+       "piel": "#E8C4A0",
+       "pose": "arms"
+      }
+     }
+    ],
+    "contador": {
+     "de": 0,
+     "a": 264,
+     "y": 180,
+     "suf": " horas",
+     "s": 0,
+     "f": 0.3,
+     "dur": 2.2,
+     "size": 76
+    },
+    "carteles": [
+     {
+      "t": "Récord mundial",
+      "y": 320,
+      "col": "or",
+      "s": 1,
+      "f": 0.2,
+      "size": 62
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.25,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Después durmió unas catorce horas seguidas.",
+   "vis": "arma",
+   "acto": 4,
+   "mus": "menor",
+   "arma": {
+    "fondo": "noche",
+    "props": [
+     {
+      "k": "luna",
+      "x": 780,
+      "y": 300,
+      "s_": 0.9
+     }
+    ],
+    "figs": [
+     {
+      "x": 480,
+      "h": 330,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#26344D",
+       "pelo": "#8A6A3A",
+       "piel": "#E8C4A0",
+       "pose": "sit"
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "14 horas",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.4,
+      "size": 74
+     },
+     {
+      "t": "dormido",
+      "y": 310,
+      "col": "or",
+      "s": 0,
+      "f": 0.7,
+      "size": 62
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Años después, Guinness dejó de registrar este récord. Era demasiado peligroso.",
+   "vis": "arma",
+   "acto": 5,
+   "mus": "menor",
+   "arma": {
+    "fondo": "interior",
+    "props": [
+     {
+      "k": "carta",
+      "x": 500,
+      "y": 640,
+      "s_": 1.2
+     }
+    ],
+    "carteles": [
+     {
+      "t": "Récord cerrado",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.3,
+      "size": 62,
+      "tacha": {
+       "s": 1,
+       "f": 0.3
+      }
+     },
+     {
+      "t": "Peligroso",
+      "y": 310,
+      "col": "rojo",
+      "s": 1,
+      "f": 0.3,
+      "size": 66
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Y ya de adulto, Randy contó que sufría de insomnio.",
+   "vis": "arma",
+   "acto": 5,
+   "mus": "foso",
+   "arma": {
+    "fondo": "noche",
+    "props": [
+     {
+      "k": "despertador",
+      "x": 760,
+      "y": 860,
+      "s_": 1
+     },
+     {
+      "k": "luna",
+      "x": 300,
+      "y": 300,
+      "s_": 0.8
+     }
+    ],
+    "figs": [
+     {
+      "x": 460,
+      "h": 340,
+      "o": {
+       "cam": "#2F6F73",
+       "pan": "#26344D",
+       "pelo": "#C9C2B0",
+       "piel": "#E8C4A0",
+       "triste": true
+      }
+     }
+    ],
+    "carteles": [
+     {
+      "t": "De adulto…",
+      "y": 170,
+      "col": "blanco",
+      "s": 0,
+      "f": 0.1,
+      "size": 62
+     },
+     {
+      "t": "Insomnio",
+      "y": 310,
+      "col": "or",
+      "s": 0,
+      "f": 0.55,
+      "size": 66
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "¿Aguantarías un día sin dormir? Sí o no. Mañana: la canción navideña que nació de una tristeza.",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Tú aguantarías",
+    "un día sin dormir?"
+   ]
+  }
+ ],
+ "post": "No durmió once días… y esto le pasó.\n\nEn diciembre de 1963, en San Diego, Randy Gardner tenía 17 años y quería ganar la feria de ciencias. Dos amigos lo vigilaron para que no cerrara los ojos. Se puso de mal humor, olvidaba cosas, y llegó a ver cosas que no existían.\n\nEl 8 de enero de 1964 llegó a 264 horas despierto: récord mundial. Después durmió unas 14 horas. Años más tarde Guinness dejó de registrar este récord por peligroso, y ya de adulto Randy contó que sufría de insomnio. No lo intentes.\n\n¿Tú aguantarías un día sin dormir? Sí o no.",
+ "hashtags": [
+  "#Historias",
+  "#Sueño",
+  "#RandyGardner"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Randy_Gardner_sleep_deprivation_experiment",
+  "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record",
+  "https://www.scientificamerican.com/article/how-long-can-humans-stay/",
+  "https://www.iflscience.com/health-and-medicine/a-boy-went-without-sleep-for-an-11day-school-project-and-hallucinations-kicked-in/"
+ ],
+ "redes_textos": {
+  "facebook": "No durmió once días… y esto le pasó.\n\nEn diciembre de 1963, en San Diego, Randy Gardner tenía 17 años y quería ganar la feria de ciencias. Dos amigos lo vigilaron para que no cerrara los ojos. Se puso de mal humor, olvidaba cosas, y llegó a ver cosas que no existían.\n\nEl 8 de enero de 1964 llegó a 264 horas despierto: récord mundial. Después durmió unas 14 horas. Años más tarde Guinness dejó de registrar este récord por peligroso, y ya de adulto Randy contó que sufría de insomnio. No lo intentes.\n\n¿Tú aguantarías un día sin dormir? Sí o no.\n\n#Historias #Sueño #RandyGardner",
+  "instagram": "No durmió once días… y esto le pasó.\nSígueme: cada día una historia que no te contaron.\n¿Tú aguantarías un día sin dormir? Sí o no.\n#Historias #Sueño #RandyGardner",
+  "youtube": {
+   "titulo": "Randy Gardner no durmió 11 días… y esto le pasó #Shorts",
+   "descripcion": "En 1964, un chavo de 17 años de San Diego aguantó 264 horas despierto para una feria de ciencias. Olvidos, mal humor y alucinaciones: así fue el récord que Guinness dejó de registrar.\n¿Tú aguantarías un día sin dormir?\n#RandyGardner #Sueño #Insomnio"
+  },
+  "tiktok": "No durmió 11 días… y esto le pasó. ¿Tú aguantarías uno solo? #randygardner #sueño #historias"
+ }
+}
