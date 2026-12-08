@@ -162,6 +162,16 @@ def sfx_sig(k, rng):
         return np.sin(2 * np.pi * np.cumsum(f) / SR) * (0.8 + 0.2 * (rng.random(len(x)) - 0.5)) * env * 0.35
     if k == "patada":  # golpe seco al balón
         x = xs(0.3); return (np.sin(2 * np.pi * np.cumsum(90 + 260 * np.exp(-x / 0.01)) / SR) * np.exp(-x / 0.05) + rng.standard_normal(len(x)) * np.exp(-x / 0.006) * 0.7) * 0.9
+    if k == "alarma":  # despertador: pitidos dobles
+        x = xs(1.6); on = ((x % 0.4) < 0.09) | (((x % 0.4) > 0.13) & ((x % 0.4) < 0.22))
+        return np.sin(2 * np.pi * 2350 * x) * on * 0.45
+    if k == "pop":  # aparece un objeto o un globo
+        x = xs(0.18); return np.sin(2 * np.pi * np.cumsum(500 + 900 * np.exp(-x / 0.02)) / SR) * np.exp(-x / 0.04) * 0.6
+    if k == "vibra":  # teléfono vibrando
+        x = xs(0.8); return lp(rng.standard_normal(len(x)), 0.02) * np.sin(2 * np.pi * 160 * x) * ((x % 0.4) < 0.25) * 2.5
+    if k == "latido":
+        x = xs(1.0); b = np.sin(2 * np.pi * np.cumsum(45 + 30 * np.exp(-x / 0.03)) / SR) * np.exp(-x / 0.09)
+        return b + np.roll(b, int(0.24 * SR)) * 0.7
     if k == "manos":  # guantes contra el balón
         x = xs(0.25); return (rng.standard_normal(len(x)) * np.exp(-x / 0.012) + np.sin(2 * np.pi * 140 * x) * np.exp(-x / 0.04)) * 0.8
     # "tambor": golpe grave de apertura
@@ -238,6 +248,8 @@ def mezcla(story, out, raw, timing):
                 sa = sc["recorte"].get("selloAt"); add("sello", cuts[i] + (sa * dur if sa is not None else dur * 0.55), 0.7)
         elif sc.get("tipo") == "capitulo":
             add("whoosh", cuts[i] - 0.3)
+        elif i > 0 and story.get("plantilla") == "toon":
+            add("whoosh", cuts[i] - 0.12, 0.35)
         elif i > 0 and story.get("plantilla") != "cine":
             add("papel", cuts[i] - 0.05, 0.8)
         if sc.get("ambiente") == "estadio" or (story.get("plantilla") == "cine" and sc.get("ambiente") != "no"):

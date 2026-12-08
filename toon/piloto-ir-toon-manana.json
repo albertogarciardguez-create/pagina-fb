@@ -1,0 +1,559 @@
+{
+ "id": "piloto-ir-toon-manana",
+ "plantilla": "toon",
+ "marca": "impulso",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "tts_respaldo": "kokoro",
+ "gancho": "Perdió un año\npor <em>una palabra</em>",
+ "clave": [
+  "año",
+  "palabra",
+  "negocio",
+  "teléfono",
+  "mañana",
+  "diciembre",
+  "metas",
+  "empezó"
+ ],
+ "pausaEscena": 0.35,
+ "pausaFrase": 0.25,
+ "inicio": 0.3,
+ "cola": 1.0,
+ "post": "Perdió un año entero por una sola palabra: mañana.\n\n¿Y tú, qué llevas un año posponiendo?",
+ "hashtags": [
+  "#Motivacion",
+  "#Disciplina",
+  "#ImpulsoReal"
+ ],
+ "scenes": [
+  {
+   "say": "Este hombre perdió un año entero… por una sola palabra.",
+   "fondo": "cuarto",
+   "luz": "madrugada",
+   "mus": "menor",
+   "cam": {
+    "z": 1.25,
+    "x": 540,
+    "y": 1230
+   },
+   "cam2": {
+    "z": 1.42,
+    "x": 470,
+    "y": 1250
+   },
+   "props": [
+    {
+     "k": "cama",
+     "x": 640,
+     "y": 1450
+    },
+    {
+     "k": "buro",
+     "x": 235,
+     "y": 1450
+    },
+    {
+     "k": "alarma",
+     "x": 235,
+     "y": 1280,
+     "suena": {
+      "t": 0,
+      "dur": 1.75
+     }
+    },
+    {
+     "k": "cobija",
+     "x": 640,
+     "y": 1450,
+     "capa": 2
+    }
+   ],
+   "act": [
+    {
+     "q": "andres",
+     "x": 780,
+     "y": 1500,
+     "pose": "acostado",
+     "emo": "dormido",
+     "cambios": [
+      {
+       "s": 0,
+       "at": 0.35,
+       "emo": "cansado",
+       "pose": "apaga"
+      },
+      {
+       "s": 0,
+       "at": 0.75,
+       "pose": "acostado",
+       "emo": "cansado"
+      }
+     ]
+    }
+   ],
+   "globos": [
+    {
+     "t": "5 minutos más…",
+     "de": "andres",
+     "s": 0,
+     "at": 0.72,
+     "dur": 2.2,
+     "dx": 120,
+     "dy": -40,
+     "pensamiento": true,
+     "size": 46,
+     "col": "#3A3A3A"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "alarma",
+     "t": 0,
+     "s": 0,
+     "at": 0,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "say": "Quería empezar su propio negocio. Pero primero… el teléfono.",
+   "fondo": "sala",
+   "luz": "noche",
+   "mus": "menor",
+   "cam": {
+    "z": 1.25,
+    "x": 560,
+    "y": 1100
+   },
+   "cam2": {
+    "z": 1.45,
+    "x": 560,
+    "y": 1060
+   },
+   "props": [
+    {
+     "k": "mesa",
+     "x": 540,
+     "y": 1560,
+     "w": 420,
+     "capa": 2
+    },
+    {
+     "k": "laptop",
+     "x": 470,
+     "y": 1410,
+     "texto": "MI NEGOCIO",
+     "capa": 3
+    }
+   ],
+   "act": [
+    {
+     "q": "andres",
+     "x": 560,
+     "y": 1360,
+     "pose": "sentado",
+     "emo": "neutro",
+     "mira": [
+      -0.6,
+      0.5
+     ],
+     "cambios": [
+      {
+       "s": 1,
+       "at": 0.0,
+       "pose": "sentado_telefono",
+       "objeto": "telefono",
+       "emo": "feliz",
+       "mira": [
+        0,
+        0.8
+       ],
+       "anim": "desliza"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "vibra",
+     "s": 1,
+     "at": 0,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Y cada noche se decía lo mismo: mañana empiezo.",
+   "fondo": "sala",
+   "luz": "noche",
+   "mus": "menor",
+   "cam": {
+    "z": 1.7,
+    "x": 560,
+    "y": 1000
+   },
+   "cam2": {
+    "z": 1.85,
+    "x": 560,
+    "y": 980
+   },
+   "props": [
+    {
+     "k": "mesa",
+     "x": 540,
+     "y": 1560,
+     "w": 420,
+     "capa": 2
+    },
+    {
+     "k": "laptop",
+     "x": 470,
+     "y": 1410,
+     "texto": "MI NEGOCIO",
+     "capa": 3,
+     "on": false
+    }
+   ],
+   "act": [
+    {
+     "q": "andres",
+     "x": 560,
+     "y": 1360,
+     "pose": "sentado_telefono",
+     "objeto": "telefono",
+     "emo": "cansado",
+     "mira": [
+      0,
+      0.8
+     ],
+     "anim": "desliza",
+     "habla": {
+      "s": 0,
+      "at": 0.6,
+      "dur": 1.4
+     }
+    }
+   ],
+   "globos": [
+    {
+     "t": "Mañana empiezo",
+     "de": "andres",
+     "s": 0,
+     "at": 0.58,
+     "dur": 2.0,
+     "size": 52
+    }
+   ]
+  },
+  {
+   "say": "Enero… marzo… julio… diciembre.",
+   "fondo": "cuarto",
+   "luz": "dia",
+   "mus": "foso",
+   "clave_t": 1,
+   "cam": {
+    "z": 1.15,
+    "x": 540,
+    "y": 1050
+   },
+   "cam2": {
+    "z": 1.4,
+    "x": 600,
+    "y": 1000
+   },
+   "props": [
+    {
+     "k": "calendario",
+     "x": 700,
+     "y": 900,
+     "pasa": {
+      "s": 0,
+      "at": 0,
+      "dur": 3.0,
+      "claves": [
+       [
+        0,
+        0
+       ],
+       [
+        0.27,
+        2
+       ],
+       [
+        0.55,
+        6
+       ],
+       [
+        0.8,
+        11
+       ]
+      ]
+     },
+     "tacha": true,
+     "anio": "2026",
+     "s_": 1.15
+    }
+   ],
+   "act": [
+    {
+     "q": "andres",
+     "x": 300,
+     "y": 1520,
+     "pose": "telefono",
+     "objeto": "telefono",
+     "emo": "neutro",
+     "mira": [
+      0,
+      0.8
+     ],
+     "anim": "desliza",
+     "cambios": [
+      {
+       "s": 0,
+       "at": 0.8,
+       "pose": "parado",
+       "objeto": null,
+       "emo": "preocupado",
+       "mira": [
+        1,
+        -0.4
+       ],
+       "gira": 0.6,
+       "anim": null
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.5
+    },
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.35,
+     "g": 0.5
+    },
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    },
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.85,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Un día encontró su lista de metas… y no había cumplido ni una.",
+   "fondo": "cuarto",
+   "luz": "noche",
+   "mus": "menor",
+   "cam": {
+    "z": 1.3,
+    "x": 560,
+    "y": 1150
+   },
+   "cam2": {
+    "z": 1.5,
+    "x": 520,
+    "y": 1120
+   },
+   "props": [
+    {
+     "k": "cama",
+     "x": 640,
+     "y": 1450
+    },
+    {
+     "k": "lista",
+     "x": 300,
+     "y": 1000,
+     "titulo": "METAS 2026",
+     "items": [
+      "Mi negocio",
+      "Hacer ejercicio",
+      "Leer 12 libros",
+      "Ahorrar"
+     ],
+     "aparece": {
+      "s": 0,
+      "at": 0.1
+     },
+     "s_": 1.0
+    }
+   ],
+   "act": [
+    {
+     "q": "andres",
+     "x": 620,
+     "y": 1420,
+     "pose": "sentado",
+     "emo": "sorpresa",
+     "mira": [
+      -1,
+      -0.3
+     ],
+     "gira": -0.5,
+     "cambios": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "pose": "sentado_manos_cabeza",
+       "emo": "triste",
+       "mira": [
+        0,
+        0.7
+       ],
+       "gira": 0
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Esa noche no dijo mañana. Dejó el teléfono…",
+   "fondo": "cuarto",
+   "luz": "noche",
+   "mus": "mayor",
+   "luzCalida": [
+    540,
+    1000
+   ],
+   "cam": {
+    "z": 1.6,
+    "x": 540,
+    "y": 1020
+   },
+   "cam2": {
+    "z": 1.35,
+    "x": 540,
+    "y": 1080
+   },
+   "props": [
+    {
+     "k": "buro",
+     "x": 800,
+     "y": 1450
+    },
+    {
+     "k": "telefono",
+     "x": 800,
+     "y": 1300,
+     "on": false,
+     "aparece": {
+      "s": 1,
+      "at": 0.55
+     }
+    }
+   ],
+   "act": [
+    {
+     "q": "andres",
+     "x": 540,
+     "y": 1520,
+     "pose": "triste",
+     "emo": "pensativo",
+     "cambios": [
+      {
+       "s": 0,
+       "at": 0.45,
+       "pose": "firme",
+       "emo": "decidido",
+       "mira": [
+        0,
+        0
+       ]
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "senala",
+       "emo": "decidido",
+       "mira": [
+        1,
+        0.4
+       ],
+       "gira": 0.5
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.55,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "…y al día siguiente, empezó.",
+   "fondo": "calle",
+   "luz": "amanecer",
+   "avanza": true,
+   "mus": "mayor",
+   "cam": {
+    "z": 1.2,
+    "x": 540,
+    "y": 1150
+   },
+   "cam2": {
+    "z": 1.3,
+    "x": 560,
+    "y": 1130
+   },
+   "act": [
+    {
+     "q": "andres",
+     "x": 380,
+     "y": 1650,
+     "vista": "perfil",
+     "anim": "corre",
+     "emo": "decidido",
+     "cfg": {
+      "ropa": "playera",
+      "c": "#FF6A3D",
+      "c2": "#E0582F",
+      "pantalon": "#1E2228",
+      "zapatos": "#F2F2F2"
+     },
+     "mov": {
+      "a": [
+       700,
+       1600
+      ],
+      "t": 0,
+      "dur": 3,
+      "lineal": true
+     },
+     "esc": 1.25
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Y tú, qué llevas un año posponiendo?",
+   "q": "¿Y TÚ, QUÉ LLEVAS\nUN AÑO POSPONIENDO?",
+   "mus": "mayor"
+  }
+ ],
+ "gancho_dur": 1.8
+}

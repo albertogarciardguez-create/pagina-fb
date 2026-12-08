@@ -1,0 +1,482 @@
+{
+ "id": "piloto-sf-toon-penal",
+ "plantilla": "toon",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "tts_respaldo": "kokoro",
+ "gancho": "Lo que ve un portero\nantes de <em>un penal</em>",
+ "clave": [
+  "portero",
+  "pies",
+  "cadera",
+  "apoyo",
+  "pista",
+  "leyó",
+  "lado"
+ ],
+ "aviso": "RECREACIÓN ILUSTRATIVA",
+ "pausaEscena": 0.35,
+ "pausaFrase": 0.25,
+ "inicio": 0.3,
+ "cola": 1.0,
+ "post": "Un penal no se adivina: se lee. Mira lo que observa un portero antes del disparo 🧤⚽\n\n¿Tú esperas al tiro o eliges un lado?",
+ "hashtags": [
+  "#Futbol",
+  "#Porteros",
+  "#SeñorFútbol"
+ ],
+ "scenes": [
+  {
+   "say": "Esto es lo que ve un portero… antes de un penal.",
+   "fondo": "arco",
+   "mus": "foso",
+   "ambiente": "estadio",
+   "cam": {
+    "z": 1.55,
+    "x": 540,
+    "y": 900
+   },
+   "cam2": {
+    "z": 1.85,
+    "x": 540,
+    "y": 860
+   },
+   "act": [
+    {
+     "q": "portero",
+     "id": "portero",
+     "x": 540,
+     "y": 1500,
+     "pose": "listo_portero",
+     "emo": "concentrado",
+     "mira": [
+      0,
+      0
+     ],
+     "cambios": [
+      {
+       "s": 0,
+       "at": 0.55,
+       "emo": "decidido"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "latido",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.6
+    },
+    {
+     "k": "silbato",
+     "s": 0,
+     "at": 0.85,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "El delantero acomoda el balón. Pero el portero no lo mira a él… le mira los pies.",
+   "fondo": "cancha",
+   "punto": true,
+   "mus": "foso",
+   "cam": {
+    "z": 1.1,
+    "x": 540,
+    "y": 1250
+   },
+   "cam2": {
+    "z": 1.32,
+    "x": 560,
+    "y": 1380
+   },
+   "props": [
+    {
+     "k": "balon",
+     "x": 540,
+     "y": 1660,
+     "aparece": {
+      "s": 0,
+      "at": 0.55
+     }
+    }
+   ],
+   "act": [
+    {
+     "q": "portero",
+     "id": "portero",
+     "x": 540,
+     "y": 1060,
+     "esc": 0.52,
+     "pose": "listo_portero",
+     "emo": "concentrado",
+     "capa": 0
+    },
+    {
+     "q": "delantero",
+     "id": "delantero",
+     "x": 640,
+     "y": 1700,
+     "vista": "perfil",
+     "dir": -1,
+     "pose": "agachado",
+     "emo": "confiado",
+     "cambios": [
+      {
+       "s": 0,
+       "at": 0.8,
+       "pose": "parado"
+      }
+     ]
+    }
+   ],
+   "marcas": [
+    {
+     "t": "SUS PIES",
+     "de": "delantero.pieL",
+     "s": 1,
+     "at": 0.62,
+     "dur": 1.8,
+     "r": 60,
+     "lado": 1
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.55,
+     "g": 0.4
+    }
+   ],
+   "ambiente": "estadio"
+  },
+  {
+   "say": "Se miran. Ninguno quiere mostrar su lado.",
+   "fondo": "arco",
+   "mus": "foso",
+   "cam": {
+    "z": 2.0,
+    "x": 540,
+    "y": 820
+   },
+   "cam2": {
+    "z": 2.2,
+    "x": 540,
+    "y": 800
+   },
+   "act": [
+    {
+     "q": "delantero",
+     "id": "delantero",
+     "x": 540,
+     "y": 1500,
+     "pose": "manos_cintura",
+     "emo": "confiado",
+     "mira": [
+      0,
+      0
+     ],
+     "cambios": [
+      {
+       "s": 1,
+       "at": 0.0,
+       "emo": "concentrado",
+       "mira": [
+        -0.6,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "latido",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.7
+    },
+    {
+     "k": "latido",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.7
+    }
+   ],
+   "ambiente": "estadio"
+  },
+  {
+   "say": "Arranca la carrera. La cadera se abre… y el pie de apoyo apunta a un lado. Ahí está la pista.",
+   "fondo": "cancha",
+   "porteria": false,
+   "mus": "foso",
+   "lento": {
+    "s": 1,
+    "at": 0.0,
+    "dur": 3.2
+   },
+   "cam": {
+    "z": 1.0,
+    "x": 540,
+    "y": 1100
+   },
+   "cam2": {
+    "z": 1.12,
+    "x": 540,
+    "y": 1150
+   },
+   "tinte": "rgba(10,30,20,.12)",
+   "props": [
+    {
+     "k": "balon",
+     "x": 545,
+     "y": 1450,
+     "s_": 0.8
+    },
+    {
+     "k": "guantes",
+     "x": 540,
+     "y": 1820,
+     "capa": 3
+    }
+   ],
+   "act": [
+    {
+     "q": "delantero",
+     "id": "delantero",
+     "x": 830,
+     "y": 1000,
+     "esc": 0.5,
+     "pose": "parado",
+     "emo": "concentrado",
+     "corre": true,
+     "vel": 0.8,
+     "mov": [
+      {
+       "a": [
+        640,
+        1410
+       ],
+       "s": 0,
+       "at": 0.05,
+       "dur": 3.8,
+       "esc": 0.95
+      }
+     ],
+     "cambios": [
+      {
+       "s": 1,
+       "at": 0.0,
+       "anim": "corre"
+      }
+     ]
+    }
+   ],
+   "marcas": [
+    {
+     "t": "CADERA ABIERTA",
+     "de": "delantero.cadera",
+     "s": 1,
+     "at": 0.1,
+     "dur": 2.0,
+     "r": 80,
+     "lado": -1
+    },
+    {
+     "t": "PIE DE APOYO",
+     "de": "delantero.pieL",
+     "s": 1,
+     "at": 0.55,
+     "dur": 2.4,
+     "r": 60,
+     "lado": -1
+    }
+   ],
+   "sfx": [
+    {
+     "k": "latido",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.6
+    },
+    {
+     "k": "latido",
+     "s": 2,
+     "at": 0.1,
+     "g": 0.8
+    }
+   ],
+   "ambiente": "estadio"
+  },
+  {
+   "say": "Dispara… ¡y el portero ya iba!",
+   "fondo": "cancha",
+   "punto": true,
+   "mus": "foso",
+   "corte": true,
+   "cam": {
+    "z": 1.05,
+    "x": 540,
+    "y": 1250
+   },
+   "cam2": {
+    "z": 1.3,
+    "x": 470,
+    "y": 1080
+   },
+   "flash": {
+    "s": 0,
+    "at": 1.0
+   },
+   "temblor": {
+    "s": 0,
+    "at": 1.0,
+    "dur": 0.4
+   },
+   "props": [
+    {
+     "k": "balon",
+     "x": 545,
+     "y": 1665,
+     "vuela": {
+      "a": [
+       300,
+       900
+      ],
+      "s": 0,
+      "at": 0.25,
+      "dur": 0.55,
+      "alto": 120,
+      "esc2": 0.42
+     },
+     "rebota": [
+      -140,
+      200
+     ]
+    }
+   ],
+   "act": [
+    {
+     "q": "portero",
+     "id": "portero",
+     "x": 540,
+     "y": 1060,
+     "esc": 0.52,
+     "pose": "listo_portero",
+     "emo": "concentrado",
+     "capa": 0,
+     "cambios": [
+      {
+       "s": 0,
+       "at": 0.2,
+       "pose": "estirada",
+       "emo": "decidido"
+      }
+     ],
+     "estira": {
+      "s": 0,
+      "at": 0.2,
+      "dur": 0.45,
+      "lado": -1,
+      "mueve": -220
+     }
+    },
+    {
+     "q": "delantero",
+     "id": "delantero",
+     "x": 650,
+     "y": 1720,
+     "vista": "perfil",
+     "dir": -1,
+     "pose": "patea",
+     "emo": "decidido",
+     "patea": {
+      "s": 0,
+      "at": 0.0,
+      "dur": 0.5
+     },
+     "cambios": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "frustrado",
+       "emo": "sorpresa",
+       "vista": "frente"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.22,
+     "g": 0.9
+    },
+    {
+     "k": "manos",
+     "s": 0,
+     "at": 1.0,
+     "g": 0.9
+    }
+   ],
+   "ambiente": "estadio"
+  },
+  {
+   "say": "¡Atajada! No lo adivinó: lo leyó.",
+   "fondo": "estadio",
+   "salta": true,
+   "mus": "mayor",
+   "cam": {
+    "z": 1.3,
+    "x": 540,
+    "y": 1150
+   },
+   "cam2": {
+    "z": 1.15,
+    "x": 540,
+    "y": 1180
+   },
+   "act": [
+    {
+     "q": "portero",
+     "id": "portero",
+     "x": 400,
+     "y": 1560,
+     "pose": "celebra",
+     "emo": "euforia",
+     "anim": "celebra"
+    },
+    {
+     "q": "delantero",
+     "id": "delantero",
+     "x": 830,
+     "y": 1500,
+     "esc": 0.8,
+     "pose": "frustrado",
+     "emo": "frustrado",
+     "capa": 0
+    }
+   ],
+   "sfx": [
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0.0,
+     "g": 0.9
+    }
+   ],
+   "ambiente": "estadio"
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Tú esperas al tiro… o eliges un lado?",
+   "q": "¿TÚ ESPERAS AL TIRO\nO ELIGES UN LADO?",
+   "mus": "mayor"
+  }
+ ]
+}
