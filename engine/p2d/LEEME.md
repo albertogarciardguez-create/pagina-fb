@@ -1,0 +1,80 @@
+# Plantilla "personas" — animación 2D con personajes humanos
+
+Sistema para producir reels de Impulso Real y Señor Fútbol con personajes 2D expresivos, sin APIs de pago.
+Se conecta al motor que ya existía (`engine/build_diorama.py`): la voz, la alineación, la música generada,
+los efectos, el gancho de portada (`gancho.py`), `post.txt` y la publicación por `cola/` funcionan igual.
+
+```bash
+python3 engine/build_diorama.py diorama/piloto-ir-manana-2d.json --preview   # salida/<id>/revision.png + cuadro0.jpg (segundos)
+python3 engine/build_diorama.py diorama/piloto-ir-manana-2d.json             # MP4 1080×1920, 30 fps, H.264 + AAC (~3–5 min en la nube)
+python3 engine/producir.py                                                    # en la Mac: renderiza lo que esté en cola/ para hoy, sin Claude
+```
+
+## Archivos
+
+| Archivo | Qué tiene |
+|---|---|
+| `engine/personas.html` | La plantilla: cámara, capas, subtítulos estilo referencia, globos, chips, análisis (flechas, círculos, pausa), cámara lenta, destello, pantalla dividida, transiciones y cierre de marca (carnero de IR o logo de SF). |
+| `engine/p2d/rig.js` | Personajes por capas y articulaciones, biblioteca de personajes, expresiones, poses y ciclos (caminar, correr). |
+| `engine/p2d/fondos.js` | Escenarios y utilería. |
+| `diorama/piloto-ir-manana-2d.json` | Piloto Impulso Real (ejemplo completo). |
+| `diorama/piloto-sf-penal-2d.json` | Piloto Señor Fútbol (ejemplo completo, con pantalla dividida y pausa de análisis). |
+
+## Personajes (`"p"`)
+
+Impulso Real: `daniel` (protagonista, sudadera azul), `sofia`, `ernesto` (mayor, lentes y barba), `lucia`, `marco` (jefe, traje), `ana`, `nino`.
+Señor Fútbol: `jugador`, `portero`, `entrenador`, `arbitro`, `aficionado`, `periodista`, `suplente`, `rival`.
+Cada uno se puede ajustar sin tocar código con `"cambia": {"ropa": {"t": "playera", "c": "#FF6A3D"}}` (tipos de ropa: playera, camisa, sudadera, saco, jersey, portero, pechera; peinados: corto, peinado, largo, coleta, rizado, rapado, calvo; también `barba` 0–1, `lentes`, `guantes`, `medias`, `num`).
+
+Capas de cada personaje: pierna lejana, brazo lejano, torso, pierna cercana, brazo cercano, cuello y cabeza (orejas, cara, ojos con párpados y brillo, cejas, nariz, mejillas, barba, boca, pelo de atrás y de enfrente). Articulaciones: hombro, codo, cadera, rodilla y cuello. Vistas: frente (`"v": 0`), lado (`"v": 1` con `"dir": 1/-1`) y espalda (`"esp": true`, con número en la camiseta).
+
+## Expresiones (`"cara"`)
+
+neutral, feliz, muyfeliz, triste, sorpresa, preocupado, frustrado, enojado, determinado, cansado, concentrado, dormido, asustado, grito.
+Parpadeo automático, mirada (`"mira": [x, y]` de −1 a 1) y boca que habla (`"habla": true` en una acción).
+
+## Poses y movimientos (`"pose"`)
+
+De pie: pie, relajado, brazos_cruzados, manos_cadera, telefono, telefono2, pie_tel, saludar, senalar, manos_cabeza, puno, celebrar, encoger, pensar.
+Sentado: sentado, sentado_frente, sentado_telefono, sentado_encorvado, sentado_borde, sentado_borde_tel, escribir. Otras: agachado, acostado.
+Fútbol: portero_listo, lanzarse_izq, lanzarse_der, carrera_tiro, patear, apoyo_frente.
+Ciclos: caminar y correr salen solos cuando una acción mueve al personaje (`"x"` destino; `"corre": true` para correr). Saltos con `"salto"` (px). Una pose también puede ir escrita a mano: `{"ad": [hombro, codo], "pi": [cadera, rodilla], "lean", "hd", "hy", "rot"}`.
+
+## Escenarios (`"fondo"`)
+
+Impulso Real: habitacion, escritorio, sala, cocina, calle, oficina, gimnasio, cafeteria, escuela, transporte, empresa, juntas.
+Señor Fútbol: estadio, cancha_lado, porteria_frente, porteria_atras, vestidor, tunel, gradas, prensa, entrenamiento.
+Opciones en `"fondoOpc"`: `luz` (noche, amanecer, dia, atardecer, tarde), `ciclo` (segundos por día: ventanas que pasan de día a noche), `salta` (afición saltando), `porteriaX`, `puntoX`.
+
+## Utilería (`"props"`)
+
+alarma (`suena`), laptop (`texto`, `on`), telefono_mesa, calendario (`mes`, o `de`/`a` para que los meses se arranquen), lista (`titulo`, `items`, `checks`), nota (`t`, `c`, `caeEn`), notif (`t`, `ic`, `col`), reloj (`vel`, `hora`), tenis, puerta (`abierta`), balon (`radio`), taza, texto, silla (`alto`, `dir`), cobija, mesa, mesa_centro, gota, estela, cono.
+Cada prop acepta `x`, `y`, `s_` (escala), `rot`, `gira`, `capa` (`fondo` o `frente`), aparición con `{s, at}` o `{r}`, `hasta`, y `mov` `{x, y, s_, dur, arco, lineal}` para moverlo.
+
+## Esquema de una escena
+
+```json
+{"say": "Lo que dice la voz.", "fondo": "habitacion", "fondoOpc": {"luz": "noche"},
+ "cam": {"x": 540, "y": 1100, "z": 1.4}, "cam2": {"x": 600, "y": 1080, "z": 1.6},
+ "camSteps": [{"s": 1, "at": 0.2, "cam": {"x": 900, "y": 950, "z": 2.2}, "dur": 0.8}],
+ "actores": [{"id": "d", "p": "daniel", "x": 400, "y": 1500, "v": 1, "dir": 1, "pose": "pie", "cara": "neutral",
+              "acc": [{"s": 0, "at": 0.5, "x": 700, "dur": 1.2}, {"s": 1, "at": 0, "pose": "manos_cabeza", "cara": "triste"}]}],
+ "props": [{"k": "alarma", "x": 815, "y": 1300, "suena": true, "hasta": {"r": 1.2}}],
+ "globos": [{"de": "d", "t": "Mañana…", "s": 0, "at": 0.2, "piensa": true}],
+ "chips": [{"t": "0 de 3", "y": 1600, "s": 1, "at": 0.5}],
+ "flechas": [{"de": [580, 1180], "a": [460, 1130], "s": 0, "at": 0.6}], "circulos": [{"x": 580, "y": 1180, "r": 38}],
+ "pausa": {"s": 0, "at": 0.4}, "lento": {...}, "flash": {...}, "tiembla": {...},
+ "split": {"arriba": {"x": 300, "y": 1040, "z": 3}, "abajo": {"x": 1200, "y": 1075, "z": 3}},
+ "resalta": ["palabra", "clave"], "subY": 300, "trans": "fundido|barrido|corte", "tono": "rgba(255,150,70,.35)",
+ "mus": "foso|menor|mayor", "nivel": 1, "gap": 0.4, "sfx": [{"k": "tick", "s": 0, "at": 0.1}]}
+```
+
+Tiempos: `{"s": n, "at": 0–1}` = oración n de la escena y fracción de esa oración (se sincroniza con la voz), `{"r": seg}` = segundos desde el inicio de la escena, `{"fin": seg}` = segundos antes del final.
+El mundo mide en px: el piso está en `y = 1500`; a cámara `z = 1` se ve un cuadro de 1080×1920 centrado en `(x, y)`.
+
+## Reglas de estilo (de la referencia)
+
+- Subtítulos arriba, 2–4 palabras, lo dicho en blanco, lo que falta en gris, palabras clave en recuadro del color de la marca (`resalta`).
+- Una idea por escena, cámara siempre en movimiento, pocos cortes duros: se cambia de plano con acercamientos, paneos y pantalla dividida.
+- Los objetos cuentan la historia (alarma, notas que se caen, notificaciones, calendario, lista): nada de diapositivas con frases.
+- Gancho visual en el segundo 0 y campo `"gancho"` para la portada; cierre con pregunta natural y la marca.

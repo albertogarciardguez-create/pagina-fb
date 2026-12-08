@@ -1,0 +1,1034 @@
+{
+ "id": "piloto-ir-manana-2d",
+ "titulo": "El hombre que perdió un año diciendo mañana",
+ "plantilla": "personas",
+ "marca": "impulso",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-3Hz",
+ "voice": "em_alex",
+ "speed": 1.0,
+ "pausaFrase": 0.4,
+ "pausaEscena": 0.45,
+ "inicio": 0.2,
+ "cola": 3.0,
+ "gancho": "Perdió un año\npor una sola <em>palabra</em>",
+ "gancho_dur": 2.3,
+ "scenes": [
+  {
+   "say": "Daniel perdió un año completo… por una sola palabra.",
+   "fondo": "habitacion",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "subY": 1560,
+   "resalta": [
+    "año",
+    "palabra"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1180,
+    "z": 1.4
+   },
+   "cam2": {
+    "x": 600,
+    "y": 1170,
+    "z": 1.6
+   },
+   "mus": "foso",
+   "nivel": 0.8,
+   "props": [
+    {
+     "k": "alarma",
+     "x": 815,
+     "y": 1300,
+     "s_": 0.75,
+     "suena": true,
+     "hasta": {
+      "r": 1.25
+     }
+    },
+    {
+     "k": "alarma",
+     "x": 815,
+     "y": 1300,
+     "s_": 0.75,
+     "r": 1.25
+    },
+    {
+     "k": "cobija",
+     "x": -40,
+     "y": 1330,
+     "w": 560,
+     "h": 105,
+     "c": "#B5553F",
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 430,
+     "y": 1484,
+     "pose": {
+      "rot": 1.5708,
+      "ai": [
+       0.2,
+       0.2
+      ],
+      "ad": [
+       0.25,
+       0.35
+      ]
+     },
+     "cara": "dormido",
+     "acc": [
+      {
+       "r": 0.55,
+       "pose": {
+        "rot": 1.5708,
+        "ai": [
+         0.2,
+         0.2
+        ],
+        "ad": [
+         2.9,
+         0.12
+        ]
+       },
+       "dur": 0.45,
+       "cara": "frustrado"
+      },
+      {
+       "r": 1.35,
+       "cara": "cansado",
+       "mira": [
+        1,
+        -0.4
+       ]
+      },
+      {
+       "r": 1.7,
+       "pose": {
+        "rot": 1.5708,
+        "ai": [
+         0.2,
+         0.2
+        ],
+        "ad": [
+         0.3,
+         0.4
+        ]
+       },
+       "dur": 0.5
+      },
+      {
+       "r": 2.3,
+       "cara": "dormido"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.12,
+     "g": 0.7
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.24,
+     "g": 0.7
+    },
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.38,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Mañana voy al gimnasio. Mañana empiezo el curso. Mañana ahorro.",
+   "fondo": "habitacion",
+   "fondoOpc": {
+    "luz": "amanecer"
+   },
+   "resalta": [
+    "mañana"
+   ],
+   "cam": {
+    "x": 400,
+    "y": 1040,
+    "z": 1.55
+   },
+   "cam2": {
+    "x": 420,
+    "y": 1080,
+    "z": 1.7
+   },
+   "mus": "foso",
+   "trans": "fundido",
+   "props": [
+    {
+     "k": "nota",
+     "x": 170,
+     "y": 830,
+     "t": "GYM",
+     "rot": -0.08,
+     "c": "#FFD45A",
+     "r": -1,
+     "caeEn": {
+      "s": 0,
+      "at": 0.95
+     }
+    },
+    {
+     "k": "nota",
+     "x": 330,
+     "y": 780,
+     "t": "CURSO",
+     "rot": 0.06,
+     "c": "#7FD6A8",
+     "r": -1,
+     "caeEn": {
+      "s": 1,
+      "at": 0.95
+     }
+    },
+    {
+     "k": "nota",
+     "x": 470,
+     "y": 840,
+     "t": "AHORRAR",
+     "size": 24,
+     "rot": -0.04,
+     "c": "#FF9A7A",
+     "r": -1,
+     "caeEn": {
+      "s": 2,
+      "at": 0.95
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 520,
+     "y": 1500,
+     "pose": "sentado_borde_tel",
+     "obj": "telefono",
+     "mira": [
+      0.4,
+      1
+     ],
+     "cara": "neutral",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.0,
+       "mira": [
+        1,
+        -1
+       ],
+       "cara": "concentrado",
+       "dur": 0.3,
+       "pose": {
+        "hy": -75,
+        "pi": [
+         1.2,
+         -1.2
+        ],
+        "pd": [
+         1.15,
+         -1.15
+        ],
+        "ai": [
+         0.6,
+         -0.9
+        ],
+        "ad": [
+         0.5,
+         1.9
+        ],
+        "hd": -0.1
+       }
+      },
+      {
+       "s": 0,
+       "at": 0.75,
+       "mira": [
+        0.4,
+        1
+       ],
+       "cara": "neutral",
+       "pose": "sentado_borde_tel"
+      },
+      {
+       "s": 1,
+       "at": 0.0,
+       "mira": [
+        1,
+        -1
+       ],
+       "pose": {
+        "hy": -75,
+        "pi": [
+         1.2,
+         -1.2
+        ],
+        "pd": [
+         1.15,
+         -1.15
+        ],
+        "ai": [
+         0.9,
+         -1.6
+        ],
+        "ad": [
+         0.5,
+         1.9
+        ],
+        "hd": -0.1
+       },
+       "dur": 0.3,
+       "cara": "cansado"
+      },
+      {
+       "s": 1,
+       "at": 0.6,
+       "pose": "sentado_borde_tel",
+       "mira": [
+        0.4,
+        1
+       ],
+       "dur": 0.35,
+       "cara": "neutral"
+      },
+      {
+       "s": 2,
+       "at": 0.0,
+       "mira": [
+        1,
+        -1
+       ],
+       "cara": "cansado",
+       "pose": {
+        "hy": -75,
+        "pi": [
+         1.2,
+         -1.2
+        ],
+        "pd": [
+         1.15,
+         -1.15
+        ],
+        "ai": [
+         0.6,
+         -0.9
+        ],
+        "ad": [
+         0.5,
+         1.9
+        ],
+        "hd": -0.1
+       }
+      },
+      {
+       "s": 2,
+       "at": 0.7,
+       "mira": [
+        0.4,
+        1
+       ],
+       "cara": "feliz",
+       "pose": "sentado_borde_tel"
+      }
+     ],
+     "v": 1,
+     "dir": -1
+    }
+   ],
+   "globos": [
+    {
+     "de": "d",
+     "t": "Mañana…",
+     "s": 0,
+     "at": 0.2,
+     "hasta": {
+      "s": 2,
+      "at": 1
+     },
+     "piensa": true,
+     "dx": 60,
+     "lado": 1.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.9,
+     "g": 0.4
+    },
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0.9,
+     "g": 0.4
+    },
+    {
+     "k": "papel",
+     "s": 2,
+     "at": 0.9,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Abría el curso… y a los dos minutos, ya estaba en el teléfono.",
+   "fondo": "escritorio",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "resalta": [
+    "curso",
+    "teléfono"
+   ],
+   "cam": {
+    "x": 620,
+    "y": 1120,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 600,
+    "y": 1080,
+    "z": 1.6
+   },
+   "mus": "foso",
+   "trans": "barrido",
+   "props": [
+    {
+     "k": "silla",
+     "x": 450,
+     "y": 1500,
+     "dir": 1,
+     "alto": 140
+    },
+    {
+     "k": "laptop",
+     "x": 800,
+     "y": 1240,
+     "texto": "CURSO · LECCIÓN 1"
+    },
+    {
+     "k": "reloj",
+     "x": 360,
+     "y": 860,
+     "s_": 0.8,
+     "vel": 0.05,
+     "hora": 9
+    },
+    {
+     "k": "notif",
+     "x": 760,
+     "y": 900,
+     "t": "+12",
+     "ic": "♥",
+     "col": "#FF3B5C",
+     "s": 0,
+     "at": 0.95,
+     "fade": true
+    },
+    {
+     "k": "notif",
+     "x": 380,
+     "y": 780,
+     "t": "+37",
+     "ic": "▶",
+     "col": "#FF6A3D",
+     "s": 0,
+     "at": 1.0,
+     "r": 4.1,
+     "fade": true
+    },
+    {
+     "k": "notif",
+     "x": 820,
+     "y": 700,
+     "t": "+99",
+     "ic": "✉",
+     "col": "#3BA9FF",
+     "r": 4.5,
+     "fade": true
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 470,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "escribir",
+     "cara": "concentrado",
+     "mira": [
+      1,
+      0.3
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.55,
+       "cara": "cansado",
+       "pose": {
+        "hy": -118,
+        "lean": -0.05,
+        "pi": [
+         1.5,
+         -1.5
+        ],
+        "pd": [
+         1.45,
+         -1.45
+        ],
+        "ai": [
+         0.5,
+         -0.6
+        ],
+        "ad": [
+         0.45,
+         -0.6
+        ]
+       },
+       "dur": 0.4
+      },
+      {
+       "s": 0,
+       "at": 0.95,
+       "obj": "telefono",
+       "pose": {
+        "hy": -118,
+        "lean": 0.12,
+        "hd": 0.3,
+        "pi": [
+         1.5,
+         -1.5
+        ],
+        "pd": [
+         1.45,
+         -1.45
+        ],
+        "ai": [
+         0.5,
+         -0.6
+        ],
+        "ad": [
+         0.5,
+         1.95
+        ]
+       },
+       "dur": 0.35,
+       "cara": "feliz",
+       "mira": [
+        0.6,
+        0.8
+       ]
+      }
+     ]
+    }
+   ],
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.95,
+     "cam": {
+      "x": 590,
+      "y": 1000,
+      "z": 1.85
+     },
+     "dur": 1.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.97,
+     "g": 0.6
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 1.0,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Así se le fueron enero… mayo… septiembre.",
+   "fondo": "sala",
+   "fondoOpc": {
+    "ciclo": 0.9
+   },
+   "resalta": [
+    "enero",
+    "mayo",
+    "septiembre"
+   ],
+   "cam": {
+    "x": 1080,
+    "y": 960,
+    "z": 1.5
+   },
+   "cam2": {
+    "x": 740,
+    "y": 1080,
+    "z": 1.3
+   },
+   "mus": "menor",
+   "trans": "fundido",
+   "props": [
+    {
+     "k": "calendario",
+     "x": 1120,
+     "y": 1000,
+     "s_": 0.9,
+     "de": 0,
+     "a": 10,
+     "curva": 1.2
+    },
+    {
+     "k": "mesa_centro",
+     "x": 640,
+     "y": 1530,
+     "w": 520,
+     "capa": "frente",
+     "alto": 250
+    },
+    {
+     "k": "telefono_mesa",
+     "x": 560,
+     "y": 1280,
+     "capa": "frente",
+     "boca_arriba": true
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 640,
+     "y": 1376,
+     "pose": "sentado_telefono",
+     "obj": "telefono",
+     "mira": [
+      0.2,
+      1
+     ],
+     "cara": "neutral",
+     "barba": 0,
+     "acc": [
+      {
+       "r": 0,
+       "barba": 0.85,
+       "dur": 4.5
+      },
+      {
+       "s": 0,
+       "at": 0.4,
+       "cara": "cansado"
+      },
+      {
+       "s": 0,
+       "at": 0.8,
+       "pose": "sentado_encorvado",
+       "v": 0,
+       "dur": 0.8
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.15,
+     "g": 0.45
+    },
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.45,
+     "g": 0.45
+    },
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.75,
+     "g": 0.45
+    }
+   ]
+  },
+  {
+   "say": "Un día vio su lista. Y no había cumplido ni una sola meta.",
+   "fondo": "cocina",
+   "resalta": [
+    "lista",
+    "ni",
+    "una"
+   ],
+   "cam": {
+    "x": 640,
+    "y": 1060,
+    "z": 1.15
+   },
+   "mus": "menor",
+   "nivel": 0.7,
+   "trans": "fundido",
+   "props": [
+    {
+     "k": "lista",
+     "x": 1030,
+     "y": 1040,
+     "s_": 0.85,
+     "titulo": "METAS 2026",
+     "items": [
+      "Gimnasio",
+      "Curso",
+      "Ahorrar"
+     ]
+    },
+    {
+     "k": "calendario",
+     "x": 140,
+     "y": 880,
+     "s_": 0.6,
+     "mes": 11,
+     "tachados": 20
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 120,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "neutral",
+     "barba": 0.85,
+     "acc": [
+      {
+       "r": 0,
+       "x": 560,
+       "dur": 1.4
+      },
+      {
+       "s": 0,
+       "at": 0.7,
+       "cara": "sorpresa",
+       "mira": [
+        1,
+        -0.3
+       ]
+      },
+      {
+       "s": 1,
+       "at": 0.0,
+       "v": 0,
+       "cara": "triste",
+       "mira": [
+        0,
+        0.2
+       ],
+       "pose": "manos_cabeza",
+       "dur": 0.45
+      },
+      {
+       "s": 1,
+       "at": 0.65,
+       "pose": "relajado",
+       "cara": "triste",
+       "mira": [
+        -0.3,
+        0.8
+       ],
+       "dur": 0.6
+      }
+     ]
+    }
+   ],
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.55,
+     "cam": {
+      "x": 940,
+      "y": 940,
+      "z": 1.75
+     },
+     "dur": 0.9
+    },
+    {
+     "s": 1,
+     "at": 0.0,
+     "cam": {
+      "x": 560,
+      "y": 960,
+      "z": 2.3
+     },
+     "dur": 0.7
+    }
+   ],
+   "chips": [
+    {
+     "t": "0 de 3",
+     "x": 540,
+     "y": 1610,
+     "s": 1,
+     "at": 0.5,
+     "col": "#FF4B4B"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.05,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Esa noche dejó el teléfono boca abajo.",
+   "fondo": "escritorio",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "resalta": [
+    "boca",
+    "abajo"
+   ],
+   "cam": {
+    "x": 640,
+    "y": 1150,
+    "z": 1.5
+   },
+   "cam2": {
+    "x": 600,
+    "y": 1080,
+    "z": 1.7
+   },
+   "mus": "menor",
+   "trans": "fundido",
+   "corte": true,
+   "props": [
+    {
+     "k": "laptop",
+     "x": 900,
+     "y": 1240,
+     "on": false
+    },
+    {
+     "k": "telefono_mesa",
+     "x": 700,
+     "y": 1240,
+     "s": 0,
+     "at": 0.55
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 470,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": {
+      "hy": 0,
+      "lean": 0.05,
+      "hd": 0.28,
+      "ai": [
+       0.1,
+       0.1
+      ],
+      "ad": [
+       0.5,
+       1.9
+      ]
+     },
+     "obj": "telefono",
+     "cara": "triste",
+     "mira": [
+      0.6,
+      0.7
+     ],
+     "barba": 0.85,
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.25,
+       "pose": {
+        "ad": [
+         1.0,
+         0.2
+        ],
+        "ai": [
+         0.1,
+         0.1
+        ],
+        "lean": 0.1
+       },
+       "dur": 0.35
+      },
+      {
+       "s": 0,
+       "at": 0.55,
+       "obj": null
+      },
+      {
+       "s": 0,
+       "at": 0.65,
+       "pose": "pie",
+       "dur": 0.4,
+       "cara": "determinado",
+       "mira": [
+        0,
+        0
+       ]
+      },
+      {
+       "s": 0,
+       "at": 0.85,
+       "v": 0,
+       "pose": "puno",
+       "dur": 0.35
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.56,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Y a la mañana siguiente… dio el primer paso.",
+   "fondo": "calle",
+   "fondoOpc": {
+    "luz": "amanecer"
+   },
+   "resalta": [
+    "primer",
+    "paso"
+   ],
+   "gap": 0.6,
+   "cam": {
+    "x": 300,
+    "y": 1080,
+    "z": 1.15
+   },
+   "cam2": {
+    "x": 1250,
+    "y": 1080,
+    "z": 1.15
+   },
+   "mus": "mayor",
+   "nivel": 1.2,
+   "trans": "barrido",
+   "tono": "rgba(255,150,70,.35)",
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": -150,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "barba": 0,
+     "acc": [
+      {
+       "r": 0,
+       "x": 1650,
+       "dur": 3.9,
+       "corre": true,
+       "lineal": true
+      },
+      {
+       "s": 0,
+       "at": 0.7,
+       "cara": "feliz"
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "✓ DÍA 1",
+     "x": 540,
+     "y": 1600,
+     "s": 0,
+     "at": 0.72,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.72,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "¿Y tú… qué vas a dejar de posponer?",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Qué vas a dejar",
+    "de posponer?"
+   ],
+   "resalta": [
+    "posponer"
+   ]
+  }
+ ],
+ "post": "Perdió un año completo por una sola palabra: mañana.\n\nMañana el gimnasio, mañana el curso, mañana ahorro… y mientras tanto, el teléfono. Así se le fueron los meses, hasta que vio su lista.\n\nEl cambio no empezó con un plan perfecto. Empezó con un teléfono boca abajo y un primer paso.\n\n¿Qué vas a dejar de posponer?",
+ "hashtags": [
+  "#Disciplina",
+  "#Procrastinación",
+  "#Hábitos"
+ ],
+ "sources": [],
+ "redes_textos": {
+  "facebook": "Perdió un año completo por una sola palabra: mañana.\n\nMañana el gimnasio, mañana el curso, mañana ahorro… y mientras tanto, el teléfono. Así se le fueron los meses, hasta que vio su lista.\n\nEl cambio no empezó con un plan perfecto. Empezó con un teléfono boca abajo y un primer paso.\n\n¿Qué vas a dejar de posponer? Te leo.\n\n#Disciplina #Procrastinación #Hábitos",
+  "instagram": "Perdió un año por una sola palabra: mañana.\nEl primer paso no tiene que ser grande. Solo tiene que ser hoy.\n¿Qué vas a dejar de posponer?\n#Disciplina #Procrastinación #Hábitos",
+  "youtube": {
+   "titulo": "Perdió un año completo diciendo «mañana» #Shorts",
+   "descripcion": "Mañana el gimnasio, mañana el curso, mañana ahorro… y el teléfono se comió los meses. Una historia de un minuto sobre el primer paso.\n¿Qué vas a dejar de posponer?\n#Procrastinación #Hábitos #Disciplina"
+  },
+  "tiktok": "Perdió un año por una sola palabra: mañana. ¿Qué vas a dejar de posponer? #procrastinacion #habitos #disciplina"
+ }
+}
