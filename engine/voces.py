@@ -203,7 +203,7 @@ def chatterbox(story, cfg):
 def edge(story, cfg):
     c = cfg.get("edge", {})
     voz = story.get("edge_voz") or c.get("voz", "es-MX-DaliaNeural")
-    tono, vel_base = c.get("tono", "+0Hz"), c.get("velocidad", 1.0)
+    tono, vel_base = story.get("edge_tono") or c.get("tono", "+0Hz"), c.get("velocidad", 1.0)
     try:
         import edge_tts  # noqa: F401
     except ImportError:

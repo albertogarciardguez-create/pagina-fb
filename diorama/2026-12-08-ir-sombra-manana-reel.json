@@ -1,0 +1,158 @@
+{
+ "id": "2026-12-08-ir-sombra-manana-reel",
+ "titulo": "El hombre que perdió un año diciendo mañana",
+ "plantilla": "sombra",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-6Hz",
+ "voice": "em_alex",
+ "speed": 0.93,
+ "pausaFrase": 0.6,
+ "pausaEscena": 0.8,
+ "inicio": 0.35,
+ "cola": 3.6,
+ "gancho": "Perdió un año\npor una sola <em>palabra</em>",
+ "gancho_dur": 2.4,
+ "scenes": [
+  {
+   "say": "Perdió un año de su vida por una sola palabra: mañana.",
+   "vis": "calendario",
+   "mus": "foso",
+   "nivel": 0.9,
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.15,
+     "g": 0.5
+    },
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.45,
+     "g": 0.5
+    },
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.6
+    },
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.88,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Mañana voy a comenzar. Mañana voy a cambiar. Mañana tendré tiempo.",
+   "vis": "metas",
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.05,
+     "g": 0.6
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.05,
+     "g": 0.6
+    },
+    {
+     "k": "tick",
+     "s": 2,
+     "at": 0.05,
+     "g": 0.6
+    },
+    {
+     "k": "papel",
+     "s": 2,
+     "at": 0.6,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Mientras esperaba el momento perfecto, los días siguieron pasando.",
+   "vis": "dividido",
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "piedra",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.35
+    },
+    {
+     "k": "piedra",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.35
+    },
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.9,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "No necesitas cambiar tu vida completa hoy. Solo necesitas dejar de posponer el primer paso.",
+   "vis": "luz",
+   "mus": "mayor",
+   "nivel": 1.15,
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.5
+    },
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.62,
+     "g": 0.8
+    },
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.66,
+     "g": 0.6
+    }
+   ],
+   "gap": 2.6
+  },
+  {
+   "say": "¿Qué vas a comenzar hoy?",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Qué vas a",
+    "comenzar hoy?"
+   ]
+  }
+ ],
+ "post": "Perdió un año de su vida por una sola palabra: mañana.\n\nMañana empiezo. Mañana cambio. Mañana tendré tiempo. Y mientras esperaba el momento perfecto, los días siguieron pasando.\n\nNo necesitas cambiar tu vida completa hoy. Solo necesitas dejar de posponer el primer paso.\n\n¿Qué vas a comenzar hoy?",
+ "hashtags": [
+  "#Disciplina",
+  "#Procrastinación",
+  "#CrecimientoPersonal"
+ ],
+ "sources": [],
+ "redes_textos": {
+  "facebook": "Perdió un año de su vida por una sola palabra: mañana.\n\nMañana empiezo. Mañana cambio. Mañana tendré tiempo. Y mientras esperaba el momento perfecto, los días siguieron pasando.\n\nNo necesitas cambiar tu vida completa hoy. Solo necesitas dejar de posponer el primer paso.\n\n¿Qué vas a comenzar hoy? Te leo.\n\n#Disciplina #Procrastinación #CrecimientoPersonal",
+  "instagram": "Perdió un año por una sola palabra: mañana.\nEl primer paso no tiene que ser grande. Solo tiene que ser hoy.\n¿Qué vas a comenzar hoy?\n#Disciplina #Procrastinación #CrecimientoPersonal",
+  "youtube": {
+   "titulo": "Perdió un año de su vida diciendo «mañana» #Shorts",
+   "descripcion": "Mañana empiezo, mañana cambio, mañana tendré tiempo… y el calendario no se detuvo. Una historia corta sobre el primer paso.\n¿Qué vas a comenzar hoy?\n#Procrastinación #Disciplina #Hábitos"
+  },
+  "tiktok": "Perdió un año por una sola palabra: mañana. ¿Qué vas a comenzar hoy? #procrastinacion #disciplina #motivacion"
+ }
+}

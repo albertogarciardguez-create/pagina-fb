@@ -1,0 +1,315 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:MB;src:url(fonts/Montserrat-ExtraBold.ttf)}
+@font-face{font-family:MR;src:url(fonts/Montserrat-Regular.ttf)}
+@font-face{font-family:MS;src:url(fonts/Montserrat-SemiBold.ttf)}
+html,body{margin:0;background:#000}canvas{display:block}#gl{position:absolute;left:-5000px}
+</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="vendor/three.min.js"></script>
+<script>
+// Plantilla "sombra" (Impulso Real · historias 3D minimalistas): fondo negro, luz naranja/dorada, un personaje
+// de maniquí sin rostro (EL ANDANTE: grafito mate con una "chispa" naranja en el pecho que se apaga cuando
+// pospone y se enciende cuando actúa), sombras reales, polvo dorado, cámara siempre en movimiento.
+// Cada escena elige un "vis" (calendario, metas, dividido, luz) y todo se calcula en función del tiempo,
+// así cualquier cuadro se puede renderizar suelto. Ver CLAUDE.md → "Plantilla sombra".
+const S = window.STORY, T = window.TIMING, W = 1080, H = 1920;
+const cv = document.getElementById('c'), g = cv.getContext('2d');
+const NA = '#FF6A3D', OR = '#FFB347';
+const cl = (x, a, b) => Math.max(a, Math.min(b, x));
+const ease = p => { p = cl(p, 0, 1); return 0.5 - 0.5 * Math.cos(Math.PI * p); };
+const back = p => { p = cl(p, 0, 1); const c = 1.7; return 1 + (c + 1) * Math.pow(p - 1, 3) + c * Math.pow(p - 1, 2); };
+const lerp = (a, b, p) => a + (b - a) * p;
+const rnd = n => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+const sceneAt = t => { let i = 0; while (i + 1 < T.cuts.length && t >= T.cuts[i + 1]) i++; return i; };
+const winEnd = i => i + 1 < T.cuts.length ? T.cuts[i + 1] : T.total;
+const sentAt = (i, s, f) => { const ss = T.scenes[i].sents, se = ss[Math.min(s || 0, ss.length - 1)]; return se.start + (f || 0) * (se.end - se.start); };
+const V3 = (x, y, z) => new THREE.Vector3(x, y, z);
+
+// ---------- motor 3D ----------
+const R = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+R.setPixelRatio(1); R.setSize(W, H); R.domElement.id = 'gl'; document.body.appendChild(R.domElement);
+R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap;
+R.outputEncoding = THREE.sRGBEncoding; R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = 0.95;
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0x000000); scene.fog = new THREE.Fog(0x000000, 7, 24);
+const cam = new THREE.PerspectiveCamera(38, W / H, 0.1, 80);
+
+const M = {
+  cuerpo: new THREE.MeshStandardMaterial({ color: 0x1c1c20, roughness: 0.48, metalness: 0.2 }),
+  cuerpoLuz: new THREE.MeshStandardMaterial({ color: 0x2a1c15, roughness: 0.35, metalness: 0.25, emissive: 0x401400, emissiveIntensity: 1 }),
+  piso: new THREE.MeshStandardMaterial({ color: 0x060606, roughness: 0.93, metalness: 0.0 }),
+  mueble: new THREE.MeshStandardMaterial({ color: 0x1a1a1d, roughness: 0.6, metalness: 0.2 }),
+};
+const amb = new THREE.HemisphereLight(0x3a2a1e, 0x000000, 0.2); scene.add(amb);
+const key = new THREE.SpotLight(0xff9a4a, 3.6, 30, 0.5, 0.75, 1.2); key.castShadow = true; key.shadow.mapSize.set(1024, 1024); key.shadow.bias = -0.0004; key.shadow.radius = 4;
+scene.add(key); scene.add(key.target);
+const rim = new THREE.DirectionalLight(0xffc46b, 1.6); scene.add(rim); scene.add(rim.target);
+const frio = new THREE.SpotLight(0x7f95c0, 0, 20, 0.6, 0.7, 1.2); frio.castShadow = true; frio.shadow.mapSize.set(512, 512); scene.add(frio); scene.add(frio.target);
+const portalLuz = new THREE.SpotLight(0xff8a3a, 0, 40, 0.5, 0.5, 0.9); portalLuz.castShadow = true; portalLuz.shadow.mapSize.set(1024, 1024); portalLuz.shadow.bias = -0.0004;
+scene.add(portalLuz); scene.add(portalLuz.target);
+
+const piso = new THREE.Mesh(new THREE.PlaneGeometry(80, 80), M.piso); piso.rotation.x = -Math.PI / 2; piso.receiveShadow = true; scene.add(piso);
+
+// textura radial para resplandores y polvo
+function texRadial(c0, c1) { const c = document.createElement('canvas'); c.width = c.height = 128; const x = c.getContext('2d'); const gr = x.createRadialGradient(64, 64, 0, 64, 64, 64);
+  gr.addColorStop(0, c0); gr.addColorStop(1, c1); x.fillStyle = gr; x.fillRect(0, 0, 128, 128); const t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding; return t; }
+const TX_GLOW = texRadial('rgba(255,170,80,1)', 'rgba(255,120,40,0)');
+
+// ---------- EL ANDANTE: maniquí sin rostro, articulado ----------
+function capsula(r, l, mat) { const m = new THREE.Mesh(new THREE.CapsuleGeometry(r, l, 6, 14), mat); m.castShadow = true; m.receiveShadow = true; return m; }
+function hombre(mat) {
+  const root = new THREE.Group(), hips = new THREE.Group(); root.add(hips);
+  const pelvis = capsula(0.15, 0.08, mat); pelvis.rotation.z = Math.PI / 2; hips.add(pelvis);
+  const torso = new THREE.Group(); hips.add(torso);
+  const pecho = capsula(0.17, 0.34, mat); pecho.position.y = 0.36; pecho.scale.set(1.12, 1, 0.78); torso.add(pecho);
+  const cuello = capsula(0.05, 0.06, mat); cuello.position.y = 0.7; torso.add(cuello);
+  const head = new THREE.Group(); head.position.y = 0.76; torso.add(head);
+  const craneo = new THREE.Mesh(new THREE.SphereGeometry(0.125, 28, 20), mat); craneo.scale.set(0.95, 1.18, 1.02); craneo.position.y = 0.11; craneo.castShadow = true; head.add(craneo);
+  // la chispa: núcleo naranja en el pecho + anillo en la base del cuello (se ve también de espaldas)
+  const chispaMat = new THREE.MeshBasicMaterial({ color: 0xff6a3d }); chispaMat.toneMapped = false;
+  const nucleo = new THREE.Mesh(new THREE.SphereGeometry(0.035, 16, 12), chispaMat); nucleo.position.set(0, 0.46, 0.13); torso.add(nucleo);
+  const aro = new THREE.Mesh(new THREE.TorusGeometry(0.085, 0.012, 8, 32), chispaMat); aro.rotation.x = Math.PI / 2; aro.position.y = 0.66; torso.add(aro);
+  const halo = new THREE.Sprite(new THREE.SpriteMaterial({ map: TX_GLOW, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }));
+  halo.position.set(0, 0.5, 0.1); halo.scale.set(0.7, 0.7, 1); torso.add(halo);
+  const brazo = (lado) => { const sh = new THREE.Group(); sh.position.set(0.24 * lado, 0.6, 0); torso.add(sh);
+    const ua = capsula(0.052, 0.2, mat); ua.position.y = -0.15; sh.add(ua);
+    const el = new THREE.Group(); el.position.y = -0.3; sh.add(el); const fa = capsula(0.046, 0.2, mat); fa.position.y = -0.14; el.add(fa);
+    const mano = new THREE.Mesh(new THREE.SphereGeometry(0.052, 14, 10), mat); mano.position.y = -0.3; mano.scale.set(0.8, 1.2, 0.9); mano.castShadow = true; el.add(mano); return { sh, el }; };
+  const pierna = (lado) => { const hp = new THREE.Group(); hp.position.set(0.1 * lado, -0.04, 0); hips.add(hp);
+    const th = capsula(0.075, 0.28, mat); th.position.y = -0.21; hp.add(th);
+    const kn = new THREE.Group(); kn.position.y = -0.43; hp.add(kn); const sn = capsula(0.062, 0.3, mat); sn.position.y = -0.21; kn.add(sn);
+    const pie = new THREE.Mesh(new THREE.BoxGeometry(0.1, 0.06, 0.24), mat); pie.position.set(0, -0.45, 0.05); pie.castShadow = true; kn.add(pie); return { hp, kn }; };
+  const L = { root, hips, torso, head, chispaMat, halo, nucleo, aro, bi: brazo(-1), bd: brazo(1), pi: pierna(-1), pd: pierna(1) };
+  root.traverse(o => { if (o.isMesh && o.material !== chispaMat) o.castShadow = true; });
+  scene.add(root); return L;
+}
+// poses: hipY, inclinación del torso (+ = hacia adelante), cabeza, muslos/rodillas y hombros/codos (rotación x)
+const POSE = {
+  pie:     { hy: 0.94, tx: 0.0, hx: 0.0, lt: 0, lk: 0, rt: 0, rk: 0, ls: 0.05, le: -0.1, rs: 0.05, re: -0.1 },
+  sentado: { hy: 0.53, tx: 0.22, hx: 0.32, lt: -1.5, lk: 1.45, rt: -1.5, rk: 1.45, ls: -0.55, le: -0.75, rs: -0.55, re: -0.75 },
+  medio:   { hy: 0.78, tx: 0.55, hx: 0.1, lt: -0.85, lk: 0.95, rt: -0.85, rk: 0.95, ls: -0.2, le: -0.3, rs: -0.2, re: -0.3 },
+  alcanza: { hy: 0.53, tx: 0.3, hx: -0.15, lt: -1.5, lk: 1.45, rt: -1.5, rk: 1.45, ls: -0.55, le: -0.75, rs: -1.45, re: -0.15 },
+  atras:   { hy: 0.53, tx: -0.12, hx: 0.12, lt: -1.45, lk: 1.4, rt: -1.45, rk: 1.4, ls: 0.15, le: -0.2, rs: 0.15, re: -0.2 },
+  mira:    { hy: 0.94, tx: -0.02, hx: -0.12, lt: 0, lk: 0, rt: 0, rk: 0, ls: 0.08, le: -0.15, rs: 0.08, re: -0.15 },
+};
+const mixP = (a, b, k) => { const o = {}; for (const n in a) o[n] = lerp(a[n], b[n], k); return o; };
+function caminar(ph, amp) { const s = Math.sin(ph), c = Math.cos(ph), A = amp === undefined ? 1 : amp;
+  return { hy: 0.94 + 0.025 * Math.abs(c) * A, tx: 0.06 * A, hx: -0.04, lt: -0.5 * s * A, lk: Math.max(0, 0.75 * Math.sin(ph - 1.2)) * A + 0.05, rt: 0.5 * s * A, rk: Math.max(0, 0.75 * Math.sin(ph + Math.PI - 1.2)) * A + 0.05,
+    ls: 0.45 * s * A, le: -0.25 - 0.15 * A, rs: -0.45 * s * A, re: -0.25 - 0.15 * A }; }
+function aplicar(L, P, respira) { const b = respira || 0;
+  L.hips.position.y = P.hy; L.torso.rotation.x = P.tx + b * 0.015; L.head.rotation.x = P.hx;
+  L.pi.hp.rotation.x = P.lt; L.pi.kn.rotation.x = P.lk; L.pd.hp.rotation.x = P.rt; L.pd.kn.rotation.x = P.rk;
+  L.bi.sh.rotation.x = P.ls; L.bi.el.rotation.x = P.le; L.bd.sh.rotation.x = P.rs; L.bd.el.rotation.x = P.re;
+  L.bi.sh.rotation.z = -0.08; L.bd.sh.rotation.z = 0.08; }
+function chispa(L, k) { const c = new THREE.Color().setHSL(0.045, 1, 0.25 + 0.35 * cl(k, 0, 1.5) / 1.5);
+  L.chispaMat.color.copy(c); L.halo.material.opacity = cl(k, 0, 2) * 0.55; const s = 0.4 + 0.6 * cl(k, 0, 2); L.halo.scale.set(s, s, 1); }
+
+const yo = hombre(M.cuerpo), otro = hombre(M.cuerpoLuz);
+
+// silla minimalista
+const silla = new THREE.Group(); scene.add(silla);
+const caja = (w, h, d, x, y, z, m) => { const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m || M.mueble); b.position.set(x, y, z); b.castShadow = b.receiveShadow = true; return b; };
+silla.add(caja(0.52, 0.06, 0.5, 0, 0.47, 0)); silla.add(caja(0.52, 0.6, 0.05, 0, 0.78, -0.24));
+[[-0.23, -0.22], [0.23, -0.22], [-0.23, 0.22], [0.23, 0.22]].forEach(([x, z]) => silla.add(caja(0.04, 0.47, 0.04, x, 0.235, z)));
+
+// calendario de pie: hojas que se arrancan (cada hoja = un día del año)
+const MES = ['ENE', 'FEB', 'MAR', 'ABR', 'MAY', 'JUN', 'JUL', 'AGO', 'SEP', 'OCT', 'NOV', 'DIC'], DIAS = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+const diaA = d => { d = Math.max(0, Math.min(364, Math.floor(d))); let m = 0; while (d >= DIAS[m]) { d -= DIAS[m]; m++; } return [m, d + 1]; };
+const texDia = {};
+function texturaDia(d) { d = Math.max(0, Math.min(364, Math.floor(d))); if (texDia[d]) return texDia[d];
+  const c = document.createElement('canvas'); c.width = 200; c.height = 250; const x = c.getContext('2d'), [m, dd] = diaA(d);
+  x.fillStyle = '#E9E2D5'; x.fillRect(0, 0, 200, 250); x.fillStyle = '#E2552E'; x.fillRect(0, 0, 200, 58);
+  x.fillStyle = '#FFF4E8'; x.font = '800 38px MB'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(MES[m], 100, 31);
+  x.fillStyle = '#18181B'; x.font = '800 118px MB'; x.fillText(String(dd), 100, 158);
+  x.fillStyle = 'rgba(0,0,0,.08)'; for (let k = 0; k < 6; k++) x.fillRect(18 + k * 30, 222, 18, 6);
+  const t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding; t.anisotropy = 4; return (texDia[d] = t); }
+const cal = new THREE.Group(); scene.add(cal);
+cal.add(caja(0.86, 1.12, 0.06, 0, 1.38, -0.03)); cal.add(caja(0.05, 0.82, 0.05, 0, 0.41, -0.03)); cal.add(caja(0.5, 0.04, 0.32, 0, 0.02, -0.03));
+const hojaGeo = new THREE.PlaneGeometry(0.76, 0.95); hojaGeo.translate(0, -0.475, 0);  // pivote en el borde de arriba
+const hojaMat = d => new THREE.MeshStandardMaterial({ map: texturaDia(d), roughness: 0.75, emissive: 0xffffff, emissiveMap: texturaDia(d), emissiveIntensity: 0.18, side: THREE.DoubleSide, transparent: true });
+const hojaActual = new THREE.Mesh(hojaGeo, hojaMat(0)); hojaActual.position.set(0, 1.86, 0.005); hojaActual.receiveShadow = true; cal.add(hojaActual);
+const cayendo = []; for (let k = 0; k < 10; k++) { const m = new THREE.Mesh(hojaGeo, hojaMat(0)); m.castShadow = true; m.visible = false; cal.add(m); cayendo.push(m); }
+// día del año según el momento del video: rápido al inicio, constante después, termina en el 31 de diciembre
+function diaEn(t) { const c = T.cuts, k1 = c[1] || 4, k2 = c[2] || 12, k3 = c[3] || 22;
+  if (t < k1) return 62 * Math.pow(t / k1, 1.7); if (t < k2) return 62 + 150 * (t - k1) / (k2 - k1); if (t < k3) return 212 + 152 * (t - k2) / (k3 - k2); return 364; }
+const tDia = d => { let a = 0, b = T.total; for (let k = 0; k < 30; k++) { const m = (a + b) / 2; if (diaEn(m) < d) a = m; else b = m; } return (a + b) / 2; };
+function calendario(t, activo) {
+  cal.visible = activo; if (!activo) return; const d = Math.floor(diaEn(t));
+  hojaActual.material.map = texturaDia(d); hojaActual.material.emissiveMap = texturaDia(d);
+  let n = 0;
+  for (let k = d; k > d - 40 && k > 0 && n < cayendo.length; k--) { const tk = tDia(k), q = t - tk; if (q < 0 || q > 1.0) continue;
+    const m = cayendo[n++], sd = k * 1.37; m.visible = true; m.material.map = texturaDia(k - 1); m.material.emissiveMap = texturaDia(k - 1);
+    const caida = 0.5 * 9.8 * 0.6 * q * q;
+    m.position.set((rnd(sd) - 0.5) * 0.35 * q, Math.max(0.03, 1.86 - caida), 0.03 + q * (0.12 + rnd(sd + 2) * 0.22));
+    m.rotation.set(-Math.min(1.45, q * 2.4) - q * rnd(sd + 3) * 0.6, (rnd(sd + 4) - 0.5) * q * 1.2, (rnd(sd + 5) - 0.5) * q * 1.6);
+    m.material.opacity = q < 0.75 ? 1 : 1 - (q - 0.75) / 0.25; }
+  for (; n < cayendo.length; n++) cayendo[n].visible = false;
+}
+
+// metas pendientes: paneles de vidrio con un ícono (sin texto): pesa, libro, gráfica que sube
+function texMeta(tipo) { const c = document.createElement('canvas'); c.width = 256; c.height = 256; const x = c.getContext('2d');
+  x.fillStyle = 'rgba(20,14,10,.85)'; x.beginPath(); x.roundRect(8, 8, 240, 240, 34); x.fill(); x.lineWidth = 8; x.strokeStyle = '#FF8A4A'; x.stroke();
+  x.strokeStyle = x.fillStyle = '#FF9A5A'; x.lineCap = 'round'; x.lineJoin = 'round'; x.lineWidth = 14;
+  if (tipo === 0) { x.fillRect(58, 96, 26, 64); x.fillRect(172, 96, 26, 64); x.fillRect(40, 110, 18, 36); x.fillRect(198, 110, 18, 36); x.fillRect(84, 120, 88, 16); }
+  else if (tipo === 1) { x.beginPath(); x.moveTo(128, 80); x.lineTo(128, 190); x.moveTo(128, 80); x.quadraticCurveTo(90, 66, 52, 80); x.lineTo(52, 186); x.quadraticCurveTo(90, 174, 128, 190); x.quadraticCurveTo(166, 174, 204, 186); x.lineTo(204, 80); x.quadraticCurveTo(166, 66, 128, 80); x.stroke(); }
+  else { x.beginPath(); x.moveTo(50, 190); x.lineTo(100, 140); x.lineTo(138, 160); x.lineTo(200, 80); x.stroke(); x.beginPath(); x.moveTo(200, 80); x.lineTo(168, 84); x.moveTo(200, 80); x.lineTo(196, 112); x.stroke(); }
+  const t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding; return t; }
+const metas = [0, 1, 2].map(k => { const tx = texMeta(k), m = new THREE.Mesh(new THREE.PlaneGeometry(0.46, 0.46), new THREE.MeshBasicMaterial({ map: tx, transparent: true, side: THREE.DoubleSide, depthWrite: false }));
+  m.material.toneMapped = false; const gl = new THREE.Sprite(new THREE.SpriteMaterial({ map: TX_GLOW, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending })); gl.scale.set(1.1, 1.1, 1); m.add(gl); m.userData.gl = gl; scene.add(m); return m; });
+
+// camino de luz: losas que aparecen al pisarlas
+const losaMat = () => new THREE.MeshStandardMaterial({ color: 0x1a0c05, emissive: 0xff5a1a, emissiveIntensity: 0, roughness: 0.5 });
+const losas = []; for (let k = 0; k < 26; k++) { const b = new THREE.Mesh(new THREE.BoxGeometry(0.62, 0.05, 0.5), losaMat()); b.receiveShadow = true; b.visible = false; scene.add(b); losas.push(b); }
+const losaGlow = losas.map(b => { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: TX_GLOW, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending })); s.scale.set(1.3, 0.5, 1); scene.add(s); return s; });
+
+// portal de luz al fondo
+const portal = new THREE.Group(); scene.add(portal);
+const marcoMat = new THREE.MeshBasicMaterial({ color: 0xffb060, fog: false }); marcoMat.toneMapped = false;
+const hueco = new THREE.Mesh(new THREE.PlaneGeometry(2.2, 4.2), marcoMat); hueco.position.y = 2.1; portal.add(hueco);
+const portalGlow = new THREE.Sprite(new THREE.SpriteMaterial({ map: TX_GLOW, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, fog: false })); portalGlow.position.set(0, 2.1, 1.4); portalGlow.scale.set(11, 13, 1); portal.add(portalGlow);
+const muro = new THREE.Mesh(new THREE.PlaneGeometry(30, 14), new THREE.MeshStandardMaterial({ color: 0x050505, roughness: 1 })); muro.position.set(0, 7, -0.02); muro.visible = false; portal.add(muro);
+const portalGlow2 = new THREE.Sprite(new THREE.SpriteMaterial({ map: TX_GLOW, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, fog: false })); portalGlow2.position.set(0, 2.1, 1.2); portalGlow2.scale.set(4.5, 6.5, 1); portal.add(portalGlow2);
+
+// separador de la pantalla dividida (en 3D, para que tenga profundidad)
+const sepMat = new THREE.MeshBasicMaterial({ color: 0xffb060, transparent: true }); sepMat.toneMapped = false;
+const sep = new THREE.Mesh(new THREE.PlaneGeometry(0.02, 9), sepMat); scene.add(sep);
+
+// polvo dorado
+const NP = 500, pg = new THREE.BufferGeometry(), pos = new Float32Array(NP * 3); pg.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+const polvo = new THREE.Points(pg, new THREE.PointsMaterial({ map: TX_GLOW, size: 0.045, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: 0.8 })); scene.add(polvo);
+function moverPolvo(t, c) { for (let k = 0; k < NP; k++) { const a = rnd(k), b = rnd(k + 900), d = rnd(k + 1800);
+  pos[k * 3] = c.x + (a - 0.5) * 9 + Math.sin(t * 0.3 + k) * 0.2; pos[k * 3 + 1] = ((b * 5 + t * (0.05 + 0.08 * d)) % 5); pos[k * 3 + 2] = c.z + (d - 0.5) * 12 + Math.cos(t * 0.25 + k) * 0.2; }
+  pg.attributes.position.needsUpdate = true; }
+
+// ---------- escenas ----------
+function setCam(p, l, t) { const dx = Math.sin(t * 0.7) * 0.025, dy = Math.sin(t * 0.9 + 1) * 0.02; cam.position.set(p[0] + dx, p[1] + dy, p[2]); cam.lookAt(l[0], l[1], l[2]); }
+const camLerp = (a, b, k) => [lerp(a[0], b[0], k), lerp(a[1], b[1], k), lerp(a[2], b[2], k)];
+function reset() { otro.root.visible = false; metas.forEach(m => m.visible = false); losas.forEach(b => b.visible = false); losaGlow.forEach(s => s.visible = false);
+  portal.visible = false; sep.visible = false; frio.intensity = 0; portalLuz.intensity = 0; silla.visible = true; yo.root.visible = true; key.intensity = 3.6; rim.intensity = 1.6; cam.fov = 38; }
+function colocar(L, x, z, ry) { L.root.position.set(x, 0, z); L.root.rotation.y = ry; }
+
+const VIS = {};
+// 1 · sentado frente al calendario; las hojas caen cada vez más rápido
+VIS.calendario = (i, t, r, D) => { const p = r / D;
+  colocar(yo, 0, 0, Math.PI / 2); silla.position.set(0, 0, 0); silla.rotation.y = Math.PI / 2;
+  cal.position.set(1.45, 0, 0.05); cal.rotation.y = -Math.PI / 2; calendario(t, true);
+  aplicar(yo, mixP(POSE.sentado, POSE.atras, 0.15), Math.sin(t * 2.2)); yo.head.rotation.x = 0.05 + 0.05 * Math.sin(t);
+  chispa(yo, 0.35);
+  key.position.set(1.2, 4.2, 2.2); key.target.position.set(0.6, 0.8, 0); rim.position.set(-3, 3, -3); rim.target.position.set(0.4, 1, 0);
+  setCam(camLerp([-1.35, 1.25, 3.7], [-0.75, 1.18, 2.75], ease(p)), [0.62, 1.1, 0], t); };
+// 2 · las metas flotan; intenta levantarse, se vuelve a sentar ("mañana…")
+VIS.metas = (i, t, r, D) => { const p = r / D;
+  colocar(yo, 0, 0, Math.PI / 2); silla.position.set(0, 0, 0); silla.rotation.y = Math.PI / 2;
+  cal.position.set(1.45, 0, 0.05); cal.rotation.y = -Math.PI / 2; calendario(t, true);
+  const s0 = sentAt(i, 0, 0), s1 = sentAt(i, 1, 0), s2 = sentAt(i, 2, 0), e0 = sentAt(i, 0, 1), e1 = sentAt(i, 1, 1);
+  let P = POSE.sentado;
+  if (t < s1) { const a = ease((t - s0 + 0.1) / 0.7), b = ease((t - e0 + 0.15) / 0.6); P = mixP(mixP(POSE.sentado, POSE.medio, a), POSE.sentado, b); }
+  else if (t < s2) { const a = ease((t - s1) / 0.5), b = ease((t - e1 + 0.2) / 0.5); P = mixP(mixP(POSE.sentado, POSE.alcanza, a), POSE.sentado, b); }
+  else { P = mixP(POSE.sentado, POSE.atras, ease((t - s2) / 0.8)); }
+  aplicar(yo, P, Math.sin(t * 2.2)); chispa(yo, 0.55 - 0.3 * ease(p));
+  const sp = [[0.78, 1.72, -0.55], [0.9, 2.1, 0.12], [0.78, 1.62, 0.78]], fin = [e0, e1, T.total];
+  metas.forEach((m, k) => { m.visible = true; const ap = back((t - (T.cuts[i] + 0.1 + k * 0.25)) / 0.5), va = ease((t - fin[k] - 0.1) / 0.9);
+    m.position.set(sp[k][0] + va * 1.6, sp[k][1] + Math.sin(t * 1.6 + k * 2) * 0.04 + va * 0.9, sp[k][2]); m.rotation.set(0, -Math.PI / 2 + Math.sin(t + k) * 0.12, 0);
+    const sc = Math.max(0.001, ap * (1 - 0.5 * va)); m.scale.set(sc, sc, sc); m.material.opacity = 1 - va * 0.85; m.userData.gl.material.opacity = (0.55 + 0.15 * Math.sin(t * 3 + k)) * (1 - va); });
+  key.position.set(0.9, 4.3, 1.8); key.target.position.set(0.4, 0.9, 0); rim.position.set(3, 3, -3); rim.target.position.set(0, 1, 0);
+  cam.fov = 42; setCam(camLerp([-1.9, 1.95, 3.3], [-0.9, 1.6, 3.9], ease(p)), [0.55, 1.35, 0.05], t); };
+// 3 · pantalla dividida: él quieto en la penumbra fría; su otra versión camina y construye un camino de luz
+VIS.dividido = (i, t, r, D) => { const p = r / D;
+  cam.fov = 50; colocar(yo, -0.9, 0.6, 0.3); silla.position.set(-0.9, 0, 0.6); silla.rotation.y = 0.3;
+  cal.position.set(-1.45, 0, -0.5); cal.rotation.y = 0.55; calendario(t, true);
+  aplicar(yo, mixP(POSE.sentado, POSE.atras, 0.3), Math.sin(t * 2.2)); yo.head.rotation.x = 0.35; chispa(yo, 0.12);
+  otro.root.visible = true; chispa(otro, 1.6);
+  const camino = k => [0.6 + k * 0.03 + Math.sin(k * 0.5) * 0.08, Math.min(k, 14) * 0.055, 0.9 - k * 0.5];
+  const w = cl((p - 0.06) / 0.94, 0, 1) * 15.5, kk = Math.floor(w), fr = w - kk, a = camino(kk), b = camino(kk + 1);
+  otro.root.position.set(lerp(a[0], b[0], fr), lerp(a[1], b[1], fr), lerp(a[2], b[2], fr)); otro.root.rotation.y = Math.PI + Math.atan2(b[0] - a[0], -(b[2] - a[2])) * -1;
+  aplicar(otro, w > 0.02 ? caminar(w * Math.PI) : POSE.mira, 0);
+  losas.forEach((s, k) => { if (k > 17) return; const c = camino(k), ap = cl(w - k + 0.6, 0, 1); s.visible = ap > 0; if (!s.visible) { losaGlow[k].visible = false; return; }
+    s.position.set(c[0], c[1] - 0.02, c[2]); s.scale.set(back(ap), 1, back(ap)); s.material.emissiveIntensity = 0.45 + 0.9 * Math.max(0, 1 - (w - k) / 1.2);
+    losaGlow[k].visible = true; losaGlow[k].position.set(c[0], c[1] + 0.05, c[2]); losaGlow[k].material.opacity = 0.35 + 0.5 * Math.max(0, 1 - (w - k) / 1.5); });
+  sep.visible = false;
+  key.position.set(1.8, 5, 3); key.target.position.set(0.9, 0.5, -1.5); key.intensity = 3.4;
+  frio.intensity = 1.4; frio.position.set(-1.2, 4.5, 2.6); frio.target.position.set(-0.9, 0.6, 0.5);
+  rim.position.set(1, 3, -6); rim.target.position.set(1, 1, 0); rim.intensity = 2.2;
+  setCam(camLerp([0.0, 1.7, 6.4], [0.0, 1.55, 5.6], ease(p)), [0.0, 1.0, -0.8], t); };
+// 4 · se levanta, la chispa se enciende y camina hacia la luz; el primer paso enciende el camino
+VIS.luz = (i, t, r, D) => { const p = r / D;
+  colocar(yo, 0, 0, Math.PI); silla.position.set(0, 0, 0); silla.rotation.y = Math.PI; calendario(t, false);
+  portal.visible = true; portal.position.set(0, 0, -15); const enc = ease(r / 1.2);
+  marcoMat.color.setRGB(1.0 * enc + 0.03, 0.5 * enc + 0.02, 0.18 * enc + 0.01); portalGlow.material.opacity = 0.75 * enc; portalGlow2.material.opacity = 0.9 * enc;
+  portalLuz.intensity = 3.2 * enc; portalLuz.angle = 0.22; portalLuz.penumbra = 0.8; portalLuz.position.set(0, 2.6, -14); portalLuz.target.position.set(0, 0.6, 2);
+  key.intensity = 0.8; key.position.set(2, 4, 3); key.target.position.set(0, 1, 0); rim.intensity = 0.6;
+  const s0 = sentAt(i, 0, 0.15), paso = sentAt(i, Math.min(1, T.scenes[i].sents.length - 1), 0.62);
+  const up = ease((t - s0) / 1.3); let P = mixP(POSE.sentado, POSE.mira, up), z = 0, w = 0;
+  if (t > paso) { w = (t - paso) * 1.9; z = -w * 0.42; P = caminar(w * Math.PI, cl((t - paso) / 0.4, 0, 1)); }
+  yo.root.position.z = z - 0.45 * up; aplicar(yo, P, Math.sin(t * 2.2) * (1 - up));
+  chispa(yo, 0.25 + 1.5 * up + (t > paso ? 0.6 : 0));
+  losas.forEach((s, k) => { const zz = -0.25 - k * 0.42, on = t > paso ? cl((w - k + 1.2) / 0.6, 0, 1) : 0; s.visible = on > 0; losaGlow[k].visible = on > 0; if (!on) return;
+    s.position.set(0, 0.0, zz); s.scale.set(back(on), 1, back(on)); s.material.emissiveIntensity = 0.45 + 1.0 * Math.max(0, 1 - (w - k) / 2);
+    losaGlow[k].position.set(0, 0.06, zz); losaGlow[k].material.opacity = 0.3 + 0.5 * Math.max(0, 1 - (w - k) / 2); });
+  const cz = yo.root.position.z;
+  cam.fov = 44; const lk = camLerp([0.1, 1.05, cz - 1.2], [0, 1.45, cz - 7], ease((t - paso + 1.2) / 2.2));
+  setCam(camLerp([1.2, 1.85, 3.1 + cz * 0.85], [0.45, 2.05, cz + 5.0], ease(p)), lk, t); };
+
+// ---------- capa 2D: bloom, viñeta, grano, división, subtítulos, cierre ----------
+const bc = document.createElement('canvas'); bc.width = 270; bc.height = 480; const bx = bc.getContext('2d');
+const nz = document.createElement('canvas'); nz.width = nz.height = 256; { const x = nz.getContext('2d'), d = x.createImageData(256, 256); for (let k = 0; k < d.data.length; k += 4) { const v = rnd(k) * 255; d.data[k] = d.data[k + 1] = d.data[k + 2] = v; d.data[k + 3] = 18; } x.putImageData(d, 0, 0); }
+function txt(t, x, y, size, col, font, align) { g.font = `${font || 800} ${size}px ${font === 600 ? 'MS' : font === 400 ? 'MR' : 'MB'}`; g.fillStyle = col; g.textAlign = align || 'center'; g.textBaseline = 'middle'; g.fillText(t, x, y); }
+function palabras(i) { const out = []; for (const se of T.scenes[i].sents) { const ws = se.text.split(/\s+/).filter(Boolean), tot = ws.reduce((a, w) => a + w.length + 2, 0); let acc = 0;
+  for (const w of ws) { const a = se.start + (acc / tot) * (se.end - se.start); acc += w.length + 2; out.push({ w, a, b: se.start + (acc / tot) * (se.end - se.start), se: se.start }); } } return out; }
+const PAL = {};
+function subtitulos(i, t) {  // 1–3 palabras a la vez, la actual en naranja de la marca; abajo del centro, dentro de la zona segura
+  const ws = PAL[i] || (PAL[i] = palabras(i)); if (!ws.length || t < ws[0].a - 0.05 || t > ws[ws.length - 1].b + 0.5) return;
+  let k = ws.findIndex(w => t < w.b); if (k < 0) k = ws.length - 1;
+  g.font = '800 70px MB';
+  if (!ws.grp) { ws.grp = []; let cur = 0, n = 0, se = null; ws.forEach((w, j) => { const wd = g.measureText(w.w).width + 20; if (n >= 3 || (n && cur + wd > 820) || (n && w.se !== se) || (n && /[.,:?!…]$/.test(ws[j - 1].w))) { cur = 0; n = 0; } if (!n) ws.grp.push(j); cur += wd; n++; se = w.se; ws[j].g = ws.grp.length - 1; }); }
+  const gi = ws[k].g, g0 = ws.grp[gi], grp = ws.slice(g0, gi + 1 < ws.grp.length ? ws.grp[gi + 1] : ws.length), y = 1430, sp = 20, wd = grp.map(w => g.measureText(w.w).width), tw = wd.reduce((a, b) => a + b, 0) + sp * (grp.length - 1);
+  let x = W / 2 - tw / 2; const ap = ease((t - ws[g0].a + 0.05) / 0.12);
+  grp.forEach((w, j) => { const on = g0 + j === k, fut = g0 + j > k; g.save(); g.globalAlpha = ap * (fut ? 0.35 : 1);
+    g.shadowColor = on ? 'rgba(255,106,61,.7)' : 'rgba(0,0,0,.9)'; g.shadowBlur = on ? 26 : 16; g.fillStyle = on ? NA : '#F5EFE6'; g.textAlign = 'left'; g.textBaseline = 'middle';
+    const s = on ? 1 + 0.08 * (1 - ease((t - w.a) / 0.18)) : 1; g.translate(x + wd[j] / 2, y); g.scale(s, s); g.fillText(w.w, -wd[j] / 2, 0); g.restore(); x += wd[j] + sp; });
+}
+let logo = null;
+function cierre(i, t) {
+  const sc = S.scenes[i], r = t - T.cuts[i];
+  g.fillStyle = '#0B0B0C'; g.fillRect(0, 0, W, H);
+  const gl = g.createRadialGradient(W / 2, 900, 30, W / 2, 900, 900); gl.addColorStop(0, 'rgba(255,106,61,.18)'); gl.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = gl; g.fillRect(0, 0, W, H);
+  if (logo) { const wp = ease((r - 0.15) / 1.0); if (wp > 0) { g.save(); g.beginPath(); g.moveTo(540, 900); g.arc(540, 900, 820, -1.5708, -1.5708 + 6.2832 * wp); g.closePath(); g.clip(); g.globalAlpha = Math.min(1, wp * 1.4); g.drawImage(logo, 540 - 450, 900 - 450, 900, 900); g.restore(); } }
+  const q = sc.q || ['', ''], a = ease((r - 0.1) / 0.5);
+  if (a > 0) { g.save(); g.globalAlpha = a; g.shadowColor = 'rgba(0,0,0,.8)'; g.shadowBlur = 20; txt(q[0], W / 2, 300 + (1 - a) * 20, 70, '#FFFFFF'); txt(q[1] || '', W / 2, 390 + (1 - a) * 20, 78, NA); g.restore(); }
+  const n1 = ease((r - 1.1) / 0.5);
+  if (n1 > 0) { g.save(); g.globalAlpha = n1; g.letterSpacing = '14px'; txt('IMPULSO REAL', W / 2 + 7, 1470 + (1 - n1) * 14, 70, '#FFFFFF'); g.restore(); }
+  const n2 = ease((r - 1.5) / 0.5);
+  if (n2 > 0) { const s = 1 + 0.035 * Math.sin((r - 1.5) * 4) * n2, w = 330, h = 84; g.save(); g.globalAlpha = n2; g.translate(W / 2, 1570); g.scale(s, s);
+    g.beginPath(); g.roundRect(-w / 2, -h / 2, w, h, h / 2); g.fillStyle = 'rgba(255,107,61,.14)'; g.fill(); g.lineWidth = 4; g.strokeStyle = NA; g.stroke();
+    g.letterSpacing = '4px'; txt('SEGUIR +', 4, 2, 38, NA, 600); g.restore(); }
+  g.globalAlpha = 1; g.drawImage(nz, (r * 997) % 256 - 256, (r * 613) % 256 - 256, W + 512, H + 512);
+}
+
+window.render = function (t) {
+  const i = sceneAt(t), sc = S.scenes[i], r = t - T.cuts[i], D = winEnd(i) - T.cuts[i];
+  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.filter = 'none'; g.globalCompositeOperation = 'source-over';
+  if (sc.tipo === 'cierre') { cierre(i, t); return; }
+  reset(); (VIS[sc.vis] || VIS.calendario)(i, t, r, D); moverPolvo(t, cam.position);
+  cam.updateProjectionMatrix(); R.render(scene, cam);
+  g.fillStyle = '#000'; g.fillRect(0, 0, W, H); g.drawImage(R.domElement, 0, 0);
+  // bloom barato: versión chica, con contraste y desenfoque, sumada en modo pantalla
+  bx.filter = 'brightness(0.6) contrast(3) blur(6px)'; bx.clearRect(0, 0, 270, 480); bx.drawImage(R.domElement, 0, 0, 270, 480); bx.filter = 'none';
+  g.save(); g.globalCompositeOperation = 'screen'; g.globalAlpha = 0.55; g.drawImage(bc, 0, 0, W, H); g.restore();
+  if (sc.vis === 'dividido') {  // lado izquierdo frío y apagado; línea dorada al centro
+    const a = ease(r / 0.6); g.save(); g.globalAlpha = 0.5 * a; g.fillStyle = '#0A1220'; g.globalCompositeOperation = 'multiply'; g.fillRect(0, 0, 532, H); g.restore();
+    g.save(); g.globalAlpha = 0.22 * a; g.fillStyle = '#5070A0'; g.globalCompositeOperation = 'color'; g.fillRect(0, 0, 532, H); g.restore();
+    const lh = H * ease(r / 0.7); g.save(); g.shadowColor = 'rgba(255,150,70,.9)'; g.shadowBlur = 24; g.fillStyle = '#FFC27A'; g.fillRect(538, (H - lh) / 2, 4, lh); g.restore(); }
+  const v = g.createRadialGradient(W / 2, H * 0.48, H * 0.3, W / 2, H / 2, H * 0.75); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,.62)'); g.fillStyle = v; g.fillRect(0, 0, W, H);
+  g.drawImage(nz, (t * 997) % 256 - 256, (t * 613) % 256 - 256, W + 512, H + 512);
+  subtitulos(i, t);
+  const fi = i > 0 ? 1 - ease(r / 0.35) : 0, fo = i + 1 < S.scenes.length ? ease((r - D + 0.3) / 0.3) : 0, neg = Math.max(fi, fo);  // corte por negro
+  if (neg > 0) { g.fillStyle = `rgba(0,0,0,${neg})`; g.fillRect(0, 0, W, H); }
+};
+window.frame = t => { window.render(t); return cv.toDataURL('image/jpeg', 0.92).split(',')[1]; };
+(async () => {
+  logo = await new Promise(r => { if (!window.LOGO) return r(null); const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = window.LOGO; });
+  await document.fonts.load('80px MB'); await document.fonts.load('40px MS'); await document.fonts.load('40px MR');
+  for (let d = 0; d < 365; d += 1) { if (d < 70 || d % 1 === 0) texturaDia(d); if (d > 120) break; }
+  window.READY = true;
+})();
+</script></body></html>
