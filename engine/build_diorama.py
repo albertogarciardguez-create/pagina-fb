@@ -148,6 +148,22 @@ def sfx_sig(k, rng):
     if k == "agua":
         x = xs(1.2); z = rng.standard_normal(len(x))
         return (lp(z, 0.25) * np.exp(-x / 0.12) + lp(z, 0.03) * 3 * np.exp(-x / 0.5)) * 0.6
+    if k == "estadio":  # murmullo de estadio (4 s, se encadena)
+        x = xs(4.0); z = rng.standard_normal(len(x))
+        voces = lp(z, 0.12) - lp(z, 0.02)
+        return voces * (0.75 + 0.25 * np.sin(2 * np.pi * 0.35 * x + rng.random() * 6)) * np.sin(np.pi * x / 4.0) ** 0.5 * 1.1
+    if k == "ovacion":  # el estadio explota
+        x = xs(4.5); z = rng.standard_normal(len(x))
+        env = np.minimum(1, x / 0.25) * np.exp(-np.maximum(0, x - 1.0) / 1.6)
+        return (lp(z, 0.2) - lp(z, 0.015)) * env * 2.4
+    if k == "silbato":
+        x = xs(0.55); f = 2850 + 140 * np.sin(2 * np.pi * 28 * x)
+        env = np.minimum(1, x / 0.02) * np.minimum(1, (0.55 - x) / 0.08)
+        return np.sin(2 * np.pi * np.cumsum(f) / SR) * (0.8 + 0.2 * (rng.random(len(x)) - 0.5)) * env * 0.35
+    if k == "patada":  # golpe seco al balón
+        x = xs(0.3); return (np.sin(2 * np.pi * np.cumsum(90 + 260 * np.exp(-x / 0.01)) / SR) * np.exp(-x / 0.05) + rng.standard_normal(len(x)) * np.exp(-x / 0.006) * 0.7) * 0.9
+    if k == "manos":  # guantes contra el balón
+        x = xs(0.25); return (rng.standard_normal(len(x)) * np.exp(-x / 0.012) + np.sin(2 * np.pi * 140 * x) * np.exp(-x / 0.04)) * 0.8
     # "tambor": golpe grave de apertura
     x = xs(2.5); s = np.sin(2 * np.pi * np.cumsum(32 + 40 * np.exp(-x / 0.08)) / SR) * np.exp(-x / 0.9)
     return s * 0.9 + lp(rng.standard_normal(len(x)), 0.05) * np.exp(-x / 0.6) * 0.4
@@ -222,8 +238,12 @@ def mezcla(story, out, raw, timing):
                 sa = sc["recorte"].get("selloAt"); add("sello", cuts[i] + (sa * dur if sa is not None else dur * 0.55), 0.7)
         elif sc.get("tipo") == "capitulo":
             add("whoosh", cuts[i] - 0.3)
-        elif i > 0:
+        elif i > 0 and story.get("plantilla") != "cine":
             add("papel", cuts[i] - 0.05, 0.8)
+        if sc.get("ambiente") == "estadio" or (story.get("plantilla") == "cine" and sc.get("ambiente") != "no"):
+            fin = cuts[i + 1] if i + 1 < len(cuts) else total
+            for at in np.arange(cuts[i], fin, 3.0):
+                add("estadio", at, 0.55)
         if sc.get("ambiente") == "olas":
             fin = cuts[i + 1] if i + 1 < len(cuts) else total
             for at in np.arange(cuts[i], fin - 1.0, 2.4):
@@ -363,7 +383,7 @@ def clips(story, out):
 
 
 def abrir(pw, story, timing, imgs, cl=None):
-    br = pw.chromium.launch(args=["--disable-gpu", "--allow-file-access-from-files"])
+    br = pw.chromium.launch(args=(["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] if story.get("plantilla") == "cine" else ["--disable-gpu"]) + ["--allow-file-access-from-files"])
     hz = story.get("formato") == "horizontal"
     pg = br.new_page(viewport={"width": 1920 if hz else 1080, "height": 1080 if hz else 1920})
     errors = []

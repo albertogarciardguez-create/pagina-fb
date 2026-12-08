@@ -1,0 +1,459 @@
+{
+ "id": "2026-12-09-sf-cine-portero-penal",
+ "plantilla": "cine",
+ "jugada": "penal",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "tts_respaldo": "kokoro",
+ "gancho": "Lo que ve <em>el portero</em>",
+ "mapa": [
+  {
+   "s": 0,
+   "at": 0,
+   "a": 0
+  },
+  {
+   "s": 0,
+   "at": 1,
+   "a": 1.9
+  },
+  {
+   "s": 1,
+   "at": 0.55,
+   "a": 4.6
+  },
+  {
+   "s": 1,
+   "at": 1,
+   "a": 6.25
+  },
+  {
+   "s": 2,
+   "at": 1,
+   "a": 7.55
+  },
+  {
+   "s": 3,
+   "at": 0.34,
+   "a": 7.79
+  },
+  {
+   "s": 3,
+   "at": 1,
+   "a": 8.17
+  },
+  {
+   "s": 4,
+   "at": 0.3,
+   "a": 8.32
+  },
+  {
+   "s": 4,
+   "at": 0.55,
+   "a": 8.9
+  },
+  {
+   "s": 4,
+   "at": 1,
+   "a": 10.4
+  },
+  {
+   "s": 5,
+   "at": 1,
+   "a": 11.6
+  }
+ ],
+ "clave": [
+  "penal",
+  "portero",
+  "fracción",
+  "segundo",
+  "detalles",
+  "carrera",
+  "cadera",
+  "apoyo",
+  "pistas",
+  "anticipa",
+  "espera",
+  "reaccionar",
+  "decisión",
+  "historia"
+ ],
+ "kit": {
+  "tirador": {
+   "c": "#F2F2F2",
+   "c2": "#0E7A4A",
+   "short": "#111111",
+   "medias": "#F2F2F2",
+   "botas": "#19C37D",
+   "num": "9",
+   "numc": "#0E7A4A"
+  },
+  "portero": {
+   "c": "#171717",
+   "c2": "#19C37D",
+   "short": "#171717",
+   "medias": "#171717",
+   "botas": "#FFFFFF",
+   "num": "1",
+   "numc": "#19C37D",
+   "guantes": "#B8E62E"
+  }
+ },
+ "scenes": [
+  {
+   "say": "En un penal, el portero tiene que decidir… en una fracción de segundo.",
+   "mus": "foso",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      0.95,
+      1.65,
+      -3.1
+     ],
+     "mira": [
+      0.0,
+      0.75,
+      11
+     ],
+     "fov": 32,
+     "foco": "tirador.cabeza",
+     "ap": 0.0012
+    },
+    {
+     "at": 1,
+     "pos": [
+      0.62,
+      1.52,
+      -1.75
+     ],
+     "mira": [
+      -0.05,
+      0.6,
+      11
+     ],
+     "fov": 25,
+     "foco": "tirador.cabeza",
+     "ap": 0.0012
+    }
+   ]
+  },
+  {
+   "say": "Por eso intenta leer detalles que muchos aficionados nunca observan.",
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 0,
+     "at": 0.93,
+     "g": 0.9
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "pos": {
+      "de": "tirador.pies",
+      "off": [
+       1.15,
+       0.28,
+       -0.55
+      ]
+     },
+     "mira": {
+      "de": "tirador.pies",
+      "off": [
+       0,
+       0.28,
+       0
+      ]
+     },
+     "fov": 30,
+     "foco": "tirador.pies",
+     "ap": 0.003
+    },
+    {
+     "at": 1,
+     "pos": {
+      "de": "tirador.pies",
+      "off": [
+       1.0,
+       0.34,
+       -1.05
+      ]
+     },
+     "mira": {
+      "de": "tirador.pies",
+      "off": [
+       0,
+       0.32,
+       0
+      ]
+     },
+     "fov": 30,
+     "foco": "tirador.pies",
+     "ap": 0.003
+    }
+   ]
+  },
+  {
+   "say": "La carrera, la cadera y el pie de apoyo pueden darle pistas… aunque ninguna garantiza la dirección del disparo.",
+   "mus": "foso",
+   "ocultar": [
+    "portero"
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      0.05,
+      1.72,
+      0.42
+     ],
+     "mira": "tirador.pecho",
+     "fov": 24,
+     "foco": "tirador.pecho",
+     "ap": 0.0007
+    },
+    {
+     "at": 1,
+     "pos": [
+      0.0,
+      1.68,
+      0.55
+     ],
+     "mira": "tirador.pecho",
+     "fov": 15,
+     "foco": "tirador.pecho",
+     "ap": 0.0007
+    }
+   ],
+   "pistas": [
+    {
+     "t": "LA CARRERA",
+     "de": "tirador.pies",
+     "at": 0.03,
+     "dur": 1.9
+    },
+    {
+     "t": "LA CADERA",
+     "de": "tirador.cadera",
+     "at": 0.17,
+     "dur": 1.9,
+     "lado": -1
+    },
+    {
+     "t": "PIE DE APOYO",
+     "de": "tirador.apoyo",
+     "at": 0.31,
+     "dur": 3.0
+    }
+   ]
+  },
+  {
+   "say": "Debe decidir si anticipa el disparo… o espera para reaccionar.",
+   "mus": "foso",
+   "temblor": 0.02,
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.32,
+     "g": 1.2
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      2.5,
+      0.42,
+      12.7
+     ],
+     "mira": [
+      0.0,
+      0.35,
+      11.15
+     ],
+     "fov": 30,
+     "foco": "balon",
+     "ap": 0.0028
+    },
+    {
+     "at": 0.34,
+     "pos": [
+      2.2,
+      0.45,
+      12.3
+     ],
+     "mira": "balon",
+     "fov": 30,
+     "foco": "balon",
+     "ap": 0.0028
+    },
+    {
+     "at": 0.55,
+     "pos": {
+      "de": "balon",
+      "off": [
+       1.1,
+       0.25,
+       2.2
+      ]
+     },
+     "mira": "balon",
+     "fov": 32,
+     "foco": "balon",
+     "ap": 0.0028
+    },
+    {
+     "at": 1,
+     "pos": {
+      "de": "balon",
+      "off": [
+       0.9,
+       0.2,
+       1.9
+      ]
+     },
+     "mira": {
+      "de": "balon",
+      "off": [
+       -0.25,
+       0,
+       -1.2
+      ]
+     },
+     "fov": 36,
+     "foco": "balon",
+     "ap": 0.0028
+    }
+   ],
+   "lineal": false
+  },
+  {
+   "say": "Y a veces, una sola decisión… cambia la historia del partido.",
+   "mus": "mayor",
+   "temblor": 0.025,
+   "sfx": [
+    {
+     "k": "manos",
+     "s": 0,
+     "at": 0.0,
+     "d": 0.05,
+     "g": 1.0
+    },
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0.05,
+     "g": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -2.7,
+      0.55,
+      3.5
+     ],
+     "mira": "portero.manos",
+     "fov": 32,
+     "foco": "portero.manos",
+     "ap": 0.0028
+    },
+    {
+     "at": 0.3,
+     "pos": [
+      -2.5,
+      0.55,
+      3.7
+     ],
+     "mira": "portero.manos",
+     "fov": 32,
+     "foco": "portero.manos",
+     "ap": 0.0028
+    },
+    {
+     "at": 1,
+     "pos": [
+      0.9,
+      1.35,
+      4.3
+     ],
+     "mira": [
+      -1.5,
+      0.6,
+      0.35
+     ],
+     "fov": 36,
+     "foco": "portero.cabeza",
+     "ap": 0.0028
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Tú esperarías… o elegirías un lado?",
+   "mus": "mayor",
+   "q": "¿TÚ ESPERARÍAS\nO ELEGIRÍAS UN LADO?",
+   "temblor": 0.01,
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      2.4,
+      2.0,
+      6.2
+     ],
+     "mira": [
+      -1.3,
+      0.8,
+      0.3
+     ],
+     "fov": 38,
+     "foco": "portero.cabeza",
+     "ap": 0.0008
+    },
+    {
+     "at": 1,
+     "pos": [
+      3.8,
+      5.8,
+      12.5
+     ],
+     "mira": [
+      -1.0,
+      0.9,
+      0.0
+     ],
+     "fov": 42,
+     "foco": "portero.cabeza",
+     "ap": 0.0008
+    }
+   ]
+  }
+ ],
+ "post": "Lo que ve un portero antes de un penal.\n\nTiene una fracción de segundo: la carrera, la cadera y el pie de apoyo le dan pistas… pero ninguna garantiza el lado. ¿Adivinar o esperar?\n(Recreación ilustrativa animada por Señor Fútbol.)\n\n¿Tú esperarías o elegirías un lado?",
+ "hashtags": [
+  "#Futbol",
+  "#Penal",
+  "#Portero"
+ ],
+ "redes_textos": {
+  "facebook": "Lo que ve un portero antes de un penal.\n\nTiene una fracción de segundo: la carrera, la cadera y el pie de apoyo le dan pistas… pero ninguna garantiza el lado. ¿Adivinar o esperar?\n(Recreación ilustrativa animada por Señor Fútbol.)\n\n¿Tú esperarías o elegirías un lado?\n\n#Futbol #Penal #Portero",
+  "instagram": "Lo que ve un portero antes de un penal. ¿Tú esperarías o elegirías un lado?\n\n#Futbol #Penal #Portero",
+  "youtube": {
+   "titulo": "Lo que ve un portero antes de un penal #Shorts",
+   "descripcion": "La carrera, la cadera y el pie de apoyo dan pistas, pero ninguna garantiza el lado. Recreación ilustrativa en 3D.\n#Futbol #Penal #Portero"
+  },
+  "tiktok": "Lo que ve un portero antes de un penal… ¿esperas o eliges un lado? #Futbol #Penal #Portero #SeñorFútbol"
+ },
+ "inicio": 0.5,
+ "cola": 1.3,
+ "pausaEscena": 0.55,
+ "pausaFrase": 0.28
+}
