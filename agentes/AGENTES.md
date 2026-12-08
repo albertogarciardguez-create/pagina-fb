@@ -24,6 +24,26 @@ Columnas: A Fecha (AAAA-MM-DD) · B Hora (HH:MM, Ciudad Juárez) · C Página (`
 - Nunca pongas tokens ni llaves en el repositorio, en la hoja ni en mensajes. Los secretos viven solo en GitHub.
 - Clona con `git clone --depth 30 https://github.com/albertogarciardguez-create/pagina-fb ~/pagina-fb` (tiempo de espera generoso) y corre `bash setup.sh` antes de generar.
 
+## ✅ PLAN 8 DIC 2026 · NUEVA DIRECCIÓN 2D — manda sobre todo lo demás de esta guía (también sobre el «PLAN 4 DIC») y sobre el prompt de tu tarea
+
+**Alberto aprobó el 8 dic los dos pilotos 2D y pidió que TODOS los videos diarios de Impulso Real y de Señor Fútbol se hagan así desde el 9 dic.** Ejemplos aprobados: `diorama/piloto-ir-manana-2d.json` (IR, 35 s) y `diorama/piloto-sf-penal-2d.json` (SF, 34 s). Manual de la plantilla: **`engine/p2d/LEEME.md`** (léelo completo antes de escribir el primer guion).
+
+1. **Motor y plantilla:** historia en `diorama/AAAA-MM-DD-<ir|sf>-<tema>-2d.json` con `"plantilla": "personas"`, `"marca": "impulso"` o `"senorfutbol"`, `"tts": "edge"`, `"edge_voz": "es-MX-JorgeNeural"` (`"edge_tono": "-3Hz"` en IR, `"-2Hz"` en SF), `"gancho"`, `resalta` en cada escena y `redes_textos`. En la cola: `"motor": "diorama"`. En las estrellas (IR 20:00 diario, SF 19:00 L-M-V) agrega `"tts": "elevenlabs", "tts_respaldo": "edge"` mientras haya cupo (regla de los 45 al mes). Ya no se usan para el diario: papel, infografía, explica, iso, sombra, cine, imágenes de Gemini ni motor `reel` (la prueba A/B de imágenes vs. papel termina aquí).
+2. **Excepción:** los juegos semanales de SF (Cuadrícula, La Trayectoria y Arma tu Once) siguen con su escena (`grid`, `trayecto`, `once`) porque el juego interactivo depende de ella. **¿Qué harías?** y la **Pizarra** sí pasan a 2D: entrenador o jugadores en `entrenamiento`/`vestidor`/`cancha_lado`, con `pausa`, `flechas`, `circulos` y `chips` para explicar.
+3. **Temas autorizados:** respeta el tema, el gancho y los cambios que pidió Alberto en la hoja; solo cambia el formato visual. Si la fila dice otro formato (papel, iso, «Consejo explicado»…), hazla igual en 2D y escribe en J «2D (plan 8 dic)».
+4. **Formatos y duración** (el nombre exacto va en `"formato"` de la cola):
+
+| Página | Hora | Formato | Duración | Qué es |
+|---|---|---|---|---|
+| IR | 12:00 | **IR · Historia 2D** | 30–40 s | Una situación cotidiana con la que el público se identifica (hábitos, teléfono, dinero, trabajo, pareja, hijos, papás, tiempo) o un consejo práctico contado con personajes; también la historia detrás de una canción o tradición (nunca la grabación ni letras con derechos). |
+| IR | 20:00 | **IR · Historia estrella 2D** | 45–70 s | Historia real, bíblica, leyenda del deporte o parábola con giro (escenarios `pueblo`, `campo`, `estadio`…). Las personas reales salen como personajes genéricos, sin parecido ni logos. |
+| SF | 13:15 | **SF · Liguilla 2D** / **SF · Polémica 2D** / **SF · ¿Qué harías? 2D** (martes) | 30–40 s | Aficionado, periodista, árbitro o jugadores contando el conflicto; datos en `marcador`, `pantalla` y `chips`. |
+| SF | 19:00 | **SF · Leyenda 2D** / **SF · Explica 2D** (jugadas, reglas, curiosidades, psicología del futbolista) / **SF · Pizarra 2D** (viernes) | 35–60 s | Historia o explicación con personajes, cámara lenta, `pausa` de análisis y `split` cuando ayude. |
+
+5. **Estructura (de la referencia aprobada):** 0–3 s situación visual que engancha (no logo, no saludo); 3–10 s el problema; 10–25 s la historia contada con acciones (cada escena = una acción nueva: alguien hace algo, un objeto cambia); 25–35 s desenlace o revelación; cierre con pregunta natural. Subtítulos arriba con 1–3 palabras clave en `resalta`. Cámara siempre en movimiento (`cam`→`cam2`, `camSteps`), acercamiento a la cara en el momento emocional. Nada de diapositivas con frases: los textos en pantalla son solo chips cortos, notas, marcadores o globos.
+6. **Producción:** copia el piloto más parecido, cambia personajes (`p` y `cambia`), escenarios y acciones; preview (`build_diorama.py --preview`), revisa `revision.png` y `cuadro0.jpg` con Read; si una escena no se entiende, renderiza más cuadros y corrige posiciones (que nadie quede cortado, encimado, flotando ni tapado por los subtítulos). Si falta un escenario u objeto, agrégalo en `engine/p2d/fondos.js` con el mismo estilo, anótalo en `engine/p2d/LEEME.md` y dilo en una línea en el mensaje final (es la única excepción a «no cambies engine/»). Licencias nuevas en `engine/p2d/LICENCIAS.md`.
+7. **El planeador del sábado** planea con los formatos de la tabla del punto 4 (mismos horarios: IR 12:00 y 20:00; SF 13:15 y 19:00) y deja de escribir prompts de imágenes.
+
 ## ⚠️ PLAN 4 DIC 2026 — manda sobre todo lo demás de esta guía y sobre el prompt de tu tarea
 
 **Diagnóstico (capturas de Alberto, 4 dic):**
