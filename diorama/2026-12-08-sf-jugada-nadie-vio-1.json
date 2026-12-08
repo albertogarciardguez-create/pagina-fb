@@ -1,0 +1,646 @@
+{
+ "id": "2026-12-08-sf-jugada-nadie-vio-1",
+ "plantilla": "iso",
+ "tema": "esmeralda",
+ "marca": "senorfutbol",
+ "kind": "jugada",
+ "cancha": "f11",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "tts_respaldo": "kokoro",
+ "gancho": "Un solo movimiento…\ny la defensa <em>se rompe</em>",
+ "post": "Un solo movimiento puede destruir una defensa completa.\n\nEl central sale a presionar sin coordinación… y deja el espacio que el delantero estaba esperando. Defender no es solo marcar jugadores: es controlar los espacios.\n(Recreación ilustrativa, no es un partido real.)\n\n¿El error fue del defensor o de todo el equipo?",
+ "hashtags": [
+  "#Futbol",
+  "#TacticaFutbol",
+  "#SeñorFútbol"
+ ],
+ "scenes": [
+  {
+   "vis": "jugada",
+   "mus": "mayor",
+   "tag": "LA JUGADA QUE NADIE VIO",
+   "say": "Un solo movimiento puede destruir una defensa completa.",
+   "cam": {
+    "rot": -12,
+    "e": 72,
+    "zoom": 18,
+    "t": [
+     0,
+     20
+    ],
+    "cy": 0.55
+   },
+   "cam2": {
+    "rot": -18,
+    "e": 60,
+    "zoom": 22,
+    "t": [
+     0,
+     21
+    ],
+    "cy": 0.56
+   },
+   "team": [
+    {
+     "id": "PO",
+     "eq": "po",
+     "x": 50,
+     "y": 96
+    },
+    {
+     "id": "LD",
+     "eq": "k",
+     "x": 22,
+     "y": 73
+    },
+    {
+     "id": "CI",
+     "eq": "k",
+     "x": 41,
+     "y": 74
+    },
+    {
+     "id": "CD",
+     "eq": "k",
+     "x": 59,
+     "y": 74
+    },
+    {
+     "id": "LI",
+     "eq": "k",
+     "x": 78,
+     "y": 73
+    },
+    {
+     "id": "M1",
+     "eq": "k",
+     "x": 38,
+     "y": 60
+    },
+    {
+     "id": "M2",
+     "eq": "k",
+     "x": 62,
+     "y": 60
+    }
+   ],
+   "rival": [
+    {
+     "id": "10",
+     "eq": "w",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "id": "8",
+     "eq": "w",
+     "x": 28,
+     "y": 45
+    },
+    {
+     "id": "9",
+     "eq": "w",
+     "x": 52,
+     "y": 66
+    },
+    {
+     "id": "7",
+     "eq": "w",
+     "x": 14,
+     "y": 57
+    },
+    {
+     "id": "11",
+     "eq": "w",
+     "x": 86,
+     "y": 57
+    }
+   ],
+   "ball": "10",
+   "steps": [
+    {
+     "at": 0.25,
+     "pos": {
+      "CD": [
+       58,
+       63
+      ]
+     },
+     "arrows": [
+      {
+       "from": "CD",
+       "to": [
+        58,
+        63
+       ],
+       "kind": "press"
+      }
+     ]
+    },
+    {
+     "at": 0.5,
+     "zone": {
+      "x": 50,
+      "y": 66,
+      "w": 18,
+      "h": 12,
+      "label": "ESPACIO",
+      "color": "red"
+     },
+     "zoneHold": true,
+     "hit": true
+    }
+   ]
+  },
+  {
+   "vis": "jugada",
+   "mus": "mayor",
+   "tag": "PARECE ORGANIZADA",
+   "say": "Observa esta defensa. Parece perfectamente organizada… pero todo cambia cuando un jugador abandona su posición.",
+   "cam": {
+    "rot": -18,
+    "e": 58,
+    "zoom": 22,
+    "t": [
+     0,
+     21
+    ],
+    "cy": 0.56
+   },
+   "team": [
+    {
+     "id": "PO",
+     "eq": "po",
+     "x": 50,
+     "y": 96
+    },
+    {
+     "id": "LD",
+     "eq": "k",
+     "x": 22,
+     "y": 73
+    },
+    {
+     "id": "CI",
+     "eq": "k",
+     "x": 41,
+     "y": 74
+    },
+    {
+     "id": "CD",
+     "eq": "k",
+     "x": 59,
+     "y": 74
+    },
+    {
+     "id": "LI",
+     "eq": "k",
+     "x": 78,
+     "y": 73
+    },
+    {
+     "id": "M1",
+     "eq": "k",
+     "x": 38,
+     "y": 60
+    },
+    {
+     "id": "M2",
+     "eq": "k",
+     "x": 62,
+     "y": 60
+    }
+   ],
+   "rival": [
+    {
+     "id": "10",
+     "eq": "w",
+     "x": 50,
+     "y": 47
+    },
+    {
+     "id": "8",
+     "eq": "w",
+     "x": 28,
+     "y": 45
+    },
+    {
+     "id": "9",
+     "eq": "w",
+     "x": 52,
+     "y": 66
+    },
+    {
+     "id": "7",
+     "eq": "w",
+     "x": 14,
+     "y": 57
+    },
+    {
+     "id": "11",
+     "eq": "w",
+     "x": 86,
+     "y": 57
+    }
+   ],
+   "ball": "8",
+   "steps": [
+    {
+     "at": 0.05,
+     "zone": {
+      "x": 15,
+      "y": 70,
+      "w": 70,
+      "h": 7,
+      "label": "LÍNEA DE 4",
+      "color": "green"
+     },
+     "zoneHold": true
+    },
+    {
+     "at": 0.3,
+     "ball": "10",
+     "arrows": [
+      {
+       "from": "8",
+       "to": "10",
+       "kind": "pass"
+      }
+     ]
+    },
+    {
+     "at": 0.6,
+     "pos": {
+      "10": [
+       56,
+       52
+      ]
+     },
+     "arrows": [
+      {
+       "from": "10",
+       "to": [
+        56,
+        52
+       ],
+       "kind": "run"
+      }
+     ],
+     "ball": "10",
+     "marca": [
+      "CD"
+     ]
+    }
+   ]
+  },
+  {
+   "vis": "jugada",
+   "inherit": true,
+   "mus": "mayor",
+   "tag": "EL ERROR · SALE SIN COORDINACIÓN",
+   "say": "Cuando sale a presionar sin coordinación… aparece un espacio que el delantero puede aprovechar.",
+   "cam": {
+    "rot": -18,
+    "e": 58,
+    "zoom": 25,
+    "t": [
+     2,
+     20
+    ],
+    "cy": 0.56
+   },
+   "steps": [
+    {
+     "at": 0.08,
+     "pos": {
+      "CD": [
+       57,
+       59
+      ]
+     },
+     "arrows": [
+      {
+       "from": "CD",
+       "to": [
+        57,
+        59
+       ],
+       "kind": "press"
+      }
+     ],
+     "tags": {
+      "CD": "SALE SOLO"
+     },
+     "quitaTags": []
+    },
+    {
+     "at": 0.45,
+     "pausa": true,
+     "zone": {
+      "x": 50,
+      "y": 65,
+      "w": 18,
+      "h": 13,
+      "label": "ESPACIO",
+      "color": "red"
+     },
+     "zoneHold": true,
+     "hit": true
+    }
+   ]
+  },
+  {
+   "vis": "jugada",
+   "inherit": true,
+   "mus": "mayor",
+   "tag": "EL DESMARQUE",
+   "say": "El atacante no necesita superar a toda la defensa. Solo necesita detectar ese espacio… antes que los demás.",
+   "cam": {
+    "rot": -18,
+    "e": 58,
+    "zoom": 25,
+    "t": [
+     2,
+     21
+    ],
+    "cy": 0.56
+   },
+   "cam2": {
+    "rot": -22,
+    "e": 56,
+    "zoom": 26,
+    "t": [
+     4,
+     29
+    ],
+    "cy": 0.56
+   },
+   "steps": [
+    {
+     "at": 0.12,
+     "pos": {
+      "9": [
+       60,
+       80
+      ]
+     },
+     "arrows": [
+      {
+       "from": "9",
+       "to": [
+        60,
+        80
+       ],
+       "kind": "run",
+       "curve": 0.15
+      }
+     ],
+     "quitaTags": [
+      "CD"
+     ]
+    },
+    {
+     "at": 0.38,
+     "ball": [
+      60,
+      80
+     ],
+     "arrows": [
+      {
+       "from": "10",
+       "to": [
+        60,
+        80
+       ],
+       "kind": "pass",
+       "curve": -0.1
+      }
+     ]
+    },
+    {
+     "at": 0.62,
+     "ball": [
+      48,
+      99
+     ],
+     "arrows": [
+      {
+       "from": [
+        60,
+        80
+       ],
+       "to": [
+        48,
+        99
+       ],
+       "kind": "pass"
+      }
+     ],
+     "tags": {
+      "9": "GOL"
+     },
+     "hit": true
+    }
+   ]
+  },
+  {
+   "vis": "jugada",
+   "mus": "mayor",
+   "tag": "LA DIFERENCIA · CON COBERTURA",
+   "say": "Por eso defender no es solamente marcar jugadores. También es controlar los espacios.",
+   "cam": {
+    "rot": -18,
+    "e": 58,
+    "zoom": 22,
+    "t": [
+     0,
+     21
+    ],
+    "cy": 0.56
+   },
+   "team": [
+    {
+     "id": "PO",
+     "eq": "po",
+     "x": 50,
+     "y": 96
+    },
+    {
+     "id": "LD",
+     "eq": "k",
+     "x": 22,
+     "y": 73
+    },
+    {
+     "id": "CI",
+     "eq": "k",
+     "x": 41,
+     "y": 74
+    },
+    {
+     "id": "CD",
+     "eq": "k",
+     "x": 59,
+     "y": 74
+    },
+    {
+     "id": "LI",
+     "eq": "k",
+     "x": 78,
+     "y": 73
+    },
+    {
+     "id": "M1",
+     "eq": "k",
+     "x": 38,
+     "y": 60
+    },
+    {
+     "id": "M2",
+     "eq": "k",
+     "x": 62,
+     "y": 60
+    }
+   ],
+   "rival": [
+    {
+     "id": "10",
+     "eq": "w",
+     "x": 56,
+     "y": 52
+    },
+    {
+     "id": "8",
+     "eq": "w",
+     "x": 28,
+     "y": 45
+    },
+    {
+     "id": "9",
+     "eq": "w",
+     "x": 52,
+     "y": 66
+    },
+    {
+     "id": "7",
+     "eq": "w",
+     "x": 14,
+     "y": 57
+    },
+    {
+     "id": "11",
+     "eq": "w",
+     "x": 86,
+     "y": 57
+    }
+   ],
+   "ball": "10",
+   "steps": [
+    {
+     "at": 0.1,
+     "pos": {
+      "CD": [
+       57,
+       59
+      ]
+     },
+     "arrows": [
+      {
+       "from": "CD",
+       "to": [
+        57,
+        59
+       ],
+       "kind": "press"
+      }
+     ],
+     "tags": {
+      "CD": "SALE"
+     }
+    },
+    {
+     "at": 0.3,
+     "pos": {
+      "CI": [
+       53,
+       73
+      ],
+      "LI": [
+       70,
+       74
+      ],
+      "LD": [
+       33,
+       73
+      ]
+     },
+     "arrows": [
+      {
+       "from": "CI",
+       "to": [
+        53,
+        73
+       ],
+       "kind": "run"
+      },
+      {
+       "from": "LI",
+       "to": [
+        70,
+        74
+       ],
+       "kind": "run"
+      },
+      {
+       "from": "LD",
+       "to": [
+        33,
+        73
+       ],
+       "kind": "run"
+      }
+     ]
+    },
+    {
+     "at": 0.55,
+     "zone": {
+      "x": 48,
+      "y": 66,
+      "w": 22,
+      "h": 12,
+      "label": "CERRADO",
+      "color": "green"
+     },
+     "zoneHold": true,
+     "hit": true,
+     "quitaTags": [
+      "CD"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿El error fue del defensor… o de todo el equipo?",
+   "q": [
+    "¿DE QUIÉN FUE",
+    "EL ERROR?"
+   ],
+   "opts": [
+    "DEL DEFENSOR",
+    "DE TODO EL EQUIPO"
+   ]
+  }
+ ],
+ "redes_textos": {
+  "facebook": "Un solo movimiento puede destruir una defensa completa.\n\nEl central sale a presionar sin coordinación… y deja el espacio que el delantero estaba esperando. Defender no es solo marcar jugadores: es controlar los espacios.\n(Recreación ilustrativa, no es un partido real.)\n\n¿El error fue del defensor o de todo el equipo?\n\n#Futbol #TacticaFutbol #SeñorFútbol",
+  "instagram": "El error defensivo que casi nadie ve. ¿Fue del defensor o de todo el equipo?\n\n#Futbol #TacticaFutbol #SeñorFútbol",
+  "youtube": {
+   "titulo": "El error defensivo que casi nadie ve #Shorts",
+   "descripcion": "Un central sale a presionar sin coordinación y abre el espacio para el delantero. Defender también es controlar los espacios. Recreación ilustrativa.\n#Futbol #TacticaFutbol #Defensa"
+  },
+  "tiktok": "El error defensivo que casi nadie ve… ¿del defensor o de todo el equipo? #Futbol #TacticaFutbol #Defensa #SeñorFútbol"
+ },
+ "esc": 5.2
+}

@@ -16,7 +16,10 @@ const S = window.STORY, T = window.TIMING, HZ = S.formato === 'horizontal';
 const W = HZ ? 1920 : 1080, H = HZ ? 1080 : 1920;
 const cv = document.getElementById('c'); cv.width = W; cv.height = H; const g = cv.getContext('2d');
 const LIME = '#B6E62E', INK = '#141414', CIELO = '#7EC3EE', PASTO = '#86C766';
-const EQ = { l: ['#B6E62E', '#141414', '#B6E62E'], a: ['#F2762E', '#1E1E1E', '#F2762E'], b: ['#5BB8D9', '#F4F4F4', '#5BB8D9'], po: ['#F2D23A', '#2A2A2A', '#F2D23A'], c: ['#E8473C', '#F4F4F4', '#E8473C'], n: ['#2E5BBA', '#F4F4F4', '#2E5BBA'] };
+// Temas de cancha: [banda oscura, banda clara]. "azul" = pizarras; "esmeralda" = serie "La jugada que nadie vio" (verde esmeralda, negro y blanco)
+const TEMAS = { azul: ['#1D4C9E', '#2257B0'], esmeralda: ['#0A6340', '#0D7449'] };
+const PASTO2 = () => TEMAS[S.tema] || ['#5FA84A', '#6CB654'];
+const EQ = { w: ['#F4F4F4', '#141414', '#F4F4F4'], k: ['#161616', '#F4F4F4', '#2B2B2B'], l: ['#B6E62E', '#141414', '#B6E62E'], a: ['#F2762E', '#1E1E1E', '#F2762E'], b: ['#5BB8D9', '#F4F4F4', '#5BB8D9'], po: ['#F2D23A', '#2A2A2A', '#F2D23A'], c: ['#E8473C', '#F4F4F4', '#E8473C'], n: ['#2E5BBA', '#F4F4F4', '#2E5BBA'] };
 const PIEL = ['#F1C9A5', '#D9A27A', '#B97A52', '#8A5634', '#E6B48C'];
 const GENTE = ['#2E5BBA', '#3E6FD0', '#F2C230', '#E9E9E9', '#2A3F7A', '#F5D35B', '#6E8FD8'];
 let logo = null;
@@ -125,9 +128,9 @@ function cancha(o, a) {  // o: tipo, x, y, rot (0 = largo en y), ancho, largo
   // bandas de pasto
   const n = o.tipo === 'f11' ? 12 : 10;
   for (let k = 0; k < n; k++) { const y0 = -Lg / 2 + k * Lg / n, y1 = y0 + Lg / n;
-    g.globalAlpha = a; poly([w(-A / 2 - 3, y0), w(A / 2 + 3, y0), w(A / 2 + 3, y1), w(-A / 2 - 3, y1)].map(q => P(q[0], q[1], 0)), k % 2 ? (S.tema === 'azul' ? '#1D4C9E' : '#5FA84A') : (S.tema === 'azul' ? '#2257B0' : '#6CB654')); }
-  poly([w(-A / 2 - 3, -Lg / 2 - 3), w(A / 2 + 3, -Lg / 2 - 3), w(A / 2 + 3, -Lg / 2), w(-A / 2 - 3, -Lg / 2)].map(q => P(q[0], q[1], 0)), S.tema === 'azul' ? '#2257B0' : '#6CB654');
-  poly([w(-A / 2 - 3, Lg / 2), w(A / 2 + 3, Lg / 2), w(A / 2 + 3, Lg / 2 + 3), w(-A / 2 - 3, Lg / 2 + 3)].map(q => P(q[0], q[1], 0)), S.tema === 'azul' ? '#1D4C9E' : '#5FA84A');
+    g.globalAlpha = a; poly([w(-A / 2 - 3, y0), w(A / 2 + 3, y0), w(A / 2 + 3, y1), w(-A / 2 - 3, y1)].map(q => P(q[0], q[1], 0)), PASTO2()[k % 2 ? 0 : 1]); }
+  poly([w(-A / 2 - 3, -Lg / 2 - 3), w(A / 2 + 3, -Lg / 2 - 3), w(A / 2 + 3, -Lg / 2), w(-A / 2 - 3, -Lg / 2)].map(q => P(q[0], q[1], 0)), PASTO2()[1]);
+  poly([w(-A / 2 - 3, Lg / 2), w(A / 2 + 3, Lg / 2), w(A / 2 + 3, Lg / 2 + 3), w(-A / 2 - 3, Lg / 2 + 3)].map(q => P(q[0], q[1], 0)), PASTO2()[0]);
   const lw = Math.max(2, 0.14 * C.zoom), wc = 'rgba(255,255,255,.92)';
   linea([w(-A / 2, -Lg / 2), w(A / 2, -Lg / 2), w(A / 2, Lg / 2), w(-A / 2, Lg / 2), w(-A / 2, -Lg / 2)], wc, lw);
   linea([w(-A / 2, 0), w(A / 2, 0)], wc, lw);
@@ -187,6 +190,13 @@ function fondo(tipo, t) {
     const gr = g.createLinearGradient(0, 0, 0, H); gr.addColorStop(0, tipo === 'noche' ? '#0E1A2E' : '#8E98A4'); gr.addColorStop(0.45, tipo === 'noche' ? '#1C2E44' : '#B4BCC4'); gr.addColorStop(0.46, tipo === 'noche' ? '#24452E' : '#7FA36A'); gr.addColorStop(1, tipo === 'noche' ? '#1A3322' : '#6E9459');
     g.fillStyle = gr; g.fillRect(0, 0, W, H); return; }
   if (tipo === 'pasto') { g.fillStyle = '#4F8E3E'; g.fillRect(0, 0, W, H); return; }
+  if (tipo === 'esmeralda') {  // tema "esmeralda": estadio de noche, negro con reflectores blancos
+    const gr = g.createRadialGradient(W / 2, H * 0.55, W * 0.1, W / 2, H * 0.55, H * 0.8); gr.addColorStop(0, '#0E2A1E'); gr.addColorStop(1, '#020504');
+    g.fillStyle = gr; g.fillRect(0, 0, W, H);
+    for (let k = 0; k < 12; k++) { const x = rnd(k + 140) * W, y = H * (0.03 + rnd(k + 160) * 0.14), r = W * (0.02 + rnd(k + 180) * 0.04);
+      const lg = g.createRadialGradient(x, y, 0, x, y, r); lg.addColorStop(0, k % 4 ? 'rgba(235,245,240,.32)' : 'rgba(60,220,140,.30)'); lg.addColorStop(1, 'rgba(0,0,0,0)');
+      g.fillStyle = lg; g.beginPath(); g.arc(x, y, r, 0, 6.283); g.fill(); }
+    return; }
   if (tipo === 'azul') {  // tema "azul": fondo de estadio de noche con luces desenfocadas
     const gr = g.createRadialGradient(W / 2, H * 0.55, W * 0.1, W / 2, H * 0.55, H * 0.75); gr.addColorStop(0, '#16306A'); gr.addColorStop(1, '#050B1C');
     g.fillStyle = gr; g.fillRect(0, 0, W, H);
@@ -304,10 +314,10 @@ function jugada(i, t) {
   J.steps.forEach(s => { if (s.cam && t >= s.T) cam = mixCam(cam, s.cam, ease((t - s.T) / (s.camDur || 1.2))); });
   if (sc.sigue) { const b = ballAt(J, t) || ballAt(J, t - 0.3); if (b) { cam.t = [lerp(cam.t[0], b[0], 0.5), lerp(cam.t[1], b[1], 0.5)]; } }
   setCam(cam);
-  fondo(S.tema === 'azul' ? 'azul' : 'pasto', t);
+  fondo(TEMAS[S.tema] ? S.tema : 'pasto', t);
   const pit = cancha({ tipo: J.tipo }, 1);
   // decoración: tribuna en una banda y árboles alrededor
-  if (sc.decor !== false && S.decor !== false && S.tema !== 'azul') {
+  if (sc.decor !== false && S.decor !== false && !TEMAS[S.tema]) {
     gradas({ x: J.A / 2 + 8, y: 0, rot: -90, largo: J.L * 0.8, filas: 5, gente: 0.7, seed: 7, esc: 0.9 }, 1, t);
     const ar = []; for (let k = 0; k < 18; k++) ar.push([-J.A / 2 - 9 - rnd(k) * 6, -J.L / 2 + k * J.L / 17, 4 + rnd(k + 2) * 2]);
     for (let k = 0; k < 8; k++) ar.push([-J.A / 2 + k * J.A / 7, -J.L / 2 - 10 - rnd(k + 5) * 5, 4.5]);
