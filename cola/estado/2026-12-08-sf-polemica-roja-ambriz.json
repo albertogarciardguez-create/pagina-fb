@@ -1,0 +1,16 @@
+{
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1478159460363039",
+   "url": "https://www.facebook.com/reel/1478159460363039",
+   "programado": true,
+   "fecha": "2026-12-08 09:01"
+  },
+  "youtube": {
+   "omitido": "faltan secretos: SF_YT_REFRESH"
+  }
+ },
+ "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-08-sf-polemica-roja-ambriz.mp4",
+ "actualizado": "2026-12-08 09:01"
+}

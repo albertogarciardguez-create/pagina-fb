@@ -1,4 +1,4 @@
-# Indicadores — actualizado 2026-12-07 09:05
+# Indicadores — actualizado 2026-12-08 09:03
 Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×comentarios + guardados + 0.5×reacciones (FB+IG+YT).
 
 ## Señor Fútbol
@@ -10,7 +10,8 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | SF · Noticia | 0.7 | 9 |
 | SF · Debate/Top | 0.3 | 2 |
 | SF · Explica 3D | 0.3 | 2 |
-| SF · Liguilla | 0.2 | 10 |
+| SF · Liguilla | 0.2 | 11 |
+| SF · Leyenda | 0.1 | 1 |
 | SF · Pizarra F7 | 0.1 | 6 |
 | SF · Jugada 3D | 0.1 | 2 |
 | SF · Trivia | 0.1 | 2 |
@@ -25,10 +26,10 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | | Puntaje promedio | Publicaciones |
 |---|---|---|
 | 18:00 | 0.6 | 1 |
-| 13:15 | 0.5 | 18 |
+| 13:15 | 0.5 | 19 |
 | 20:30 | 0.2 | 5 |
 | 17:00 | 0.1 | 3 |
-| 19:00 | 0.0 | 13 |
+| 19:00 | 0.0 | 14 |
 | 10:30 | 0.0 | 10 |
 | 17:30 | 0.0 | 6 |
 | 11:30 | 0.0 | 7 |
@@ -43,7 +44,7 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | Tue | 0.5 | 11 |
 | Wed | 0.1 | 11 |
 | Fri | 0.1 | 10 |
-| Mon | 0.1 | 10 |
+| Mon | 0.1 | 12 |
 | Sun | 0.1 | 9 |
 | Thu | 0.1 | 12 |
 | Sat | 0.1 | 10 |
@@ -63,9 +64,9 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 
 | | Puntaje promedio | Publicaciones |
 |---|---|---|
-| IR · Historia detrás | 0.8 | 6 |
+| IR · Historia detrás | 0.7 | 7 |
 | IR · Reflexión | 0.6 | 8 |
-| IR · Fe que consuela | 0.5 | 4 |
+| IR · Fe que consuela | 0.6 | 4 |
 | IR · Lección | 0.1 | 1 |
 | IR · Historia | 0.1 | 8 |
 | IR · Historia estrella (papel) | 0.0 | 9 |
@@ -73,17 +74,18 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | IR · Tecnología | 0.0 | 1 |
 | IR · Noticia del día | 0.0 | 15 |
 | IR · Historia estrella (infografía) | 0.0 | 1 |
+| IR · Leyenda | 0.0 | 1 |
 
 ### Por hora
 
 | | Puntaje promedio | Publicaciones |
 |---|---|---|
 | 09:00 | 1.5 | 3 |
-| 12:00 | 0.6 | 12 |
+| 12:00 | 0.6 | 13 |
 | 11:30 | 0.1 | 1 |
 | 07:30 | 0.1 | 4 |
 | 21:00 | 0.0 | 5 |
-| 20:00 | 0.0 | 13 |
+| 20:00 | 0.0 | 14 |
 | 15:00 | 0.0 | 10 |
 | 17:30 | 0.0 | 7 |
 | 10:00 | 0.0 | 7 |
@@ -95,16 +97,16 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 |---|---|---|
 | Tue | 0.6 | 8 |
 | Wed | 0.5 | 9 |
-| Mon | 0.3 | 7 |
-| Thu | 0.0 | 11 |
+| Mon | 0.3 | 9 |
 | Fri | 0.0 | 10 |
+| Thu | 0.0 | 11 |
 | Sat | 0.0 | 9 |
 | Sun | 0.0 | 9 |
 
 ### Top 5 publicaciones
 | Publicación | Puntaje | FB | IG | YT |
 |---|---|---|---|---|
-| 2026-12-02-ir-historia-te-para-tres | 2.5 | repr 0, repr 0, segu 0, seg_ 0.0, come 0, comp 1, reac 1 | – | – |
+| 2026-12-02-ir-historia-te-para-tres | 2.5 | repr 1, repr 1, segu 0, seg_ 2.1, come 0, comp 1, reac 1 | – | – |
 | 2026-11-24-ir-manana-uno-por-ciento | 2.2 | repr 5, repr 5, segu 0, seg_ 13.3, come 0, comp 1, reac 0 | – | – |
 | 2026-11-25-ir-manana-memento-mori | 2.1 | repr 3, repr 3, segu 0, seg_ 1.5, come 0, comp 1, reac 0 | – | – |
 | 2026-11-30-ir-historia-adviento | 2.1 | repr 3, repr 3, segu 0, seg_ 1.9, come 0, comp 1, reac 0 | – | – |
@@ -116,12 +118,12 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | senorfutbol | 2026-12-02-sf-liguilla-pullas-semis | 0.7 | 0 seguidores nuevos, 0 compartidos |
 | senorfutbol | 2026-12-01-sf-liguilla-previa-semis | 0.6 | 0 seguidores nuevos, 0 compartidos |
 | impulsoreal | 2026-12-02-ir-historia-te-para-tres | 2.5 | 0 seguidores nuevos, 1 compartidos |
-| impulsoreal | 2026-11-30-ir-historia-adviento | 2.1 | 0 seguidores nuevos, 1 compartidos |
+| impulsoreal | 2026-12-01-ir-fe-elias | 2.1 | 0 seguidores nuevos, 1 compartidos |
 
 ## Camino a monetizar
 | Página | Meta | Actual | Avance |
 |---|---|---|---|
-| SF | Facebook: 2,500 seguidores (hito) | 1,616 | 65 % |
+| SF | Facebook: 2,500 seguidores (hito) | 1,617 | 65 % |
 | SF | YouTube Fan funding / Shopping: 500 subs + 3,000,000 vistas Shorts/90 d | 0 subs · 0 vistas | 0 % subs · 0 % vistas |
 | SF | YouTube Anuncios (YPP): 1,000 subs + 10,000,000 vistas Shorts/90 d | 0 subs · 0 vistas | 0 % subs · 0 % vistas |
 | SF | TikTok Creator Rewards (México): 10,000 seguidores + 100,000 vistas/30 d (videos ≥1 min) | (TikTok no da datos por API: revisa TikTok Studio) | – |
@@ -135,7 +137,6 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 ## Seguidores (últimos días)
 | Día | SF FB | SF IG | IR FB | IR IG |
 |---|---|---|---|---|
-| 2026-11-30 | 1618 | – | 41 | – |
 | 2026-12-01 | 1618 | – | 41 | – |
 | 2026-12-02 | 1618 | – | 42 | – |
 | 2026-12-03 | 1617 | – | 42 | – |
@@ -143,3 +144,4 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | 2026-12-05 | 1616 | – | 45 | – |
 | 2026-12-06 | 1616 | – | 46 | – |
 | 2026-12-07 | 1616 | – | 46 | – |
+| 2026-12-08 | 1617 | – | 46 | – |
