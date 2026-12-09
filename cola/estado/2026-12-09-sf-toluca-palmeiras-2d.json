@@ -1,0 +1,16 @@
+{
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1144041581666898",
+   "url": "https://www.facebook.com/reel/1144041581666898",
+   "programado": true,
+   "fecha": "2026-12-09 12:00"
+  },
+  "youtube": {
+   "omitido": "faltan secretos: SF_YT_REFRESH"
+  }
+ },
+ "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-09-sf-toluca-palmeiras-2d.mp4",
+ "actualizado": "2026-12-09 12:00"
+}
