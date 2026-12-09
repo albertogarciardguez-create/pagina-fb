@@ -208,7 +208,7 @@ function cabeza(g, sp, F, v, dir, t, o) { const r = M.r, esp = o.esp, rx = r * (
   g.strokeStyle = shade(piel, -0.3); g.lineWidth = 3.5; g.lineCap = 'round'; g.beginPath(); g.arc(fx + dir * v * 6, r * 0.2, 6, 0.2 * (dir > 0 ? 1 : -1) + 0.3, 2.4); g.stroke();
   // mejillas
   const rub = 0.18 + (F.rub || 0) * 0.5; g.save(); g.globalAlpha = rub; ell(g, fx - ex - 6, r * 0.3, 14, 8, '#FF8A80'); ell(g, fx + ex + 6, r * 0.3, 14, 8, '#FF8A80'); g.restore();
-  if (sp.lentes) { g.strokeStyle = '#2A2A2E'; g.lineWidth = 4; for (const s of [-1, 1]) { g.beginPath(); g.roundRect(fx + s * ex - 17, ey - 15, 34, 28, 8); g.stroke(); } seg(g, fx - 6, ey - 4, fx + 6, ey - 4, 4, '#2A2A2E'); }
+  if (sp.lentes) { g.strokeStyle = '#2A2A2E'; g.lineWidth = 4; for (const s of [-1, 1]) { g.beginPath(); g.roundRect(fx + s * ex - 17, ey - 15, 34, 28, 8); if (sp.lentes === 'oscuros') { g.fillStyle = '#16171B'; g.fill(); } g.stroke(); } seg(g, fx - 6, ey - 4, fx + 6, ey - 4, 4, '#2A2A2E'); }
   // boca
   boca(g, o.hablando ? (Math.sin(t * 22) > 0 ? 'habla' : F.boca) : F.boca, fx + dir * v * 4, r * 0.48, piel);
   pelo(g, sp, r, fx, v, dir, 'frente', false);
@@ -260,8 +260,10 @@ P2.persona = function (g, sp, P, F, t, o) {
 P2.objetoMano = function (g, k, t, dir) {
   if (k === 'telefono') { g.save(); g.rotate(-0.25 * dir); g.fillStyle = '#18191D'; g.beginPath(); g.roundRect(-16, -44, 32, 58, 6); g.fill(); g.fillStyle = '#7FC4FF'; g.globalAlpha = 0.85; g.beginPath(); g.roundRect(-12, -40, 24, 48, 3); g.fill(); g.restore(); }
   else if (k === 'balon') { P2.balon(g, 0, 0, 22, t); }
+  else if (k === 'pelota') { P2.pelota(g, 0, 0, 13); }
   else if (k === 'taza') { g.fillStyle = '#F4F1EA'; g.beginPath(); g.roundRect(-14, -30, 28, 34, 5); g.fill(); }
 };
+P2.pelota = function (g, x, y, r) { circ(g, x, y, r, '#F7F5EE'); g.strokeStyle = '#D9452B'; g.lineWidth = 2; g.beginPath(); g.arc(x - r * 1.25, y, r * 0.95, -0.7, 0.7); g.stroke(); g.beginPath(); g.arc(x + r * 1.25, y, r * 0.95, Math.PI - 0.7, Math.PI + 0.7); g.stroke(); };
 P2.balon = function (g, x, y, r, t, spin) { g.save(); g.translate(x, y); g.rotate(spin || 0); circ(g, 0, 0, r, '#F7F7F2'); g.fillStyle = '#1A1A1A';
   const p = (cx, cy, s) => { g.beginPath(); for (let k = 0; k < 5; k++) { const a = -1.5708 + k * 1.2566; g.lineTo(cx + Math.cos(a) * s, cy + Math.sin(a) * s); } g.fill(); };
   p(0, 0, r * 0.36); for (let k = 0; k < 5; k++) { const a = -1.5708 + k * 1.2566 + 0.63; p(Math.cos(a) * r * 0.92, Math.sin(a) * r * 0.92, r * 0.3); }

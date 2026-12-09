@@ -1,0 +1,1433 @@
+{
+ "id": "2026-12-09-ir-estrella-valenzuela-2d",
+ "titulo": "Fernando Valenzuela: del pueblo sin pavimento a la Fernandomanía",
+ "plantilla": "personas",
+ "marca": "impulso",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-3Hz",
+ "voice": "em_alex",
+ "speed": 1.0,
+ "pausaFrase": 0.4,
+ "pausaEscena": 0.45,
+ "inicio": 0.2,
+ "cola": 3.0,
+ "gancho": "Venía de un pueblo\n<em>sin pavimento</em>",
+ "gancho_dur": 2.3,
+ "scenes": [
+  {
+   "say": "Venía de un pueblo sin pavimento… y paralizó Los Ángeles.",
+   "fondo": "pueblo",
+   "fondoOpc": {
+    "luz": "atardecer"
+   },
+   "subY": 1560,
+   "resalta": [
+    "pavimento",
+    "Ángeles"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1150,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 600,
+    "y": 1080,
+    "z": 1.6
+   },
+   "mus": "foso",
+   "nivel": 0.9,
+   "props": [
+    {
+     "k": "pelota",
+     "x": 470,
+     "y": 1300,
+     "s": 0,
+     "at": 0.35,
+     "mov": {
+      "s": 0,
+      "at": 0.35,
+      "x": 1300,
+      "y": 900,
+      "dur": 0.7,
+      "lineal": true,
+      "arco": 60
+     },
+     "hasta": {
+      "s": 0,
+      "at": 0.85
+     },
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "n",
+     "p": "nino",
+     "cambia": {
+      "ropa": {
+       "t": "playera",
+       "c": "#E9E3D8",
+       "c2": "#B5652E"
+      },
+      "pelo": {
+       "c": "#120C0A",
+       "e": "rizado"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 420,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": {
+      "ai": [
+       0.6,
+       -0.6
+      ],
+      "ad": [
+       2.6,
+       1.4
+      ],
+      "pi": [
+       0.3,
+       -0.2
+      ],
+      "pd": [
+       -0.2,
+       -0.3
+      ]
+     },
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.33,
+       "pose": {
+        "lean": 0.25,
+        "ai": [
+         0.6,
+         -0.4
+        ],
+        "ad": [
+         1.6,
+         0.1
+        ],
+        "pi": [
+         -0.5,
+         -0.3
+        ],
+        "pd": [
+         0.4,
+         -0.2
+        ]
+       },
+       "dur": 0.25,
+       "cara": "determinado"
+      },
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "pie",
+       "cara": "feliz",
+       "mira": [
+        1,
+        -0.5
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.33,
+     "g": 0.7
+    },
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Etchohuaquila, Sonora. El menor de doce hijos, en una familia de campesinos.",
+   "fondo": "pueblo",
+   "fondoOpc": {
+    "luz": "tarde"
+   },
+   "trans": "fundido",
+   "resalta": [
+    "Sonora",
+    "doce"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1120,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1160,
+    "z": 1.45
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 700,
+     "t": "ETCHOHUAQUILA, SONORA",
+     "size": 42,
+     "s": 0,
+     "at": 0.05
+    }
+   ],
+   "actores": [
+    {
+     "id": "pa",
+     "p": "ernesto",
+     "cambia": {
+      "lentes": false,
+      "ropa": {
+       "t": "camisa",
+       "c": "#E9E3D8",
+       "c2": "#5A4636"
+      },
+      "pelo": {
+       "c": "#2B1D16",
+       "e": "corto"
+      },
+      "piel": "#B97E58"
+     },
+     "x": 200,
+     "y": 1500,
+     "pose": "manos_cadera",
+     "cara": "feliz"
+    },
+    {
+     "id": "ma",
+     "p": "ana",
+     "x": 360,
+     "y": 1500,
+     "pose": "relajado",
+     "cara": "feliz"
+    },
+    {
+     "id": "h1",
+     "p": "nino",
+     "cambia": {
+      "pelo": {
+       "c": "#120C0A",
+       "e": "corto"
+      },
+      "piel": "#B97E58"
+     },
+     "x": 510,
+     "y": 1500,
+     "pose": "saludar",
+     "cara": "feliz"
+    },
+    {
+     "id": "h2",
+     "p": "nino",
+     "cambia": {
+      "ropa": {
+       "t": "playera",
+       "c": "#2F6F73",
+       "c2": "#FFF"
+      },
+      "piel": "#B97E58"
+     },
+     "x": 640,
+     "y": 1500,
+     "pose": "celebrar",
+     "cara": "muyfeliz"
+    },
+    {
+     "id": "n",
+     "p": "nino",
+     "cambia": {
+      "ropa": {
+       "t": "playera",
+       "c": "#E9E3D8",
+       "c2": "#B5652E"
+      },
+      "pelo": {
+       "c": "#120C0A",
+       "e": "rizado"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 770,
+     "y": 1500,
+     "pose": "pie",
+     "cara": "muyfeliz",
+     "salto": 20
+    }
+   ],
+   "chips": [
+    {
+     "t": "EL MENOR DE 12",
+     "x": 540,
+     "y": 1620,
+     "s": 1,
+     "at": 0.3,
+     "lleno": true
+    }
+   ]
+  },
+  {
+   "say": "Ahí aprendió a lanzar como nadie.",
+   "fondo": "campo",
+   "trans": "barrido",
+   "resalta": [
+    "lanzar"
+   ],
+   "cam": {
+    "x": 500,
+    "y": 1100,
+    "z": 1.5
+   },
+   "cam2": {
+    "x": 700,
+    "y": 1050,
+    "z": 1.3
+   },
+   "mus": "menor",
+   "nivel": 1.0,
+   "props": [
+    {
+     "k": "pelota",
+     "x": 470,
+     "y": 1230,
+     "s": 0,
+     "at": 0.45,
+     "mov": {
+      "s": 0,
+      "at": 0.45,
+      "x": 1500,
+      "y": 1000,
+      "dur": 0.5,
+      "lineal": true,
+      "arco": 60
+     },
+     "hasta": {
+      "s": 0,
+      "at": 0.95
+     },
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "j",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "playera",
+       "c": "#B5652E",
+       "c2": "#E9E3D8"
+      },
+      "pelo": {
+       "c": "#120C0A",
+       "e": "rizado"
+      },
+      "piel": "#C98E64",
+      "pantalon": {
+       "c": "#33405A"
+      }
+     },
+     "x": 420,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": {
+      "ai": [
+       2.9,
+       0.5
+      ],
+      "ad": [
+       2.9,
+       0.5
+      ],
+      "pi": [
+       0.6,
+       -0.9
+      ],
+      "pd": [
+       0,
+       0
+      ],
+      "hd": -0.25
+     },
+     "cara": "concentrado",
+     "mira": [
+      0.4,
+      -1
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.4,
+       "pose": {
+        "lean": 0.25,
+        "ai": [
+         0.6,
+         -0.4
+        ],
+        "ad": [
+         1.6,
+         0.1
+        ],
+        "pi": [
+         -0.5,
+         -0.3
+        ],
+        "pd": [
+         0.4,
+         -0.2
+        ]
+       },
+       "dur": 0.2,
+       "cara": "determinado",
+       "mira": [
+        1,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.42,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "say": "Un buscador de los Dodgers lo vio… y se lo llevó a Estados Unidos.",
+   "fondo": "campo",
+   "trans": "fundido",
+   "resalta": [
+    "Dodgers",
+    "Estados",
+    "Unidos"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1060,
+    "z": 1.55
+   },
+   "mus": "menor",
+   "actores": [
+    {
+     "id": "s",
+     "p": "marco",
+     "cambia": {
+      "ropa": {
+       "t": "camisa",
+       "c": "#E9E3D8",
+       "c2": "#1E4FA0"
+      }
+     },
+     "x": 720,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "brazos_cruzados",
+     "cara": "sorpresa",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.3,
+       "pose": "senalar",
+       "cara": "feliz",
+       "habla": true
+      }
+     ]
+    },
+    {
+     "id": "j",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "playera",
+       "c": "#B5652E",
+       "c2": "#E9E3D8"
+      },
+      "pelo": {
+       "c": "#120C0A",
+       "e": "rizado"
+      },
+      "piel": "#C98E64",
+      "pantalon": {
+       "c": "#33405A"
+      }
+     },
+     "x": 360,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "neutral",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "cara": "muyfeliz",
+       "pose": "puno"
+      }
+     ]
+    }
+   ],
+   "globos": [
+    {
+     "de": "s",
+     "t": "¡Este muchacho!",
+     "s": 0,
+     "at": 0.35,
+     "dx": -20,
+     "lado": -1
+    }
+   ]
+  },
+  {
+   "say": "Llegó casi sin hablar inglés.",
+   "fondo": "calle",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "inglés"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.6
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1020,
+    "z": 1.9
+   },
+   "mus": "menor",
+   "actores": [
+    {
+     "id": "f",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#1E4FA0",
+       "c2": "#F4F4F0"
+      },
+      "pantalon": {
+       "c": "#2A2D35"
+      },
+      "medias": "#1E4FA0",
+      "zapatos": "#121212",
+      "pelo": {
+       "c": "#120C0A",
+       "e": "rizado"
+      },
+      "piel": "#C98E64",
+      "barba": 0
+     },
+     "x": 540,
+     "y": 1500,
+     "pose": "encoger",
+     "cara": "preocupado",
+     "mira": [
+      -0.6,
+      -0.2
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "Hello? Hi?",
+     "x": 250,
+     "y": 800,
+     "s": 0,
+     "at": 0.2,
+     "col": "#3BA9FF"
+    },
+    {
+     "t": "Sorry…",
+     "x": 830,
+     "y": 740,
+     "s": 0,
+     "at": 0.5,
+     "col": "#3BA9FF"
+    }
+   ]
+  },
+  {
+   "say": "Mil novecientos ochenta y uno. Día inaugural. El abridor se lastima… y le dan la pelota a un novato mexicano.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.2
+   },
+   "trans": "corte",
+   "resalta": [
+    "ochenta",
+    "inaugural",
+    "novato"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 600,
+    "y": 1060,
+    "z": 1.65
+   },
+   "mus": "foso",
+   "nivel": 1.1,
+   "props": [
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 690,
+     "t": "1981",
+     "size": 56,
+     "c": "#FF6A3D",
+     "tc": "#FFFFFF",
+     "s": 0,
+     "at": 0.05
+    }
+   ],
+   "actores": [
+    {
+     "id": "e",
+     "p": "entrenador",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#1E4FA0",
+       "c2": "#F4F4F0"
+      }
+     },
+     "x": 740,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "preocupado",
+     "obj": "pelota",
+     "acc": [
+      {
+       "s": 3,
+       "at": 0.2,
+       "pose": {
+        "ad": [
+         1.5,
+         0.1
+        ],
+        "ai": [
+         0.1,
+         0.1
+        ]
+       },
+       "cara": "feliz",
+       "dur": 0.35
+      }
+     ]
+    },
+    {
+     "id": "f",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F4F4F0",
+       "c2": "#1E4FA0",
+       "num": 34
+      },
+      "pantalon": {
+       "c": "#F4F4F0"
+      },
+      "medias": "#1E4FA0",
+      "zapatos": "#121212",
+      "pelo": {
+       "c": "#120C0A",
+       "e": "rizado"
+      },
+      "piel": "#C98E64",
+      "barba": 0
+     },
+     "x": 330,
+     "y": 1500,
+     "pose": "pie",
+     "cara": "sorpresa",
+     "v": 1,
+     "dir": 1,
+     "acc": [
+      {
+       "s": 3,
+       "at": 0.7,
+       "cara": "determinado",
+       "pose": "puno"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 3,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Antes de lanzar… miraba al cielo.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0
+   },
+   "trans": "fundido",
+   "resalta": [
+    "cielo"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1150,
+    "z": 1.4
+   },
+   "cam2": {
+    "x": 540,
+    "y": 980,
+    "z": 2.3
+   },
+   "mus": "foso",
+   "nivel": 0.7,
+   "props": [
+    {
+     "k": "monticulo",
+     "x": 540,
+     "y": 1510
+    }
+   ],
+   "lento": {
+    "s": 0,
+    "at": 0.3
+   },
+   "actores": [
+    {
+     "id": "f",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F4F4F0",
+       "c2": "#1E4FA0",
+       "num": 34
+      },
+      "pantalon": {
+       "c": "#F4F4F0"
+      },
+      "medias": "#1E4FA0",
+      "zapatos": "#121212",
+      "pelo": {
+       "c": "#120C0A",
+       "e": "rizado"
+      },
+      "piel": "#C98E64",
+      "barba": 0
+     },
+     "x": 540,
+     "y": 1480,
+     "pose": "pie",
+     "cara": "concentrado",
+     "v": 1,
+     "dir": 1,
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.15,
+       "pose": {
+        "ai": [
+         2.9,
+         0.5
+        ],
+        "ad": [
+         2.9,
+         0.5
+        ],
+        "pi": [
+         0.6,
+         -0.9
+        ],
+        "pd": [
+         0,
+         0
+        ],
+        "hd": -0.25
+       },
+       "dur": 0.6,
+       "mira": [
+        0,
+        -1
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Y aquel día no le hicieron ni una carrera.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.8
+   },
+   "trans": "corte",
+   "resalta": [
+    "ni",
+    "una",
+    "carrera"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.45
+   },
+   "cam2": {
+    "x": 640,
+    "y": 1080,
+    "z": 1.3
+   },
+   "mus": "mayor",
+   "nivel": 1.1,
+   "flash": {
+    "s": 0,
+    "at": 0.15
+   },
+   "props": [
+    {
+     "k": "monticulo",
+     "x": 420,
+     "y": 1510
+    },
+    {
+     "k": "pelota",
+     "x": 520,
+     "y": 1230,
+     "s": 0,
+     "at": 0.12,
+     "mov": {
+      "s": 0,
+      "at": 0.12,
+      "x": 1600,
+      "y": 1150,
+      "dur": 0.35,
+      "lineal": true,
+      "arco": 60
+     },
+     "hasta": {
+      "s": 0,
+      "at": 0.62
+     },
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "f",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F4F4F0",
+       "c2": "#1E4FA0",
+       "num": 34
+      },
+      "pantalon": {
+       "c": "#F4F4F0"
+      },
+      "medias": "#1E4FA0",
+      "zapatos": "#121212",
+      "pelo": {
+       "c": "#120C0A",
+       "e": "rizado"
+      },
+      "piel": "#C98E64",
+      "barba": 0
+     },
+     "x": 420,
+     "y": 1480,
+     "pose": {
+      "lean": 0.25,
+      "ai": [
+       0.6,
+       -0.4
+      ],
+      "ad": [
+       1.6,
+       0.1
+      ],
+      "pi": [
+       -0.5,
+       -0.3
+      ],
+      "pd": [
+       0.4,
+       -0.2
+      ]
+     },
+     "cara": "determinado",
+     "v": 1,
+     "dir": 1,
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "celebrar",
+       "cara": "muyfeliz"
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "0 CARRERAS",
+     "x": 540,
+     "y": 1620,
+     "s": 0,
+     "at": 0.55,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.13,
+     "g": 0.9
+    },
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Pero lo increíble apenas empezaba.",
+   "fondo": "gradas",
+   "fondoOpc": {
+    "salta": 0.3
+   },
+   "trans": "barrido",
+   "resalta": [
+    "increíble"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1000,
+    "z": 1.2
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1000,
+    "z": 1.5
+   },
+   "mus": "foso",
+   "actores": [
+    {
+     "id": "a1",
+     "p": "aficionado",
+     "cambia": {
+      "ropa": {
+       "t": "playera",
+       "c": "#1E4FA0",
+       "c2": "#FFF"
+      }
+     },
+     "x": 540,
+     "y": 1500,
+     "pose": "pie",
+     "cara": "sorpresa",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "manos_cabeza",
+       "cara": "sorpresa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Ganó sus primeros ocho juegos… con una efectividad de cero punto cincuenta.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.6
+   },
+   "trans": "fundido",
+   "resalta": [
+    "ocho",
+    "cincuenta"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1000,
+    "z": 1.2
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1050,
+    "z": 1.35
+   },
+   "mus": "mayor",
+   "props": [
+    {
+     "k": "pantalla",
+     "x": 540,
+     "y": 900,
+     "titulo": "1981 · SUS PRIMEROS 8 JUEGOS",
+     "filas": [
+      [
+       "Ganados",
+       "8"
+      ],
+      [
+       "Perdidos",
+       "0"
+      ],
+      [
+       "Efectividad",
+       "0.50"
+      ]
+     ],
+     "marca": 2,
+     "s": 0,
+     "at": 0.05
+    }
+   ],
+   "actores": [
+    {
+     "id": "f",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F4F4F0",
+       "c2": "#1E4FA0",
+       "num": 34
+      },
+      "pantalon": {
+       "c": "#F4F4F0"
+      },
+      "medias": "#1E4FA0",
+      "zapatos": "#121212",
+      "pelo": {
+       "c": "#120C0A",
+       "e": "rizado"
+      },
+      "piel": "#C98E64",
+      "barba": 0
+     },
+     "x": 540,
+     "y": 1500,
+     "pose": "celebrar",
+     "cara": "muyfeliz",
+     "salto": 30
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.5
+    },
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.85,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Y miles de familias mexicanas volvieron al estadio. Le llamaron Fernandomanía.",
+   "fondo": "gradas",
+   "fondoOpc": {
+    "salta": 1
+   },
+   "trans": "barrido",
+   "resalta": [
+    "familias",
+    "Fernandomanía"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1050,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 560,
+    "y": 980,
+    "z": 1.55
+   },
+   "mus": "mayor",
+   "nivel": 1.2,
+   "actores": [
+    {
+     "id": "a1",
+     "p": "aficionado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F4F4F0",
+       "c2": "#1E4FA0",
+       "num": 34
+      }
+     },
+     "x": 330,
+     "y": 1500,
+     "pose": "celebrar",
+     "cara": "muyfeliz",
+     "salto": 40
+    },
+    {
+     "id": "a2",
+     "p": "sofia",
+     "x": 560,
+     "y": 1500,
+     "pose": "celebrar",
+     "cara": "muyfeliz",
+     "salto": 30
+    },
+    {
+     "id": "a3",
+     "p": "nino",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F4F4F0",
+       "c2": "#1E4FA0",
+       "num": 34
+      }
+     },
+     "x": 760,
+     "y": 1500,
+     "pose": "saludar",
+     "cara": "muyfeliz",
+     "salto": 45
+    }
+   ],
+   "chips": [
+    {
+     "t": "FERNANDOMANÍA",
+     "x": 540,
+     "y": 1620,
+     "s": 1,
+     "at": 0.3,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Ese año fue Novato del Año, ganó el Cy Young… y la Serie Mundial.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 1
+   },
+   "trans": "fundido",
+   "tono": "rgba(255,150,70,.3)",
+   "resalta": [
+    "Novato",
+    "Cy",
+    "Young",
+    "Mundial"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1050,
+    "z": 1.55
+   },
+   "mus": "mayor",
+   "nivel": 1.2,
+   "props": [
+    {
+     "k": "trofeo",
+     "x": 250,
+     "y": 1480,
+     "s_": 0.8,
+     "s": 0,
+     "at": 0.25
+    },
+    {
+     "k": "trofeo",
+     "x": 830,
+     "y": 1480,
+     "s_": 0.8,
+     "s": 0,
+     "at": 0.55
+    },
+    {
+     "k": "trofeo",
+     "x": 540,
+     "y": 900,
+     "s_": 1.1,
+     "s": 0,
+     "at": 0.9
+    }
+   ],
+   "actores": [
+    {
+     "id": "f",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F4F4F0",
+       "c2": "#1E4FA0",
+       "num": 34
+      },
+      "pantalon": {
+       "c": "#F4F4F0"
+      },
+      "medias": "#1E4FA0",
+      "zapatos": "#121212",
+      "pelo": {
+       "c": "#120C0A",
+       "e": "rizado"
+      },
+      "piel": "#C98E64",
+      "barba": 0
+     },
+     "x": 540,
+     "y": 1500,
+     "pose": "celebrar",
+     "cara": "muyfeliz",
+     "salto": 35
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.25,
+     "g": 0.4
+    },
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.55,
+     "g": 0.4
+    },
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.9,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Nadie había ganado esos dos premios en la misma temporada.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.4
+   },
+   "resalta": [
+    "Nadie"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1000,
+    "z": 1.7
+   },
+   "cam2": {
+    "x": 540,
+    "y": 960,
+    "z": 2.1
+   },
+   "mus": "mayor",
+   "actores": [
+    {
+     "id": "f",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F4F4F0",
+       "c2": "#1E4FA0",
+       "num": 34
+      },
+      "pantalon": {
+       "c": "#F4F4F0"
+      },
+      "medias": "#1E4FA0",
+      "zapatos": "#121212",
+      "pelo": {
+       "c": "#120C0A",
+       "e": "rizado"
+      },
+      "piel": "#C98E64",
+      "barba": 0
+     },
+     "x": 540,
+     "y": 1500,
+     "pose": "pie",
+     "cara": "feliz",
+     "mira": [
+      0,
+      -1
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "NOVATO + CY YOUNG: EL PRIMERO",
+     "x": 540,
+     "y": 1620,
+     "s": 0,
+     "at": 0.3,
+     "lleno": true
+    }
+   ]
+  },
+  {
+   "say": "El niño del pueblo sin pavimento… le enseñó a toda una ciudad a mirar al cielo.",
+   "fondo": "pueblo",
+   "fondoOpc": {
+    "luz": "atardecer"
+   },
+   "trans": "fundido",
+   "tono": "rgba(255,150,70,.35)",
+   "gap": 0.5,
+   "resalta": [
+    "pueblo",
+    "cielo"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1200,
+    "z": 1.6
+   },
+   "cam2": {
+    "x": 540,
+    "y": 900,
+    "z": 1.2
+   },
+   "mus": "mayor",
+   "actores": [
+    {
+     "id": "n",
+     "p": "nino",
+     "cambia": {
+      "ropa": {
+       "t": "playera",
+       "c": "#E9E3D8",
+       "c2": "#B5652E"
+      },
+      "pelo": {
+       "c": "#120C0A",
+       "e": "rizado"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 540,
+     "y": 1500,
+     "pose": "pie",
+     "cara": "feliz",
+     "mira": [
+      0,
+      -1
+     ],
+     "obj": "pelota"
+    }
+   ]
+  },
+  {
+   "say": "¿Y tú… alcanzaste a ver lanzar a Fernando?",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Alcanzaste a ver",
+    "lanzar a Fernando?"
+   ],
+   "resalta": [
+    "Fernando"
+   ]
+  }
+ ],
+ "post": "Venía de un pueblo sin pavimento… y paralizó Los Ángeles.\n\nFernando Valenzuela, el menor de doce hijos de una familia de campesinos de Etchohuaquila, Sonora, llegó a los Dodgers casi sin hablar inglés. En el día inaugural de 1981 el abridor se lastimó, le dieron la pelota al novato… y no le hicieron ni una carrera. Ganó sus primeros ocho juegos con efectividad de 0.50, nació la Fernandomanía y ese año fue Novato del Año, Cy Young y campeón de la Serie Mundial.\n\n¿Alcanzaste a verlo lanzar?",
+ "hashtags": [
+  "#Historias",
+  "#FernandoValenzuela",
+  "#Fernandomania"
+ ],
+ "sources": [
+  "https://sabr.org/bioproj/person/Fernando-Valenzuela",
+  "https://en.wikipedia.org/wiki/Fernando_Valenzuela",
+  "https://www.history.com/articles/fernando-valenzuela-fernandomania-los-angeles-dodgers",
+  "https://www.britannica.com/biography/Fernando-Valenzuela"
+ ],
+ "redes_textos": {
+  "facebook": "Venía de un pueblo sin pavimento… y paralizó Los Ángeles.\n\nFernando Valenzuela, el menor de doce hijos de una familia de campesinos de Etchohuaquila, Sonora, llegó a los Dodgers casi sin hablar inglés. En el día inaugural de 1981 el abridor se lastimó, le dieron la pelota al novato… y no le hicieron ni una carrera. Ganó sus primeros ocho juegos con efectividad de 0.50, nació la Fernandomanía y ese año fue Novato del Año, Cy Young y campeón de la Serie Mundial.\n\n¿Alcanzaste a verlo lanzar?\n\n#Historias #FernandoValenzuela #Fernandomania",
+  "instagram": "Venía de un pueblo sin pavimento… y paralizó Los Ángeles.\nFernando Valenzuela y la Fernandomanía de 1981.\n¿Alcanzaste a verlo lanzar?\n#Historias #FernandoValenzuela #Fernandomania",
+  "youtube": {
+   "titulo": "Fernando Valenzuela: de un pueblo de Sonora a paralizar Los Ángeles #Shorts",
+   "descripcion": "El menor de doce hijos, de Etchohuaquila, Sonora, llegó casi sin hablar inglés… y en 1981 fue Novato del Año, Cy Young y campeón.\n¿Alcanzaste a verlo lanzar?\n#FernandoValenzuela #Fernandomania #Beisbol"
+  },
+  "tiktok": "Venía de un pueblo sin pavimento… y paralizó Los Ángeles. ¿Lo viste lanzar? #fernandovalenzuela #fernandomania #beisbol"
+ }
+}

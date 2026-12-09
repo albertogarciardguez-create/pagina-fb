@@ -160,6 +160,8 @@ PR.puerta = (g, o, t) => { rect(g, -150, -560, 300, 560, '#1A1512', 6); const a 
   g.fillStyle = '#6B4A36'; g.beginPath(); g.moveTo(-140, -550); g.lineTo(-140 + 280 * (1 - a * 0.8), -550 - a * 30); g.lineTo(-140 + 280 * (1 - a * 0.8), a * 30); g.lineTo(-140, 0); g.fill(); };
 PR.balon = (g, o, t, r) => { P2.balon(g, 0, -(o.radio || 24), o.radio || 24, t, 0); };
 PR.taza = (g, o) => { rect(g, -26, -60, 52, 60, '#F4F1EA', 8); g.strokeStyle = '#F4F1EA'; g.lineWidth = 8; g.beginPath(); g.arc(30, -32, 14, -1.4, 1.4); g.stroke(); };
+PR.pelota = (g, o) => { P2.pelota(g, 0, -(o.radio || 14), o.radio || 14); };  // pelota de béisbol
+PR.monticulo = (g, o) => { const w = o.w || 520; ell(g, 0, 0, w / 2, 46, '#9A6B45'); ell(g, 0, -8, w / 2 - 30, 30, '#B07B50'); rect(g, -42, -22, 84, 12, '#F4F1EA', 3); };  // montículo del lanzador
 PR.texto = (g, o) => { g.fillStyle = o.col || '#FFFFFF'; g.font = `800 ${o.size || 60}px MB`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(o.t || '', 0, 0); };
 PR.silla = (g, o) => { const d = o.dir || 1, h = o.alto || 190; rect(g, -70, -h, 140, 22, '#2A2D35', 6); rect(g, -8, -h + 22, 16, h - 32, '#1A1A1E'); seg(g, -60, -10, 60, -10, 10, '#1A1A1E'); rect(g, -d * 80 - 12, -h - 230, 24, 250, '#2A2D35', 8); };
 PR.cobija = (g, o) => { rect(g, 0, -(o.h || 110), o.w || 480, o.h || 110, o.c || '#3B4A63', 40); rect(g, 0, -(o.h || 110), o.w || 480, 26, shade(o.c || '#3B4A63', 0.15), 20); g.fillStyle = 'rgba(0,0,0,.15)'; for (let k = 1; k < 4; k++) g.fillRect(k * (o.w || 480) / 4, -(o.h || 110) + 30, 4, (o.h || 110) - 40); };

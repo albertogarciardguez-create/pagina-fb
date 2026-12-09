@@ -1,0 +1,833 @@
+{
+ "id": "2026-12-09-ir-feliz-navidad-2d",
+ "titulo": "La historia detrás de «Feliz Navidad»",
+ "plantilla": "personas",
+ "marca": "impulso",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-3Hz",
+ "voice": "em_alex",
+ "speed": 1.06,
+ "pausaFrase": 0.3,
+ "pausaEscena": 0.35,
+ "inicio": 0.2,
+ "cola": 2.6,
+ "gancho": "Esta canción nació\nde una <em>tristeza</em>",
+ "gancho_dur": 2.3,
+ "scenes": [
+  {
+   "say": "La cantas cada diciembre… y nació de un hombre solo.",
+   "fondo": "sala",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "subY": 1560,
+   "resalta": [
+    "diciembre",
+    "solo"
+   ],
+   "cam": {
+    "x": 600,
+    "y": 1120,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 880,
+    "y": 1080,
+    "z": 1.7
+   },
+   "mus": "foso",
+   "nivel": 0.8,
+   "props": [
+    {
+     "k": "nota",
+     "x": 300,
+     "y": 830,
+     "t": "♪",
+     "c": "#FFD45A",
+     "rot": -0.1
+    },
+    {
+     "k": "nota",
+     "x": 640,
+     "y": 820,
+     "t": "♪",
+     "c": "#7FD6A8",
+     "rot": 0.08
+    },
+    {
+     "k": "cartel",
+     "x": 470,
+     "y": 720,
+     "t": "FELIZ NAVIDAD",
+     "c": "#B3261E",
+     "tc": "#FFFFFF",
+     "size": 40
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "sofia",
+     "x": 300,
+     "y": 1500,
+     "pose": "celebrar",
+     "cara": "muyfeliz",
+     "salto": 30
+    },
+    {
+     "id": "b",
+     "p": "ernesto",
+     "x": 470,
+     "y": 1500,
+     "pose": "saludar",
+     "cara": "feliz"
+    },
+    {
+     "id": "c",
+     "p": "nino",
+     "x": 620,
+     "y": 1500,
+     "pose": "celebrar",
+     "cara": "muyfeliz",
+     "salto": 40
+    },
+    {
+     "id": "j",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "camisa",
+       "c": "#7A2E3A",
+       "c2": "#E9E3D8"
+      },
+      "pelo": {
+       "c": "#1A1210",
+       "e": "rizado"
+      },
+      "piel": "#C98E64",
+      "lentes": "oscuros",
+      "barba": 0
+     },
+     "x": 850,
+     "y": 1500,
+     "pose": "relajado",
+     "cara": "triste",
+     "v": 1,
+     "dir": -1,
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "encoger",
+       "cara": "triste",
+       "mira": [
+        -0.6,
+        0.3
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.05,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Mil novecientos setenta. Un estudio en Los Ángeles.",
+   "fondo": "escritorio",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "setenta",
+    "Ángeles"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1100,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 600,
+    "y": 1150,
+    "z": 1.55
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 720,
+     "t": "1970 · LOS ÁNGELES",
+     "size": 46,
+     "s": 0,
+     "at": 0.1
+    },
+    {
+     "k": "guitarra",
+     "x": 700,
+     "y": 1330,
+     "s_": 0.9,
+     "capa": "frente"
+    },
+    {
+     "k": "silla",
+     "x": 520,
+     "y": 1500,
+     "dir": 1,
+     "alto": 140
+    }
+   ],
+   "actores": [
+    {
+     "id": "j",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "camisa",
+       "c": "#7A2E3A",
+       "c2": "#E9E3D8"
+      },
+      "pelo": {
+       "c": "#1A1210",
+       "e": "rizado"
+      },
+      "piel": "#C98E64",
+      "lentes": "oscuros",
+      "barba": 0
+     },
+     "x": 520,
+     "y": 1500,
+     "pose": "sentado",
+     "cara": "cansado",
+     "v": 1,
+     "dir": 1,
+     "mira": [
+      0.3,
+      0.4
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.05,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "José Feliciano, ciego de nacimiento, extrañaba a su familia.",
+   "fondo": "escritorio",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "resalta": [
+    "extrañaba",
+    "familia"
+   ],
+   "cam": {
+    "x": 520,
+    "y": 1050,
+    "z": 1.8
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1000,
+    "z": 2.2
+   },
+   "mus": "menor",
+   "props": [
+    {
+     "k": "guitarra",
+     "x": 700,
+     "y": 1330,
+     "s_": 0.9,
+     "capa": "frente"
+    },
+    {
+     "k": "silla",
+     "x": 520,
+     "y": 1500,
+     "dir": 1,
+     "alto": 140
+    }
+   ],
+   "actores": [
+    {
+     "id": "j",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "camisa",
+       "c": "#7A2E3A",
+       "c2": "#E9E3D8"
+      },
+      "pelo": {
+       "c": "#1A1210",
+       "e": "rizado"
+      },
+      "piel": "#C98E64",
+      "lentes": "oscuros",
+      "barba": 0
+     },
+     "x": 520,
+     "y": 1500,
+     "pose": "sentado_encorvado",
+     "cara": "triste",
+     "v": 1,
+     "dir": 1,
+     "mira": [
+      0.2,
+      0.6
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "cara": "preocupado",
+       "mira": [
+        0,
+        -0.3
+       ]
+      }
+     ]
+    }
+   ],
+   "globos": [
+    {
+     "de": "j",
+     "t": "Mi casa…",
+     "s": 0,
+     "at": 0.55,
+     "piensa": true,
+     "dx": 40,
+     "lado": 1.1
+    }
+   ]
+  },
+  {
+   "say": "Dos años antes, lo abuchearon por cantar el himno a su manera.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "salta": 0.3,
+    "luz": "noche"
+   },
+   "trans": "corte",
+   "resalta": [
+    "abuchearon",
+    "himno"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1050,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1000,
+    "z": 1.6
+   },
+   "mus": "foso",
+   "nivel": 1.0,
+   "tiembla": {
+    "s": 0,
+    "at": 0.25
+   },
+   "props": [
+    {
+     "k": "guitarra",
+     "x": 620,
+     "y": 1360,
+     "s_": 0.9,
+     "capa": "frente"
+    },
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 700,
+     "t": "1968",
+     "c": "#B3261E",
+     "tc": "#FFFFFF",
+     "size": 54,
+     "s": 0,
+     "at": 0.05
+    }
+   ],
+   "actores": [
+    {
+     "id": "j",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "camisa",
+       "c": "#7A2E3A",
+       "c2": "#E9E3D8"
+      },
+      "pelo": {
+       "c": "#1A1210",
+       "e": "rizado"
+      },
+      "piel": "#C98E64",
+      "lentes": "oscuros",
+      "barba": 0
+     },
+     "x": 540,
+     "y": 1500,
+     "pose": "pie",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.3,
+       "cara": "preocupado",
+       "pose": "encoger"
+      },
+      {
+       "s": 0,
+       "at": 0.7,
+       "cara": "triste",
+       "pose": "relajado"
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "¡BUUU!",
+     "x": 240,
+     "y": 860,
+     "s": 0,
+     "at": 0.25,
+     "col": "#FF4B4B"
+    },
+    {
+     "t": "¡BUUU!",
+     "x": 840,
+     "y": 820,
+     "s": 0,
+     "at": 0.35,
+     "col": "#FF4B4B"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.25,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Y su productor le pidió algo difícil: una canción navideña nueva.",
+   "fondo": "oficina",
+   "trans": "barrido",
+   "resalta": [
+    "navideña",
+    "nueva"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1100,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1060,
+    "z": 1.5
+   },
+   "mus": "foso",
+   "actores": [
+    {
+     "id": "m",
+     "p": "marco",
+     "x": 820,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "senalar",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "habla": true
+      }
+     ]
+    },
+    {
+     "id": "j",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "camisa",
+       "c": "#7A2E3A",
+       "c2": "#E9E3D8"
+      },
+      "pelo": {
+       "c": "#1A1210",
+       "e": "rizado"
+      },
+      "piel": "#C98E64",
+      "lentes": "oscuros",
+      "barba": 0
+     },
+     "x": 320,
+     "y": 1500,
+     "pose": "pie",
+     "cara": "sorpresa",
+     "v": 1,
+     "dir": 1,
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.7,
+       "pose": "pensar",
+       "cara": "preocupado"
+      }
+     ]
+    }
+   ],
+   "globos": [
+    {
+     "de": "m",
+     "t": "¡Una tuya!",
+     "s": 0,
+     "at": 0.45,
+     "dx": -30,
+     "lado": -1
+    }
+   ]
+  },
+  {
+   "say": "Él pensó en la Nochebuena con sus hermanos…",
+   "fondo": "pueblo",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "fundido",
+   "tono": "rgba(255,150,70,.35)",
+   "resalta": [
+    "Nochebuena",
+    "hermanos"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1150,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 600,
+    "y": 1100,
+    "z": 1.45
+   },
+   "mus": "mayor",
+   "nivel": 0.9,
+   "props": [
+    {
+     "k": "guitarra",
+     "x": 150,
+     "y": 1440,
+     "s_": 0.8
+    }
+   ],
+   "actores": [
+    {
+     "id": "h1",
+     "p": "nino",
+     "x": 260,
+     "y": 1500,
+     "pose": "celebrar",
+     "cara": "muyfeliz",
+     "salto": 30
+    },
+    {
+     "id": "h2",
+     "p": "nino",
+     "cambia": {
+      "ropa": {
+       "t": "playera",
+       "c": "#FF6A3D",
+       "c2": "#FFFFFF"
+      }
+     },
+     "x": 440,
+     "y": 1500,
+     "pose": "saludar",
+     "cara": "feliz"
+    },
+    {
+     "id": "h3",
+     "p": "lucia",
+     "x": 660,
+     "y": 1500,
+     "pose": "celebrar",
+     "cara": "muyfeliz"
+    },
+    {
+     "id": "h4",
+     "p": "ernesto",
+     "x": 860,
+     "y": 1500,
+     "pose": "saludar",
+     "cara": "feliz"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Y la canción salió casi sola, en unos minutos.",
+   "fondo": "escritorio",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "fundido",
+   "resalta": [
+    "casi",
+    "sola"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1080,
+    "z": 1.55
+   },
+   "cam2": {
+    "x": 600,
+    "y": 1060,
+    "z": 1.35
+   },
+   "mus": "mayor",
+   "props": [
+    {
+     "k": "silla",
+     "x": 520,
+     "y": 1500,
+     "dir": 1,
+     "alto": 140
+    },
+    {
+     "k": "guitarra",
+     "x": 650,
+     "y": 1340,
+     "s_": 0.9,
+     "capa": "frente"
+    },
+    {
+     "k": "nota",
+     "x": 760,
+     "y": 860,
+     "t": "♪",
+     "c": "#FFD45A",
+     "s": 0,
+     "at": 0.2
+    },
+    {
+     "k": "nota",
+     "x": 880,
+     "y": 760,
+     "t": "♫",
+     "c": "#7FD6A8",
+     "s": 0,
+     "at": 0.45
+    },
+    {
+     "k": "nota",
+     "x": 700,
+     "y": 680,
+     "t": "♪",
+     "c": "#FF9A7A",
+     "s": 0,
+     "at": 0.7
+    },
+    {
+     "k": "reloj",
+     "x": 250,
+     "y": 820,
+     "s_": 0.7,
+     "vel": 0.6,
+     "hora": 9
+    }
+   ],
+   "actores": [
+    {
+     "id": "j",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "camisa",
+       "c": "#7A2E3A",
+       "c2": "#E9E3D8"
+      },
+      "pelo": {
+       "c": "#1A1210",
+       "e": "rizado"
+      },
+      "piel": "#C98E64",
+      "lentes": "oscuros",
+      "barba": 0
+     },
+     "x": 520,
+     "y": 1500,
+     "pose": "escribir",
+     "cara": "muyfeliz",
+     "v": 1,
+     "dir": 1,
+     "mira": [
+      0.4,
+      -0.2
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "habla": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "A él le parecía demasiado sencilla. Cincuenta años después, llegó al número seis en Estados Unidos.",
+   "fondo": "calle",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "sencilla",
+    "número",
+    "seis"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1000,
+    "z": 1.55
+   },
+   "mus": "mayor",
+   "nivel": 1.1,
+   "props": [
+    {
+     "k": "pantalla",
+     "x": 540,
+     "y": 980,
+     "titulo": "LISTA DE ÉXITOS · 2020",
+     "filas": [
+      [
+       "Feliz Navidad",
+       "#6"
+      ]
+     ],
+     "marca": 0,
+     "s": 1,
+     "at": 0.2
+    }
+   ],
+   "actores": [
+    {
+     "id": "j",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "camisa",
+       "c": "#7A2E3A",
+       "c2": "#E9E3D8"
+      },
+      "pelo": {
+       "c": "#1A1210",
+       "e": "rizado"
+      },
+      "piel": "#C98E64",
+      "lentes": "oscuros",
+      "barba": 0
+     },
+     "x": 540,
+     "y": 1500,
+     "pose": "encoger",
+     "cara": "preocupado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.5,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "salto": 40
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "50 AÑOS DESPUÉS",
+     "x": 540,
+     "y": 1620,
+     "s": 1,
+     "at": 0.1,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Así que cuando la cantes este diciembre… ¿a quién vas a extrañar tú?",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿A quién extrañas",
+    "en Navidad?"
+   ],
+   "resalta": [
+    "extrañar"
+   ]
+  }
+ ],
+ "post": "La cantas cada diciembre… y nació de un hombre muy solo.\n\nEn 1970, José Feliciano —puertorriqueño, ciego de nacimiento— estaba en un estudio de Los Ángeles, lejos de su familia. Dos años antes lo habían abucheado por cantar el himno a su manera. Su productor le pidió una canción navideña nueva… y él pensó en la Nochebuena con sus hermanos. Salió en minutos. Cincuenta años después llegó al número 6 en Estados Unidos.\n\n¿A quién extrañas en Navidad?",
+ "hashtags": [
+  "#Navidad",
+  "#FelizNavidad",
+  "#JoséFeliciano"
+ ],
+ "sources": [
+  "https://www.npr.org/2020/12/14/945401085/50-years-later-feliz-navidad-still-delivers-on-its-bilingual-message",
+  "https://en.wikipedia.org/wiki/Feliz_Navidad_(song)",
+  "https://americansongwriter.com/behind-the-song-lyrics-feliz-navidad-by-jose-feliciano/",
+  "https://www.nbcnews.com/news/latino/jos-feliciano-almost-got-his-career-derailed-23-then-came-n1248428",
+  "https://www.britannica.com/biography/Jose-Feliciano"
+ ],
+ "redes_textos": {
+  "facebook": "La cantas cada diciembre… y nació de un hombre muy solo.\n\nEn 1970, José Feliciano —puertorriqueño, ciego de nacimiento— estaba en un estudio de Los Ángeles, lejos de su familia. Dos años antes lo habían abucheado por cantar el himno a su manera. Su productor le pidió una canción navideña nueva… y él pensó en la Nochebuena con sus hermanos. Salió en minutos. Cincuenta años después llegó al número 6 en Estados Unidos.\n\n¿A quién extrañas en Navidad?\n\n#Navidad #FelizNavidad #JoséFeliciano",
+  "instagram": "Esta canción nació de una tristeza.\nJosé Feliciano la escribió en 1970, lejos de su familia, pensando en la Nochebuena con sus hermanos.\n¿A quién extrañas en Navidad?\n#Navidad #FelizNavidad #JoséFeliciano",
+  "youtube": {
+   "titulo": "La tristeza detrás de «Feliz Navidad» de José Feliciano #Shorts",
+   "descripcion": "En 1970, solo en un estudio de Los Ángeles y lejos de su familia, José Feliciano escribió la canción que hoy cantamos cada diciembre.\n¿A quién extrañas en Navidad?\n#FelizNavidad #JoséFeliciano #Navidad"
+  },
+  "tiktok": "La cantas cada diciembre… y nació de un hombre muy solo. ¿A quién extrañas en Navidad? #navidad #felizNavidad #josefeliciano"
+ }
+}

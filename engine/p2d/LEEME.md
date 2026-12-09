@@ -48,7 +48,8 @@ Opciones en `"fondoOpc"`: `luz` (noche, amanecer, dia, atardecer, tarde), `ciclo
 
 ## Utilería (`"props"`)
 
-alarma (`suena`), laptop (`texto`, `on`), telefono_mesa, calendario (`mes`, o `de`/`a` para que los meses se arranquen), lista (`titulo`, `items`, `checks`), nota (`t`, `c`, `caeEn`), notif (`t`, `ic`, `col`), reloj (`vel`, `hora`), tenis, puerta (`abierta`), balon (`radio`), taza, texto, silla (`alto`, `dir`), cobija, mesa, mesa_centro, gota, estela, cono, marcador (`local`, `visita`, `gl`, `gv`, `min`, `cl`, `cv`), pantalla (`titulo`, `filas` [[texto, valor]], `marca`, `col`: tabla o "qué necesita" que aparece renglón por renglón), cartel (`t`: año y lugar, letrero), guitarra, trofeo.
+alarma (`suena`), laptop (`texto`, `on`), telefono_mesa, calendario (`mes`, o `de`/`a` para que los meses se arranquen), lista (`titulo`, `items`, `checks`), nota (`t`, `c`, `caeEn`), notif (`t`, `ic`, `col`), reloj (`vel`, `hora`), tenis, puerta (`abierta`), balon (`radio`), taza, texto, silla (`alto`, `dir`), cobija, mesa, mesa_centro, gota, estela, cono, marcador (`local`, `visita`, `gl`, `gv`, `min`, `cl`, `cv`), pantalla (`titulo`, `filas` [[texto, valor]], `marca`, `col`: tabla o "qué necesita" que aparece renglón por renglón), cartel (`t`: año y lugar, letrero), guitarra, trofeo, pelota (béisbol, `radio`), monticulo (`w`: montículo del lanzador).
+En las manos (`obj`): telefono, balon, taza, pelota. `"cambia": {"lentes": "oscuros"}` = lentes negros.
 Si falta un escenario u objeto, se agrega en `engine/p2d/fondos.js` con el mismo estilo (formas planas, paleta oscura, luz cálida) y se anota aquí.
 Cada prop acepta `x`, `y`, `s_` (escala), `rot`, `gira`, `capa` (`fondo` o `frente`), aparición con `{s, at}` o `{r}`, `hasta`, y `mov` `{x, y, s_, dur, arco, lineal}` para moverlo.
 
