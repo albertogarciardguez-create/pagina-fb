@@ -1,0 +1,898 @@
+{
+ "id": "2026-12-09-sf-toluca-palmeiras-2d",
+ "titulo": "Toluca vs Palmeiras en Qatar: así quedó",
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-2Hz",
+ "voice": "em_alex",
+ "speed": 1.1,
+ "pausaFrase": 0.3,
+ "pausaEscena": 0.35,
+ "inicio": 0.2,
+ "cola": 2.6,
+ "gancho": "Toluca contra el campeón\nde <em>Sudamérica</em>",
+ "gancho_dur": 2.3,
+ "scenes": [
+  {
+   "say": "Toluca contra el campeón de Sudamérica, en Qatar… y así quedó.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.8
+   },
+   "resalta": [
+    "Sudamérica",
+    "Qatar"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1000,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1080,
+    "z": 1.6
+   },
+   "mus": "foso",
+   "nivel": 1.0,
+   "props": [
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 760,
+     "t": "DOHA · QATAR",
+     "size": 46,
+     "c": "#B5E12F",
+     "tc": "#121212",
+     "s": 0,
+     "at": 0.42,
+     "hasta": {
+      "s": 0,
+      "at": 0.72
+     }
+    },
+    {
+     "k": "marcador",
+     "x": 540,
+     "y": 860,
+     "local": "TOLUCA",
+     "visita": "PALMEIRAS",
+     "gl": 1,
+     "gv": 2,
+     "min": "FINAL",
+     "cl": "#C8102E",
+     "cv": "#0B6B3A",
+     "s": 0,
+     "at": 0.75
+    }
+   ],
+   "actores": [
+    {
+     "id": "t",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#C8102E",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8102E"
+     },
+     "x": 330,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.8,
+       "pose": "manos_cabeza",
+       "cara": "triste",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "p",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B6B3A",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#0B6B3A",
+      "zapatos": "#F4F4F0",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#D9A07A"
+     },
+     "x": 760,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.8,
+       "pose": "celebrar",
+       "cara": "grito",
+       "dur": 0.3
+      },
+      {
+       "s": 0,
+       "at": 0.8,
+       "salto": 50,
+       "dur": 0.5
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.4
+    },
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.78,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Al minuto trece, Flaco López adelantó a Palmeiras.",
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "porteriaX": 1300,
+    "puntoX": 1040
+   },
+   "trans": "barrido",
+   "resalta": [
+    "trece",
+    "Palmeiras"
+   ],
+   "cam": {
+    "x": 820,
+    "y": 1150,
+    "z": 1.4
+   },
+   "cam2": {
+    "x": 1080,
+    "y": 1180,
+    "z": 1.6
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "cartel",
+     "x": 820,
+     "y": 640,
+     "t": "13' · 0-1",
+     "size": 44,
+     "c": "#0B6B3A",
+     "tc": "#FFFFFF"
+    },
+    {
+     "k": "balon",
+     "x": 830,
+     "y": 1500,
+     "radio": 24,
+     "capa": "frente",
+     "hasta": {
+      "s": 0,
+      "at": 0.55
+     }
+    },
+    {
+     "k": "balon",
+     "x": 830,
+     "y": 1500,
+     "radio": 24,
+     "capa": "frente",
+     "s": 0,
+     "at": 0.55,
+     "sinPop": true,
+     "gira": 14,
+     "mov": {
+      "s": 0,
+      "at": 0.55,
+      "x": 1335,
+      "y": 1330,
+      "dur": 0.45,
+      "arco": 80
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "l",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B6B3A",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#0B6B3A",
+      "zapatos": "#F4F4F0",
+      "pelo": {
+       "c": "#3A2418",
+       "e": "largo"
+      },
+      "piel": "#E3B48C"
+     },
+     "x": 620,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "r": 0,
+       "x": 780,
+       "dur": 1.0,
+       "corre": true
+      },
+      {
+       "s": 0,
+       "at": 0.5,
+       "pose": "patear",
+       "dur": 0.15
+      },
+      {
+       "s": 0,
+       "at": 0.85,
+       "pose": "celebrar",
+       "cara": "grito",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#2A2F3A",
+       "c2": "#B5E12F"
+      }
+     },
+     "x": 1270,
+     "y": 1500,
+     "v": 0.85,
+     "dir": -1,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.58,
+       "pose": "lanzarse_izq",
+       "salto": 120,
+       "dur": 0.5
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.55,
+     "g": 0.6
+    },
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Pero Toluca respondió enseguida… golazo de Nico Castro: uno a uno.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 1
+   },
+   "trans": "corte",
+   "resalta": [
+    "golazo",
+    "Castro"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.5
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1060,
+    "z": 1.85
+   },
+   "mus": "mayor",
+   "nivel": 1.1,
+   "flash": {
+    "s": 0,
+    "at": 0.5
+   },
+   "props": [
+    {
+     "k": "marcador",
+     "x": 540,
+     "y": 760,
+     "local": "TOLUCA",
+     "visita": "PALMEIRAS",
+     "gl": 1,
+     "gv": 1,
+     "min": "1ER TIEMPO",
+     "cl": "#C8102E",
+     "cv": "#0B6B3A",
+     "s": 0,
+     "at": 0.55
+    }
+   ],
+   "actores": [
+    {
+     "id": "c",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#C8102E",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8102E"
+     },
+     "x": 540,
+     "y": 1500,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.45,
+       "pose": "celebrar",
+       "cara": "grito",
+       "dur": 0.25
+      },
+      {
+       "s": 0,
+       "at": 0.45,
+       "salto": 70,
+       "dur": 0.6
+      },
+      {
+       "s": 0,
+       "at": 0.85,
+       "pose": "puno",
+       "cara": "muyfeliz",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.45,
+     "g": 0.8
+    },
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.45,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "A menos de diez minutos del final, Andreas Pereira la mete entre líneas. Ramón Sosa la cruza: dos a uno.",
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "porteriaX": 1300,
+    "puntoX": 1040
+   },
+   "trans": "barrido",
+   "resalta": [
+    "diez",
+    "Sosa",
+    "dos"
+   ],
+   "cam": {
+    "x": 700,
+    "y": 1150,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 980,
+    "y": 1170,
+    "z": 1.55
+   },
+   "mus": "foso",
+   "nivel": 1.15,
+   "pausa": {
+    "s": 1,
+    "at": 0.0,
+    "hasta": {
+     "s": 1,
+     "at": 0.12
+    }
+   },
+   "flechas": [
+    {
+     "de": [
+      400,
+      1440
+     ],
+     "a": [
+      880,
+      1440
+     ],
+     "s": 0,
+     "at": 0.7,
+     "w": 8
+    }
+   ],
+   "chips": [
+    {
+     "t": "PASE ENTRE LÍNEAS",
+     "x": 540,
+     "y": 1620,
+     "s": 0,
+     "at": 0.72,
+     "lleno": true
+    }
+   ],
+   "flash": {
+    "s": 1,
+    "at": 0.75
+   },
+   "tiembla": {
+    "s": 1,
+    "at": 0.75
+   },
+   "props": [
+    {
+     "k": "balon",
+     "x": 420,
+     "y": 1500,
+     "radio": 24,
+     "capa": "frente",
+     "mov": {
+      "s": 0,
+      "at": 0.75,
+      "x": 900,
+      "y": 1500,
+      "dur": 0.6
+     },
+     "hasta": {
+      "s": 1,
+      "at": 0.55
+     }
+    },
+    {
+     "k": "balon",
+     "x": 900,
+     "y": 1500,
+     "radio": 24,
+     "capa": "frente",
+     "s": 1,
+     "at": 0.55,
+     "sinPop": true,
+     "gira": 14,
+     "mov": {
+      "s": 1,
+      "at": 0.55,
+      "x": 1335,
+      "y": 1440,
+      "dur": 0.35,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B6B3A",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#0B6B3A",
+      "zapatos": "#F4F4F0",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "peinado"
+      },
+      "piel": "#D9A07A"
+     },
+     "x": 380,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.68,
+       "pose": "patear",
+       "dur": 0.15
+      },
+      {
+       "s": 0,
+       "at": 0.85,
+       "pose": "pie",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#C8102E",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8102E"
+     },
+     "x": 580,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "preocupado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.8,
+       "dir": 1,
+       "mira": [
+        1,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B6B3A",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#0B6B3A",
+      "zapatos": "#F4F4F0",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "rizado"
+      },
+      "piel": "#B07A52"
+     },
+     "x": 800,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.75,
+       "x": 900,
+       "dur": 0.6,
+       "corre": true
+      },
+      {
+       "s": 1,
+       "at": 0.5,
+       "pose": "patear",
+       "dur": 0.15
+      },
+      {
+       "s": 1,
+       "at": 0.9,
+       "pose": "celebrar",
+       "cara": "grito",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#2A2F3A",
+       "c2": "#B5E12F"
+      }
+     },
+     "x": 1270,
+     "y": 1500,
+     "v": 0.85,
+     "dir": -1,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.6,
+       "pose": "lanzarse_izq",
+       "salto": 60,
+       "dur": 0.45
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.0,
+     "g": 0.6
+    },
+    {
+     "k": "patada",
+     "s": 1,
+     "at": 0.55,
+     "g": 0.6
+    },
+    {
+     "k": "rugido",
+     "s": 1,
+     "at": 0.75,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Toluca se queda fuera: no hay tercer lugar. Palmeiras va el sábado contra Mamelodi… y el que gane, a la final contra el PSG.",
+   "fondo": "prensa",
+   "trans": "fundido",
+   "resalta": [
+    "fuera",
+    "Mamelodi",
+    "PSG"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1050,
+    "z": 1.2
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1090,
+    "z": 1.4
+   },
+   "mus": "menor",
+   "props": [
+    {
+     "k": "pantalla",
+     "x": 540,
+     "y": 900,
+     "titulo": "LO QUE SIGUE",
+     "filas": [
+      [
+       "Toluca",
+       "FUERA"
+      ],
+      [
+       "Sáb 12 · Palmeiras vs",
+       "MAMELODI"
+      ],
+      [
+       "Mié 16 · Final vs",
+       "PSG"
+      ]
+     ],
+     "marca": 0,
+     "col": "#B5E12F",
+     "s": 0,
+     "at": 0.05,
+     "w": 760
+    }
+   ],
+   "actores": [
+    {
+     "id": "r",
+     "p": "periodista",
+     "x": 540,
+     "y": 1500,
+     "pose": "senalar",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "habla": true
+      },
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "pie",
+       "cara": "sorpresa",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.8,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Y fue el último partido del Turco Mohamed con Toluca.",
+   "fondo": "vestidor",
+   "trans": "fundido",
+   "resalta": [
+    "último",
+    "Mohamed"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1250,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1000,
+    "z": 2.1
+   },
+   "mus": "menor",
+   "nivel": 0.9,
+   "actores": [
+    {
+     "id": "e",
+     "p": "entrenador",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#C8102E",
+       "c2": "#F4F4F0"
+      }
+     },
+     "x": 540,
+     "y": 1500,
+     "pose": "pie",
+     "cara": "triste",
+     "mira": [
+      0,
+      0.5
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "manos_cadera",
+       "mira": [
+        0,
+        0.7
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "¿Toluca dio la cara en Qatar… o le quedó a deber? Mañana: el once de Chivas contra Cruz Azul.",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Toluca dio la cara",
+    "o quedó a deber?"
+   ],
+   "opts": [
+    "DIO LA CARA",
+    "QUEDÓ A DEBER"
+   ]
+  }
+ ],
+ "post": "Toluca contra el campeón de Sudamérica… y se quedó en el camino.\n\nPalmeiras le ganó 2-1 en Doha: Flaco López al 13', Nico Castro lo empató con un golazo y Ramón Sosa lo definió a menos de 10 minutos del final, con pase de Andreas Pereira. Toluca queda eliminado (no hay tercer lugar) y fue el último partido del Turco Mohamed. Palmeiras juega el sábado contra Mamelodi Sundowns; el que gane, final contra el PSG el 16.\n\n¿Toluca dio la cara o quedó a deber?",
+ "hashtags": [
+  "#LigaMX",
+  "#Toluca",
+  "#CopaIntercontinental"
+ ],
+ "sources": [
+  "https://www.sdpnoticias.com/deportes/palmeiras-vence-a-toluca-en-el-derbi-de-las-americas-de-la-copa-intercontinental-2026/",
+  "https://tribunadejundiai.com.br/mais/esportes/palmeiras-vence-o-toluca-conquista-o-derbi-das-americas-e-avanca-no-intercontinental/",
+  "https://www.ambito.com/mexico/deportes/toluca-vs-palmeiras-vivo-sigue-el-minuto-minuto-la-copa-intercontinental-2026-n6353951",
+  "https://www.365scores.com/es/news/gol-ramon-sosa-palmeiras-vs-toluca/",
+  "https://www.clarosports.com/futbol/palmeiras-vs-toluca-en-vivo-horario-y-donde-ver-el-derbi-de-las-americas-de-la-copa-intercontinental-2026/",
+  "https://www.clarosports.com/futbol/liga-mx/el-ultimo-baile-del-turco-mohamed-va-por-la-gloria-internacional-antes-de-despedirse-del-toluca/"
+ ],
+ "redes_textos": {
+  "facebook": "Toluca contra el campeón de Sudamérica… y se quedó en el camino.\n\nPalmeiras le ganó 2-1 en Doha: Flaco López al 13', Nico Castro lo empató con un golazo y Ramón Sosa lo definió a menos de 10 minutos del final, con pase de Andreas Pereira. Toluca queda eliminado (no hay tercer lugar) y fue el último partido del Turco Mohamed. Palmeiras juega el sábado contra Mamelodi Sundowns; el que gane, final contra el PSG el 16.\n\n¿Toluca dio la cara o quedó a deber?\n\n#LigaMX #Toluca #CopaIntercontinental",
+  "instagram": "Toluca contra el campeón de Sudamérica… y así quedó: Palmeiras 2-1 en Doha.\nÚltimo partido del Turco Mohamed.\n¿Dio la cara o quedó a deber?\n#LigaMX #Toluca #CopaIntercontinental",
+  "youtube": {
+   "titulo": "Toluca 1-2 Palmeiras en Qatar: así se despidió el Turco Mohamed #Shorts",
+   "descripcion": "Flaco López, golazo de Nico Castro y Ramón Sosa a menos de 10 minutos del final. Palmeiras va contra Mamelodi; Toluca queda fuera.\n¿Dio la cara o quedó a deber?\n#Toluca #Palmeiras #CopaIntercontinental"
+  },
+  "tiktok": "Toluca vs el campeón de Sudamérica en Qatar… y así quedó. ¿Dio la cara o quedó a deber? #toluca #ligamx #palmeiras"
+ }
+}
