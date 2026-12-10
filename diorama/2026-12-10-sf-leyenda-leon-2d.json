@@ -1,0 +1,1283 @@
+{
+ "id": "2026-12-10-sf-leyenda-leon-2d",
+ "titulo": "León: diez años en el Ascenso… y bicampeón",
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-2Hz",
+ "voice": "em_alex",
+ "speed": 1.1,
+ "pausaFrase": 0.3,
+ "pausaEscena": 0.35,
+ "inicio": 0.2,
+ "cola": 2.6,
+ "gancho": "Diez años en el <em>infierno</em>",
+ "gancho_dur": 2.3,
+ "kind": "leyenda",
+ "post": "Diez años en el Ascenso… y después, dos títulos seguidos.\n\nEl León descendió en 2002. En el Ascenso fue campeón en 2003, 2004 y 2008 y aun así no subía. En 2012, con Gustavo Matosas, perdió la ida de la final de ascenso 2-1 en Ciudad Victoria y le metió 5-0 a Correcaminos en la vuelta. En diciembre de 2013 le ganó la final al América 5-1 global en el Azteca (su primer título en 21 años) y en mayo de 2014 le remontó a Pachuca en tiempo extra: bicampeón.\n\n¿Es el mejor regreso del fútbol mexicano o hay otro?",
+ "hashtags": [
+  "#LigaMX",
+  "#ClubLeón",
+  "#FútbolMexicano"
+ ],
+ "sources": [
+  "https://rsssf.org/tablesl/leon.html",
+  "https://rsssf.org/tablesm/mex2champ.html",
+  "https://www.jornada.com.mx/2012/05/12/deportes/a14n3dep",
+  "https://www.espn.com/soccer/report/_/gameId/335439",
+  "https://expansion.mx/deportes/2013/12/15/america-leon-final-vuelta-futbol-mexicano-apertura-2013-estadio-azteca",
+  "https://www.infobae.com/2014/05/19/1565614-leon-remonto-pachuca-y-es-bicampeon-del-futbol-mexicano/"
+ ],
+ "redes_textos": {
+  "facebook": "Diez años en el Ascenso… y después, dos títulos seguidos.\n\nEl León descendió en 2002. En el Ascenso fue campeón en 2003, 2004 y 2008 y aun así no subía. En 2012, con Gustavo Matosas, perdió la ida de la final de ascenso 2-1 en Ciudad Victoria y le metió 5-0 a Correcaminos en la vuelta. En diciembre de 2013 le ganó la final al América 5-1 global en el Azteca (su primer título en 21 años) y en mayo de 2014 le remontó a Pachuca en tiempo extra: bicampeón.\n\n¿Es el mejor regreso del fútbol mexicano o hay otro?\n\n#LigaMX #ClubLeón #FútbolMexicano",
+  "instagram": "Diez años en el Ascenso… y después, dos títulos seguidos.\nLeón: descenso en 2002, 5-0 para subir en 2012 y bicampeón en 2014.\n¿El mejor regreso del fútbol mexicano?\n#LigaMX #ClubLeón #FútbolMexicano",
+  "youtube": {
+   "titulo": "León: 10 años en el Ascenso… y luego bicampeón de Liga MX #Shorts",
+   "descripcion": "El León descendió en 2002, fue campeón del Ascenso tres veces sin poder subir y en 2012 volvió con Gustavo Matosas. Dos años después era bicampeón: 5-1 al América y remontada a Pachuca en tiempo extra.\n#LigaMX #ClubLeón #FútbolMexicano"
+  },
+  "tiktok": "10 años en el Ascenso… y luego bicampeón. ¿El mejor regreso del fútbol mexicano? #LigaMX #ClubLeón #FútbolMexicano"
+ },
+ "scenes": [
+  {
+   "say": "Diez años en el infierno… y después, dos títulos seguidos.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.2
+   },
+   "resalta": [
+    "Diez",
+    "infierno",
+    "dos"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.9
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.35
+   },
+   "mus": "foso",
+   "nivel": 0.9,
+   "props": [],
+   "actores": [
+    {
+     "id": "a",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0E7A3E",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#0E7A3E",
+      "zapatos": "#F4F4F0",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#D9A07A"
+     },
+     "x": 540,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "manos_cabeza",
+     "cara": "triste",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.62,
+       "pose": "celebrar",
+       "cara": "grito",
+       "dur": 0.3
+      },
+      {
+       "s": 0,
+       "at": 0.62,
+       "salto": 60,
+       "dur": 0.55
+      }
+     ]
+    }
+   ],
+   "flash": {
+    "s": 0,
+    "at": 0.62
+   },
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.6
+    },
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.65,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Dos mil dos. El León pierde la categoría.",
+   "fondo": "vestidor",
+   "trans": "barrido",
+   "resalta": [
+    "categoría"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1200,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1020,
+    "z": 2.0
+   },
+   "mus": "menor",
+   "nivel": 0.9,
+   "props": [
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 800,
+     "t": "2002 · DESCENSO",
+     "size": 46,
+     "c": "#B5E12F",
+     "tc": "#121212",
+     "s": 0,
+     "at": 0.05
+    }
+   ],
+   "actores": [
+    {
+     "id": "b",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0E7A3E",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#0E7A3E",
+      "zapatos": "#F4F4F0",
+      "pelo": {
+       "c": "#3A2418",
+       "e": "rizado"
+      },
+      "piel": "#B07A52"
+     },
+     "x": 540,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "triste",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "sentado_encorvado",
+       "cara": "triste",
+       "mira": [
+        0,
+        0.8
+       ],
+       "dur": 0.6
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.5
+    },
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "En el Ascenso fue campeón tres veces… y aun así no subía.",
+   "fondo": "prensa",
+   "trans": "fundido",
+   "resalta": [
+    "tres",
+    "no",
+    "subía"
+   ],
+   "subY": 1680,
+   "cam": {
+    "x": 540,
+    "y": 1050,
+    "z": 1.2
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1090,
+    "z": 1.4
+   },
+   "mus": "menor",
+   "props": [
+    {
+     "k": "pantalla",
+     "x": 540,
+     "y": 900,
+     "titulo": "LEÓN EN EL ASCENSO",
+     "filas": [
+      [
+       "Clausura 2003",
+       "CAMPEÓN"
+      ],
+      [
+       "Clausura 2004",
+       "CAMPEÓN"
+      ],
+      [
+       "Clausura 2008",
+       "CAMPEÓN"
+      ],
+      [
+       "¿Sube a Primera?",
+       "NO"
+      ]
+     ],
+     "marca": 3,
+     "col": "#B5E12F",
+     "s": 0,
+     "at": 0.05,
+     "w": 780
+    }
+   ],
+   "actores": [
+    {
+     "id": "r",
+     "p": "periodista",
+     "x": 540,
+     "y": 1500,
+     "pose": "senalar",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "habla": true
+      },
+      {
+       "s": 0,
+       "at": 0.75,
+       "pose": "encoger",
+       "cara": "sorpresa",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    },
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.85,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "La afición contó los años: uno, cinco… diez.",
+   "fondo": "gradas",
+   "fondoOpc": {
+    "luz": "tarde"
+   },
+   "trans": "fundido",
+   "resalta": [
+    "diez"
+   ],
+   "cam": {
+    "x": 900,
+    "y": 1000,
+    "z": 1.5
+   },
+   "cam2": {
+    "x": 700,
+    "y": 1080,
+    "z": 1.3
+   },
+   "mus": "menor",
+   "props": [
+    {
+     "k": "calendario",
+     "x": 1080,
+     "y": 960,
+     "s_": 0.85,
+     "de": 0,
+     "a": 10,
+     "curva": 1.2
+    }
+   ],
+   "actores": [
+    {
+     "id": "f",
+     "p": "aficionado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0E7A3E",
+       "c2": "#F4F4F0",
+       "num": ""
+      }
+     },
+     "x": 600,
+     "y": 1500,
+     "pose": "pie",
+     "cara": "preocupado",
+     "mira": [
+      1,
+      -0.3
+     ],
+     "barba": 0,
+     "acc": [
+      {
+       "r": 0,
+       "barba": 0.8,
+       "dur": 3.5
+      },
+      {
+       "s": 0,
+       "at": 0.7,
+       "pose": "manos_cabeza",
+       "cara": "cansado",
+       "dur": 0.4
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.5
+    },
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Pero en dos mil doce llegó un uruguayo: Gustavo Matosas.",
+   "fondo": "entrenamiento",
+   "trans": "barrido",
+   "resalta": [
+    "doce",
+    "Matosas"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1150,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1000,
+    "z": 1.9
+   },
+   "mus": "foso",
+   "nivel": 1.0,
+   "props": [
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 820,
+     "t": "2012 · LEÓN",
+     "size": 46,
+     "c": "#B5E12F",
+     "tc": "#121212",
+     "s": 0,
+     "at": 0.05
+    }
+   ],
+   "actores": [
+    {
+     "id": "e",
+     "p": "entrenador",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#0E7A3E",
+       "c2": "#F4F4F0"
+      }
+     },
+     "x": 200,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "r": 0,
+       "x": 540,
+       "dur": 1.5
+      },
+      {
+       "s": 0,
+       "at": 0.85,
+       "v": 0,
+       "pose": "brazos_cruzados",
+       "dur": 0.4
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.8,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "La final por el ascenso empezó mal: perdió dos a uno en Ciudad Victoria.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.5
+   },
+   "trans": "corte",
+   "resalta": [
+    "mal",
+    "dos",
+    "uno"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.6
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "marcador",
+     "x": 540,
+     "y": 800,
+     "local": "CORRECAMINOS",
+     "visita": "LEÓN",
+     "gl": 2,
+     "gv": 1,
+     "min": "IDA",
+     "cl": "#E87722",
+     "cv": "#0E7A3E",
+     "s": 0,
+     "at": 0.5
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0E7A3E",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#0E7A3E",
+      "zapatos": "#F4F4F0",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#D9A07A"
+     },
+     "x": 380,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "preocupado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.55,
+       "pose": "manos_cadera",
+       "cara": "frustrado",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#E87722",
+       "c2": "#1E2A4A",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1E2A4A",
+       "corto": true
+      },
+      "medias": "#E87722"
+     },
+     "x": 720,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.55,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.55,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "En la vuelta le metió cinco. Cinco a cero… y de regreso a Primera.",
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "porteriaX": 1300,
+    "puntoX": 1040
+   },
+   "trans": "barrido",
+   "resalta": [
+    "cinco",
+    "Primera"
+   ],
+   "cam": {
+    "x": 760,
+    "y": 1150,
+    "z": 1.4
+   },
+   "cam2": {
+    "x": 980,
+    "y": 1170,
+    "z": 1.6
+   },
+   "mus": "mayor",
+   "nivel": 1.1,
+   "props": [
+    {
+     "k": "balon",
+     "x": 800,
+     "y": 1500,
+     "radio": 24,
+     "capa": "frente",
+     "hasta": {
+      "s": 0,
+      "at": 0.5
+     }
+    },
+    {
+     "k": "balon",
+     "x": 800,
+     "y": 1500,
+     "radio": 24,
+     "capa": "frente",
+     "s": 0,
+     "at": 0.5,
+     "sinPop": true,
+     "gira": 14,
+     "mov": {
+      "s": 0,
+      "at": 0.5,
+      "x": 1335,
+      "y": 1330,
+      "dur": 0.45,
+      "arco": 80
+     }
+    },
+    {
+     "k": "marcador",
+     "x": 760,
+     "y": 720,
+     "local": "LEÓN",
+     "visita": "CORRECAMINOS",
+     "gl": 5,
+     "gv": 0,
+     "min": "VUELTA",
+     "cl": "#0E7A3E",
+     "cv": "#E87722",
+     "s": 1,
+     "at": 0.0
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0E7A3E",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#0E7A3E",
+      "zapatos": "#F4F4F0",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#D9A07A"
+     },
+     "x": 600,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "r": 0,
+       "x": 760,
+       "dur": 0.9,
+       "corre": true
+      },
+      {
+       "s": 0,
+       "at": 0.45,
+       "pose": "patear",
+       "dur": 0.15
+      },
+      {
+       "s": 1,
+       "at": 0.5,
+       "pose": "celebrar",
+       "cara": "grito",
+       "dur": 0.3
+      },
+      {
+       "s": 1,
+       "at": 0.5,
+       "salto": 70,
+       "dur": 0.6
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#2A2F3A",
+       "c2": "#E87722"
+      }
+     },
+     "x": 1270,
+     "y": 1500,
+     "v": 0.85,
+     "dir": -1,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.53,
+       "pose": "lanzarse_izq",
+       "salto": 110,
+       "dur": 0.5
+      }
+     ]
+    }
+   ],
+   "flash": {
+    "s": 1,
+    "at": 0.5
+   },
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.6
+    },
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.7
+    },
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Año y medio después, final contra el América. Global: cinco a uno. Campeón tras veintiún años.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 1
+   },
+   "trans": "corte",
+   "resalta": [
+    "América",
+    "cinco",
+    "veintiún"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1060,
+    "z": 1.75
+   },
+   "mus": "mayor",
+   "nivel": 1.15,
+   "props": [
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 830,
+     "t": "DIC 2013 · AZTECA",
+     "size": 46,
+     "c": "#B5E12F",
+     "tc": "#121212",
+     "s": 0,
+     "at": 0.05,
+     "hasta": {
+      "s": 1,
+      "at": 0.0
+     }
+    },
+    {
+     "k": "marcador",
+     "x": 540,
+     "y": 760,
+     "local": "LEÓN",
+     "visita": "AMÉRICA",
+     "gl": 5,
+     "gv": 1,
+     "min": "GLOBAL",
+     "cl": "#0E7A3E",
+     "cv": "#F2C230",
+     "s": 1,
+     "at": 0.1
+    },
+    {
+     "k": "trofeo",
+     "x": 540,
+     "y": 1180,
+     "s_": 0.9,
+     "s": 2,
+     "at": 0.2,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0E7A3E",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#0E7A3E",
+      "zapatos": "#F4F4F0",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#D9A07A"
+     },
+     "x": 330,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.1,
+       "pose": "celebrar",
+       "cara": "grito",
+       "dur": 0.3
+      },
+      {
+       "s": 2,
+       "at": 0.1,
+       "salto": 60,
+       "dur": 0.6
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0E7A3E",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#0E7A3E",
+      "zapatos": "#F4F4F0",
+      "pelo": {
+       "c": "#3A2418",
+       "e": "rizado"
+      },
+      "piel": "#B07A52"
+     },
+     "x": 760,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.15,
+       "pose": "puno",
+       "cara": "muyfeliz",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "flash": {
+    "s": 2,
+    "at": 0.1
+   },
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.5
+    },
+    {
+     "k": "rugido",
+     "s": 2,
+     "at": 0.1,
+     "g": 0.8
+    },
+    {
+     "k": "campana",
+     "s": 2,
+     "at": 0.2,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Cinco meses más tarde, contra Pachuca, perdía el global… y lo remontó en tiempo extra.",
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "porteriaX": 1300,
+    "puntoX": 1040
+   },
+   "trans": "barrido",
+   "resalta": [
+    "Pachuca",
+    "tiempo",
+    "extra"
+   ],
+   "cam": {
+    "x": 700,
+    "y": 1150,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 950,
+    "y": 1160,
+    "z": 1.55
+   },
+   "mus": "foso",
+   "nivel": 1.15,
+   "props": [
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 840,
+     "t": "MAYO 2014",
+     "size": 46,
+     "c": "#B5E12F",
+     "tc": "#121212",
+     "s": 0,
+     "at": 0.05,
+     "hasta": {
+      "s": 0,
+      "at": 0.7
+     }
+    },
+    {
+     "k": "reloj",
+     "x": 250,
+     "y": 800,
+     "s_": 0.8,
+     "vel": 6,
+     "s": 0,
+     "at": 0.55,
+     "hasta": {
+      "s": 0,
+      "at": 0.95
+     }
+    },
+    {
+     "k": "balon",
+     "x": 860,
+     "y": 1500,
+     "radio": 24,
+     "capa": "frente",
+     "hasta": {
+      "s": 0,
+      "at": 0.85
+     }
+    },
+    {
+     "k": "balon",
+     "x": 860,
+     "y": 1500,
+     "radio": 24,
+     "capa": "frente",
+     "s": 0,
+     "at": 0.85,
+     "sinPop": true,
+     "gira": 14,
+     "mov": {
+      "s": 0,
+      "at": 0.85,
+      "x": 1335,
+      "y": 1420,
+      "dur": 0.35,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0E7A3E",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#0E7A3E",
+      "zapatos": "#F4F4F0",
+      "pelo": {
+       "c": "#2A1A12",
+       "e": "peinado"
+      },
+      "piel": "#E3B48C"
+     },
+     "x": 620,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "x": 820,
+       "dur": 0.6,
+       "corre": true
+      },
+      {
+       "s": 0,
+       "at": 0.82,
+       "pose": "patear",
+       "dur": 0.15
+      },
+      {
+       "s": 0,
+       "at": 0.95,
+       "pose": "celebrar",
+       "cara": "grito",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "p",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#1B3A6B",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#1B3A6B"
+     },
+     "x": 1000,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "preocupado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.9,
+       "pose": "manos_cabeza",
+       "cara": "triste",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "lento": {
+    "s": 0,
+    "at": 0.78,
+    "hasta": {
+     "s": 0,
+     "at": 0.9
+    }
+   },
+   "flash": {
+    "s": 0,
+    "at": 0.92
+   },
+   "tiembla": {
+    "s": 0,
+    "at": 0.92
+   },
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.55,
+     "g": 0.4
+    },
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.86,
+     "g": 0.6
+    },
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.92,
+     "g": 0.9
+    }
+   ]
+  },
+  {
+   "say": "Bicampeón. Diez años abajo… y en dos años, en la cima.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 1
+   },
+   "trans": "fundido",
+   "resalta": [
+    "Bicampeón",
+    "cima"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1150,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1000,
+    "z": 2.0
+   },
+   "mus": "mayor",
+   "nivel": 1.1,
+   "props": [
+    {
+     "k": "trofeo",
+     "x": 300,
+     "y": 1420,
+     "s_": 0.8,
+     "capa": "frente"
+    },
+    {
+     "k": "trofeo",
+     "x": 780,
+     "y": 1420,
+     "s_": 0.8,
+     "capa": "frente",
+     "s": 0,
+     "at": 0.4
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0E7A3E",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#0E7A3E",
+      "zapatos": "#F4F4F0",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#D9A07A"
+     },
+     "x": 540,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "celebrar",
+     "cara": "muyfeliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "salto": 50,
+       "dur": 0.5
+      },
+      {
+       "s": 1,
+       "at": 0.5,
+       "pose": "puno",
+       "cara": "determinado",
+       "dur": 0.4
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.5
+    },
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "¿Es el mejor regreso del fútbol mexicano… o hay otro? El sábado: el club que nació en dos mil quince y en cuatro años llegó a Primera.",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿El mejor regreso",
+    "del fútbol mexicano?"
+   ],
+   "opts": [
+    "ESTE LEÓN",
+    "HAY OTRO"
+   ]
+  }
+ ]
+}
