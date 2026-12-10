@@ -12,8 +12,19 @@
   },
   "instagram": {
    "omitido": "faltan secretos: SF_IG_ID"
+  },
+  "tiktok": {
+   "omitido": "faltan secretos: SF_TIKTOK_REFRESH"
   }
  },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-10-sf-arma-tu-once-final.mp4",
- "actualizado": "2026-12-10 12:26"
+ "actualizado": "2026-12-10 13:31",
+ "comentarios": {
+  "0": {
+   "ok": false,
+   "error": "HTTP 403 en https://graph.facebook.com/v23.0/1479347936960611/comments: {\"error\":{\"message\":\"(#200) The permission(s) pages_read_user_content,pages_manage_engagement are not available. It could because either they are deprecated or need to be approved by App Review.\",\"type\":\"OAuthException\",\"code\":2",
+   "intentos": 1
+  }
+ },
+ "estado": "completo"
 }
