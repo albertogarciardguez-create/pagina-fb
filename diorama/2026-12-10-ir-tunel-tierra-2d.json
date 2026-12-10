@@ -1,0 +1,617 @@
+{
+ "id": "2026-12-10-ir-tunel-tierra-2d",
+ "titulo": "¿Qué pasaría si saltas a un túnel que atraviesa la Tierra?",
+ "plantilla": "personas",
+ "marca": "impulso",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-3Hz",
+ "voice": "em_alex",
+ "speed": 1.1,
+ "pausaFrase": 0.3,
+ "pausaEscena": 0.35,
+ "inicio": 0.2,
+ "cola": 2.6,
+ "gancho": "Imagina un túnel…\ny <em>saltas</em>",
+ "gancho_dur": 2.3,
+ "scenes": [
+  {
+   "say": "Imagina un túnel que atraviesa la Tierra… y saltas.",
+   "fondo": "campo",
+   "fondoOpc": {
+    "luz": "atardecer"
+   },
+   "subY": 1560,
+   "resalta": [
+    "túnel",
+    "saltas"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 980,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 600,
+    "y": 1000,
+    "z": 1.4
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.9,
+     "cam": {
+      "x": 640,
+      "y": 1480,
+      "z": 3.2
+     },
+     "dur": 0.7
+    }
+   ],
+   "mus": "foso",
+   "nivel": 0.8,
+   "props": [
+    {
+     "k": "hoyo",
+     "x": 660,
+     "y": 1500,
+     "w": 340,
+     "h": 80
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 330,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "sorpresa",
+     "mira": [
+      1,
+      0.7
+     ],
+     "acc": [
+      {
+       "r": 0.3,
+       "x": 470,
+       "dur": 0.9
+      },
+      {
+       "s": 0,
+       "at": 0.55,
+       "cara": "determinado",
+       "pose": "puno",
+       "dur": 0.3
+      },
+      {
+       "s": 0,
+       "at": 0.8,
+       "x": 660,
+       "salto": 150,
+       "dur": 0.5,
+       "pose": "celebrar",
+       "cara": "muyfeliz"
+      },
+      {
+       "s": 0,
+       "at": 0.93,
+       "y": 1780,
+       "vis": 0,
+       "dur": 0.45,
+       "paso": false
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.05,
+     "g": 0.6
+    },
+    {
+     "k": "piedra",
+     "s": 0,
+     "at": 0.9,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Caerías casi trece mil kilómetros… de un lado del planeta al otro.",
+   "fondo": "espacio",
+   "trans": "fundido",
+   "resalta": [
+    "trece",
+    "mil"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 980,
+    "z": 1.15
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1000,
+    "z": 1.0
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "tierra",
+     "x": 540,
+     "y": 1000,
+     "viajero": {
+      "t0": 0.4,
+      "per": 7
+     },
+     "radio": 400
+    }
+   ],
+   "chips": [
+    {
+     "t": "≈ 12,742 KM",
+     "x": 540,
+     "y": 1560,
+     "s": 0,
+     "at": 0.45,
+     "lleno": true
+    }
+   ],
+   "flechas": [
+    {
+     "de": [
+      720,
+      640
+     ],
+     "a": [
+      720,
+      1360
+     ],
+     "s": 0,
+     "at": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.45,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Cada segundo, más rápido. Y pasarías junto a un núcleo a más de cinco mil grados.",
+   "fondo": "espacio",
+   "trans": "corte",
+   "resalta": [
+    "más",
+    "rápido",
+    "cinco",
+    "mil",
+    "grados"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 900,
+    "z": 1.1
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.2,
+     "cam": {
+      "x": 560,
+      "y": 1000,
+      "z": 2.1
+     },
+     "dur": 1.0
+    }
+   ],
+   "mus": "foso",
+   "nivel": 1.1,
+   "tono": "rgba(255,150,70,.3)",
+   "props": [
+    {
+     "k": "tierra",
+     "x": 540,
+     "y": 1000,
+     "etiquetas": true,
+     "viajero": {
+      "t0": 0.0,
+      "per": 5.2,
+      "vueltas": 0.5
+     },
+     "radio": 400
+    }
+   ],
+   "chips": [
+    {
+     "t": "5,200 °C",
+     "x": 540,
+     "y": 1560,
+     "s": 1,
+     "at": 0.7,
+     "col": "#FF4B4B"
+    }
+   ],
+   "tiembla": {
+    "s": 1,
+    "at": 0.75
+   },
+   "sfx": [
+    {
+     "k": "rugido",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Pero lo más extraño no es el calor… es lo que pasa cuando llegas.",
+   "fondo": "espacio",
+   "trans": "fundido",
+   "resalta": [
+    "extraño",
+    "llegas"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1000,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1380,
+    "z": 1.8
+   },
+   "mus": "foso",
+   "nivel": 1.0,
+   "props": [
+    {
+     "k": "tierra",
+     "x": 540,
+     "y": 1000,
+     "viajero": {
+      "t0": -2.6,
+      "per": 5.2,
+      "vueltas": 1
+     },
+     "radio": 400
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.55,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Treinta y ocho minutos después, asomas la cabeza al otro lado del mundo. Y si nadie te agarra… vuelves a caer.",
+   "fondo": "campo",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "treinta",
+    "ocho",
+    "minutos",
+    "vuelves",
+    "caer"
+   ],
+   "cam": {
+    "x": 620,
+    "y": 1250,
+    "z": 1.6
+   },
+   "cam2": {
+    "x": 640,
+    "y": 1300,
+    "z": 1.9
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "hoyo",
+     "x": 640,
+     "y": 1500,
+     "w": 340,
+     "h": 80
+    },
+    {
+     "k": "reloj",
+     "x": 440,
+     "y": 1000,
+     "s_": 0.8,
+     "vel": 2,
+     "hora": 3,
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "chips": [
+    {
+     "t": "38 MIN",
+     "x": 440,
+     "y": 1130,
+     "s": 0,
+     "at": 0.2,
+     "lleno": true
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 640,
+     "y": 1720,
+     "pose": "manos_cabeza",
+     "cara": "sorpresa",
+     "vis": 0,
+     "mira": [
+      -0.6,
+      -0.3
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.35,
+       "y": 1500,
+       "vis": 1,
+       "dur": 0.6,
+       "paso": false
+      },
+      {
+       "s": 0,
+       "at": 0.7,
+       "cara": "muyfeliz",
+       "pose": "celebrar",
+       "mira": [
+        0,
+        0
+       ]
+      },
+      {
+       "s": 1,
+       "at": 0.35,
+       "cara": "asustado",
+       "pose": "manos_cabeza"
+      },
+      {
+       "s": 1,
+       "at": 0.65,
+       "y": 1800,
+       "vis": 0,
+       "dur": 0.45,
+       "paso": false
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.4
+    },
+    {
+     "k": "piedra",
+     "s": 1,
+     "at": 0.7,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Sin aire que te frene, irías y vendrías… para siempre.",
+   "fondo": "espacio",
+   "trans": "fundido",
+   "resalta": [
+    "para",
+    "siempre"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1000,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 540,
+    "y": 980,
+    "z": 1.05
+   },
+   "mus": "menor",
+   "props": [
+    {
+     "k": "tierra",
+     "x": 540,
+     "y": 1000,
+     "viajero": {
+      "t0": 0,
+      "per": 1.0
+     },
+     "radio": 400
+    }
+   ],
+   "chips": [
+    {
+     "t": "IDA · VUELTA · IDA · VUELTA…",
+     "x": 540,
+     "y": 1560,
+     "s": 0,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "say": "¿Y lo más hondo que hemos cavado? Unos doce kilómetros. Ni uno de cada mil del camino.",
+   "fondo": "campo",
+   "fondoOpc": {
+    "luz": "tarde"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "doce",
+    "kilómetros",
+    "mil"
+   ],
+   "cam": {
+    "x": 580,
+    "y": 1100,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 580,
+    "y": 1070,
+    "z": 1.32
+   },
+   "mus": "menor",
+   "props": [
+    {
+     "k": "hoyo",
+     "x": 330,
+     "y": 1500,
+     "w": 160,
+     "h": 46
+    },
+    {
+     "k": "pantalla",
+     "x": 530,
+     "y": 1000,
+     "w": 540,
+     "titulo": "LO MÁS HONDO QUE HEMOS CAVADO",
+     "filas": [
+      [
+       "Pozo de Kola",
+       "12 km"
+      ],
+      [
+       "Atravesar la Tierra",
+       "12,742 km"
+      ]
+     ],
+     "marca": 0,
+     "s": 1,
+     "at": 0.1
+    }
+   ],
+   "actores": [
+    {
+     "id": "n",
+     "p": "nino",
+     "x": 230,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "agachado",
+     "cara": "concentrado",
+     "mira": [
+      0.8,
+      0.6
+     ]
+    },
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 860,
+     "y": 1500,
+     "pose": "pie",
+     "cara": "neutral",
+     "mira": [
+      -0.5,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "senalar",
+       "v": 1,
+       "dir": -1
+      },
+      {
+       "s": 2,
+       "at": 0.3,
+       "cara": "sorpresa",
+       "v": 0,
+       "pose": "encoger"
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "0.1 %",
+     "x": 540,
+     "y": 1620,
+     "s": 2,
+     "at": 0.5,
+     "col": "#FF4B4B"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.5
+    },
+    {
+     "k": "sello",
+     "s": 2,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "¿Tú saltarías… o te quedas en la orilla?",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Tú saltarías",
+    "o te quedas en la orilla?"
+   ],
+   "resalta": [
+    "saltarías"
+   ]
+  }
+ ],
+ "post": "Imagina un túnel que atraviesa la Tierra… y saltas.\n\nCaerías casi 13 mil kilómetros, pasarías junto a un núcleo a más de 5 mil grados y, 38 minutos después, asomarías la cabeza al otro lado del mundo. Si nadie te agarra, vuelves a caer… y sin aire que te frene, irías y vendrías para siempre.\n\nLo más hondo que hemos cavado son unos 12 kilómetros.\n\n¿Tú saltarías o te quedas en la orilla?",
+ "hashtags": [
+  "#Ciencia",
+  "#Curiosidades",
+  "#QuéPasaríaSi"
+ ],
+ "sources": [
+  "https://www.livescience.com/50312-how-long-to-fall-through-earth.html",
+  "https://phys.org/news/2015-03-fall-hole-earth.pdf",
+  "https://arxiv.org/abs/1308.1342",
+  "https://education.nationalgeographic.org/resource/core/",
+  "https://www.livescience.com/planet-earth/geology/how-hot-is-earths-core",
+  "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole",
+  "https://www.guinnessworldrecords.com/world-records/66177-deepest-penetration-into-the-earths-crust",
+  "https://science.nasa.gov/earth/facts/",
+  "https://imagine.gsfc.nasa.gov/features/cosmic/earth_info.html"
+ ],
+ "redes_textos": {
+  "facebook": "Imagina un túnel que atraviesa la Tierra… y saltas.\n\nCaerías casi 13 mil kilómetros, pasarías junto a un núcleo a más de 5 mil grados y, 38 minutos después, asomarías la cabeza al otro lado del mundo. Si nadie te agarra, vuelves a caer… y sin aire que te frene, irías y vendrías para siempre.\n\nLo más hondo que hemos cavado son unos 12 kilómetros.\n\n¿Tú saltarías o te quedas en la orilla?\n\n#Ciencia #Curiosidades #QuéPasaríaSi",
+  "instagram": "Imagina un túnel que atraviesa la Tierra… y saltas.\n38 minutos después sales al otro lado. Y luego, de regreso. Para siempre.\n¿Tú saltarías?\n#Ciencia #Curiosidades #QuéPasaríaSi",
+  "youtube": {
+   "titulo": "¿Qué pasa si saltas a un túnel que atraviesa la Tierra? #Shorts",
+   "descripcion": "38 minutos de caída, un núcleo a más de 5 mil grados y un viaje de ida y vuelta para siempre. Hipotético, con datos de la física.\n¿Tú saltarías?\n#Ciencia #Física #Curiosidades"
+  },
+  "tiktok": "¿Qué pasa si saltas a un túnel que atraviesa la Tierra? 38 minutos… y luego regresas. ¿Saltarías? #ciencia #curiosidades #quepasariasi"
+ }
+}

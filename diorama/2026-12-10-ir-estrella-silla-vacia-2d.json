@@ -1,0 +1,1359 @@
+{
+ "id": "2026-12-10-ir-estrella-silla-vacia-2d",
+ "titulo": "El abrazo que no di: una silla vacía en diciembre",
+ "plantilla": "personas",
+ "marca": "impulso",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-3Hz",
+ "voice": "em_alex",
+ "speed": 1.0,
+ "pausaFrase": 0.4,
+ "pausaEscena": 0.45,
+ "inicio": 0.2,
+ "cola": 3.0,
+ "gancho": "Este diciembre hay\nuna silla <em>vacía</em>",
+ "gancho_dur": 2.3,
+ "scenes": [
+  {
+   "say": "Este diciembre… hay una silla vacía en tu mesa.",
+   "fondo": "comedor",
+   "subY": 1560,
+   "resalta": [
+    "silla",
+    "vacía"
+   ],
+   "cam": {
+    "x": 600,
+    "y": 1050,
+    "z": 1.2
+   },
+   "cam2": {
+    "x": 780,
+    "y": 1150,
+    "z": 1.7
+   },
+   "mus": "menor",
+   "nivel": 0.8,
+   "props": [
+    {
+     "k": "foquitos",
+     "x": -250,
+     "y": 560,
+     "w": 1600,
+     "apagados": false
+    },
+    {
+     "k": "mesa",
+     "x": 560,
+     "y": 1500,
+     "w": 560,
+     "alto": 230
+    },
+    {
+     "k": "silla",
+     "x": 820,
+     "y": 1500,
+     "dir": -1,
+     "alto": 140
+    },
+    {
+     "k": "plato",
+     "x": 680,
+     "y": 1270
+    }
+   ],
+   "actores": [
+    {
+     "id": "t",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#5E636E"
+      }
+     },
+     "x": 300,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "relajado",
+     "cara": "triste",
+     "mira": [
+      1,
+      0.4
+     ],
+     "acc": [
+      {
+       "r": 0.2,
+       "x": 360,
+       "dur": 1.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Era la silla de don Ramón. Cada Nochebuena ponía la mesa… con dos platos.",
+   "fondo": "comedor",
+   "trans": "fundido",
+   "resalta": [
+    "don",
+    "Ramón",
+    "dos",
+    "platos"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1100,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 520,
+    "y": 1120,
+    "z": 1.5
+   },
+   "mus": "menor",
+   "props": [
+    {
+     "k": "foquitos",
+     "x": -250,
+     "y": 560,
+     "w": 1600,
+     "apagados": false
+    },
+    {
+     "k": "mesa",
+     "x": 560,
+     "y": 1500,
+     "w": 560,
+     "alto": 230
+    },
+    {
+     "k": "silla",
+     "x": 300,
+     "y": 1500,
+     "dir": 1,
+     "alto": 140
+    },
+    {
+     "k": "silla",
+     "x": 820,
+     "y": 1500,
+     "dir": -1,
+     "alto": 140
+    },
+    {
+     "k": "plato",
+     "x": 680,
+     "y": 1270,
+     "s": 1,
+     "at": 0.55
+    },
+    {
+     "k": "plato",
+     "x": 440,
+     "y": 1270,
+     "s": 1,
+     "at": 0.9
+    },
+    {
+     "k": "reloj",
+     "x": 900,
+     "y": 760,
+     "s_": 0.6,
+     "vel": 0.3,
+     "hora": 8
+    }
+   ],
+   "actores": [
+    {
+     "id": "r",
+     "p": "ernesto",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#7A2335"
+      }
+     },
+     "x": 900,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "feliz",
+     "acc": [
+      {
+       "r": 0.1,
+       "x": 680,
+       "dur": 1.4
+      },
+      {
+       "s": 1,
+       "at": 0.45,
+       "pose": "senalar",
+       "dur": 0.3
+      },
+      {
+       "s": 1,
+       "at": 0.7,
+       "pose": "pie",
+       "x": 500,
+       "dur": 0.8
+      },
+      {
+       "s": 1,
+       "at": 0.95,
+       "pose": "manos_cadera",
+       "v": 0,
+       "cara": "muyfeliz"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.55,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.9,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Mijo… ¿vienes a cenar?",
+   "fondo": "comedor",
+   "trans": "corte",
+   "resalta": [
+    "cenar"
+   ],
+   "cam": {
+    "x": 520,
+    "y": 1000,
+    "z": 1.9
+   },
+   "cam2": {
+    "x": 540,
+    "y": 980,
+    "z": 2.1
+   },
+   "mus": "menor",
+   "props": [
+    {
+     "k": "foquitos",
+     "x": -250,
+     "y": 560,
+     "w": 1600,
+     "apagados": false
+    },
+    {
+     "k": "mesa",
+     "x": 560,
+     "y": 1500,
+     "w": 560,
+     "alto": 230
+    },
+    {
+     "k": "silla",
+     "x": 300,
+     "y": 1500,
+     "dir": 1,
+     "alto": 140
+    },
+    {
+     "k": "silla",
+     "x": 820,
+     "y": 1500,
+     "dir": -1,
+     "alto": 140
+    },
+    {
+     "k": "plato",
+     "x": 680,
+     "y": 1270
+    },
+    {
+     "k": "plato",
+     "x": 440,
+     "y": 1270
+    }
+   ],
+   "actores": [
+    {
+     "id": "r",
+     "p": "ernesto",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#7A2335"
+      }
+     },
+     "x": 520,
+     "y": 1500,
+     "pose": "pie_tel",
+     "obj": "telefono",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "habla": 1.6
+      }
+     ]
+    }
+   ],
+   "globos": [
+    {
+     "de": "r",
+     "t": "¿Vienes a cenar, mijo?",
+     "s": 0,
+     "at": 0.15
+    }
+   ]
+  },
+  {
+   "say": "Ahorita no puedo, pa. El otro año… sin falta.",
+   "fondo": "oficina",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "otro",
+    "año"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1080,
+    "z": 1.45
+   },
+   "cam2": {
+    "x": 600,
+    "y": 1040,
+    "z": 1.7
+   },
+   "mus": "foso",
+   "nivel": 0.8,
+   "props": [
+    {
+     "k": "silla",
+     "x": 430,
+     "y": 1500,
+     "dir": 1,
+     "alto": 140
+    },
+    {
+     "k": "laptop",
+     "x": 800,
+     "y": 1240,
+     "texto": "CIERRE DE AÑO"
+    },
+    {
+     "k": "notif",
+     "x": 820,
+     "y": 860,
+     "t": "+24",
+     "ic": "✉",
+     "col": "#3BA9FF",
+     "s": 0,
+     "at": 0.6,
+     "fade": true
+    }
+   ],
+   "actores": [
+    {
+     "id": "t",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#5E636E"
+      }
+     },
+     "x": 450,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "escribir",
+     "obj": "telefono",
+     "cara": "concentrado",
+     "mira": [
+      1,
+      0.3
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.0,
+       "habla": 2.2
+      },
+      {
+       "s": 1,
+       "at": 0.5,
+       "cara": "cansado"
+      }
+     ]
+    }
+   ],
+   "globos": [
+    {
+     "de": "t",
+     "t": "El otro año, pa. Sin falta.",
+     "s": 0,
+     "at": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Y el otro año… lo mismo. Y el otro también.",
+   "fondo": "oficina",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "fundido",
+   "resalta": [
+    "lo",
+    "mismo",
+    "también"
+   ],
+   "cam": {
+    "x": 620,
+    "y": 1000,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1060,
+    "z": 1.5
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "silla",
+     "x": 430,
+     "y": 1500,
+     "dir": 1,
+     "alto": 140
+    },
+    {
+     "k": "laptop",
+     "x": 800,
+     "y": 1240,
+     "texto": "CIERRE DE AÑO"
+    },
+    {
+     "k": "calendario",
+     "x": 290,
+     "y": 880,
+     "s_": 0.7,
+     "mes": 11
+    }
+   ],
+   "actores": [
+    {
+     "id": "t",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#5E636E"
+      }
+     },
+     "x": 450,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "escribir",
+     "cara": "cansado",
+     "mira": [
+      1,
+      0.3
+     ],
+     "barba": 0,
+     "acc": [
+      {
+       "r": 0,
+       "barba": 0.6,
+       "dur": 3.5
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "DIC 2023",
+     "x": 290,
+     "y": 950,
+     "s": 0,
+     "at": 0.2,
+     "hasta": {
+      "s": 0,
+      "at": 0.7
+     }
+    },
+    {
+     "t": "DIC 2024",
+     "x": 290,
+     "y": 950,
+     "s": 0,
+     "at": 0.7,
+     "hasta": {
+      "s": 1,
+      "at": 0.2
+     }
+    },
+    {
+     "t": "DIC 2025",
+     "x": 290,
+     "y": 950,
+     "s": 1,
+     "at": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.4
+    },
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.4
+    },
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Don Ramón dejaba su plato servido… por si acaso.",
+   "fondo": "comedor",
+   "trans": "fundido",
+   "resalta": [
+    "por",
+    "si",
+    "acaso"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 420,
+    "y": 1020,
+    "z": 1.9
+   },
+   "mus": "menor",
+   "nivel": 0.7,
+   "props": [
+    {
+     "k": "foquitos",
+     "x": -250,
+     "y": 560,
+     "w": 1600,
+     "apagados": false
+    },
+    {
+     "k": "mesa",
+     "x": 560,
+     "y": 1500,
+     "w": 560,
+     "alto": 230
+    },
+    {
+     "k": "silla",
+     "x": 300,
+     "y": 1500,
+     "dir": 1,
+     "alto": 140
+    },
+    {
+     "k": "silla",
+     "x": 820,
+     "y": 1500,
+     "dir": -1,
+     "alto": 140
+    },
+    {
+     "k": "plato",
+     "x": 680,
+     "y": 1270
+    },
+    {
+     "k": "plato",
+     "x": 440,
+     "y": 1270
+    },
+    {
+     "k": "telefono_mesa",
+     "x": 560,
+     "y": 1270
+    }
+   ],
+   "actores": [
+    {
+     "id": "r",
+     "p": "ernesto",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#7A2335"
+      }
+     },
+     "x": 320,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "sentado",
+     "cara": "triste",
+     "mira": [
+      1,
+      0.2
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "mira": [
+        0.6,
+        0.9
+       ],
+       "cara": "cansado"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Hasta que una noche sonó el teléfono… y no era su papá.",
+   "fondo": "oficina",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "corte",
+   "corte": true,
+   "resalta": [
+    "no",
+    "era",
+    "papá"
+   ],
+   "cam": {
+    "x": 600,
+    "y": 1060,
+    "z": 1.4
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.65,
+     "cam": {
+      "x": 470,
+      "y": 930,
+      "z": 2.4
+     },
+     "dur": 0.8
+    }
+   ],
+   "mus": "foso",
+   "nivel": 1.1,
+   "props": [
+    {
+     "k": "silla",
+     "x": 430,
+     "y": 1500,
+     "dir": 1,
+     "alto": 140
+    },
+    {
+     "k": "laptop",
+     "x": 800,
+     "y": 1240,
+     "texto": "CIERRE DE AÑO"
+    }
+   ],
+   "actores": [
+    {
+     "id": "t",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#5E636E"
+      }
+     },
+     "x": 450,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "escribir",
+     "cara": "concentrado",
+     "mira": [
+      1,
+      0.3
+     ],
+     "barba": 0.6,
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.3,
+       "obj": "telefono",
+       "pose": "sentado_telefono",
+       "v": 0,
+       "cara": "neutral"
+      },
+      {
+       "s": 0,
+       "at": 0.7,
+       "cara": "sorpresa"
+      },
+      {
+       "s": 0,
+       "at": 0.85,
+       "cara": "triste",
+       "pose": "sentado_encorvado"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.5
+    },
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.72,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Llegó corriendo a casa de su papá. Pero la casa… estaba en silencio.",
+   "fondo": "calle",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "corriendo",
+    "silencio"
+   ],
+   "cam": {
+    "x": 300,
+    "y": 1080,
+    "z": 1.2
+   },
+   "cam2": {
+    "x": 820,
+    "y": 1100,
+    "z": 1.35
+   },
+   "mus": "menor",
+   "nivel": 0.6,
+   "props": [
+    {
+     "k": "puerta",
+     "x": 1000,
+     "y": 1500,
+     "abierta": 1
+    }
+   ],
+   "actores": [
+    {
+     "id": "t",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#5E636E"
+      }
+     },
+     "x": -150,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "asustado",
+     "barba": 0.6,
+     "acc": [
+      {
+       "r": 0,
+       "x": 800,
+       "dur": 2.6,
+       "corre": true
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "cara": "triste",
+       "mira": [
+        1,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "En la silla estaba su suéter. Todavía olía a él.",
+   "fondo": "comedor",
+   "fondoOpc": {
+    "lampara": false
+   },
+   "trans": "fundido",
+   "resalta": [
+    "suéter"
+   ],
+   "cam": {
+    "x": 700,
+    "y": 1150,
+    "z": 1.5
+   },
+   "cam2": {
+    "x": 640,
+    "y": 1000,
+    "z": 2.2
+   },
+   "mus": "menor",
+   "nivel": 0.6,
+   "tono": "rgba(60,80,140,.25)",
+   "props": [
+    {
+     "k": "foquitos",
+     "x": -250,
+     "y": 560,
+     "w": 1600,
+     "apagados": true
+    },
+    {
+     "k": "mesa",
+     "x": 560,
+     "y": 1500,
+     "w": 560,
+     "alto": 230
+    },
+    {
+     "k": "silla",
+     "x": 300,
+     "y": 1500,
+     "dir": 1,
+     "alto": 140
+    },
+    {
+     "k": "silla",
+     "x": 820,
+     "y": 1500,
+     "dir": -1,
+     "alto": 140
+    },
+    {
+     "k": "cobija",
+     "x": 800,
+     "y": 1300,
+     "w": 110,
+     "h": 150,
+     "c": "#7A2335",
+     "rot": 0.1
+    }
+   ],
+   "actores": [
+    {
+     "id": "t",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#5E636E"
+      }
+     },
+     "x": 600,
+     "y": 1500,
+     "pose": "pie",
+     "cara": "triste",
+     "barba": 0.6,
+     "mira": [
+      1,
+      0.6
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.0,
+       "pose": "manos_cabeza",
+       "v": 0,
+       "mira": [
+        0,
+        0.3
+       ],
+       "dur": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Ese día entendió algo. El trabajo siempre espera. Los papás… no.",
+   "fondo": "comedor",
+   "fondoOpc": {
+    "lampara": false
+   },
+   "trans": "corte",
+   "resalta": [
+    "siempre",
+    "espera",
+    "no"
+   ],
+   "cam": {
+    "x": 600,
+    "y": 980,
+    "z": 2.4
+   },
+   "cam2": {
+    "x": 600,
+    "y": 960,
+    "z": 2.8
+   },
+   "mus": "foso",
+   "nivel": 0.6,
+   "corte": true,
+   "gap": 0.5,
+   "props": [
+    {
+     "k": "foquitos",
+     "x": -250,
+     "y": 560,
+     "w": 1600,
+     "apagados": true
+    },
+    {
+     "k": "mesa",
+     "x": 560,
+     "y": 1500,
+     "w": 560,
+     "alto": 230
+    },
+    {
+     "k": "silla",
+     "x": 300,
+     "y": 1500,
+     "dir": 1,
+     "alto": 140
+    },
+    {
+     "k": "silla",
+     "x": 820,
+     "y": 1500,
+     "dir": -1,
+     "alto": 140
+    },
+    {
+     "k": "cobija",
+     "x": 800,
+     "y": 1300,
+     "w": 110,
+     "h": 150,
+     "c": "#7A2335",
+     "rot": 0.1
+    }
+   ],
+   "actores": [
+    {
+     "id": "t",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#5E636E"
+      }
+     },
+     "x": 600,
+     "y": 1500,
+     "pose": "relajado",
+     "cara": "triste",
+     "barba": 0.6,
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.4,
+       "cara": "determinado",
+       "mira": [
+        0,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Hoy Tomás tiene un hijo. Y cuando le pregunta: Papá, ¿juegas conmigo?…",
+   "fondo": "sala",
+   "fondoOpc": {
+    "luz": "atardecer"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "hijo",
+    "juegas",
+    "conmigo"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1080,
+    "z": 1.5
+   },
+   "mus": "mayor",
+   "nivel": 0.8,
+   "props": [
+    {
+     "k": "foquitos",
+     "x": -250,
+     "y": 560,
+     "w": 1600
+    },
+    {
+     "k": "mesa_centro",
+     "x": 560,
+     "y": 1530,
+     "w": 420,
+     "capa": "frente",
+     "alto": 200
+    },
+    {
+     "k": "laptop",
+     "x": 560,
+     "y": 1340,
+     "s_": 0.7,
+     "capa": "frente",
+     "texto": "PENDIENTES"
+    }
+   ],
+   "actores": [
+    {
+     "id": "t",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#5E636E"
+      }
+     },
+     "x": 560,
+     "y": 1376,
+     "pose": "sentado_frente",
+     "cara": "concentrado",
+     "mira": [
+      0,
+      0.8
+     ]
+    },
+    {
+     "id": "n",
+     "p": "nino",
+     "x": 1000,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "feliz",
+     "obj": "balon",
+     "acc": [
+      {
+       "r": 0,
+       "x": 850,
+       "dur": 1.4
+      },
+      {
+       "s": 1,
+       "at": 0.3,
+       "habla": 1.4
+      }
+     ]
+    }
+   ],
+   "globos": [
+    {
+     "de": "n",
+     "t": "Papá, ¿juegas conmigo?",
+     "s": 1,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "say": "…cierra la laptop. Y lo abraza.",
+   "fondo": "sala",
+   "fondoOpc": {
+    "luz": "atardecer"
+   },
+   "trans": "corte",
+   "resalta": [
+    "abraza"
+   ],
+   "cam": {
+    "x": 700,
+    "y": 1150,
+    "z": 1.6
+   },
+   "cam2": {
+    "x": 700,
+    "y": 1180,
+    "z": 2.0
+   },
+   "mus": "mayor",
+   "nivel": 1.1,
+   "tono": "rgba(255,150,70,.35)",
+   "props": [
+    {
+     "k": "foquitos",
+     "x": -250,
+     "y": 560,
+     "w": 1600
+    },
+    {
+     "k": "mesa_centro",
+     "x": 560,
+     "y": 1530,
+     "w": 420,
+     "capa": "frente",
+     "alto": 200
+    },
+    {
+     "k": "laptop",
+     "x": 560,
+     "y": 1340,
+     "s_": 0.7,
+     "capa": "frente",
+     "texto": "PENDIENTES",
+     "hasta": {
+      "s": 0,
+      "at": 0.5
+     }
+    },
+    {
+     "k": "laptop",
+     "x": 560,
+     "y": 1340,
+     "s_": 0.7,
+     "capa": "frente",
+     "on": false,
+     "s": 0,
+     "at": 0.5
+    }
+   ],
+   "actores": [
+    {
+     "id": "t",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#5E636E"
+      }
+     },
+     "x": 560,
+     "y": 1376,
+     "pose": "sentado_frente",
+     "cara": "neutral",
+     "mira": [
+      0.5,
+      0.2
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "y": 1500,
+       "pose": "pie",
+       "x": 690,
+       "v": 1,
+       "dir": 1,
+       "dur": 0.6,
+       "cara": "muyfeliz"
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "agachado",
+       "dur": 0.4
+      }
+     ]
+    },
+    {
+     "id": "n",
+     "p": "nino",
+     "x": 850,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "x": 770,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "dur": 0.4
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.5
+    },
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "El abrazo que no le dio a su papá… se lo da a él, todos los días.",
+   "fondo": "sala",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "fundido",
+   "gap": 0.6,
+   "resalta": [
+    "abrazo",
+    "todos",
+    "los",
+    "días"
+   ],
+   "cam": {
+    "x": 720,
+    "y": 1150,
+    "z": 2.0
+   },
+   "cam2": {
+    "x": 600,
+    "y": 1050,
+    "z": 1.2
+   },
+   "mus": "mayor",
+   "nivel": 1.0,
+   "tono": "rgba(255,150,70,.3)",
+   "props": [
+    {
+     "k": "foquitos",
+     "x": -250,
+     "y": 560,
+     "w": 1600
+    },
+    {
+     "k": "mesa_centro",
+     "x": 560,
+     "y": 1530,
+     "w": 420,
+     "capa": "frente",
+     "alto": 200
+    }
+   ],
+   "actores": [
+    {
+     "id": "t",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#5E636E"
+      }
+     },
+     "x": 690,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "agachado",
+     "cara": "muyfeliz"
+    },
+    {
+     "id": "n",
+     "p": "nino",
+     "x": 770,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "celebrar",
+     "cara": "muyfeliz"
+    }
+   ]
+  },
+  {
+   "say": "¿Y tú… a quién le debes un abrazo este diciembre?",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿A quién le debes",
+    "un abrazo?"
+   ],
+   "resalta": [
+    "abrazo"
+   ]
+  }
+ ],
+ "post": "Este diciembre hay una silla vacía en tu mesa.\n\nCada Nochebuena, don Ramón ponía dos platos. Y cada año su hijo le decía: \"El otro año, pa. Sin falta\". Hasta que una noche sonó el teléfono… y no era su papá.\n\nEl trabajo siempre espera. Los papás, no.\n\n¿A quién le debes un abrazo este diciembre?",
+ "hashtags": [
+  "#Historias",
+  "#Navidad",
+  "#Familia"
+ ],
+ "sources": [],
+ "nota": "Parábola con personajes ficticios (no es historia real): no hay datos que verificar.",
+ "redes_textos": {
+  "facebook": "Este diciembre hay una silla vacía en tu mesa.\n\nCada Nochebuena, don Ramón ponía dos platos. Y cada año su hijo le decía: \"El otro año, pa. Sin falta\". Hasta que una noche sonó el teléfono… y no era su papá.\n\nEl trabajo siempre espera. Los papás, no.\n\n¿A quién le debes un abrazo este diciembre?\n\n#Historias #Navidad #Familia",
+  "instagram": "Este diciembre hay una silla vacía en tu mesa.\n\"El otro año, pa. Sin falta\"… hasta que ya no hubo otro año.\n¿A quién le debes un abrazo este diciembre?\n#Historias #Navidad #Familia",
+  "youtube": {
+   "titulo": "«El otro año, pa»: la silla vacía que le cambió la Navidad #Shorts",
+   "descripcion": "Cada Nochebuena don Ramón ponía dos platos. Su hijo siempre decía \"el otro año\". Una parábola de diciembre sobre el tiempo con los papás.\n¿A quién le debes un abrazo?\n#Navidad #Familia #Papá"
+  },
+  "tiktok": "\"El otro año, pa. Sin falta\"… hasta que ya no hubo otro año. ¿A quién le debes un abrazo? #navidad #familia #papa #historias"
+ }
+}

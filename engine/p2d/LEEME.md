@@ -42,13 +42,13 @@ Ciclos: caminar y correr salen solos cuando una acción mueve al personaje (`"x"
 
 ## Escenarios (`"fondo"`)
 
-Impulso Real: habitacion, escritorio, sala, cocina, calle, oficina, gimnasio, cafeteria, escuela, transporte, empresa, juntas, pueblo (casas de adobe y palmeras: historias bíblicas o de otra época), campo.
+Impulso Real: habitacion, escritorio, sala, cocina, calle, oficina, gimnasio, cafeteria, escuela, transporte, empresa, juntas, pueblo (casas de adobe y palmeras: historias bíblicas o de otra época), campo, comedor (mesa familiar con lámpara colgante y retrato; 10 dic), espacio (cielo negro con estrellas; 10 dic).
 Señor Fútbol: estadio, cancha_lado, porteria_frente, porteria_atras, vestidor, tunel, gradas, prensa, entrenamiento.
 Opciones en `"fondoOpc"`: `luz` (noche, amanecer, dia, atardecer, tarde), `ciclo` (segundos por día: ventanas que pasan de día a noche), `salta` (afición saltando), `porteriaX`, `puntoX`.
 
 ## Utilería (`"props"`)
 
-alarma (`suena`), laptop (`texto`, `on`), telefono_mesa, calendario (`mes`, o `de`/`a` para que los meses se arranquen), lista (`titulo`, `items`, `checks`), nota (`t`, `c`, `caeEn`), notif (`t`, `ic`, `col`), reloj (`vel`, `hora`), tenis, puerta (`abierta`), balon (`radio`), taza, texto, silla (`alto`, `dir`), cobija, mesa, mesa_centro, gota, estela, cono, marcador (`local`, `visita`, `gl`, `gv`, `min`, `cl`, `cv`), pantalla (`titulo`, `filas` [[texto, valor]], `marca`, `col`: tabla o "qué necesita" que aparece renglón por renglón), cartel (`t`: año y lugar, letrero), guitarra, trofeo, pelota (béisbol, `radio`), monticulo (`w`: montículo del lanzador).
+alarma (`suena`), laptop (`texto`, `on`), telefono_mesa, calendario (`mes`, o `de`/`a` para que los meses se arranquen), lista (`titulo`, `items`, `checks`), nota (`t`, `c`, `caeEn`), notif (`t`, `ic`, `col`), reloj (`vel`, `hora`), tenis, puerta (`abierta`), balon (`radio`), taza, texto, silla (`alto`, `dir`), cobija, mesa, mesa_centro, gota, estela, cono, marcador (`local`, `visita`, `gl`, `gv`, `min`, `cl`, `cv`), pantalla (`titulo`, `filas` [[texto, valor]], `marca`, `col`: tabla o "qué necesita" que aparece renglón por renglón), cartel (`t`: año y lugar, letrero), guitarra, trofeo, pelota (béisbol, `radio`), monticulo (`w`: montículo del lanzador), tierra (corte del planeta con capas y túnel: `radio`, `etiquetas`, `viajero` {`t0`, `per` = s por cruce, `vueltas`}), hoyo (`w`, `h`), plato (`comida`), regalo (`c`), foquitos (luces navideñas: `w`, `caida`, `apagados`). Ojo: `r` en un prop es el tiempo de aparición, no el radio.
 En las manos (`obj`): telefono, balon, taza, pelota. `"cambia": {"lentes": "oscuros"}` = lentes negros.
 Si falta un escenario u objeto, se agrega en `engine/p2d/fondos.js` con el mismo estilo (formas planas, paleta oscura, luz cálida) y se anota aquí.
 Cada prop acepta `x`, `y`, `s_` (escala), `rot`, `gira`, `capa` (`fondo` o `frente`), aparición con `{s, at}` o `{r}`, `hasta`, y `mov` `{x, y, s_, dur, arco, lineal}` para moverlo.
