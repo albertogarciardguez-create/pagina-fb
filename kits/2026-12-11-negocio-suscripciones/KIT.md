@@ -57,10 +57,10 @@ Que todas las empresas dificulten cancelar, que las suscripciones sean abusivas 
 ## 2, 3, 4 y 7. Guion completo, storyboard con tiempos reales, descripción visual y textos exactos en pantalla
 Duración real: **12:25**. Capítulos:
 - 0:00 La pregunta
-- 0:55 Cómo comenzó todo
-- 2:54 ¿Por qué quieren que te suscribas?
-- 5:09 El gasto que casi no notamos
-- 8:05 ¿Cuándo conviene pagar?
+- 0:54 Cómo comenzó todo
+- 2:53 ¿Por qué quieren que te suscribas?
+- 5:08 El gasto que casi no notamos
+- 8:04 ¿Cuándo conviene pagar?
 - 9:49 El futuro del modelo
 
 En pantalla, además de lo que indica la tabla, siempre aparecen:
@@ -292,10 +292,10 @@ Incluye la reforma a la Ley Federal de Protección al Consumidor (DOF 12/12/2025
 
 Capítulos:
 0:00 La pregunta
-0:55 Cómo comenzó todo
-2:54 ¿Por qué quieren que te suscribas?
-5:09 El gasto que casi no notamos
-8:05 ¿Cuándo conviene pagar?
+0:54 Cómo comenzó todo
+2:53 ¿Por qué quieren que te suscribas?
+5:08 El gasto que casi no notamos
+8:04 ¿Cuándo conviene pagar?
 9:49 El futuro del modelo
 
 Los montos de la persona del ejemplo y la empresa de 10,000 suscriptores son hipotéticos. Los datos de Bank of America, Mastercard y C+R Research son de Estados Unidos; los de INEGI e IFT, de México. Video informativo, no es asesoría financiera.
@@ -336,9 +336,9 @@ Descripción de cada uno: «Del documental completo en Impulso Real: ¿Por qué 
 | Momento | Qué mirar | Meta | Si sale mal |
 |---|---|---|---|
 | 0:00–0:30 | Retención a los 30 s | ≥ 65 % | Empezar directo en «$955 al mes» o mostrar el total antes |
-| 0:55 (cap. 1, historia) | Caída al entrar a la historia | < 8 % de caída | Recortar la escena de compra única contra suscripción o mover la historia después del capítulo 3 |
-| 2:54–5:09 (empresas) | Picos de repetición en la ecuación y las barras | picos = interés | Convertir esa escena en Short |
-| 5:09–8:05 (gasto) | Debería ser la parte más estable | curva plana | Si cae, acortar el calendario |
+| 0:54 (cap. 1, historia) | Caída al entrar a la historia | < 8 % de caída | Recortar la escena de compra única contra suscripción o mover la historia después del capítulo 3 |
+| 2:53–5:08 (empresas) | Picos de repetición en la ecuación y las barras | picos = interés | Convertir esa escena en Short |
+| 5:08–8:04 (gasto) | Debería ser la parte más estable | curva plana | Si cae, acortar el calendario |
 | 9:49–12:25 (futuro y cierre) | Retención final | ≥ 35 % al minuto 10 | Pasar la ley Profeco al cierre como «dato extra» |
 | Global | Duración media | ≥ 4:30 (36 %) | Probar la miniatura B y el título 3 |
 | Global | CTR de impresiones | ≥ 5 % a las 48 h | Cambiar miniatura (A/B en «Probar y comparar») |
