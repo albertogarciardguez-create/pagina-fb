@@ -18,7 +18,7 @@ ENGINE = os.path.join(ROOT, "engine")
 sys.path.insert(0, ENGINE)
 FPS = 30
 SR = 44100
-TYPES = {"chapter", "ink", "quote", "stats", "timeline", "split", "step", "list", "duo", "end", "route"}
+TYPES = {"chapter", "ink", "quote", "stats", "timeline", "split", "step", "list", "duo", "end", "route", "phone", "cal", "bars", "eq", "gente"}
 import base64
 
 
@@ -219,6 +219,14 @@ def mix(story, outdir, raw, timing, hits):
         if h["k"] == "tick":
             n = int(.08 * SR); x = np.arange(n) / SR
             add(np.sin(2 * np.pi * 1800 * x) * np.exp(-x / 0.012) * 0.35, h["t"])
+        elif h["k"] == "notif":  # aviso de celular: dos notas suaves
+            n = int(.14 * SR); x = np.arange(n) / SR
+            for f0, off in ((1318.5, 0), (1975.5, .09)):
+                add(np.sin(2 * np.pi * f0 * x) * np.exp(-x / 0.05) * 0.22, h["t"] + off)
+        elif h["k"] == "coin":  # moneda: nota aguda con brillo
+            n = int(.35 * SR); x = np.arange(n) / SR
+            add(np.sin(2 * np.pi * 1975.5 * x) * np.exp(-x / 0.03) * 0.2, h["t"])
+            add(np.sin(2 * np.pi * 2637 * x) * np.exp(-x / 0.12) * 0.18, h["t"] + .07)
         elif h["k"] == "whoosh":
             n = int(.9 * SR); x = np.arange(n) / n
             add(lp(rng.standard_normal(n), 0.08) * np.sin(np.pi * x) ** 2 * 0.35, h["t"] - .6)

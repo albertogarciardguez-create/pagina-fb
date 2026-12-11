@@ -1,0 +1,1100 @@
+{
+ "id": "2026-12-11-negocio-suscripciones",
+ "canal": "Impulso Real",
+ "plantilla": "plano",
+ "musica": "pulso",
+ "bpm": 88,
+ "voice": "es-MX-DaliaNeural",
+ "tts": "edge",
+ "edge_voz": "es-MX-DaliaNeural",
+ "speed": 1.1,
+ "pausaFrase": 0.2,
+ "pausaEscena": 0.6,
+ "fuente": "Montserrat, sans-serif",
+ "paleta": {
+  "bg": "#172338",
+  "line": "#F6F3EB",
+  "acc": "#F47A38",
+  "accSoft": "rgba(244,122,56,0.14)",
+  "dim": "#8C95A6",
+  "faint": "#252B34",
+  "ghost": "#3A4456",
+  "grid": "rgba(246,243,235,0.05)",
+  "yel": "#F5C84B",
+  "card": "rgba(246,243,235,0.08)"
+ },
+ "scenes": [
+  {
+   "type": "phone",
+   "bg": "$955",
+   "hora": "7:02",
+   "fecha": "MIÉRCOLES · NOTIFICACIONES",
+   "nota": "EJEMPLO HIPOTÉTICO",
+   "notaS": 0,
+   "anualS": 8,
+   "animo": [
+    {
+     "s": 0,
+     "cara": "serio"
+    },
+    {
+     "s": 4,
+     "cara": "duda"
+    },
+    {
+     "s": 7,
+     "cara": "susto"
+    }
+   ],
+   "say": "Imagina despertar mañana y descubrir que, sin comprar absolutamente nada nuevo, tu dinero ya comenzó a desaparecer. Una suscripción para ver películas. Otra para escuchar música. Otra para guardar fotografías. Y otra que ni siquiera recuerdas haber contratado. Ah, y la aplicación de ejercicio que descargaste en enero. Ninguna es cara por sí sola. Pero juntas, en este ejemplo, suman novecientos cincuenta y cinco pesos al mes. Y al año, once mil cuatrocientos sesenta pesos.",
+   "items": [
+    {
+     "app": "Cine en casa",
+     "m": 299,
+     "s": 1
+    },
+    {
+     "app": "Música",
+     "m": 129,
+     "s": 2
+    },
+    {
+     "app": "Fotos nube",
+     "m": 99,
+     "s": 3
+    },
+    {
+     "app": "Series Plus",
+     "m": 249,
+     "s": 4
+    },
+    {
+     "app": "Ejercicio",
+     "m": 179,
+     "s": 5
+    }
+   ]
+  },
+  {
+   "type": "ink",
+   "icon": "phone",
+   "bg": "?",
+   "kicker": "LA PREGUNTA DE HOY",
+   "plano": "INVESTIGACIÓN · SUSCRIPCIONES",
+   "say": "¿Cómo llegamos a un mundo donde cada vez más cosas se pagan mensualmente? Películas, música, almacenamiento, programas de computadora, inteligencia artificial… y hasta funciones de un automóvil. Hoy vamos a investigar el negocio de las suscripciones: de dónde salió, por qué a las empresas les encanta y cuándo te conviene a ti. ¿Quién gana realmente con este sistema y cuánto nos termina costando?",
+   "lines": [
+    {
+     "t": "¿Por qué ahora <em>pagamos por todo</em>?",
+     "style": "big",
+     "s": 0
+    },
+    {
+     "t": "PELÍCULAS · MÚSICA · NUBE · SOFTWARE · IA · AUTOS",
+     "style": "label",
+     "s": 1
+    },
+    {
+     "t": "¿Quién gana realmente?",
+     "style": "mid",
+     "s": 3
+    },
+    {
+     "t": "y cuánto nos termina costando",
+     "style": "small",
+     "s": 3
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "n": 1,
+   "title": "Cómo comenzó todo",
+   "say": "Capítulo uno. Cómo comenzó todo."
+  },
+  {
+   "type": "timeline",
+   "bg": "S. XVII",
+   "title": "ANTES DE INTERNET",
+   "say": "Pagar por adelantado para recibir algo de forma periódica no es un invento de internet. En la Inglaterra del siglo diecisiete, algunos libros caros se financiaban por suscripción: los lectores pagaban antes de que se imprimieran. En mil novecientos veintiséis nació en Nueva York el Club del Libro del Mes, que cada mes proponía un título seleccionado a sus miembros. Y en mil novecientos setenta y dos llegó HBO, un canal de televisión que se pagaba con una cuota mensual extra y sin comerciales.",
+   "points": [
+    {
+     "y": "S. XVII",
+     "t": "LIBROS PAGADOS POR ADELANTADO",
+     "s": 1
+    },
+    {
+     "y": "1926",
+     "t": "UN LIBRO SELECCIONADO CADA MES",
+     "s": 2
+    },
+    {
+     "y": "1972",
+     "t": "TV DE PAGA CON CUOTA MENSUAL",
+     "s": 3
+    }
+   ],
+   "fuente": "FUENTES: HISTORY OF INFORMATION · BOOK OF THE MONTH · HBO (WIKIPEDIA, CON REFERENCIAS)"
+  },
+  {
+   "type": "split",
+   "bg": "TENER",
+   "say": "Durante décadas, sin embargo, lo normal fue otra cosa: comprar una vez y quedarte con el producto. Comprabas el disco, la película o el programa de computadora, y era tuyo. La suscripción cambia la lógica: no pagas por tener, pagas por acceder. Mientras pagas, lo usas. Si dejas de pagar, se acaba el acceso.",
+   "left": {
+    "title": "COMPRA ÚNICA",
+    "s": 0,
+    "items": [
+     {
+      "t": "Pagas una vez",
+      "s": 0
+     },
+     {
+      "t": "El producto es tuyo",
+      "s": 1
+     },
+     {
+      "t": "Sin cobros después",
+      "s": 1,
+      "d": 1.2
+     }
+    ]
+   },
+   "right": {
+    "title": "SUSCRIPCIÓN",
+    "s": 2,
+    "items": [
+     {
+      "t": "Pagas cada mes",
+      "s": 2
+     },
+     {
+      "t": "Tienes acceso",
+      "s": 3
+     },
+     {
+      "t": "Si no pagas, se acaba",
+      "s": 4
+     }
+    ]
+   },
+   "foot": "No pagas por tener: pagas por <em>acceder</em>",
+   "footS": 2
+  },
+  {
+   "type": "timeline",
+   "bg": "ONLINE",
+   "title": "LA ERA DIGITAL",
+   "say": "Internet aceleró ese cambio. En mil novecientos noventa y nueve, Netflix empezó a cobrar una cuota mensual por rentar DVD por correo, sin fechas de devolución ni multas por retraso. En dos mil trece, Adobe anunció que dejaría de desarrollar su paquete tradicional de programas y que sus nuevas versiones solo estarían disponibles por suscripción. Y en febrero de dos mil veintitrés, OpenAI lanzó ChatGPT Plus, un plan de inteligencia artificial de veinte dólares al mes. Libros, televisión, películas, programas e inteligencia artificial: el mismo modelo, aplicado a casi todo.",
+   "points": [
+    {
+     "y": "1999",
+     "t": "DVD POR CORREO CON CUOTA MENSUAL",
+     "s": 1
+    },
+    {
+     "y": "2013",
+     "t": "SOFTWARE SOLO POR SUSCRIPCIÓN",
+     "s": 2
+    },
+    {
+     "y": "2023",
+     "t": "IA POR US$20 AL MES",
+     "s": 3
+    }
+   ],
+   "fuente": "FUENTES: NETFLIX (COMUNICADO 16/12/1999) · ENGADGET (06/05/2013) · OPENAI (01/02/2023)"
+  },
+  {
+   "type": "stats",
+   "bg": "MÉXICO",
+   "say": "¿Y en México? Según la encuesta ENDUTIH del INEGI, en dos mil veinticinco el treinta y seis punto cuatro por ciento de los hogares tenía servicio de streaming, cuatro puntos más que un año antes. Y de acuerdo con la Encuesta Nacional de Consumo de Contenidos Audiovisuales dos mil veinticuatro, del entonces Instituto Federal de Telecomunicaciones, el cuarenta y ocho por ciento de quienes consumen contenidos por internet paga suscripciones periódicas. No es un fenómeno lejano: ya forma parte del presupuesto de millones de familias.",
+   "items": [
+    {
+     "n": "36.4%",
+     "label": "HOGARES CON STREAMING · 2025",
+     "s": 1
+    },
+    {
+     "n": "48%",
+     "label": "USUARIOS QUE PAGAN SUSCRIPCIÓN",
+     "s": 2
+    }
+   ],
+   "foot": "Ya es parte del <em>presupuesto familiar</em>",
+   "footS": 3,
+   "fuente": "FUENTES: INEGI, ENDUTIH 2025 · IFT, ENCCA 2024 (VÍA EXPANSIÓN)"
+  },
+  {
+   "type": "chapter",
+   "n": 2,
+   "title": "¿Por qué quieren que te suscribas?",
+   "say": "Capítulo dos. Por qué las empresas quieren que te suscribas."
+  },
+  {
+   "type": "duo",
+   "bg": "RECURRENTE",
+   "say": "Piensa en dos negocios. El primero vende un producto una sola vez: cada mes tiene que salir a buscar compradores nuevos, casi desde cero. El segundo cobra una cuota mensual: el primer día del mes ya tiene una idea clara de cuánto va a entrar, antes de vender nada nuevo. A eso se le llama ingreso recurrente, y su gran ventaja es la previsibilidad.",
+   "left": {
+    "role": "NEGOCIO A",
+    "name": "Vende una vez",
+    "s": 1
+   },
+   "right": {
+    "role": "NEGOCIO B",
+    "name": "Cobra cada mes",
+    "s": 2
+   },
+   "arrowS": 2,
+   "foot": "Ingreso recurrente = <em>previsibilidad</em>",
+   "footS": 3
+  },
+  {
+   "type": "eq",
+   "bg": "$99",
+   "title": "EJEMPLO HIPOTÉTICO",
+   "say": "Hagamos un ejemplo hipotético. Una empresa tiene diez mil suscriptores que pagan noventa y nueve pesos al mes. Eso son novecientos noventa mil pesos cada mes. Y once millones ochocientos ochenta mil pesos al año. Ojo: esto es facturación bruta, no ganancia. De ahí salen sueldos, servidores, impuestos, contenido y publicidad.",
+   "rows": [
+    {
+     "y": 330,
+     "items": [
+      {
+       "t": "10,000",
+       "l": "SUSCRIPTORES",
+       "s": 1
+      },
+      {
+       "op": "×"
+      },
+      {
+       "t": "$99",
+       "l": "AL MES",
+       "s": 1,
+       "d": 1.6
+      },
+      {
+       "op": "="
+      },
+      {
+       "t": "$990,000",
+       "l": "AL MES",
+       "s": 2,
+       "res": true
+      }
+     ]
+    },
+    {
+     "y": 590,
+     "size": 84,
+     "items": [
+      {
+       "t": "$990,000",
+       "s": 3
+      },
+      {
+       "op": "×"
+      },
+      {
+       "t": "12",
+       "l": "MESES",
+       "s": 3,
+       "d": 0.5
+      },
+      {
+       "op": "="
+      },
+      {
+       "t": "$11,880,000",
+       "l": "AL AÑO",
+       "s": 3,
+       "d": 1.1,
+       "res": true
+      }
+     ]
+    }
+   ],
+   "foot": "Facturación bruta <em>no es</em> ganancia",
+   "footS": 4,
+   "footY": 810
+  },
+  {
+   "type": "bars",
+   "bg": "-5%",
+   "title": "SUSCRIPTORES SI CANCELA EL 5% CADA MES · HIPOTÉTICO",
+   "linea": true,
+   "say": "Pero hay un detalle que define este negocio: las cancelaciones. Supongamos que cada mes cancela el cinco por ciento de los clientes. El primer mes, la empresa pasa de diez mil a nueve mil quinientos suscriptores. Si no consiguiera clientes nuevos, al cabo de un año le quedarían unos cinco mil cuatrocientos. Por eso las empresas miden la tasa de cancelación con lupa: un porcentaje pequeño cada mes, acumulado, se vuelve enorme.",
+   "items": [
+    {
+     "l": "INICIO",
+     "v": 10000,
+     "s": 1
+    },
+    {
+     "l": "MES 1",
+     "v": 9500,
+     "s": 2,
+     "d": 0.8
+    },
+    {
+     "l": "MES 3",
+     "v": 8574,
+     "s": 3
+    },
+    {
+     "l": "MES 6",
+     "v": 7351,
+     "s": 3,
+     "d": 0.8
+    },
+    {
+     "l": "MES 9",
+     "v": 6302,
+     "s": 3,
+     "d": 1.6
+    },
+    {
+     "l": "MES 12",
+     "v": 5404,
+     "s": 3,
+     "d": 2.6,
+     "hl": true
+    }
+   ],
+   "foot": "Casi la <em>mitad</em> se fue en un año",
+   "footS": 4
+  },
+  {
+   "type": "ink",
+   "icon": "coins",
+   "bg": "LTV",
+   "kicker": "EJEMPLO HIPOTÉTICO",
+   "plano": "COSTO DE ADQUISICIÓN · VALOR DE VIDA",
+   "say": "Aquí entran otros dos conceptos. El costo de adquisición: lo que la empresa gasta en publicidad y promociones para conseguir a cada cliente. Y el valor de vida del cliente: todo lo que ese cliente le paga mientras se queda. Si conseguir a un suscriptor cuesta quinientos pesos y paga noventa y nueve al mes, la empresa recupera esa inversión hasta el sexto pago. Por eso, para un negocio de suscripción, conservar al cliente vale tanto como conseguirlo.",
+   "lines": [
+    {
+     "t": "COSTO DE ADQUISICIÓN",
+     "style": "label",
+     "s": 1
+    },
+    {
+     "t": "VALOR DE VIDA DEL CLIENTE",
+     "style": "label",
+     "s": 2
+    },
+    {
+     "t": "$500 → recupera hasta el <em>6.º pago</em>",
+     "style": "mid",
+     "s": 3
+    },
+    {
+     "t": "conservar vale tanto como conseguir",
+     "style": "small",
+     "s": 4
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "bg": "EE.UU.",
+   "say": "Y el modelo sigue creciendo, al menos en Estados Unidos. Bank of America reportó que, en julio de dos mil veintiséis, el gasto en suscripciones de sus clientes creció siete punto siete por ciento anual, más rápido que su gasto total con tarjeta. Y un estudio de Mastercard con FT Strategies encontró que el gasto promedio anual en suscripciones de los consumidores estadounidenses pasó de mil cuatrocientos dieciséis dólares en dos mil veinticuatro a mil ochocientos ochenta y siete dólares en dos mil veinticinco. Son datos de otro país, pero muestran hacia dónde se mueve el negocio.",
+   "items": [
+    {
+     "n": "+7.7%",
+     "label": "EE.UU. · JUL 2026",
+     "s": 1
+    },
+    {
+     "n": "$1,416",
+     "label": "US$ AL AÑO · 2024",
+     "s": 2
+    },
+    {
+     "n": "$1,887",
+     "label": "US$ AL AÑO · 2025",
+     "s": 2,
+     "d": 2.5
+    }
+   ],
+   "foot": "Datos de <em>Estados Unidos</em>, no de México",
+   "footS": 3,
+   "fuente": "FUENTES: BANK OF AMERICA INSTITUTE (SEP 2026) · MASTERCARD / FT STRATEGIES (2026)"
+  },
+  {
+   "type": "chapter",
+   "n": 3,
+   "title": "El gasto que casi no notamos",
+   "say": "Capítulo tres. El gasto que casi no notamos."
+  },
+  {
+   "type": "phone",
+   "bg": "$31.8",
+   "hora": "7:02",
+   "fecha": "ESTE MES",
+   "nota": "≈ $32 DIARIOS",
+   "notaS": 5,
+   "notaPill": true,
+   "anualS": 4,
+   "animo": [
+    {
+     "s": 0,
+     "cara": "serio"
+    },
+    {
+     "s": 3,
+     "cara": "susto"
+    }
+   ],
+   "say": "Volvamos a la persona del inicio. Cinco cargos: noventa y nueve, ciento veintinueve, ciento setenta y nueve, doscientos cuarenta y nueve y doscientos noventa y nueve pesos. Ninguno parece grave. Pero suman novecientos cincuenta y cinco pesos al mes. Once mil cuatrocientos sesenta pesos al año. Dividido entre treinta días, es como pagar casi treinta y dos pesos diarios, todos los días, sin darte cuenta.",
+   "items": [
+    {
+     "app": "Fotos nube",
+     "m": 99,
+     "s": 1,
+     "d": 0.4
+    },
+    {
+     "app": "Música",
+     "m": 129,
+     "s": 1,
+     "d": 1.5
+    },
+    {
+     "app": "Ejercicio",
+     "m": 179,
+     "s": 1,
+     "d": 2.7
+    },
+    {
+     "app": "Series Plus",
+     "m": 249,
+     "s": 1,
+     "d": 4.0
+    },
+    {
+     "app": "Cine en casa",
+     "m": 299,
+     "s": 1,
+     "d": 5.4
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "bg": "$133",
+   "title": "ENCUESTA C+R RESEARCH · 1,000 ADULTOS · EE.UU. · 2022",
+   "x0": 560,
+   "x1": 1360,
+   "pre": "$",
+   "suf": " USD",
+   "say": "¿Por qué no lo notamos? Porque el cobro es automático: no sacas la cartera, no firmas nada, no decides cada mes. Una encuesta de C más R Research en Estados Unidos, en dos mil veintidós, pidió a mil personas calcular rápido cuánto gastaban al mes en suscripciones. En promedio dijeron ochenta y seis dólares. Cuando hicieron la cuenta con calma, la cifra real fue de doscientos diecinueve. Ciento treinta y tres dólares de diferencia, cada mes.",
+   "items": [
+    {
+     "l": "LO QUE CREÍAN",
+     "v": 86,
+     "s": 3
+    },
+    {
+     "l": "LO REAL",
+     "v": 219,
+     "s": 4,
+     "hl": true
+    }
+   ],
+   "foot": "<em>$133 USD</em> más de lo que creían",
+   "footS": 5,
+   "fuente": "FUENTE: C+R RESEARCH (2022), REPORTADO POR CNBC"
+  },
+  {
+   "type": "ink",
+   "icon": "calendar",
+   "bg": "42%",
+   "kicker": "LA MISMA ENCUESTA",
+   "plano": "PAGO AUTOMÁTICO · PRUEBAS GRATIS",
+   "say": "La misma encuesta encontró que el cuarenta y dos por ciento de las personas había olvidado que seguía pagando una suscripción que ya no usaba. Y el ochenta y seis por ciento tenía al menos parte de sus suscripciones en pago automático. Aquí entran las pruebas gratuitas: te registras con tu tarjeta, usas el servicio unos días y, si no cancelas a tiempo, empieza el cobro. No es algo ilegal ni significa que todas las empresas actúen de mala fe: así funciona la renovación automática. Pero exige que tú te acuerdes.",
+   "lines": [
+    {
+     "t": "<em>42%</em> olvidó una suscripción",
+     "style": "big",
+     "s": 0
+    },
+    {
+     "t": "86% TIENE PAGO AUTOMÁTICO",
+     "style": "label",
+     "s": 1
+    },
+    {
+     "t": "Prueba gratis → <em>cobro</em>",
+     "style": "mid",
+     "s": 2
+    },
+    {
+     "t": "si no cancelas a tiempo",
+     "style": "small",
+     "s": 2
+    },
+    {
+     "t": "exige que tú te acuerdes",
+     "style": "tag",
+     "s": 4
+    }
+   ],
+   "fuente": "FUENTE: C+R RESEARCH (2022), REPORTADO POR CNBC"
+  },
+  {
+   "type": "cal",
+   "bg": "12",
+   "title": "UN SOLO CARGO QUE YA NO USAS · HIPOTÉTICO",
+   "meses": 12,
+   "mensual": 249,
+   "dia": 5,
+   "s": 1,
+   "label": "PAGADO SIN USARLO",
+   "say": "Mira lo que pasa en un año con un solo cargo de doscientos cuarenta y nueve pesos que ya no usas. Cada mes, el mismo día, el cargo aparece en tu estado de cuenta. Enero, febrero, marzo, abril… y el contador sigue. Al final del año, son dos mil novecientos ochenta y ocho pesos por algo que no abriste.",
+   "foot": "<em>$2,988</em> al año",
+   "footS": 3
+  },
+  {
+   "type": "ink",
+   "icon": "people",
+   "bg": "50%",
+   "kicker": "EXPERIMENTO · MÁS DE 1 MILLÓN DE LECTORES",
+   "plano": "STANFORD · HEC PARÍS · U. DE CHICAGO",
+   "say": "Hay un experimento muy revelador. Investigadores de Stanford, HEC París y la Universidad de Chicago ofrecieron suscripciones de prueba a más de un millón de lectores de un periódico europeo. A unos les tocó renovación automática; a otros, cancelación automática. Alrededor de la mitad de quienes tuvieron renovación automática terminaron pagando una suscripción que no querían. Pero hubo un efecto inesperado: con renovación automática, treinta y cinco por ciento menos personas aceptaron la prueba. Muchos consumidores anticipan que les costará cancelar, y prefieren no entrar.",
+   "lines": [
+    {
+     "t": "RENOVACIÓN VS. CANCELACIÓN AUTOMÁTICA",
+     "style": "label",
+     "s": 2
+    },
+    {
+     "t": "<em>~50%</em> pagó sin querer",
+     "style": "big",
+     "s": 3
+    },
+    {
+     "t": "−35% aceptó la prueba",
+     "style": "mid",
+     "s": 4
+    },
+    {
+     "t": "anticipan el problema y no entran",
+     "style": "small",
+     "s": 5
+    }
+   ],
+   "fuente": "FUENTES: MILLER, SAHNI Y STRULOV-SHLAIN · STANFORD GSB (2023) · HEC PARÍS"
+  },
+  {
+   "type": "list",
+   "bg": "LFPC",
+   "title": "MÉXICO · REFORMA A LA LFPC · DOF 12/12/2025",
+   "center": "TÚ",
+   "say": "¿Y cancelar? Muchas empresas permiten hacerlo en pocos clics, pero durante años hubo quejas por procesos complicados y cargos después de cancelar. En México, el doce de diciembre de dos mil veinticinco se publicó en el Diario Oficial una reforma a la Ley Federal de Protección al Consumidor. Ahora, los cobros recurrentes deben informarse de forma clara y requieren tu consentimiento expreso. Si hay renovación automática, el proveedor debe avisarte con al menos cinco días naturales de anticipación. Y debe permitirte cancelar de manera inmediata. Si no lo cumple, puedes presentar una queja ante Profeco.",
+   "items": [
+    {
+     "t": "COBRO INFORMADO CLARO",
+     "s": 3
+    },
+    {
+     "t": "CONSENTIMIENTO EXPRESO",
+     "s": 3,
+     "d": 1.8
+    },
+    {
+     "t": "AVISO 5 DÍAS ANTES",
+     "s": 4
+    },
+    {
+     "t": "CANCELAR DE INMEDIATO",
+     "s": 5
+    }
+   ],
+   "foot": "Si no se cumple: queja ante <em>Profeco</em>",
+   "footS": 6,
+   "fuente": "FUENTE: DOF 12/12/2025 · ART. 76 BIS, FRACC. VIII Y IX, LFPC"
+  },
+  {
+   "type": "chapter",
+   "n": 4,
+   "title": "¿Cuándo conviene pagar?",
+   "say": "Capítulo cuatro. ¿Cuándo conviene pagar una suscripción?"
+  },
+  {
+   "type": "eq",
+   "bg": "÷",
+   "title": "COSTO POR USO · HIPOTÉTICO",
+   "say": "Una herramienta sencilla para decidir es el costo por uso. Toma lo que pagas al mes y divídelo entre las veces que realmente lo usas. Si un servicio de doscientos cuarenta y nueve pesos lo usas veinte veces al mes, cada uso te cuesta doce pesos con cuarenta y cinco centavos. Si lo usas dos veces, cada uso te cuesta ciento veinticuatro pesos con cincuenta centavos. Es el mismo precio; lo que cambia es cuánto valor le sacas.",
+   "rows": [
+    {
+     "y": 340,
+     "items": [
+      {
+       "t": "$249",
+       "s": 2
+      },
+      {
+       "op": "÷"
+      },
+      {
+       "t": "20",
+       "l": "USOS",
+       "s": 2,
+       "d": 1.5,
+       "c": "yel"
+      },
+      {
+       "op": "="
+      },
+      {
+       "t": "$12.45",
+       "l": "POR USO",
+       "s": 2,
+       "d": 3.2,
+       "res": true
+      }
+     ]
+    },
+    {
+     "y": 600,
+     "items": [
+      {
+       "t": "$249",
+       "s": 3
+      },
+      {
+       "op": "÷"
+      },
+      {
+       "t": "2",
+       "l": "USOS",
+       "s": 3,
+       "d": 0.8
+      },
+      {
+       "op": "="
+      },
+      {
+       "t": "$124.50",
+       "l": "POR USO",
+       "s": 3,
+       "d": 2,
+       "res": true
+      }
+     ]
+    }
+   ],
+   "foot": "Mismo precio, <em>distinto valor</em>",
+   "footS": 4,
+   "footY": 820
+  },
+  {
+   "type": "split",
+   "bg": "¿SÍ?",
+   "say": "Con esa idea, hay situaciones en las que una suscripción suele tener sentido. Cuando la usas con frecuencia. Cuando es indispensable para tu trabajo o tu día a día, como guardar respaldos de tus fotos y documentos. Y cuando el plan anual sale más barato que pagar mes por mes y estás seguro de que lo vas a usar todo el año. En cambio, conviene revisarla cuando la usas de vez en cuando, cuando tienes dos servicios que hacen lo mismo, o cuando existe una alternativa gratuita que te basta.",
+   "left": {
+    "title": "SUELE CONVENIR",
+    "s": 0,
+    "items": [
+     {
+      "t": "Uso frecuente",
+      "s": 1
+     },
+     {
+      "t": "Es indispensable",
+      "s": 2
+     },
+     {
+      "t": "Plan anual que sí usarás",
+      "s": 3
+     }
+    ]
+   },
+   "right": {
+    "title": "CONVIENE REVISAR",
+    "s": 4,
+    "items": [
+     {
+      "t": "Uso ocasional",
+      "s": 4,
+      "d": 1.2
+     },
+     {
+      "t": "Servicios duplicados",
+      "s": 4,
+      "d": 3.2
+     },
+     {
+      "t": "Hay opción gratis que basta",
+      "s": 4,
+      "d": 5
+     }
+    ]
+   }
+  },
+  {
+   "type": "ink",
+   "icon": "compass",
+   "bg": "PROFECO",
+   "kicker": "RECOMENDACIÓN DE PROFECO",
+   "plano": "ROTAR SUSCRIPCIONES",
+   "say": "La Profeco, por ejemplo, sugiere que si solo quieres ver una serie o película exclusiva, no necesariamente tienes que mantener la plataforma todo el año: puedes contratarla por un tiempo y cancelar antes del siguiente cobro. Y no todo lo que vale la pena es de paga: según la misma encuesta del IFT, el setenta y cuatro por ciento de las personas en México sigue viendo televisión abierta. No hay una respuesta única. La pregunta correcta no es si una suscripción es buena o mala, sino si es buena para ti.",
+   "lines": [
+    {
+     "t": "Contrata, ve lo que querías y <em>cancela</em>",
+     "style": "mid",
+     "s": 0
+    },
+    {
+     "t": "74% VE TV ABIERTA · ENCCA 2024",
+     "style": "label",
+     "s": 1
+    },
+    {
+     "t": "no hay una respuesta única",
+     "style": "small",
+     "s": 2
+    },
+    {
+     "t": "¿Es buena <em>para ti</em>?",
+     "style": "big",
+     "s": 3
+    }
+   ],
+   "fuente": "FUENTES: PROFECO (VÍA XATAKA MÉXICO) · IFT, ENCCA 2024"
+  },
+  {
+   "type": "gente",
+   "bg": "USO",
+   "say": "Piensa en dos personas con el mismo servicio de música. Ana lo escucha camino al trabajo, en el gimnasio y en casa: para ella, el costo por uso es bajísimo. Luis lo contrató para una fiesta y no lo ha vuelto a abrir en tres meses. Mismo precio, mismo servicio, decisiones opuestas.",
+   "items": [
+    {
+     "t": "ANA",
+     "sub": "Lo usa todos los días",
+     "cara": "feliz",
+     "col": "yel",
+     "s": 1,
+     "cel": true,
+     "brazo": 1
+    },
+    {
+     "t": "LUIS",
+     "sub": "3 meses sin abrirlo",
+     "cara": "preocupado",
+     "col": "acc",
+     "s": 2
+    }
+   ],
+   "foot": "Mismo precio, <em>decisiones opuestas</em>",
+   "footS": 3,
+   "footY": 190
+  },
+  {
+   "type": "chapter",
+   "n": 5,
+   "title": "El futuro del modelo",
+   "say": "Capítulo cinco. El futuro del modelo."
+  },
+  {
+   "type": "ink",
+   "icon": "robot",
+   "bg": "IA",
+   "kicker": "LO QUE VIENE",
+   "plano": "IA · SOFTWARE · ENTRETENIMIENTO",
+   "say": "¿Hacia dónde va todo esto? La inteligencia artificial es el ejemplo más reciente: muchas herramientas ofrecen una versión gratuita y planes de pago mensuales con más funciones. Y según Bank of America, las suscripciones de entretenimiento y de tiendas ya representan alrededor del cuarenta y tres por ciento del gasto en suscripciones de sus clientes en Estados Unidos.",
+   "lines": [
+    {
+     "t": "IA: GRATIS + PLANES MENSUALES",
+     "style": "label",
+     "s": 1
+    },
+    {
+     "t": "<em>~43%</em>",
+     "style": "big",
+     "s": 2
+    },
+    {
+     "t": "del gasto en suscripciones: entretenimiento y tiendas (EE.UU.)",
+     "style": "small",
+     "s": 2
+    }
+   ],
+   "fuente": "FUENTE: BANK OF AMERICA INSTITUTE, CONSUMER SUBSCRIPTION SPENDING (SEP 2026)"
+  },
+  {
+   "type": "timeline",
+   "bg": "LÍMITE",
+   "title": "UN LÍMITE DEL MODELO",
+   "say": "Pero el modelo también tiene límites. En dos mil veintidós, BMW empezó a ofrecer en algunos países los asientos con calefacción como suscripción de unos dieciocho dólares al mes, aunque el equipo ya venía instalado en el auto. La reacción de los clientes fue tan negativa que en dos mil veintitrés la marca dejó de cobrarlos así. Eso sí, mantuvo suscripciones para funciones de software, como la asistencia de manejo. Una posible lección: la gente acepta pagar cada mes por un servicio que se renueva, pero rechaza pagar mensualidad por algo que siente que ya compró.",
+   "points": [
+    {
+     "y": "2022",
+     "t": "ASIENTOS CON CALEFACCIÓN: US$18 AL MES",
+     "s": 1
+    },
+    {
+     "y": "2023",
+     "t": "LA MARCA DEJA DE COBRARLOS ASÍ",
+     "s": 2
+    },
+    {
+     "y": "HOY",
+     "t": "SIGUE COBRANDO FUNCIONES DE SOFTWARE",
+     "s": 3
+    }
+   ],
+   "fuente": "FUENTES: TECHCRUNCH Y MOTOR1 (07/09/2023) · THE STAR (15/09/2023)"
+  },
+  {
+   "type": "stats",
+   "bg": "2028",
+   "say": "También están cambiando las herramientas para controlar estos pagos. Mastercard reporta que el setenta y siete por ciento de los consumidores que encuestó en varios países quiere ver y administrar todas sus suscripciones desde la aplicación de su banco. Al mismo tiempo, algunas empresas combinan modelos: compra única para el producto y suscripción solo para servicios extra. Hay proyecciones, como la de Juniper Research, que estiman que el gasto mundial en suscripciones podría acercarse al billón de dólares en dos mil veintiocho. Pero es una proyección, no un hecho.",
+   "items": [
+    {
+     "n": "77%",
+     "label": "QUIERE CONTROLARLAS DESDE SU BANCO",
+     "s": 1
+    },
+    {
+     "n": "2028",
+     "label": "PROYECCIÓN: ~US$1 BILLÓN",
+     "s": 3
+    }
+   ],
+   "foot": "Una proyección <em>no es</em> un hecho",
+   "footS": 4,
+   "fuente": "FUENTES: MASTERCARD / DATOS INSIGHTS (2026) · JUNIPER RESEARCH (VÍA THE PAYPERS)"
+  },
+  {
+   "type": "phone",
+   "bg": "✓",
+   "hora": "21:30",
+   "fecha": "ESTADO DE CUENTA",
+   "totalLabel": "TOTAL AL MES",
+   "usaS": 7,
+   "anualS": 7,
+   "anualD": 2.5,
+   "nota": "AHORRO: $4,536 AL AÑO",
+   "notaS": 7,
+   "notaD": 4,
+   "notaPill": true,
+   "animo": [
+    {
+     "s": 0,
+     "cara": "serio"
+    },
+    {
+     "s": 1,
+     "cara": "duda"
+    },
+    {
+     "s": 6,
+     "cara": "feliz"
+    }
+   ],
+   "say": "Volvamos con nuestra persona. Esta vez abre su estado de cuenta y revisa uno por uno sus cargos recurrentes. Fotos en la nube: sí la usa. La aplicación de ejercicio: también. Su servicio de películas favorito: todas las semanas. Pero la música ya casi no la escucha, y la segunda plataforma de series ni recordaba que la tenía. Cancela dos. Pasa de novecientos cincuenta y cinco a quinientos setenta y siete pesos al mes: un ahorro de cuatro mil quinientos treinta y seis pesos al año.",
+   "items": [
+    {
+     "app": "Cine en casa",
+     "m": 299,
+     "s": 0,
+     "ms": 4
+    },
+    {
+     "app": "Música",
+     "m": 129,
+     "s": 0,
+     "d": 0.2,
+     "ms": 5,
+     "uso": false
+    },
+    {
+     "app": "Fotos nube",
+     "m": 99,
+     "s": 0,
+     "d": 0.4,
+     "ms": 2
+    },
+    {
+     "app": "Series Plus",
+     "m": 249,
+     "s": 0,
+     "d": 0.6,
+     "ms": 5,
+     "md": 2.5,
+     "uso": false
+    },
+    {
+     "app": "Ejercicio",
+     "m": 179,
+     "s": 0,
+     "d": 0.8,
+     "ms": 3
+    }
+   ]
+  },
+  {
+   "type": "ink",
+   "icon": "key",
+   "bg": "TÚ",
+   "kicker": "CONCLUSIÓN",
+   "plano": "SABER QUÉ PAGAS",
+   "say": "Las suscripciones no son buenas o malas por sí mismas. Son una herramienta. Para las empresas representan ingresos predecibles. Para nosotros pueden representar comodidad, acceso y ahorro… o una acumulación de pagos que dejamos de revisar. La diferencia está en saber qué estamos pagando y por qué.",
+   "lines": [
+    {
+     "t": "No son buenas ni malas.",
+     "style": "mid",
+     "s": 0
+    },
+    {
+     "t": "Son una <em>herramienta</em>.",
+     "style": "big",
+     "s": 1
+    },
+    {
+     "t": "EMPRESAS: INGRESOS PREDECIBLES",
+     "style": "label",
+     "s": 2
+    },
+    {
+     "t": "TÚ: COMODIDAD… O PAGOS OLVIDADOS",
+     "style": "label",
+     "s": 3
+    },
+    {
+     "t": "Sabe <em>qué pagas</em> y por qué.",
+     "style": "mid",
+     "s": 4
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "q": "¿Cuántas pagas y cuántas <em>usas de verdad</em>?",
+   "subS": 3,
+   "foot": "dinero · negocios · decisiones cotidianas",
+   "footS": 3,
+   "say": "Ahora te toca a ti. ¿Cuántas suscripciones estás pagando actualmente y cuántas utilizas de verdad? Cuéntamelo en los comentarios. Y si te gustan las investigaciones sobre dinero, negocios y decisiones cotidianas, suscríbete a Impulso Real. Esta sí es una suscripción gratuita."
+  }
+ ],
+ "cc": {
+  "noventa y nueve, ciento veintinueve, ciento setenta y nueve, doscientos cuarenta y nueve y doscientos noventa y nueve pesos": "$99, $129, $179, $249 y $299",
+  "ciento veinticuatro pesos con cincuenta centavos": "$124.50",
+  "once millones ochocientos ochenta mil pesos": "$11,880,000",
+  "cuatro mil quinientos treinta y seis pesos": "$4,536",
+  "dos mil novecientos ochenta y ocho pesos": "$2,988",
+  "doce pesos con cuarenta y cinco centavos": "$12.45",
+  "mil ochocientos ochenta y siete dólares": "US$1,887",
+  "treinta y seis punto cuatro por ciento": "36.4%",
+  "once mil cuatrocientos sesenta pesos": "$11,460",
+  "novecientos cincuenta y cinco pesos": "$955",
+  "mil cuatrocientos dieciséis dólares": "US$1,416",
+  "doscientos cuarenta y nueve pesos": "$249",
+  "quinientos setenta y siete pesos": "$577",
+  "mil novecientos noventa y nueve": "1999",
+  "novecientos noventa mil pesos": "$990,000",
+  "ciento treinta y tres dólares": "US$133",
+  "mil novecientos setenta y dos": "1972",
+  "siete punto siete por ciento": "7.7%",
+  "setenta y cuatro por ciento": "74%",
+  "cuarenta y ocho por ciento": "48%",
+  "treinta y cinco por ciento": "35%",
+  "setenta y siete por ciento": "77%",
+  "cuarenta y tres por ciento": "43%",
+  "mil seiscientos diecisiete": "1617",
+  "mil novecientos veintiséis": "1926",
+  "cuarenta y dos por ciento": "42%",
+  "ochenta y seis por ciento": "86%",
+  "cinco mil cuatrocientos": "5,400",
+  "ochenta y seis dólares": "US$86",
+  "noventa y nueve al mes": "$99 al mes",
+  "noventa y nueve pesos": "$99",
+  "doscientos diecinueve": "US$219",
+  "dos mil veinticuatro": "2024",
+  "nueve mil quinientos": "9,500",
+  "treinta y dos pesos": "$32",
+  "dos mil veinticinco": "2025",
+  "dos mil veintiocho": "2028",
+  "dos mil veintiséis": "2026",
+  "dos mil veintitrés": "2023",
+  "dieciocho dólares": "US$18",
+  "dos mil veintidós": "2022",
+  "doce de diciembre": "12 de diciembre",
+  "billón de dólares": "billón de dólares",
+  "quinientos pesos": "$500",
+  "cinco por ciento": "5%",
+  "siglo diecisiete": "siglo XVII",
+  "Capítulo cuatro": "Capítulo 4",
+  "veinte dólares": "US$20",
+  "Capítulo cinco": "Capítulo 5",
+  "dos mil trece": "2013",
+  "Capítulo tres": "Capítulo 3",
+  "cuatro puntos": "4 puntos",
+  "mil personas": "1,000 personas",
+  "treinta días": "30 días",
+  "veinte veces": "20 veces",
+  "Capítulo uno": "Capítulo 1",
+  "Capítulo dos": "Capítulo 2",
+  "Cinco cargos": "5 cargos",
+  "Cancela dos": "Cancela 2",
+  "cinco días": "5 días",
+  "tres meses": "3 meses",
+  "sexto pago": "6.º pago",
+  "un millón": "1 millón",
+  "dos veces": "2 veces",
+  "diez mil": "10,000",
+  "C más R": "C+R"
+ },
+ "thumb": {
+  "icon": "phone",
+  "accIdx": 0,
+  "kicker": "INVESTIGACIÓN",
+  "title": "¿Por qué ahora <em>pagamos por todo</em>?",
+  "sub": "$955 AL MES · SIN DARTE CUENTA"
+ },
+ "youtube": {
+  "titulo": "¿POR QUÉ AHORA PAGAMOS POR TODO? El negocio de las suscripciones",
+  "intro": "La pregunta",
+  "descripcion": "Películas, música, fotos en la nube, programas, inteligencia artificial… ¿por qué ahora casi todo se paga cada mes? En este documental de Impulso Real investigamos el negocio de las suscripciones: de dónde salió el modelo, por qué a las empresas les conviene tanto el ingreso recurrente, cuánto suman los cargos pequeños que casi no notamos, cuándo sí conviene pagar una suscripción y hacia dónde va el modelo.\n\nIncluye la reforma a la Ley Federal de Protección al Consumidor (DOF 12/12/2025) que obliga a informar los cobros recurrentes, avisar 5 días antes de una renovación automática y permitir cancelar de inmediato.\n\nLos montos de la persona del ejemplo ($99, $129, $179, $249 y $299 al mes) y la empresa de 10,000 suscriptores son ejemplos hipotéticos. Los datos de Bank of America, Mastercard y C+R Research son de Estados Unidos; los de INEGI e IFT, de México. Video informativo, no es asesoría financiera.",
+  "hashtags": [
+   "#Suscripciones",
+   "#FinanzasPersonales",
+   "#Negocios",
+   "#Profeco",
+   "#ImpulsoReal"
+  ],
+  "etiquetas": [
+   "suscripciones",
+   "negocio de las suscripciones",
+   "cargos recurrentes",
+   "Profeco suscripciones",
+   "cancelar suscripciones",
+   "finanzas personales México",
+   "ingreso recurrente",
+   "economía de suscripción",
+   "gastos hormiga",
+   "Impulso Real"
+  ]
+ },
+ "sources": [
+  "https://institute.bankofamerica.com/economic-insights/consumer-subscription-spending.html",
+  "https://www.mastercard.com/us/en/news-and-trends/Insights/2026/the-future-of-subscription-management.html",
+  "https://www.ftstrategies.com/hubfs/PDF%20documents/Subscription%20economy%20-%20Redefining%20relationships.pdf",
+  "https://www.cnbc.com/2022/09/06/consumers-underestimate-monthly-subscription-costs-by-at-least-100.html",
+  "https://www.gsb.stanford.edu/insights/auto-renew-snags-new-subscribers-its-not-good-way-keep-them",
+  "https://www.hec.edu/en/dare/brands-behaviors/automatic-renewal-can-cost-subscription-firms-subscribers-0",
+  "https://dof.gob.mx/nota_detalle.php?codigo=5775999&fecha=12/12/2025",
+  "https://sidof.segob.gob.mx/notas/docFuente/5775999",
+  "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/endutih/ENDUTIH_25_RR.pdf",
+  "https://expansion.mx/tecnologia/2025/01/07/mexicanos-prefieren-youtube-que-netflix-o-disney",
+  "https://www.xataka.com.mx/streaming/tener-netflix-disney-prime-video-al-tiempo-puede-salir-caro-profeco-explica-como-elegir-mejor",
+  "https://historyofinformation.com/detail.php?entryid=4764",
+  "https://dhprojects.bc.edu/s/deepreadings/page/eebssubpub",
+  "https://www.pw.org/node/1216061",
+  "https://www.wikipedia.org/wiki/HBO",
+  "https://about.netflix.com/news/netflix-com-transforms-dvd-business-eliminating-late-fees-and-due-dates-from",
+  "https://www.engadget.com/2013/05/06/adobe-to-go-subscription-only-with-creative-cloud-software/",
+  "https://openai.com/index/chatgpt-plus/",
+  "https://techcrunch.com/2023/09/07/bmw-feels-the-heat-stops-charging-for-warming-cheeks/",
+  "https://www.thestar.com.my/tech/tech-news/2023/09/15/bmw-stops-charging-monthly-fee-to-activate-seat-heating-after-outcry",
+  "https://thepaypers.com/payments/expert-views/subscription-management-and-what-customers-want-from-banking-apps",
+  "https://amp.milenio.com/negocios/74-poblacion-ve-tv-abierta-mexico"
+ ]
+}
