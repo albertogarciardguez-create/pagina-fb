@@ -1,0 +1,718 @@
+{
+ "id": "2026-12-11-sf-polemica-bravos-2027-2d",
+ "titulo": "Bravos 2027: esto tiene que cambiar",
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-2Hz",
+ "voice": "em_alex",
+ "speed": 1.1,
+ "pausaFrase": 0.3,
+ "pausaEscena": 0.35,
+ "inicio": 0.2,
+ "cola": 2.6,
+ "gancho": "Bravos 2027: esto tiene\nque <em>cambiar</em>",
+ "gancho_dur": 2.3,
+ "kind": "noticia",
+ "scenes": [
+  {
+   "say": "Doce puntos y último lugar. Si Bravos quiere otra cosa en 2027… esto tiene que cambiar.",
+   "fondo": "gradas",
+   "fondoOpc": {
+    "salta": 0
+   },
+   "resalta": [
+    "último",
+    "2027",
+    "cambiar"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.1
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.2
+   },
+   "mus": "foso",
+   "nivel": 1.0,
+   "props": [
+    {
+     "k": "pantalla",
+     "x": 540,
+     "y": 1700,
+     "titulo": "APERTURA 2026",
+     "filas": [
+      [
+       "Lugar",
+       "18 DE 18"
+      ],
+      [
+       "Puntos",
+       "12"
+      ]
+     ],
+     "marca": 0,
+     "col": "#C8352A",
+     "w": 640,
+     "s": 0,
+     "at": 0.0
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "aficionado",
+     "x": 540,
+     "y": 1420,
+     "pose": "manos_cabeza",
+     "cara": "frustrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.7,
+       "pose": "encoger",
+       "cara": "triste",
+       "dur": 0.4
+      },
+      {
+       "s": 1,
+       "at": 0.55,
+       "pose": "senalar",
+       "cara": "determinado",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.15,
+     "g": 0.5
+    },
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.55,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Uno: el arranque. Ocho derrotas seguidas. Cero puntos de veinticuatro.",
+   "fondo": "vestidor",
+   "trans": "barrido",
+   "resalta": [
+    "arranque",
+    "ocho",
+    "cero"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1250,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1150,
+    "z": 1.75
+   },
+   "mus": "foso",
+   "chips": [
+    {
+     "t": "CAMBIO 1 · EL ARRANQUE",
+     "x": 540,
+     "y": 560,
+     "s": 0,
+     "at": 0.0,
+     "lleno": true
+    },
+    {
+     "t": "8 DERROTAS SEGUIDAS",
+     "x": 540,
+     "y": 1560,
+     "s": 1,
+     "at": 0.0,
+     "col": "#C8352A",
+     "lleno": true
+    },
+    {
+     "t": "0 DE 24 PUNTOS",
+     "x": 540,
+     "y": 1660,
+     "s": 2,
+     "at": 0.0,
+     "col": "#C8352A",
+     "lleno": true
+    }
+   ],
+   "props": [],
+   "actores": [
+    {
+     "id": "j",
+     "p": "jugador",
+     "x": 540,
+     "y": 1500,
+     "pose": "sentado_encorvado",
+     "cara": "triste",
+     "mira": [
+      0,
+      0.6
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.2,
+       "pose": "manos_cabeza",
+       "cara": "frustrado",
+       "dur": 0.4
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.05,
+     "g": 0.5
+    },
+    {
+     "k": "sello",
+     "s": 2,
+     "at": 0.05,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Dos: la defensa. Treinta y siete goles en contra… más de dos por partido.",
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "porteriaX": 1300,
+    "puntoX": 1040
+   },
+   "trans": "barrido",
+   "resalta": [
+    "defensa",
+    "treinta",
+    "siete"
+   ],
+   "cam": {
+    "x": 860,
+    "y": 1180,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 1080,
+    "y": 1200,
+    "z": 1.6
+   },
+   "mus": "foso",
+   "nivel": 1.1,
+   "chips": [
+    {
+     "t": "CAMBIO 2 · LA DEFENSA",
+     "x": 540,
+     "y": 560,
+     "s": 0,
+     "at": 0.0,
+     "lleno": true
+    },
+    {
+     "t": "37 GOLES EN CONTRA",
+     "x": 540,
+     "y": 1660,
+     "s": 0,
+     "at": 0.55,
+     "col": "#C8352A",
+     "lleno": true
+    }
+   ],
+   "flash": {
+    "s": 0,
+    "at": 0.5
+   },
+   "tiembla": {
+    "s": 0,
+    "at": 0.5
+   },
+   "props": [
+    {
+     "k": "balon",
+     "x": 820,
+     "y": 1500,
+     "radio": 24,
+     "capa": "frente",
+     "hasta": {
+      "s": 0,
+      "at": 0.35
+     }
+    },
+    {
+     "k": "balon",
+     "x": 820,
+     "y": 1500,
+     "radio": 24,
+     "capa": "frente",
+     "s": 0,
+     "at": 0.35,
+     "sinPop": true,
+     "gira": 14,
+     "mov": {
+      "s": 0,
+      "at": 0.35,
+      "x": 1335,
+      "y": 1330,
+      "dur": 0.4,
+      "arco": 80
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "r",
+     "p": "rival",
+     "x": 640,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "r": 0,
+       "x": 780,
+       "dur": 0.9,
+       "corre": true
+      },
+      {
+       "s": 0,
+       "at": 0.32,
+       "pose": "patear",
+       "dur": 0.15
+      },
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "celebrar",
+       "cara": "grito",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "portero",
+     "x": 1270,
+     "y": 1500,
+     "v": 0.85,
+     "dir": -1,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.36,
+       "pose": "lanzarse_izq",
+       "salto": 110,
+       "dur": 0.5
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "manos_cabeza",
+       "cara": "frustrado",
+       "dur": 0.4
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "piedra",
+     "s": 0,
+     "at": 0.45,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Pero ojo… sus doce puntos llegaron en las últimas nueve jornadas.",
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "porteriaX": 1700,
+    "puntoX": 2000
+   },
+   "trans": "fundido",
+   "resalta": [
+    "doce",
+    "nueve"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1250,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1240,
+    "z": 1.4
+   },
+   "mus": "mayor",
+   "nivel": 1.0,
+   "tono": "rgba(181,225,47,.14)",
+   "props": [
+    {
+     "k": "pantalla",
+     "x": 540,
+     "y": 1730,
+     "titulo": "EL MISMO TORNEO",
+     "filas": [
+      [
+       "Jornadas 1 a 8",
+       "0 PTS"
+      ],
+      [
+       "Jornadas 9 a 17",
+       "12 PTS"
+      ]
+     ],
+     "marca": 1,
+     "col": "#B5E12F",
+     "w": 700,
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "actores": [
+    {
+     "id": "e",
+     "p": "entrenador",
+     "x": 540,
+     "y": 1500,
+     "pose": "brazos_cruzados",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "puno",
+       "cara": "determinado",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Tres: la limpia ya empezó. Se van Aquino, Dourado, Monchu, Benny Díaz y Ettson Ayón.",
+   "fondo": "prensa",
+   "trans": "barrido",
+   "resalta": [
+    "limpia",
+    "Aquino"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.15
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.25
+   },
+   "mus": "menor",
+   "chips": [
+    {
+     "t": "CAMBIO 3 · EL PLANTEL",
+     "x": 540,
+     "y": 560,
+     "s": 0,
+     "at": 0.0,
+     "lleno": true
+    }
+   ],
+   "props": [
+    {
+     "k": "pantalla",
+     "x": 430,
+     "y": 1420,
+     "titulo": "SE VAN",
+     "filas": [
+      [
+       "Javier",
+       "AQUINO"
+      ],
+      [
+       "Rodrigo",
+       "DOURADO"
+      ],
+      [
+       "Ramón",
+       "MONCHU"
+      ],
+      [
+       "Benny",
+       "DÍAZ"
+      ],
+      [
+       "Ettson",
+       "AYÓN"
+      ]
+     ],
+     "marca": -1,
+     "col": "#C8352A",
+     "w": 500,
+     "s": 0,
+     "at": 0.4
+    }
+   ],
+   "actores": [
+    {
+     "id": "p",
+     "p": "periodista",
+     "x": 820,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "manos_cadera",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "habla": true
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.15,
+     "g": 0.4
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.35,
+     "g": 0.4
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.55,
+     "g": 0.4
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.75,
+     "g": 0.4
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.92,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Y aquí se divide la afición. Unos: tiempo a Lema. Otros: desde cero.",
+   "fondo": "gradas",
+   "fondoOpc": {
+    "salta": 0.3
+   },
+   "trans": "barrido",
+   "resalta": [
+    "tiempo",
+    "Lema",
+    "cero"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1150,
+    "z": 1.3
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.0,
+     "cam": {
+      "x": 360,
+      "y": 1100,
+      "z": 1.75
+     },
+     "dur": 0.6
+    },
+    {
+     "s": 2,
+     "at": 0.0,
+     "cam": {
+      "x": 720,
+      "y": 1100,
+      "z": 1.75
+     },
+     "dur": 0.6
+    }
+   ],
+   "mus": "foso",
+   "nivel": 1.1,
+   "globos": [
+    {
+     "de": "a",
+     "t": "¡Tiempo a Lema!",
+     "s": 1,
+     "at": 0.1
+    },
+    {
+     "de": "b",
+     "t": "¡Desde cero!",
+     "s": 2,
+     "at": 0.1
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "aficionado",
+     "x": 360,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "neutral",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "pose": "senalar",
+       "cara": "determinado",
+       "habla": true,
+       "dur": 0.3
+      },
+      {
+       "s": 2,
+       "at": 0.3,
+       "pose": "brazos_cruzados",
+       "cara": "enojado",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "p": "aficionado",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#3A4A63"
+      },
+      "pelo": {
+       "c": "#1A1210",
+       "e": "rizado"
+      },
+      "barba": 0.6
+     },
+     "x": 720,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "neutral",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.4,
+       "pose": "manos_cadera",
+       "cara": "frustrado",
+       "dur": 0.3
+      },
+      {
+       "s": 2,
+       "at": 0.1,
+       "pose": "puno",
+       "cara": "enojado",
+       "habla": true,
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.4
+    },
+    {
+     "k": "sello",
+     "s": 2,
+     "at": 0.2,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "¿Tú qué harías, bravo? Mañana: cómo nació Bravos… y llegó a Primera en cuatro años.",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Tiempo a Lema",
+    "o desde cero?"
+   ],
+   "opts": [
+    "TIEMPO A LEMA",
+    "DESDE CERO"
+   ]
+  }
+ ],
+ "post": "Bravos 2027: esto tiene que cambiar.\n\nJuárez cerró el Apertura 2026 en el último lugar con 12 puntos (3 ganados, 3 empatados, 11 perdidos), 16 goles a favor y 37 en contra. Arrancó con 8 derrotas seguidas —el peor inicio en torneos cortos— y todos sus puntos llegaron de la jornada 9 a la 17. Ya anunció cinco bajas: Aquino, Dourado, Monchu, Benny Díaz y Ettson Ayón.\n\n¿Tú qué harías: tiempo a Lema o desde cero?",
+ "hashtags": [
+  "#LigaMX",
+  "#FCJuárez",
+  "#Bravos"
+ ],
+ "sources": [
+  "https://www.telemundo.com/deportes/liga-mx/juarez-se-despide-de-cinco-jugadores-tras-terminar-su-participacion-en-rcna611371",
+  "https://espndeportes.espn.com/futbol/equipo/_/id/17851/FC%20Juarez",
+  "https://planoinformativo.com/planodeportivo/346767/fc-juarez-anuncia-cinco-bajas-para-el-clausura-2027-javier-aquino-encabeza-la-lista",
+  "https://www.clarosports.com/futbol/liga-mx/fc-juarez-firma-el-peor-arranque-en-la-historia-de-los-torneos-cortos-de-la-liga-mx/",
+  "https://www.foxsports.com.mx/2026/09/18/liga-mx-tabla-general-de-posiciones-tras-la-jornada-9-del-torneo-apertura-2026/",
+  "https://www.clarosports.com/futbol/liga-mx/gustavo-lema-nuevo-dt-juarez/",
+  "https://www.foxsports.com.mx/2026/08/31/gustavo-lema-sera-nuevo-entrenador-de-fc-juarez-vuelve-a-mexico-tras-su-paso-por-pumas/"
+ ],
+ "redes_textos": {
+  "facebook": "Si Bravos quiere otra cosa en 2027, esto tiene que cambiar.\n\nJuárez cerró el Apertura 2026 en el último lugar con 12 puntos (3G, 3E, 11P), 16 goles a favor y 37 en contra. Arrancó con 8 derrotas seguidas y todos sus puntos llegaron de la jornada 9 a la 17. Ya se van Aquino, Dourado, Monchu, Benny Díaz y Ettson Ayón.\n\n¿Tú qué harías: tiempo a Lema o desde cero?\n\n#LigaMX #FCJuárez #Bravos",
+  "instagram": "Bravos 2027: esto tiene que cambiar.\n0 de 24 puntos en el arranque, 37 goles en contra y 5 bajas.\n¿Tiempo a Lema o desde cero?\n#LigaMX #FCJuárez #Bravos",
+  "youtube": {
+   "titulo": "FC Juárez 2027: 3 cosas que tienen que cambiar en Bravos #Shorts",
+   "descripcion": "Último lugar con 12 puntos, 8 derrotas seguidas al inicio y 37 goles en contra. Ya se van Aquino, Dourado, Monchu, Benny Díaz y Ettson Ayón.\n¿Tiempo a Lema o desde cero?\n#FCJuárez #Bravos #LigaMX"
+  },
+  "tiktok": "Bravos 2027: esto tiene que cambiar. ¿Tiempo a Lema o desde cero? #ligamx #fcjuarez #bravos #juarez"
+ }
+}

@@ -1,0 +1,1477 @@
+{
+ "id": "2026-12-11-sf-pizarra-entre-lineas-2d",
+ "titulo": "Así mete España el balón entre líneas",
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-2Hz",
+ "voice": "em_alex",
+ "speed": 1.08,
+ "pausaFrase": 0.3,
+ "pausaEscena": 0.35,
+ "inicio": 0.2,
+ "cola": 2.6,
+ "gancho": "Con esta jugada ganamos\nel <em>torneo</em>",
+ "gancho_dur": 2.3,
+ "kind": "pizarra",
+ "scenes": [
+  {
+   "say": "Con esta jugada ganamos el torneo del domingo… y es la misma que usa España.",
+   "fondo": "entrenamiento",
+   "fondoOpc": {
+    "luz": "tarde"
+   },
+   "resalta": [
+    "torneo",
+    "España"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1030,
+    "z": 1.1
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1020,
+    "z": 1.3
+   },
+   "mus": "mayor",
+   "nivel": 1.0,
+   "props": [
+    {
+     "k": "trofeo",
+     "x": 640,
+     "y": 1500,
+     "s_": 0.9
+    }
+   ],
+   "actores": [
+    {
+     "id": "e",
+     "p": "entrenador",
+     "x": 420,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "celebrar",
+     "cara": "muyfeliz",
+     "acc": [
+      {
+       "r": 0,
+       "salto": 40,
+       "dur": 0.5
+      },
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "senalar",
+       "cara": "determinado",
+       "habla": true,
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "j",
+     "p": "jugador",
+     "x": 820,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "celebrar",
+     "cara": "grito",
+     "acc": [
+      {
+       "r": 0.3,
+       "salto": 50,
+       "dur": 0.5
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.4
+    },
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.8,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "¿Tu equipo no pasa de media cancha? Todos piden el balón al pie… y el rival los tapa.",
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "porteriaX": 2400,
+    "puntoX": 2600
+   },
+   "trans": "barrido",
+   "resalta": [
+    "media",
+    "cancha",
+    "tapa"
+   ],
+   "cam": {
+    "x": 510,
+    "y": 1150,
+    "z": 1.0
+   },
+   "cam2": {
+    "x": 520,
+    "y": 1160,
+    "z": 1.12
+   },
+   "mus": "foso",
+   "chips": [
+    {
+     "t": "EL PROBLEMA",
+     "x": 540,
+     "y": 560,
+     "s": 0,
+     "at": 0.0,
+     "lleno": true
+    }
+   ],
+   "props": [
+    {
+     "k": "balon",
+     "x": 196,
+     "y": 1500,
+     "radio": 24,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "jugador",
+     "x": 150,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "preocupado",
+     "mira": [
+      1,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "encoger",
+       "cara": "frustrado",
+       "dur": 0.3
+      }
+     ],
+     "esc": 0.8
+    },
+    {
+     "id": "m",
+     "p": "jugador",
+     "x": 576,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "saludar",
+     "cara": "concentrado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "num": "8",
+       "c": "#F4F4F0",
+       "c2": "#121212"
+      }
+     },
+     "esc": 0.8
+    },
+    {
+     "id": "r1",
+     "p": "rival",
+     "x": 657,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "manos_cadera",
+     "cara": "determinado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#C8352A",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#C8352A"
+     },
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.4,
+       "x": 617,
+       "dur": 0.4
+      }
+     ],
+     "esc": 0.8
+    },
+    {
+     "id": "r2",
+     "p": "rival",
+     "x": 860,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "brazos_cruzados",
+     "cara": "concentrado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#C8352A",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#C8352A"
+     },
+     "esc": 0.8
+    }
+   ],
+   "circulos": [
+    {
+     "x": 596,
+     "y": 1490,
+     "r": 76,
+     "ry": 30,
+     "s": 1,
+     "at": 0.5,
+     "col": "#C8352A"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "España lo resuelve así: Pedri u Oyarzabal se meten en el hueco… entre los medios y los defensas del rival.",
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "porteriaX": 2400,
+    "puntoX": 2600
+   },
+   "trans": "fundido",
+   "resalta": [
+    "España",
+    "hueco"
+   ],
+   "cam": {
+    "x": 510,
+    "y": 1150,
+    "z": 1.0
+   },
+   "cam2": {
+    "x": 520,
+    "y": 1160,
+    "z": 1.12
+   },
+   "mus": "foso",
+   "nivel": 1.1,
+   "pausa": {
+    "s": 0,
+    "at": 0.5,
+    "hasta": {
+     "fin": 0.1
+    }
+   },
+   "chips": [
+    {
+     "t": "ASÍ JUEGA ESPAÑA",
+     "x": 540,
+     "y": 650,
+     "s": 0,
+     "at": 0.0,
+     "lleno": true
+    },
+    {
+     "t": "SU MEDIO",
+     "x": 390,
+     "y": 1400,
+     "s": 0,
+     "at": 0.75,
+     "col": "#C8352A",
+     "lleno": true
+    },
+    {
+     "t": "EL HUECO",
+     "x": 690,
+     "y": 1400,
+     "s": 0,
+     "at": 0.6,
+     "lleno": true
+    }
+   ],
+   "props": [
+    {
+     "k": "balon",
+     "x": 196,
+     "y": 1500,
+     "radio": 24,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "jugador",
+     "x": 150,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "mira": [
+      1,
+      0
+     ],
+     "esc": 0.8
+    },
+    {
+     "id": "r1",
+     "p": "rival",
+     "x": 424,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "manos_cadera",
+     "cara": "concentrado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#C8352A",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#C8352A"
+     },
+     "esc": 0.8
+    },
+    {
+     "id": "f",
+     "p": "jugador",
+     "x": 657,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "num": "10",
+       "c": "#F4F4F0",
+       "c2": "#121212"
+      }
+     },
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.3,
+       "x": 647,
+       "dur": 0.6
+      }
+     ],
+     "esc": 0.8
+    },
+    {
+     "id": "r2",
+     "p": "rival",
+     "x": 860,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "brazos_cruzados",
+     "cara": "concentrado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#C8352A",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#C8352A"
+     },
+     "esc": 0.8
+    }
+   ],
+   "circulos": [
+    {
+     "x": 647,
+     "y": 1495,
+     "r": 102,
+     "ry": 34,
+     "s": 0,
+     "at": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.6
+    },
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Paso uno: atrae. Conduce hacia su medio… hasta que salga a apretarte.",
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "porteriaX": 2400,
+    "puntoX": 2600
+   },
+   "trans": "barrido",
+   "resalta": [
+    "atrae",
+    "apretarte"
+   ],
+   "cam": {
+    "x": 510,
+    "y": 1150,
+    "z": 1.0
+   },
+   "cam2": {
+    "x": 520,
+    "y": 1160,
+    "z": 1.12
+   },
+   "mus": "foso",
+   "chips": [
+    {
+     "t": "PASO 1 · ATRAE",
+     "x": 540,
+     "y": 560,
+     "s": 0,
+     "at": 0.0,
+     "lleno": true
+    }
+   ],
+   "props": [
+    {
+     "k": "balon",
+     "x": 196,
+     "y": 1500,
+     "radio": 24,
+     "capa": "frente",
+     "gira": 8,
+     "mov": {
+      "s": 0,
+      "at": 0.6,
+      "x": 348,
+      "y": 1500,
+      "dur": 1.4,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "jugador",
+     "x": 150,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "mira": [
+      1,
+      0
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "x": 302,
+       "dur": 1.4
+      }
+     ],
+     "esc": 0.8
+    },
+    {
+     "id": "r1",
+     "p": "rival",
+     "x": 434,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#C8352A",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#C8352A"
+     },
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "x": 425,
+       "dur": 0.6,
+       "corre": true,
+       "cara": "determinado"
+      }
+     ],
+     "esc": 0.8
+    },
+    {
+     "id": "f",
+     "p": "jugador",
+     "x": 657,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "num": "10",
+       "c": "#F4F4F0",
+       "c2": "#121212"
+      }
+     },
+     "esc": 0.8
+    },
+    {
+     "id": "r2",
+     "p": "rival",
+     "x": 860,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "brazos_cruzados",
+     "cara": "concentrado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#C8352A",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#C8352A"
+     },
+     "esc": 0.8
+    }
+   ],
+   "flechas": [
+    {
+     "de": [
+      434,
+      1300
+     ],
+     "a": [
+      430,
+      1300
+     ],
+     "s": 1,
+     "at": 0.25,
+     "w": 8,
+     "col": "#C8352A"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.25,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Paso dos: tu compañero flota en el hueco… de perfil, sin pegarse a nadie.",
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "porteriaX": 2400,
+    "puntoX": 2600
+   },
+   "trans": "corte",
+   "resalta": [
+    "flota",
+    "perfil"
+   ],
+   "cam": {
+    "x": 510,
+    "y": 1150,
+    "z": 1.0
+   },
+   "cam2": {
+    "x": 580,
+    "y": 1180,
+    "z": 1.25
+   },
+   "mus": "foso",
+   "chips": [
+    {
+     "t": "PASO 2 · FLOTA",
+     "x": 540,
+     "y": 560,
+     "s": 0,
+     "at": 0.0,
+     "lleno": true
+    }
+   ],
+   "props": [
+    {
+     "k": "balon",
+     "x": 348,
+     "y": 1500,
+     "radio": 24,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "jugador",
+     "x": 302,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "mira": [
+      1,
+      0
+     ],
+     "esc": 0.8
+    },
+    {
+     "id": "r1",
+     "p": "rival",
+     "x": 425,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "manos_cadera",
+     "cara": "determinado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#C8352A",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#C8352A"
+     },
+     "esc": 0.8
+    },
+    {
+     "id": "f",
+     "p": "jugador",
+     "x": 657,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "num": "10",
+       "c": "#F4F4F0",
+       "c2": "#121212"
+      }
+     },
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "x": 637,
+       "dur": 0.6
+      },
+      {
+       "s": 1,
+       "at": 0.1,
+       "dir": 1,
+       "mira": [
+        -1,
+        0
+       ],
+       "pose": "saludar",
+       "habla": true
+      }
+     ],
+     "esc": 0.8
+    },
+    {
+     "id": "r2",
+     "p": "rival",
+     "x": 860,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "brazos_cruzados",
+     "cara": "concentrado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#C8352A",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#C8352A"
+     },
+     "esc": 0.8
+    }
+   ],
+   "circulos": [
+    {
+     "x": 637,
+     "y": 1495,
+     "r": 94,
+     "ry": 32,
+     "s": 0,
+     "at": 0.7
+    }
+   ],
+   "globos": [
+    {
+     "de": "f",
+     "t": "¡Aquí!",
+     "s": 1,
+     "at": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Paso tres: suelta. Pase al hueco… y ya dejaste atrás a todo su medio campo.",
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "porteriaX": 2400,
+    "puntoX": 2600
+   },
+   "trans": "corte",
+   "resalta": [
+    "suelta",
+    "atrás"
+   ],
+   "cam": {
+    "x": 510,
+    "y": 1150,
+    "z": 1.0
+   },
+   "cam2": {
+    "x": 520,
+    "y": 1160,
+    "z": 1.12
+   },
+   "mus": "mayor",
+   "nivel": 1.2,
+   "chips": [
+    {
+     "t": "PASO 3 · SUELTA",
+     "x": 540,
+     "y": 560,
+     "s": 0,
+     "at": 0.0,
+     "lleno": true
+    }
+   ],
+   "flash": {
+    "s": 1,
+    "at": 0.3
+   },
+   "props": [
+    {
+     "k": "balon",
+     "x": 348,
+     "y": 1500,
+     "radio": 24,
+     "capa": "frente",
+     "gira": 14,
+     "mov": {
+      "s": 0,
+      "at": 0.75,
+      "x": 617,
+      "y": 1500,
+      "dur": 0.5,
+      "lineal": true
+     },
+     "hasta": {
+      "s": 1,
+      "at": 0.0
+     }
+    },
+    {
+     "k": "balon",
+     "x": 617,
+     "y": 1500,
+     "radio": 24,
+     "capa": "frente",
+     "s": 1,
+     "at": 0.0,
+     "sinPop": true,
+     "gira": 10,
+     "mov": {
+      "s": 1,
+      "at": 0.0,
+      "x": 805,
+      "y": 1500,
+      "dur": 1.0,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "jugador",
+     "x": 302,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "mira": [
+      1,
+      0
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.7,
+       "pose": "patear",
+       "dur": 0.15
+      },
+      {
+       "s": 0,
+       "at": 0.9,
+       "pose": "pie",
+       "dur": 0.2
+      }
+     ],
+     "esc": 0.8
+    },
+    {
+     "id": "r1",
+     "p": "rival",
+     "x": 425,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "manos_cadera",
+     "cara": "concentrado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#C8352A",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#C8352A"
+     },
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "pose": "manos_cabeza",
+       "cara": "sorpresa",
+       "dur": 0.3
+      }
+     ],
+     "esc": 0.8
+    },
+    {
+     "id": "f",
+     "p": "jugador",
+     "x": 637,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "num": "10",
+       "c": "#F4F4F0",
+       "c2": "#121212"
+      }
+     },
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.0,
+       "dir": 1,
+       "x": 779,
+       "dur": 1.0,
+       "corre": true,
+       "cara": "determinado"
+      }
+     ],
+     "esc": 0.8
+    },
+    {
+     "id": "r2",
+     "p": "rival",
+     "x": 880,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#C8352A",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#C8352A"
+     },
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "manos_cabeza",
+       "cara": "asustado",
+       "dur": 0.3
+      }
+     ],
+     "esc": 0.8
+    }
+   ],
+   "flechas": [
+    {
+     "de": [
+      348,
+      1440
+     ],
+     "a": [
+      606,
+      1440
+     ],
+     "s": 0,
+     "at": 0.7,
+     "w": 8
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.75,
+     "g": 0.6
+    },
+    {
+     "k": "rugido",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Pero ojo, el error más común: soltarla antes de tiempo. Si su medio no sale… no hay hueco.",
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "porteriaX": 2400,
+    "puntoX": 2600
+   },
+   "trans": "barrido",
+   "resalta": [
+    "error",
+    "antes",
+    "hueco"
+   ],
+   "cam": {
+    "x": 510,
+    "y": 1150,
+    "z": 1.0
+   },
+   "cam2": {
+    "x": 520,
+    "y": 1160,
+    "z": 1.12
+   },
+   "mus": "foso",
+   "nivel": 1.0,
+   "tono": "rgba(200,53,42,.16)",
+   "pausa": {
+    "s": 1,
+    "at": 0.6,
+    "hasta": {
+     "fin": 0.1
+    }
+   },
+   "chips": [
+    {
+     "t": "EL ERROR",
+     "x": 540,
+     "y": 650,
+     "s": 0,
+     "at": 0.0,
+     "lleno": true,
+     "col": "#C8352A"
+    },
+    {
+     "t": "SE LA ROBAN",
+     "x": 540,
+     "y": 1400,
+     "s": 1,
+     "at": 0.3,
+     "lleno": true,
+     "col": "#C8352A"
+    }
+   ],
+   "props": [
+    {
+     "k": "balon",
+     "x": 196,
+     "y": 1500,
+     "radio": 24,
+     "capa": "frente",
+     "gira": 14,
+     "mov": {
+      "s": 1,
+      "at": 0.0,
+      "x": 515,
+      "y": 1500,
+      "dur": 0.5,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "jugador",
+     "x": 150,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "mira": [
+      1,
+      0
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.95,
+       "pose": "patear",
+       "dur": 0.15
+      },
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "manos_cabeza",
+       "cara": "frustrado",
+       "dur": 0.3
+      }
+     ],
+     "esc": 0.8
+    },
+    {
+     "id": "r1",
+     "p": "rival",
+     "x": 556,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "manos_cadera",
+     "cara": "determinado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#C8352A",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#C8352A"
+     },
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "x": 530,
+       "dur": 0.3,
+       "pose": "celebrar",
+       "cara": "muyfeliz"
+      }
+     ],
+     "esc": 0.8
+    },
+    {
+     "id": "f",
+     "p": "jugador",
+     "x": 677,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "num": "10",
+       "c": "#F4F4F0",
+       "c2": "#121212"
+      }
+     },
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "encoger",
+       "cara": "frustrado",
+       "dur": 0.3
+      }
+     ],
+     "esc": 0.8
+    },
+    {
+     "id": "r2",
+     "p": "rival",
+     "x": 880,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "brazos_cruzados",
+     "cara": "concentrado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#C8352A",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#C8352A"
+     },
+     "esc": 0.8
+    }
+   ],
+   "circulos": [
+    {
+     "x": 546,
+     "y": 1495,
+     "r": 76,
+     "ry": 30,
+     "s": 1,
+     "at": 0.3,
+     "col": "#C8352A"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "piedra",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Para entrenarlo: tres contra uno, con un comodín en medio. Solo vale el pase al comodín… cuando el defensa sale a presionar.",
+   "fondo": "entrenamiento",
+   "fondoOpc": {
+    "luz": "tarde"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "tres",
+    "uno",
+    "comodín"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1150,
+    "z": 1.05
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1160,
+    "z": 1.18
+   },
+   "mus": "menor",
+   "chips": [
+    {
+     "t": "EJERCICIO · 3 VS 1 + COMODÍN",
+     "x": 540,
+     "y": 560,
+     "s": 0,
+     "at": 0.0,
+     "lleno": true
+    }
+   ],
+   "props": [
+    {
+     "k": "cono",
+     "x": 99,
+     "y": 1520
+    },
+    {
+     "k": "cono",
+     "x": 890,
+     "y": 1520
+    },
+    {
+     "k": "balon",
+     "x": 196,
+     "y": 1500,
+     "radio": 24,
+     "capa": "frente",
+     "gira": 12,
+     "mov": {
+      "s": 2,
+      "at": 0.6,
+      "x": 495,
+      "y": 1500,
+      "dur": 0.5,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "jugador",
+     "x": 150,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "mira": [
+      1,
+      0
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.55,
+       "pose": "patear",
+       "dur": 0.15
+      },
+      {
+       "s": 2,
+       "at": 0.8,
+       "pose": "pie",
+       "dur": 0.2
+      }
+     ],
+     "esc": 0.8
+    },
+    {
+     "id": "x",
+     "p": "rival",
+     "x": 312,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "cambia": {
+      "ropa": {
+       "t": "pechera",
+       "c": "#C8352A",
+       "c2": "#C8352A"
+      }
+     },
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.2,
+       "x": 241,
+       "dur": 0.5,
+       "corre": true,
+       "cara": "determinado"
+      }
+     ],
+     "esc": 0.8
+    },
+    {
+     "id": "c",
+     "p": "jugador",
+     "x": 495,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "saludar",
+     "cara": "concentrado",
+     "cambia": {
+      "ropa": {
+       "t": "pechera",
+       "c": "#F2C14E",
+       "c2": "#F2C14E"
+      }
+     },
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "habla": true
+      }
+     ],
+     "esc": 0.8
+    },
+    {
+     "id": "b",
+     "p": "jugador",
+     "x": 779,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "esc": 0.8
+    }
+   ],
+   "flechas": [
+    {
+     "de": [
+      211,
+      1440
+     ],
+     "a": [
+      475,
+      1440
+     ],
+     "s": 2,
+     "at": 0.55,
+     "w": 8
+    }
+   ],
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.4
+    },
+    {
+     "k": "tick",
+     "s": 2,
+     "at": 0.55,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Guarda este video para tu próximo entrenamiento. ¿Tu equipo sale jugando… o a pelotazo?",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Sales jugando",
+    "o a pelotazo?"
+   ],
+   "opts": [
+    "SALIMOS JUGANDO",
+    "A PELOTAZO"
+   ]
+  }
+ ],
+ "post": "Con esta jugada ganamos el torneo del domingo… y es la misma que usa España.\n\nAtrae, flota y suelta: conduce hasta que su medio salga a apretarte, tu compañero flota en el hueco entre sus medios y sus defensas, y ahí va el pase. El error: soltarla antes de que salga. Ejercicio: 3 contra 1 con un comodín en medio.\n\n¿Tu equipo sale jugando o a pelotazo?",
+ "hashtags": [
+  "#Fútbol7",
+  "#Táctica",
+  "#Entrenador"
+ ],
+ "sources": [
+  "https://www.elespanol.com/deportes/futbol/mundial/20260615/todas-espanas-luis-fuente-diseccionando-seleccion-preparada-conquistar-segunda-estrella/1003744283965_0.html",
+  "https://www.vavel.com/es/futbol/2026/06/21/seleccion-espanola/1264064-la-roja-disipa-sus-dudas.html"
+ ],
+ "redes_textos": {
+  "facebook": "Con esta jugada ganamos el torneo del domingo… y es la misma que usa España.\n\n1) Atrae: conduce hasta que su medio salga a apretarte.\n2) Flota: tu compañero en el hueco entre sus medios y sus defensas, de perfil.\n3) Suelta: pase al hueco y dejaste atrás su medio campo.\nError común: soltarla antes de que salga. Ejercicio: 3 contra 1 con comodín en medio.\n\n¿Tu equipo sale jugando o a pelotazo?\n\n#Fútbol7 #Táctica #Entrenador",
+  "instagram": "Atrae, flota y suelta: así mete España el balón entre líneas… y así lo haces en tu liga de fútbol 7. Guárdalo para tu próximo entrenamiento.\n¿Sales jugando o a pelotazo?\n#Fútbol7 #Táctica #Entrenador",
+  "youtube": {
+   "titulo": "Así mete España el balón entre líneas (y así lo haces en fútbol 7) #Shorts",
+   "descripcion": "Atrae, flota y suelta: 3 pasos para salir jugando entre líneas en fútbol 7, más el error común y un ejercicio de 3 contra 1 con comodín.\n¿Tu equipo sale jugando o a pelotazo?\n#Fútbol7 #Táctica #Entrenador"
+  },
+  "tiktok": "Así mete España el balón entre líneas… y así lo haces en tu liga de F7. ¿Sales jugando o a pelotazo? #futbol7 #tactica #entrenador"
+ }
+}
