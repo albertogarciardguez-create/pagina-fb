@@ -1,0 +1,590 @@
+{
+ "id": "2026-12-11-trampa-pago-minimo",
+ "canal": "Impulso Real",
+ "plantilla": "plano",
+ "musica": "pulso",
+ "bpm": 84,
+ "voice": "em_alex",
+ "tts": "edge",
+ "edge_voz": "es-MX-DaliaNeural",
+ "speed": 1.0,
+ "pausaFrase": 0.22,
+ "pausaEscena": 0.6,
+ "scenes": [
+  {
+   "type": "ink",
+   "icon": "chain",
+   "bg": "$20,000",
+   "plano": "INVESTIGACIÓN · TARJETAS DE CRÉDITO",
+   "kicker": "UNA DEUDA COMÚN",
+   "say": "Imagina que debes veinte mil pesos en tu tarjeta de crédito. Cada mes pagas el mínimo. Puntual, sin fallar ni una sola vez. Nunca te atrasas. Ahora dime: ¿cuánto tiempo crees que tardas en terminar de pagar? ¿Un año? ¿Dos? Con la regla oficial del Banco de México y la tasa promedio del mercado, la respuesta es: más de ocho años. Y en el camino pagas más de treinta y cinco mil pesos solo de intereses.",
+   "lines": [
+    {
+     "t": "Debes <em>$20,000</em>",
+     "style": "big",
+     "s": 0
+    },
+    {
+     "t": "PAGAS EL MÍNIMO, SIN FALLAR",
+     "style": "label",
+     "s": 1
+    },
+    {
+     "t": "¿Cuánto tardas en terminar?",
+     "style": "mid",
+     "s": 4
+    },
+    {
+     "t": "Más de <em>8 años</em>",
+     "style": "big",
+     "s": 7
+    },
+    {
+     "t": "+$35,000 solo de intereses",
+     "style": "small",
+     "s": 8
+    }
+   ]
+  },
+  {
+   "type": "ink",
+   "icon": "mind",
+   "bg": "?",
+   "kicker": "LA PREGUNTA DE HOY",
+   "say": "Entonces, ¿cómo es posible que alguien que paga a tiempo, todos los meses, siga debiendo casi una década después? Esa es la pregunta de hoy. Y para responderla hay que entender un sistema que casi nadie te explica cuando te dan tu primera tarjeta.",
+   "lines": [
+    {
+     "t": "¿Pagas a tiempo…",
+     "style": "mid",
+     "s": 0
+    },
+    {
+     "t": "…y sigues <em>debiendo</em>?",
+     "style": "big",
+     "s": 0
+    },
+    {
+     "t": "EL SISTEMA QUE NADIE TE EXPLICA",
+     "style": "label",
+     "s": 2
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "n": 1,
+   "title": "Dos tipos de clientes",
+   "say": "Capítulo uno. Dos tipos de clientes."
+  },
+  {
+   "type": "split",
+   "bg": "2",
+   "say": "Para el Banco de México, quienes usan tarjeta de crédito se dividen en dos grupos. Los totaleros, que cada mes pagan todo lo que deben. Y los no totaleros, que pagan una parte y dejan saldo para el siguiente mes.",
+   "left": {
+    "title": "TOTALEROS",
+    "s": 1,
+    "items": [
+     {
+      "t": "Pagan todo",
+      "s": 1
+     },
+     {
+      "t": "Sin intereses",
+      "s": 1,
+      "d": 0.8
+     }
+    ]
+   },
+   "right": {
+    "title": "NO TOTALEROS",
+    "s": 2,
+    "items": [
+     {
+      "t": "Dejan saldo",
+      "s": 2
+     },
+     {
+      "t": "Pagan intereses",
+      "s": 2,
+      "d": 0.8
+     }
+    ]
+   },
+   "foot": "FUENTE: BANCO DE MÉXICO",
+   "footS": 2
+  },
+  {
+   "type": "stats",
+   "bg": "%",
+   "say": "Y aquí está la primera sorpresa. A diciembre de dos mil veinticinco, según Banxico, la tasa efectiva promedio de todas las tarjetas fue de veintitrés punto uno por ciento. Pero si solo miras a los que no pagan el total, la tasa sube a treinta y seis punto nueve por ciento. Y si además no usan promociones, llega a cincuenta y uno punto cinco por ciento.",
+   "items": [
+    {
+     "n": "23.1%",
+     "label": "TODOS LOS CLIENTES",
+     "s": 1
+    },
+    {
+     "n": "36.9%",
+     "label": "NO TOTALEROS",
+     "s": 2
+    },
+    {
+     "n": "51.5%",
+     "label": "SIN PROMOCIONES",
+     "s": 3
+    }
+   ],
+   "foot": "TASA EFECTIVA PROMEDIO · BANXICO · DIC 2025",
+   "footS": 1
+  },
+  {
+   "type": "ink",
+   "icon": "key",
+   "bg": "0%",
+   "kicker": "LA MISMA TARJETA",
+   "say": "¿Y los totaleros? En la práctica, no pagan intereses. Para ellos, la tarjeta es una herramienta gratuita. Es decir: la misma tarjeta, del mismo banco, puede ser gratis para una persona… y carísima para otra. La diferencia no es el plástico. Es cómo la pagas.",
+   "lines": [
+    {
+     "t": "Totaleros: <em>0%</em> de interés",
+     "style": "big",
+     "s": 0
+    },
+    {
+     "t": "Gratis para uno… carísima para otro",
+     "style": "mid",
+     "s": 2
+    },
+    {
+     "t": "LA DIFERENCIA ES CÓMO LA PAGAS",
+     "style": "label",
+     "s": 4
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "n": 2,
+   "title": "La regla del pago mínimo",
+   "say": "Capítulo dos. La regla del pago mínimo."
+  },
+  {
+   "type": "timeline",
+   "title": "LA REGLA DEL PAGO MÍNIMO",
+   "bg": "2011",
+   "say": "Para entender por qué, hay que regresar a dos mil once. Ese año, el Banco de México publicó la Circular trece de dos mil once, que fija cómo deben calcular los bancos el pago mínimo. Su objetivo era que con cada pago mínimo se fuera pagando una parte de la deuda, y no solo intereses. La regla entró poco a poco, con porcentajes de transición, hasta dos mil trece. Y en dos mil catorce se modificó.",
+   "points": [
+    {
+     "y": "2011",
+     "t": "BANXICO PUBLICA LA REGLA",
+     "s": 1
+    },
+    {
+     "y": "2013",
+     "t": "TERMINA LA TRANSICIÓN",
+     "s": 3
+    },
+    {
+     "y": "2014",
+     "t": "SE MODIFICA",
+     "s": 4
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "bg": "=",
+   "say": "La fórmula es esta. El pago mínimo es la cantidad más alta entre dos opciones. La primera: el uno punto cinco por ciento de lo que debes, más los intereses del mes, más el IVA de esos intereses. La segunda: el uno punto veinticinco por ciento de tu línea de crédito.",
+   "left": {
+    "title": "OPCIÓN A",
+    "s": 2,
+    "items": [
+     {
+      "t": "1.5% de tu deuda",
+      "s": 2
+     },
+     {
+      "t": "+ intereses del mes",
+      "s": 2,
+      "d": 1.2
+     },
+     {
+      "t": "+ IVA de los intereses",
+      "s": 2,
+      "d": 2.2
+     }
+    ]
+   },
+   "right": {
+    "title": "OPCIÓN B",
+    "s": 3,
+    "items": [
+     {
+      "t": "1.25% de tu línea",
+      "s": 3
+     }
+    ]
+   },
+   "foot": "SE COBRA LA MÁS ALTA",
+   "footS": 1
+  },
+  {
+   "type": "ink",
+   "icon": "bars",
+   "bg": "1.5%",
+   "kicker": "EL DETALLE",
+   "say": "¿Notaste el detalle? En la primera opción, lo único que de verdad baja tu deuda es ese uno punto cinco por ciento. Todo lo demás son intereses e impuestos. El mínimo te mantiene al corriente… pero avanza muy despacio.",
+   "lines": [
+    {
+     "t": "Solo el <em>1.5%</em> baja tu deuda",
+     "style": "big",
+     "s": 1
+    },
+    {
+     "t": "Lo demás: intereses e IVA",
+     "style": "mid",
+     "s": 2
+    },
+    {
+     "t": "AL CORRIENTE… PERO MUY DESPACIO",
+     "style": "label",
+     "s": 3
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "n": 3,
+   "title": "La cuenta, paso a paso",
+   "say": "Capítulo tres. La cuenta, paso a paso."
+  },
+  {
+   "type": "stats",
+   "bg": "$",
+   "say": "Hagamos la cuenta. Debes veinte mil pesos, tu línea de crédito es de treinta mil, y tu tasa es la promedio de los no totaleros: treinta y seis punto nueve por ciento al año. Y supongamos que ya no haces compras nuevas.",
+   "items": [
+    {
+     "n": "$20,000",
+     "label": "DEUDA",
+     "s": 1
+    },
+    {
+     "n": "$30,000",
+     "label": "LÍNEA",
+     "s": 1
+    },
+    {
+     "n": "36.9%",
+     "label": "TASA ANUAL",
+     "s": 1
+    }
+   ],
+   "foot": "EJEMPLO SIMPLIFICADO · SIN COMPRAS NUEVAS",
+   "footS": 2
+  },
+  {
+   "type": "stats",
+   "bg": "$300",
+   "say": "Tu primer pago mínimo sería de unos mil trece pesos. Suena razonable. Pero mira a dónde se va: setecientos trece pesos son intereses e IVA. Solo trescientos pesos bajan tu deuda.",
+   "items": [
+    {
+     "n": "$1,013",
+     "label": "PAGO MÍNIMO",
+     "s": 0
+    },
+    {
+     "n": "$713",
+     "label": "INTERESES + IVA",
+     "s": 2
+    },
+    {
+     "n": "$300",
+     "label": "BAJA TU DEUDA",
+     "s": 3
+    }
+   ]
+  },
+  {
+   "type": "stats",
+   "bg": "101",
+   "say": "Si sigues pagando solo el mínimo, terminarías de pagar en ciento un meses. Es decir, ocho años y cinco meses. En total habrías pagado unos cincuenta y cinco mil seiscientos pesos. Por una deuda de veinte mil.",
+   "items": [
+    {
+     "n": "101",
+     "label": "MESES",
+     "s": 0
+    },
+    {
+     "n": "$55,585",
+     "label": "PAGADO EN TOTAL",
+     "s": 2
+    },
+    {
+     "n": "$35,585",
+     "label": "DE INTERESES",
+     "s": 3
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "bg": "VS",
+   "say": "Ahora cambia una sola cosa. En lugar del mínimo, paga una cantidad fija de mil quinientos pesos al mes. Terminas en diecinueve meses, y pagas unos siete mil seiscientos pesos de intereses. La diferencia: casi siete años menos, y unos veintiocho mil pesos que se quedan en tu bolsillo.",
+   "left": {
+    "title": "PAGO MÍNIMO",
+    "s": 0,
+    "items": [
+     {
+      "t": "101 meses",
+      "s": 0
+     },
+     {
+      "t": "$35,585 de intereses",
+      "s": 0,
+      "d": 0.8
+     }
+    ]
+   },
+   "right": {
+    "title": "$1,500 FIJOS",
+    "s": 1,
+    "items": [
+     {
+      "t": "19 meses",
+      "s": 2
+     },
+     {
+      "t": "$7,632 de intereses",
+      "s": 2,
+      "d": 0.8
+     }
+    ]
+   },
+   "foot": "DIFERENCIA: ~$28,000 Y CASI 7 AÑOS",
+   "footS": 3
+  },
+  {
+   "type": "ink",
+   "icon": "flame",
+   "bg": "51.5%",
+   "kicker": "Y SIN PROMOCIONES…",
+   "say": "Pero hay algo peor. Si tu tarjeta no tiene promociones y pagas la tasa promedio de cincuenta y uno punto cinco por ciento, la misma deuda pagada al mínimo tardaría ciento trece meses: casi nueve años y medio. Y los intereses pasarían de cincuenta y dos mil pesos.",
+   "lines": [
+    {
+     "t": "Tasa de <em>51.5%</em>",
+     "style": "big",
+     "s": 1
+    },
+    {
+     "t": "113 meses: casi 9 años y medio",
+     "style": "mid",
+     "s": 1
+    },
+    {
+     "t": "+$52,000 DE INTERESES",
+     "style": "label",
+     "s": 2
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "n": 4,
+   "title": "¿Quién gana y quién pierde?",
+   "say": "Capítulo cuatro. ¿Quién gana y quién pierde?"
+  },
+  {
+   "type": "ink",
+   "icon": "people",
+   "bg": "REGLA",
+   "kicker": "OTRA MIRADA",
+   "say": "Ojo: esto no significa que el pago mínimo sea ilegal ni un engaño. Es una regla pública, y cumple una función: mantener tu crédito al corriente para que no caigas en atraso. Y para quien paga el total, la tarjeta no cobra intereses.",
+   "lines": [
+    {
+     "t": "No es ilegal: es una <em>regla pública</em>",
+     "style": "big",
+     "s": 1
+    },
+    {
+     "t": "Te mantiene al corriente",
+     "style": "mid",
+     "s": 1
+    },
+    {
+     "t": "TOTALEROS: SIN INTERESES",
+     "style": "label",
+     "s": 2
+    }
+   ]
+  },
+  {
+   "type": "split",
+   "bg": "TIEMPO",
+   "say": "El problema aparece cuando el mínimo se vuelve costumbre. Los intereses de quienes no pagan el total son ingresos para el banco. Y tú pierdes algo más valioso que el dinero: tiempo. Años de pagos que podrían ser ahorro.",
+   "left": {
+    "title": "LO QUE TE DA",
+    "s": 0,
+    "items": [
+     {
+      "t": "Estar al corriente",
+      "s": 0
+     },
+     {
+      "t": "Alivio este mes",
+      "s": 0,
+      "d": 0.8
+     }
+    ]
+   },
+   "right": {
+    "title": "LO QUE TE CUESTA",
+    "s": 2,
+    "items": [
+     {
+      "t": "Años de pagos",
+      "s": 2
+     },
+     {
+      "t": "Miles en intereses",
+      "s": 3
+     }
+    ]
+   },
+   "foot": "EL COSTO REAL ES EL TIEMPO",
+   "footS": 3
+  },
+  {
+   "type": "step",
+   "n": "3",
+   "title": "Tres decisiones para hoy",
+   "say": "¿Qué puedes hacer? Primero: revisa en tu estado de cuenta el pago para no generar intereses, y si puedes, págalo completo. Segundo: si no puedes, fija una cantidad mayor al mínimo, y no la bajes. Tercero: si tienes varias tarjetas, ataca primero la de tasa más alta.",
+   "items": [
+    {
+     "t": "Paga el total si puedes",
+     "s": 1
+    },
+    {
+     "t": "Fija un pago mayor al mínimo",
+     "s": 2
+    },
+    {
+     "t": "Primero, la tasa más alta",
+     "s": 3
+    }
+   ]
+  },
+  {
+   "type": "ink",
+   "icon": "sunrise",
+   "bg": "TÚ",
+   "kicker": "LA RESPUESTA",
+   "say": "Entonces, ¿cómo puede alguien que paga a tiempo seguir debiendo ocho años después? Porque pagar a tiempo no es lo mismo que pagar la deuda. El pago mínimo está hecho para que estés al corriente, no para que salgas rápido. La tarjeta puede ser una herramienta gratis… o una de las más caras. Y la diferencia la decides tú, cada mes, en un solo número.",
+   "lines": [
+    {
+     "t": "Pagar a tiempo <em>≠</em> pagar la deuda",
+     "style": "big",
+     "s": 1
+    },
+    {
+     "t": "Gratis… o carísima",
+     "style": "mid",
+     "s": 3
+    },
+    {
+     "t": "LO DECIDES TÚ, CADA MES",
+     "style": "label",
+     "s": 4
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "say": "Ahora cuéntame: ¿tú eres totalero o no totalero? Te leo en los comentarios. Y si quieres más investigaciones como esta, explicadas con datos, suscríbete a Impulso Real.",
+   "q": "¿Eres <em>totalero</em> o no totalero?",
+   "subS": 2,
+   "foot": "Suscríbete para más investigaciones con datos",
+   "footS": 2
+  }
+ ],
+ "cc": {
+  "veinte mil pesos": "$20,000",
+  "treinta y cinco mil pesos": "$35,000",
+  "dos mil veinticinco": "2025",
+  "veintitrés punto uno por ciento": "23.1%",
+  "treinta y seis punto nueve por ciento": "36.9%",
+  "cincuenta y uno punto cinco por ciento": "51.5%",
+  "dos mil once": "2011",
+  "Circular trece de dos mil once": "Circular 13/2011",
+  "dos mil trece": "2013",
+  "dos mil catorce": "2014",
+  "uno punto cinco por ciento": "1.5%",
+  "uno punto veinticinco por ciento": "1.25%",
+  "treinta mil": "$30,000",
+  "mil trece pesos": "$1,013",
+  "setecientos trece pesos": "$713",
+  "trescientos pesos": "$300",
+  "ciento un meses": "101 meses",
+  "ocho años y cinco meses": "8 años y 5 meses",
+  "cincuenta y cinco mil seiscientos pesos": "$55,600",
+  "veinte mil": "$20,000",
+  "mil quinientos pesos": "$1,500",
+  "diecinueve meses": "19 meses",
+  "siete mil seiscientos pesos": "$7,600",
+  "veintiocho mil pesos": "$28,000",
+  "ciento trece meses": "113 meses",
+  "cincuenta y dos mil pesos": "$52,000",
+  "ocho años": "8 años",
+  "siete años": "7 años",
+  "nueve años y medio": "9 años y medio"
+ },
+ "paleta": {
+  "bg": "#172338",
+  "line": "#F6F3EB",
+  "acc": "#F47A38",
+  "accSoft": "rgba(244,122,56,0.14)",
+  "dim": "#8C95A6",
+  "faint": "#252B34",
+  "ghost": "#3A4456",
+  "grid": "rgba(246,243,235,0.05)"
+ },
+ "fuente": "Montserrat, sans-serif",
+ "thumb": {
+  "icon": "chain",
+  "accIdx": 1,
+  "kicker": "DATOS DE BANXICO",
+  "title": "La trampa del <em>pago mínimo</em>",
+  "sub": "$20,000 → MÁS DE 8 AÑOS"
+ },
+ "youtube": {
+  "titulo": "¿Por qué pagar el MÍNIMO de tu tarjeta te cuesta 8 AÑOS?",
+  "intro": "La pregunta",
+  "descripcion": "Debes $20,000 en tu tarjeta y pagas el mínimo cada mes, sin fallar. ¿Cuánto tardas en terminar? Con la regla oficial de Banxico y la tasa promedio de los clientes que no pagan el total (36.9 % a diciembre de 2025), la respuesta es más de 8 años y más de $35,000 en intereses.\n\nEn este documental explicamos los dos tipos de clientes de tarjeta (totaleros y no totaleros), cómo se calcula el pago mínimo según la Circular 13/2011 del Banco de México, el ejemplo completo paso a paso y tres decisiones que puedes tomar hoy.\n\nEjemplo simplificado con fines ilustrativos: tasa anual de 36.9 %, IVA de 16 % sobre intereses y sin compras nuevas. Tu estado de cuenta puede variar. Este video es informativo y no es asesoría financiera.\n\n¿Tú eres totalero o no totalero? Te leo en los comentarios.",
+  "hashtags": [
+   "#TarjetaDeCredito",
+   "#FinanzasPersonales",
+   "#PagoMinimo",
+   "#Banxico",
+   "#ImpulsoReal"
+  ],
+  "etiquetas": [
+   "pago mínimo tarjeta de crédito",
+   "tarjeta de crédito",
+   "totalero",
+   "no totalero",
+   "banxico",
+   "intereses tarjeta de crédito",
+   "deudas",
+   "finanzas personales méxico",
+   "cómo salir de deudas",
+   "circular 13/2011"
+  ]
+ },
+ "sources": [
+  "https://www.banxico.org.mx/publicaciones-y-prensa/informes-anuales-de-cumplimiento-de-la-ley-para-la/%7B948BBDB3-6938-D96C-B715-4C7BA2B313A0%7D.pdf",
+  "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-13-2011/%7BBA4CBC28-A468-16C9-6F17-9EA9D7B03318%7D.pdf",
+  "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-13-2011/pago-minimo-tarjetas-disposic.html",
+  "https://www.banxico.org.mx/publicaciones-y-prensa/miscelaneos/%7BE3BC3DFA-602E-C364-2438-FFB8348A8636%7D.pdf",
+  "https://regalert.today/document/circular-13-2011-minimum-payment-for-credit-cards-f83c4049-cb32-4e46-810d-55c8a0f2798f/text",
+  "https://www.banxico.org.mx/waFormularios/WEB/CRAyudasGenericasCompleto.pdf",
+  "https://cadenapolitica.com/2026/12/09/tarjetas-credito-perfil-usuario-mayores-tasas-interes-banxico/"
+ ]
+}

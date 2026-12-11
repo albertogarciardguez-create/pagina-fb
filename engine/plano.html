@@ -10,9 +10,10 @@ html,body{margin:0;background:#0f0f10;overflow:hidden}canvas{display:block}
 <script>
 const W=1920,H=1080;
 const C={bg:'#0f0f10',grid:'rgba(255,255,255,0.045)',line:'#ece9e3',dim:'#6b6a6e',faint:'#2a2a2d',ghost:'#3b3a3f',acc:'#ff6a3d',accSoft:'rgba(255,106,61,0.13)'};
-const SANS='Inter, sans-serif',MONO='"DejaVu Sans Mono", monospace',SERIF='LoraL, Lora, serif';
+const SANS=(window.STORY&&window.STORY.fuente)||'Inter, sans-serif',MONO='"DejaVu Sans Mono", monospace',SERIF='LoraL, Lora, serif';
 const cv=document.getElementById('c'),x=cv.getContext('2d');
 const S=window.STORY,TM=window.TIMING,L=TM.scenes;
+if(S.paleta){Object.assign(C,S.paleta);document.body.style.background=C.bg}
 const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),lerp=(a,b,t)=>a+(b-a)*t;
 const eo=t=>{t=clamp(t);return 1-Math.pow(1-t,3)},eio=t=>{t=clamp(t);return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2};
 const back=t=>{t=clamp(t);const c1=1.6,c3=c1+1;return 1+c3*Math.pow(t-1,3)+c1*Math.pow(t-1,2)};
@@ -285,5 +286,5 @@ window.thumbPNG=function(th){x.setTransform(1,0,0,1,0,0);background(4);
   if(th.sub)mono(th.sub,905,320+lay.h+60,{align:'left',size:40,color:C.line,spacing:8});
   poly([[m+44,m+2],[m+64,m+2]],1,{color:C.acc,w:3,glow:8});mono('IMPULSO REAL',m+76,m+3,{align:'left',size:26,color:C.line});
   return cv.toDataURL('image/png').split(',')[1]};
-Promise.all(['800 40px Inter','700 40px Inter','600 40px Inter','400 40px "DejaVu Sans Mono"','700 40px "DejaVu Sans Mono"','italic 700 40px LoraL','italic 400 40px LoraL'].map(f=>document.fonts.load(f))).then(()=>{renderAt(0);window.READY=true});
+Promise.all([`800 40px ${SANS}`,`700 40px ${SANS}`,`600 40px ${SANS}`,'800 40px Inter','700 40px Inter','600 40px Inter','400 40px "DejaVu Sans Mono"','700 40px "DejaVu Sans Mono"','italic 700 40px LoraL','italic 400 40px LoraL'].map(f=>document.fonts.load(f))).then(()=>{renderAt(0);window.READY=true});
 </script></body></html>

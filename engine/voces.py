@@ -12,7 +12,7 @@ regresa solo a kokoro para TODO el video, para no mezclar voces.
 Cada línea generada se guarda en ~/.cache/senorfutbol/voz/, así la hoja de revisión y el
 video final usan el mismo audio y ElevenLabs no cobra dos veces la misma línea.
 """
-import hashlib, json, os, subprocess, tempfile, urllib.error, urllib.request
+import hashlib, json, os, subprocess, sys, tempfile, urllib.error, urllib.request
 import numpy as np
 import soundfile as sf
 
@@ -225,7 +225,43 @@ def edge(story, cfg):
     return Voz("edge", {"voz": voz, "tono": tono, "vel": vel_base}, gen)
 
 
-MOTORES = {"kokoro": kokoro, "elevenlabs": elevenlabs, "chatterbox": chatterbox, "edge": edge}
+# ---------- Piper (gratis, offline) ----------
+def piper(story, cfg):
+    """Voz offline de Piper. La primera vez baja el modelo (~100 MB) a ~/.cache/piper; en la nube de Claude
+    Hugging Face está bloqueado, así que ahí cae al respaldo."""
+    c = cfg.get("piper", {})
+    voz = story.get("piper_voz") or c.get("voz", "es_MX-claude-high")
+    carpeta = os.path.expanduser(c.get("carpeta", "~/.cache/piper"))
+    try:
+        try:
+            from piper_tts import PiperVoice, SynthesisConfig
+        except ImportError:
+            from piper import PiperVoice, SynthesisConfig
+    except ImportError:
+        raise MotorNoDisponible("falta el paquete piper-tts (python3 -m pip install piper-tts)")
+    modelo = os.path.join(carpeta, voz + ".onnx")
+    if not os.path.exists(modelo):
+        os.makedirs(carpeta, exist_ok=True)
+        r = subprocess.run([sys.executable, "-m", "piper_tts.download_voices", voz, "--download-dir", carpeta], capture_output=True, text=True)
+        if not os.path.exists(modelo):
+            raise MotorNoDisponible(f"no se pudo bajar la voz de Piper {voz} ({(r.stderr or '').strip()[-120:]})")
+    pv = PiperVoice.load(modelo)
+
+    def gen(texto, vel, previo, siguiente):
+        import wave
+        with tempfile.TemporaryDirectory() as d:
+            w = os.path.join(d, "a.wav")
+            with wave.open(w, "wb") as wf:
+                pv.synthesize_wav(texto, wf, syn_config=SynthesisConfig(length_scale=VEL_BASE / max(0.5, vel)))
+            a, sr = sf.read(w, dtype="float32")
+        if a.ndim > 1:
+            a = a.mean(axis=1)
+        return a, sr
+
+    return Voz("piper", {"voz": voz}, gen)
+
+
+MOTORES = {"kokoro": kokoro, "elevenlabs": elevenlabs, "chatterbox": chatterbox, "edge": edge, "piper": piper}
 
 
 def crear(story, motor=None):
