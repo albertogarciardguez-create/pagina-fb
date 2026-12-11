@@ -12,9 +12,13 @@
   },
   "instagram": {
    "omitido": "faltan secretos: IR_IG_ID"
+  },
+  "tiktok": {
+   "omitido": "faltan secretos: IR_TIKTOK_REFRESH"
   }
  },
  "aviso": "[diorama] AVISO: la voz no salió con el motor elegido; se usó el respaldo (falta la llave de ElevenLabs (ELEVENLABS_API_KEY o ~/.config/senorfutbol/elevenlabs.key)).",
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-10-ir-estrella-silla-vacia-2d.mp4",
- "actualizado": "2026-12-10 19:26"
+ "actualizado": "2026-12-10 19:31",
+ "estado": "completo"
 }
