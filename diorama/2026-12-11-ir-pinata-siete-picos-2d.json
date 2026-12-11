@@ -1,0 +1,817 @@
+{
+ "id": "2026-12-11-ir-pinata-siete-picos-2d",
+ "titulo": "La piñata de siete picos: lo que significa cada parte",
+ "plantilla": "personas",
+ "marca": "impulso",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-3Hz",
+ "voice": "em_alex",
+ "speed": 1.14,
+ "pausaFrase": 0.3,
+ "pausaEscena": 0.35,
+ "inicio": 0.2,
+ "cola": 2.6,
+ "gancho": "La rompiste toda tu infancia…\ny nunca supiste <em>qué era</em>",
+ "gancho_dur": 2.3,
+ "scenes": [
+  {
+   "say": "La rompiste toda tu infancia… y nunca supiste qué era.",
+   "fondo": "pueblo",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "subY": 1600,
+   "resalta": [
+    "rompiste",
+    "infancia"
+   ],
+   "cam": {
+    "x": 580,
+    "y": 1060,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 600,
+    "y": 1020,
+    "z": 1.5
+   },
+   "mus": "menor",
+   "nivel": 0.8,
+   "props": [
+    {
+     "k": "foquitos",
+     "x": -300,
+     "y": 520,
+     "w": 1700
+    },
+    {
+     "k": "pinata",
+     "x": 560,
+     "y": 1020,
+     "cuerda": 900,
+     "piso": 800,
+     "golpes": [
+      {
+       "r": 0.4
+      },
+      {
+       "s": 0,
+       "at": 0.5
+      }
+     ],
+     "s_": 0.6
+    }
+   ],
+   "actores": [
+    {
+     "id": "n",
+     "p": "nino",
+     "cambia": {
+      "lentes": "venda"
+     },
+     "x": 470,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "celebrar",
+     "cara": "determinado",
+     "obj": "palo",
+     "acc": [
+      {
+       "r": 0.3,
+       "pose": "puno",
+       "dur": 0.2
+      },
+      {
+       "r": 0.45,
+       "pose": "celebrar",
+       "dur": 0.2
+      },
+      {
+       "s": 0,
+       "at": 0.45,
+       "pose": "puno",
+       "dur": 0.2
+      },
+      {
+       "s": 0,
+       "at": 0.55,
+       "pose": "celebrar",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "s",
+     "p": "sofia",
+     "x": 900,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "celebrar",
+     "cara": "muyfeliz"
+    },
+    {
+     "id": "e",
+     "p": "ernesto",
+     "x": 170,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "saludar",
+     "cara": "feliz"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.4,
+     "g": 0.6
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Esos siete picos no son adorno. Son un mensaje.",
+   "fondo": "pueblo",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "corte",
+   "resalta": [
+    "siete",
+    "picos",
+    "mensaje"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1000,
+    "z": 1.5
+   },
+   "cam2": {
+    "x": 560,
+    "y": 980,
+    "z": 2.2
+   },
+   "mus": "menor",
+   "props": [
+    {
+     "k": "foquitos",
+     "x": -300,
+     "y": 520,
+     "w": 1700
+    },
+    {
+     "k": "pinata",
+     "x": 560,
+     "y": 1000,
+     "cuerda": 900,
+     "piso": 833,
+     "s_": 0.6
+    }
+   ],
+   "chips": [
+    {
+     "t": "7 PICOS",
+     "x": 540,
+     "y": 1450,
+     "s": 0,
+     "at": 0.4,
+     "lleno": true,
+     "size": 64
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Cada pico es un pecado: soberbia, avaricia, envidia, ira, lujuria, gula y pereza.",
+   "fondo": "pueblo",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "fundido",
+   "resalta": [
+    "pecado"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 930,
+    "z": 1.12
+   },
+   "cam2": {
+    "x": 560,
+    "y": 930,
+    "z": 1.18
+   },
+   "mus": "foso",
+   "nivel": 0.9,
+   "tono": "rgba(255,80,60,.18)",
+   "props": [
+    {
+     "k": "foquitos",
+     "x": -300,
+     "y": 520,
+     "w": 1700
+    },
+    {
+     "k": "pinata",
+     "x": 560,
+     "y": 920,
+     "cuerda": 900,
+     "piso": 682,
+     "mece": 0.03,
+     "etiquetas": [
+      "SOBERBIA",
+      "AVARICIA",
+      "ENVIDIA",
+      "IRA",
+      "LUJURIA",
+      "GULA",
+      "PEREZA"
+     ],
+     "etqDe": {
+      "s": 0,
+      "at": 0.33
+     },
+     "etqDt": 0.42,
+     "s_": 0.85
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.35,
+     "g": 0.4
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.4
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.85,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Y los colores brillantes son la tentación.",
+   "fondo": "pueblo",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "tentación"
+   ],
+   "cam": {
+    "x": 520,
+    "y": 1150,
+    "z": 1.45
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.35
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "foquitos",
+     "x": -300,
+     "y": 520,
+     "w": 1700
+    },
+    {
+     "k": "pinata",
+     "x": 560,
+     "y": 1000,
+     "cuerda": 900,
+     "piso": 833,
+     "mece": 0.15,
+     "s_": 0.6
+    }
+   ],
+   "actores": [
+    {
+     "id": "n",
+     "p": "nino",
+     "x": 420,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "sorpresa",
+     "mira": [
+      0.7,
+      -1
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "pose": "senalar",
+       "cara": "muyfeliz"
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "TENTACIÓN",
+     "x": 540,
+     "y": 1480,
+     "s": 0,
+     "at": 0.7,
+     "col": "#FF4B4B",
+     "size": 58
+    }
+   ]
+  },
+  {
+   "say": "Pero lo más curioso… es por qué te tapan los ojos.",
+   "fondo": "pueblo",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "corte",
+   "resalta": [
+    "tapan",
+    "ojos"
+   ],
+   "cam": {
+    "x": 520,
+    "y": 1150,
+    "z": 1.45
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.6,
+     "cam": {
+      "x": 440,
+      "y": 1130,
+      "z": 3.0
+     },
+     "dur": 0.8
+    }
+   ],
+   "mus": "foso",
+   "nivel": 1.0,
+   "props": [
+    {
+     "k": "foquitos",
+     "x": -300,
+     "y": 520,
+     "w": 1700
+    },
+    {
+     "k": "pinata",
+     "x": 560,
+     "y": 1020,
+     "cuerda": 900,
+     "piso": 800,
+     "s_": 0.6
+    }
+   ],
+   "actores": [
+    {
+     "id": "n",
+     "p": "nino",
+     "cambia": {
+      "lentes": "venda"
+     },
+     "x": 430,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "obj": null,
+     "mira": [
+      0,
+      0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "La venda es la fe: le pegas sin ver. Y el palo es la fuerza contra el mal.",
+   "fondo": "pueblo",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "corte",
+   "resalta": [
+    "fe",
+    "fuerza"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1080,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 600,
+    "y": 1040,
+    "z": 1.55
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "foquitos",
+     "x": -300,
+     "y": 520,
+     "w": 1700
+    },
+    {
+     "k": "pinata",
+     "x": 560,
+     "y": 1020,
+     "cuerda": 900,
+     "piso": 800,
+     "golpes": [
+      {
+       "s": 1,
+       "at": 0.45
+      },
+      {
+       "s": 1,
+       "at": 0.8
+      }
+     ],
+     "s_": 0.6
+    }
+   ],
+   "actores": [
+    {
+     "id": "n",
+     "p": "nino",
+     "cambia": {
+      "lentes": "venda"
+     },
+     "x": 470,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "obj": "palo",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "celebrar",
+       "dur": 0.3
+      },
+      {
+       "s": 1,
+       "at": 0.4,
+       "pose": "puno",
+       "cara": "determinado",
+       "dur": 0.15
+      },
+      {
+       "s": 1,
+       "at": 0.55,
+       "pose": "celebrar",
+       "dur": 0.2
+      },
+      {
+       "s": 1,
+       "at": 0.75,
+       "pose": "puno",
+       "dur": 0.15
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "VENDA = FE",
+     "x": 540,
+     "y": 1420,
+     "s": 0,
+     "at": 0.3,
+     "lleno": true,
+     "size": 54
+    },
+    {
+     "t": "PALO = FUERZA",
+     "x": 540,
+     "y": 1540,
+     "s": 1,
+     "at": 0.3,
+     "lleno": true,
+     "size": 54
+    }
+   ],
+   "sfx": [
+    {
+     "k": "piedra",
+     "s": 1,
+     "at": 0.45,
+     "g": 0.5
+    },
+    {
+     "k": "piedra",
+     "s": 1,
+     "at": 0.8,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Cuando por fin se rompe… caen las bendiciones. El premio por no rendirte.",
+   "fondo": "pueblo",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "corte",
+   "resalta": [
+    "bendiciones",
+    "rendirte"
+   ],
+   "cam": {
+    "x": 600,
+    "y": 1080,
+    "z": 1.5
+   },
+   "cam2": {
+    "x": 600,
+    "y": 1120,
+    "z": 1.3
+   },
+   "mus": "mayor",
+   "nivel": 1.1,
+   "props": [
+    {
+     "k": "foquitos",
+     "x": -300,
+     "y": 520,
+     "w": 1700
+    },
+    {
+     "k": "pinata",
+     "x": 560,
+     "y": 1020,
+     "cuerda": 900,
+     "piso": 800,
+     "golpes": [
+      {
+       "s": 0,
+       "at": 0.2
+      }
+     ],
+     "rompe": {
+      "s": 0,
+      "at": 0.5
+     },
+     "s_": 0.6
+    }
+   ],
+   "flash": {
+    "s": 0,
+    "at": 0.5
+   },
+   "tiembla": {
+    "s": 0,
+    "at": 0.5
+   },
+   "actores": [
+    {
+     "id": "n",
+     "p": "nino",
+     "cambia": {
+      "lentes": "venda"
+     },
+     "x": 470,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "celebrar",
+     "cara": "muyfeliz",
+     "obj": "palo",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.4,
+       "pose": "puno",
+       "dur": 0.15
+      },
+      {
+       "s": 0,
+       "at": 0.7,
+       "pose": "celebrar",
+       "cara": "muyfeliz"
+      }
+     ]
+    },
+    {
+     "id": "s",
+     "p": "sofia",
+     "x": 920,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "sorpresa",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "salto": 60,
+       "dur": 0.4
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "p": "ernesto",
+     "x": 160,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "celebrar",
+       "cara": "muyfeliz"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "piedra",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.8
+    },
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Los frailes agustinos ya la usaban en Acolman, hace más de cuatrocientos años, en las misas que se volvieron las posadas.",
+   "fondo": "pueblo",
+   "fondoOpc": {
+    "luz": "atardecer"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "Acolman",
+    "cuatrocientos",
+    "posadas"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1050,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 580,
+    "y": 1080,
+    "z": 1.4
+   },
+   "mus": "mayor",
+   "props": [
+    {
+     "k": "cartel",
+     "t": "ACOLMAN · SIGLO XVI",
+     "x": 480,
+     "y": 780,
+     "s": 0,
+     "at": 0.3,
+     "size": 40
+    },
+    {
+     "k": "pinata",
+     "x": 780,
+     "y": 1010,
+     "cuerda": 900,
+     "piso": 816,
+     "mece": 0.05,
+     "s_": 0.6
+    }
+   ],
+   "actores": [
+    {
+     "id": "f",
+     "p": "ernesto",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#5A4030",
+       "c2": "#5A4030"
+      },
+      "lentes": false
+     },
+     "x": 300,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "senalar",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "pie"
+      }
+     ]
+    },
+    {
+     "id": "n",
+     "p": "nino",
+     "x": 900,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "sorpresa",
+     "mira": [
+      -0.4,
+      -1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Esta posada, cuando la rompas… ya sabes qué estás venciendo. ¿A cuál pico le pegarías primero?",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿A cuál pico",
+    "le pegarías primero?"
+   ],
+   "resalta": [
+    "pico"
+   ]
+  }
+ ],
+ "post": "La rompiste toda tu infancia… y nunca supiste qué era.\n\nLos siete picos de la piñata son los siete pecados capitales. Sus colores brillantes, la tentación. La venda es la fe, el palo es la fuerza contra el mal y lo que cae al romperla son las bendiciones.\n\nLos frailes agustinos la usaron en Acolman en el siglo XVI, en las misas de aguinaldo que se volvieron las posadas.\n\n¿A cuál pico le pegarías primero?",
+ "hashtags": [
+  "#Tradiciones",
+  "#Posadas",
+  "#Piñata"
+ ],
+ "sources": [
+  "https://unamglobal.unam.mx/global_revista/la-pinata-otro-recurso-de-la-evangelizacion/",
+  "https://www.mexicodesconocido.com.mx/pinata-de-7-picos-historia-significado-e-instrucciones-para-hacerla.html",
+  "https://expansion.mx/tendencias/2023/12/15/significado-7-picos-pinata-mexicana",
+  "https://www.chilango.com/viajes/significado-de-las-pinatas-acolman/"
+ ],
+ "nota": "Significado simbólico de tradición catequética (UNAM Global y México Desconocido coinciden en picos, colores, venda, palo y dulces). Acolman y agustinos en el siglo XVI: ambas fuentes (UNAM da 1586).",
+ "redes_textos": {
+  "facebook": "La rompiste toda tu infancia… y nunca supiste qué era.\n\nLos siete picos de la piñata son los siete pecados capitales. Sus colores brillantes, la tentación. La venda es la fe, el palo es la fuerza contra el mal y lo que cae al romperla son las bendiciones.\n\nLos frailes agustinos la usaron en Acolman en el siglo XVI, en las misas de aguinaldo que se volvieron las posadas.\n\n¿A cuál pico le pegarías primero?\n\n#Tradiciones #Posadas #Piñata",
+  "instagram": "La rompiste toda tu infancia… y nunca supiste qué era.\nSiete picos, siete pecados. La venda es la fe y lo que cae, las bendiciones.\n¿A cuál pico le pegarías primero?\n#Tradiciones #Posadas #Piñata",
+  "youtube": {
+   "titulo": "¿Qué significan los 7 picos de la piñata? La historia detrás #Shorts",
+   "descripcion": "Siete picos, siete pecados capitales. La venda es la fe, el palo la fuerza y los dulces las bendiciones. Así la usaron los frailes agustinos en Acolman en el siglo XVI.\n#Posadas #Piñata #TradicionesMexicanas"
+  },
+  "tiktok": "La rompiste toda tu infancia… ¿sabías qué significa cada pico de la piñata? #posadas #piñata #tradicionesmexicanas"
+ }
+}

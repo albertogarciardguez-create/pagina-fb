@@ -1,0 +1,916 @@
+{
+ "id": "2026-12-11-ir-estrella-checo-quince-2d",
+ "titulo": "Checo Pérez: se fue solo a Alemania a los 15",
+ "plantilla": "personas",
+ "marca": "impulso",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-3Hz",
+ "voice": "em_alex",
+ "speed": 1.0,
+ "pausaFrase": 0.4,
+ "pausaEscena": 0.45,
+ "inicio": 0.2,
+ "cola": 3.0,
+ "gancho": "Se fue de su casa\na los <em>quince</em>…",
+ "gancho_dur": 2.3,
+ "scenes": [
+  {
+   "say": "Tenía quince años… y se fue solo a un pueblo de Alemania, sin hablar el idioma.",
+   "fondo": "calle",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "subY": 1600,
+   "resalta": [
+    "quince",
+    "solo",
+    "Alemania"
+   ],
+   "cam": {
+    "x": 460,
+    "y": 1120,
+    "z": 1.4
+   },
+   "cam2": {
+    "x": 640,
+    "y": 1100,
+    "z": 1.6
+   },
+   "mus": "menor",
+   "nivel": 0.8,
+   "props": [
+    {
+     "k": "maleta",
+     "x": 420,
+     "y": 1500,
+     "mov": {
+      "r": 0.2,
+      "x": 790,
+      "dur": 3.2,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 330,
+     "y": 1500,
+     "pose": "pie",
+     "cara": "preocupado",
+     "v": 1,
+     "dir": 1,
+     "acc": [
+      {
+       "r": 0.2,
+       "x": 700,
+       "dur": 3.2
+      },
+      {
+       "s": 0,
+       "at": 0.95,
+       "cara": "triste",
+       "v": 0
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "VILSBIBURG, ALEMANIA",
+     "x": 540,
+     "y": 430,
+     "s": 0,
+     "at": 0.55,
+     "size": 46
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.55,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Sin teléfono, sin internet. Para hablar con su familia… tenía que buscar un cibercafé.",
+   "fondo": "habitacion",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "fundido",
+   "resalta": [
+    "teléfono",
+    "internet",
+    "cibercafé"
+   ],
+   "cam": {
+    "x": 420,
+    "y": 1150,
+    "z": 1.45
+   },
+   "cam2": {
+    "x": 440,
+    "y": 1120,
+    "z": 1.75
+   },
+   "mus": "menor",
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 420,
+     "y": 1500,
+     "pose": "sentado_borde",
+     "cara": "triste",
+     "v": 1,
+     "dir": 1,
+     "mira": [
+      0.3,
+      0.4
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "sentado_encorvado",
+       "cara": "cansado"
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "SIN TELÉFONO · SIN INTERNET",
+     "x": 540,
+     "y": 1450,
+     "s": 0,
+     "at": 0.6,
+     "size": 46
+    }
+   ]
+  },
+  {
+   "say": "Su mamá le decía: «Regresa… ¿qué haces ahí?». Y él lo pensó muchas veces.",
+   "fondo": "escritorio",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "Regresa",
+    "muchas",
+    "veces"
+   ],
+   "cam": {
+    "x": 620,
+    "y": 1150,
+    "z": 1.5
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.2,
+     "cam": {
+      "x": 560,
+      "y": 1050,
+      "z": 2.6
+     },
+     "dur": 1.0
+    }
+   ],
+   "mus": "menor",
+   "nivel": 0.9,
+   "props": [
+    {
+     "k": "laptop",
+     "x": 700,
+     "y": 1240,
+     "texto": "MAMÁ"
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 470,
+     "y": 1500,
+     "pose": "sentado_frente",
+     "cara": "triste",
+     "v": 1,
+     "dir": 1,
+     "mira": [
+      1,
+      0.2
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "pose": "pensar",
+       "cara": "preocupado",
+       "mira": [
+        -0.5,
+        -0.4
+       ]
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "«REGRESA, ¿QUÉ HACES AHÍ?»",
+     "x": 540,
+     "y": 1500,
+     "s": 0,
+     "at": 0.3,
+     "size": 44,
+     "hasta": {
+      "s": 1,
+      "at": 0.1
+     }
+    }
+   ]
+  },
+  {
+   "say": "Entonces el dueño de su equipo lo invitó a vivir en su restaurante. Dormía arriba, junto al cocinero… y ayudaba en la cocina.",
+   "fondo": "cocina",
+   "trans": "barrido",
+   "resalta": [
+    "restaurante",
+    "cocinero",
+    "cocina"
+   ],
+   "cam": {
+    "x": 520,
+    "y": 1100,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1120,
+    "z": 1.5
+   },
+   "mus": "mayor",
+   "nivel": 0.8,
+   "props": [
+    {
+     "k": "plato",
+     "x": 180,
+     "y": 1180,
+     "s": 1,
+     "at": 0.5
+    },
+    {
+     "k": "plato",
+     "x": 300,
+     "y": 1180,
+     "s": 1,
+     "at": 0.75
+    }
+   ],
+   "actores": [
+    {
+     "id": "m",
+     "p": "marco",
+     "x": 820,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "senalar",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "x": 1300,
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": -150,
+     "y": 1500,
+     "pose": "pie",
+     "cara": "sorpresa",
+     "v": 1,
+     "dir": 1,
+     "acc": [
+      {
+       "r": 0.1,
+       "x": 500,
+       "dur": 1.6
+      },
+      {
+       "s": 0,
+       "at": 0.8,
+       "cara": "feliz",
+       "v": 0
+      },
+      {
+       "s": 1,
+       "at": 0.4,
+       "pose": "pie",
+       "cara": "muyfeliz",
+       "obj": "taza"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "p": "ernesto",
+     "cambia": {
+      "ropa": {
+       "t": "playera",
+       "c": "#F4F1EA"
+      },
+      "lentes": false
+     },
+     "x": 220,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "feliz",
+     "vis": 0,
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.0,
+       "vis": 1,
+       "dur": 0.3
+      },
+      {
+       "s": 1,
+       "at": 0.6,
+       "pose": "saludar",
+       "cara": "muyfeliz"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.35
+    }
+   ]
+  },
+  {
+   "say": "Y se quedó. Seis años después… llegó a la Fórmula Uno.",
+   "fondo": "pista",
+   "fondoOpc": {
+    "luz": "noche",
+    "vel": 900
+   },
+   "trans": "fundido",
+   "resalta": [
+    "quedó",
+    "Fórmula",
+    "Uno"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1250,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1300,
+    "z": 1.5
+   },
+   "mus": "mayor",
+   "nivel": 1.0,
+   "props": [
+    {
+     "k": "monoplaza",
+     "x": -500,
+     "y": 1560,
+     "c": "#3B6FD8",
+     "c2": "#F4F1EA",
+     "num": "11",
+     "vel": 1,
+     "mov": {
+      "s": 1,
+      "at": 0.0,
+      "x": 540,
+      "dur": 1.6
+     },
+     "s_": 1.25
+    }
+   ],
+   "chips": [
+    {
+     "t": "2011 · FÓRMULA 1",
+     "x": 540,
+     "y": 640,
+     "s": 1,
+     "at": 0.6,
+     "lleno": true,
+     "size": 56
+    }
+   ],
+   "sfx": [
+    {
+     "k": "rugido",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Pero lo más duro todavía no llegaba: ciento ochenta y nueve carreras… sin ganar ni una.",
+   "fondo": "pista",
+   "fondoOpc": {
+    "luz": "tarde"
+   },
+   "trans": "corte",
+   "resalta": [
+    "ciento",
+    "ochenta",
+    "y",
+    "nueve",
+    "ni",
+    "una"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1150,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1120,
+    "z": 1.5
+   },
+   "mus": "foso",
+   "nivel": 1.0,
+   "props": [
+    {
+     "k": "pantalla",
+     "x": 450,
+     "y": 1230,
+     "w": 480,
+     "titulo": "SUS PRIMEROS AÑOS EN F1",
+     "filas": [
+      [
+       "Carreras",
+       "189"
+      ],
+      [
+       "Victorias",
+       "0"
+      ]
+     ],
+     "marca": 1,
+     "col": "#FF4B4B",
+     "s": 0,
+     "at": 0.5
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 800,
+     "y": 1500,
+     "pose": "manos_cadera",
+     "cara": "frustrado",
+     "v": 1,
+     "dir": -1,
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.85,
+       "pose": "manos_cabeza",
+       "cara": "triste",
+       "v": 0
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.9,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Diciembre de dos mil veinte. Primera vuelta… lo chocan, y cae al último lugar.",
+   "fondo": "pista",
+   "fondoOpc": {
+    "luz": "noche",
+    "vel": 1400
+   },
+   "trans": "barrido",
+   "resalta": [
+    "lo",
+    "chocan",
+    "último",
+    "lugar"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1300,
+    "z": 1.35
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.2,
+     "cam": {
+      "x": 560,
+      "y": 1380,
+      "z": 1.9
+     },
+     "dur": 0.5
+    }
+   ],
+   "mus": "foso",
+   "nivel": 1.2,
+   "props": [
+    {
+     "k": "monoplaza",
+     "x": 540,
+     "y": 1560,
+     "c": "#3B6FD8",
+     "c2": "#F4F1EA",
+     "num": "11",
+     "vel": 1,
+     "mov": {
+      "s": 1,
+      "at": 0.25,
+      "x": 260,
+      "dur": 1.4
+     },
+     "gira": 0,
+     "s_": 1.25
+    },
+    {
+     "k": "monoplaza",
+     "x": -300,
+     "y": 1600,
+     "c": "#C8352A",
+     "c2": "#F2C14E",
+     "num": "16",
+     "vel": 1,
+     "capa": "frente",
+     "mov": {
+      "s": 1,
+      "at": 0.0,
+      "x": 900,
+      "dur": 0.7,
+      "lineal": true
+     },
+     "s_": 1.25
+    }
+   ],
+   "tiembla": {
+    "s": 1,
+    "at": 0.3
+   },
+   "flash": {
+    "s": 1,
+    "at": 0.3
+   },
+   "chips": [
+    {
+     "t": "ÚLTIMO LUGAR",
+     "x": 540,
+     "y": 640,
+     "s": 1,
+     "at": 0.6,
+     "col": "#FF4B4B",
+     "lleno": true,
+     "size": 58
+    }
+   ],
+   "sfx": [
+    {
+     "k": "piedra",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.8
+    },
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.65,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Y sin saber si tendría equipo el siguiente año… empieza a rebasarlos. Uno por uno.",
+   "fondo": "pista",
+   "fondoOpc": {
+    "luz": "noche",
+    "vel": 1600
+   },
+   "trans": "corte",
+   "resalta": [
+    "rebasarlos",
+    "Uno",
+    "por",
+    "uno"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1300,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1320,
+    "z": 1.45
+   },
+   "mus": "mayor",
+   "nivel": 1.1,
+   "props": [
+    {
+     "k": "monoplaza",
+     "x": 540,
+     "y": 1560,
+     "c": "#3B6FD8",
+     "c2": "#F4F1EA",
+     "num": "11",
+     "vel": 1,
+     "s_": 1.05
+    },
+    {
+     "k": "monoplaza",
+     "x": 1100,
+     "y": 1500,
+     "c": "#5A6170",
+     "c2": "#E9E3D8",
+     "num": "5",
+     "vel": 1,
+     "mov": {
+      "s": 1,
+      "at": 0.0,
+      "x": -700,
+      "dur": 1.0,
+      "lineal": true
+     },
+     "s_": 1.05
+    },
+    {
+     "k": "monoplaza",
+     "x": 1300,
+     "y": 1500,
+     "c": "#2F7A3A",
+     "c2": "#E9E3D8",
+     "num": "8",
+     "vel": 1,
+     "mov": {
+      "s": 2,
+      "at": 0.0,
+      "x": -700,
+      "dur": 0.9,
+      "lineal": true
+     },
+     "s_": 1.05
+    },
+    {
+     "k": "monoplaza",
+     "x": 1500,
+     "y": 1500,
+     "c": "#E9E3D8",
+     "c2": "#2A2A2E",
+     "num": "63",
+     "vel": 1,
+     "mov": {
+      "s": 2,
+      "at": 0.5,
+      "x": -700,
+      "dur": 0.9,
+      "lineal": true
+     },
+     "s_": 1.05
+    }
+   ],
+   "chips": [
+    {
+     "t": "18° → 1°",
+     "x": 540,
+     "y": 640,
+     "s": 2,
+     "at": 0.6,
+     "lleno": true,
+     "size": 60
+    }
+   ],
+   "sfx": [
+    {
+     "k": "rugido",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 2,
+     "at": 0.1,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 2,
+     "at": 0.6,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Carrera ciento noventa… gana. Y no puede contener el llanto.",
+   "fondo": "pista",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 1
+   },
+   "trans": "fundido",
+   "resalta": [
+    "ciento",
+    "noventa",
+    "gana"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1150,
+    "z": 1.35
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.1,
+     "cam": {
+      "x": 540,
+      "y": 1000,
+      "z": 2.8
+     },
+     "dur": 1.2
+    }
+   ],
+   "mus": "mayor",
+   "nivel": 1.3,
+   "props": [
+    {
+     "k": "trofeo",
+     "x": 800,
+     "y": 1500,
+     "s": 0,
+     "at": 0.7
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 540,
+     "y": 1500,
+     "pose": "pie",
+     "cara": "sorpresa",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.65,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "salto": 80,
+       "dur": 0.5
+      },
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "manos_cabeza",
+       "cara": "triste"
+      }
+     ]
+    }
+   ],
+   "flash": {
+    "s": 0,
+    "at": 0.7
+   },
+   "lento": {
+    "s": 1,
+    "at": 0.0
+   },
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Este año volvió a la Fórmula Uno con un equipo nuevo… y sigue sin rendirse.",
+   "fondo": "pista",
+   "fondoOpc": {
+    "luz": "atardecer"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "volvió",
+    "sin",
+    "rendirse"
+   ],
+   "cam": {
+    "x": 600,
+    "y": 1250,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1200,
+    "z": 1.45
+   },
+   "mus": "mayor",
+   "props": [
+    {
+     "k": "monoplaza",
+     "x": 660,
+     "y": 1580,
+     "c": "#E9E3D8",
+     "c2": "#2A2A2E",
+     "num": "11",
+     "s_": 0.95
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 330,
+     "y": 1500,
+     "pose": "brazos_cruzados",
+     "cara": "determinado"
+    }
+   ],
+   "chips": [
+    {
+     "t": "2026 · EQUIPO NUEVO",
+     "x": 690,
+     "y": 700,
+     "s": 0,
+     "at": 0.5,
+     "lleno": true,
+     "size": 46
+    }
+   ]
+  },
+  {
+   "say": "Todo empezó con un chavo de quince años… que no se regresó. ¿Tú te hubieras quedado?",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Tú te hubieras quedado",
+    "o te regresas?"
+   ],
+   "resalta": [
+    "quedado"
+   ]
+  }
+ ],
+ "post": "Se fue de su casa a los 15… a un país donde no hablaba el idioma.\n\nSergio “Checo” Pérez llegó solo a Vilsbiburg, Alemania. Sin teléfono ni internet, hablaba con su familia desde un cibercafé. Su mamá le pedía que regresara y él lo pensó muchas veces. El dueño de su equipo lo dejó vivir en su restaurante: dormía arriba, junto al cocinero, y ayudaba en la cocina.\n\nSeis años después llegó a la Fórmula 1. Tardó 189 carreras en ganar: en Sakhir 2020 lo chocaron en la primera vuelta, cayó al último lugar, sin equipo asegurado para el año siguiente… y ganó.\n\n¿Tú te hubieras quedado o te regresas?",
+ "hashtags": [
+  "#Historias",
+  "#ChecoPérez",
+  "#Fórmula1"
+ ],
+ "sources": [
+  "https://www.elfinanciero.com.mx/food-and-drink/2025/07/26/el-restaurante-donde-vivio-checo-perez-en-alemania-cuando-tenia-15-anos/",
+  "https://www.gpfans.com/es/f1-noticias/85775/checo-perez-su-historia-viviendo-en-un-restaurante-mientras-llegaba-a-la-f1/",
+  "https://www.gpfans.com/es/f1-noticias/1073385/sergio-perez-revela-la-vida-solitaria-de-un-aspirante-a-estrella-de-la-f1/",
+  "https://bolavip.com/mx/f1/Checo-recuerda-con-nostalgia-cuando-tuvo-que-vivir-en-un-restaurante-para-alcanzar-su-sueno-de-llegar-a-la-Formula-1-20220625-0027.html",
+  "https://www.clarosports.com/motor/formula-1/checo-perez-se-cumplen-tres-anos-de-su-primera-victoria-en-formula-1/",
+  "https://lahora.gt/secciones-para-ti/deportes/wpcomvip/2020/12/06/sergio-perez-gana-en-el-caos-de-sakhir-1er-triunfo-en-f1/",
+  "https://www.clarosports.com/motor/formula-1/checo-perez-regresa-a-formula-1-el-mexicano-es-nuevo-piloto-de-cadillac-junto-a-valtteri-bottas/",
+  "https://espndeportes.espn.com/deporte-motor/f1/nota/_/id/15592917/checo-perez-cadillac-f1-regreso-piloto-bottas-temporada-2026"
+ ],
+ "nota": "El gancho autorizado decía «a los catorce»: todas las fuentes dicen quince (El Financiero, GPFans, Bolavip, La Razón), así que se corrigió a quince. Personaje genérico sin parecido, sin logos ni colores de escuderías.",
+ "redes_textos": {
+  "facebook": "Se fue de su casa a los 15… a un país donde no hablaba el idioma.\n\nSergio “Checo” Pérez llegó solo a Vilsbiburg, Alemania. Sin teléfono ni internet, hablaba con su familia desde un cibercafé. Su mamá le pedía que regresara y él lo pensó muchas veces. El dueño de su equipo lo dejó vivir en su restaurante: dormía arriba, junto al cocinero, y ayudaba en la cocina.\n\nSeis años después llegó a la Fórmula 1. Tardó 189 carreras en ganar: en Sakhir 2020 lo chocaron en la primera vuelta, cayó al último lugar, sin equipo asegurado para el año siguiente… y ganó.\n\n¿Tú te hubieras quedado o te regresas?\n\n#Historias #ChecoPérez #Fórmula1",
+  "instagram": "Se fue de su casa a los 15… a un país donde no hablaba el idioma.\nDurmió arriba de un restaurante, tardó 189 carreras en ganar… y ganó desde el último lugar.\n¿Tú te hubieras quedado?\n#Historias #ChecoPérez #Fórmula1",
+  "youtube": {
+   "titulo": "Checo Pérez se fue SOLO a Alemania a los 15… y llegó a la F1 #Shorts",
+   "descripcion": "Sin teléfono, sin internet y viviendo arriba de un restaurante. 189 carreras sin ganar… hasta Sakhir 2020, desde el último lugar.\n#ChecoPérez #Fórmula1 #F1"
+  },
+  "tiktok": "Se fue solo a Alemania a los 15… y ganó desde el último lugar. ¿Tú te hubieras quedado? #checoperez #f1 #historias"
+ }
+}
