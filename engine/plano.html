@@ -77,6 +77,10 @@ const ICONS={
   calendar:['M70 90 L330 90 L330 340 L70 340 Z','M70 150 L330 150','M130 60 L130 115','M270 60 L270 115','M110 190 L130 190','M170 190 L190 190','M230 190 L250 190','M290 190 L300 190','M110 240 L130 240','M170 240 L190 240','M228 228 a14 14 0 1 0 28 0 a14 14 0 1 0 -28 0','M110 290 L130 290','M170 290 L190 290'],
   coins:['M80 300 a70 22 0 1 0 140 0 a70 22 0 1 0 -140 0','M80 300 L80 250','M220 300 L220 250','M80 250 a70 22 0 1 0 140 0 a70 22 0 1 0 -140 0','M80 250 L80 200 a70 22 0 1 0 140 0 L220 250','M80 200 a70 22 0 1 1 140 0','M250 140 a60 60 0 1 0 120 0 a60 60 0 1 0 -120 0','M310 110 L310 170','M295 125 Q310 112 325 125 Q310 140 295 155 Q310 168 325 155'],
   cloud:['M110 280 Q50 280 55 225 Q60 175 115 180 Q125 110 200 110 Q265 110 280 170 Q345 165 345 225 Q345 280 285 280 Z','M200 330 L200 220','M165 255 L200 220 L235 255'],
+  box:['M200 60 L330 120 L330 280 L200 340 L70 280 L70 120 Z','M70 120 L200 180 L330 120','M200 180 L200 340','M135 90 L265 150 L265 205'],
+  plane:['M60 230 L340 150 Q370 145 365 170 Q362 185 340 190 L120 250 Z','M190 205 L150 110 L185 105 L255 185','M200 230 L180 300 L210 300 L250 220','M80 225 L60 180 L85 178 L115 215'],
+  factory:['M60 340 L60 200 L130 240 L130 200 L200 240 L200 200 L270 240 L270 120 L320 120 L320 340 Z','M285 120 L285 70 L305 70 L305 120','M90 290 L120 290','M160 290 L190 290','M230 290 L260 290'],
+  tag:['M200 60 L340 60 L340 200 L180 360 L40 220 Z','M300 100 a16 16 0 1 0 0.1 0','M150 210 L230 210','M150 250 L200 250'],
   robot:['M110 130 L290 130 Q320 130 320 160 L320 290 Q320 320 290 320 L110 320 Q80 320 80 290 L80 160 Q80 130 110 130 Z','M200 130 L200 80','M186 66 a14 14 0 1 0 28 0 a14 14 0 1 0 -28 0','M135 205 a20 20 0 1 0 40 0 a20 20 0 1 0 -40 0','M225 205 a20 20 0 1 0 40 0 a20 20 0 1 0 -40 0','M150 270 L250 270','M80 220 L50 220','M320 220 L350 220'],
 };
 const ICACHE={};
@@ -274,8 +278,8 @@ SC.phone=(sc,i)=>{const it=sc.items||[];const at=n=>sAt(i,n.s??0)+(n.d||0);it.fo
       const ic=[C.acc,YEL,C.line,'#7FB7FF','#B48CFF'][o.j%5];x.fillStyle=ic;x.beginPath();x.roundRect(PX-PW/2+34,Y+20,60,60,14);x.fill();
       txt((o.n.app||'?')[0],PX-PW/2+64,Y+52,{size:34,weight:800,color:C.bg});
       txt(o.n.app||'',PX-PW/2+110,Y+38,{size:26,weight:800,align:'left'});mono(o.n.sub||'CARGO RECURRENTE',PX-PW/2+110,Y+72,{size:15,align:'left',spacing:2});
-      txt('-'+money(o.n.m||0),PX+PW/2-36,Y+52,{size:30,font:MONO,weight:700,align:'right',color:C.acc});
-      if(dimk>0){x.font=`700 30px ${MONO}`;const w=x.measureText('-'+money(o.n.m)).width;poly([[PX+PW/2-40-w,Y+52],[PX+PW/2-40-w+(w+8)*dimk,Y+52]],1,{color:C.line,w:4})}
+      txt((sc.signo??'-')+money(o.n.m||0),PX+PW/2-36,Y+52,{size:30,font:MONO,weight:700,align:'right',color:C.acc});
+      if(dimk>0){x.font=`700 30px ${MONO}`;const w=x.measureText((sc.signo??'-')+money(o.n.m)).width;poly([[PX+PW/2-40-w,Y+52],[PX+PW/2-40-w+(w+8)*dimk,Y+52]],1,{color:C.line,w:4})}
       x.restore();
       if(mk>0){const bx=PX+PW/2+44,by=Y+ch/2;arc(bx,by,26,mk,{color:used?YEL:C.acc,w:4,glow:12});
         if(used)poly([[bx-11,by+1],[bx-3,by+10],[bx+12,by-10]],mk,{color:YEL,w:5,glow:10});else{poly([[bx-10,by-10],[bx+10,by+10]],mk,{color:C.acc,w:5});poly([[bx+10,by-10],[bx-10,by+10]],mk,{color:C.acc,w:5})}}});

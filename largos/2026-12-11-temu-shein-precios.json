@@ -1,0 +1,1026 @@
+{
+ "id": "2026-12-11-temu-shein-precios",
+ "canal": "Impulso Real",
+ "plantilla": "plano",
+ "musica": "pulso",
+ "bpm": 90,
+ "voice": "es-MX-DaliaNeural",
+ "tts": "edge",
+ "edge_voz": "es-MX-DaliaNeural",
+ "speed": 1.06,
+ "pausaFrase": 0.2,
+ "pausaEscena": 0.6,
+ "fuente": "Montserrat, sans-serif",
+ "paleta": {
+  "bg": "#172338",
+  "line": "#F6F3EB",
+  "acc": "#F47A38",
+  "accSoft": "rgba(244,122,56,0.14)",
+  "dim": "#8C95A6",
+  "faint": "#252B34",
+  "ghost": "#3A4456",
+  "grid": "rgba(246,243,235,0.05)",
+  "yel": "#F5C84B",
+  "card": "rgba(246,243,235,0.08)"
+ },
+ "scenes": [
+  {
+   "type": "phone",
+   "bg": "$89",
+   "hora": "13:15",
+   "fecha": "TIENDA APP · PRECIOS SIMULADOS",
+   "signo": "",
+   "totalLabel": "TU CARRITO",
+   "nota": "SIMULACIÓN, NO SON PRECIOS REALES",
+   "notaS": 0,
+   "animo": [
+    {
+     "s": 0,
+     "cara": "serio"
+    },
+    {
+     "s": 2,
+     "cara": "feliz"
+    },
+    {
+     "s": 4,
+     "cara": "duda"
+    }
+   ],
+   "say": "Una camiseta por menos de lo que cuesta un desayuno. Un cargador que parece costar una fracción de lo que pagarías en una tienda. Un organizador para la cocina por menos de setenta pesos. Millones de productos, a un toque de distancia en tu teléfono. ¿Cómo es posible que plataformas como Temu y Shein ofrezcan precios tan bajos?",
+   "items": [
+    {
+     "app": "Camiseta",
+     "sub": "AGREGADO AL CARRITO",
+     "m": 89,
+     "s": 0
+    },
+    {
+     "app": "Cargador USB",
+     "sub": "AGREGADO AL CARRITO",
+     "m": 119,
+     "s": 1
+    },
+    {
+     "app": "Organizador",
+     "sub": "AGREGADO AL CARRITO",
+     "m": 69,
+     "s": 2
+    }
+   ]
+  },
+  {
+   "type": "ink",
+   "icon": "tag",
+   "bg": "?",
+   "kicker": "LA PREGUNTA DE HOY",
+   "plano": "INVESTIGACIÓN · COMERCIO ELECTRÓNICO",
+   "say": "¿Quién gana dinero con estos precios? ¿Y qué parte del costo no vemos en la pantalla? Para entenderlo, vamos a seguir el recorrido de un producto, desde la fábrica hasta la puerta de tu casa. Y vamos a separar lo que está documentado de lo que todavía son hipótesis.",
+   "lines": [
+    {
+     "t": "¿Cómo pueden vender <em>tan barato</em>?",
+     "style": "big",
+     "s": 0
+    },
+    {
+     "t": "¿QUIÉN GANA DINERO?",
+     "style": "label",
+     "s": 0,
+     "d": 1
+    },
+    {
+     "t": "De la fábrica a tu puerta",
+     "style": "mid",
+     "s": 2
+    },
+    {
+     "t": "hechos documentados vs. hipótesis",
+     "style": "small",
+     "s": 3
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "n": 1,
+   "title": "El origen del modelo",
+   "say": "Capítulo uno. El origen del modelo."
+  },
+  {
+   "type": "timeline",
+   "bg": "SHEIN",
+   "title": "SHEIN · MODA PROPIA",
+   "say": "Empecemos por Shein. Nació en octubre de dos mil ocho en Nanjing, China, fundada por el empresario Chris Xu, un especialista en posicionamiento en buscadores. Al principio vendía vestidos de novia por internet. Con los años se convirtió en un gigante de la moda rápida, y en dos mil veintidós trasladó su sede a Singapur, aunque mantuvo sus cadenas de suministro en China. En junio de dos mil veintitrés lanzó en México su marketplace, para que vendedores mexicanos ofrecieran productos dentro de la plataforma.",
+   "points": [
+    {
+     "y": "2008",
+     "t": "NACE EN NANJING: VESTIDOS DE NOVIA EN LÍNEA",
+     "s": 1
+    },
+    {
+     "y": "2022",
+     "t": "SEDE EN SINGAPUR",
+     "s": 3
+    },
+    {
+     "y": "2023",
+     "t": "MARKETPLACE EN MÉXICO",
+     "s": 4
+    }
+   ],
+   "fuente": "FUENTES: SHEIN GROUP · EXPANSIÓN (21/06/2023) · WIKIPEDIA (CON REFERENCIAS)"
+  },
+  {
+   "type": "timeline",
+   "bg": "TEMU",
+   "title": "TEMU · MARKETPLACE",
+   "say": "Temu es mucho más joven. Pertenece a PDD Holdings, la misma empresa dueña de Pinduoduo, una de las plataformas de compras más grandes de China. Temu se lanzó en Estados Unidos en septiembre de dos mil veintidós y llegó a México en mayo de dos mil veintitrés. En diciembre de dos mil veinticuatro abrió su plataforma a vendedores mexicanos con inventario en el país.",
+   "points": [
+    {
+     "y": "PDD",
+     "t": "MISMO GRUPO QUE PINDUODUO",
+     "s": 1
+    },
+    {
+     "y": "SEP 2022",
+     "t": "LANZAMIENTO EN EE.UU.",
+     "s": 2
+    },
+    {
+     "y": "MAY 2023",
+     "t": "LLEGA A MÉXICO",
+     "s": 2,
+     "d": 2.5
+    },
+    {
+     "y": "DIC 2024",
+     "t": "VENDEDORES MEXICANOS",
+     "s": 3
+    }
+   ],
+   "fuente": "FUENTES: GLOBENEWSWIRE (14/09/2022) · EXPANSIÓN (12/12/2024)"
+  },
+  {
+   "type": "split",
+   "bg": "≠",
+   "say": "Y aquí está la primera diferencia importante: no funcionan igual. Shein vende sobre todo ropa de su propia marca. Según la propia empresa, cada diseño nuevo se fabrica primero en lotes de cien a doscientas piezas, y solo se vuelve a producir lo que se vende. Temu, en cambio, es un mercado donde miles de fabricantes y comerciantes ofrecen sus productos. En su modelo totalmente gestionado, los proveedores enviaban la mercancía a almacenes de Temu en China, y la plataforma se encargaba del precio, la publicidad y el envío.",
+   "left": {
+    "title": "SHEIN",
+    "s": 1,
+    "items": [
+     {
+      "t": "Ropa de marca propia",
+      "s": 1
+     },
+     {
+      "t": "Lotes de 100 a 200 piezas",
+      "s": 2
+     },
+     {
+      "t": "Repite lo que se vende",
+      "s": 2,
+      "d": 3
+     }
+    ]
+   },
+   "right": {
+    "title": "TEMU",
+    "s": 3,
+    "items": [
+     {
+      "t": "Mercado de miles de vendedores",
+      "s": 3
+     },
+     {
+      "t": "Proveedor envía a almacén",
+      "s": 4
+     },
+     {
+      "t": "Temu pone precio y envío",
+      "s": 4,
+      "d": 3.5
+     }
+    ]
+   },
+   "foot": "Dos modelos <em>distintos</em>",
+   "footS": 0,
+   "fuente": "FUENTES: SHEIN GROUP, «OUR ON-DEMAND BUSINESS MODEL» · TECH BUZZ CHINA (RUI MA)"
+  },
+  {
+   "type": "chapter",
+   "n": 2,
+   "title": "El viaje de un producto",
+   "say": "Capítulo dos. El viaje de un producto."
+  },
+  {
+   "type": "timeline",
+   "bg": "1→4",
+   "title": "UNA BLUSA · DE LA IDEA AL ALMACÉN",
+   "say": "Sigamos a una blusa sencilla, un ejemplo ilustrativo. Primero, el diseño: la plataforma detecta qué estilos están buscando los clientes. Segundo, la fabricación: un taller produce un lote pequeño. Tercero, los proveedores: telas, botones y empaques vienen de una red de fábricas, muchas de ellas pequeñas. Cuarto, el almacén: la blusa llega a un centro de distribución donde espera el pedido.",
+   "points": [
+    {
+     "y": "1",
+     "t": "DISEÑO CON DATOS",
+     "s": 1
+    },
+    {
+     "y": "2",
+     "t": "LOTE PEQUEÑO",
+     "s": 2
+    },
+    {
+     "y": "3",
+     "t": "RED DE PROVEEDORES",
+     "s": 3
+    },
+    {
+     "y": "4",
+     "t": "ALMACÉN",
+     "s": 4
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "bg": "5→8",
+   "title": "UNA BLUSA · DEL ALMACÉN A TU PUERTA",
+   "say": "Quinto, la publicación: la foto aparece en la aplicación con su precio. Sexto, el pedido: alguien la compra y se prepara un paquete individual. Séptimo, el transporte: durante años, muchos de estos paquetes viajaron directo desde China, por avión, uno por uno. Y octavo, la entrega: una paquetería local lo lleva hasta tu puerta.",
+   "points": [
+    {
+     "y": "5",
+     "t": "PUBLICACIÓN EN LA APP",
+     "s": 0
+    },
+    {
+     "y": "6",
+     "t": "PAQUETE INDIVIDUAL",
+     "s": 1
+    },
+    {
+     "y": "7",
+     "t": "VUELO INTERNACIONAL",
+     "s": 2
+    },
+    {
+     "y": "8",
+     "t": "ENTREGA LOCAL",
+     "s": 3
+    }
+   ]
+  },
+  {
+   "type": "route",
+   "bg": "14,000",
+   "title": "EL VIAJE · DE GUANGZHOU A LA CIUDAD DE MÉXICO",
+   "say": "Ese recorrido, de Guangzhou a la Ciudad de México, es de más de catorce mil kilómetros en línea recta. Y aun así, el paquete puede costar menos que comprar lo mismo a unas cuadras de tu casa. ¿Cómo?",
+   "points": [
+    {
+     "x": 88,
+     "y": 40,
+     "label": "GUANGZHOU",
+     "sub": "FÁBRICA Y ALMACÉN",
+     "s": 0
+    },
+    {
+     "x": 50,
+     "y": 20,
+     "label": "PACÍFICO",
+     "sub": "EN AVIÓN O BARCO",
+     "s": 0,
+     "up": true
+    },
+    {
+     "x": 12,
+     "y": 62,
+     "label": "CDMX",
+     "sub": "PAQUETERÍA LOCAL",
+     "s": 0
+    }
+   ],
+   "counter": {
+    "value": 14120,
+    "suffix": " KM",
+    "label": "DISTANCIA EN LÍNEA RECTA (APROX.)",
+    "s": 0,
+    "dur": 4
+   }
+  },
+  {
+   "type": "split",
+   "bg": "COSTOS",
+   "say": "Hay mecanismos documentados. Los lotes pequeños reducen la ropa que se queda sin vender: así lo explica la propia Shein. Vender solo en línea evita rentar tiendas físicas. Y en Estados Unidos, hasta dos mil veinticinco, los paquetes de menos de ochocientos dólares entraban sin pagar aranceles. Otros factores son hipótesis razonables, pero no datos publicados: por ejemplo, que la enorme escala permita negociar precios muy bajos con fábricas, o que las plataformas acepten ganar muy poco por artículo para crecer rápido. Ninguna de las dos empresas publica su estructura de costos producto por producto.",
+   "left": {
+    "title": "DOCUMENTADO",
+    "s": 0,
+    "items": [
+     {
+      "t": "Lotes pequeños, menos sobrante",
+      "s": 1
+     },
+     {
+      "t": "Sin tiendas físicas",
+      "s": 2
+     },
+     {
+      "t": "EE.UU.: sin arancel bajo US$800",
+      "s": 3
+     }
+    ]
+   },
+   "right": {
+    "title": "HIPÓTESIS",
+    "s": 4,
+    "items": [
+     {
+      "t": "Escala para negociar",
+      "s": 4,
+      "d": 4
+     },
+     {
+      "t": "Poca ganancia por artículo",
+      "s": 4,
+      "d": 7.5
+     },
+     {
+      "t": "Costos por producto: no públicos",
+      "s": 5
+     }
+    ]
+   },
+   "fuente": "FUENTES: SHEIN GROUP · STATISTA / CBP (EXENCIÓN «DE MINIMIS»)"
+  },
+  {
+   "type": "chapter",
+   "n": 3,
+   "title": "La psicología de los precios bajos",
+   "say": "Capítulo tres. La psicología de los precios bajos."
+  },
+  {
+   "type": "phone",
+   "bg": "$635",
+   "hora": "22:40",
+   "fecha": "TIENDA APP · PRECIOS SIMULADOS",
+   "signo": "",
+   "totalLabel": "TU CARRITO",
+   "nota": "ENTRÓ POR $189",
+   "notaS": 4,
+   "notaPill": true,
+   "animo": [
+    {
+     "s": 0,
+     "cara": "serio"
+    },
+    {
+     "s": 2,
+     "cara": "feliz"
+    },
+    {
+     "s": 4,
+     "cara": "susto"
+    }
+   ],
+   "say": "Ahora, nuestra compradora. Entra a la aplicación por unos audífonos de ciento ochenta y nueve pesos. Pero aparece una funda que combina, un organizador, unas luces para su cuarto, una camiseta en oferta. Cada cosa, por separado, parece una ganga. Entró por ciento ochenta y nueve pesos y salió con seiscientos treinta y cinco. Precios simulados, pero un patrón que a muchos nos suena conocido.",
+   "items": [
+    {
+     "app": "Audífonos",
+     "sub": "LO QUE IBA A COMPRAR",
+     "m": 189,
+     "s": 1
+    },
+    {
+     "app": "Funda",
+     "sub": "SUGERIDO PARA TI",
+     "m": 79,
+     "s": 2
+    },
+    {
+     "app": "Organizador",
+     "sub": "OFERTA",
+     "m": 119,
+     "s": 2,
+     "d": 1
+    },
+    {
+     "app": "Luces LED",
+     "sub": "QUEDAN POCOS",
+     "m": 99,
+     "s": 2,
+     "d": 2.1
+    },
+    {
+     "app": "Camiseta",
+     "sub": "OFERTA",
+     "m": 149,
+     "s": 2,
+     "d": 3.1
+    }
+   ]
+  },
+  {
+   "type": "ink",
+   "icon": "tag",
+   "bg": "ANCLA",
+   "kicker": "ECONOMÍA CONDUCTUAL",
+   "plano": "EFECTO ANCLA",
+   "say": "Los economistas conductuales tienen un nombre para una parte de esto: el efecto ancla. Lo describieron Amos Tversky y Daniel Kahneman en mil novecientos setenta y cuatro: el primer número que vemos influye en cómo juzgamos los que siguen. Si ves un precio tachado de cuatrocientos noventa y nueve y debajo ciento ochenta y nueve, sientes que ahorras trescientos diez. Pero solo es un ahorro real si ese producto de verdad costaba cuatrocientos noventa y nueve antes.",
+   "lines": [
+    {
+     "t": "TVERSKY Y KAHNEMAN · 1974",
+     "style": "label",
+     "s": 1
+    },
+    {
+     "t": "<em>$499</em> → $189",
+     "style": "big",
+     "s": 2
+    },
+    {
+     "t": "¿Ahorras $310?",
+     "style": "mid",
+     "s": 2,
+     "d": 2
+    },
+    {
+     "t": "solo si de verdad costaba $499",
+     "style": "small",
+     "s": 3
+    }
+   ],
+   "fuente": "FUENTE: TVERSKY Y KAHNEMAN, SCIENCE (1974) · PRECIOS SIMULADOS"
+  },
+  {
+   "type": "list",
+   "bg": "UE",
+   "title": "LO QUE SEÑALARON LAS AUTORIDADES EUROPEAS",
+   "center": "TÚ",
+   "say": "Ese tipo de prácticas ya está bajo la lupa. En mayo de dos mil veinticinco, la red europea de autoridades de protección al consumidor notificó a Shein prácticas que, según su evaluación, violan la ley europea: descuentos falsos y presión con plazos de compra falsos, entre otras. Y el veintiséis de noviembre de dos mil veintiséis, Temu se comprometió ante esa misma red a eliminar en Europa los descuentos falsos, las reseñas falsas, los mensajes de presión como «casi agotado» y la gamificación forzada.",
+   "items": [
+    {
+     "t": "DESCUENTOS FALSOS",
+     "s": 1
+    },
+    {
+     "t": "PLAZOS FALSOS",
+     "s": 1,
+     "d": 2
+    },
+    {
+     "t": "«CASI AGOTADO»",
+     "s": 2
+    },
+    {
+     "t": "GAMIFICACIÓN FORZADA",
+     "s": 2,
+     "d": 3
+    }
+   ],
+   "foot": "Temu se comprometió a cambiarlas <em>en Europa</em>",
+   "footS": 2,
+   "fuente": "FUENTES: COMISIÓN EUROPEA · RED CPC (26/05/2025 Y 26/11/2026)"
+  },
+  {
+   "type": "ink",
+   "icon": "phone",
+   "bg": "ALGORITMO",
+   "kicker": "EN INVESTIGACIÓN",
+   "plano": "RECOMENDACIONES · NOTIFICACIONES",
+   "say": "Luego están las recomendaciones personalizadas y las notificaciones: ruletas de premios, cupones que vencen, productos que aparecen justo cuando dudas. La Comisión Europea investiga desde octubre de dos mil veinticuatro si el diseño de Temu puede ser adictivo y cómo funcionan sus sistemas de recomendación. Esa parte de la investigación no ha concluido. Y no todos reaccionamos igual: hay quien compra exactamente lo que buscaba y cierra la aplicación.",
+   "lines": [
+    {
+     "t": "RULETAS · CUPONES · NOTIFICACIONES",
+     "style": "label",
+     "s": 0
+    },
+    {
+     "t": "¿Diseño <em>adictivo</em>?",
+     "style": "big",
+     "s": 1
+    },
+    {
+     "t": "investigación abierta, sin conclusión",
+     "style": "small",
+     "s": 2
+    },
+    {
+     "t": "No todos reaccionamos igual",
+     "style": "mid",
+     "s": 3
+    }
+   ],
+   "fuente": "FUENTE: COMISIÓN EUROPEA, PROCEDIMIENTO DSA CONTRA TEMU (OCT 2024)"
+  },
+  {
+   "type": "list",
+   "bg": "✓",
+   "title": "¿AHORRO REAL O MÁS GASTO?",
+   "center": "ANTES DE PAGAR",
+   "say": "¿Cómo distinguir un ahorro real de un gasto mayor? Cuatro preguntas antes de pagar. ¿Lo iba a comprar de todos modos? ¿Cuál es el precio final, con envío e impuestos? ¿Cuándo llega? Y si no me convence, ¿lo puedo devolver, y quién paga la devolución?",
+   "items": [
+    {
+     "t": "¿LO IBA A COMPRAR?",
+     "s": 2
+    },
+    {
+     "t": "¿PRECIO FINAL?",
+     "s": 3
+    },
+    {
+     "t": "¿CUÁNDO LLEGA?",
+     "s": 4
+    },
+    {
+     "t": "¿PUEDO DEVOLVERLO?",
+     "s": 5
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "n": 4,
+   "title": "Los costos que no aparecen en el precio",
+   "say": "Capítulo cuatro. Los costos que no aparecen en el precio."
+  },
+  {
+   "type": "eq",
+   "bg": "33.5%",
+   "title": "MÉXICO · PAQUETES DE PAÍSES SIN TRATADO · SIMULACIÓN",
+   "say": "Empecemos por los impuestos. En México, desde el quince de agosto de dos mil veinticinco, las compras que llegan por paquetería desde países sin tratado comercial, como China, pagan una tasa global de treinta y tres punto cinco por ciento, cuando antes era de diecinueve. En una compra de mil pesos, son trescientos treinta y cinco pesos más. La compra pasa de mil a mil trescientos treinta y cinco pesos. Las plataformas pueden absorber una parte o trasladarla al precio: depende de cada caso.",
+   "rows": [
+    {
+     "y": 330,
+     "items": [
+      {
+       "t": "19%",
+       "l": "ANTES",
+       "s": 0,
+       "d": 3
+      },
+      {
+       "op": "→"
+      },
+      {
+       "t": "33.5%",
+       "l": "DESDE 15/08/2025",
+       "s": 0,
+       "d": 5,
+       "res": true
+      }
+     ]
+    },
+    {
+     "y": 600,
+     "size": 84,
+     "items": [
+      {
+       "t": "$1,000",
+       "s": 1
+      },
+      {
+       "op": "+"
+      },
+      {
+       "t": "$335",
+       "l": "33.5%",
+       "s": 1,
+       "d": 1.5,
+       "c": "yel"
+      },
+      {
+       "op": "="
+      },
+      {
+       "t": "$1,335",
+       "l": "PRECIO FINAL",
+       "s": 2,
+       "res": true
+      }
+     ]
+    }
+   ],
+   "foot": "¿Lo absorbe la plataforma o <em>lo pagas tú</em>?",
+   "footS": 3,
+   "fuente": "FUENTES: DOF, REGLA 3.7.35 · EXPANSIÓN (14/08/2025) · RÉCORD"
+  },
+  {
+   "type": "ink",
+   "icon": "box",
+   "bg": "€200M",
+   "kicker": "CALIDAD Y SEGURIDAD",
+   "plano": "UNIÓN EUROPEA · LEY DE SERVICIOS DIGITALES",
+   "say": "Luego, la calidad y la seguridad. El veintiocho de mayo de dos mil veintiséis, la Comisión Europea multó a Temu con doscientos millones de euros por no evaluar bien el riesgo de que se vendieran productos ilegales en su plataforma. En una compra encubierta hecha para la investigación, una proporción muy alta de los cargadores probados no cumplió normas básicas de seguridad eléctrica. Esto no significa que todos los productos sean defectuosos. Significa que, en ciertas categorías, el riesgo es mayor de lo que la plataforma había reconocido.",
+   "lines": [
+    {
+     "t": "MULTA DE LA COMISIÓN EUROPEA · 28/05/2026",
+     "style": "label",
+     "s": 0
+    },
+    {
+     "t": "<em>€200</em> millones",
+     "style": "big",
+     "s": 0,
+     "d": 2
+    },
+    {
+     "t": "Cargadores que no pasaron pruebas",
+     "style": "mid",
+     "s": 1
+    },
+    {
+     "t": "no todos los productos son defectuosos",
+     "style": "small",
+     "s": 2
+    }
+   ],
+   "fuente": "FUENTES: COMISIÓN EUROPEA (IP/26/1178) · TECH POLICY PRESS"
+  },
+  {
+   "type": "bars",
+   "bg": "CO₂",
+   "title": "EMISIONES DE SHEIN · MILLONES DE TONELADAS DE CO₂ EQUIVALENTE",
+   "x0": 560,
+   "x1": 1360,
+   "dec": 2,
+   "say": "El impacto ambiental también tiene un costo que no aparece en la etiqueta. Según los propios reportes de Shein, sus emisiones pasaron de nueve punto diecisiete millones de toneladas de CO dos equivalente en dos mil veintidós a dieciséis punto sesenta y ocho millones en dos mil veintitrés. Más del noventa y nueve por ciento viene de su cadena de suministro. La empresa dice que está moviendo más carga por barco y produciendo más cerca de sus clientes, en países como Turquía y Brasil.",
+   "items": [
+    {
+     "l": "2022",
+     "v": 9.17,
+     "s": 1
+    },
+    {
+     "l": "2023",
+     "v": 16.68,
+     "s": 1,
+     "d": 3,
+     "hl": true
+    }
+   ],
+   "foot": "<em>+82%</em> en un año",
+   "footS": 2,
+   "fuente": "FUENTES: REPORTES DE SOSTENIBILIDAD DE SHEIN, VÍA FASHIONUNITED Y REUTERS (2024)",
+   "hmax": 420,
+   "footY": 885
+  },
+  {
+   "type": "ink",
+   "icon": "factory",
+   "bg": "AUDITORÍA",
+   "kicker": "CONDICIONES DE PRODUCCIÓN",
+   "plano": "AUDITORÍAS A PROVEEDORES",
+   "say": "Y están las condiciones de producción. En su reporte de dos mil veintitrés, Shein informó que sus auditorías encontraron dos casos de trabajo infantil en proveedores, que suspendió pedidos y que endureció sus reglas. También reportó que este tipo de violación aparecía en el uno punto ocho por ciento de las auditorías en dos mil veintiuno y en el cero punto uno por ciento en dos mil veintitrés. Es la empresa informando sobre sí misma, y no permite generalizar a todos sus proveedores, ni en un sentido ni en otro.",
+   "lines": [
+    {
+     "t": "REPORTE DE SHEIN · 2023",
+     "style": "label",
+     "s": 0
+    },
+    {
+     "t": "<em>2</em> casos detectados",
+     "style": "big",
+     "s": 0,
+     "d": 2.5
+    },
+    {
+     "t": "1.8% → 0.1% de auditorías",
+     "style": "mid",
+     "s": 1
+    },
+    {
+     "t": "no permite generalizar",
+     "style": "small",
+     "s": 2
+    }
+   ],
+   "fuente": "FUENTES: REUTERS (22/08/2024) · RETAIL INSIGHT NETWORK"
+  },
+  {
+   "type": "gente",
+   "bg": "LOCAL",
+   "say": "Por último, la competencia. En julio de dos mil veintitrés, un directivo de Liverpool acusó competencia desleal de estas plataformas. En Estados Unidos, la cadena Forever veintiuno atribuyó en parte su liquidación al auge de Shein y Temu. Pero del otro lado, el exsubsecretario de Comercio Exterior Juan Carlos Baker advirtió que subir impuestos a estas compras también afecta a los consumidores de menores ingresos.",
+   "items": [
+    {
+     "t": "TIENDAS LOCALES",
+     "sub": "Acusan competencia desleal",
+     "cara": "preocupado",
+     "col": "acc",
+     "s": 0
+    },
+    {
+     "t": "CONSUMIDORES",
+     "sub": "Valoran los precios bajos",
+     "cara": "duda",
+     "col": "yel",
+     "s": 2,
+     "cel": true
+    }
+   ],
+   "foot": "Ventajas y cuestionamientos, <em>al mismo tiempo</em>",
+   "footS": 2,
+   "footY": 190,
+   "fuente": "FUENTES: EMPRENDEDOR (28/07/2023) · AXIOS (30/07/2025) · REUTERS, VÍA LA REPÚBLICA (30/07/2025)"
+  },
+  {
+   "type": "chapter",
+   "n": 5,
+   "title": "¿El modelo puede seguir funcionando?",
+   "say": "Capítulo cinco. ¿El modelo puede seguir funcionando?"
+  },
+  {
+   "type": "timeline",
+   "bg": "REGLAS",
+   "title": "LAS REGLAS CAMBIARON · MÉXICO, EE.UU. Y EUROPA",
+   "say": "Las reglas que hicieron posible el modelo están cambiando en todas partes. En Estados Unidos, la exención para paquetes de menos de ochocientos dólares terminó para China el dos de mayo de dos mil veinticinco. En México, la tasa de treinta y tres punto cinco por ciento entró en vigor el quince de agosto. En Estados Unidos, el veintinueve de agosto la exención terminó para todos los países. Y en la Unión Europea, desde el primero de julio de dos mil veintiséis, se cobra un arancel fijo de tres euros por artículo en paquetes de menos de ciento cincuenta euros.",
+   "points": [
+    {
+     "y": "MAY 2025",
+     "t": "EE.UU.: FIN DE EXENCIÓN PARA CHINA",
+     "s": 1
+    },
+    {
+     "y": "AGO 2025",
+     "t": "MÉXICO: 33.5%",
+     "s": 2
+    },
+    {
+     "y": "AGO 2025",
+     "t": "EE.UU.: FIN PARA TODOS",
+     "s": 3
+    },
+    {
+     "y": "JUL 2026",
+     "t": "UE: €3 POR ARTÍCULO",
+     "s": 4
+    }
+   ],
+   "fuente": "FUENTES: STATISTA / CBP · DOF · RETAIL GAZETTE (05/2026)"
+  },
+  {
+   "type": "route",
+   "bg": "LOCAL",
+   "title": "LA RESPUESTA · ALMACENES Y VENDEDORES LOCALES",
+   "say": "La respuesta de las plataformas ha sido acercarse. Tras el fin de la exención, Temu dejó de enviar a Estados Unidos productos directamente desde China y pasó a vender a través de almacenes y vendedores locales. En México, Shein y Temu sumaron vendedores con inventario en el país, y Shein comenzó a producir parte de su ropa más cerca de sus clientes, en países como Turquía y Brasil. Menos vuelos con paquetes individuales, más mercancía que ya espera cerca de ti.",
+   "points": [
+    {
+     "x": 88,
+     "y": 40,
+     "label": "CHINA",
+     "sub": "ANTES: PAQUETE POR AVIÓN",
+     "s": 0
+    },
+    {
+     "x": 30,
+     "y": 30,
+     "label": "EE.UU.",
+     "sub": "ALMACENES LOCALES",
+     "s": 1,
+     "up": true
+    },
+    {
+     "x": 18,
+     "y": 62,
+     "label": "MÉXICO",
+     "sub": "VENDEDORES LOCALES",
+     "s": 2
+    }
+   ],
+   "fuente": "FUENTES: CBS NEWS · EXPANSIÓN (2023–2025) · REUTERS"
+  },
+  {
+   "type": "stats",
+   "bg": "-70%",
+   "say": "Los inversionistas también ajustaron sus expectativas. Según FashionUnited, la valoración de Shein cayó alrededor de setenta por ciento desde los casi cien mil millones de dólares que llegó a tener en dos mil veintidós. Y crecer cuesta: de acuerdo con el analista Rui Ma, de Tech Buzz China, en su primer mes Temu gastó cerca de mil millones de yuanes en mercadotecnia. Cuando los aranceles suben, la publicidad cuesta y la competencia de Amazon y Mercado Libre aprieta, el margen para vender barato se estrecha.",
+   "items": [
+    {
+     "n": "-70%",
+     "label": "VALORACIÓN DE SHEIN VS. 2022",
+     "s": 1
+    },
+    {
+     "n": "¥1,000M",
+     "label": "MARKETING DEL PRIMER MES DE TEMU (EST.)",
+     "s": 2
+    }
+   ],
+   "foot": "Menos margen para <em>vender barato</em>",
+   "footS": 3,
+   "fuente": "FUENTES: FASHIONUNITED (08/2026) · TECH BUZZ CHINA (ESTIMACIÓN)"
+  },
+  {
+   "type": "list",
+   "bg": "2027",
+   "title": "ESCENARIOS POSIBLES, NO PREDICCIONES",
+   "center": "EL MODELO",
+   "say": "¿Qué puede pasar? No hay una sola respuesta, pero sí escenarios posibles. Uno: los precios suben poco a poco y las plataformas se parecen más a las tiendas tradicionales. Dos: crecen los almacenes y vendedores locales, con entregas más rápidas. Tres: llegan más reglas sobre seguridad, impuestos y publicidad. Y cuatro: los consumidores deciden con más información y exigen más calidad. Pueden ocurrir varios a la vez, o ninguno de la forma que imaginamos.",
+   "items": [
+    {
+     "t": "PRECIOS MÁS ALTOS",
+     "s": 2
+    },
+    {
+     "t": "MÁS ALMACENES LOCALES",
+     "s": 3
+    },
+    {
+     "t": "MÁS REGULACIÓN",
+     "s": 4
+    },
+    {
+     "t": "CONSUMIDOR MÁS EXIGENTE",
+     "s": 5
+    }
+   ],
+   "foot": "Escenarios, <em>no destino</em>",
+   "footS": 6
+  },
+  {
+   "type": "split",
+   "bg": "FINAL",
+   "say": "Volvamos con nuestra compradora. Antes de pagar, compara. A la izquierda, el precio que vio en la pantalla. A la derecha, el costo final con impuestos y envío, la calidad que puede esperar, el tiempo que tardará en llegar y si podrá devolverlo. A veces la oferta sigue siendo buena. A veces no tanto.",
+   "left": {
+    "title": "PRECIO ANUNCIADO",
+    "s": 1,
+    "items": [
+     {
+      "t": "El número de la pantalla",
+      "s": 1
+     }
+    ]
+   },
+   "right": {
+    "title": "COSTO REAL",
+    "s": 2,
+    "items": [
+     {
+      "t": "Impuestos y envío",
+      "s": 2,
+      "d": 1
+     },
+     {
+      "t": "Calidad esperada",
+      "s": 2,
+      "d": 3
+     },
+     {
+      "t": "Tiempo de entrega",
+      "s": 2,
+      "d": 4.5
+     },
+     {
+      "t": "¿Se puede devolver?",
+      "s": 2,
+      "d": 6
+     }
+    ]
+   },
+   "foot": "A veces sí conviene. <em>A veces no.</em>",
+   "footS": 3
+  },
+  {
+   "type": "ink",
+   "icon": "compass",
+   "bg": "RESPUESTA",
+   "kicker": "CONCLUSIÓN",
+   "plano": "LA RESPUESTA",
+   "say": "Entonces, ¿por qué pueden existir precios tan bajos? Por una combinación: producción en lotes pequeños, enorme escala, venta solo en línea, reglas aduaneras que durante años favorecieron los paquetes pequeños, y plataformas dispuestas a ganar poco para crecer. No todos los productos, mercados ni vendedores funcionan igual. El precio que aparece en una pantalla es solamente una parte de la historia. Detrás de cada compra existe una cadena de decisiones, proveedores, tecnología y costos. Entender cómo funciona ese sistema nos permite comprar con más información, sin asumir que lo más barato siempre es lo mejor… ni que necesariamente sea lo peor.",
+   "lines": [
+    {
+     "t": "LOTES · ESCALA · EN LÍNEA · ADUANAS · MARGEN",
+     "style": "label",
+     "s": 1
+    },
+    {
+     "t": "El precio es <em>una parte</em> de la historia",
+     "style": "big",
+     "s": 3
+    },
+    {
+     "t": "Lo más barato no siempre es lo mejor…",
+     "style": "mid",
+     "s": 5
+    },
+    {
+     "t": "ni necesariamente lo peor",
+     "style": "small",
+     "s": 5,
+     "d": 4
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "q": "¿Tu <em>mejor</em> o <em>peor</em> compra en estas apps?",
+   "subS": 2,
+   "foot": "dinero · negocios · decisiones cotidianas",
+   "footS": 2,
+   "say": "¿Cuál ha sido tu mejor o tu peor experiencia comprando en estas plataformas? Cuéntamelo en los comentarios. Y si te gustan las investigaciones sobre dinero, negocios y decisiones cotidianas, suscríbete a Impulso Real."
+  }
+ ],
+ "cc": {
+  "nueve punto diecisiete millones de toneladas": "9.17 millones de toneladas",
+  "dieciséis punto sesenta y ocho millones": "16.68 millones",
+  "treinta y tres punto cinco por ciento": "33.5%",
+  "mil trescientos treinta y cinco pesos": "$1,335",
+  "trescientos treinta y cinco pesos": "$335",
+  "mil novecientos setenta y cuatro": "1974",
+  "cuatrocientos noventa y nueve": "$499",
+  "ciento ochenta y nueve pesos": "$189",
+  "doscientos millones de euros": "€200 millones",
+  "cien mil millones de dólares": "US$100,000 millones",
+  "seiscientos treinta y cinco": "$635",
+  "noventa y nueve por ciento": "99%",
+  "uno punto ocho por ciento": "1.8%",
+  "cero punto uno por ciento": "0.1%",
+  "cien a doscientas piezas": "100 a 200 piezas",
+  "octubre de dos mil ocho": "octubre de 2008",
+  "veintiséis de noviembre": "26 de noviembre",
+  "ciento ochenta y nueve": "$189",
+  "mil millones de yuanes": "¥1,000 millones",
+  "catorce mil kilómetros": "14,000 km",
+  "ciento cincuenta euros": "€150",
+  "veintinueve de agosto": "29 de agosto",
+  "dos mil veinticuatro": "2024",
+  "ochocientos dólares": "US$800",
+  "dos mil veinticinco": "2025",
+  "setenta por ciento": "70%",
+  "dos mil veintiséis": "2026",
+  "dos mil veintitrés": "2023",
+  "veintiocho de mayo": "28 de mayo",
+  "Forever veintiuno": "Forever 21",
+  "dos mil veintidós": "2022",
+  "dos mil veintiuno": "2021",
+  "trescientos diez": "$310",
+  "quince de agosto": "15 de agosto",
+  "primero de julio": "1 de julio",
+  "Cuatro preguntas": "4 preguntas",
+  "Capítulo cuatro": "Capítulo 4",
+  "Capítulo cinco": "Capítulo 5",
+  "setenta pesos": "$70",
+  "Capítulo tres": "Capítulo 3",
+  "Capítulo uno": "Capítulo 1",
+  "Capítulo dos": "Capítulo 2",
+  "dos de mayo": "2 de mayo",
+  "diecinueve": "19%",
+  "tres euros": "€3",
+  "mil pesos": "$1,000",
+  "dos casos": "2 casos",
+  "CO dos": "CO₂"
+ },
+ "thumb": {
+  "icon": "box",
+  "accIdx": 0,
+  "kicker": "INVESTIGACIÓN",
+  "title": "¿Cómo venden <em>tan barato</em>?",
+  "sub": "TEMU Y SHEIN · EL NEGOCIO DETRÁS"
+ },
+ "youtube": {
+  "titulo": "¿CÓMO TEMU Y SHEIN VENDEN TAN BARATO? El negocio detrás de los precios",
+  "intro": "La pregunta",
+  "descripcion": "Una camiseta por menos de lo que cuesta un desayuno, un cargador por una fracción de su precio en tienda… ¿cómo lo hacen? En este documental de Impulso Real seguimos el viaje de un producto de la fábrica a tu puerta, comparamos los modelos de Shein (moda propia en lotes pequeños) y Temu (mercado de miles de vendedores), explicamos la psicología de los precios bajos, los costos que no aparecen en la etiqueta y cómo las nuevas reglas en México (33.5% desde el 15 de agosto de 2025), Estados Unidos y Europa están cambiando el modelo.\n\nLos precios del carrito son simulaciones. Separamos los hechos documentados de las hipótesis; ninguna de las dos empresas publica su estructura de costos por producto. Video informativo, no es asesoría.",
+  "hashtags": [
+   "#Temu",
+   "#Shein",
+   "#Negocios",
+   "#ComercioElectronico",
+   "#ImpulsoReal"
+  ],
+  "etiquetas": [
+   "Temu",
+   "Shein",
+   "cómo venden tan barato",
+   "negocio de Temu",
+   "negocio de Shein",
+   "impuesto 33.5% Temu Shein",
+   "aranceles México paquetería",
+   "moda rápida",
+   "efecto ancla",
+   "Impulso Real"
+  ]
+ },
+ "sources": [
+  "https://www.sheingroup.com/?p=4322",
+  "https://en.wikipedia.org/wiki/Shein",
+  "https://expansion.mx/empresas/2023/06/21/shein-abre-su-marketplace-mexico",
+  "https://www.globenewswire.com/news-release/2022/09/14/2515838/0/en/Online-Marketplace-Temu-Leverages-on-PDD-Network-To-Secure-Best-Deals-For-Consumers.html",
+  "https://expansion.mx/empresas/2024/12/12/temu-hecho-en-mexico-abre-marketplace-a-vendedores-locales",
+  "https://techbuzzchina.substack.com/p/temus-phase-3-building-a-new-pinduoduo",
+  "https://techbuzzchina.substack.com/i/130384140/products",
+  "https://statista.com/chart/35085/number-of-de-minimis-packages-imported-to-the-united-states",
+  "https://www.cbsnews.com/news/de-minimis-us-tariffs-exemption-low-value-imports-ends",
+  "https://www.science.org/doi/10.1126/science.185.4157.1124",
+  "https://commission.europa.eu/topics/consumers/consumer-rights-and-complaints/enforcement-consumer-protection/coordinated-actions/market-places-and-digital-services_en",
+  "https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-2594_en.pdf",
+  "https://thepaypers.com/fraud-and-fincrime/news/ec-preliminarily-finds-temu-in-breach-of-dsa-over-illegal-products",
+  "https://expansion.mx/economia/2025/08/14/entra-en-vigor-nuevo-impuesto-temu-shein-y-aliexpress",
+  "https://www.record.com.mx/contra/entra-en-vigor-arancel-para-compras-en-temu-shein-y-aliexpress-esto-pagaras-en-mexico",
+  "https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-1178_en.pdf",
+  "https://techpolicy.press/eu-tests-limits-of-platform-risk-assessments-with-200-million-temu-fine",
+  "https://fashionunited.com/news/business/shein-co2-emissions-increased-45-percent-in-2023/2024082661577",
+  "https://bdnews24.com/business/3ff38134554f",
+  "https://www.retail-insight-network.com/?p=95882",
+  "https://emprendedor.com/temu-nuevo-alibaba-competencia-shein-liverpool-amazon-mercado-libre-tienda-online-app-ecomerce/",
+  "https://www.axios.com/2025/07/30/trump-tariffs-shein-temu-de-minimis",
+  "https://www.larepublica.co/globoeconomia/mexico-sube-impuesto-de-importacion-para-compras-en-plataformas-como-shein-y-temu-4192312",
+  "https://www.retailgazette.co.uk/blog/2026/05/temu-fined-e200m-by-eu-over-illegal-product-risks/",
+  "https://fashionunited.com/news/business/shein-business-model-into-fashions-top-15-at-a-70-discount/2026082974336"
+ ]
+}
