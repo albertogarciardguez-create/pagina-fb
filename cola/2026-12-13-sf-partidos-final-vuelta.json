@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-13-sf-partidos-final-vuelta",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-13-sf-partidos-final-vuelta.json",
+ "hora": "2026-12-13 07:00",
+ "redes": ["facebook"],
+ "formato": "SF · Partidos del día",
+ "tema": "Final de vuelta Chivas vs Cruz Azul: hoy se define el campeón (ida 2-1 Cruz Azul)",
+ "franquicia": "Resultados y Posiciones",
+ "objetivo": "descubrimiento",
+ "puntaje_tema": 88,
+ "experimento": "primera imagen de 07:00 (partidos del día)"
+}

@@ -5,7 +5,7 @@
 
 ## Decisiones de Alberto (12 dic 2026)
 
-1. **Volumen: 5–8 publicaciones diarias en Facebook** (reels + imágenes 1080×1350), como pide el mandato. Se revierte la parte del PLAN 4 DIC que dejó SF en 2 reels: vuelven las imágenes (`motor: post`). La calidad no se negocia: si un día no hay material verificable para 5, se publican menos y se dice por qué.
+1. **Volumen: 8 publicaciones diarias en Facebook** (Alberto, 12 dic: «8 publicaciones») (reels + imágenes 1080×1350), como pide el mandato. Se revierte la parte del PLAN 4 DIC que dejó SF en 2 reels: vuelven las imágenes (`motor: post`). La calidad no se negocia: si un día no hay material verificable para las 8, se publican menos y se dice por qué.
 2. **Autorización automática total.** El agente elige, produce y publica sin esperar la columna H de Temario. Las filas que Alberto ya llenó (tema, gancho, cambios) se respetan; una fila con H = `No` no se hace. Todo lo que el agente agrega va a Temario con H = `Auto (SF 2.0)`.
    - **Se retiene para Alberto** (fila con J = `Retenido: revisión de Alberto`, sin cola): acusaciones contra personas, dopaje, denuncias, lesiones graves o fallecimientos, controversias legales, crisis reputacionales, patrocinios, cualquier gasto, material con derechos dudosos.
 3. **Panel profesional:** se usan las tres vías (ver «Panel profesional»). Alberto autorizó las visualizaciones necesarias.
@@ -15,17 +15,20 @@
 
 Windsor muestra que el alcance de la página cayó de ~376 personas/día (12–19 nov) a ~2 (5–11 dic). Mientras no se recupere, cada control diario reporta primero esta cifra y el semáforo se juzga con ella. Si en 3 días el alcance diario de la página no sube con el volumen nuevo, baja la frecuencia y dilo en el mensaje.
 
-## Calendario diario de Facebook (prueba 13–19 dic; se ajusta con datos reales)
+## Calendario diario de Facebook — 8 publicaciones (decisión de Alberto, 12 dic)
 
 | Hora | Pieza | Franquicias que caben |
 |---|---|---|
-| 07:00 | Imagen · Partidos del día (solo si hay partidos relevantes) — **se prepara en la corrida del día anterior** con el calendario oficial | Resultados y Posiciones |
-| 10:00 | Imagen · Actualidad (el mandato dice 09:00; la corrida termina después de las 9) | Señor Fútbol Informa |
+| 07:00 | Imagen · Partidos del día — **se prepara en la corrida del día anterior** con el calendario oficial; si no hay partidos relevantes, El Dato del Día o efeméride | Resultados y Posiciones, El Dato del Día |
+| 10:00 | Imagen · Actualidad y resultado de anoche (el mandato dice 09:00; la corrida termina después de las 9) | Señor Fútbol Informa |
 | 11:30 | Imagen · Trivia o dato | Adivina al Futbolista, El Dato del Día |
 | 13:15 | **Reel 1** (2D «personas» o juego semanal) | Polémica del Día, ¿Qué Fue de Él?, Cara a Cara, juegos |
-| 16:00 | Imagen · Debate | La Polémica del Día, Cara a Cara, La Voz del Aficionado |
+| 14:45 | Imagen · Estadística o análisis | Resultados y Posiciones, Cara a Cara, El Negocio del Fútbol |
+| 16:00 | Imagen · Debate | La Polémica del Día, La Voz del Aficionado |
 | 19:00 | **Reel 2** (2D «personas») | Leyendas del Fútbol, Historias que No Conocías, Pizarra (viernes) |
-| 20:30 | Imagen · Noticia destacada o conversación | Señor Fútbol Informa, El Negocio del Fútbol, Fútbol Femenil |
+| 20:30 | Imagen · Noticia destacada o conversación | Señor Fútbol Informa, Fútbol Femenil |
+
+Son 8 al día (2 reels + 6 imágenes). Cada corrida deja lista la de 07:00 del día siguiente. Las 8 piezas no pueden repetir tema ni competir entre sí: si dos tocan el mismo partido, cada una con un ángulo distinto (calendario, dato, debate, historia).
 
 - IG, YouTube y TikTok: solo los reels (como hoy). Las imágenes van `"redes": ["facebook"]`.
 - **Límite que el agente no puede cumplir solo:** resultados a 10–15 min del final de un partido. La tarea corre una vez al día; para cubrir partidos de noche haría falta otra corrida (decisión de Alberto). Mientras tanto, el resultado de anoche sale a las 10:00.
