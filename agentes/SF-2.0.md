@@ -11,6 +11,10 @@
 3. **Panel profesional:** se usan las tres vías (ver «Panel profesional»). Alberto autorizó las visualizaciones necesarias.
 4. **Horario de la tarea: se queda a las 8:46** (Ciudad Juárez). Los reportes van dentro de la misma tarea; no se crean tareas nuevas.
 
+## Alerta de distribución (12 dic)
+
+Windsor muestra que el alcance de la página cayó de ~376 personas/día (12–19 nov) a ~2 (5–11 dic). Mientras no se recupere, cada control diario reporta primero esta cifra y el semáforo se juzga con ella. Si en 3 días el alcance diario de la página no sube con el volumen nuevo, baja la frecuencia y dilo en el mensaje.
+
 ## Calendario diario de Facebook (prueba 13–19 dic; se ajusta con datos reales)
 
 | Hora | Pieza | Franquicias que caben |
@@ -52,7 +56,7 @@ En cada `cola/<id>.json` agrega `"franquicia"`, `"objetivo"` (retención, descub
 Fuentes, en este orden (usa todas las que funcionen ese día):
 1. **Capturas de Alberto** en Google Drive, carpeta **«SF Panel profesional»** (búscala con el conector de Drive, baja las imágenes más recientes y léelas con Read). Registra los requisitos **exactamente como aparecen**.
 2. **Chrome de Alberto** (solo si la corrida tiene las herramientas de Claude in Chrome, es decir, si Alberto activó «Requerir esta computadora»): abre `business.facebook.com` → Panel profesional de Señor Fútbol y **solo lee** nivel, desafíos, Estado de la cuenta y Monetización. No cambies nada de la página.
-3. **Windsor.ai `facebook_organic`** (si la página está conectada y la tarea tiene el conector): alcance, vistas, interacciones y seguidores diarios.
+3. **Windsor.ai `facebook_organic`**, cuenta **«Minuto90» (325163200942174)**, que es como Windsor nombra a Señor Fútbol (1,615 seguidores; confirmar con Alberto). Campos diarios: `page_total_media_view_unique` (personas alcanzadas), `page_impressions`, `page_video_views`, `page_post_engagements`, `page_daily_follows`, `page_daily_unfollows_unique`, `page_views_total`, `page_follows`. No uses las cuentas «Nexo Memorial» ni «Impulso Real» para SF. La prueba de Windsor vence cerca del 25 dic.
 4. Siempre: `cola/metricas/publicaciones.json` y `seguidores.json` (API de Meta, los actualiza el publicador cada mañana, ~08:56).
 
 Si una fuente no está, escribe «sin acceso a <dato>: falta <permiso>». Nunca inventes un avance ni trates un dato faltante como cero. Separa siempre **niveles/desafíos de la página** de **requisitos oficiales de elegibilidad** (Monetización de contenido es por invitación).

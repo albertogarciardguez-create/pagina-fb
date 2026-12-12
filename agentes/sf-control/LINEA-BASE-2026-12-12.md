@@ -37,3 +37,16 @@ Lectura honesta: con medianas de 1–3 reproducciones **no hay diferencia estad�
 ## Riesgo del volumen 5–8 al día
 
 Del 27 nov al 4 dic se publicaron 6 piezas diarias y la página no creció; por eso se bajó a 2. Ahora sí se va a poder medir si las imágenes funcionan (antes no se medían). Regla de la prueba: si tras 3 días las imágenes siguen con mediana < 5 vistas y los reels bajan contra su mediana, se reduce la frecuencia (semáforo ROJO del mandato).
+
+## Datos de página (Windsor.ai, conectado el 12 dic)
+
+En Windsor la página aparece como **«Minuto90» (cuenta 325163200942174)**: tiene exactamente los 1,615 seguidores de Señor Fútbol. Alberto debe confirmar que es la misma página.
+
+| Periodo | Personas alcanzadas por día (prom.) | Reproducciones de video de 3 s por día | Interacciones por día | Seguidores |
+|---|---|---|---|---|
+| 12–19 nov | ~376 (máx. 775 el 17 nov) | ~66 | 2.6 | 1,618 → 1,616 |
+| 20–23 nov | ~30 | ~10 | 1 | 1,617 |
+| 24 nov–4 dic | ~5 | ~3 | 1.2 | 1,616 → 1,615 |
+| 5–11 dic | **~2** | ~3 | 0.4 | 1,615 |
+
+**Hallazgo principal:** el alcance de TODA la página cayó ~99 % entre el 19 y el 24 nov y no se ha recuperado. No es un formato: es la página. Coincide con el arranque de los agentes (19 nov) y con el aumento de volumen (hasta 9 piezas diarias desde el 27 nov). Hipótesis por confirmar en Estado de la cuenta: limitación de recomendaciones o de distribución (contenido no original, spam o patrón de publicación). Visitas al perfil: 0 todos los días del 5 al 11 dic.
