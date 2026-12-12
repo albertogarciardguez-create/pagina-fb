@@ -85,6 +85,36 @@ def facebook(vid, token):
     return m
 
 
+def facebook_foto(fid, token):
+    """Publicación de imagen (/photos). Antes se medía con video_insights y siempre daba 0 (arreglado 12 dic 2026).
+    Cada llamada va aparte: si Meta rechaza una, las demás siguen."""
+    m = {}
+    pid = None
+    try:
+        pid = http("GET", f"{GRAPH}/{fid}?fields=page_story_id&access_token={_q(token)}").get("page_story_id")
+    except ErrorRed:
+        pass
+    pid = pid or fid
+    try:
+        for k, v in _insights(f"{GRAPH}/{pid}/insights", list(FB_POST_MET), token).items():
+            if isinstance(v, (int, float)):
+                m[FB_POST_MET[k]] = v
+    except ErrorRed:
+        pass
+    try:
+        d = http("GET", f"{GRAPH}/{pid}?fields=reactions.summary(total_count).limit(0),"
+                        f"comments.summary(total_count).limit(0),shares&access_token={_q(token)}")
+        m["reacciones"] = (d.get("reactions") or {}).get("summary", {}).get("total_count", 0)
+        m["comentarios"] = (d.get("comments") or {}).get("summary", {}).get("total_count", 0)
+        m["compartidos"] = (d.get("shares") or {}).get("count", 0)
+    except ErrorRed:
+        pass
+    if not m:
+        m["sin_datos"] = True  # Meta no respondió: no es lo mismo que 0 vistas
+    m["reproducciones"] = m.get("vistas", 0)  # en una imagen, "vistas" del panel
+    return m
+
+
 def instagram(mid, token):
     raw = _insights(f"{GRAPH}/{mid}/insights", list(IG_MET), token)
     return {IG_MET[k]: v for k, v in raw.items() if isinstance(v, (int, float))}
@@ -162,7 +192,9 @@ def main():
             if not r.get("ok") or not r.get("id") or red == "tiktok":
                 continue
             try:
-                if red == "facebook" and env(f"{pref}_FB_TOKEN"):
+                if red == "facebook" and env(f"{pref}_FB_TOKEN") and item.get("motor") == "post":
+                    m = facebook_foto(r["id"], env(f"{pref}_FB_TOKEN"))
+                elif red == "facebook" and env(f"{pref}_FB_TOKEN"):
                     m = facebook(r["id"], env(f"{pref}_FB_TOKEN"))
                 elif red == "instagram" and env(f"{pref}_FB_TOKEN"):
                     m = instagram(r["id"], env(f"{pref}_FB_TOKEN"))
@@ -176,6 +208,17 @@ def main():
             p["redes"][red] = m
         p["puntaje"] = round(sum(x.get("puntaje", 0) for x in p["redes"].values()), 1)
         p["medido"] = ahora.strftime("%Y-%m-%d %H:%M")
+        p["motor"] = item.get("motor", "")
+        for campo in ("franquicia", "objetivo", "puntaje_tema", "experimento"):  # SF 2.0
+            if item.get(campo) is not None:
+                p[campo] = item[campo]
+        # Cortes fijos para comparar (SF 2.0): la primera medición con ≥ 0.75 días y con ≥ 2.75 días.
+        # La de 2 h no existe: el publicador mide una vez al día.
+        cortes = p.setdefault("cortes", {})
+        for nombre, minimo in (("24h", 0.75), ("72h", 2.75)):
+            if dias >= minimo and nombre not in cortes:
+                cortes[nombre] = {"medido": p["medido"], "horas": round(dias * 24),
+                                  "redes": json.loads(json.dumps(p["redes"]))}
     json.dump(pubs, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     hist = seguidores(ahora.strftime("%Y-%m-%d"))
     resumen(pubs, hist)

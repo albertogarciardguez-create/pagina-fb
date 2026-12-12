@@ -24,6 +24,10 @@ Columnas: A Fecha (AAAA-MM-DD) · B Hora (HH:MM, Ciudad Juárez) · C Página (`
 - Nunca pongas tokens ni llaves en el repositorio, en la hoja ni en mensajes. Los secretos viven solo en GitHub.
 - Clona con `git clone --depth 30 https://github.com/albertogarciardguez-create/pagina-fb ~/pagina-fb` (tiempo de espera generoso) y corre `bash setup.sh` antes de generar.
 
+## 🟩 SEÑOR FÚTBOL 2.0 (desde el 13 dic 2026) — para Señor Fútbol manda sobre todo lo de abajo
+
+Alberto emitió el 12 dic el Mandato «Señor Fútbol 2.0» con sus anexos 00 y 01. **El agente SF sigue `agentes/SF-2.0.md`**: 5–8 publicaciones diarias en Facebook (2 reels + imágenes), autorización automática (retiene lo delicado), mezcla editorial más amplia (no solo Liga MX), puntaje de temas, control diario en `agentes/sf-control/` con el Panel profesional y reporte semanal los domingos. Del PLAN 8 DIC se conservan la plantilla 2D de los reels, los juegos y las voces. Impulso Real sigue igual.
+
 ## ✅ PLAN 8 DIC 2026 · NUEVA DIRECCIÓN 2D — manda sobre todo lo demás de esta guía (también sobre el «PLAN 4 DIC») y sobre el prompt de tu tarea
 
 **Alberto aprobó el 8 dic los dos pilotos 2D y pidió que TODOS los videos diarios de Impulso Real y de Señor Fútbol se hagan así desde el 9 dic.** Ejemplos aprobados: `diorama/piloto-ir-manana-2d.json` (IR, 35 s) y `diorama/piloto-sf-penal-2d.json` (SF, 34 s). Manual de la plantilla: **`engine/p2d/LEEME.md`** (léelo completo antes de escribir el primer guion).
