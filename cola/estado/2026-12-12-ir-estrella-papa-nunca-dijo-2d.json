@@ -1,0 +1,17 @@
+{
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1095626023515519",
+   "url": "https://www.facebook.com/reel/1095626023515519",
+   "programado": true,
+   "fecha": "2026-12-12 05:31"
+  },
+  "youtube": {
+   "omitido": "faltan secretos: IR_YT_REFRESH"
+  }
+ },
+ "aviso": "[diorama] AVISO: la voz no salió con el motor elegido; se usó el respaldo (falta la llave de ElevenLabs (ELEVENLABS_API_KEY o ~/.config/senorfutbol/elevenlabs.key)).",
+ "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-12-ir-estrella-papa-nunca-dijo-2d.mp4",
+ "actualizado": "2026-12-12 05:31"
+}
