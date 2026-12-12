@@ -1,0 +1,1219 @@
+{
+ "id": "2026-12-12-sf-leyenda-bravos-nacio-2015-2d",
+ "titulo": "FC Juárez: nació en 2015… y en cuatro años, Primera",
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-2Hz",
+ "voice": "em_alex",
+ "speed": 1.1,
+ "pausaFrase": 0.3,
+ "pausaEscena": 0.35,
+ "inicio": 0.2,
+ "cola": 2.6,
+ "gancho": "Nació en 2015…\n<em>cuatro años</em> después, Primera",
+ "gancho_dur": 2.3,
+ "kind": "leyenda",
+ "post": "Nació en 2015… y cuatro años después ya estaba en Primera.\n\nFC Juárez se fundó el 29 de mayo de 2015. Su primer partido fue un 1-0 a Lobos BUAP. En su primer torneo, el Apertura 2015 del Ascenso, perdió la ida de la final 1-0 con Atlante y le metió 3-0 en la vuelta en el Olímpico Benito Juárez: campeón. En 2016 perdió la final de ascenso con Necaxa (3-0 global) y siguió abajo. En junio de 2019 compró la franquicia de… Lobos BUAP, su primer rival, y entró a la Liga MX. En el Apertura 2025 jugó su primera Liguilla.\n\n¿Se ganó la Primera o la compró?",
+ "hashtags": [
+  "#LigaMX",
+  "#FCJuárez",
+  "#Bravos"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/FC_Ju%C3%A1rez",
+  "https://www.excelsior.com.mx/deportes/fc-juarez-informacion-historia-titulos-y-datos",
+  "https://krod.com/fc-juarez-wins-first-ever-match-1-0/",
+  "https://www.tudn.com/futbol/ascenso-mx/fc-juarez-3-0-atlante-fc-juarez-vence-al-atlante-y-es-campeon-del-ascenso-mx-en-el-apertura-2015",
+  "https://www.laprensa.hn/deportes/brayan-beckeles-y-necaxa-ascienden-a-la-primera-division-de-mexico-ITLP962291",
+  "https://espndeportes.espn.com/futbol/mexico/nota/_/id/5719745/liga-mx-hace-oficial-mudanza-de-lobos-buap-a-juárez",
+  "https://www.elfinanciero.com.mx/deportes/2025/11/29/quien-es-alejandra-de-la-vega-la-mujer-que-llevo-a-fc-juarez-a-su-primera-liguilla-en-la-liga-mx/"
+ ],
+ "redes_textos": {
+  "facebook": "Nació en 2015… y cuatro años después ya estaba en Primera.\n\nFC Juárez se fundó el 29 de mayo de 2015. Su primer partido fue un 1-0 a Lobos BUAP. En su primer torneo, el Apertura 2015 del Ascenso, perdió la ida de la final 1-0 con Atlante y le metió 3-0 en la vuelta en el Olímpico Benito Juárez: campeón. En 2016 perdió la final de ascenso con Necaxa (3-0 global) y siguió abajo. En junio de 2019 compró la franquicia de… Lobos BUAP, su primer rival, y entró a la Liga MX. En el Apertura 2025 jugó su primera Liguilla.\n\n¿Se ganó la Primera o la compró?\n\n#LigaMX #FCJuárez #Bravos",
+  "instagram": "Nació en 2015… y cuatro años después ya estaba en Primera.\nCampeón en su primer torneo, frenado por Necaxa en 2016 y en 2019 compró el lugar de su primer rival.\n¿Se la ganó o la compró?\n#LigaMX #FCJuárez #Bravos",
+  "youtube": {
+   "titulo": "FC Juárez: nació en 2015… y en 4 años llegó a Primera #Shorts",
+   "descripcion": "Los Bravos se fundaron en mayo de 2015, fueron campeones del Ascenso en su primer torneo, perdieron la final de ascenso con Necaxa y en 2019 compraron el lugar de Lobos BUAP… su primer rival.\n#LigaMX #FCJuárez #Bravos"
+  },
+  "tiktok": "Nació en 2015 y en 4 años llegó a Primera… comprando el lugar de su primer rival. ¿Se la ganó o la compró? #LigaMX #FCJuárez #Bravos"
+ },
+ "scenes": [
+  {
+   "say": "Nació en dos mil quince… y cuatro años después ya estaba en Primera.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.3
+   },
+   "resalta": [
+    "quince",
+    "cuatro",
+    "Primera"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.9
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.35
+   },
+   "mus": "foso",
+   "nivel": 0.9,
+   "actores": [
+    {
+     "id": "a",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#9BD12A",
+       "c2": "#111111",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#111111",
+       "corto": true
+      },
+      "medias": "#9BD12A",
+      "zapatos": "#111111",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 540,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "celebrar",
+       "cara": "grito",
+       "dur": 0.3
+      },
+      {
+       "s": 0,
+       "at": 0.6,
+       "salto": 60,
+       "dur": 0.55
+      }
+     ]
+    }
+   ],
+   "flash": {
+    "s": 0,
+    "at": 0.6
+   },
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.58,
+     "g": 0.6
+    },
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.62,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Veintinueve de mayo de dos mil quince. En Ciudad Juárez nace un club nuevo: los Bravos.",
+   "fondo": "tunel",
+   "trans": "barrido",
+   "resalta": [
+    "Juárez",
+    "Bravos"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1200,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1040,
+    "z": 1.9
+   },
+   "mus": "menor",
+   "nivel": 0.9,
+   "props": [
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 800,
+     "t": "29 MAYO 2015 · CD. JUÁREZ",
+     "size": 42,
+     "c": "#B5E12F",
+     "tc": "#121212",
+     "s": 0,
+     "at": 0.05
+    }
+   ],
+   "actores": [
+    {
+     "id": "b",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#9BD12A",
+       "c2": "#111111",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#111111",
+       "corto": true
+      },
+      "medias": "#9BD12A",
+      "zapatos": "#111111",
+      "pelo": {
+       "c": "#3A2418",
+       "e": "rizado"
+      },
+      "piel": "#B07A52"
+     },
+     "x": 160,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "r": 0,
+       "x": 540,
+       "dur": 1.8
+      },
+      {
+       "s": 1,
+       "at": 0.5,
+       "v": 0,
+       "pose": "puno",
+       "cara": "determinado",
+       "dur": 0.4
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.5
+    },
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Su primer partido: uno a cero contra Lobos BUAP. Guarda ese nombre.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "tarde",
+    "salta": 0.4
+   },
+   "trans": "corte",
+   "resalta": [
+    "Lobos",
+    "BUAP",
+    "nombre"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.6
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "marcador",
+     "x": 540,
+     "y": 800,
+     "local": "JUÁREZ",
+     "visita": "LOBOS BUAP",
+     "gl": 1,
+     "gv": 0,
+     "min": "JORNADA 1",
+     "cl": "#9BD12A",
+     "cv": "#1B2A5A",
+     "s": 0,
+     "at": 0.2
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#9BD12A",
+       "c2": "#111111",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#111111",
+       "corto": true
+      },
+      "medias": "#9BD12A",
+      "zapatos": "#111111",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 380,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.4,
+       "pose": "puno",
+       "cara": "muyfeliz",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "l",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#1B2A5A",
+       "c2": "#E0B33A",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B2A5A",
+       "corto": true
+      },
+      "medias": "#1B2A5A"
+     },
+     "x": 720,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.45,
+       "pose": "manos_cadera",
+       "cara": "frustrado",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "circulos": [
+    {
+     "x": 720,
+     "y": 1180,
+     "r": 150,
+     "s": 1,
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.4
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "En su primer torneo llegó a la final contra el Atlante… y perdió la ida.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.4
+   },
+   "trans": "barrido",
+   "resalta": [
+    "final",
+    "Atlante",
+    "perdió"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 520,
+    "y": 1060,
+    "z": 1.65
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 830,
+     "t": "APERTURA 2015 · ASCENSO",
+     "size": 42,
+     "c": "#B5E12F",
+     "tc": "#121212",
+     "s": 0,
+     "at": 0.05,
+     "hasta": {
+      "s": 0,
+      "at": 0.6
+     }
+    },
+    {
+     "k": "marcador",
+     "x": 540,
+     "y": 790,
+     "local": "ATLANTE",
+     "visita": "JUÁREZ",
+     "gl": 1,
+     "gv": 0,
+     "min": "IDA",
+     "cl": "#1B2F7A",
+     "cv": "#9BD12A",
+     "s": 0,
+     "at": 0.65
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#9BD12A",
+       "c2": "#111111",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#111111",
+       "corto": true
+      },
+      "medias": "#9BD12A",
+      "zapatos": "#111111",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 380,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "preocupado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.7,
+       "pose": "manos_cabeza",
+       "cara": "frustrado",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "t",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#1B2F7A",
+       "c2": "#C8102E",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B2F7A",
+       "corto": true
+      },
+      "medias": "#C8102E"
+     },
+     "x": 720,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.7,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "En la vuelta, en el Olímpico Benito Juárez: tres a cero. Campeón en su primer torneo.",
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "porteriaX": 1300,
+    "puntoX": 1040
+   },
+   "trans": "barrido",
+   "resalta": [
+    "tres",
+    "Campeón",
+    "primer"
+   ],
+   "cam": {
+    "x": 760,
+    "y": 1150,
+    "z": 1.4
+   },
+   "cam2": {
+    "x": 900,
+    "y": 1120,
+    "z": 1.6
+   },
+   "mus": "mayor",
+   "nivel": 1.1,
+   "props": [
+    {
+     "k": "balon",
+     "x": 800,
+     "y": 1500,
+     "radio": 24,
+     "capa": "frente",
+     "hasta": {
+      "s": 0,
+      "at": 0.55
+     }
+    },
+    {
+     "k": "balon",
+     "x": 800,
+     "y": 1500,
+     "radio": 24,
+     "capa": "frente",
+     "s": 0,
+     "at": 0.55,
+     "sinPop": true,
+     "gira": 14,
+     "mov": {
+      "s": 0,
+      "at": 0.55,
+      "x": 1335,
+      "y": 1330,
+      "dur": 0.45,
+      "arco": 80
+     }
+    },
+    {
+     "k": "marcador",
+     "x": 760,
+     "y": 720,
+     "local": "JUÁREZ",
+     "visita": "ATLANTE",
+     "gl": 3,
+     "gv": 0,
+     "min": "VUELTA",
+     "cl": "#9BD12A",
+     "cv": "#1B2F7A",
+     "s": 0,
+     "at": 0.75
+    },
+    {
+     "k": "trofeo",
+     "x": 900,
+     "y": 1200,
+     "s_": 0.85,
+     "s": 1,
+     "at": 0.2,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#9BD12A",
+       "c2": "#111111",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#111111",
+       "corto": true
+      },
+      "medias": "#9BD12A",
+      "zapatos": "#111111",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 600,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "r": 0,
+       "x": 760,
+       "dur": 0.9,
+       "corre": true
+      },
+      {
+       "s": 0,
+       "at": 0.5,
+       "pose": "patear",
+       "dur": 0.15
+      },
+      {
+       "s": 1,
+       "at": 0.1,
+       "pose": "celebrar",
+       "cara": "grito",
+       "dur": 0.3
+      },
+      {
+       "s": 1,
+       "at": 0.1,
+       "salto": 70,
+       "dur": 0.6
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#2A2F3A",
+       "c2": "#C8102E"
+      }
+     },
+     "x": 1270,
+     "y": 1500,
+     "v": 0.85,
+     "dir": -1,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.58,
+       "pose": "lanzarse_izq",
+       "salto": 110,
+       "dur": 0.5
+      }
+     ]
+    }
+   ],
+   "flash": {
+    "s": 1,
+    "at": 0.1
+   },
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.55,
+     "g": 0.6
+    },
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.65,
+     "g": 0.7
+    },
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.15,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Pero no bastaba: faltaba la final por el ascenso. Y Necaxa le ganó tres a cero.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.6
+   },
+   "trans": "corte",
+   "resalta": [
+    "no",
+    "bastaba",
+    "Necaxa"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 420,
+    "y": 1060,
+    "z": 1.8
+   },
+   "mus": "menor",
+   "nivel": 1.0,
+   "props": [
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 830,
+     "t": "MAYO 2016 · FINAL DE ASCENSO",
+     "size": 40,
+     "c": "#B5E12F",
+     "tc": "#121212",
+     "s": 0,
+     "at": 0.05,
+     "hasta": {
+      "s": 1,
+      "at": 0.0
+     }
+    },
+    {
+     "k": "marcador",
+     "x": 540,
+     "y": 790,
+     "local": "NECAXA",
+     "visita": "JUÁREZ",
+     "gl": 3,
+     "gv": 0,
+     "min": "GLOBAL",
+     "cl": "#D0102B",
+     "cv": "#9BD12A",
+     "s": 1,
+     "at": 0.5
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#9BD12A",
+       "c2": "#111111",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#111111",
+       "corto": true
+      },
+      "medias": "#9BD12A",
+      "zapatos": "#111111",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 380,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.55,
+       "pose": "sentado_encorvado",
+       "cara": "triste",
+       "mira": [
+        0,
+        0.8
+       ],
+       "dur": 0.6
+      }
+     ]
+    },
+    {
+     "id": "n",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#D0102B",
+       "c2": "#F4F4F0",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#D0102B"
+     },
+     "x": 740,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.55,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "dur": 0.3
+      },
+      {
+       "s": 1,
+       "at": 0.55,
+       "salto": 50,
+       "dur": 0.5
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "rugido",
+     "s": 1,
+     "at": 0.55,
+     "g": 0.6
+    },
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.8,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Tres años más en el Ascenso… sin poder subir. Hasta que llegó junio de dos mil diecinueve.",
+   "fondo": "gradas",
+   "fondoOpc": {
+    "luz": "tarde"
+   },
+   "trans": "fundido",
+   "resalta": [
+    "Tres",
+    "subir",
+    "diecinueve"
+   ],
+   "cam": {
+    "x": 600,
+    "y": 1060,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1090,
+    "z": 1.12
+   },
+   "mus": "menor",
+   "props": [
+    {
+     "k": "pantalla",
+     "x": 540,
+     "y": 1070,
+     "titulo": "BRAVOS EN EL ASCENSO",
+     "filas": [
+      [
+       "Apertura 2015",
+       "CAMPEÓN"
+      ],
+      [
+       "Final de ascenso 2016",
+       "PIERDE"
+      ],
+      [
+       "2016 a 2019",
+       "SIGUE ABAJO"
+      ]
+     ],
+     "marca": 2,
+     "col": "#B5E12F",
+     "s": 0,
+     "at": 0.05,
+     "w": 720,
+     "hasta": {
+      "s": 1,
+      "at": 0.3
+     }
+    },
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 1070,
+     "t": "JUNIO 2019",
+     "size": 54,
+     "c": "#B5E12F",
+     "tc": "#121212",
+     "s": 1,
+     "at": 0.45
+    }
+   ],
+   "actores": [
+    {
+     "id": "f",
+     "p": "aficionado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#9BD12A",
+       "c2": "#111111",
+       "num": ""
+      }
+     },
+     "x": 930,
+     "y": 1500,
+     "pose": "pie",
+     "cara": "preocupado",
+     "mira": [
+      1,
+      -0.3
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "manos_cabeza",
+       "cara": "cansado",
+       "dur": 0.4
+      },
+      {
+       "s": 1,
+       "at": 0.5,
+       "pose": "pie",
+       "cara": "sorpresa",
+       "mira": [
+        0,
+        -0.5
+       ],
+       "dur": 0.4
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.45,
+     "g": 0.5
+    },
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.6
+    },
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "¿Te acuerdas de su primer rival, Lobos BUAP? Juárez compró su lugar… y entró a la Liga MX.",
+   "fondo": "prensa",
+   "trans": "barrido",
+   "resalta": [
+    "Lobos",
+    "compró",
+    "Liga MX"
+   ],
+   "subY": 1680,
+   "cam": {
+    "x": 540,
+    "y": 1050,
+    "z": 1.2
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1090,
+    "z": 1.45
+   },
+   "mus": "foso",
+   "nivel": 1.05,
+   "props": [
+    {
+     "k": "pantalla",
+     "x": 540,
+     "y": 900,
+     "titulo": "OFICIAL · LIGA MX 2019",
+     "filas": [
+      [
+       "Lobos BUAP",
+       "SALE"
+      ],
+      [
+       "FC Juárez",
+       "ENTRA"
+      ]
+     ],
+     "marca": 1,
+     "col": "#B5E12F",
+     "s": 1,
+     "at": 0.05,
+     "w": 780
+    }
+   ],
+   "actores": [
+    {
+     "id": "r",
+     "p": "periodista",
+     "x": 540,
+     "y": 1500,
+     "pose": "senalar",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "habla": true
+      },
+      {
+       "s": 1,
+       "at": 0.45,
+       "pose": "encoger",
+       "cara": "sorpresa",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.5
+    },
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Cuatro años después de nacer, ya jugaba en Primera. Y en dos mil veinticinco, su primera Liguilla.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 1
+   },
+   "trans": "fundido",
+   "resalta": [
+    "Cuatro",
+    "Primera",
+    "Liguilla"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1150,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1010,
+    "z": 1.95
+   },
+   "mus": "mayor",
+   "nivel": 1.1,
+   "props": [
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 830,
+     "t": "APERTURA 2025 · LIGUILLA",
+     "size": 42,
+     "c": "#B5E12F",
+     "tc": "#121212",
+     "s": 1,
+     "at": 0.1
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#9BD12A",
+       "c2": "#111111",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#111111",
+       "corto": true
+      },
+      "medias": "#9BD12A",
+      "zapatos": "#111111",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 380,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "puno",
+     "cara": "muyfeliz",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.6,
+       "pose": "celebrar",
+       "cara": "grito",
+       "dur": 0.3
+      },
+      {
+       "s": 1,
+       "at": 0.6,
+       "salto": 60,
+       "dur": 0.6
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#9BD12A",
+       "c2": "#111111",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#111111",
+       "corto": true
+      },
+      "medias": "#9BD12A",
+      "zapatos": "#111111",
+      "pelo": {
+       "c": "#3A2418",
+       "e": "rizado"
+      },
+      "piel": "#B07A52"
+     },
+     "x": 720,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.65,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "flash": {
+    "s": 1,
+    "at": 0.6
+   },
+   "sfx": [
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.5
+    },
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.5
+    },
+    {
+     "k": "rugido",
+     "s": 1,
+     "at": 0.65,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "say": "¿Se la ganó… o la compró? Mañana: el dentista que fue cinco veces goleador en España.",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Se ganó la Primera",
+    "o la compró?"
+   ],
+   "opts": [
+    "SE LA GANÓ",
+    "LA COMPRÓ"
+   ]
+  }
+ ]
+}
