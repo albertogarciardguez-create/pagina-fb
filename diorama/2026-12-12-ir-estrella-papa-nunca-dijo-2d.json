@@ -1,0 +1,1028 @@
+{
+ "id": "2026-12-12-ir-estrella-papa-nunca-dijo-2d",
+ "titulo": "Lo que tu papá nunca te dijo",
+ "plantilla": "personas",
+ "marca": "impulso",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-3Hz",
+ "voice": "em_alex",
+ "speed": 1.0,
+ "pausaFrase": 0.45,
+ "pausaEscena": 0.5,
+ "inicio": 0.2,
+ "cola": 3.0,
+ "gancho": "Tu papá nunca te lo dijo…\npero lo <em>pensaba</em>",
+ "gancho_dur": 2.3,
+ "scenes": [
+  {
+   "say": "Tu papá nunca te lo dijo… pero lo pensaba cada noche.",
+   "fondo": "habitacion",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "subY": 1600,
+   "resalta": [
+    "nunca",
+    "cada",
+    "noche"
+   ],
+   "cam": {
+    "x": 700,
+    "y": 1030,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 760,
+    "y": 1060,
+    "z": 1.55
+   },
+   "mus": "menor",
+   "nivel": 0.8,
+   "props": [
+    {
+     "k": "cobija",
+     "x": -60,
+     "y": 1330,
+     "w": 600,
+     "h": 105,
+     "c": "#3B6BA8",
+     "capa": "frente"
+    },
+    {
+     "k": "puerta",
+     "x": 960,
+     "y": 1500,
+     "abierta": 1
+    }
+   ],
+   "actores": [
+    {
+     "id": "n",
+     "p": "nino",
+     "x": 470,
+     "y": 1470,
+     "pose": {
+      "rot": 1.5708,
+      "ai": [
+       0.05,
+       0.05
+      ],
+      "ad": [
+       0.08,
+       0.1
+      ]
+     },
+     "cara": "dormido"
+    },
+    {
+     "id": "p",
+     "p": "ernesto",
+     "cambia": {
+      "pelo": {
+       "c": "#2B1D16",
+       "e": "corto"
+      },
+      "barba": 0.5,
+      "barbaC": "#2B1D16",
+      "lentes": false,
+      "ropa": {
+       "t": "camisa",
+       "c": "#4A5A6E",
+       "c2": "#3A4656"
+      },
+      "pantalon": {
+       "c": "#2E3440"
+      },
+      "zapatos": "#2A2018"
+     },
+     "y": 1500,
+     "v": 1,
+     "x": 960,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "triste",
+     "mira": [
+      -1,
+      0.4
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "relajado",
+       "cara": "cansado"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.2,
+     "g": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Se iba antes de que despertaras. Con la luz apagada, para no hacer ruido.",
+   "fondo": "cocina",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "fundido",
+   "resalta": [
+    "antes",
+    "apagada"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1080,
+    "z": 1.4
+   },
+   "cam2": {
+    "x": 700,
+    "y": 1080,
+    "z": 1.4
+   },
+   "mus": "menor",
+   "tono": "rgba(40,60,120,.25)",
+   "props": [
+    {
+     "k": "reloj",
+     "x": 300,
+     "y": 820,
+     "s_": 0.8,
+     "hora": 5,
+     "vel": 0.02
+    }
+   ],
+   "actores": [
+    {
+     "id": "p",
+     "p": "ernesto",
+     "cambia": {
+      "pelo": {
+       "c": "#2B1D16",
+       "e": "corto"
+      },
+      "barba": 0.5,
+      "barbaC": "#2B1D16",
+      "lentes": false,
+      "ropa": {
+       "t": "camisa",
+       "c": "#4A5A6E",
+       "c2": "#3A4656"
+      },
+      "pantalon": {
+       "c": "#2E3440"
+      },
+      "zapatos": "#2A2018"
+     },
+     "y": 1500,
+     "v": 1,
+     "x": 480,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "cansado",
+     "obj": "taza",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "obj": null,
+       "pose": "pie"
+      },
+      {
+       "s": 1,
+       "at": 0.1,
+       "x": 1000,
+       "dur": 1.8
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.4
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Y volvía cuando ya estabas dormido. Cansado, con las manos llenas de grasa.",
+   "fondo": "calle",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "dormido",
+    "grasa"
+   ],
+   "cam": {
+    "x": 700,
+    "y": 1080,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 520,
+    "y": 1100,
+    "z": 1.55
+   },
+   "mus": "menor",
+   "actores": [
+    {
+     "id": "p",
+     "p": "ernesto",
+     "cambia": {
+      "pelo": {
+       "c": "#2B1D16",
+       "e": "corto"
+      },
+      "barba": 0.5,
+      "barbaC": "#2B1D16",
+      "lentes": false,
+      "ropa": {
+       "t": "camisa",
+       "c": "#4A5A6E",
+       "c2": "#3A4656"
+      },
+      "pantalon": {
+       "c": "#2E3440"
+      },
+      "zapatos": "#2A2018"
+     },
+     "y": 1500,
+     "v": 1,
+     "x": 1000,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "cansado",
+     "acc": [
+      {
+       "r": 0,
+       "x": 460,
+       "dur": 4.2
+      },
+      {
+       "s": 1,
+       "at": 0.3,
+       "mira": [
+        0,
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Y tú creciste pensando que no le importabas.",
+   "fondo": "comedor",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "corte",
+   "resalta": [
+    "no",
+    "importabas"
+   ],
+   "cam": {
+    "x": 600,
+    "y": 1100,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 520,
+    "y": 1120,
+    "z": 1.7
+   },
+   "mus": "foso",
+   "nivel": 0.9,
+   "props": [
+    {
+     "k": "silla",
+     "x": 860,
+     "y": 1500,
+     "dir": -1,
+     "alto": 150
+    },
+    {
+     "k": "mesa_centro",
+     "x": 620,
+     "y": 1520,
+     "w": 620,
+     "alto": 190,
+     "capa": "frente"
+    },
+    {
+     "k": "plato",
+     "x": 470,
+     "y": 1335,
+     "capa": "frente"
+    },
+    {
+     "k": "plato",
+     "x": 790,
+     "y": 1335,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "n",
+     "p": "nino",
+     "x": 440,
+     "y": 1450,
+     "v": 1,
+     "dir": 1,
+     "pose": "sentado",
+     "cara": "triste",
+     "mira": [
+      1,
+      0
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "mira": [
+        0,
+        0.8
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Nunca fue a tus partidos. Nunca te dijo te quiero.",
+   "fondo": "campo",
+   "fondoOpc": {
+    "luz": "tarde"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "partidos",
+    "quiero"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.4
+   },
+   "cam2": {
+    "x": 520,
+    "y": 1060,
+    "z": 1.8
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "balon",
+     "x": 700,
+     "y": 1500,
+     "radio": 28
+    }
+   ],
+   "actores": [
+    {
+     "id": "n",
+     "p": "nino",
+     "x": 480,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "neutral",
+     "mira": [
+      -1,
+      -0.2
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.4,
+       "mira": [
+        1,
+        -0.2
+       ]
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "cara": "triste",
+       "mira": [
+        0,
+        0.8
+       ],
+       "pose": "relajado"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Pero había algo que no sabías.",
+   "fondo": "habitacion",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "corte",
+   "resalta": [
+    "no",
+    "sabías"
+   ],
+   "cam": {
+    "x": 700,
+    "y": 1150,
+    "z": 1.3
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.3,
+     "cam": {
+      "x": 960,
+      "y": 1020,
+      "z": 2.6
+     },
+     "dur": 1.0
+    }
+   ],
+   "mus": "foso",
+   "nivel": 1,
+   "props": [
+    {
+     "k": "cobija",
+     "x": -60,
+     "y": 1330,
+     "w": 600,
+     "h": 105,
+     "c": "#3B6BA8",
+     "capa": "frente"
+    },
+    {
+     "k": "puerta",
+     "x": 960,
+     "y": 1500,
+     "abierta": 1
+    }
+   ],
+   "actores": [
+    {
+     "id": "n",
+     "p": "nino",
+     "x": 470,
+     "y": 1470,
+     "pose": {
+      "rot": 1.5708,
+      "ai": [
+       0.05,
+       0.05
+      ],
+      "ad": [
+       0.08,
+       0.1
+      ]
+     },
+     "cara": "dormido"
+    },
+    {
+     "id": "p",
+     "p": "ernesto",
+     "cambia": {
+      "pelo": {
+       "c": "#2B1D16",
+       "e": "corto"
+      },
+      "barba": 0.5,
+      "barbaC": "#2B1D16",
+      "lentes": false,
+      "ropa": {
+       "t": "camisa",
+       "c": "#4A5A6E",
+       "c2": "#3A4656"
+      },
+      "pantalon": {
+       "c": "#2E3440"
+      },
+      "zapatos": "#2A2018"
+     },
+     "y": 1500,
+     "v": 1,
+     "x": 960,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "cansado",
+     "mira": [
+      -1,
+      0.4
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Cada noche se paraba en tu puerta. Te veía dormir… y pensaba: perdóname por no estar.",
+   "fondo": "habitacion",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "fundido",
+   "resalta": [
+    "perdóname",
+    "estar"
+   ],
+   "cam": {
+    "x": 820,
+    "y": 1150,
+    "z": 1.5
+   },
+   "cam2": {
+    "x": 930,
+    "y": 1040,
+    "z": 2.3
+   },
+   "mus": "foso",
+   "tono": "rgba(255,150,70,.18)",
+   "props": [
+    {
+     "k": "cobija",
+     "x": -60,
+     "y": 1330,
+     "w": 600,
+     "h": 105,
+     "c": "#3B6BA8",
+     "capa": "frente"
+    },
+    {
+     "k": "puerta",
+     "x": 960,
+     "y": 1500,
+     "abierta": 1
+    }
+   ],
+   "actores": [
+    {
+     "id": "n",
+     "p": "nino",
+     "x": 470,
+     "y": 1470,
+     "pose": {
+      "rot": 1.5708,
+      "ai": [
+       0.05,
+       0.05
+      ],
+      "ad": [
+       0.08,
+       0.1
+      ]
+     },
+     "cara": "dormido"
+    },
+    {
+     "id": "p",
+     "p": "ernesto",
+     "cambia": {
+      "pelo": {
+       "c": "#2B1D16",
+       "e": "corto"
+      },
+      "barba": 0.5,
+      "barbaC": "#2B1D16",
+      "lentes": false,
+      "ropa": {
+       "t": "camisa",
+       "c": "#4A5A6E",
+       "c2": "#3A4656"
+      },
+      "pantalon": {
+       "c": "#2E3440"
+      },
+      "zapatos": "#2A2018"
+     },
+     "y": 1500,
+     "v": 1,
+     "x": 960,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "cansado",
+     "mira": [
+      -1,
+      0.5
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "cara": "triste",
+       "pose": "relajado"
+      }
+     ]
+    }
+   ],
+   "globos": [
+    {
+     "de": "p",
+     "t": "Perdóname por no estar.",
+     "s": 1,
+     "at": 0.55,
+     "piensa": true
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "say": "Doble turno, años y años… para que tú no tuvieras que hacerlo. Y nunca se quejó.",
+   "fondo": "calle",
+   "fondoOpc": {
+    "luz": "amanecer"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "Doble",
+    "turno",
+    "tú"
+   ],
+   "cam": {
+    "x": 600,
+    "y": 1080,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 640,
+    "y": 1060,
+    "z": 1.5
+   },
+   "mus": "menor",
+   "props": [
+    {
+     "k": "calendario",
+     "x": 830,
+     "y": 1200,
+     "s_": 0.75,
+     "de": 0,
+     "a": 11,
+     "curva": 1.3
+    }
+   ],
+   "actores": [
+    {
+     "id": "p",
+     "p": "ernesto",
+     "cambia": {
+      "pelo": {
+       "c": "#2B1D16",
+       "e": "corto"
+      },
+      "barba": 0.5,
+      "barbaC": "#2B1D16",
+      "lentes": false,
+      "ropa": {
+       "t": "camisa",
+       "c": "#4A5A6E",
+       "c2": "#3A4656"
+      },
+      "pantalon": {
+       "c": "#2E3440"
+      },
+      "zapatos": "#2A2018"
+     },
+     "y": 1500,
+     "v": 1,
+     "x": 200,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "cansado",
+     "acc": [
+      {
+       "r": 0,
+       "x": 620,
+       "dur": 3.5
+      },
+      {
+       "r": 0,
+       "barba": 0.9,
+       "dur": 4
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "DOBLE TURNO",
+     "x": 540,
+     "y": 1640,
+     "s": 0,
+     "at": 0.2,
+     "lleno": true,
+     "size": 54
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.4
+    },
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.4
+    },
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.9,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Hoy eres tú el que llega tarde.",
+   "fondo": "calle",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "corte",
+   "resalta": [
+    "tú",
+    "tarde"
+   ],
+   "cam": {
+    "x": 620,
+    "y": 1080,
+    "z": 1.4
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1060,
+    "z": 1.7
+   },
+   "mus": "menor",
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 1000,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "cansado",
+     "acc": [
+      {
+       "r": 0,
+       "x": 560,
+       "dur": 2.4
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "r": 0.2,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Y una noche, sin darte cuenta, te paras en la puerta de tu hijo… y por fin lo entiendes.",
+   "fondo": "habitacion",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "fundido",
+   "resalta": [
+    "puerta",
+    "entiendes"
+   ],
+   "cam": {
+    "x": 700,
+    "y": 1150,
+    "z": 1.3
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.75,
+     "cam": {
+      "x": 950,
+      "y": 1020,
+      "z": 2.5
+     },
+     "dur": 1.4
+    }
+   ],
+   "mus": "mayor",
+   "nivel": 0.9,
+   "props": [
+    {
+     "k": "cobija",
+     "x": -60,
+     "y": 1330,
+     "w": 600,
+     "h": 105,
+     "c": "#3B6BA8",
+     "capa": "frente"
+    },
+    {
+     "k": "puerta",
+     "x": 960,
+     "y": 1500,
+     "abierta": 1
+    }
+   ],
+   "actores": [
+    {
+     "id": "n",
+     "p": "nino",
+     "cambia": {
+      "ropa": {
+       "t": "playera",
+       "c": "#7FD6A8",
+       "c2": "#FFFFFF"
+      },
+      "pelo": {
+       "c": "#2B1D16",
+       "e": "rizado"
+      }
+     },
+     "x": 470,
+     "y": 1470,
+     "pose": {
+      "rot": 1.5708,
+      "ai": [
+       0.05,
+       0.05
+      ],
+      "ad": [
+       0.08,
+       0.1
+      ]
+     },
+     "cara": "dormido"
+    },
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 960,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "cansado",
+     "mira": [
+      -1,
+      0.4
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "cara": "triste"
+      },
+      {
+       "s": 0,
+       "at": 0.9,
+       "cara": "feliz"
+      }
+     ]
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "say": "Él nunca te lo dijo. Díselo tú… hoy.",
+   "fondo": "sala",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "corte",
+   "resalta": [
+    "Díselo",
+    "hoy"
+   ],
+   "mus": "mayor",
+   "nivel": 1.1,
+   "split": {
+    "arriba": {
+     "x": 300,
+     "y": 1040,
+     "z": 2.6
+    },
+    "abajo": {
+     "x": 1300,
+     "y": 1040,
+     "z": 2.6
+    }
+   },
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 300,
+     "y": 1500,
+     "v": 0.3,
+     "dir": 1,
+     "pose": "telefono",
+     "obj": "telefono",
+     "cara": "triste",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "cara": "feliz"
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "p": "ernesto",
+     "x": 1300,
+     "y": 1500,
+     "v": 0.3,
+     "dir": -1,
+     "pose": "telefono",
+     "obj": "telefono",
+     "cara": "sorpresa",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.5,
+       "cara": "muyfeliz"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.5
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "say": "¿Qué le dirías hoy a tu papá?",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Qué le dirías hoy",
+    "a tu papá?"
+   ],
+   "resalta": [
+    "papá"
+   ]
+  }
+ ],
+ "post": "Tu papá nunca te lo dijo… pero lo pensaba cada noche.\n\nSe iba antes de que despertaras y volvía cuando ya dormías. Tú creciste pensando que no le importabas. Pero cada noche se paraba en tu puerta y pensaba: perdóname por no estar.\n\nHoy eres tú el que llega tarde… y por fin lo entiendes.\n\n¿Qué le dirías hoy a tu papá?",
+ "hashtags": [
+  "#Historias",
+  "#Papá",
+  "#Familia"
+ ],
+ "sources": [],
+ "nota": "Historia emocional ficticia (Radar #8): sin datos reales que verificar.",
+ "redes_textos": {
+  "facebook": "Tu papá nunca te lo dijo… pero lo pensaba cada noche.\n\nSe iba antes de que despertaras y volvía cuando ya dormías. Tú creciste pensando que no le importabas. Pero cada noche se paraba en tu puerta y pensaba: perdóname por no estar.\n\nHoy eres tú el que llega tarde… y por fin lo entiendes.\n\n¿Qué le dirías hoy a tu papá?\n\n#Historias #Papá #Familia",
+  "instagram": "Tu papá nunca te lo dijo… pero lo pensaba cada noche.\nHoy eres tú el que llega tarde, y por fin lo entiendes.\n¿Qué le dirías hoy a tu papá?\n#Historias #Papá #Familia",
+  "youtube": {
+   "titulo": "Lo que tu papá pensaba cada noche y nunca te dijo #Shorts",
+   "descripcion": "Se iba antes de que despertaras y volvía cuando ya dormías. Una historia de un minuto para todos los papás que trabajan doble turno.\n¿Qué le dirías hoy a tu papá?\n#Papá #Familia #Historias"
+  },
+  "tiktok": "Tu papá nunca te lo dijo… pero lo pensaba cada noche. ¿Qué le dirías hoy? #papá #familia #historias"
+ }
+}

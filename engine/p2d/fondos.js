@@ -264,4 +264,36 @@ F.pista = (g, t, o) => { cielo(g, -1600, -800, 4400, 1600, o.luz || 'noche', t);
   const gr = g.createLinearGradient(0, 1206, 0, 2400); gr.addColorStop(0, '#3A3A40'); gr.addColorStop(1, '#1E1E22'); g.fillStyle = gr; g.fillRect(-1600, 1206, 4400, 1300);
   const sl = ((t * (o.vel || 0)) % 300); for (let x = -1600 - sl; x < 2800; x += 300) rect(g, x, 1640, 150, 12, 'rgba(255,255,255,.35)', 4);
   for (let x = -1600 - sc; x < 2800; x += 120) { rect(g, x, 1860, 60, 26, '#D9452B'); rect(g, x + 60, 1860, 60, 26, '#F4F1EA'); } };
+
+// --- Agregados 12 dic 2026 (agente IR): cerro (Tepeyac: piedras, nopales y matorral), rosas, tilma (con imagen que aparece) y resplandor ---
+F.cerro = (g, t, o) => { cielo(g, -1600, -800, 4400, 1900, o.luz || 'amanecer', t);
+  g.fillStyle = '#8A6A48'; for (let x = -1600; x < 2800; x += 560) { g.beginPath(); g.ellipse(x + 200, 1140, 520, 200, 0, Math.PI, 0); g.fill(); }
+  g.fillStyle = '#9C7A52'; g.beginPath(); g.moveTo(-900, 1180); g.quadraticCurveTo(540, 380, 2000, 1180); g.fill();
+  const gr = g.createLinearGradient(0, 1100, 0, 2400); gr.addColorStop(0, '#A8845A'); gr.addColorStop(1, '#5E4630'); g.fillStyle = gr; g.fillRect(-1600, 1100, 4400, 1300);
+  for (let k = 0; k < 14; k++) { const x = -800 + k * 230 + rnd(k) * 80, y = 1150 + rnd(k + 3) * 40; ell(g, x, y, 40 + rnd(k) * 40, 22 + rnd(k + 1) * 14, k % 2 ? '#6E5A48' : '#7E6A56'); }
+  const nopal = (x, y, s) => { g.save(); g.translate(x, y); g.scale(s, s); g.fillStyle = '#4E7A3E'; [[0, -60, 34, 60, 0], [-38, -150, 26, 48, -0.4], [36, -140, 28, 50, 0.35], [0, -200, 22, 40, 0.1]].forEach(([a, b, w, h, r]) => { g.beginPath(); g.ellipse(a, b, w, h, r, 0, 7); g.fill(); });
+    g.fillStyle = 'rgba(255,255,255,.35)'; for (let k = 0; k < 10; k++) circ(g, -40 + rnd(k + x) * 80, -220 + rnd(k + 2) * 200, 2.2, 'rgba(255,255,230,.5)'); g.restore(); };
+  for (const [x, s] of [[-420, 1.1], [180, 0.8], [1060, 1.0], [1500, 1.2], [2100, 0.9]]) nopal(x, 1500, s);
+  for (let k = 0; k < 22; k++) { const x = -900 + k * 170 + rnd(k + 9) * 60; for (let j = 0; j < 5; j++) seg(g, x, 1500, x - 30 + j * 15, 1440 - rnd(k + j) * 40, 4, '#6B5A34'); }
+  luzCalida(g, 540, 700, 1200, 0.25); };
+PR.rosas = (g, o, t, r, ctx) => { const n = o.n || 9, w = o.w || 360, t0 = o.brota ? ctx.at(o.brota) : -99;
+  for (let k = 0; k < n; k++) { const x = -w / 2 + (k + 0.5) * w / n + (rnd(k) - 0.5) * 24, h = 70 + rnd(k + 4) * 90, p = ease(cl((t - t0 - k * 0.12) / 0.5, 0, 1)); if (p <= 0) continue;
+    g.save(); g.translate(x, 0); g.scale(p, p); seg(g, 0, 0, (rnd(k) - 0.5) * 20, -h, 6, '#3E6B3A'); ell(g, 10, -h * 0.5, 18, 8, '#4E8A44', 0.5); ell(g, -10, -h * 0.35, 16, 7, '#4E8A44', -0.5);
+    g.translate((rnd(k) - 0.5) * 20, -h); circ(g, 0, 0, 26, '#B8142E'); circ(g, 0, -2, 19, '#D42A44'); g.strokeStyle = '#8A0E22'; g.lineWidth = 3.5; g.beginPath(); g.arc(0, -2, 11, 0.3, 4.8); g.stroke(); g.beginPath(); g.arc(2, -3, 5, 1, 5.5); g.stroke(); g.restore(); } };
+PR.resplandor = (g, o, t) => { const R = o.radio || 360; luzCalida(g, 0, 0, R * 2.2, 0.9, 'rgba(255,225,150,.75)'); g.save(); g.rotate(t * 0.15); for (let k = 0; k < 24; k++) { g.rotate(Math.PI / 12); g.fillStyle = `rgba(255,214,120,${0.18 + 0.12 * Math.sin(t * 2 + k)})`; g.beginPath(); g.moveTo(-14, 0); g.lineTo(14, 0); g.lineTo(0, -R * (0.8 + 0.3 * rnd(k))); g.fill(); } g.restore(); circ(g, 0, 0, R * 0.22, 'rgba(255,245,215,.9)'); };
+PR.tilma = (g, o, t, r, ctx) => { const W = 420, H = 640; const ta = o.abre ? t - ctx.at(o.abre) : -1, ti = o.imagen ? t - ctx.at(o.imagen) : -1;
+  // tela de ayate (fibra de maguey) con la costura al centro
+  rect(g, -W / 2, -H, W, H, '#D9C7A2', 14); g.strokeStyle = 'rgba(120,95,60,.16)'; g.lineWidth = 2; for (let y = -H + 10; y < 0; y += 9) { g.beginPath(); g.moveTo(-W / 2 + 6, y); g.lineTo(W / 2 - 6, y + 3); g.stroke(); }
+  seg(g, 0, -H + 6, 0, -6, 3, 'rgba(110,85,55,.45)'); g.strokeStyle = '#B9A47C'; g.lineWidth = 6; g.beginPath(); g.roundRect(-W / 2, -H, W, H, 14); g.stroke();
+  if (ti > 0) { const p = cl(ti / 1.6, 0, 1); g.save(); g.globalAlpha = p; g.translate(0, -H / 2 + 10);
+    for (let k = 0; k < 40; k++) { const a = k / 40 * Math.PI * 2; seg(g, Math.cos(a) * 120, Math.sin(a) * 200, Math.cos(a) * 170, Math.sin(a) * 262, 5, '#E7B53C'); }
+    g.fillStyle = 'rgba(242,193,78,.55)'; g.beginPath(); g.ellipse(0, 0, 135, 225, 0, 0, 7); g.fill();
+    g.fillStyle = '#D98A8A'; g.beginPath(); g.moveTo(-34, -120); g.lineTo(34, -120); g.lineTo(58, 170); g.lineTo(-58, 170); g.fill();  // túnica
+    g.fillStyle = '#2F7F78'; g.beginPath(); g.moveTo(0, -178); g.quadraticCurveTo(-72, -120, -78, 180); g.lineTo(-40, 180); g.quadraticCurveTo(-36, -60, 0, -140); g.quadraticCurveTo(36, -60, 40, 180); g.lineTo(78, 180); g.quadraticCurveTo(72, -120, 0, -178); g.fill();  // manto
+    for (let k = 0; k < 12; k++) { const sx = (k % 2 ? 1 : -1) * (48 + rnd(k) * 20), sy = -120 + k * 24; circ(g, sx, sy, 3.5, '#F2D27A'); }
+    ell(g, -4, -136, 20, 25, '#C48A66', -0.2); rect(g, -10, -40, 20, 40, '#E9C9A8', 8);  // rostro y manos juntas
+    g.fillStyle = '#2A2A30'; g.beginPath(); g.ellipse(0, 196, 70, 22, 0, 0, Math.PI); g.fill(); g.restore();
+    if (ti < 1.2) { g.save(); g.globalAlpha = 1 - ti / 1.2; luzCalida(g, 0, -H / 2, 600, 0.9, 'rgba(255,240,200,.9)'); g.restore(); } }
+  if (ta > 0) for (let k = 0; k < 16; k++) { const x = -150 + rnd(k) * 300 + (rnd(k + 2) - 0.5) * 120 * ta, y = Math.min(-H * 0.5 + 700 * ta * ta + rnd(k + 5) * 80, (o.piso || 120) - rnd(k) * 20);
+    g.save(); g.translate(x, y); g.rotate(ta * (2 + rnd(k) * 3)); circ(g, 0, 0, 22, '#B8142E'); circ(g, 0, -2, 15, '#D42A44'); ell(g, 18, 8, 14, 6, '#4E8A44', 0.4); g.restore(); } };
 })();

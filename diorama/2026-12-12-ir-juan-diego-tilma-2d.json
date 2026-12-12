@@ -1,0 +1,950 @@
+{
+ "id": "2026-12-12-ir-juan-diego-tilma-2d",
+ "titulo": "Juan Diego y la tilma: la historia del 12 de diciembre",
+ "plantilla": "personas",
+ "marca": "impulso",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-3Hz",
+ "voice": "em_alex",
+ "speed": 1.16,
+ "pausaFrase": 0.3,
+ "pausaEscena": 0.35,
+ "inicio": 0.2,
+ "cola": 2.6,
+ "gancho": "Empezó con un indígena\nque <em>nadie creyó</em>",
+ "gancho_dur": 2.3,
+ "scenes": [
+  {
+   "say": "Hoy millones la visitan… y todo empezó con un indígena al que nadie le creyó.",
+   "fondo": "pueblo",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "subY": 1600,
+   "resalta": [
+    "millones",
+    "nadie"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1060,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 620,
+    "y": 1020,
+    "z": 1.5
+   },
+   "mus": "menor",
+   "nivel": 0.8,
+   "props": [
+    {
+     "k": "foquitos",
+     "x": -300,
+     "y": 520,
+     "w": 1700
+    },
+    {
+     "k": "cartel",
+     "t": "12 DE DICIEMBRE",
+     "x": 560,
+     "y": 760,
+     "size": 44,
+     "r": 0.2
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "sofia",
+     "x": 120,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "feliz",
+     "acc": [
+      {
+       "r": 0,
+       "x": 520,
+       "dur": 4
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "p": "ernesto",
+     "x": -120,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "neutral",
+     "acc": [
+      {
+       "r": 0,
+       "x": 300,
+       "dur": 4.5
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "p": "nino",
+     "x": 330,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "muyfeliz",
+     "acc": [
+      {
+       "r": 0,
+       "x": 720,
+       "dur": 4
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "p": "ana",
+     "x": 620,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "feliz",
+     "acc": [
+      {
+       "r": 0,
+       "x": 980,
+       "dur": 4.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "r": 0.2,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Diciembre de mil quinientos treinta y uno. Juan Diego cruzaba el Tepeyac.",
+   "fondo": "cerro",
+   "fondoOpc": {
+    "luz": "amanecer"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "1531",
+    "Tepeyac"
+   ],
+   "cam": {
+    "x": 500,
+    "y": 1080,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 640,
+    "y": 1100,
+    "z": 1.45
+   },
+   "mus": "menor",
+   "props": [
+    {
+     "k": "cartel",
+     "t": "TEPEYAC · 1531",
+     "x": 560,
+     "y": 980,
+     "size": 52,
+     "r": 0.1
+    }
+   ],
+   "actores": [
+    {
+     "id": "j",
+     "p": "daniel",
+     "cambia": {
+      "piel": "#A8704A",
+      "pelo": {
+       "c": "#141010",
+       "e": "corto"
+      },
+      "ropa": {
+       "t": "camisa",
+       "c": "#EDE6D6",
+       "c2": "#EDE6D6"
+      },
+      "pantalon": {
+       "c": "#E2D9C4"
+      },
+      "zapatos": "#6B4A2E",
+      "barba": 0.25,
+      "barbaC": "#141010"
+     },
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "x": 150,
+     "pose": "pie",
+     "cara": "neutral",
+     "acc": [
+      {
+       "r": 0,
+       "x": 720,
+       "dur": 5
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Cuenta la tradición que ahí una señora le habló… y le pidió una capilla.",
+   "fondo": "cerro",
+   "fondoOpc": {
+    "luz": "amanecer"
+   },
+   "trans": "corte",
+   "resalta": [
+    "tradición",
+    "capilla"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1060,
+    "z": 1.4
+   },
+   "cam2": {
+    "x": 520,
+    "y": 1100,
+    "z": 1.7
+   },
+   "mus": "mayor",
+   "nivel": 0.9,
+   "tono": "rgba(255,200,110,.22)",
+   "props": [
+    {
+     "k": "resplandor",
+     "x": 700,
+     "y": 760,
+     "radio": 300,
+     "r": 0.1
+    }
+   ],
+   "actores": [
+    {
+     "id": "j",
+     "p": "daniel",
+     "cambia": {
+      "piel": "#A8704A",
+      "pelo": {
+       "c": "#141010",
+       "e": "corto"
+      },
+      "ropa": {
+       "t": "camisa",
+       "c": "#EDE6D6",
+       "c2": "#EDE6D6"
+      },
+      "pantalon": {
+       "c": "#E2D9C4"
+      },
+      "zapatos": "#6B4A2E",
+      "barba": 0.25,
+      "barbaC": "#141010"
+     },
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "x": 420,
+     "pose": "pie",
+     "cara": "sorpresa",
+     "mira": [
+      1,
+      -1
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.4,
+       "pose": "manos_cabeza",
+       "dur": 0.4
+      },
+      {
+       "s": 0,
+       "at": 0.8,
+       "pose": "pie",
+       "cara": "feliz"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "r": 0.3,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Fue con el obispo, fray Juan de Zumárraga. Y el obispo… no le creyó.",
+   "fondo": "pueblo",
+   "fondoOpc": {
+    "luz": "atardecer"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "obispo",
+    "creyó"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1080,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 600,
+    "y": 1060,
+    "z": 1.6
+   },
+   "mus": "foso",
+   "actores": [
+    {
+     "id": "j",
+     "p": "daniel",
+     "cambia": {
+      "piel": "#A8704A",
+      "pelo": {
+       "c": "#141010",
+       "e": "corto"
+      },
+      "ropa": {
+       "t": "camisa",
+       "c": "#EDE6D6",
+       "c2": "#EDE6D6"
+      },
+      "pantalon": {
+       "c": "#E2D9C4"
+      },
+      "zapatos": "#6B4A2E",
+      "barba": 0.25,
+      "barbaC": "#141010"
+     },
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "x": 360,
+     "pose": "pie",
+     "cara": "feliz",
+     "habla": true,
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.5,
+       "cara": "triste",
+       "pose": "encoger"
+      }
+     ]
+    },
+    {
+     "id": "o",
+     "p": "ernesto",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#24202C",
+       "c2": "#7A3B8A"
+      },
+      "lentes": false,
+      "pelo": {
+       "c": "#9A948C",
+       "e": "calvo"
+      },
+      "barba": 0
+     },
+     "x": 780,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "neutral",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "brazos_cruzados",
+       "cara": "concentrado"
+      }
+     ]
+    }
+   ],
+   "globos": [
+    {
+     "de": "o",
+     "t": "Tráeme una señal.",
+     "s": 1,
+     "at": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Le pidió una prueba. Y lo que pasó después… nadie lo esperaba.",
+   "fondo": "pueblo",
+   "fondoOpc": {
+    "luz": "atardecer"
+   },
+   "trans": "corte",
+   "resalta": [
+    "prueba",
+    "nadie"
+   ],
+   "cam": {
+    "x": 380,
+    "y": 1080,
+    "z": 1.6
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.3,
+     "cam": {
+      "x": 370,
+      "y": 1010,
+      "z": 2.8
+     },
+     "dur": 0.9
+    }
+   ],
+   "mus": "foso",
+   "nivel": 1,
+   "actores": [
+    {
+     "id": "j",
+     "p": "daniel",
+     "cambia": {
+      "piel": "#A8704A",
+      "pelo": {
+       "c": "#141010",
+       "e": "corto"
+      },
+      "ropa": {
+       "t": "camisa",
+       "c": "#EDE6D6",
+       "c2": "#EDE6D6"
+      },
+      "pantalon": {
+       "c": "#E2D9C4"
+      },
+      "zapatos": "#6B4A2E",
+      "barba": 0.25,
+      "barbaC": "#141010"
+     },
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "x": 380,
+     "pose": "pie",
+     "cara": "triste",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "cara": "determinado",
+       "pose": "puno"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "En la cima del cerro, entre piedras y nopales… habían brotado rosas. En diciembre.",
+   "fondo": "cerro",
+   "fondoOpc": {
+    "luz": "dia"
+   },
+   "trans": "fundido",
+   "resalta": [
+    "rosas",
+    "diciembre"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1120,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 640,
+    "y": 1200,
+    "z": 1.7
+   },
+   "mus": "mayor",
+   "nivel": 1,
+   "props": [
+    {
+     "k": "rosas",
+     "x": 720,
+     "y": 1500,
+     "n": 9,
+     "w": 340,
+     "brota": {
+      "s": 0,
+      "at": 0.6
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "j",
+     "p": "daniel",
+     "cambia": {
+      "piel": "#A8704A",
+      "pelo": {
+       "c": "#141010",
+       "e": "corto"
+      },
+      "ropa": {
+       "t": "camisa",
+       "c": "#EDE6D6",
+       "c2": "#EDE6D6"
+      },
+      "pantalon": {
+       "c": "#E2D9C4"
+      },
+      "zapatos": "#6B4A2E",
+      "barba": 0.25,
+      "barbaC": "#141010"
+     },
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "x": 440,
+     "pose": "pie",
+     "cara": "neutral",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.7,
+       "cara": "sorpresa",
+       "mira": [
+        1,
+        0.6
+       ]
+      },
+      {
+       "s": 1,
+       "at": 0.1,
+       "pose": "manos_cabeza",
+       "cara": "muyfeliz"
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "EN DICIEMBRE",
+     "x": 540,
+     "y": 1640,
+     "s": 1,
+     "at": 0.2,
+     "lleno": true,
+     "size": 54
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.65,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Las guardó en su tilma… y corrió con el obispo.",
+   "fondo": "cerro",
+   "fondoOpc": {
+    "luz": "dia"
+   },
+   "trans": "corte",
+   "resalta": [
+    "tilma",
+    "corrió"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.4
+   },
+   "cam2": {
+    "x": 700,
+    "y": 1100,
+    "z": 1.4
+   },
+   "mus": "mayor",
+   "actores": [
+    {
+     "id": "j",
+     "p": "daniel",
+     "cambia": {
+      "piel": "#A8704A",
+      "pelo": {
+       "c": "#141010",
+       "e": "corto"
+      },
+      "ropa": {
+       "t": "camisa",
+       "c": "#EDE6D6",
+       "c2": "#EDE6D6"
+      },
+      "pantalon": {
+       "c": "#E2D9C4"
+      },
+      "zapatos": "#6B4A2E",
+      "barba": 0.25,
+      "barbaC": "#141010"
+     },
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "x": 420,
+     "pose": "agachado",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "pie"
+      },
+      {
+       "s": 1,
+       "at": 0.0,
+       "x": 1150,
+       "corre": true,
+       "dur": 1.3
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "rosas",
+     "x": 560,
+     "y": 1500,
+     "n": 7,
+     "w": 260,
+     "hasta": {
+      "s": 0,
+      "at": 0.6
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Abrió la tilma. Cayeron las rosas… y en la tela apareció la imagen de la Virgen.",
+   "fondo": "pueblo",
+   "fondoOpc": {
+    "luz": "atardecer"
+   },
+   "trans": "corte",
+   "resalta": [
+    "tilma",
+    "Virgen"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1100,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1040,
+    "z": 1.6
+   },
+   "mus": "mayor",
+   "nivel": 1.15,
+   "props": [
+    {
+     "k": "tilma",
+     "x": 560,
+     "y": 1380,
+     "piso": 110,
+     "abre": {
+      "s": 1,
+      "at": 0.0
+     },
+     "imagen": {
+      "s": 2,
+      "at": 0.4
+     }
+    }
+   ],
+   "flash": {
+    "s": 2,
+    "at": 0.5
+   },
+   "tiembla": {
+    "s": 2,
+    "at": 0.5
+   },
+   "actores": [
+    {
+     "id": "j",
+     "p": "daniel",
+     "cambia": {
+      "piel": "#A8704A",
+      "pelo": {
+       "c": "#141010",
+       "e": "corto"
+      },
+      "ropa": {
+       "t": "camisa",
+       "c": "#EDE6D6",
+       "c2": "#EDE6D6"
+      },
+      "pantalon": {
+       "c": "#E2D9C4"
+      },
+      "zapatos": "#6B4A2E",
+      "barba": 0.25,
+      "barbaC": "#141010"
+     },
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "x": 280,
+     "pose": "pie",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.6,
+       "cara": "sorpresa",
+       "mira": [
+        1,
+        -0.6
+       ]
+      }
+     ]
+    },
+    {
+     "id": "o",
+     "p": "ernesto",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#24202C",
+       "c2": "#7A3B8A"
+      },
+      "lentes": false,
+      "pelo": {
+       "c": "#9A948C",
+       "e": "calvo"
+      },
+      "barba": 0
+     },
+     "x": 800,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "brazos_cruzados",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.6,
+       "pose": "agachado",
+       "cara": "sorpresa"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 2,
+     "at": 0.5,
+     "g": 0.8
+    },
+    {
+     "k": "tambor",
+     "s": 2,
+     "at": 0.5,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Casi quinientos años después, esa tilma sigue en la Basílica. Y Juan Diego hoy es santo.",
+   "fondo": "pueblo",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "tilma",
+    "santo"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1060,
+    "z": 1.4
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1100,
+    "z": 1.25
+   },
+   "mus": "mayor",
+   "props": [
+    {
+     "k": "foquitos",
+     "x": -300,
+     "y": 520,
+     "w": 1700
+    },
+    {
+     "k": "tilma",
+     "x": 560,
+     "y": 1180,
+     "s_": 0.7,
+     "imagen": {
+      "r": -5
+     }
+    }
+   ],
+   "chips": [
+    {
+     "t": "SANTO · 2002",
+     "x": 540,
+     "y": 1650,
+     "s": 1,
+     "at": 0.3,
+     "lleno": true,
+     "size": 56
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "sofia",
+     "x": 200,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "feliz",
+     "mira": [
+      1,
+      -1
+     ]
+    },
+    {
+     "id": "c",
+     "p": "nino",
+     "x": 340,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "sorpresa",
+     "mira": [
+      1,
+      -1
+     ]
+    },
+    {
+     "id": "b",
+     "p": "ernesto",
+     "x": 900,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "feliz",
+     "mira": [
+      -1,
+      -1
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.4,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Al que nadie le creyó… hoy lo recuerdan millones. ¿Alguna vez has ido a la Basílica?",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Alguna vez has ido",
+    "a la Basílica?"
+   ],
+   "resalta": [
+    "millones"
+   ]
+  }
+ ],
+ "post": "Hoy millones la visitan… y todo empezó con un indígena al que nadie le creyó.\n\nDiciembre de 1531, cerro del Tepeyac. Cuenta la tradición que Juan Diego fue con el obispo Juan de Zumárraga y no le creyó. Le pidió una señal: rosas en la cima del cerro, en pleno invierno. Al abrir su tilma, apareció la imagen de la Virgen.\n\nEsa tilma sigue en la Basílica, y Juan Diego fue canonizado en 2002.\n\n¿Alguna vez has ido a la Basílica?",
+ "hashtags": [
+  "#VirgenDeGuadalupe",
+  "#JuanDiego",
+  "#12DeDiciembre"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Juan_Diego",
+  "https://opusdei.org/es/article/historia-virgen-guadalupe-mexico",
+  "https://www.vatican.va/content/john-paul-ii/es/homilies/2002/documents/hf_jp-ii_hom_20020731_canonization-mexico.html"
+ ],
+ "nota": "Relato de tradición (se dice «cuenta la tradición»). 1531, Tepeyac, Zumárraga pide señal, rosas en la cima, imagen en la tilma: Wikipedia y Opus Dei coinciden. Tilma conservada en la Basílica (Wikipedia; Opus Dei: «todavía hoy se conserva»). Canonización 31 jul 2002 (Vaticano y Wikipedia).",
+ "redes_textos": {
+  "facebook": "Hoy millones la visitan… y todo empezó con un indígena al que nadie le creyó.\n\nDiciembre de 1531, cerro del Tepeyac. Cuenta la tradición que Juan Diego fue con el obispo Juan de Zumárraga y no le creyó. Le pidió una señal: rosas en la cima del cerro, en pleno invierno. Al abrir su tilma, apareció la imagen de la Virgen.\n\nEsa tilma sigue en la Basílica, y Juan Diego fue canonizado en 2002.\n\n¿Alguna vez has ido a la Basílica?\n\n#VirgenDeGuadalupe #JuanDiego #12DeDiciembre",
+  "instagram": "Hoy millones la visitan… y empezó con un indígena al que nadie le creyó.\nRosas en diciembre, una tilma y una imagen que sigue ahí casi 500 años después.\n¿Alguna vez has ido a la Basílica?\n#VirgenDeGuadalupe #JuanDiego #12DeDiciembre",
+  "youtube": {
+   "titulo": "Juan Diego y la tilma: lo que pasó el 12 de diciembre de 1531 #Shorts",
+   "descripcion": "Nadie le creyó a Juan Diego… hasta que abrió su tilma frente al obispo. La historia de la Virgen de Guadalupe en menos de un minuto.\n#VirgenDeGuadalupe #JuanDiego #Guadalupe"
+  },
+  "tiktok": "Nadie le creyó a Juan Diego… hasta que abrió su tilma. ¿Has ido a la Basílica? #virgendeguadalupe #juandiego #12dediciembre"
+ }
+}
