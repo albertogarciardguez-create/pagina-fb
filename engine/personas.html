@@ -137,7 +137,8 @@ function grado(sc) {  // luz de cine: viñeta y tono
 
 // ---------- cierre de marca ----------
 let logo = null;
-function carnero(x, y, s, t) {  // mascota de Impulso Real: carnero con bufanda naranja (diseño original)
+const G0 = g;
+function carnero(x, y, s, t, g = G0) {  // mascota de Impulso Real: carnero con bufanda naranja (diseño original)
   g.save(); g.translate(x, y); g.scale(s, s); g.translate(0, Math.sin(t * 2.4) * 5);
   const lana = '#F3EEE4', lanaS = '#DCD4C6', cara = '#4E413C', cuerno = '#C9965A';
   // cola de la bufanda que ondea

@@ -333,4 +333,10 @@ PR.arbolito = (g, o, t) => { const h = o.h || 220; rect(g, -10, -24, 20, 24, '#4
   if (o.velas !== false) for (let k = 0; k < 7; k++) { const y = -40 - (k % 3) * h * 0.25 - 20, x = (k % 2 ? 1 : -1) * (h * (0.26 - (k % 3) * 0.07)) * (0.5 + 0.5 * rnd(k)); rect(g, x - 3, y - 14, 6, 14, '#F4EFD8', 2); const fl = 0.8 + 0.2 * Math.sin(t * 13 + k * 2.3);
     luzCalida(g, x, y - 20, 50, 0, `rgba(255,200,110,${0.5 * fl})`); ell(g, x, y - 22, 4.5, 9 * fl, '#FFD45A'); } };
 PR.cruz = (g, o) => { const c = o.c || '#5A4630'; rect(g, -9, -150, 18, 150, c, 3); rect(g, -48, -118, 96, 16, c, 3); ell(g, 0, 0, 60, 14, 'rgba(30,22,16,.6)'); };
+// Mascota de IR como personaje (13 dic 2026, Impulso Real 2.0): el carnero con bufanda naranja del cierre, de pie en el piso.
+//   {"k": "carnero", "x", "y": 1500, "s_": 0.8, "lupa": true (investigador), "senala": [x, y] (flecha corta hacia ese punto, relativa al prop)}
+PR.carnero = (g, o, t) => { if (!window.carnero) return; window.carnero(0, -250, 1, t, g);
+  if (o.lupa) { g.save(); g.translate(165, -250 + Math.sin(t * 2.4) * 5); g.rotate(-0.5); g.strokeStyle = '#2A2A2E'; g.lineWidth = 16; g.beginPath(); g.moveTo(0, 40); g.lineTo(0, 150); g.stroke();
+    g.lineWidth = 12; g.strokeStyle = '#E8552B'; g.beginPath(); g.arc(0, -20, 60, 0, 7); g.stroke(); g.fillStyle = 'rgba(200,230,255,.35)'; g.fill(); g.restore(); }
+  if (o.senala) { const [ax, ay] = o.senala; g.strokeStyle = '#E8552B'; g.lineWidth = 10; g.lineCap = 'round'; const k = 0.5 + 0.1 * Math.sin(t * 6); g.beginPath(); g.moveTo(140, -200); g.lineTo(140 + (ax - 140) * k, -200 + (ay + 200) * k); g.stroke(); } };
 })();

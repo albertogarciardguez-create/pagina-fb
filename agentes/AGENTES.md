@@ -24,6 +24,10 @@ Columnas: A Fecha (AAAA-MM-DD) · B Hora (HH:MM, Ciudad Juárez) · C Página (`
 - Nunca pongas tokens ni llaves en el repositorio, en la hoja ni en mensajes. Los secretos viven solo en GitHub.
 - Clona con `git clone --depth 30 https://github.com/albertogarciardguez-create/pagina-fb ~/pagina-fb` (tiempo de espera generoso) y corre `bash setup.sh` antes de generar.
 
+## 🟧 IMPULSO REAL 2.0 (desde el 14 dic 2026, 07:00) — para Impulso Real manda sobre todo lo de abajo
+
+Alberto emitió el 13 dic el «Mandato permanente de Dirección General · Impulso Real 2.0». **El agente IR sigue `agentes/IR-2.0.md`**: medio digital («Entiende el mundo. Descubre lo que hay detrás.») con dinero, negocios, curiosidades, noticias explicadas e historias; 6 publicaciones diarias en Facebook (07:30, 09:30, 12:30 reel, 15:30, 18:30 reel, 20:30 reel); autorización automática con retención de lo delicado; franquicias; puntaje de temas; control diario en `agentes/ir-control/` y reporte semanal con benchmark los domingos. Del PLAN 8 DIC se conservan la plantilla 2D, las voces, la lista de retención y las reglas de YouTube. Señor Fútbol sigue con `SF-2.0.md`.
+
 ## 🟩 SEÑOR FÚTBOL 2.0 (desde el 13 dic 2026) — para Señor Fútbol manda sobre todo lo de abajo
 
 Alberto emitió el 12 dic el Mandato «Señor Fútbol 2.0» con sus anexos 00 y 01. **El agente SF sigue `agentes/SF-2.0.md`**: 8 publicaciones diarias en Facebook (2 reels + imágenes), autorización automática (retiene lo delicado), mezcla editorial más amplia (no solo Liga MX), puntaje de temas, control diario en `agentes/sf-control/` con el Panel profesional y reporte semanal los domingos. Del PLAN 8 DIC se conservan la plantilla 2D de los reels, los juegos y las voces. Impulso Real sigue igual.
