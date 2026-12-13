@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-13-sf-femenil-rayadas-final-rival",
+ "kicker": "LIGA MX FEMENIL · SEMIFINALES",
+ "texto": "Rayadas ya está en la final. Mañana sale su rival: <em>América o Pumas.</em>",
+ "dibujo": [
+  {
+   "k": "camiseta",
+   "color": "#0B2341",
+   "franja": "#FFFFFF",
+   "nombre": "Rayadas",
+   "x": 0.28
+  },
+  {
+   "k": "trofeo",
+   "x": 0.5
+  },
+  {
+   "k": "camiseta",
+   "color": "#8A8781",
+   "nombre": "¿?",
+   "x": 0.72
+  }
+ ],
+ "pregunta": "¿A quién quieres en la final?",
+ "post": "Rayadas ya está en la final de la Liga MX Femenil… y mañana sale su rival.\n\nMonterrey eliminó a Chivas: 1-1 en la ida en el Akron y 1-0 en la vuelta, con penal de Lucía García al 60' (global 2-1). La otra semifinal, América vs Pumas, quedó 2-2 en la ida; la vuelta es mañana lunes en el Estadio Banorte y con el empate avanza América por su posición en la tabla.\n\n¿A quién quieres en la final: América o Pumas?",
+ "hashtags": [
+  "#LigaMXFemenil",
+  "#Rayadas",
+  "#FútbolFemenil"
+ ],
+ "sources": [
+  "https://www.tudn.com/futbol-femenino/liga-mx-femenil/monterrey-supera-a-chivas-y-se-instala-en-la-final-de-la-liga-mx-femenil",
+  "https://www.clarosports.com/futbol/futbol-femenil/final-liga-mx-femenil-2026-al-momento-como-se-juega-cuando-y-donde-ver-en-vivo/",
+  "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17621071/liga-femenil-final-horarios-fechas-apertura-2026",
+  "verificado 2026-12-13 09:30 (Ciudad Juárez)"
+ ],
+ "pagina": "senorfutbol"
+}

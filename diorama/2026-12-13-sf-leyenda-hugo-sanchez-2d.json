@@ -1,0 +1,855 @@
+{
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-2Hz",
+ "voice": "em_alex",
+ "speed": 1.1,
+ "pausaFrase": 0.3,
+ "pausaEscena": 0.35,
+ "inicio": 0.2,
+ "cola": 2.6,
+ "gancho_dur": 2.3,
+ "id": "2026-12-13-sf-leyenda-hugo-sanchez-2d",
+ "titulo": "Hugo Sánchez: estudió para dentista y fue cinco veces goleador de España",
+ "kind": "leyenda",
+ "gancho": "Estudió para <em>dentista</em>…",
+ "scenes": [
+  {
+   "say": "Estudió para dentista… y fue cinco veces goleador de España.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.6
+   },
+   "resalta": [
+    "dentista",
+    "cinco",
+    "España"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.9
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.35
+   },
+   "mus": "foso",
+   "nivel": 0.9,
+   "props": [
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 950,
+     "t": "5 VECES GOLEADOR",
+     "size": 46,
+     "c": "#B5E12F",
+     "tc": "#121212",
+     "s": 0,
+     "at": 0.55
+    }
+   ],
+   "actores": [
+    {
+     "id": "h",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F4F4F0",
+       "c2": "#D9D9D9",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#F4F4F0",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "peinado"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 540,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.55,
+       "pose": "celebrar",
+       "cara": "grito",
+       "dur": 0.3
+      },
+      {
+       "s": 0,
+       "at": 0.55,
+       "salto": 70,
+       "dur": 0.6
+      }
+     ]
+    }
+   ],
+   "flash": {
+    "s": 0,
+    "at": 0.55
+   },
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.53,
+     "g": 0.6
+    },
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.58,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Mil novecientos setenta y seis. Hugo Sánchez debuta con Pumas… mientras estudia Odontología en la UNAM.",
+   "fondo": "escuela",
+   "trans": "barrido",
+   "resalta": [
+    "Pumas",
+    "Odontología",
+    "UNAM"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1200,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1060,
+    "z": 1.8
+   },
+   "mus": "menor",
+   "nivel": 0.9,
+   "props": [
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 900,
+     "t": "1976 · CIUDAD DE MÉXICO",
+     "size": 42,
+     "c": "#B5E12F",
+     "tc": "#121212",
+     "s": 0,
+     "at": 0.05
+    }
+   ],
+   "actores": [
+    {
+     "id": "h",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#0B2A5B",
+       "c2": "#C9A227"
+      },
+      "pantalon": {
+       "c": "#0B2A5B",
+       "corto": true
+      },
+      "medias": "#0B2A5B",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "peinado"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 540,
+     "y": 1500,
+     "pose": "sentado_frente",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.4,
+       "pose": "escribir",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "En mil novecientos ochenta y uno se va a España: Atlético de Madrid.",
+   "fondo": "calle",
+   "trans": "barrido",
+   "resalta": [
+    "España",
+    "Atlético"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1150,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 700,
+    "y": 1120,
+    "z": 1.55
+   },
+   "mus": "menor",
+   "props": [
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 880,
+     "t": "1981 · MADRID",
+     "size": 46,
+     "c": "#D0202E",
+     "tc": "#FFFFFF",
+     "s": 0,
+     "at": 0.3
+    },
+    {
+     "k": "maleta",
+     "x": 620,
+     "y": 1500,
+     "c": "#6B4A2E"
+    }
+   ],
+   "actores": [
+    {
+     "id": "h",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#2B2B33",
+       "c2": "#F4F4F0"
+      },
+      "pantalon": {
+       "c": "#2B2B33"
+      },
+      "medias": "#D0202E",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "peinado"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 200,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "r": 0,
+       "x": 540,
+       "dur": 1.6
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "En la temporada ochenta y cuatro, ochenta y cinco… es el máximo goleador de toda la liga.",
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "porteriaX": 1300,
+    "puntoX": 1040
+   },
+   "trans": "corte",
+   "resalta": [
+    "máximo",
+    "goleador"
+   ],
+   "cam": {
+    "x": 760,
+    "y": 1150,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 1000,
+    "y": 1150,
+    "z": 1.6
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "cartel",
+     "x": 760,
+     "y": 860,
+     "t": "PICHICHI #1 · 84-85",
+     "size": 44,
+     "c": "#D0202E",
+     "tc": "#FFFFFF",
+     "s": 0,
+     "at": 0.6
+    },
+    {
+     "k": "balon",
+     "x": 900,
+     "y": 1500,
+     "radio": 24,
+     "capa": "frente",
+     "s": 0,
+     "at": 0.3,
+     "sinPop": true,
+     "gira": 14,
+     "mov": {
+      "s": 0,
+      "at": 0.45,
+      "x": 1335,
+      "y": 1380,
+      "dur": 0.35,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "h",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#D0202E",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B2A5A",
+       "corto": true
+      },
+      "medias": "#D0202E",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "peinado"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 820,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.42,
+       "pose": "patear",
+       "dur": 0.15
+      },
+      {
+       "s": 0,
+       "at": 0.65,
+       "pose": "celebrar",
+       "cara": "grito",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#2A2F3A",
+       "c2": "#B5E12F"
+      }
+     },
+     "x": 1270,
+     "y": 1500,
+     "v": 0.85,
+     "dir": -1,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "pose": "lanzarse_izq",
+       "salto": 80,
+       "dur": 0.45
+      }
+     ]
+    }
+   ],
+   "flash": {
+    "s": 0,
+    "at": 0.55
+   },
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.45,
+     "g": 0.6
+    },
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Y en mil novecientos ochenta y cinco cruza la ciudad… firma con el Real Madrid.",
+   "fondo": "tunel",
+   "trans": "barrido",
+   "resalta": [
+    "cruza",
+    "Real",
+    "Madrid"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1200,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1040,
+    "z": 1.9
+   },
+   "mus": "mayor",
+   "nivel": 1.0,
+   "props": [
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 880,
+     "t": "1985 · REAL MADRID",
+     "size": 46,
+     "c": "#F4F4F0",
+     "tc": "#121212",
+     "s": 0,
+     "at": 0.5
+    }
+   ],
+   "actores": [
+    {
+     "id": "h",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F4F4F0",
+       "c2": "#D9D9D9",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#F4F4F0",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "peinado"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 180,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "r": 0,
+       "x": 540,
+       "dur": 1.8
+      },
+      {
+       "s": 0,
+       "at": 0.75,
+       "v": 0,
+       "pose": "puno",
+       "cara": "muyfeliz",
+       "dur": 0.4
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Ahí fue goleador tres temporadas seguidas.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 1
+   },
+   "trans": "corte",
+   "resalta": [
+    "tres",
+    "seguidas"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.4
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1060,
+    "z": 1.7
+   },
+   "mus": "mayor",
+   "nivel": 1.05,
+   "chips": [
+    {
+     "t": "85-86",
+     "x": 300,
+     "y": 760,
+     "s": 0,
+     "at": 0.3,
+     "lleno": true
+    },
+    {
+     "t": "86-87",
+     "x": 540,
+     "y": 760,
+     "s": 0,
+     "at": 0.5,
+     "lleno": true
+    },
+    {
+     "t": "87-88",
+     "x": 780,
+     "y": 760,
+     "s": 0,
+     "at": 0.7,
+     "lleno": true
+    }
+   ],
+   "actores": [
+    {
+     "id": "h",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F4F4F0",
+       "c2": "#D9D9D9",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#F4F4F0",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "peinado"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 540,
+     "y": 1500,
+     "pose": "celebrar",
+     "cara": "muyfeliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.3,
+       "salto": 50,
+       "dur": 0.5
+      },
+      {
+       "s": 0,
+       "at": 0.7,
+       "salto": 60,
+       "dur": 0.5
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.6
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.6
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.6
+    },
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.75,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Pero lo más loco vino en la ochenta y nueve, noventa. Treinta y ocho goles… todos a un solo toque.",
+   "fondo": "porteria_frente",
+   "trans": "fundido",
+   "resalta": [
+    "treinta",
+    "ocho",
+    "toque"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1150,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.8
+   },
+   "mus": "foso",
+   "nivel": 1.15,
+   "pausa": {
+    "s": 1,
+    "at": 0.0,
+    "hasta": {
+     "s": 1,
+     "at": 0.15
+    }
+   },
+   "props": [
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 900,
+     "t": "38 GOLES · 1 TOQUE",
+     "size": 48,
+     "c": "#B5E12F",
+     "tc": "#121212",
+     "s": 1,
+     "at": 0.3
+    }
+   ],
+   "chips": [
+    {
+     "t": "UN SOLO TOQUE",
+     "x": 540,
+     "y": 1650,
+     "s": 1,
+     "at": 0.75,
+     "lleno": true
+    }
+   ],
+   "actores": [
+    {
+     "id": "k",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#2A2F3A",
+       "c2": "#B5E12F"
+      }
+     },
+     "x": 540,
+     "y": 1500,
+     "pose": "portero_listo",
+     "cara": "asustado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.6,
+       "pose": "lanzarse_der",
+       "salto": 90,
+       "dur": 0.45
+      }
+     ]
+    }
+   ],
+   "flash": {
+    "s": 1,
+    "at": 0.65
+   },
+   "tiembla": {
+    "s": 1,
+    "at": 0.65
+   },
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.0,
+     "g": 0.6
+    },
+    {
+     "k": "patada",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.6
+    },
+    {
+     "k": "rugido",
+     "s": 1,
+     "at": 0.68,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "say": "Quinto título de goleo, Bota de Oro… y doscientos treinta y cuatro goles en la liga española.",
+   "fondo": "prensa",
+   "trans": "fundido",
+   "resalta": [
+    "Quinto",
+    "Oro",
+    "doscientos"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1050,
+    "z": 1.2
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1090,
+    "z": 1.4
+   },
+   "mus": "mayor",
+   "props": [
+    {
+     "k": "pantalla",
+     "x": 540,
+     "y": 860,
+     "titulo": "HUGO EN ESPAÑA",
+     "filas": [
+      [
+       "Títulos de goleo",
+       "5"
+      ],
+      [
+       "Bota de Oro",
+       "1989-90"
+      ],
+      [
+       "Goles en LaLiga",
+       "234"
+      ]
+     ],
+     "marca": 0,
+     "col": "#B5E12F",
+     "s": 0,
+     "at": 0.05,
+     "w": 780
+    },
+    {
+     "k": "trofeo",
+     "x": 820,
+     "y": 1500,
+     "s": 1,
+     "at": 0.2
+    }
+   ],
+   "actores": [
+    {
+     "id": "r",
+     "p": "periodista",
+     "x": 380,
+     "y": 1500,
+     "pose": "senalar",
+     "cara": "sorpresa",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "habla": true
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "¿Es Hugo Sánchez el mejor futbolista mexicano de la historia? El dentista que fue cinco veces goleador de España.",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Hugo es el mejor",
+    "futbolista mexicano?"
+   ],
+   "opts": [
+    "SÍ, EL MEJOR",
+    "HAY OTRO"
+   ]
+  }
+ ],
+ "post": "Estudió para dentista… y fue cinco veces goleador de España.\n\nHugo Sánchez debutó con Pumas en 1976 mientras estudiaba Odontología en la UNAM. En 1981 se fue al Atlético de Madrid y en la 84-85 fue el máximo goleador de LaLiga. En 1985 cruzó la ciudad al Real Madrid: goleador tres temporadas seguidas y, en la 89-90, 38 goles todos a un solo toque y la Bota de Oro. Cerró con 234 goles en la liga española.\n\n¿Es el mejor futbolista mexicano de la historia?",
+ "hashtags": [
+  "#FútbolMexicano",
+  "#HugoSánchez",
+  "#RealMadrid"
+ ],
+ "sources": [
+  "https://www.goal.com/it/notizie/hugo-sanchez-il-pentapichichi-acrobata-del-goal-e-il-record-di-38-reti-al-primo-tocco/blt623df65c0299fadf",
+  "https://www.fourfourtwo.com/features/who-hell-hugo-sanchez",
+  "https://footballbh.net/?p=477042",
+  "https://www.excelsior.com.mx/deportes/hugo-sanchez-tesis-odontologia-con-que-titulo-unam",
+  "verificado 2026-12-13 09:20 (Ciudad Juárez)"
+ ],
+ "redes_textos": {
+  "facebook": "Estudió para dentista… y fue cinco veces goleador de España.\n\nHugo Sánchez debutó con Pumas en 1976 mientras estudiaba Odontología en la UNAM. En 1981 se fue al Atlético de Madrid y en la 84-85 fue el máximo goleador de LaLiga. En 1985 cruzó la ciudad al Real Madrid: goleador tres temporadas seguidas y, en la 89-90, 38 goles todos a un solo toque y la Bota de Oro. Cerró con 234 goles en la liga española.\n\n¿Es el mejor futbolista mexicano de la historia?\n\n#FútbolMexicano #HugoSánchez #RealMadrid",
+  "instagram": "Estudió para dentista… y fue 5 veces goleador de España. 38 goles a un toque en la 89-90.\n¿El mejor mexicano de la historia?\n#HugoSánchez #FútbolMexicano #RealMadrid",
+  "youtube": {
+   "titulo": "Hugo Sánchez: estudió para dentista y fue 5 veces goleador de España #Shorts",
+   "descripcion": "De Pumas y la UNAM al Atlético y al Real Madrid: 5 títulos de goleo, 38 goles a un toque y Bota de Oro.\n#HugoSánchez #RealMadrid #FútbolMexicano"
+  },
+  "tiktok": "Estudió para dentista… y fue 5 veces goleador de España. ¿El mejor mexicano de la historia? #hugosanchez #futbolmexicano #realmadrid"
+ }
+}

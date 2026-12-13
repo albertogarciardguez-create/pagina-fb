@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-13-sf-trivia-unica-final-1987",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-13-sf-trivia-unica-final-1987.json",
+ "hora": "2026-12-13 11:30",
+ "redes": [
+  "facebook"
+ ],
+ "formato": "SF · Trivia (imagen)",
+ "tema": "Trivia: la única final Chivas–Cruz Azul (1986-87)",
+ "franquicia": "Adivina al Futbolista / El Dato del Día",
+ "objetivo": "conversación",
+ "puntaje_tema": 84,
+ "experimento": "trivia con respuesta escondida en el post (no en la imagen)"
+}

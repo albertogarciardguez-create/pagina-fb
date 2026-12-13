@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-13-sf-final-si-hay-empate",
+ "kicker": "FINAL · SI EL GLOBAL QUEDA EMPATADO",
+ "texto": "Dos tiempos extra de 15 minutos… y luego <em>penales.</em> La tabla no cuenta.",
+ "dibujo": [
+  {
+   "k": "reloj",
+   "x": 0.3
+  },
+  {
+   "k": "porteria",
+   "x": 0.62
+  },
+  {
+   "k": "balon",
+   "x": 0.62,
+   "y": 0.72,
+   "s": 0.5
+  }
+ ],
+ "pregunta": "¿Debería contar la tabla en la final?",
+ "post": "Si el global de la final queda empatado, no hay ventaja para nadie.\n\nEn la final no cuenta la posición en la tabla (Chivas terminó como superlíder) ni el gol de visitante. Si Chivas gana por un gol, el global queda empatado: dos tiempos extra de 15 minutos y, si sigue igual, penales.\n\n¿Debería contar la tabla en la final?",
+ "hashtags": [
+  "#LigaMX",
+  "#Chivas",
+  "#CruzAzul"
+ ],
+ "sources": [
+  "https://www.clarosports.com/futbol/liga-mx/chivas-o-cruz-azul-que-necesitan-para-ser-campeon-o-bicampeon-de-la-liga-mx/",
+  "https://www.aztecajalisco.com/deportes/que-pasa-si-chivas-y-cruz-azul-empatan-hoy-la-regla-que-cambia-en-la-gran-final/",
+  "verificado 2026-12-13 09:30 (Ciudad Juárez)"
+ ],
+ "pagina": "senorfutbol"
+}

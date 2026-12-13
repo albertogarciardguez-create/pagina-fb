@@ -1,0 +1,36 @@
+{
+ "id": "2026-12-14-sf-efemeride-toluca-2008",
+ "kicker": "UN DÍA COMO HOY · 14 DIC 2008",
+ "texto": "Toluca fue campeón del Apertura 2008 ante Cruz Azul en una tanda de penales que terminó <em>7-6.</em>",
+ "dibujo": [
+  {
+   "k": "camiseta",
+   "color": "#C8102E",
+   "nombre": "Toluca",
+   "x": 0.28
+  },
+  {
+   "k": "trofeo",
+   "x": 0.5
+  },
+  {
+   "k": "camiseta",
+   "color": "#1B3F8F",
+   "nombre": "Cruz Azul",
+   "x": 0.72
+  }
+ ],
+ "pregunta": "¿Te acuerdas de esa final?",
+ "post": "Un día como hoy, pero de 2008, Toluca fue campeón ante Cruz Azul… en penales.\n\nLa final del Apertura 2008 terminó empatada en el global y se fue a una tanda larga: 7-6 para Toluca.\n\n¿Te acuerdas de esa final?",
+ "hashtags": [
+  "#LigaMX",
+  "#Toluca",
+  "#CruzAzul"
+ ],
+ "sources": [
+  "https://espndeportes.espn.com/futbol/reporte/_/juegoId/259103",
+  "https://www.telemetro.com/futbol/2008/12/15/toluca-derrota-cruz-azul-mexico/2096543.html",
+  "verificado 2026-12-13 09:30 (Ciudad Juárez)"
+ ],
+ "pagina": "senorfutbol"
+}

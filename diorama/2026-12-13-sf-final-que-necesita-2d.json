@@ -1,0 +1,667 @@
+{
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-2Hz",
+ "voice": "em_alex",
+ "speed": 1.1,
+ "pausaFrase": 0.3,
+ "pausaEscena": 0.35,
+ "inicio": 0.2,
+ "cola": 2.6,
+ "gancho_dur": 2.3,
+ "id": "2026-12-13-sf-final-que-necesita-2d",
+ "titulo": "Final: lo que necesita cada uno",
+ "kind": "noticia",
+ "gancho": "Hoy se define\nel <em>campeón</em>",
+ "scenes": [
+  {
+   "say": "Hoy se define el campeón… y esto es lo que necesita cada uno.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.9
+   },
+   "resalta": [
+    "campeón",
+    "cada"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1000,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1080,
+    "z": 1.6
+   },
+   "mus": "foso",
+   "nivel": 1.0,
+   "props": [
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 700,
+     "t": "FINAL · VUELTA",
+     "size": 46,
+     "c": "#B5E12F",
+     "tc": "#121212",
+     "s": 0,
+     "at": 0.05
+    },
+    {
+     "k": "marcador",
+     "x": 540,
+     "y": 860,
+     "local": "CRUZ AZUL",
+     "visita": "CHIVAS",
+     "gl": 2,
+     "gv": 1,
+     "min": "IDA",
+     "cl": "#1B3F8F",
+     "cv": "#C8102E",
+     "s": 0,
+     "at": 0.5
+    }
+   ],
+   "actores": [
+    {
+     "id": "c",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#1B3F8F",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B3F8F",
+       "corto": true
+      },
+      "medias": "#1B3F8F",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "rizado"
+      },
+      "piel": "#B07A52"
+     },
+     "x": 330,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "brazos_cruzados",
+     "cara": "determinado"
+    },
+    {
+     "id": "g",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#C8102E",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B2A5A",
+       "corto": true
+      },
+      "medias": "#C8102E",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 760,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "puno",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "manos_cadera",
+       "cara": "concentrado",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.5
+    },
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "En la ida, Cruz Azul ganó dos a uno. Ibáñez lo volteó de chilena, al minuto ochenta y uno.",
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "porteriaX": 1300,
+    "puntoX": 1040
+   },
+   "trans": "barrido",
+   "resalta": [
+    "dos",
+    "chilena",
+    "ochenta"
+   ],
+   "cam": {
+    "x": 760,
+    "y": 1150,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 1020,
+    "y": 1150,
+    "z": 1.6
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "cartel",
+     "x": 760,
+     "y": 860,
+     "t": "IDA · 81' · 2-1",
+     "size": 44,
+     "c": "#1B3F8F",
+     "tc": "#FFFFFF",
+     "s": 1,
+     "at": 0.1
+    },
+    {
+     "k": "balon",
+     "x": 880,
+     "y": 1250,
+     "radio": 24,
+     "capa": "frente",
+     "s": 1,
+     "at": 0.3,
+     "gira": 14,
+     "mov": {
+      "s": 1,
+      "at": 0.45,
+      "x": 1335,
+      "y": 1360,
+      "dur": 0.4,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "i",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#1B3F8F",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B3F8F",
+       "corto": true
+      },
+      "medias": "#1B3F8F",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "peinado"
+      },
+      "piel": "#E3B48C"
+     },
+     "x": 860,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.35,
+       "pose": "patear",
+       "salto": 160,
+       "dur": 0.35
+      },
+      {
+       "s": 1,
+       "at": 0.75,
+       "pose": "celebrar",
+       "cara": "grito",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#2A2F3A",
+       "c2": "#B5E12F"
+      }
+     },
+     "x": 1270,
+     "y": 1500,
+     "v": 0.85,
+     "dir": -1,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.5,
+       "pose": "lanzarse_der",
+       "salto": 80,
+       "dur": 0.45
+      }
+     ]
+    }
+   ],
+   "flash": {
+    "s": 1,
+    "at": 0.55
+   },
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 1,
+     "at": 0.45,
+     "g": 0.6
+    },
+    {
+     "k": "rugido",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "say": "Chivas necesita ganar por dos goles en los noventa minutos. Si gana por uno, se va a tiempos extra.",
+   "fondo": "vestidor",
+   "trans": "fundido",
+   "resalta": [
+    "dos",
+    "noventa",
+    "extra"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.15
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.3
+   },
+   "mus": "menor",
+   "props": [
+    {
+     "k": "pantalla",
+     "x": 540,
+     "y": 1010,
+     "titulo": "LO QUE NECESITA CHIVAS",
+     "filas": [
+      [
+       "Gana por 2 o más",
+       "CAMPEÓN"
+      ],
+      [
+       "Gana por 1",
+       "TIEMPOS EXTRA"
+      ],
+      [
+       "Empata o pierde",
+       "SUBCAMPEÓN"
+      ]
+     ],
+     "marca": 0,
+     "col": "#C8102E",
+     "s": 0,
+     "at": 0.05,
+     "w": 720
+    }
+   ],
+   "actores": [
+    {
+     "id": "e",
+     "p": "entrenador",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#C8102E",
+       "c2": "#FFFFFF"
+      }
+     },
+     "x": 540,
+     "y": 1500,
+     "pose": "pensar",
+     "cara": "preocupado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "senalar",
+       "cara": "determinado",
+       "habla": true,
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "A Cruz Azul le basta empatar… y sería bicampeón.",
+   "fondo": "tunel",
+   "trans": "barrido",
+   "resalta": [
+    "empatar",
+    "bicampeón"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.15
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.3
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "pantalla",
+     "x": 540,
+     "y": 1010,
+     "titulo": "LO QUE NECESITA CRUZ AZUL",
+     "filas": [
+      [
+       "Gana o empata",
+       "BICAMPEÓN"
+      ],
+      [
+       "Pierde por 1",
+       "TIEMPOS EXTRA"
+      ]
+     ],
+     "marca": 0,
+     "col": "#3D7BFF",
+     "s": 0,
+     "at": 0.05,
+     "w": 720
+    }
+   ],
+   "actores": [
+    {
+     "id": "c",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#1B3F8F",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B3F8F",
+       "corto": true
+      },
+      "medias": "#1B3F8F",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "rizado"
+      },
+      "piel": "#B07A52"
+     },
+     "x": 200,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "r": 0,
+       "x": 540,
+       "dur": 1.6
+      },
+      {
+       "s": 0,
+       "at": 0.8,
+       "v": 0,
+       "pose": "puno",
+       "cara": "muyfeliz",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.8,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Pero ojo: Chivas fue superlíder… y aquí la tabla no cuenta. Tampoco el gol de visitante.",
+   "fondo": "prensa",
+   "trans": "corte",
+   "resalta": [
+    "superlíder",
+    "tabla",
+    "visitante"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1050,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1000,
+    "z": 1.6
+   },
+   "mus": "foso",
+   "nivel": 1.1,
+   "props": [
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 900,
+     "t": "LA TABLA NO CUENTA",
+     "size": 46,
+     "c": "#E5484D",
+     "tc": "#FFFFFF",
+     "s": 1,
+     "at": 0.2
+    }
+   ],
+   "actores": [
+    {
+     "id": "r",
+     "p": "periodista",
+     "x": 540,
+     "y": 1500,
+     "pose": "senalar",
+     "cara": "sorpresa",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "habla": true
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "encoger",
+       "cara": "preocupado",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "tiembla": {
+    "s": 1,
+    "at": 0.2
+   },
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Si el global queda empatado: dos tiempos extra de quince minutos… y luego, penales.",
+   "fondo": "porteria_frente",
+   "trans": "fundido",
+   "resalta": [
+    "empatado",
+    "quince",
+    "penales"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1150,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1120,
+    "z": 1.75
+   },
+   "mus": "foso",
+   "nivel": 1.15,
+   "pausa": {
+    "s": 0,
+    "at": 0.9
+   },
+   "chips": [
+    {
+     "t": "3-3 GLOBAL → PRÓRROGA",
+     "x": 540,
+     "y": 1650,
+     "s": 0,
+     "at": 0.3,
+     "lleno": true
+    }
+   ],
+   "actores": [
+    {
+     "id": "k",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#2A2F3A",
+       "c2": "#B5E12F"
+      }
+     },
+     "x": 540,
+     "y": 1500,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.85,
+       "pose": "lanzarse_izq",
+       "salto": 90,
+       "dur": 0.45
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.85,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "¿Remonta Chivas… o Cruz Azul es bicampeón? Y hoy en la noche: el dentista que fue goleador de España.",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Remonta Chivas",
+    "o bicampeón azul?"
+   ],
+   "opts": [
+    "REMONTA",
+    "BICAMPEÓN"
+   ]
+  }
+ ],
+ "post": "Hoy se define el campeón… y esto es lo que necesita cada uno.\n\nCruz Azul ganó la ida 2-1 (Castillo; Toro Fernández e Ibáñez de chilena). Chivas necesita ganar por 2 en los 90 minutos para ser campeón; si gana por 1, hay dos tiempos extra de 15 minutos y luego penales. A Cruz Azul le basta empatar para ser bicampeón. En la final no cuenta la posición en la tabla ni el gol de visitante. 8:07 pm del centro (7:07 pm en Juárez), Estadio Akron.\n\n¿Remonta Chivas o es bicampeón Cruz Azul?",
+ "hashtags": [
+  "#LigaMX",
+  "#Chivas",
+  "#CruzAzul"
+ ],
+ "sources": [
+  "https://www.clarosports.com/futbol/liga-mx/chivas-o-cruz-azul-que-necesitan-para-ser-campeon-o-bicampeon-de-la-liga-mx/",
+  "https://www.aztecajalisco.com/deportes/que-pasa-si-chivas-y-cruz-azul-empatan-hoy-la-regla-que-cambia-en-la-gran-final/",
+  "https://www.clarosports.com/futbol/liga-mx/una-chilena-rompe-la-resistencia-de-chivas-cruz-azul-toma-ventaja-en-la-final-del-apertura-2026/",
+  "https://www.latribuna.hn/2026/12/10/toros-fernandez-e-ibanez-avivan-el-sueno-de-bicampeonato-del-cruz-azul/",
+  "https://www.tudn.com/futbol/liga-mx/final-liga-mx-fechas-horarios-final-apertura-2026-chivas-y-cruz-azul",
+  "https://www.excelsior.com.mx/deportes/final-chivas-vs-cruz-azul-dias-horarios-y-canales-tv-confirmados",
+  "verificado 2026-12-13 09:20 (Ciudad Juárez)"
+ ],
+ "redes_textos": {
+  "facebook": "Hoy se define el campeón… y esto es lo que necesita cada uno.\n\nCruz Azul ganó la ida 2-1 (Castillo; Toro Fernández e Ibáñez de chilena). Chivas necesita ganar por 2 en los 90 minutos para ser campeón; si gana por 1, hay dos tiempos extra de 15 minutos y luego penales. A Cruz Azul le basta empatar para ser bicampeón. En la final no cuenta la posición en la tabla ni el gol de visitante. 8:07 pm del centro (7:07 pm en Juárez), Estadio Akron.\n\n¿Remonta Chivas o es bicampeón Cruz Azul?\n\n#LigaMX #Chivas #CruzAzul",
+  "instagram": "Hoy se define el campeón. Chivas necesita ganar por 2; a Cruz Azul le basta empatar. Si gana Chivas por 1: tiempos extra y penales.\n¿Remonta Chivas o bicampeón Cruz Azul?\n#LigaMX #Chivas #CruzAzul",
+  "youtube": {
+   "titulo": "Chivas vs Cruz Azul: lo que necesita cada uno para ser campeón #Shorts",
+   "descripcion": "Cruz Azul ganó la ida 2-1. Chivas necesita ganar por 2; si gana por 1, tiempos extra y penales. La tabla no cuenta.\n#LigaMX #Chivas #CruzAzul"
+  },
+  "tiktok": "Hoy se define el campeón: esto necesita cada uno. ¿Remonta Chivas o bicampeón Cruz Azul? #ligamx #chivas #cruzazul"
+ }
+}

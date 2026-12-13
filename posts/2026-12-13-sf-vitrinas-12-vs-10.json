@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-13-sf-vitrinas-12-vs-10",
+ "kicker": "CARA A CARA · TÍTULOS DE LIGA",
+ "texto": "Chivas va por la <em>13</em> (la última, en 2017). Cruz Azul, por la 11 y el bicampeonato.",
+ "dibujo": [
+  {
+   "k": "camiseta",
+   "color": "#C8102E",
+   "franja": "#FFFFFF",
+   "nombre": "Chivas",
+   "num": "12",
+   "x": 0.28
+  },
+  {
+   "k": "trofeo",
+   "x": 0.5
+  },
+  {
+   "k": "camiseta",
+   "color": "#1B3F8F",
+   "nombre": "Cruz Azul",
+   "num": "10",
+   "x": 0.72
+  }
+ ],
+ "pregunta": "¿Qué pesa más: la 13 o el bicampeonato?",
+ "post": "Chivas va por su título 13; Cruz Azul, por el 11.\n\nChivas tiene 12 ligas y la última fue el Clausura 2017 ante Tigres. Cruz Azul tiene 10: la última, el Clausura 2026 ante Pumas en CU, y hoy va por el bicampeonato.\n\n¿Qué pesa más: la 13 de Chivas o el bicampeonato de Cruz Azul?",
+ "hashtags": [
+  "#LigaMX",
+  "#Chivas",
+  "#CruzAzul"
+ ],
+ "sources": [
+  "https://www.excelsior.com.mx/deportes/final-inedita-torneos-cortos-chivas-vs-cruz-azul-por-titulo-apertura-2026",
+  "https://www.tudn.com/futbol/liga-mx/final-liga-mx-asi-era-el-mundo-la-ultima-vez-que-chivas-fue-campeon",
+  "https://www.record.com.mx/historia/cruz-azul-entra-al-club-de-los-10-titulos-tras-coronarse-en-ciudad-universitaria-2026052504050501459",
+  "https://www.tudn.com/futbol/liga-mx/final-pumas-vs-cruz-azul-resumen-resultado-y-goles-del-partido-de-la-liga-mx-en-ciudad-universitaria",
+  "verificado 2026-12-13 09:30 (Ciudad Juárez)"
+ ],
+ "pagina": "senorfutbol"
+}

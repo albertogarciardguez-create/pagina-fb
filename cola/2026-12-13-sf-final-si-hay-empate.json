@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-13-sf-final-si-hay-empate",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-13-sf-final-si-hay-empate.json",
+ "hora": "2026-12-13 20:30",
+ "redes": [
+  "facebook"
+ ],
+ "formato": "SF · Noticia (imagen)",
+ "tema": "Final: qué pasa si el global queda empatado",
+ "franquicia": "Señor Fútbol Informa / La Polémica del Día",
+ "objetivo": "descubrimiento",
+ "puntaje_tema": 81,
+ "experimento": "publicar durante el partido (segundo tiempo)"
+}

@@ -1,0 +1,37 @@
+{
+ "id": "2026-12-13-sf-trivia-unica-final-1987",
+ "kicker": "TRIVIA · ¿TE ACUERDAS?",
+ "texto": "Chivas y Cruz Azul solo se habían visto <em>una vez</em> en una final de liga. ¿Quién ganó?",
+ "dibujo": [
+  {
+   "k": "camiseta",
+   "color": "#C8102E",
+   "franja": "#FFFFFF",
+   "nombre": "Chivas",
+   "x": 0.28
+  },
+  {
+   "k": "trofeo",
+   "x": 0.5
+  },
+  {
+   "k": "camiseta",
+   "color": "#1B3F8F",
+   "nombre": "Cruz Azul",
+   "x": 0.72
+  }
+ ],
+ "pregunta": "¿Chivas o Cruz Azul? Respuesta en el post",
+ "post": "Chivas y Cruz Azul solo se habían visto una vez en una final de liga… ¿quién ganó?\n\nPiénsale antes de seguir leyendo 👇\n\n.\n.\n.\n\nFue en la temporada 1986-87. Cruz Azul ganó la ida 2-1 en el Azteca, pero Chivas ganó la vuelta 3-0 en el Jalisco (Quirarte y doblete de Yayo de la Torre) y fue campeón con global 4-2. Hoy, 39 años después, se vuelven a ver en una final.\n\n¿Le atinaste?",
+ "hashtags": [
+  "#LigaMX",
+  "#Chivas",
+  "#CruzAzul"
+ ],
+ "sources": [
+  "https://www.tudn.com/futbol/liga-mx/final-liga-mx-cruz-azul-vs-chivas-una-final-historica-que-se-repite-tras-39-anos",
+  "https://www.nmas.com.mx/deportes/cuando-fue-ultima-vez-jugo-cruz-azul-vs-chivas-final-liga-mx-asi-llegan-equipos/",
+  "verificado 2026-12-13 09:30 (Ciudad Juárez)"
+ ],
+ "pagina": "senorfutbol"
+}
