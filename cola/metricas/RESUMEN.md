@@ -1,4 +1,4 @@
-# Indicadores — actualizado 2026-12-12 08:56
+# Indicadores — actualizado 2026-12-13 09:11
 Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×comentarios + guardados + 0.5×reacciones (FB+IG+YT).
 
 ## Señor Fútbol
@@ -15,30 +15,31 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | SF · Liguilla | 0.2 | 11 |
 | SF · Polémica | 0.2 | 5 |
 | SF · Leyenda | 0.2 | 2 |
+| SF · Leyenda 2D | 0.2 | 2 |
 | SF · Trivia | 0.1 | 2 |
 | SF · Cuadrícula | 0.1 | 1 |
-| SF · Leyenda 2D | 0.1 | 1 |
 | SF · Pizarra F7 | 0.1 | 6 |
 | SF · Jugada 3D | 0.1 | 2 |
 | SF · Post foto | 0.0 | 11 |
-| SF · El día que | 0.0 | 1 |
 | SF · Noticia deportiva | 0.0 | 22 |
+| SF · El día que | 0.0 | 1 |
 | SF · El día que… | 0.0 | 2 |
 | SF · Pizarra 2D | 0.0 | 1 |
 | SF · Polémica 2D | 0.0 | 1 |
+| SF · La Trayectoria | 0.0 | 1 |
 
 ### Por hora
 
 | | Puntaje promedio | Publicaciones |
 |---|---|---|
 | 18:00 | 0.6 | 1 |
-| 13:15 | 0.5 | 23 |
+| 13:15 | 0.5 | 24 |
 | 20:30 | 0.2 | 5 |
-| 19:00 | 0.1 | 18 |
+| 19:00 | 0.1 | 19 |
 | 17:00 | 0.1 | 3 |
+| 11:30 | 0.1 | 7 |
 | 10:30 | 0.0 | 10 |
 | 17:30 | 0.0 | 6 |
-| 11:30 | 0.0 | 7 |
 | 15:30 | 0.0 | 7 |
 | 11:06 | 0.0 | 2 |
 | 16:15 | 0.0 | 1 |
@@ -49,11 +50,11 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 |---|---|---|
 | Tue | 0.5 | 13 |
 | Wed | 0.2 | 13 |
-| Thu | 0.1 | 14 |
-| Fri | 0.1 | 12 |
 | Mon | 0.1 | 12 |
 | Sun | 0.1 | 9 |
-| Sat | 0.1 | 10 |
+| Thu | 0.1 | 14 |
+| Fri | 0.1 | 12 |
+| Sat | 0.1 | 12 |
 
 ### Top 5 publicaciones
 | Publicación | Puntaje | FB | IG | YT |
@@ -77,27 +78,27 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | IR · Leyenda | 0.1 | 1 |
 | IR · ¿Qué pasaría si…? | 0.1 | 1 |
 | IR · Historia | 0.1 | 8 |
+| IR · Noticia del día | 0.0 | 15 |
 | IR · Historia estrella (papel) | 0.0 | 10 |
 | IR · Post foto | 0.0 | 10 |
 | IR · Tecnología | 0.0 | 1 |
-| IR · Noticia del día | 0.0 | 15 |
 | IR · Historia estrella (infografía) | 0.0 | 1 |
-| IR · Historia 2D | 0.0 | 3 |
-| IR · Historia estrella 2D | 0.0 | 3 |
+| IR · Historia 2D | 0.0 | 4 |
+| IR · Historia estrella 2D | 0.0 | 4 |
 
 ### Por hora
 
 | | Puntaje promedio | Publicaciones |
 |---|---|---|
 | 09:00 | 1.5 | 3 |
-| 12:00 | 0.4 | 17 |
+| 12:00 | 0.4 | 18 |
 | 11:30 | 0.1 | 1 |
+| 10:00 | 0.1 | 7 |
 | 07:30 | 0.1 | 4 |
 | 21:00 | 0.0 | 5 |
-| 20:00 | 0.0 | 18 |
-| 15:00 | 0.0 | 10 |
+| 20:00 | 0.0 | 19 |
 | 17:30 | 0.0 | 7 |
-| 10:00 | 0.0 | 7 |
+| 15:00 | 0.0 | 10 |
 | 17:15 | 0.0 | 1 |
 
 ### Por día
@@ -109,8 +110,8 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | Mon | 0.3 | 9 |
 | Fri | 0.0 | 12 |
 | Thu | 0.0 | 13 |
-| Sat | 0.0 | 9 |
 | Sun | 0.0 | 9 |
+| Sat | 0.0 | 11 |
 
 ### Top 5 publicaciones
 | Publicación | Puntaje | FB | IG | YT |
@@ -126,13 +127,13 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 |---|---|---|---|
 | senorfutbol | 2026-12-08-sf-polemica-roja-ambriz | 0.6 | 0 seguidores nuevos, 0 compartidos |
 | senorfutbol | 2026-12-09-sf-toluca-palmeiras-2d | 0.6 | 0 seguidores nuevos, 0 compartidos |
-| impulsoreal | 2026-12-05-ir-fe-viuda-aceite | 0.1 | 0 seguidores nuevos, 0 compartidos |
 | impulsoreal | 2026-12-06-ir-detras-san-nicolas | 0.1 | 0 seguidores nuevos, 0 compartidos |
+| impulsoreal | 2026-12-06-ir-estrella-zaqueo | 0.1 | 0 seguidores nuevos, 0 compartidos |
 
 ## Camino a monetizar
 | Página | Meta | Actual | Avance |
 |---|---|---|---|
-| SF | Facebook: 2,500 seguidores (hito) | 1,615 | 65 % |
+| SF | Facebook: 2,500 seguidores (hito) | 1,616 | 65 % |
 | SF | YouTube Fan funding / Shopping: 500 subs + 3,000,000 vistas Shorts/90 d | 0 subs · 0 vistas | 0 % subs · 0 % vistas |
 | SF | YouTube Anuncios (YPP): 1,000 subs + 10,000,000 vistas Shorts/90 d | 0 subs · 0 vistas | 0 % subs · 0 % vistas |
 | SF | TikTok Creator Rewards (México): 10,000 seguidores + 100,000 vistas/30 d (videos ≥1 min) | (TikTok no da datos por API: revisa TikTok Studio) | – |
@@ -146,7 +147,6 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 ## Seguidores (últimos días)
 | Día | SF FB | SF IG | IR FB | IR IG |
 |---|---|---|---|---|
-| 2026-12-05 | 1616 | – | 45 | – |
 | 2026-12-06 | 1616 | – | 46 | – |
 | 2026-12-07 | 1616 | – | 46 | – |
 | 2026-12-08 | 1617 | – | 46 | – |
@@ -154,3 +154,4 @@ Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×coment
 | 2026-12-10 | 1615 | – | 46 | – |
 | 2026-12-11 | 1615 | – | 46 | – |
 | 2026-12-12 | 1615 | – | 46 | – |
+| 2026-12-13 | 1616 | – | 46 | – |

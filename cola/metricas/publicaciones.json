@@ -1207,12 +1207,41 @@
   "tema": "Encuesta: ¿Chivas remonta o Pachuca aguanta?",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
-    "puntaje": 0.0
+    "vistas": 3,
+    "alcance": 0,
+    "reproducciones": 3,
+    "puntaje": 0.1
    }
   },
-  "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "puntaje": 0.1,
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 335,
+    "redes": {
+     "facebook": {
+      "vistas": 3,
+      "alcance": 0,
+      "reproducciones": 3,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 335,
+    "redes": {
+     "facebook": {
+      "vistas": 3,
+      "alcance": 0,
+      "reproducciones": 3,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-11-29-ir-post-efecto-compuesto": {
   "pagina": "impulsoreal",
@@ -1222,12 +1251,41 @@
   "tema": "Frase: Darren Hardy, El efecto compuesto",
   "redes": {
    "facebook": {
+    "vistas": 0,
+    "alcance": 0,
     "reproducciones": 0,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 330,
+    "redes": {
+     "facebook": {
+      "vistas": 0,
+      "alcance": 0,
+      "reproducciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 330,
+    "redes": {
+     "facebook": {
+      "vistas": 0,
+      "alcance": 0,
+      "reproducciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-11-29-sf-polemica-penales-america": {
   "pagina": "senorfutbol",
@@ -1248,7 +1306,42 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "reel",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 326,
+    "redes": {
+     "facebook": {
+      "reproducciones": 0,
+      "reproducciones_total": 0,
+      "seguidores": 0,
+      "seg_promedio_vistos": 0.0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 326,
+    "redes": {
+     "facebook": {
+      "reproducciones": 0,
+      "reproducciones_total": 0,
+      "seguidores": 0,
+      "seg_promedio_vistos": 0.0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-11-29-sf-noticia-1-edson-west-ham": {
   "pagina": "senorfutbol",
@@ -1258,12 +1351,41 @@
   "tema": "Mexicanos en Europa: Edson suma 3 titularidades seguidas con West Ham",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
-    "puntaje": 0.0
+    "vistas": 2,
+    "alcance": 0,
+    "reproducciones": 2,
+    "puntaje": 0.1
    }
   },
-  "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "puntaje": 0.1,
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 334,
+    "redes": {
+     "facebook": {
+      "vistas": 2,
+      "alcance": 0,
+      "reproducciones": 2,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 334,
+    "redes": {
+     "facebook": {
+      "vistas": 2,
+      "alcance": 0,
+      "reproducciones": 2,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-11-29-sf-noticia-3-mexico-femenil-mundial": {
   "pagina": "senorfutbol",
@@ -1273,12 +1395,41 @@
   "tema": "Selección Mexicana: México Femenil vuelve al Mundial (4-2 a Haití)",
   "redes": {
    "facebook": {
+    "vistas": 0,
+    "alcance": 0,
     "reproducciones": 0,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 328,
+    "redes": {
+     "facebook": {
+      "vistas": 0,
+      "alcance": 0,
+      "reproducciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 328,
+    "redes": {
+     "facebook": {
+      "vistas": 0,
+      "alcance": 0,
+      "reproducciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-11-29-ir-noticia-1-copa-davis": {
   "pagina": "impulsoreal",
@@ -1288,12 +1439,41 @@
   "tema": "España va a la final de la Copa Davis contra Italia",
   "redes": {
    "facebook": {
+    "vistas": 0,
+    "alcance": 0,
     "reproducciones": 0,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 335,
+    "redes": {
+     "facebook": {
+      "vistas": 0,
+      "alcance": 0,
+      "reproducciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 335,
+    "redes": {
+     "facebook": {
+      "vistas": 0,
+      "alcance": 0,
+      "reproducciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-11-29-ir-noticia-2-fil-guadalajara": {
   "pagina": "impulsoreal",
@@ -1303,12 +1483,41 @@
   "tema": "Abre la FIL de Guadalajara número 40",
   "redes": {
    "facebook": {
+    "vistas": 0,
+    "alcance": 0,
     "reproducciones": 0,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 328,
+    "redes": {
+     "facebook": {
+      "vistas": 0,
+      "alcance": 0,
+      "reproducciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 328,
+    "redes": {
+     "facebook": {
+      "vistas": 0,
+      "alcance": 0,
+      "reproducciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-11-29-sf-noticia-2-madrid-alaves": {
   "pagina": "senorfutbol",
@@ -1318,12 +1527,41 @@
   "tema": "LaLiga: Alavés le gana 2-1 al Madrid; Bellingham expulsado por fingir penal",
   "redes": {
    "facebook": {
+    "vistas": 0,
+    "alcance": 0,
     "reproducciones": 0,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 330,
+    "redes": {
+     "facebook": {
+      "vistas": 0,
+      "alcance": 0,
+      "reproducciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 330,
+    "redes": {
+     "facebook": {
+      "vistas": 0,
+      "alcance": 0,
+      "reproducciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-11-29-ir-fe-agar": {
   "pagina": "impulsoreal",
@@ -1344,7 +1582,42 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 333,
+    "redes": {
+     "facebook": {
+      "reproducciones": 0,
+      "reproducciones_total": 0,
+      "seguidores": 0,
+      "seg_promedio_vistos": 0.0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 333,
+    "redes": {
+     "facebook": {
+      "reproducciones": 0,
+      "reproducciones_total": 0,
+      "seguidores": 0,
+      "seg_promedio_vistos": 0.0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-11-29-sf-liguilla-semifinalistas": {
   "pagina": "senorfutbol",
@@ -1365,7 +1638,42 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "reel",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 332,
+    "redes": {
+     "facebook": {
+      "reproducciones": 0,
+      "reproducciones_total": 0,
+      "seguidores": 0,
+      "seg_promedio_vistos": 0.0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 332,
+    "redes": {
+     "facebook": {
+      "reproducciones": 0,
+      "reproducciones_total": 0,
+      "seguidores": 0,
+      "seg_promedio_vistos": 0.0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-11-29-ir-estrella-sueno-de-fuga": {
   "pagina": "impulsoreal",
@@ -1386,7 +1694,42 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 325,
+    "redes": {
+     "facebook": {
+      "reproducciones": 0,
+      "reproducciones_total": 0,
+      "seguidores": 0,
+      "seg_promedio_vistos": 0.0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 325,
+    "redes": {
+     "facebook": {
+      "reproducciones": 0,
+      "reproducciones_total": 0,
+      "seguidores": 0,
+      "seg_promedio_vistos": 0.0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-11-30-sf-noticia-1-arsenal-city": {
   "pagina": "senorfutbol",
@@ -1396,12 +1739,41 @@
   "tema": "Premier: Arsenal 2-2 City, sigue líder por 6",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
-    "puntaje": 0.0
+    "vistas": 2,
+    "alcance": 0,
+    "reproducciones": 2,
+    "puntaje": 0.1
    }
   },
-  "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "puntaje": 0.1,
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 310,
+    "redes": {
+     "facebook": {
+      "vistas": 2,
+      "alcance": 0,
+      "reproducciones": 2,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 310,
+    "redes": {
+     "facebook": {
+      "vistas": 2,
+      "alcance": 0,
+      "reproducciones": 2,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-11-30-sf-post-mejor-jugador-cuartos": {
   "pagina": "senorfutbol",
@@ -1411,12 +1783,41 @@
   "tema": "Completa la frase: el mejor jugador de los cuartos",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
-    "puntaje": 0.0
+    "vistas": 2,
+    "alcance": 0,
+    "reproducciones": 2,
+    "puntaje": 0.1
    }
   },
-  "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "puntaje": 0.1,
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 311,
+    "redes": {
+     "facebook": {
+      "vistas": 2,
+      "alcance": 0,
+      "reproducciones": 2,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 311,
+    "redes": {
+     "facebook": {
+      "vistas": 2,
+      "alcance": 0,
+      "reproducciones": 2,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-11-30-ir-historia-adviento": {
   "pagina": "impulsoreal",
@@ -1437,7 +1838,42 @@
    }
   },
   "puntaje": 2.1,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 309,
+    "redes": {
+     "facebook": {
+      "reproducciones": 3,
+      "reproducciones_total": 3,
+      "seguidores": 0,
+      "seg_promedio_vistos": 1.9,
+      "comentarios": 0,
+      "compartidos": 1,
+      "reacciones": 0,
+      "puntaje": 2.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 309,
+    "redes": {
+     "facebook": {
+      "reproducciones": 3,
+      "reproducciones_total": 3,
+      "seguidores": 0,
+      "seg_promedio_vistos": 1.9,
+      "comentarios": 0,
+      "compartidos": 1,
+      "reacciones": 0,
+      "puntaje": 2.1
+     }
+    }
+   }
+  }
  },
  "2026-11-30-ir-estrella-33-atacama": {
   "pagina": "impulsoreal",
@@ -1458,7 +1894,42 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 301,
+    "redes": {
+     "facebook": {
+      "reproducciones": 2,
+      "reproducciones_total": 2,
+      "seguidores": 0,
+      "seg_promedio_vistos": 1.5,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 301,
+    "redes": {
+     "facebook": {
+      "reproducciones": 2,
+      "reproducciones_total": 2,
+      "seguidores": 0,
+      "seg_promedio_vistos": 1.5,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-11-30-ir-noticia-1-huracanes-atlantico": {
   "pagina": "impulsoreal",
@@ -1468,12 +1939,41 @@
   "tema": "Temporada de huracanes del Atlántico cierra con un solo huracán",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
-    "puntaje": 0.0
+    "vistas": 2,
+    "alcance": 0,
+    "reproducciones": 2,
+    "puntaje": 0.1
    }
   },
-  "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "puntaje": 0.1,
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 311,
+    "redes": {
+     "facebook": {
+      "vistas": 2,
+      "alcance": 0,
+      "reproducciones": 2,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 311,
+    "redes": {
+     "facebook": {
+      "vistas": 2,
+      "alcance": 0,
+      "reproducciones": 2,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-11-30-ir-noticia-2-astronauta-pakistani": {
   "pagina": "impulsoreal",
@@ -1483,12 +1983,41 @@
   "tema": "Shenzhou-23 aterriza con el primer astronauta extranjero de Tiangong",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
+    "vistas": 1,
+    "alcance": 0,
+    "reproducciones": 1,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 304,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 304,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-11-30-sf-post-toluca-qatar-liguilla": {
   "pagina": "senorfutbol",
@@ -1498,12 +2027,41 @@
   "tema": "Toluca: quiénes irían a Qatar y quiénes juegan la vuelta vs Cruz Azul (pedido de Alberto)",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
-    "puntaje": 0.0
+    "vistas": 4,
+    "alcance": 0,
+    "reproducciones": 4,
+    "puntaje": 0.2
    }
   },
-  "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "puntaje": 0.2,
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 301,
+    "redes": {
+     "facebook": {
+      "vistas": 4,
+      "alcance": 0,
+      "reproducciones": 4,
+      "puntaje": 0.2
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 301,
+    "redes": {
+     "facebook": {
+      "vistas": 4,
+      "alcance": 0,
+      "reproducciones": 4,
+      "puntaje": 0.2
+     }
+    }
+   }
+  }
  },
  "2026-11-30-sf-liguilla-radiografia-semis": {
   "pagina": "senorfutbol",
@@ -1524,7 +2082,42 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "reel",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 308,
+    "redes": {
+     "facebook": {
+      "reproducciones": 3,
+      "reproducciones_total": 3,
+      "seguidores": 0,
+      "seg_promedio_vistos": 1.1,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 308,
+    "redes": {
+     "facebook": {
+      "reproducciones": 3,
+      "reproducciones_total": 3,
+      "seguidores": 0,
+      "seg_promedio_vistos": 1.1,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-11-30-ir-post-agradezco": {
   "pagina": "impulsoreal",
@@ -1534,12 +2127,41 @@
   "tema": "Completa la frase: lo que más agradezco de este año",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
+    "vistas": 1,
+    "alcance": 0,
+    "reproducciones": 1,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 306,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 306,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-11-30-sf-noticia-2-santi-banca-porto": {
   "pagina": "senorfutbol",
@@ -1549,12 +2171,41 @@
   "tema": "Santi Giménez, 90 min en la banca en el Porto 2-0 Sporting",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
-    "puntaje": 0.0
+    "vistas": 2,
+    "alcance": 0,
+    "reproducciones": 2,
+    "puntaje": 0.1
    }
   },
-  "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "puntaje": 0.1,
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 306,
+    "redes": {
+     "facebook": {
+      "vistas": 2,
+      "alcance": 0,
+      "reproducciones": 2,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 306,
+    "redes": {
+     "facebook": {
+      "vistas": 2,
+      "alcance": 0,
+      "reproducciones": 2,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-11-30-sf-el-dia-que-cuauhtemina": {
   "pagina": "senorfutbol",
@@ -1575,7 +2226,42 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "reel",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 302,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 3.1,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 302,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 3.1,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-11-30-sf-noticia-3-aguirre-valencia-osasuna": {
   "pagina": "senorfutbol",
@@ -1585,12 +2271,41 @@
   "tema": "LaLiga: Valencia de Aguirre 1-1 Osasuna, VAR anula gol al 88",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
-    "puntaje": 0.0
+    "vistas": 2,
+    "alcance": 0,
+    "reproducciones": 2,
+    "puntaje": 0.1
    }
   },
-  "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "puntaje": 0.1,
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 304,
+    "redes": {
+     "facebook": {
+      "vistas": 2,
+      "alcance": 0,
+      "reproducciones": 2,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 304,
+    "redes": {
+     "facebook": {
+      "vistas": 2,
+      "alcance": 0,
+      "reproducciones": 2,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-12-01-sf-noticia-2-man-united-wilcox": {
   "pagina": "senorfutbol",
@@ -1600,12 +2315,41 @@
   "tema": "Premier: Man United penúltimo, se va Wilcox",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
+    "vistas": 1,
+    "alcance": 0,
+    "reproducciones": 1,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 282,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 282,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-01-sf-noticia-3-america-antidoping": {
   "pagina": "senorfutbol",
@@ -1615,12 +2359,41 @@
   "tema": "América confirma resultado adverso antidopaje; falta muestra B",
   "redes": {
    "facebook": {
+    "vistas": 0,
+    "alcance": 0,
     "reproducciones": 0,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 286,
+    "redes": {
+     "facebook": {
+      "vistas": 0,
+      "alcance": 0,
+      "reproducciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 286,
+    "redes": {
+     "facebook": {
+      "vistas": 0,
+      "alcance": 0,
+      "reproducciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-01-ir-post-seneca-tiempo": {
   "pagina": "impulsoreal",
@@ -1630,12 +2403,41 @@
   "tema": "Séneca: no tenemos poco tiempo, perdemos mucho",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
+    "vistas": 1,
+    "alcance": 0,
+    "reproducciones": 1,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 282,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 282,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-01-ir-fe-elias": {
   "pagina": "impulsoreal",
@@ -1656,7 +2458,42 @@
    }
   },
   "puntaje": 2.1,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 285,
+    "redes": {
+     "facebook": {
+      "reproducciones": 2,
+      "reproducciones_total": 2,
+      "seguidores": 0,
+      "seg_promedio_vistos": 1.9,
+      "comentarios": 0,
+      "compartidos": 1,
+      "reacciones": 0,
+      "puntaje": 2.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 285,
+    "redes": {
+     "facebook": {
+      "reproducciones": 2,
+      "reproducciones_total": 2,
+      "seguidores": 0,
+      "seg_promedio_vistos": 1.9,
+      "comentarios": 0,
+      "compartidos": 1,
+      "reacciones": 0,
+      "puntaje": 2.1
+     }
+    }
+   }
+  }
  },
  "2026-12-01-ir-noticia-1-slopaganda": {
   "pagina": "impulsoreal",
@@ -1666,12 +2503,41 @@
   "tema": "Oxford elige «slopaganda» palabra del año 2026",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
-    "puntaje": 0.0
+    "vistas": 3,
+    "alcance": 0,
+    "reproducciones": 3,
+    "puntaje": 0.1
    }
   },
-  "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "puntaje": 0.1,
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 287,
+    "redes": {
+     "facebook": {
+      "vistas": 3,
+      "alcance": 0,
+      "reproducciones": 3,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 287,
+    "redes": {
+     "facebook": {
+      "vistas": 3,
+      "alcance": 0,
+      "reproducciones": 3,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-12-01-sf-post-bravos-le-urge": {
   "pagina": "senorfutbol",
@@ -1681,12 +2547,41 @@
   "tema": "Completa la frase: a Bravos le urge un…",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
+    "vistas": 1,
+    "alcance": 0,
+    "reproducciones": 1,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 287,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 287,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-01-sf-liguilla-previa-semis": {
   "pagina": "senorfutbol",
@@ -1707,7 +2602,42 @@
    }
   },
   "puntaje": 0.6,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "reel",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 284,
+    "redes": {
+     "facebook": {
+      "reproducciones": 2,
+      "reproducciones_total": 2,
+      "seguidores": 0,
+      "seg_promedio_vistos": 4.0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 1,
+      "puntaje": 0.6
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 284,
+    "redes": {
+     "facebook": {
+      "reproducciones": 2,
+      "reproducciones_total": 2,
+      "seguidores": 0,
+      "seg_promedio_vistos": 4.0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 1,
+      "puntaje": 0.6
+     }
+    }
+   }
+  }
  },
  "2026-12-01-sf-noticia-america-antidoping": {
   "pagina": "senorfutbol",
@@ -1728,7 +2658,42 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "reel",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 286,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 9.9,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 286,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 9.9,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-01-sf-polemica-ventaja-tabla": {
   "pagina": "senorfutbol",
@@ -1749,7 +2714,42 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "reel",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 278,
+    "redes": {
+     "facebook": {
+      "reproducciones": 2,
+      "reproducciones_total": 2,
+      "seguidores": 0,
+      "seg_promedio_vistos": 0.7,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 278,
+    "redes": {
+     "facebook": {
+      "reproducciones": 2,
+      "reproducciones_total": 2,
+      "seguidores": 0,
+      "seg_promedio_vistos": 0.7,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-12-01-ir-estrella-rut-noemi": {
   "pagina": "impulsoreal",
@@ -1770,7 +2770,42 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 277,
+    "redes": {
+     "facebook": {
+      "reproducciones": 0,
+      "reproducciones_total": 0,
+      "seguidores": 0,
+      "seg_promedio_vistos": 0.0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 277,
+    "redes": {
+     "facebook": {
+      "reproducciones": 0,
+      "reproducciones_total": 0,
+      "seguidores": 0,
+      "seg_promedio_vistos": 0.0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-01-ir-noticia-3-warren-buffett": {
   "pagina": "impulsoreal",
@@ -1780,12 +2815,41 @@
   "tema": "Muere Warren Buffett a los 96 años",
   "redes": {
    "facebook": {
+    "vistas": 0,
+    "alcance": 0,
     "reproducciones": 0,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 280,
+    "redes": {
+     "facebook": {
+      "vistas": 0,
+      "alcance": 0,
+      "reproducciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 280,
+    "redes": {
+     "facebook": {
+      "vistas": 0,
+      "alcance": 0,
+      "reproducciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-01-ir-noticia-2-tapia-coello-acapulco": {
   "pagina": "impulsoreal",
@@ -1795,12 +2859,41 @@
   "tema": "Tapia y Coello ganan el México Major en Acapulco",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
+    "vistas": 1,
+    "alcance": 0,
+    "reproducciones": 1,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 280,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 280,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-01-sf-noticia-1-mexico-sub17-argentina": {
   "pagina": "senorfutbol",
@@ -1810,12 +2903,41 @@
   "tema": "Mundial Sub-17: Argentina 4-1 México, eliminado",
   "redes": {
    "facebook": {
+    "vistas": 0,
+    "alcance": 0,
     "reproducciones": 0,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 286,
+    "redes": {
+     "facebook": {
+      "vistas": 0,
+      "alcance": 0,
+      "reproducciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 286,
+    "redes": {
+     "facebook": {
+      "vistas": 0,
+      "alcance": 0,
+      "reproducciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-02-ir-historia-te-para-tres": {
   "pagina": "impulsoreal",
@@ -1836,7 +2958,42 @@
    }
   },
   "puntaje": 2.5,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 261,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 2.1,
+      "comentarios": 0,
+      "compartidos": 1,
+      "reacciones": 1,
+      "puntaje": 2.5
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 261,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 2.1,
+      "comentarios": 0,
+      "compartidos": 1,
+      "reacciones": 1,
+      "puntaje": 2.5
+     }
+    }
+   }
+  }
  },
  "2026-12-02-sf-liguilla-pullas-semis": {
   "pagina": "senorfutbol",
@@ -1857,7 +3014,42 @@
    }
   },
   "puntaje": 0.7,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "reel",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 260,
+    "redes": {
+     "facebook": {
+      "reproducciones": 4,
+      "reproducciones_total": 4,
+      "seguidores": 0,
+      "seg_promedio_vistos": 3.4,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 1,
+      "puntaje": 0.7
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 260,
+    "redes": {
+     "facebook": {
+      "reproducciones": 4,
+      "reproducciones_total": 4,
+      "seguidores": 0,
+      "seg_promedio_vistos": 3.4,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 1,
+      "puntaje": 0.7
+     }
+    }
+   }
+  }
  },
  "2026-12-02-ir-post-venid-a-mi": {
   "pagina": "impulsoreal",
@@ -1867,12 +3059,41 @@
   "tema": "Mateo 11:28: Venid a mí los cansados",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
+    "vistas": 1,
+    "alcance": 0,
+    "reproducciones": 1,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 258,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 258,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-02-ir-noticia-1-amazon-ergo": {
   "pagina": "impulsoreal",
@@ -1882,12 +3103,41 @@
   "tema": "Amazon lanza Ergo, su modelo de IA abierto",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
-    "puntaje": 0.0
+    "vistas": 2,
+    "alcance": 0,
+    "reproducciones": 2,
+    "puntaje": 0.1
    }
   },
-  "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "puntaje": 0.1,
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 263,
+    "redes": {
+     "facebook": {
+      "vistas": 2,
+      "alcance": 0,
+      "reproducciones": 2,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 263,
+    "redes": {
+     "facebook": {
+      "vistas": 2,
+      "alcance": 0,
+      "reproducciones": 2,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-12-02-sf-noticia-3-messi-once-ideal-mls": {
   "pagina": "senorfutbol",
@@ -1897,12 +3147,41 @@
   "tema": "MLS: Messi al Once Ideal por tercer año y dos títulos de goleo seguidos (MLSsoccer, ESPN)",
   "redes": {
    "facebook": {
+    "vistas": 0,
+    "alcance": 0,
     "reproducciones": 0,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 256,
+    "redes": {
+     "facebook": {
+      "vistas": 0,
+      "alcance": 0,
+      "reproducciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 256,
+    "redes": {
+     "facebook": {
+      "vistas": 0,
+      "alcance": 0,
+      "reproducciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-02-sf-noticia-1-venta-leon-multipropiedad": {
   "pagina": "senorfutbol",
@@ -1912,12 +3191,41 @@
   "tema": "Liga MX: aprueban venta del León, se acaba la multipropiedad (ESPN, Excélsior)",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
-    "puntaje": 0.0
+    "vistas": 4,
+    "alcance": 0,
+    "reproducciones": 4,
+    "puntaje": 0.2
    }
   },
-  "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "puntaje": 0.2,
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 262,
+    "redes": {
+     "facebook": {
+      "vistas": 4,
+      "alcance": 0,
+      "reproducciones": 4,
+      "puntaje": 0.2
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 262,
+    "redes": {
+     "facebook": {
+      "vistas": 4,
+      "alcance": 0,
+      "reproducciones": 4,
+      "puntaje": 0.2
+     }
+    }
+   }
+  }
  },
  "2026-12-02-ir-estrella-33-atacama-2": {
   "pagina": "impulsoreal",
@@ -1938,7 +3246,42 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 253,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 0.5,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 253,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 0.5,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-02-sf-noticia-4-premier-resultados": {
   "pagina": "senorfutbol",
@@ -1948,12 +3291,41 @@
   "tema": "Premier: resultados de la jornada (Arsenal empata, City se acerca)",
   "redes": {
    "facebook": {
+    "vistas": 0,
+    "alcance": 0,
     "reproducciones": 0,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 257,
+    "redes": {
+     "facebook": {
+      "vistas": 0,
+      "alcance": 0,
+      "reproducciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 257,
+    "redes": {
+     "facebook": {
+      "vistas": 0,
+      "alcance": 0,
+      "reproducciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-02-sf-post-ida-toluca-cruz-azul": {
   "pagina": "senorfutbol",
@@ -1963,12 +3335,41 @@
   "tema": "Encuesta A/B: ¿quién gana la ida Toluca-Cruz Azul?",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
+    "vistas": 1,
+    "alcance": 0,
+    "reproducciones": 1,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 263,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 263,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-02-ir-noticia-2-quintonil-50best": {
   "pagina": "impulsoreal",
@@ -1978,12 +3379,41 @@
   "tema": "Quintonil, mejor restaurante mexicano en Latin America's 50 Best",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
+    "vistas": 1,
+    "alcance": 0,
+    "reproducciones": 1,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 256,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 256,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-02-sf-noticia-2-johan-vasquez-genoa-copa": {
   "pagina": "senorfutbol",
@@ -1993,12 +3423,41 @@
   "tema": "Mexicanos en Europa: Johan Vásquez titular, Genoa eliminado de la Copa Italia por el Inter (Sky, Goal)",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
+    "vistas": 1,
+    "alcance": 0,
+    "reproducciones": 1,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 258,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 258,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-02-sf-el-dia-que-sismo-lozano": {
   "pagina": "senorfutbol",
@@ -2019,7 +3478,42 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "reel",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 254,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 4.2,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 254,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 4.2,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-03-sf-noticia-2-real-madrid-golea-real-sociedad": {
   "pagina": "senorfutbol",
@@ -2029,12 +3523,41 @@
   "tema": "LaLiga: Real Madrid 4-0 Real Sociedad, llega a 36 puntos (Popticular, Yahoo Sports, ESPN)",
   "redes": {
    "facebook": {
+    "vistas": 0,
+    "alcance": 0,
     "reproducciones": 0,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 234,
+    "redes": {
+     "facebook": {
+      "vistas": 0,
+      "alcance": 0,
+      "reproducciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 234,
+    "redes": {
+     "facebook": {
+      "vistas": 0,
+      "alcance": 0,
+      "reproducciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-03-ir-fe-ana": {
   "pagina": "impulsoreal",
@@ -2055,7 +3578,42 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 237,
+    "redes": {
+     "facebook": {
+      "reproducciones": 2,
+      "reproducciones_total": 2,
+      "seguidores": 0,
+      "seg_promedio_vistos": 6.2,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 237,
+    "redes": {
+     "facebook": {
+      "reproducciones": 2,
+      "reproducciones_total": 2,
+      "seguidores": 0,
+      "seg_promedio_vistos": 6.2,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-12-03-sf-noticia-1-hormiga-banca-clasico": {
   "pagina": "senorfutbol",
@@ -2065,12 +3623,41 @@
   "tema": "Mexicanos en Europa: Hormiga González en la banca, Olympiacos 3-0 Panathinaikos (Claro Sports, Excélsior)",
   "redes": {
    "facebook": {
+    "vistas": 0,
+    "alcance": 0,
     "reproducciones": 0,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 238,
+    "redes": {
+     "facebook": {
+      "vistas": 0,
+      "alcance": 0,
+      "reproducciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 238,
+    "redes": {
+     "facebook": {
+      "vistas": 0,
+      "alcance": 0,
+      "reproducciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-03-sf-liguilla-gol-91-cruz-azul": {
   "pagina": "senorfutbol",
@@ -2091,7 +3678,42 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "reel",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 236,
+    "redes": {
+     "facebook": {
+      "reproducciones": 0,
+      "reproducciones_total": 0,
+      "seguidores": 0,
+      "seg_promedio_vistos": 0.0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 236,
+    "redes": {
+     "facebook": {
+      "reproducciones": 0,
+      "reproducciones_total": 0,
+      "seguidores": 0,
+      "seg_promedio_vistos": 0.0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-03-sf-polemica-robo-semis-2024": {
   "pagina": "senorfutbol",
@@ -2112,7 +3734,42 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "reel",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 230,
+    "redes": {
+     "facebook": {
+      "reproducciones": 2,
+      "reproducciones_total": 2,
+      "seguidores": 0,
+      "seg_promedio_vistos": 5.9,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 230,
+    "redes": {
+     "facebook": {
+      "reproducciones": 2,
+      "reproducciones_total": 2,
+      "seguidores": 0,
+      "seg_promedio_vistos": 5.9,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-12-03-ir-noticia-1-cielo-diciembre": {
   "pagina": "impulsoreal",
@@ -2122,12 +3779,41 @@
   "tema": "Diciembre en el cielo: Gemínidas, solsticio y superluna",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
+    "vistas": 1,
+    "alcance": 0,
+    "reproducciones": 1,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 239,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 239,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-03-ir-post-perdonar-diciembre": {
   "pagina": "impulsoreal",
@@ -2137,12 +3823,41 @@
   "tema": "Completa la frase: este diciembre voy a perdonar a…",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
+    "vistas": 1,
+    "alcance": 0,
+    "reproducciones": 1,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 234,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 234,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-03-ir-noticia-2-wolff-cadillac": {
   "pagina": "impulsoreal",
@@ -2152,12 +3867,41 @@
   "tema": "Toto Wolff contra los dueños de Cadillac, el equipo de Checo",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
-    "puntaje": 0.0
+    "vistas": 2,
+    "alcance": 0,
+    "reproducciones": 2,
+    "puntaje": 0.1
    }
   },
-  "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "puntaje": 0.1,
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 232,
+    "redes": {
+     "facebook": {
+      "vistas": 2,
+      "alcance": 0,
+      "reproducciones": 2,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 232,
+    "redes": {
+     "facebook": {
+      "vistas": 2,
+      "alcance": 0,
+      "reproducciones": 2,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-12-03-ir-estrella-bambu": {
   "pagina": "impulsoreal",
@@ -2178,7 +3922,42 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 229,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 0.0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 229,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 0.0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-03-sf-noticia-3-toluca-doha-intercontinental": {
   "pagina": "senorfutbol",
@@ -2188,12 +3967,41 @@
   "tema": "Liga MX: Toluca manda un grupo a Doha (Intercontinental vs Palmeiras) y defenderá el 2-1 sin ellos (Claro Sports, TUDN)",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
+    "vistas": 1,
+    "alcance": 0,
+    "reproducciones": 1,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 232,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 232,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-03-sf-post-ida-rayados-chivas": {
   "pagina": "senorfutbol",
@@ -2203,12 +4011,41 @@
   "tema": "Encuesta A/B: ¿quién gana la ida Rayados-Chivas?",
   "redes": {
    "facebook": {
+    "vistas": 0,
+    "alcance": 0,
     "reproducciones": 0,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 239,
+    "redes": {
+     "facebook": {
+      "vistas": 0,
+      "alcance": 0,
+      "reproducciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 239,
+    "redes": {
+     "facebook": {
+      "vistas": 0,
+      "alcance": 0,
+      "reproducciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-04-sf-liguilla-vueltas-quien-llega-mejor": {
   "pagina": "senorfutbol",
@@ -2229,7 +4066,42 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "reel",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 212,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 4.8,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 212,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 4.8,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-04-ir-noticia-2-luis-miguel-mi-gran-amor": {
   "pagina": "impulsoreal",
@@ -2239,12 +4111,41 @@
   "tema": "Luis Miguel estrena «Mi gran amor», su primera canción nueva en 9 años",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
+    "vistas": 1,
+    "alcance": 0,
+    "reproducciones": 1,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 208,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 208,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-04-sf-pizarra-trampa-banda": {
   "pagina": "senorfutbol",
@@ -2265,7 +4166,42 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "reel",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 206,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 9.5,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 206,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 9.5,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-04-ir-detras-jingle-bells": {
   "pagina": "impulsoreal",
@@ -2286,7 +4222,42 @@
    }
   },
   "puntaje": 0.2,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 213,
+    "redes": {
+     "facebook": {
+      "reproducciones": 4,
+      "reproducciones_total": 4,
+      "seguidores": 0,
+      "seg_promedio_vistos": 7.6,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.2
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 213,
+    "redes": {
+     "facebook": {
+      "reproducciones": 4,
+      "reproducciones_total": 4,
+      "seguidores": 0,
+      "seg_promedio_vistos": 7.6,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.2
+     }
+    }
+   }
+  }
  },
  "2026-12-04-ir-estrella-wilma": {
   "pagina": "impulsoreal",
@@ -2307,7 +4278,42 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 205,
+    "redes": {
+     "facebook": {
+      "reproducciones": 2,
+      "reproducciones_total": 2,
+      "seguidores": 0,
+      "seg_promedio_vistos": 17.6,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 205,
+    "redes": {
+     "facebook": {
+      "reproducciones": 2,
+      "reproducciones_total": 2,
+      "seguidores": 0,
+      "seg_promedio_vistos": 17.6,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-12-04-ir-noticia-1-cifrado-ia": {
   "pagina": "impulsoreal",
@@ -2317,12 +4323,41 @@
   "tema": "Gigantes tecnológicas piden cambiar ya el cifrado por avances de la IA",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
-    "puntaje": 0.0
+    "vistas": 3,
+    "alcance": 0,
+    "reproducciones": 3,
+    "puntaje": 0.1
    }
   },
-  "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "puntaje": 0.1,
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 215,
+    "redes": {
+     "facebook": {
+      "vistas": 3,
+      "alcance": 0,
+      "reproducciones": 3,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 215,
+    "redes": {
+     "facebook": {
+      "vistas": 3,
+      "alcance": 0,
+      "reproducciones": 3,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-12-04-ir-post-marco-aurelio-hoy": {
   "pagina": "impulsoreal",
@@ -2332,12 +4367,41 @@
   "tema": "Marco Aurelio, Meditaciones II, 11: podrías irte hoy",
   "redes": {
    "facebook": {
-    "reproducciones": 0,
+    "vistas": 1,
+    "alcance": 0,
+    "reproducciones": 1,
     "puntaje": 0.0
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "post",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 210,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 210,
+    "redes": {
+     "facebook": {
+      "vistas": 1,
+      "alcance": 0,
+      "reproducciones": 1,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-05-ir-fe-viuda-aceite": {
   "pagina": "impulsoreal",
@@ -2358,7 +4422,42 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 189,
+    "redes": {
+     "facebook": {
+      "reproducciones": 2,
+      "reproducciones_total": 2,
+      "seguidores": 0,
+      "seg_promedio_vistos": 4.1,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 189,
+    "redes": {
+     "facebook": {
+      "reproducciones": 2,
+      "reproducciones_total": 2,
+      "seguidores": 0,
+      "seg_promedio_vistos": 4.1,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-12-05-sf-liguilla-toluca-sin-nueve": {
   "pagina": "senorfutbol",
@@ -2379,7 +4478,42 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "reel",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 188,
+    "redes": {
+     "facebook": {
+      "reproducciones": 3,
+      "reproducciones_total": 3,
+      "seguidores": 0,
+      "seg_promedio_vistos": 15.4,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 188,
+    "redes": {
+     "facebook": {
+      "reproducciones": 3,
+      "reproducciones_total": 3,
+      "seguidores": 0,
+      "seg_promedio_vistos": 15.4,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-12-05-sf-polemica-campillo-djuka": {
   "pagina": "senorfutbol",
@@ -2400,7 +4534,42 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 182,
+    "redes": {
+     "facebook": {
+      "reproducciones": 2,
+      "reproducciones_total": 2,
+      "seguidores": 0,
+      "seg_promedio_vistos": 1.6,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 182,
+    "redes": {
+     "facebook": {
+      "reproducciones": 2,
+      "reproducciones_total": 2,
+      "seguidores": 0,
+      "seg_promedio_vistos": 1.6,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-12-05-ir-estrella-resistire": {
   "pagina": "impulsoreal",
@@ -2421,7 +4590,42 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 181,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 0.7,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 181,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 0.7,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-06-ir-detras-san-nicolas": {
   "pagina": "impulsoreal",
@@ -2442,7 +4646,42 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 165,
+    "redes": {
+     "facebook": {
+      "reproducciones": 3,
+      "reproducciones_total": 3,
+      "seguidores": 0,
+      "seg_promedio_vistos": 0.9,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 165,
+    "redes": {
+     "facebook": {
+      "reproducciones": 3,
+      "reproducciones_total": 3,
+      "seguidores": 0,
+      "seg_promedio_vistos": 0.9,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-12-06-sf-liguilla-cruz-azul-finalista": {
   "pagina": "senorfutbol",
@@ -2463,7 +4702,42 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "reel",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 164,
+    "redes": {
+     "facebook": {
+      "reproducciones": 2,
+      "reproducciones_total": 2,
+      "seguidores": 0,
+      "seg_promedio_vistos": 5.8,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 164,
+    "redes": {
+     "facebook": {
+      "reproducciones": 2,
+      "reproducciones_total": 2,
+      "seguidores": 0,
+      "seg_promedio_vistos": 5.8,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-12-06-ir-estrella-zaqueo": {
   "pagina": "impulsoreal",
@@ -2484,7 +4758,42 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 157,
+    "redes": {
+     "facebook": {
+      "reproducciones": 3,
+      "reproducciones_total": 3,
+      "seguidores": 0,
+      "seg_promedio_vistos": 2.2,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 157,
+    "redes": {
+     "facebook": {
+      "reproducciones": 3,
+      "reproducciones_total": 3,
+      "seguidores": 0,
+      "seg_promedio_vistos": 2.2,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-12-06-sf-trivia-bravos": {
   "pagina": "senorfutbol",
@@ -2505,7 +4814,42 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "reel",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 158,
+    "redes": {
+     "facebook": {
+      "reproducciones": 2,
+      "reproducciones_total": 2,
+      "seguidores": 0,
+      "seg_promedio_vistos": 8.3,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 158,
+    "redes": {
+     "facebook": {
+      "reproducciones": 2,
+      "reproducciones_total": 2,
+      "seguidores": 0,
+      "seg_promedio_vistos": 8.3,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-12-07-ir-detras-dos-gardenias": {
   "pagina": "impulsoreal",
@@ -2526,7 +4870,42 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 141,
+    "redes": {
+     "facebook": {
+      "reproducciones": 3,
+      "reproducciones_total": 3,
+      "seguidores": 0,
+      "seg_promedio_vistos": 2.6,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 141,
+    "redes": {
+     "facebook": {
+      "reproducciones": 3,
+      "reproducciones_total": 3,
+      "seguidores": 0,
+      "seg_promedio_vistos": 2.6,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-12-07-ir-leyenda-brady": {
   "pagina": "impulsoreal",
@@ -2547,7 +4926,42 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 133,
+    "redes": {
+     "facebook": {
+      "reproducciones": 3,
+      "reproducciones_total": 3,
+      "seguidores": 0,
+      "seg_promedio_vistos": 2.6,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 133,
+    "redes": {
+     "facebook": {
+      "reproducciones": 3,
+      "reproducciones_total": 3,
+      "seguidores": 0,
+      "seg_promedio_vistos": 2.6,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-12-07-sf-leyenda-jorge-campos": {
   "pagina": "senorfutbol",
@@ -2568,7 +4982,42 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "reel",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 134,
+    "redes": {
+     "facebook": {
+      "reproducciones": 3,
+      "reproducciones_total": 3,
+      "seguidores": 0,
+      "seg_promedio_vistos": 7.0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 134,
+    "redes": {
+     "facebook": {
+      "reproducciones": 3,
+      "reproducciones_total": 3,
+      "seguidores": 0,
+      "seg_promedio_vistos": 7.0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-12-07-sf-liguilla-chivas-final-sin-ganar": {
   "pagina": "senorfutbol",
@@ -2589,7 +5038,42 @@
    }
   },
   "puntaje": 0.2,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "reel",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 140,
+    "redes": {
+     "facebook": {
+      "reproducciones": 5,
+      "reproducciones_total": 5,
+      "seguidores": 0,
+      "seg_promedio_vistos": 5.6,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.2
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 140,
+    "redes": {
+     "facebook": {
+      "reproducciones": 5,
+      "reproducciones_total": 5,
+      "seguidores": 0,
+      "seg_promedio_vistos": 5.6,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.2
+     }
+    }
+   }
+  }
  },
  "2026-12-08-ir-que-pasaria-gardner": {
   "pagina": "impulsoreal",
@@ -2610,7 +5094,42 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 117,
+    "redes": {
+     "facebook": {
+      "reproducciones": 2,
+      "reproducciones_total": 2,
+      "seguidores": 0,
+      "seg_promedio_vistos": 6.6,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 117,
+    "redes": {
+     "facebook": {
+      "reproducciones": 2,
+      "reproducciones_total": 2,
+      "seguidores": 0,
+      "seg_promedio_vistos": 6.6,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-12-08-sf-polemica-roja-ambriz": {
   "pagina": "senorfutbol",
@@ -2631,7 +5150,42 @@
    }
   },
   "puntaje": 0.6,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "reel",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 116,
+    "redes": {
+     "facebook": {
+      "reproducciones": 3,
+      "reproducciones_total": 3,
+      "seguidores": 0,
+      "seg_promedio_vistos": 1.8,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 1,
+      "puntaje": 0.6
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 116,
+    "redes": {
+     "facebook": {
+      "reproducciones": 3,
+      "reproducciones_total": 3,
+      "seguidores": 0,
+      "seg_promedio_vistos": 1.8,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 1,
+      "puntaje": 0.6
+     }
+    }
+   }
+  }
  },
  "2026-12-08-sf-leyenda-chicharito": {
   "pagina": "senorfutbol",
@@ -2652,7 +5206,42 @@
    }
   },
   "puntaje": 0.2,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "reel",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 110,
+    "redes": {
+     "facebook": {
+      "reproducciones": 4,
+      "reproducciones_total": 4,
+      "seguidores": 0,
+      "seg_promedio_vistos": 3.8,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.2
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 110,
+    "redes": {
+     "facebook": {
+      "reproducciones": 4,
+      "reproducciones_total": 4,
+      "seguidores": 0,
+      "seg_promedio_vistos": 3.8,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.2
+     }
+    }
+   }
+  }
  },
  "2026-12-08-ir-estrella-hijo-prodigo": {
   "pagina": "impulsoreal",
@@ -2673,7 +5262,42 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 109,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 7.3,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 109,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 7.3,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-09-ir-feliz-navidad-2d": {
   "pagina": "impulsoreal",
@@ -2694,7 +5318,42 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 93,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 10.8,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 93,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 10.8,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-09-sf-toluca-palmeiras-2d": {
   "pagina": "senorfutbol",
@@ -2715,7 +5374,42 @@
    }
   },
   "puntaje": 0.6,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 92,
+    "redes": {
+     "facebook": {
+      "reproducciones": 2,
+      "reproducciones_total": 2,
+      "seguidores": 0,
+      "seg_promedio_vistos": 18.9,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 1,
+      "puntaje": 0.6
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 92,
+    "redes": {
+     "facebook": {
+      "reproducciones": 2,
+      "reproducciones_total": 2,
+      "seguidores": 0,
+      "seg_promedio_vistos": 18.9,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 1,
+      "puntaje": 0.6
+     }
+    }
+   }
+  }
  },
  "2026-12-09-sf-cuadricula-final": {
   "pagina": "senorfutbol",
@@ -2736,7 +5430,42 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "reel",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 86,
+    "redes": {
+     "facebook": {
+      "reproducciones": 3,
+      "reproducciones_total": 3,
+      "seguidores": 0,
+      "seg_promedio_vistos": 29.2,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 86,
+    "redes": {
+     "facebook": {
+      "reproducciones": 3,
+      "reproducciones_total": 3,
+      "seguidores": 0,
+      "seg_promedio_vistos": 29.2,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-12-09-ir-estrella-valenzuela-2d": {
   "pagina": "impulsoreal",
@@ -2757,7 +5486,42 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 85,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 7.9,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 85,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 7.9,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-10-sf-leyenda-leon-2d": {
   "pagina": "senorfutbol",
@@ -2778,7 +5542,26 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 62,
+    "redes": {
+     "facebook": {
+      "reproducciones": 3,
+      "reproducciones_total": 3,
+      "seguidores": 0,
+      "seg_promedio_vistos": 28.7,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
  },
  "2026-12-10-ir-tunel-tierra-2d": {
   "pagina": "impulsoreal",
@@ -2799,7 +5582,42 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 69,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 38.9,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 69,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 38.9,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-10-ir-estrella-silla-vacia-2d": {
   "pagina": "impulsoreal",
@@ -2820,7 +5638,26 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 61,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 20.2,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-10-sf-arma-tu-once-final": {
   "pagina": "senorfutbol",
@@ -2841,7 +5678,42 @@
    }
   },
   "puntaje": 0.6,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "reel",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 68,
+    "redes": {
+     "facebook": {
+      "reproducciones": 3,
+      "reproducciones_total": 3,
+      "seguidores": 0,
+      "seg_promedio_vistos": 6.9,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 1,
+      "puntaje": 0.6
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 68,
+    "redes": {
+     "facebook": {
+      "reproducciones": 3,
+      "reproducciones_total": 3,
+      "seguidores": 0,
+      "seg_promedio_vistos": 6.9,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 1,
+      "puntaje": 0.6
+     }
+    }
+   }
+  }
  },
  "2026-12-11-ir-pinata-siete-picos-2d": {
   "pagina": "impulsoreal",
@@ -2862,7 +5734,26 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 45,
+    "redes": {
+     "facebook": {
+      "reproducciones": 0,
+      "reproducciones_total": 0,
+      "seguidores": 0,
+      "seg_promedio_vistos": 0.0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-11-sf-pizarra-entre-lineas-2d": {
   "pagina": "senorfutbol",
@@ -2883,7 +5774,26 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 38,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 8.5,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-11-ir-estrella-checo-quince-2d": {
   "pagina": "impulsoreal",
@@ -2904,7 +5814,26 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 37,
+    "redes": {
+     "facebook": {
+      "reproducciones": 0,
+      "reproducciones_total": 0,
+      "seguidores": 0,
+      "seg_promedio_vistos": 0.0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  },
  "2026-12-11-sf-polemica-bravos-2027-2d": {
   "pagina": "senorfutbol",
@@ -2925,6 +5854,151 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-12 08:54"
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 44,
+    "redes": {
+     "facebook": {
+      "reproducciones": 0,
+      "reproducciones_total": 0,
+      "seguidores": 0,
+      "seg_promedio_vistos": 0.0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
+ },
+ "2026-12-12-ir-juan-diego-tilma-2d": {
+  "pagina": "impulsoreal",
+  "hora": "2026-12-12 12:00",
+  "dia": "Sat",
+  "formato": "IR · Historia 2D",
+  "tema": "Juan Diego y la tilma: la historia del 12 de diciembre",
+  "redes": {
+   "facebook": {
+    "reproducciones": 0,
+    "reproducciones_total": 0,
+    "seguidores": 0,
+    "seg_promedio_vistos": 0.0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "reacciones": 0,
+    "puntaje": 0.0
+   }
+  },
+  "puntaje": 0.0,
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 21,
+    "redes": {
+     "facebook": {
+      "reproducciones": 0,
+      "reproducciones_total": 0,
+      "seguidores": 0,
+      "seg_promedio_vistos": 0.0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
+ },
+ "2026-12-12-sf-leyenda-bravos-nacio-2015-2d": {
+  "pagina": "senorfutbol",
+  "hora": "2026-12-12 19:00",
+  "dia": "Sat",
+  "formato": "SF · Leyenda 2D",
+  "tema": "FC Juárez: nació en 2015 y en cuatro años llegó a Primera",
+  "redes": {
+   "facebook": {
+    "reproducciones": 4,
+    "reproducciones_total": 4,
+    "seguidores": 0,
+    "seg_promedio_vistos": 9.7,
+    "comentarios": 0,
+    "compartidos": 0,
+    "reacciones": 0,
+    "puntaje": 0.2
+   }
+  },
+  "puntaje": 0.2,
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {}
+ },
+ "2026-12-12-ir-estrella-papa-nunca-dijo-2d": {
+  "pagina": "impulsoreal",
+  "hora": "2026-12-12 20:00",
+  "dia": "Sat",
+  "formato": "IR · Historia estrella 2D",
+  "tema": "Lo que tu papá nunca te dijo",
+  "redes": {
+   "facebook": {
+    "reproducciones": 0,
+    "reproducciones_total": 0,
+    "seguidores": 0,
+    "seg_promedio_vistos": 0.0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "reacciones": 0,
+    "puntaje": 0.0
+   }
+  },
+  "puntaje": 0.0,
+  "medido": "2026-12-13 09:08",
+  "motor": "diorama",
+  "cortes": {}
+ },
+ "2026-12-12-sf-trayectoria-1": {
+  "pagina": "senorfutbol",
+  "hora": "2026-12-12 13:15",
+  "dia": "Sat",
+  "formato": "SF · La Trayectoria",
+  "tema": "La Trayectoria #1: Rafa Márquez (en el juego: Chucky Lozano y Memo Ochoa)",
+  "redes": {
+   "facebook": {
+    "reproducciones": 1,
+    "reproducciones_total": 1,
+    "seguidores": 0,
+    "seg_promedio_vistos": 1.0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "reacciones": 0,
+    "puntaje": 0.0
+   }
+  },
+  "puntaje": 0.0,
+  "medido": "2026-12-13 09:08",
+  "motor": "reel",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-13 09:08",
+    "horas": 20,
+    "redes": {
+     "facebook": {
+      "reproducciones": 1,
+      "reproducciones_total": 1,
+      "seguidores": 0,
+      "seg_promedio_vistos": 1.0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 0.0
+     }
+    }
+   }
+  }
  }
 }
