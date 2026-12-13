@@ -186,7 +186,7 @@ function cabeza(g, sp, F, v, dir, t, o) { const r = M.r, esp = o.esp, rx = r * (
   if (!esp) { if (v < 0.6) { ell(g, -rx + 2, 6, 11, 17, shade(piel, -0.08)); ell(g, rx - 2, 6, 11, 17, shade(piel, -0.08)); } else ell(g, -dir * rx * 0.35, 6, 10, 16, shade(piel, -0.12)); }
   else { ell(g, -rx + 2, 6, 10, 16, shade(piel, -0.12)); ell(g, rx - 2, 6, 10, 16, shade(piel, -0.12)); }
   ell(g, 0, 0, rx, r, piel); g.fillStyle = 'rgba(0,0,0,.07)'; g.beginPath(); g.ellipse(rx * 0.25, r * 0.1, rx * 0.75, r * 0.9, 0, -1.2, 1.4); g.fill();
-  if (esp) { pelo(g, sp, r, fx, v, dir, 'frente', true); return; }
+  if (esp) { pelo(g, sp, r, fx, v, dir, 'frente', true); if (sp.gorra) gorro(g, sp.gorra, r, rx, 0, 0, 1); return; }
   // barba / sombra de barba
   const bb = (o.barba !== undefined ? o.barba : sp.barba) || 0;
   if (bb > 0) { g.save(); g.globalAlpha = cl(bb, 0, 1) * 0.85; g.fillStyle = sp.barbaC || shade(sp.pelo.c, 0.15); g.beginPath(); g.ellipse(fx * 0.9, r * 0.42, rx * 0.78, r * 0.48, 0, 0.05, Math.PI - 0.05); g.fill();
@@ -213,7 +213,17 @@ function cabeza(g, sp, F, v, dir, t, o) { const r = M.r, esp = o.esp, rx = r * (
   // boca
   boca(g, o.hablando ? (Math.sin(t * 22) > 0 ? 'habla' : F.boca) : F.boca, fx + dir * v * 4, r * 0.48, piel);
   pelo(g, sp, r, fx, v, dir, 'frente', false);
+  if (sp.gorra) gorro(g, sp.gorra, r, rx, fx, v, dir);
 }
+
+// Gorra o sombrero (13 dic 2026): cambia.gorra = {t: 'gorra' (de soldado, con visera) | 'sombrero' (de guardabosques, ala ancha), c, c2 (banda)}
+function gorro(g, o, r, rx, fx, v, dir) { const c = o.c || '#6B6450', c2 = o.c2 || shade(c, -0.25), d = dir || 1;
+  if (o.t === 'sombrero') { ell(g, fx * 0.3, -r * 0.62, rx * 1.75, r * 0.2, shade(c, -0.12));
+    g.fillStyle = c; g.beginPath(); g.moveTo(-rx * 0.82, -r * 0.62); g.quadraticCurveTo(-rx * 0.8, -r * 1.25, -rx * 0.2, -r * 1.42); g.lineTo(0, -r * 1.25); g.lineTo(rx * 0.2, -r * 1.42); g.quadraticCurveTo(rx * 0.8, -r * 1.25, rx * 0.82, -r * 0.62); g.fill();
+    g.fillStyle = c2; g.fillRect(-rx * 0.82, -r * 0.8, rx * 1.64, r * 0.14); return; }
+  g.fillStyle = c; g.beginPath(); g.ellipse(fx * 0.2, -r * 0.78, rx * 1.02, r * 0.34, 0, Math.PI, 0); g.fill();
+  g.fillRect(-rx * 0.98, -r * 0.8, rx * 1.96, r * 0.24); g.fillStyle = c2; g.fillRect(-rx * 0.98, -r * 0.62, rx * 1.96, r * 0.1);
+  g.fillStyle = shade(c, -0.4); g.beginPath(); if (v > 0.5) g.ellipse(d * rx * 0.95, -r * 0.56, rx * 0.42, r * 0.09, d * 0.12, 0, 7); else g.ellipse(fx, -r * 0.54, rx * 0.72, r * 0.12, 0, 0, Math.PI); g.fill(); }
 
 function boca(g, tipo, x, y, piel) { const lab = '#7A2E2A', os = '#4A1A18';
   g.lineCap = 'round'; g.lineJoin = 'round'; g.strokeStyle = lab; g.lineWidth = 4.5;

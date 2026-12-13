@@ -1,0 +1,1097 @@
+{
+ "id": "2026-12-13-ir-rayos-roy-sullivan-2d",
+ "titulo": "Roy Sullivan: el hombre al que le cayeron siete rayos",
+ "plantilla": "personas",
+ "marca": "impulso",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-3Hz",
+ "voice": "em_alex",
+ "speed": 1.2,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.25,
+ "inicio": 0.15,
+ "cola": 2.2,
+ "gancho": "Le cayeron\n<em>siete rayos</em>",
+ "gancho_dur": 2.3,
+ "scenes": [
+  {
+   "say": "A este hombre le cayeron siete rayos… y siguió trabajando.",
+   "fondo": "bosque",
+   "fondoOpc": {
+    "luz": "tormenta"
+   },
+   "subY": 1600,
+   "resalta": [
+    "siete",
+    "rayos"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1120,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1080,
+    "z": 1.6
+   },
+   "mus": "foso",
+   "nivel": 0.9,
+   "props": [
+    {
+     "k": "nube",
+     "x": 560,
+     "y": 380,
+     "w": 900
+    },
+    {
+     "k": "rayo",
+     "x": 560,
+     "y": 1230,
+     "alto": 900,
+     "golpes": [
+      {
+       "r": 0.5
+      },
+      {
+       "s": 0,
+       "at": 0.55
+      }
+     ],
+     "capa": "frente"
+    }
+   ],
+   "flash": {
+    "r": 0.5
+   },
+   "tiembla": {
+    "r": 0.5
+   },
+   "actores": [
+    {
+     "id": "r",
+     "p": "daniel",
+     "cambia": {
+      "piel": "#E0A880",
+      "pelo": {
+       "c": "#3A2A1E",
+       "e": "corto"
+      },
+      "ropa": {
+       "t": "camisa",
+       "c": "#B59A62",
+       "c2": "#8A7448"
+      },
+      "pantalon": {
+       "c": "#5A4A30"
+      },
+      "zapatos": "#3A2A1E",
+      "gorra": {
+       "t": "sombrero",
+       "c": "#8A6A3E",
+       "c2": "#3A2A1E"
+      }
+     },
+     "x": 430,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "neutral",
+     "acc": [
+      {
+       "r": 0,
+       "x": 560,
+       "dur": 0.6
+      },
+      {
+       "r": 0.55,
+       "pose": "manos_cabeza",
+       "cara": "asustado"
+      },
+      {
+       "s": 0,
+       "at": 0.65,
+       "pose": "pie",
+       "cara": "determinado",
+       "mira": [
+        0,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "7 RAYOS",
+     "x": 540,
+     "y": 700,
+     "s": 0,
+     "at": 0.6,
+     "lleno": true,
+     "size": 60
+    }
+   ],
+   "sfx": [
+    {
+     "k": "trueno",
+     "r": 0.5,
+     "g": 0.9
+    },
+    {
+     "k": "trueno",
+     "s": 0,
+     "at": 0.55,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Roy Sullivan era guardabosques en Virginia, Estados Unidos.",
+   "fondo": "bosque",
+   "fondoOpc": {
+    "luz": "tarde"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "Roy",
+    "Sullivan"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1000,
+    "z": 1.75
+   },
+   "mus": "menor",
+   "actores": [
+    {
+     "id": "r",
+     "p": "daniel",
+     "cambia": {
+      "piel": "#E0A880",
+      "pelo": {
+       "c": "#3A2A1E",
+       "e": "corto"
+      },
+      "ropa": {
+       "t": "camisa",
+       "c": "#B59A62",
+       "c2": "#8A7448"
+      },
+      "pantalon": {
+       "c": "#5A4A30"
+      },
+      "zapatos": "#3A2A1E",
+      "gorra": {
+       "t": "sombrero",
+       "c": "#8A6A3E",
+       "c2": "#3A2A1E"
+      }
+     },
+     "x": 540,
+     "y": 1500,
+     "v": 0,
+     "dir": 1,
+     "pose": "saludar",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "manos_cadera"
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "SHENANDOAH · VIRGINIA",
+     "x": 540,
+     "y": 1640,
+     "s": 0,
+     "at": 0.5,
+     "lleno": true,
+     "size": 46
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "En mil novecientos cuarenta y dos, un rayo incendió su torre de vigía. Salió corriendo… y otro lo alcanzó.",
+   "fondo": "bosque",
+   "fondoOpc": {
+    "luz": "tormenta"
+   },
+   "trans": "corte",
+   "resalta": [
+    "1942",
+    "torre",
+    "alcanzó"
+   ],
+   "cam": {
+    "x": 720,
+    "y": 1000,
+    "z": 1.25
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.0,
+     "cam": {
+      "x": 480,
+      "y": 1150,
+      "z": 1.5
+     },
+     "dur": 1.0
+    }
+   ],
+   "mus": "foso",
+   "nivel": 1,
+   "props": [
+    {
+     "k": "torre",
+     "x": 860,
+     "y": 1500,
+     "h": 520,
+     "hasta": {
+      "s": 0,
+      "at": 0.45
+     }
+    },
+    {
+     "k": "torre",
+     "x": 860,
+     "y": 1500,
+     "h": 520,
+     "fuego": true,
+     "s": 0,
+     "at": 0.45
+    },
+    {
+     "k": "rayo",
+     "x": 860,
+     "y": 830,
+     "alto": 1200,
+     "golpes": [
+      {
+       "s": 0,
+       "at": 0.42
+      }
+     ],
+     "capa": "frente"
+    },
+    {
+     "k": "rayo",
+     "x": 400,
+     "y": 1230,
+     "alto": 1000,
+     "golpes": [
+      {
+       "s": 1,
+       "at": 0.75
+      }
+     ],
+     "capa": "frente"
+    }
+   ],
+   "flash": {
+    "s": 1,
+    "at": 0.75
+   },
+   "tiembla": {
+    "s": 1,
+    "at": 0.75
+   },
+   "actores": [
+    {
+     "id": "r",
+     "p": "daniel",
+     "cambia": {
+      "piel": "#E0A880",
+      "pelo": {
+       "c": "#3A2A1E",
+       "e": "corto"
+      },
+      "ropa": {
+       "t": "camisa",
+       "c": "#B59A62",
+       "c2": "#8A7448"
+      },
+      "pantalon": {
+       "c": "#5A4A30"
+      },
+      "zapatos": "#3A2A1E",
+      "gorra": {
+       "t": "sombrero",
+       "c": "#8A6A3E",
+       "c2": "#3A2A1E"
+      }
+     },
+     "x": 620,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "preocupado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "cara": "asustado"
+      },
+      {
+       "s": 1,
+       "at": 0.05,
+       "x": 400,
+       "corre": true,
+       "dur": 1.1
+      },
+      {
+       "s": 1,
+       "at": 0.78,
+       "pose": "manos_cabeza",
+       "cara": "grito"
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "1942 · RAYO 1",
+     "x": 540,
+     "y": 1660,
+     "s": 0,
+     "at": 0.1,
+     "lleno": true,
+     "size": 50
+    }
+   ],
+   "sfx": [
+    {
+     "k": "trueno",
+     "s": 0,
+     "at": 0.42,
+     "g": 0.8
+    },
+    {
+     "k": "trueno",
+     "s": 1,
+     "at": 0.75,
+     "g": 0.9
+    }
+   ]
+  },
+  {
+   "say": "Le quemó la pierna. Uno ya es mala suerte, ¿no?",
+   "fondo": "bosque",
+   "fondoOpc": {
+    "luz": "tarde"
+   },
+   "trans": "corte",
+   "resalta": [
+    "pierna",
+    "suerte"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1250,
+    "z": 1.6
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.0,
+     "cam": {
+      "x": 540,
+      "y": 1010,
+      "z": 2.4
+     },
+     "dur": 0.9
+    }
+   ],
+   "mus": "menor",
+   "actores": [
+    {
+     "id": "r",
+     "p": "daniel",
+     "cambia": {
+      "piel": "#E0A880",
+      "pelo": {
+       "c": "#3A2A1E",
+       "e": "corto"
+      },
+      "ropa": {
+       "t": "camisa",
+       "c": "#B59A62",
+       "c2": "#8A7448"
+      },
+      "pantalon": {
+       "c": "#5A4A30"
+      },
+      "zapatos": "#3A2A1E",
+      "gorra": {
+       "t": "sombrero",
+       "c": "#8A6A3E",
+       "c2": "#3A2A1E"
+      }
+     },
+     "x": 540,
+     "y": 1500,
+     "v": 0,
+     "dir": 1,
+     "pose": "encoger",
+     "cara": "cansado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "cara": "frustrado",
+       "pose": "manos_cadera"
+      }
+     ]
+    }
+   ],
+   "circulos": [
+    {
+     "x": 580,
+     "y": 1420,
+     "r": 70,
+     "s": 0,
+     "at": 0.2,
+     "hasta": {
+      "s": 1,
+      "at": 0.0
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.25,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Pero vinieron más: en su camioneta, en su jardín, en la estación… y el pelo se le prendió tres veces.",
+   "fondo": "bosque",
+   "fondoOpc": {
+    "luz": "tormenta"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "camioneta",
+    "jardín",
+    "pelo",
+    "tres"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1120,
+    "z": 1.4
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1060,
+    "z": 1.7
+   },
+   "mus": "foso",
+   "nivel": 1.1,
+   "props": [
+    {
+     "k": "rayo",
+     "x": 540,
+     "y": 1230,
+     "alto": 1000,
+     "golpes": [
+      {
+       "s": 0,
+       "at": 0.18
+      },
+      {
+       "s": 0,
+       "at": 0.4
+      },
+      {
+       "s": 0,
+       "at": 0.6
+      },
+      {
+       "s": 0,
+       "at": 0.85
+      }
+     ],
+     "capa": "frente"
+    }
+   ],
+   "flash": {
+    "s": 0,
+    "at": 0.85
+   },
+   "tiembla": {
+    "s": 0,
+    "at": 0.85
+   },
+   "actores": [
+    {
+     "id": "r",
+     "p": "daniel",
+     "cambia": {
+      "piel": "#E0A880",
+      "pelo": {
+       "c": "#3A2A1E",
+       "e": "corto"
+      },
+      "ropa": {
+       "t": "camisa",
+       "c": "#B59A62",
+       "c2": "#8A7448"
+      },
+      "pantalon": {
+       "c": "#5A4A30"
+      },
+      "zapatos": "#3A2A1E",
+      "gorra": {
+       "t": "sombrero",
+       "c": "#8A6A3E",
+       "c2": "#3A2A1E"
+      }
+     },
+     "x": 540,
+     "y": 1500,
+     "v": 0,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "asustado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.2,
+       "pose": "manos_cabeza",
+       "cara": "grito"
+      },
+      {
+       "s": 0,
+       "at": 0.3,
+       "pose": "pie",
+       "cara": "asustado"
+      },
+      {
+       "s": 0,
+       "at": 0.42,
+       "pose": "manos_cabeza",
+       "cara": "grito"
+      },
+      {
+       "s": 0,
+       "at": 0.52,
+       "pose": "pie",
+       "cara": "cansado"
+      },
+      {
+       "s": 0,
+       "at": 0.62,
+       "pose": "manos_cabeza",
+       "cara": "grito"
+      },
+      {
+       "s": 0,
+       "at": 0.87,
+       "pose": "manos_cabeza",
+       "cara": "asustado"
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "RAYO 2",
+     "x": 540,
+     "y": 700,
+     "s": 0,
+     "at": 0.2,
+     "hasta": {
+      "s": 0,
+      "at": 0.39
+     },
+     "lleno": true,
+     "size": 54
+    },
+    {
+     "t": "RAYO 3",
+     "x": 540,
+     "y": 700,
+     "s": 0,
+     "at": 0.41,
+     "hasta": {
+      "s": 0,
+      "at": 0.59
+     },
+     "lleno": true,
+     "size": 54
+    },
+    {
+     "t": "RAYO 4",
+     "x": 540,
+     "y": 700,
+     "s": 0,
+     "at": 0.61,
+     "hasta": {
+      "s": 0,
+      "at": 0.84
+     },
+     "lleno": true,
+     "size": 54
+    },
+    {
+     "t": "RAYOS 5 Y 6",
+     "x": 540,
+     "y": 700,
+     "s": 0,
+     "at": 0.86,
+     "lleno": true,
+     "size": 54
+    }
+   ],
+   "sfx": [
+    {
+     "k": "trueno",
+     "s": 0,
+     "at": 0.18,
+     "g": 0.6
+    },
+    {
+     "k": "trueno",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.6
+    },
+    {
+     "k": "trueno",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.6
+    },
+    {
+     "k": "trueno",
+     "s": 0,
+     "at": 0.85,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "say": "Y lo más raro: hasta su esposa recibió uno… tendiendo la ropa.",
+   "fondo": "bosque",
+   "fondoOpc": {
+    "luz": "tarde",
+    "lluvia": true
+   },
+   "trans": "corte",
+   "resalta": [
+    "esposa",
+    "ropa"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 600,
+    "y": 1060,
+    "z": 1.6
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "rayo",
+     "x": 760,
+     "y": 1230,
+     "alto": 1000,
+     "golpes": [
+      {
+       "s": 0,
+       "at": 0.55
+      }
+     ],
+     "capa": "frente"
+    }
+   ],
+   "flash": {
+    "s": 0,
+    "at": 0.55
+   },
+   "actores": [
+    {
+     "id": "r",
+     "p": "daniel",
+     "cambia": {
+      "piel": "#E0A880",
+      "pelo": {
+       "c": "#3A2A1E",
+       "e": "corto"
+      },
+      "ropa": {
+       "t": "camisa",
+       "c": "#B59A62",
+       "c2": "#8A7448"
+      },
+      "pantalon": {
+       "c": "#5A4A30"
+      },
+      "zapatos": "#3A2A1E",
+      "gorra": {
+       "t": "sombrero",
+       "c": "#8A6A3E",
+       "c2": "#3A2A1E"
+      }
+     },
+     "x": 300,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "neutral",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "cara": "asustado",
+       "pose": "manos_cabeza"
+      },
+      {
+       "s": 0,
+       "at": 0.75,
+       "x": 600,
+       "corre": true,
+       "dur": 0.8
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "p": "sofia",
+     "x": 760,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "saludar",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.56,
+       "pose": "manos_cabeza",
+       "cara": "asustado"
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "SU ESPOSA TAMBIÉN",
+     "x": 540,
+     "y": 1660,
+     "s": 0,
+     "at": 0.6,
+     "lleno": true,
+     "size": 50
+    }
+   ],
+   "sfx": [
+    {
+     "k": "trueno",
+     "s": 0,
+     "at": 0.55,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "say": "En mil novecientos setenta y siete, mientras pescaba… llegó el séptimo.",
+   "fondo": "bosque",
+   "fondoOpc": {
+    "luz": "tormenta"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "1977",
+    "séptimo"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1150,
+    "z": 1.4
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.7,
+     "cam": {
+      "x": 520,
+      "y": 1050,
+      "z": 2.1
+     },
+     "dur": 0.6
+    }
+   ],
+   "mus": "foso",
+   "nivel": 1.15,
+   "props": [
+    {
+     "k": "rayo",
+     "x": 520,
+     "y": 1230,
+     "alto": 1100,
+     "golpes": [
+      {
+       "s": 0,
+       "at": 0.8
+      }
+     ],
+     "capa": "frente"
+    }
+   ],
+   "flash": {
+    "s": 0,
+    "at": 0.8
+   },
+   "tiembla": {
+    "s": 0,
+    "at": 0.8
+   },
+   "actores": [
+    {
+     "id": "r",
+     "p": "daniel",
+     "cambia": {
+      "piel": "#E0A880",
+      "pelo": {
+       "c": "#3A2A1E",
+       "e": "corto"
+      },
+      "ropa": {
+       "t": "camisa",
+       "c": "#B59A62",
+       "c2": "#8A7448"
+      },
+      "pantalon": {
+       "c": "#5A4A30"
+      },
+      "zapatos": "#3A2A1E",
+      "gorra": {
+       "t": "sombrero",
+       "c": "#8A6A3E",
+       "c2": "#3A2A1E"
+      }
+     },
+     "x": 500,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.82,
+       "pose": "manos_cabeza",
+       "cara": "grito"
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "1977 · RAYO 7",
+     "x": 540,
+     "y": 1660,
+     "s": 0,
+     "at": 0.1,
+     "lleno": true,
+     "size": 50
+    }
+   ],
+   "sfx": [
+    {
+     "k": "trueno",
+     "s": 0,
+     "at": 0.8,
+     "g": 1
+    }
+   ]
+  },
+  {
+   "say": "Sobrevivió a los siete. Y hoy tiene el récord Guinness.",
+   "fondo": "bosque",
+   "fondoOpc": {
+    "luz": "tarde"
+   },
+   "trans": "fundido",
+   "resalta": [
+    "siete",
+    "récord"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1060,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1000,
+    "z": 1.45
+   },
+   "mus": "mayor",
+   "nivel": 1,
+   "props": [
+    {
+     "k": "pantalla",
+     "x": 430,
+     "y": 1360,
+     "w": 500,
+     "titulo": "SUS 7 RAYOS",
+     "filas": [
+      [
+       "1942",
+       "pierna"
+      ],
+      [
+       "1969",
+       "cejas"
+      ],
+      [
+       "1970",
+       "hombro"
+      ],
+      [
+       "1972",
+       "pelo"
+      ],
+      [
+       "1973",
+       "pelo"
+      ],
+      [
+       "1976",
+       "tobillo"
+      ],
+      [
+       "1977",
+       "pecho"
+      ]
+     ],
+     "r": 0.1
+    }
+   ],
+   "actores": [
+    {
+     "id": "r",
+     "p": "daniel",
+     "cambia": {
+      "piel": "#E0A880",
+      "pelo": {
+       "c": "#3A2A1E",
+       "e": "corto"
+      },
+      "ropa": {
+       "t": "camisa",
+       "c": "#B59A62",
+       "c2": "#8A7448"
+      },
+      "pantalon": {
+       "c": "#5A4A30"
+      },
+      "zapatos": "#3A2A1E",
+      "gorra": {
+       "t": "sombrero",
+       "c": "#8A6A3E",
+       "c2": "#3A2A1E"
+      }
+     },
+     "x": 770,
+     "y": 1500,
+     "v": 0,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "pose": "celebrar",
+       "cara": "muyfeliz"
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "RÉCORD GUINNESS",
+     "x": 540,
+     "y": 1660,
+     "s": 1,
+     "at": 0.3,
+     "lleno": true,
+     "size": 52
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Siete rayos… y siempre volvió al bosque. ¿Tú habrías vuelto?",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "Siete rayos…",
+    "¿Tú habrías vuelto?"
+   ],
+   "resalta": [
+    "siete"
+   ]
+  }
+ ],
+ "post": "A este hombre le cayeron siete rayos… y siguió trabajando.\n\nRoy Sullivan era guardabosques en el Parque Nacional Shenandoah, en Virginia. Entre 1942 y 1977 lo alcanzaron siete rayos: en una torre de vigía, en su camioneta, en su jardín, en la estación y hasta pescando. Su esposa también recibió uno mientras tendía la ropa. Sobrevivió a los siete y tiene el récord Guinness.\n\n¿Tú habrías vuelto al bosque?",
+ "hashtags": [
+  "#Historias",
+  "#RoySullivan",
+  "#RecordGuinness"
+ ],
+ "sources": [
+  "https://www.guinnessworldrecords.com/news/2023/1/incredible-story-of-man-who-survived-being-struck-by-lightning-seven-times-733932",
+  "https://en.wikipedia.org/wiki/Roy_Sullivan"
+ ],
+ "nota": "Guinness y Wikipedia coinciden: guardabosques en Shenandoah (Virginia); 1942 torre de vigía incendiada por un rayo, sale y lo alcanza (pierna); 1969 camioneta (cejas); 1970 jardín (hombro); 1972 estación, pelo en llamas; 1973 vehículo, pelo y piernas; 1976 tobillo y pelo; 1977 pescando (pecho y estómago); esposa alcanzada tendiendo la ropa; récord Guinness de más rayos sobrevividos. No se menciona su muerte.",
+ "redes_textos": {
+  "facebook": "A este hombre le cayeron siete rayos… y siguió trabajando.\n\nRoy Sullivan era guardabosques en el Parque Nacional Shenandoah, en Virginia. Entre 1942 y 1977 lo alcanzaron siete rayos: en una torre de vigía, en su camioneta, en su jardín, en la estación y hasta pescando. Su esposa también recibió uno mientras tendía la ropa. Sobrevivió a los siete y tiene el récord Guinness.\n\n¿Tú habrías vuelto al bosque?\n\n#Historias #RoySullivan #RecordGuinness",
+  "instagram": "A este hombre le cayeron siete rayos… y siguió trabajando.\nRoy Sullivan, guardabosques en Virginia, sobrevivió a los siete. Récord Guinness.\n¿Tú habrías vuelto al bosque?\n#Historias #RoySullivan #RecordGuinness",
+  "youtube": {
+   "titulo": "Roy Sullivan: le cayeron 7 rayos… y siguió trabajando #Shorts",
+   "descripcion": "Entre 1942 y 1977, a Roy Sullivan, guardabosques en Virginia, lo alcanzaron siete rayos. Sobrevivió a todos y tiene el récord Guinness.\n#RoySullivan #RecordGuinness #Historias"
+  },
+  "tiktok": "Le cayeron 7 rayos… y siguió trabajando. ¿Tú habrías vuelto al bosque? #roysullivan #recordguinness #historias"
+ }
+}

@@ -1,0 +1,1743 @@
+{
+ "id": "2026-12-13-ir-estrella-tregua-1914-2d",
+ "titulo": "La tregua de Navidad de 1914",
+ "plantilla": "personas",
+ "marca": "impulso",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-3Hz",
+ "voice": "em_alex",
+ "speed": 1.0,
+ "pausaFrase": 0.45,
+ "pausaEscena": 0.5,
+ "inicio": 0.2,
+ "cola": 3.0,
+ "gancho": "Estaban en guerra…\ny alguien <em>cantó</em>",
+ "gancho_dur": 2.3,
+ "scenes": [
+  {
+   "say": "Estaban en guerra… y esa noche, alguien empezó a cantar.",
+   "fondo": "trinchera",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "subY": 1600,
+   "resalta": [
+    "guerra",
+    "cantar"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.5
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1020,
+    "z": 1.8
+   },
+   "mus": "foso",
+   "nivel": 0.8,
+   "props": [
+    {
+     "k": "sacos",
+     "x": 540,
+     "y": 1500,
+     "w": 1900,
+     "filas": 4,
+     "capa": "frente"
+    },
+    {
+     "k": "arbolito",
+     "x": 80,
+     "y": 1112,
+     "s_": 0.5
+    },
+    {
+     "k": "arbolito",
+     "x": 330,
+     "y": 1112,
+     "s_": 0.5
+    },
+    {
+     "k": "arbolito",
+     "x": 560,
+     "y": 1112,
+     "s_": 0.5
+    },
+    {
+     "k": "arbolito",
+     "x": 800,
+     "y": 1112,
+     "s_": 0.5
+    },
+    {
+     "k": "arbolito",
+     "x": 1040,
+     "y": 1112,
+     "s_": 0.5
+    }
+   ],
+   "actores": [
+    {
+     "id": "b1",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "pantalon": {
+       "c": "#6A603E"
+      },
+      "zapatos": "#3A2A1E",
+      "gorra": {
+       "t": "gorra",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "piel": "#E8B08C",
+      "pelo": {
+       "c": "#5A3A22",
+       "e": "corto"
+      },
+      "barba": 0
+     },
+     "x": 540,
+     "y": 1500,
+     "v": 0,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "asustado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.65,
+       "cara": "sorpresa",
+       "mira": [
+        0,
+        -1
+       ]
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "♪  ♪  ♪",
+     "x": 540,
+     "y": 820,
+     "s": 0,
+     "at": 0.7,
+     "lleno": true,
+     "size": 56
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.35
+    }
+   ]
+  },
+  {
+   "say": "Nochebuena de mil novecientos catorce. Primera Guerra Mundial, en Bélgica.",
+   "fondo": "trinchera",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "1914",
+    "Bélgica"
+   ],
+   "cam": {
+    "x": 300,
+    "y": 1100,
+    "z": 1.2
+   },
+   "cam2": {
+    "x": 760,
+    "y": 1100,
+    "z": 1.3
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "sacos",
+     "x": 540,
+     "y": 1500,
+     "w": 1900,
+     "filas": 4,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "b1",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "pantalon": {
+       "c": "#6A603E"
+      },
+      "zapatos": "#3A2A1E",
+      "gorra": {
+       "t": "gorra",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "piel": "#E8B08C",
+      "pelo": {
+       "c": "#5A3A22",
+       "e": "corto"
+      },
+      "barba": 0
+     },
+     "x": 260,
+     "y": 1500,
+     "v": 0,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "preocupado"
+    },
+    {
+     "id": "b2",
+     "p": "marco",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "pantalon": {
+       "c": "#6A603E"
+      },
+      "zapatos": "#3A2A1E",
+      "gorra": {
+       "t": "gorra",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "piel": "#F0C2A0",
+      "pelo": {
+       "c": "#C98A4A",
+       "e": "corto"
+      },
+      "barba": 0.2,
+      "barbaC": "#B87A3A",
+      "lentes": false
+     },
+     "x": 820,
+     "y": 1500,
+     "v": 0,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "cansado"
+    }
+   ],
+   "chips": [
+    {
+     "t": "24 DIC · 1914",
+     "x": 540,
+     "y": 1660,
+     "s": 0,
+     "at": 0.2,
+     "lleno": true,
+     "size": 54
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Las trincheras estaban tan cerca… que se oían de un lado al otro.",
+   "fondo": "trinchera",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "corte",
+   "resalta": [
+    "cerca",
+    "oían"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1050,
+    "z": 1.7
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1180,
+    "z": 1.2
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "sacos",
+     "x": 540,
+     "y": 1500,
+     "w": 1900,
+     "filas": 4,
+     "capa": "frente"
+    }
+   ],
+   "flechas": [
+    {
+     "de": [
+      540,
+      1130
+     ],
+     "a": [
+      540,
+      1300
+     ],
+     "s": 0,
+     "at": 0.5
+    },
+    {
+     "de": [
+      540,
+      1300
+     ],
+     "a": [
+      540,
+      1130
+     ],
+     "s": 0,
+     "at": 0.7
+    }
+   ],
+   "actores": [
+    {
+     "id": "b1",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "pantalon": {
+       "c": "#6A603E"
+      },
+      "zapatos": "#3A2A1E",
+      "gorra": {
+       "t": "gorra",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "piel": "#E8B08C",
+      "pelo": {
+       "c": "#5A3A22",
+       "e": "corto"
+      },
+      "barba": 0
+     },
+     "x": 300,
+     "y": 1500,
+     "v": 0,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "mira": [
+      0,
+      -1
+     ]
+    },
+    {
+     "id": "b2",
+     "p": "marco",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "pantalon": {
+       "c": "#6A603E"
+      },
+      "zapatos": "#3A2A1E",
+      "gorra": {
+       "t": "gorra",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "piel": "#F0C2A0",
+      "pelo": {
+       "c": "#C98A4A",
+       "e": "corto"
+      },
+      "barba": 0.2,
+      "barbaC": "#B87A3A",
+      "lentes": false
+     },
+     "x": 780,
+     "y": 1500,
+     "v": 0,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "preocupado",
+     "mira": [
+      0,
+      -1
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Hacía frío, había lodo… y miedo.",
+   "fondo": "trinchera",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "corte",
+   "resalta": [
+    "frío",
+    "miedo"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.8
+   },
+   "cam2": {
+    "x": 540,
+    "y": 980,
+    "z": 2.5
+   },
+   "mus": "menor",
+   "props": [
+    {
+     "k": "sacos",
+     "x": 540,
+     "y": 1500,
+     "w": 1900,
+     "filas": 4,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "b1",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "pantalon": {
+       "c": "#6A603E"
+      },
+      "zapatos": "#3A2A1E",
+      "gorra": {
+       "t": "gorra",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "piel": "#E8B08C",
+      "pelo": {
+       "c": "#5A3A22",
+       "e": "corto"
+      },
+      "barba": 0
+     },
+     "x": 540,
+     "y": 1500,
+     "v": 0,
+     "dir": 1,
+     "pose": "brazos_cruzados",
+     "cara": "triste",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.7,
+       "cara": "asustado"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Entonces, del otro lado, aparecieron lucecitas: arbolitos de Navidad con velas.",
+   "fondo": "trinchera",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "corte",
+   "resalta": [
+    "lucecitas",
+    "velas"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1200,
+    "z": 1.25
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.45,
+     "cam": {
+      "x": 560,
+      "y": 1030,
+      "z": 2.0
+     },
+     "dur": 1.2
+    }
+   ],
+   "mus": "mayor",
+   "nivel": 0.9,
+   "tono": "rgba(255,190,110,.18)",
+   "props": [
+    {
+     "k": "sacos",
+     "x": 540,
+     "y": 1500,
+     "w": 1900,
+     "filas": 4,
+     "capa": "frente"
+    },
+    {
+     "k": "arbolito",
+     "x": 80,
+     "y": 1112,
+     "s_": 0.5,
+     "s": 0,
+     "at": 0.35
+    },
+    {
+     "k": "arbolito",
+     "x": 330,
+     "y": 1112,
+     "s_": 0.5,
+     "s": 0,
+     "at": 0.45
+    },
+    {
+     "k": "arbolito",
+     "x": 560,
+     "y": 1112,
+     "s_": 0.5,
+     "s": 0,
+     "at": 0.55
+    },
+    {
+     "k": "arbolito",
+     "x": 800,
+     "y": 1112,
+     "s_": 0.5,
+     "s": 0,
+     "at": 0.65
+    },
+    {
+     "k": "arbolito",
+     "x": 1040,
+     "y": 1112,
+     "s_": 0.5,
+     "s": 0,
+     "at": 0.75
+    }
+   ],
+   "actores": [
+    {
+     "id": "b1",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "pantalon": {
+       "c": "#6A603E"
+      },
+      "zapatos": "#3A2A1E",
+      "gorra": {
+       "t": "gorra",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "piel": "#E8B08C",
+      "pelo": {
+       "c": "#5A3A22",
+       "e": "corto"
+      },
+      "barba": 0
+     },
+     "x": 300,
+     "y": 1500,
+     "v": 0,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "neutral",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.4,
+       "cara": "sorpresa",
+       "mira": [
+        0.4,
+        -1
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "p": "marco",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "pantalon": {
+       "c": "#6A603E"
+      },
+      "zapatos": "#3A2A1E",
+      "gorra": {
+       "t": "gorra",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "piel": "#F0C2A0",
+      "pelo": {
+       "c": "#C98A4A",
+       "e": "corto"
+      },
+      "barba": 0.2,
+      "barbaC": "#B87A3A",
+      "lentes": false
+     },
+     "x": 800,
+     "y": 1500,
+     "v": 0,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "neutral",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.45,
+       "cara": "sorpresa",
+       "mira": [
+        -0.4,
+        -1
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Del lado alemán, empezaron a cantar villancicos.",
+   "fondo": "trinchera",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "alemán",
+    "villancicos"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1060,
+    "z": 1.4
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1020,
+    "z": 1.6
+   },
+   "mus": "mayor",
+   "props": [
+    {
+     "k": "sacos",
+     "x": 540,
+     "y": 1500,
+     "w": 1900,
+     "filas": 4,
+     "capa": "frente"
+    },
+    {
+     "k": "arbolito",
+     "x": 250,
+     "y": 1318,
+     "s_": 0.6,
+     "capa": "frente"
+    },
+    {
+     "k": "arbolito",
+     "x": 830,
+     "y": 1318,
+     "s_": 0.6,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "g1",
+     "p": "ernesto",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#6A7262",
+       "c2": "#4E5648"
+      },
+      "pantalon": {
+       "c": "#565C50"
+      },
+      "zapatos": "#2A2A26",
+      "gorra": {
+       "t": "gorra",
+       "c": "#5E6456",
+       "c2": "#3E4438"
+      },
+      "piel": "#EBB896",
+      "pelo": {
+       "c": "#C9A66B",
+       "e": "corto"
+      },
+      "barba": 0.35,
+      "barbaC": "#B8955A",
+      "lentes": false
+     },
+     "x": 400,
+     "y": 1500,
+     "v": 0,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "feliz",
+     "habla": true
+    },
+    {
+     "id": "g2",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#6A7262",
+       "c2": "#4E5648"
+      },
+      "pantalon": {
+       "c": "#565C50"
+      },
+      "zapatos": "#2A2A26",
+      "gorra": {
+       "t": "gorra",
+       "c": "#5E6456",
+       "c2": "#3E4438"
+      },
+      "piel": "#E0A882",
+      "pelo": {
+       "c": "#2A2018",
+       "e": "corto"
+      },
+      "barba": 0,
+      "lentes": false
+     },
+     "x": 680,
+     "y": 1500,
+     "v": 0,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "muyfeliz",
+     "habla": true
+    }
+   ],
+   "globos": [
+    {
+     "de": "g1",
+     "t": "♪ ♪",
+     "s": 0,
+     "at": 0.3
+    },
+    {
+     "de": "g2",
+     "t": "♪ ♪ ♪",
+     "s": 0,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Y los británicos… les contestaron cantando.",
+   "fondo": "trinchera",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "corte",
+   "resalta": [
+    "contestaron"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1060,
+    "z": 1.4
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1000,
+    "z": 1.7
+   },
+   "mus": "mayor",
+   "props": [
+    {
+     "k": "sacos",
+     "x": 540,
+     "y": 1500,
+     "w": 1900,
+     "filas": 4,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "b1",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "pantalon": {
+       "c": "#6A603E"
+      },
+      "zapatos": "#3A2A1E",
+      "gorra": {
+       "t": "gorra",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "piel": "#E8B08C",
+      "pelo": {
+       "c": "#5A3A22",
+       "e": "corto"
+      },
+      "barba": 0
+     },
+     "x": 400,
+     "y": 1500,
+     "v": 0,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "sorpresa",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.4,
+       "cara": "muyfeliz",
+       "habla": true
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "p": "marco",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "pantalon": {
+       "c": "#6A603E"
+      },
+      "zapatos": "#3A2A1E",
+      "gorra": {
+       "t": "gorra",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "piel": "#F0C2A0",
+      "pelo": {
+       "c": "#C98A4A",
+       "e": "corto"
+      },
+      "barba": 0.2,
+      "barbaC": "#B87A3A",
+      "lentes": false
+     },
+     "x": 690,
+     "y": 1500,
+     "v": 0,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "neutral",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.45,
+       "cara": "feliz",
+       "habla": true
+      }
+     ]
+    }
+   ],
+   "globos": [
+    {
+     "de": "b1",
+     "t": "♪ ♪",
+     "s": 0,
+     "at": 0.5
+    },
+    {
+     "de": "b2",
+     "t": "♪ ♪ ♪",
+     "s": 0,
+     "at": 0.65
+    }
+   ]
+  },
+  {
+   "say": "Pero lo que pasó al amanecer… nadie lo esperaba.",
+   "fondo": "trinchera",
+   "fondoOpc": {
+    "luz": "amanecer"
+   },
+   "trans": "fundido",
+   "resalta": [
+    "amanecer",
+    "nadie"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.4
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.55,
+     "cam": {
+      "x": 540,
+      "y": 980,
+      "z": 2.6
+     },
+     "dur": 0.8
+    }
+   ],
+   "mus": "foso",
+   "nivel": 1,
+   "props": [
+    {
+     "k": "sacos",
+     "x": 540,
+     "y": 1500,
+     "w": 1900,
+     "filas": 4,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "b1",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "pantalon": {
+       "c": "#6A603E"
+      },
+      "zapatos": "#3A2A1E",
+      "gorra": {
+       "t": "gorra",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "piel": "#E8B08C",
+      "pelo": {
+       "c": "#5A3A22",
+       "e": "corto"
+      },
+      "barba": 0
+     },
+     "x": 540,
+     "y": 1500,
+     "v": 0,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "mira": [
+      0,
+      -1
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "cara": "sorpresa"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Salieron de las trincheras. Sin armas. A la tierra de nadie.",
+   "fondo": "trinchera",
+   "fondoOpc": {
+    "luz": "amanecer"
+   },
+   "trans": "corte",
+   "resalta": [
+    "Sin",
+    "armas",
+    "nadie"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.5
+   },
+   "mus": "mayor",
+   "actores": [
+    {
+     "id": "b1",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "pantalon": {
+       "c": "#6A603E"
+      },
+      "zapatos": "#3A2A1E",
+      "gorra": {
+       "t": "gorra",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "piel": "#E8B08C",
+      "pelo": {
+       "c": "#5A3A22",
+       "e": "corto"
+      },
+      "barba": 0
+     },
+     "x": 120,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "preocupado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.05,
+       "x": 390,
+       "dur": 1.6
+      }
+     ]
+    },
+    {
+     "id": "g1",
+     "p": "ernesto",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#6A7262",
+       "c2": "#4E5648"
+      },
+      "pantalon": {
+       "c": "#565C50"
+      },
+      "zapatos": "#2A2A26",
+      "gorra": {
+       "t": "gorra",
+       "c": "#5E6456",
+       "c2": "#3E4438"
+      },
+      "piel": "#EBB896",
+      "pelo": {
+       "c": "#C9A66B",
+       "e": "corto"
+      },
+      "barba": 0.35,
+      "barbaC": "#B8955A",
+      "lentes": false
+     },
+     "x": 960,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "saludar",
+     "cara": "preocupado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "x": 690,
+       "dur": 1.6
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "TIERRA DE NADIE",
+     "x": 540,
+     "y": 1660,
+     "s": 2,
+     "at": 0.1,
+     "lleno": true,
+     "size": 50
+    }
+   ]
+  },
+  {
+   "say": "Se dieron la mano… y se regalaron cigarros y tabaco.",
+   "fondo": "trinchera",
+   "fondoOpc": {
+    "luz": "amanecer"
+   },
+   "trans": "corte",
+   "resalta": [
+    "mano",
+    "regalaron"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1050,
+    "z": 1.6
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1020,
+    "z": 1.9
+   },
+   "mus": "mayor",
+   "nivel": 1.05,
+   "actores": [
+    {
+     "id": "b1",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "pantalon": {
+       "c": "#6A603E"
+      },
+      "zapatos": "#3A2A1E",
+      "gorra": {
+       "t": "gorra",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "piel": "#E8B08C",
+      "pelo": {
+       "c": "#5A3A22",
+       "e": "corto"
+      },
+      "barba": 0
+     },
+     "x": 400,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "neutral",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "pose": "senalar",
+       "cara": "feliz"
+      },
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "pie",
+       "cara": "muyfeliz"
+      }
+     ]
+    },
+    {
+     "id": "g1",
+     "p": "ernesto",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#6A7262",
+       "c2": "#4E5648"
+      },
+      "pantalon": {
+       "c": "#565C50"
+      },
+      "zapatos": "#2A2A26",
+      "gorra": {
+       "t": "gorra",
+       "c": "#5E6456",
+       "c2": "#3E4438"
+      },
+      "piel": "#EBB896",
+      "pelo": {
+       "c": "#C9A66B",
+       "e": "corto"
+      },
+      "barba": 0.35,
+      "barbaC": "#B8955A",
+      "lentes": false
+     },
+     "x": 680,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "neutral",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "pose": "senalar",
+       "cara": "feliz"
+      },
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "pie",
+       "cara": "muyfeliz"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "regalo",
+     "x": 540,
+     "y": 1380,
+     "s_": 0.45,
+     "c": "#8A6A3E",
+     "s": 0,
+     "at": 0.65
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.65,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Juntos, enterraron a sus muertos.",
+   "fondo": "trinchera",
+   "fondoOpc": {
+    "luz": "tarde"
+   },
+   "trans": "fundido",
+   "resalta": [
+    "Juntos"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.45
+   },
+   "mus": "menor",
+   "nivel": 0.8,
+   "props": [
+    {
+     "k": "cruz",
+     "x": 460,
+     "y": 1480,
+     "s": 0,
+     "at": 0.3
+    },
+    {
+     "k": "cruz",
+     "x": 620,
+     "y": 1480,
+     "s": 0,
+     "at": 0.5
+    }
+   ],
+   "actores": [
+    {
+     "id": "b1",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "pantalon": {
+       "c": "#6A603E"
+      },
+      "zapatos": "#3A2A1E",
+      "gorra": {
+       "t": "gorra",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "piel": "#E8B08C",
+      "pelo": {
+       "c": "#5A3A22",
+       "e": "corto"
+      },
+      "barba": 0
+     },
+     "x": 220,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "triste",
+     "mira": [
+      1,
+      0.5
+     ]
+    },
+    {
+     "id": "b2",
+     "p": "marco",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "pantalon": {
+       "c": "#6A603E"
+      },
+      "zapatos": "#3A2A1E",
+      "gorra": {
+       "t": "gorra",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "piel": "#F0C2A0",
+      "pelo": {
+       "c": "#C98A4A",
+       "e": "corto"
+      },
+      "barba": 0.2,
+      "barbaC": "#B87A3A",
+      "lentes": false
+     },
+     "x": 330,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "triste"
+    },
+    {
+     "id": "g1",
+     "p": "ernesto",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#6A7262",
+       "c2": "#4E5648"
+      },
+      "pantalon": {
+       "c": "#565C50"
+      },
+      "zapatos": "#2A2A26",
+      "gorra": {
+       "t": "gorra",
+       "c": "#5E6456",
+       "c2": "#3E4438"
+      },
+      "piel": "#EBB896",
+      "pelo": {
+       "c": "#C9A66B",
+       "e": "corto"
+      },
+      "barba": 0.35,
+      "barbaC": "#B8955A",
+      "lentes": false
+     },
+     "x": 800,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "triste",
+     "mira": [
+      -1,
+      0.5
+     ]
+    },
+    {
+     "id": "g2",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#6A7262",
+       "c2": "#4E5648"
+      },
+      "pantalon": {
+       "c": "#565C50"
+      },
+      "zapatos": "#2A2A26",
+      "gorra": {
+       "t": "gorra",
+       "c": "#5E6456",
+       "c2": "#3E4438"
+      },
+      "piel": "#E0A882",
+      "pelo": {
+       "c": "#2A2018",
+       "e": "corto"
+      },
+      "barba": 0,
+      "lentes": false
+     },
+     "x": 910,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "triste"
+    }
+   ]
+  },
+  {
+   "say": "Y en algunos lugares… hasta jugaron futbol.",
+   "fondo": "trinchera",
+   "fondoOpc": {
+    "luz": "tarde"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "futbol"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 640,
+    "y": 1080,
+    "z": 1.5
+   },
+   "mus": "mayor",
+   "nivel": 1.1,
+   "props": [
+    {
+     "k": "balon",
+     "x": 470,
+     "y": 1490,
+     "radio": 26,
+     "mov": {
+      "s": 0,
+      "at": 0.62,
+      "x": 860,
+      "y": 1490,
+      "arco": 180,
+      "dur": 0.9
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "b1",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "pantalon": {
+       "c": "#6A603E"
+      },
+      "zapatos": "#3A2A1E",
+      "gorra": {
+       "t": "gorra",
+       "c": "#7A6E48",
+       "c2": "#5E5436"
+      },
+      "piel": "#E8B08C",
+      "pelo": {
+       "c": "#5A3A22",
+       "e": "corto"
+      },
+      "barba": 0
+     },
+     "x": 380,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.55,
+       "pose": "patear",
+       "cara": "muyfeliz"
+      },
+      {
+       "s": 0,
+       "at": 0.8,
+       "pose": "celebrar"
+      }
+     ]
+    },
+    {
+     "id": "g2",
+     "p": "daniel",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#6A7262",
+       "c2": "#4E5648"
+      },
+      "pantalon": {
+       "c": "#565C50"
+      },
+      "zapatos": "#2A2A26",
+      "gorra": {
+       "t": "gorra",
+       "c": "#5E6456",
+       "c2": "#3E4438"
+      },
+      "piel": "#E0A882",
+      "pelo": {
+       "c": "#2A2018",
+       "e": "corto"
+      },
+      "barba": 0,
+      "lentes": false
+     },
+     "x": 980,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "x": 880,
+       "corre": true,
+       "dur": 0.6
+      },
+      {
+       "s": 0,
+       "at": 0.85,
+       "pose": "celebrar",
+       "cara": "muyfeliz"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Los altos mandos se enojaron… y ordenaron que no se repitiera.",
+   "fondo": "trinchera",
+   "fondoOpc": {
+    "luz": "atardecer"
+   },
+   "trans": "corte",
+   "resalta": [
+    "mandos",
+    "ordenaron"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1060,
+    "z": 1.5
+   },
+   "cam2": {
+    "x": 520,
+    "y": 1000,
+    "z": 1.9
+   },
+   "mus": "foso",
+   "nivel": 1,
+   "actores": [
+    {
+     "id": "of",
+     "p": "marco",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#3E3A30",
+       "c2": "#2A2620"
+      },
+      "pantalon": {
+       "c": "#2E2A24"
+      },
+      "zapatos": "#1A1A1A",
+      "gorra": {
+       "t": "gorra",
+       "c": "#3E3A30",
+       "c2": "#8A2E2A"
+      },
+      "barba": 0.5,
+      "barbaC": "#9A948C",
+      "lentes": false,
+      "pelo": {
+       "c": "#9A948C",
+       "e": "corto"
+      }
+     },
+     "x": 520,
+     "y": 1500,
+     "v": 0,
+     "dir": 1,
+     "pose": "manos_cadera",
+     "cara": "enojado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "pose": "senalar",
+       "habla": true
+      }
+     ]
+    }
+   ],
+   "globos": [
+    {
+     "de": "of",
+     "t": "¡Nunca más!",
+     "s": 0,
+     "at": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Nunca volvió a pasar así.",
+   "fondo": "trinchera",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "fundido",
+   "resalta": [
+    "Nunca"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1150,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1110,
+    "z": 1.7
+   },
+   "mus": "menor",
+   "nivel": 0.7,
+   "props": [
+    {
+     "k": "arbolito",
+     "x": 540,
+     "y": 1500,
+     "s_": 1.1,
+     "velas": false
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "Por una noche, los enemigos cantaron juntos. ¿Tú podrías hacer las paces con alguien esta Navidad?",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "Por una noche…",
+    "¿Harías las paces?"
+   ],
+   "resalta": [
+    "juntos"
+   ]
+  }
+ ],
+ "post": "Estaban en guerra… y esa noche, alguien empezó a cantar.\n\nNochebuena de 1914, Primera Guerra Mundial. En las trincheras de Bélgica, los soldados alemanes pusieron arbolitos con velas y cantaron villancicos; los británicos les contestaron. Al amanecer salieron sin armas a la tierra de nadie: se dieron la mano, se regalaron tabaco, enterraron juntos a sus muertos y en algunos lugares hasta jugaron futbol. Los altos mandos ordenaron que no se repitiera.\n\n¿Tú podrías hacer las paces con alguien esta Navidad?",
+ "hashtags": [
+  "#Historias",
+  "#TreguaDeNavidad",
+  "#Navidad"
+ ],
+ "sources": [
+  "https://www.iwm.org.uk/history/the-real-story-of-the-christmas-truce",
+  "https://www.history.com/news/christmas-truce-1914-world-war-i-soldier-accounts"
+ ],
+ "nota": "IWM e History.com coinciden: Nochebuena y Navidad de 1914 en el frente occidental (Ploegsteert, Bélgica); los alemanes pusieron arbolitos con velas/luces y cantaron villancicos, los británicos contestaron; se encontraron en tierra de nadie, se dieron la mano y cambiaron regalos (tabaco, cigarros); enterraron a sus muertos; en algunos lugares jugaron futbol improvisado (IWM: hay dudas sobre la escala, por eso «en algunos lugares»); los altos mandos actuaron para que no se repitiera. Uniformes sin insignias ni banderas.",
+ "redes_textos": {
+  "facebook": "Estaban en guerra… y esa noche, alguien empezó a cantar.\n\nNochebuena de 1914, Primera Guerra Mundial. En las trincheras de Bélgica, los soldados alemanes pusieron arbolitos con velas y cantaron villancicos; los británicos les contestaron. Al amanecer salieron sin armas a la tierra de nadie: se dieron la mano, se regalaron tabaco, enterraron juntos a sus muertos y en algunos lugares hasta jugaron futbol. Los altos mandos ordenaron que no se repitiera.\n\n¿Tú podrías hacer las paces con alguien esta Navidad?\n\n#Historias #TreguaDeNavidad #Navidad",
+  "instagram": "Estaban en guerra… y esa noche, alguien empezó a cantar.\nNavidad de 1914: enemigos que salieron sin armas a darse la mano.\n¿Tú podrías hacer las paces con alguien esta Navidad?\n#Historias #TreguaDeNavidad #Navidad",
+  "youtube": {
+   "titulo": "La tregua de Navidad de 1914: enemigos que cantaron juntos #Shorts",
+   "descripcion": "Nochebuena de 1914: en plena Primera Guerra Mundial, soldados alemanes y británicos dejaron las armas, se dieron la mano y hasta jugaron futbol.\n#TreguaDeNavidad #PrimeraGuerraMundial #Navidad"
+  },
+  "tiktok": "Estaban en guerra… y esa noche alguien empezó a cantar. ¿Harías las paces esta Navidad? #treguadenavidad #historia #navidad"
+ }
+}
