@@ -1,0 +1,788 @@
+{
+ "plantilla": "personas",
+ "marca": "impulso",
+ "tts": "elevenlabs",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-3Hz",
+ "voice": "em_alex",
+ "speed": 1.2,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.25,
+ "inicio": 0.15,
+ "cola": 2.2,
+ "id": "2026-12-14-ir-lauda-42-dias-2d",
+ "titulo": "Niki Lauda: se quemó y volvió 42 días después",
+ "tts_respaldo": "edge",
+ "gancho": "Se quemó en la pista…\n<em>y volvió en 42 días</em>",
+ "gancho_dur": 2.3,
+ "scenes": [
+  {
+   "say": "Se quemó en la pista… y regresó a correr cuarenta y dos días después.",
+   "fondo": "pista",
+   "fondoOpc": {
+    "luz": "dia",
+    "vel": 900
+   },
+   "subY": 1600,
+   "resalta": [
+    "quemó",
+    "regresó"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1250,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1300,
+    "z": 1.55
+   },
+   "mus": "foso",
+   "nivel": 1,
+   "tono": "rgba(255,110,40,.30)",
+   "props": [
+    {
+     "k": "monoplaza",
+     "x": 540,
+     "y": 1560,
+     "c": "#C8423A",
+     "c2": "#F4F1EA",
+     "s_": 1.2,
+     "vel": 1
+    }
+   ],
+   "flash": {
+    "r": 0.4
+   },
+   "tiembla": {
+    "r": 0.4
+   },
+   "chips": [
+    {
+     "t": "42 DÍAS",
+     "x": 540,
+     "y": 700,
+     "s": 0,
+     "at": 0.75,
+     "size": 72,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "rugido",
+     "r": 0.0,
+     "g": 0.6
+    },
+    {
+     "k": "tambor",
+     "r": 0.4,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "say": "Primero de agosto de mil novecientos setenta y seis. Gran Premio de Alemania, en Nürburgring.",
+   "fondo": "pista",
+   "fondoOpc": {
+    "luz": "tarde",
+    "vel": 1100
+   },
+   "trans": "barrido",
+   "resalta": [
+    "Alemania",
+    "Nürburgring"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1250,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1280,
+    "z": 1.45
+   },
+   "mus": "menor",
+   "props": [
+    {
+     "k": "monoplaza",
+     "x": -500,
+     "y": 1560,
+     "c": "#C8423A",
+     "c2": "#F4F1EA",
+     "s_": 1.2,
+     "vel": 1,
+     "mov": {
+      "r": 0.1,
+      "x": 540,
+      "dur": 1.6
+     }
+    }
+   ],
+   "chips": [
+    {
+     "t": "1 AGO 1976 · NÜRBURGRING",
+     "x": 540,
+     "y": 640,
+     "s": 0,
+     "at": 0.3,
+     "size": 48,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "rugido",
+     "r": 0.1,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Su auto se estrella, el tanque se rompe… y todo se llena de fuego.",
+   "fondo": "pista",
+   "fondoOpc": {
+    "luz": "tarde"
+   },
+   "trans": "corte",
+   "resalta": [
+    "fuego"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1250,
+    "z": 1.4
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.75,
+     "cam": {
+      "x": 560,
+      "y": 1300,
+      "z": 1.9
+     },
+     "dur": 0.6
+    }
+   ],
+   "mus": "foso",
+   "nivel": 1.2,
+   "tono": "rgba(255,80,20,.45)",
+   "props": [
+    {
+     "k": "monoplaza",
+     "x": 560,
+     "y": 1560,
+     "c": "#C8423A",
+     "c2": "#F4F1EA",
+     "s_": 1.2,
+     "rot": -12
+    }
+   ],
+   "flash": {
+    "s": 0,
+    "at": 0.3
+   },
+   "tiembla": {
+    "s": 0,
+    "at": 0.3
+   },
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.3,
+     "g": 1
+    },
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.75,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Otros pilotos se detienen. Arturo Merzario mete las manos al fuego para soltarle el cinturón.",
+   "fondo": "pista",
+   "fondoOpc": {
+    "luz": "tarde"
+   },
+   "trans": "corte",
+   "resalta": [
+    "Merzario",
+    "cinturón"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1200,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 600,
+    "y": 1200,
+    "z": 1.55
+   },
+   "mus": "foso",
+   "nivel": 1.1,
+   "tono": "rgba(255,90,30,.30)",
+   "props": [
+    {
+     "k": "monoplaza",
+     "x": 620,
+     "y": 1560,
+     "c": "#C8423A",
+     "c2": "#F4F1EA",
+     "s_": 1.2,
+     "rot": -12
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "marco",
+     "x": -100,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "asustado",
+     "acc": [
+      {
+       "r": 0.1,
+       "x": 330,
+       "dur": 1.2,
+       "corre": true
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "senalar",
+       "cara": "grito"
+      }
+     ],
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#3B6FD8",
+       "c2": "#F4F1EA"
+      }
+     }
+    },
+    {
+     "id": "b",
+     "p": "ernesto",
+     "x": 1200,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "asustado",
+     "acc": [
+      {
+       "r": 0.2,
+       "x": 770,
+       "dur": 1.2,
+       "corre": true
+      },
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "manos_cabeza"
+      }
+     ],
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#3B6FD8",
+       "c2": "#F4F1EA"
+      },
+      "lentes": false
+     }
+    }
+   ],
+   "chips": [
+    {
+     "t": "ARTURO MERZARIO",
+     "x": 540,
+     "y": 640,
+     "s": 1,
+     "at": 0.1,
+     "size": 50,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Quemaduras en la cara. Humo tóxico en los pulmones. En el hospital, le dan la extremaunción.",
+   "fondo": "habitacion",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "fundido",
+   "resalta": [
+    "extremaunción"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1250,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 500,
+    "y": 1250,
+    "z": 1.9
+   },
+   "mus": "foso",
+   "nivel": 0.9,
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 520,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "acostado",
+     "cara": "dormido",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F4F1EA",
+       "c2": "#C8423A"
+      },
+      "pelo": {
+       "c": "#5A3A22",
+       "e": "peinado"
+      }
+     }
+    }
+   ],
+   "chips": [
+    {
+     "t": "EXTREMAUNCIÓN",
+     "x": 540,
+     "y": 640,
+     "s": 2,
+     "at": 0.6,
+     "size": 56,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 2,
+     "at": 0.6,
+     "g": 0.35
+    }
+   ]
+  },
+  {
+   "say": "Pero lo que hizo después… nadie lo esperaba.",
+   "fondo": "habitacion",
+   "fondoOpc": {
+    "luz": "amanecer"
+   },
+   "trans": "fundido",
+   "resalta": [
+    "nadie"
+   ],
+   "cam": {
+    "x": 520,
+    "y": 1200,
+    "z": 1.4
+   },
+   "cam2": {
+    "x": 500,
+    "y": 1000,
+    "z": 2.6
+   },
+   "mus": "menor",
+   "nivel": 1,
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 520,
+     "y": 1500,
+     "v": 0,
+     "dir": 1,
+     "pose": "sentado_borde",
+     "cara": "cansado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "cara": "determinado",
+       "mira": [
+        0,
+        0
+       ]
+      }
+     ],
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F4F1EA",
+       "c2": "#C8423A"
+      },
+      "pelo": {
+       "c": "#5A3A22",
+       "e": "peinado"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "say": "Doce de septiembre. Gran Premio de Italia, en Monza. Las heridas todavía abiertas bajo el casco.",
+   "fondo": "pista",
+   "fondoOpc": {
+    "luz": "dia",
+    "vel": 900
+   },
+   "trans": "barrido",
+   "resalta": [
+    "Monza",
+    "heridas"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1250,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1280,
+    "z": 1.5
+   },
+   "mus": "mayor",
+   "nivel": 0.9,
+   "props": [
+    {
+     "k": "monoplaza",
+     "x": -500,
+     "y": 1560,
+     "c": "#C8423A",
+     "c2": "#F4F1EA",
+     "s_": 1.2,
+     "vel": 1,
+     "casco": "#F4F1EA",
+     "mov": {
+      "r": 0.1,
+      "x": 540,
+      "dur": 1.6
+     }
+    }
+   ],
+   "chips": [
+    {
+     "t": "MONZA · 42 DÍAS DESPUÉS",
+     "x": 540,
+     "y": 640,
+     "s": 0,
+     "at": 0.4,
+     "size": 48,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "rugido",
+     "r": 0.1,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Terminó en cuarto lugar.",
+   "fondo": "pista",
+   "fondoOpc": {
+    "luz": "dia"
+   },
+   "trans": "corte",
+   "resalta": [
+    "cuarto"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1200,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1150,
+    "z": 1.6
+   },
+   "mus": "mayor",
+   "nivel": 1,
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 540,
+     "y": 1500,
+     "v": 0,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "pose": "puno",
+       "cara": "feliz"
+      }
+     ],
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F4F1EA",
+       "c2": "#C8423A"
+      },
+      "pelo": {
+       "c": "#5A3A22",
+       "e": "peinado"
+      }
+     }
+    }
+   ],
+   "chips": [
+    {
+     "t": "4.º LUGAR",
+     "x": 540,
+     "y": 1650,
+     "s": 0,
+     "at": 0.5,
+     "size": 72,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Y en la última carrera, bajo la lluvia de Japón, se bajó del auto. Perdió el campeonato por un punto.",
+   "fondo": "pista",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "fundido",
+   "resalta": [
+    "lluvia",
+    "un",
+    "punto"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1250,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 600,
+    "y": 1200,
+    "z": 1.6
+   },
+   "mus": "menor",
+   "nivel": 0.9,
+   "tono": "rgba(90,120,170,.30)",
+   "props": [
+    {
+     "k": "monoplaza",
+     "x": 380,
+     "y": 1560,
+     "c": "#C8423A",
+     "c2": "#F4F1EA",
+     "s_": 1.2
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 520,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "cansado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.7,
+       "x": 820,
+       "dur": 1.8
+      },
+      {
+       "s": 1,
+       "at": 0.3,
+       "cara": "triste",
+       "v": 0
+      }
+     ],
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F4F1EA",
+       "c2": "#C8423A"
+      },
+      "pelo": {
+       "c": "#5A3A22",
+       "e": "peinado"
+      }
+     }
+    }
+   ],
+   "chips": [
+    {
+     "t": "PERDIÓ POR 1 PUNTO",
+     "x": 540,
+     "y": 640,
+     "s": 1,
+     "at": 0.4,
+     "size": 52,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "agua",
+     "r": 0,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Al año siguiente… volvió a ser campeón del mundo.",
+   "fondo": "pista",
+   "fondoOpc": {
+    "luz": "atardecer"
+   },
+   "trans": "fundido",
+   "resalta": [
+    "campeón"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1200,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.7
+   },
+   "mus": "mayor",
+   "nivel": 1.1,
+   "props": [
+    {
+     "k": "trofeo",
+     "x": 760,
+     "y": 1300,
+     "s": 0,
+     "at": 0.5
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 480,
+     "y": 1500,
+     "v": 0,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.55,
+       "pose": "celebrar",
+       "cara": "muyfeliz"
+      }
+     ],
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F4F1EA",
+       "c2": "#C8423A"
+      },
+      "pelo": {
+       "c": "#5A3A22",
+       "e": "peinado"
+      }
+     }
+    }
+   ],
+   "chips": [
+    {
+     "t": "1977 · CAMPEÓN",
+     "x": 540,
+     "y": 640,
+     "s": 0,
+     "at": 0.6,
+     "size": 60,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Se quemó… y volvió a subirse. ¿Tú te habrías vuelto a subir al coche?",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "Se quemó… y volvió.",
+    "¿Tú te habrías subido?"
+   ],
+   "resalta": [
+    "subir"
+   ]
+  }
+ ],
+ "post": "Se quemó en la pista… y regresó a correr 42 días después.\n\n1 de agosto de 1976, Gran Premio de Alemania en Nürburgring. El auto de Niki Lauda se estrelló, el tanque se rompió y quedó entre el fuego. Otros pilotos se detuvieron; Arturo Merzario metió las manos para soltarle el cinturón. Tuvo quemaduras e inhaló humo tóxico; en el hospital le dieron la extremaunción.\n\nEl 12 de septiembre corrió en Monza y terminó cuarto. En la última carrera, bajo la lluvia de Japón, se retiró y perdió el título por un punto. Al año siguiente fue campeón otra vez.\n\n¿Tú te habrías vuelto a subir al coche?",
+ "hashtags": [
+  "#Historias",
+  "#NikiLauda",
+  "#Formula1"
+ ],
+ "sources": [
+  "https://www.formula1.com/en/latest/article/he-was-like-a-ghost-remembering-niki-laudas-comeback-from-fiery-nurburgring.5YAP47xm3tGb3Vp5pdakX",
+  "https://www.motorsportmagazine.com/archive/article/november-2006/28/nigel-roebucks-legends-9/",
+  "https://www.formula1.com/en/latest/article/f1s-best-drives-7-laudas-barely-believable-monza-comeback.2unsQDzPIUws9wefP9N27Y"
+ ],
+ "nota": "Consultado 14 dic 2026. F1.com: choque 1 ago 1976; Monza 12 sep, 42 días, 4.º. Motor Sport: tanque roto, Merzario soltó el cinturón, quemaduras, humo tóxico, extremaunción, 4.º en Monza. F1.com (best drives): se retiró en Japón con lluvia, Hunt le ganó por un punto; campeón en 1977. Personaje genérico, sin parecido ni logos (auto rojo genérico sin marca).",
+ "redes_textos": {
+  "facebook": "Se quemó en la pista… y regresó a correr 42 días después.\n\n1 de agosto de 1976, Gran Premio de Alemania en Nürburgring. El auto de Niki Lauda se estrelló, el tanque se rompió y quedó entre el fuego. Otros pilotos se detuvieron; Arturo Merzario metió las manos para soltarle el cinturón. Tuvo quemaduras e inhaló humo tóxico; en el hospital le dieron la extremaunción.\n\nEl 12 de septiembre corrió en Monza y terminó cuarto. En la última carrera, bajo la lluvia de Japón, se retiró y perdió el título por un punto. Al año siguiente fue campeón otra vez.\n\n¿Tú te habrías vuelto a subir al coche?\n\n#Historias #NikiLauda #Formula1",
+  "instagram": "Se quemó en la pista… y volvió a correr 42 días después.\nLa historia de Niki Lauda en 1976.\n¿Tú te habrías vuelto a subir?\n#NikiLauda #Formula1 #Historias",
+  "youtube": {
+   "titulo": "Niki Lauda se quemó en la pista… y volvió a correr 42 días después #Shorts",
+   "descripcion": "1976: Niki Lauda casi muere en Nürburgring. 42 días después corrió en Monza y terminó cuarto. Al año siguiente fue campeón.\n#NikiLauda #Formula1 #F1"
+  },
+  "tiktok": "Se quemó en la pista y volvió 42 días después. ¿Tú te habrías subido? #nikilauda #formula1 #f1"
+ }
+}

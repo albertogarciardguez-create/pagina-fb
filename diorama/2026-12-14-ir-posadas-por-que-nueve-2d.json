@@ -1,0 +1,737 @@
+{
+ "plantilla": "personas",
+ "marca": "impulso",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-3Hz",
+ "voice": "em_alex",
+ "speed": 1.2,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.25,
+ "inicio": 0.15,
+ "cola": 2.2,
+ "id": "2026-12-14-ir-posadas-por-que-nueve-2d",
+ "titulo": "Por qué las posadas son nueve noches",
+ "gancho": "Cantas para pedir posada…\n<em>¿sabes por qué?</em>",
+ "gancho_dur": 2.3,
+ "scenes": [
+  {
+   "say": "Cantas para pedir posada cada diciembre… ¿sabes por qué?",
+   "fondo": "calle",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "subY": 1600,
+   "resalta": [
+    "pedir",
+    "posada"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1150,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 600,
+    "y": 1080,
+    "z": 1.65
+   },
+   "mus": "foso",
+   "nivel": 0.8,
+   "props": [
+    {
+     "k": "foquitos",
+     "x": 540,
+     "y": 820,
+     "w": 900
+    },
+    {
+     "k": "puerta",
+     "x": 860,
+     "y": 1500
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 560,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "feliz",
+     "acc": [
+      {
+       "r": 0,
+       "habla": true
+      },
+      {
+       "s": 0,
+       "at": 0.7,
+       "pose": "pensar",
+       "cara": "preocupado"
+      }
+     ],
+     "habla": true
+    },
+    {
+     "id": "s",
+     "p": "sofia",
+     "x": 420,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.75,
+       "pose": "encoger",
+       "cara": "sorpresa"
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "¿POR QUÉ?",
+     "x": 540,
+     "y": 700,
+     "s": 0,
+     "at": 0.75,
+     "size": 64,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "r": 0.2,
+     "g": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Al final vas a entender por qué son nueve noches, del dieciséis al veinticuatro de diciembre.",
+   "fondo": "calle",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "nueve",
+    "noches"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1050,
+    "z": 1.5
+   },
+   "mus": "menor",
+   "props": [
+    {
+     "k": "calendario",
+     "x": 540,
+     "y": 1200,
+     "mes": 11,
+     "r": 0.1
+    }
+   ],
+   "chips": [
+    {
+     "t": "16 AL 24 DE DICIEMBRE",
+     "x": 540,
+     "y": 1650,
+     "s": 0,
+     "at": 0.5,
+     "size": 48,
+     "lleno": true
+    }
+   ]
+  },
+  {
+   "say": "Todo empezó cerca de Teotihuacán, en el convento agustino de Acolman.",
+   "fondo": "pueblo",
+   "fondoOpc": {
+    "luz": "atardecer"
+   },
+   "trans": "fundido",
+   "resalta": [
+    "Acolman"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 600,
+    "y": 1120,
+    "z": 1.5
+   },
+   "mus": "menor",
+   "props": [
+    {
+     "k": "cartel",
+     "x": 760,
+     "y": 1500,
+     "t": "ACOLMAN"
+    }
+   ],
+   "actores": [
+    {
+     "id": "f",
+     "p": "ernesto",
+     "x": 420,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "feliz",
+     "acc": [
+      {
+       "r": 0.1,
+       "x": 560,
+       "dur": 1.6
+      }
+     ],
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#5A4632",
+       "c2": "#43341F"
+      },
+      "pelo": {
+       "c": "#6E6E6E",
+       "e": "calvo"
+      },
+      "barba": 0.6,
+      "lentes": false
+     }
+    }
+   ],
+   "chips": [
+    {
+     "t": "SIGLO XVI",
+     "x": 540,
+     "y": 640,
+     "s": 0,
+     "at": 0.6,
+     "size": 54,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "En mil quinientos ochenta y siete, el papa Sixto Quinto le dio permiso a fray Diego de Soria de celebrar nueve misas antes de Navidad.",
+   "fondo": "pueblo",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "corte",
+   "resalta": [
+    "1587",
+    "nueve",
+    "misas"
+   ],
+   "cam": {
+    "x": 520,
+    "y": 1150,
+    "z": 1.4
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.55,
+     "cam": {
+      "x": 500,
+      "y": 1050,
+      "z": 2.0
+     },
+     "dur": 1.0
+    }
+   ],
+   "mus": "menor",
+   "nivel": 0.9,
+   "props": [
+    {
+     "k": "nota",
+     "x": 760,
+     "y": 1150,
+     "t": "PERMISO · 9 MISAS",
+     "c": "#ECE9E3",
+     "s": 0,
+     "at": 0.45
+    }
+   ],
+   "actores": [
+    {
+     "id": "f",
+     "p": "ernesto",
+     "x": 470,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "pose": "senalar",
+       "cara": "muyfeliz"
+      }
+     ],
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#5A4632",
+       "c2": "#43341F"
+      },
+      "pelo": {
+       "c": "#6E6E6E",
+       "e": "calvo"
+      },
+      "barba": 0.6,
+      "lentes": false
+     }
+    }
+   ],
+   "chips": [
+    {
+     "t": "1587 · 9 MISAS",
+     "x": 540,
+     "y": 640,
+     "s": 0,
+     "at": 0.25,
+     "size": 56,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Eran las misas de aguinaldo. Y la gente salía a la calle con velas y cantos.",
+   "fondo": "pueblo",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "fundido",
+   "resalta": [
+    "aguinaldo",
+    "velas"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1120,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 640,
+    "y": 1120,
+    "z": 1.4
+   },
+   "mus": "mayor",
+   "nivel": 0.8,
+   "props": [
+    {
+     "k": "arbolito",
+     "x": 900,
+     "y": 1500,
+     "h": 300,
+     "velas": true
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "ana",
+     "x": 380,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "x": 640,
+       "dur": 2.2
+      }
+     ]
+    },
+    {
+     "id": "l",
+     "p": "lucia",
+     "x": 260,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "x": 500,
+       "dur": 2.2
+      }
+     ]
+    },
+    {
+     "id": "n",
+     "p": "nino",
+     "x": 150,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "muyfeliz",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "x": 390,
+       "dur": 2.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "¿Y por qué nueve? Cuenta la tradición que recuerdan los nueve meses que María esperó a Jesús… y el camino de José y María a Belén.",
+   "fondo": "campo",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "nueve",
+    "meses",
+    "Belén"
+   ],
+   "cam": {
+    "x": 520,
+    "y": 1150,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 700,
+    "y": 1120,
+    "z": 1.5
+   },
+   "mus": "foso",
+   "nivel": 1,
+   "actores": [
+    {
+     "id": "j",
+     "p": "daniel",
+     "x": 420,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "x": 860,
+       "dur": 4.5
+      }
+     ],
+     "cambia": {
+      "ropa": {
+       "t": "camisa",
+       "c": "#7A5C3A",
+       "c2": "#5C4429"
+      },
+      "barba": 0.8,
+      "pelo": {
+       "c": "#3A2A1E",
+       "e": "corto"
+      }
+     }
+    },
+    {
+     "id": "m",
+     "p": "sofia",
+     "x": 290,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "cansado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "x": 730,
+       "dur": 4.5
+      }
+     ],
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#3D6B9E",
+       "c2": "#2E5277"
+      },
+      "pelo": {
+       "c": "#3A2A1E",
+       "e": "largo"
+      }
+     }
+    }
+   ],
+   "chips": [
+    {
+     "t": "CUENTA LA TRADICIÓN",
+     "x": 540,
+     "y": 640,
+     "s": 0,
+     "at": 0.6,
+     "size": 48
+    }
+   ]
+  },
+  {
+   "say": "Por eso unos cantan afuera, como peregrinos, y otros responden desde adentro, como los dueños de la casa.",
+   "fondo": "calle",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "corte",
+   "resalta": [
+    "afuera",
+    "adentro"
+   ],
+   "mus": "menor",
+   "subY": 1560,
+   "split": {
+    "arriba": {
+     "x": 380,
+     "y": 1130,
+     "z": 1.35
+    },
+    "abajo": {
+     "x": 1350,
+     "y": 1190,
+     "z": 1.35
+    }
+   },
+   "props": [
+    {
+     "k": "puerta",
+     "x": 860,
+     "y": 1500
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 420,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0,
+       "habla": true
+      }
+     ]
+    },
+    {
+     "id": "s",
+     "p": "sofia",
+     "x": 280,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "feliz"
+    },
+    {
+     "id": "e",
+     "p": "ernesto",
+     "x": 1350,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "brazos_cruzados",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.65,
+       "habla": true,
+       "pose": "senalar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Hasta que la puerta se abre… y empieza la fiesta.",
+   "fondo": "calle",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "fundido",
+   "resalta": [
+    "puerta",
+    "fiesta"
+   ],
+   "cam": {
+    "x": 640,
+    "y": 1150,
+    "z": 1.5
+   },
+   "cam2": {
+    "x": 580,
+    "y": 1100,
+    "z": 1.3
+   },
+   "mus": "mayor",
+   "nivel": 1,
+   "props": [
+    {
+     "k": "puerta",
+     "x": 860,
+     "y": 1500,
+     "abierta": true
+    },
+    {
+     "k": "foquitos",
+     "x": 540,
+     "y": 820,
+     "w": 900
+    },
+    {
+     "k": "pinata",
+     "x": 560,
+     "y": 700,
+     "cuerda": 200,
+     "mece": true,
+     "s": 0,
+     "at": 0.5
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 580,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.55,
+       "pose": "celebrar",
+       "cara": "muyfeliz"
+      }
+     ]
+    },
+    {
+     "id": "s",
+     "p": "sofia",
+     "x": 450,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "celebrar",
+       "cara": "muyfeliz"
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "p": "ernesto",
+     "x": 820,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "saludar",
+     "cara": "muyfeliz"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "La próxima vez que cantes, ya sabes por qué son nueve. ¿En tu casa todavía se canta la letanía?",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "Nueve noches…",
+    "¿En tu casa se canta?"
+   ],
+   "resalta": [
+    "nueve"
+   ]
+  }
+ ],
+ "post": "Cantas para pedir posada cada diciembre… ¿sabes por qué?\n\nLas posadas nacieron en el convento agustino de Acolman, cerca de Teotihuacán. En 1587, el papa Sixto V le dio permiso a fray Diego de Soria de celebrar nueve misas antes de Navidad, del 16 al 24 de diciembre: las misas de aguinaldo.\n\n¿Por qué nueve? Cuenta la tradición que recuerdan los nueve meses que María esperó a Jesús y el camino de José y María a Belén. Por eso unos cantan afuera, como peregrinos, y otros responden desde adentro, hasta que se abre la puerta.\n\n¿En tu casa todavía se canta la letanía?",
+ "hashtags": [
+  "#Tradiciones",
+  "#Posadas",
+  "#NavidadMexicana"
+ ],
+ "sources": [
+  "https://www.ewtnnews.com/world/americas/how-the-posadas-before-christmas-in-mexico-originated?redirectedfrom=cna",
+  "https://unamglobal.unam.mx/global_revista/posadas-mexicanas-origen-historia/",
+  "https://www.elimparcial.com/mexico/2026/11/24/posadas-2026-en-mexico-cuando-empiezan-y-por-que-duran-nueve-dias/"
+ ],
+ "nota": "Consultado 14 dic 2026. Hecho (EWTN/CNA): Acolman, 1587, Sixto V, fray Diego de Soria, 9 misas del 16 al 24. UNAM Global: origen en Acolman siglo XVI, 16–24 dic. Tradición (El Imparcial): los nueve días = camino a Belén y nueve meses del embarazo; se dice como tradición. Ángulo distinto a la piñata del 11 dic (solo menciona Acolman de paso).",
+ "redes_textos": {
+  "facebook": "Cantas para pedir posada cada diciembre… ¿sabes por qué?\n\nLas posadas nacieron en el convento agustino de Acolman, cerca de Teotihuacán. En 1587, el papa Sixto V le dio permiso a fray Diego de Soria de celebrar nueve misas antes de Navidad, del 16 al 24 de diciembre: las misas de aguinaldo.\n\n¿Por qué nueve? Cuenta la tradición que recuerdan los nueve meses que María esperó a Jesús y el camino de José y María a Belén. Por eso unos cantan afuera, como peregrinos, y otros responden desde adentro, hasta que se abre la puerta.\n\n¿En tu casa todavía se canta la letanía?\n\n#Tradiciones #Posadas #NavidadMexicana",
+  "instagram": "Cantas para pedir posada… ¿sabes por qué son nueve noches?\nNacieron en Acolman en 1587 con nueve misas antes de Navidad.\n¿En tu casa todavía se canta?\n#Posadas #Tradiciones #NavidadMexicana",
+  "youtube": {
+   "titulo": "¿Por qué las posadas son 9 noches? La historia detrás #Shorts",
+   "descripcion": "Nacieron en Acolman: en 1587 el papa Sixto V autorizó nueve misas del 16 al 24 de diciembre. Y la tradición dice por qué son nueve.\n#Posadas #NavidadMexicana #Tradiciones"
+  },
+  "tiktok": "¿Por qué las posadas son 9 noches? Nacieron en Acolman en 1587. #posadas #navidadmexicana #tradiciones"
+ }
+}

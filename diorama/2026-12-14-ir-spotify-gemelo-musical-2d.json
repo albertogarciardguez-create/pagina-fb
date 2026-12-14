@@ -1,0 +1,513 @@
+{
+ "plantilla": "personas",
+ "marca": "impulso",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-3Hz",
+ "voice": "em_alex",
+ "speed": 1.2,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.25,
+ "inicio": 0.15,
+ "cola": 2.2,
+ "id": "2026-12-14-ir-spotify-gemelo-musical-2d",
+ "titulo": "Así funciona tu gemelo musical de Spotify",
+ "gancho": "Alguien en otro país\n<em>escucha lo que tú</em>",
+ "gancho_dur": 2.3,
+ "scenes": [
+  {
+   "say": "En otro país hay alguien que escucha exactamente lo que tú.",
+   "fondo": "habitacion",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "subY": 1600,
+   "resalta": [
+    "otro",
+    "país"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1150,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 520,
+    "y": 1080,
+    "z": 1.7
+   },
+   "mus": "foso",
+   "nivel": 0.9,
+   "chips": [
+    {
+     "t": "♪ TU GEMELO MUSICAL",
+     "x": 540,
+     "y": 700,
+     "s": 0,
+     "at": 0.3,
+     "size": 52,
+     "lleno": true
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 520,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "telefono",
+     "cara": "sorpresa",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "cara": "muyfeliz",
+       "mira": [
+        0,
+        -0.4
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.3,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Spotify lo llama tu Audio Twin, tu gemelo musical. Y salió en el Wrapped de este año.",
+   "fondo": "habitacion",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "gemelo",
+    "musical"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1000,
+    "z": 1.8
+   },
+   "mus": "menor",
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 540,
+     "y": 1500,
+     "v": 0,
+     "dir": 1,
+     "pose": "pie_tel",
+     "cara": "sorpresa",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "telefono2",
+       "cara": "feliz"
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "AUDIO TWIN · WRAPPED 2026",
+     "x": 540,
+     "y": 1650,
+     "s": 0,
+     "at": 0.35,
+     "size": 46,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "¿Cómo te encuentra? No usa tu canción favorita… usa dos artistas.",
+   "fondo": "escritorio",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "corte",
+   "resalta": [
+    "dos",
+    "artistas"
+   ],
+   "cam": {
+    "x": 600,
+    "y": 1150,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 700,
+    "y": 1150,
+    "z": 1.55
+   },
+   "mus": "menor",
+   "props": [
+    {
+     "k": "carnero",
+     "x": 740,
+     "y": 1500,
+     "s_": 0.65,
+     "lupa": true,
+     "s": 0,
+     "at": 0.5,
+     "senala": [
+      -160,
+      -200
+     ]
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 360,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.4,
+       "pose": "pensar",
+       "cara": "concentrado"
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "2 ARTISTAS",
+     "x": 540,
+     "y": 700,
+     "s": 1,
+     "at": 0.6,
+     "size": 60,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Uno que es el centro de lo que siempre escuchas. Y otro, el más distinto de tu rotación.",
+   "fondo": "escritorio",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "resalta": [
+    "centro",
+    "distinto"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1150,
+    "z": 1.2
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1180,
+    "z": 1.3
+   },
+   "mus": "menor",
+   "props": [
+    {
+     "k": "pantalla",
+     "x": 420,
+     "y": 1330,
+     "w": 560,
+     "titulo": "TU COMBINACIÓN",
+     "filas": [
+      [
+       "1",
+       "EL DE SIEMPRE"
+      ],
+      [
+       "2",
+       "EL MÁS DISTINTO"
+      ]
+     ],
+     "r": 0.1
+    },
+    {
+     "k": "carnero",
+     "x": 790,
+     "y": 1500,
+     "s_": 0.65,
+     "lupa": true,
+     "senala": [
+      -160,
+      -180
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Luego busca a alguien, en otro país, con esa misma combinación.",
+   "fondo": "calle",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "barrido",
+   "resalta": [
+    "otro",
+    "país"
+   ],
+   "mus": "mayor",
+   "nivel": 0.9,
+   "split": {
+    "arriba": {
+     "x": 300,
+     "y": 1190,
+     "z": 1.35
+    },
+    "abajo": {
+     "x": 1300,
+     "y": 1190,
+     "z": 1.35
+    }
+   },
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 300,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "telefono",
+     "cara": "feliz"
+    },
+    {
+     "id": "s",
+     "p": "sofia",
+     "x": 1300,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "telefono",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.7,
+       "pose": "saludar",
+       "cara": "muyfeliz"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.35
+    }
+   ]
+  },
+  {
+   "say": "Es anónimo: no te dice quién es. Solo de dónde es… y una de sus canciones favoritas, para ti.",
+   "fondo": "habitacion",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "fundido",
+   "resalta": [
+    "anónimo",
+    "canciones"
+   ],
+   "cam": {
+    "x": 520,
+    "y": 1150,
+    "z": 1.4
+   },
+   "cam2": {
+    "x": 520,
+    "y": 1050,
+    "z": 1.9
+   },
+   "mus": "mayor",
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 520,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "telefono",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.3,
+       "cara": "muyfeliz"
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "SOLO MAYORES DE 18",
+     "x": 540,
+     "y": 1650,
+     "s": 0,
+     "at": 0.3,
+     "size": 44
+    },
+    {
+     "t": "♪ UNA CANCIÓN PARA TI",
+     "x": 540,
+     "y": 700,
+     "s": 2,
+     "at": 0.2,
+     "size": 50,
+     "lleno": true
+    }
+   ]
+  },
+  {
+   "say": "Pero lo interesante es lo que revela: con lo que escuchaste del uno de enero al quince de noviembre, Spotify calcula hasta tu edad musical.",
+   "fondo": "escritorio",
+   "fondoOpc": {
+    "luz": "noche"
+   },
+   "trans": "corte",
+   "resalta": [
+    "revela",
+    "edad",
+    "musical"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1150,
+    "z": 1.2
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.9,
+     "cam": {
+      "x": 560,
+      "y": 1200,
+      "z": 1.3
+     },
+     "dur": 1.0
+    }
+   ],
+   "mus": "foso",
+   "nivel": 1,
+   "props": [
+    {
+     "k": "pantalla",
+     "x": 420,
+     "y": 1330,
+     "w": 560,
+     "titulo": "LO QUE CALCULA",
+     "filas": [
+      [
+       "LO QUE OÍSTE",
+       "1 ENE–15 NOV"
+      ],
+      [
+       "EDAD MUSICAL",
+       "?"
+      ]
+     ],
+     "s": 0,
+     "at": 0.5
+    },
+    {
+     "k": "carnero",
+     "x": 790,
+     "y": 1500,
+     "s_": 0.65,
+     "lupa": true,
+     "senala": [
+      -160,
+      -180
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Tu gemelo existe… ¿ya viste de qué país es?",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "Tu gemelo existe…",
+    "¿Ya viste de qué país es?"
+   ],
+   "resalta": [
+    "gemelo"
+   ]
+  }
+ ],
+ "post": "En otro país hay alguien que escucha exactamente lo que tú.\n\nSpotify lo llama Audio Twin (tu gemelo musical) y salió en el Wrapped 2026. Según Spotify, te empareja de forma anónima con alguien de otro país que tiene tu misma combinación de dos artistas: uno que es el centro de lo que siempre escuchas y otro que es el más distinto de tu rotación. Solo es para mayores de 18. No te dice quién es: te muestra de dónde es y una de sus canciones.\n\nY con lo que escuchaste del 1 de enero al 15 de noviembre, el Wrapped también calcula tu «edad musical».\n\n¿Ya viste de qué país es tu gemelo?",
+ "hashtags": [
+  "#Tecnologia",
+  "#Spotify",
+  "#SpotifyWrapped"
+ ],
+ "sources": [
+  "https://techcrunch.com/?p=3194113",
+  "https://ppc.land/spotify-wrapped-plays-matchmaker-across-borders-two-artists-at-a-time/"
+ ],
+ "nota": "Consultado 14 dic 2026. TechCrunch (2 dic): Audio Twin empareja de forma anónima con alguien del mundo con gusto parecido; muestra dónde está y una de sus canciones top; Listening Age. PPC Land (6 dic) cita a Spotify: artista central + el más distinto, otro país, 18+, sin datos identificables, escucha del 1 ene al 15 nov. No se usa la anécdota viral (pedido de Alberto).",
+ "redes_textos": {
+  "facebook": "En otro país hay alguien que escucha exactamente lo que tú.\n\nSpotify lo llama Audio Twin (tu gemelo musical) y salió en el Wrapped 2026. Según Spotify, te empareja de forma anónima con alguien de otro país que tiene tu misma combinación de dos artistas: uno que es el centro de lo que siempre escuchas y otro que es el más distinto de tu rotación. Solo es para mayores de 18. No te dice quién es: te muestra de dónde es y una de sus canciones.\n\nY con lo que escuchaste del 1 de enero al 15 de noviembre, el Wrapped también calcula tu «edad musical».\n\n¿Ya viste de qué país es tu gemelo?\n\n#Tecnologia #Spotify #SpotifyWrapped",
+  "instagram": "En otro país hay alguien que escucha exactamente lo que tú.\nAsí te empareja Spotify con tu «gemelo musical»: dos artistas, otro país y anónimo.\n¿De qué país te salió?\n#Spotify #SpotifyWrapped #Tecnologia",
+  "youtube": {
+   "titulo": "Spotify Audio Twin: así te encuentra un gemelo musical en otro país #Shorts",
+   "descripcion": "Spotify te empareja con alguien de otro país por dos artistas: el de siempre y el más distinto de tu rotación. Anónimo y solo para mayores de 18.\n#Spotify #SpotifyWrapped #AudioTwin"
+  },
+  "tiktok": "Así te encuentra Spotify un gemelo musical en otro país. ¿De dónde es el tuyo? #spotify #spotifywrapped #audiotwin"
+ }
+}
