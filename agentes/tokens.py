@@ -40,7 +40,7 @@ def facebook():
     pags = get(f"{G}/me/accounts?fields=name,id,access_token,instagram_business_account&limit=50&access_token={largo}")["data"]
     for p in pags:
         nombre = p["name"].lower()
-        pre = "SF" if "fútbol" in nombre or "futbol" in nombre else ("IR" if "impulso" in nombre else "??")
+        pre = "SF" if "fútbol" in nombre or "futbol" in nombre else ("IR" if "impulso" in nombre else ("PF" if "pulso" in nombre else "??"))
         print(f"\n=== {p['name']} → prefijo {pre} ===")
         print(f"{pre}_FB_PAGE_ID = {p['id']}")
         print(f"{pre}_FB_TOKEN   = {p['access_token']}")

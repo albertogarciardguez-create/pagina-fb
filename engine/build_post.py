@@ -30,6 +30,10 @@ MARCA = {
                         logo="impulso_logo.png", nombre="IMPULSO REAL", grid=True),
     "senorfutbol": dict(bg="#F2EFE8", fg="#151515", acc="#4F7A06", dim="#6F6A62", banda="#151515",
                         logo="senorfutbol_logo.png", nombre="SEÑOR FÚTBOL", grid=False),
+    # Pulso Fronterizo (Cd. Juárez–El Paso): azul editorial #0B192C + naranja #FF7020; rojo #DC2626 solo alertas
+    "pulsofronterizo": dict(bg="#0B192C", fg="#FFFFFF", acc="#FF7020", dim="#94A3B8", banda="#071221",
+                            logo="pulsofronterizo_logo.png", nombre="PULSO FRONTERIZO", grid=True,
+                            linea="#0F2038", glow="#13294A"),
     # marca personal de Alberto (Facebook y LinkedIn personales): sin logo, monograma AG + firma
     "alberto": dict(bg="#0D1117", fg="#ECE9E3", acc="#4EA8FF", dim="#8B93A1", banda="#151B25",
                     logo=None, nombre="ALBERTO GARCÍA", grid=True, linea="#141A24", glow="#12263F"),

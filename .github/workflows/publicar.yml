@@ -56,6 +56,11 @@ jobs:
       IR_IG_ID: ${{ secrets.IR_IG_ID }}
       IR_YT_REFRESH: ${{ secrets.IR_YT_REFRESH }}
       IR_TIKTOK_REFRESH: ${{ secrets.IR_TIKTOK_REFRESH }}
+      PF_FB_PAGE_ID: ${{ secrets.PF_FB_PAGE_ID }}
+      PF_FB_TOKEN: ${{ secrets.PF_FB_TOKEN }}
+      PF_IG_ID: ${{ secrets.PF_IG_ID }}
+      PF_YT_REFRESH: ${{ secrets.PF_YT_REFRESH }}
+      PF_TIKTOK_REFRESH: ${{ secrets.PF_TIKTOK_REFRESH }}
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}

@@ -2,7 +2,7 @@
 """Publicador de la cola (corre en GitHub Actions; ver agentes/AGENTES.md).
 
 Cada archivo cola/<id>.json es una publicación autorizada:
-  {"id": "2026-11-19-sf-a-bravos", "pagina": "senorfutbol" | "impulsoreal",
+  {"id": "2026-11-19-sf-a-bravos", "pagina": "senorfutbol" | "impulsoreal" | "pulsofronterizo",
    "motor": "reel" | "diorama" | "anime" | "largo" | "post", "historia": "stories/....json" (post: "posts/....json"),
    "hora": "2026-11-19 13:15",                       # hora de Ciudad Juárez
    "redes": ["facebook", "instagram", "youtube", "tiktok"],
@@ -28,7 +28,7 @@ import redes  # noqa: E402
 TZ = ZoneInfo("America/Ciudad_Juarez")
 MOTORES = {"reel": "engine/build.py", "diorama": "engine/build_diorama.py", "anime": "engine/build_anime.py", "largo": "engine/build_largo.py",
            "post": "engine/build_post.py"}  # post = foto de Facebook (no reel), solo red "facebook"
-PREF = {"senorfutbol": "SF", "impulsoreal": "IR"}
+PREF = {"senorfutbol": "SF", "impulsoreal": "IR", "pulsofronterizo": "PF"}
 ESPERAN_HORA = {"instagram": 5 * 60, "tiktok": 30 * 60}  # se mandan hasta (hora - margen); FB y YouTube se programan desde ya
 MAX_INTENTOS = 3
 CADUCA = 36 * 3600  # una publicación que no salió 36 h después de su hora ya no se manda (noticias viejas)
@@ -277,7 +277,7 @@ def publicar(red, item, mp4, texto, cred, ahora):
         texto = limpiar_hashtags(texto)
         tags = [h.lstrip("#") for h in texto.split() if h.startswith("#") and len(h) > 1]
         when = datetime.fromtimestamp(ts, timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if futuro else None
-        res = redes.youtube_short(*cred, mp4, titulo, texto, when, tags, "17" if item["pagina"] == "senorfutbol" else "22")
+        res = redes.youtube_short(*cred, mp4, titulo, texto, when, tags, {"senorfutbol": "17", "pulsofronterizo": "25"}.get(item["pagina"], "22"))
         return {**res, "titulo": titulo}
     if red == "tiktok":
         res = redes.tiktok_borrador(*cred, mp4)
@@ -414,7 +414,7 @@ def main():
         resumen.append((item, est))
     medir = metricas_pendientes()
     if revisar and env("GITHUB_STEP_SUMMARY"):
-        nombres = [f"{p}_{n}" for p in ("SF", "IR") for n in ("FB_PAGE_ID", "FB_TOKEN", "IG_ID", "YT_REFRESH", "TIKTOK_REFRESH")]
+        nombres = [f"{p}_{n}" for p in ("SF", "IR", "PF") for n in ("FB_PAGE_ID", "FB_TOKEN", "IG_ID", "YT_REFRESH", "TIKTOK_REFRESH")]
         nombres += ["YT_CLIENT_ID", "YT_CLIENT_SECRET", "TIKTOK_CLIENT_KEY", "TIKTOK_CLIENT_SECRET"]
         with open(env("GITHUB_STEP_SUMMARY"), "a", encoding="utf-8") as f:
             f.write("### Secretos que ve el publicador\n\n" + " · ".join(f"{n} {'✅' if env(n) else '—'}" for n in nombres) + "\n\n")
