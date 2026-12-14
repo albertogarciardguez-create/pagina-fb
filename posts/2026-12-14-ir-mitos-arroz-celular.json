@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-14-ir-mitos-arroz-celular",
+ "pagina": "impulsoreal",
+ "kicker": "MITOS Y REALIDADES · CELULAR MOJADO",
+ "texto": "¿Celular mojado en arroz? Apple dice que <em>no</em>: los granitos de arroz pueden dañarlo.",
+ "dibujo": [{"k": "telefono"}, {"k": "plato", "color": "#F7F5F0"}, {"k": "prohibido"}],
+ "autor": "Fuente: soporte de Apple, vía CBS News y 9to5Mac",
+ "pregunta": "¿Tú lo has metido al arroz?",
+ "post": "Casi todos lo hemos hecho: el celular se moja y va directo a la bolsa de arroz. Apple dice que no.\n\nEn su página de soporte para iPhone, Apple advierte que meterlo en arroz puede dejar partículas que lo dañen (CBS News, 9to5Mac).\n\nLo que recomienda en su lugar:\n• Desconéctalo y no lo cargues mojado: los contactos se pueden corroer.\n• Golpéalo suave contra tu mano con el puerto hacia abajo.\n• Déjalo en un lugar seco y ventilado. Espera al menos 30 minutos antes de cargar; secarse del todo puede tardar hasta 24 horas.\n• Nada de secadora, aire comprimido ni cotonetes o papel dentro del puerto.\n\nEs la guía de Apple para iPhone; si tu celular es de otra marca, revisa lo que dice su fabricante.\n\n¿Tú lo has metido al arroz?",
+ "hashtags": ["#DatosCuriosos", "#Celular", "#Tecnologia"],
+ "sources": [
+  "https://www.cbsnews.com/news/apple-iphone-rice",
+  "https://9to5mac.com/2024/02/19/dont-put-a-wet-iphone-into-rice/",
+  "https://support.apple.com/en-us/102643"
+ ],
+ "nota": "Consultado el 14 dic 2026. Hecho: recomendación oficial de Apple (documento de soporte, 2024, vigente según los medios). No es consejo para otras marcas."
+}

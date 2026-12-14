@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-14-ir-tu-dinero-salario-minimo-2027",
+ "pagina": "impulsoreal",
+ "kicker": "TU DINERO · SALARIO MÍNIMO 2027",
+ "texto": "Desde el 1 de enero el mínimo sube a <em>$348.12 al día</em> (+10.5 %). En la frontera norte, a <em>$462.91</em> (+5 %).",
+ "dibujo": [{"k": "dinero"}, {"k": "grafica", "color": "sube"}, {"k": "documento"}],
+ "autor": "Fuente: Conasami, vía Excélsior y El Contribuyente",
+ "pregunta": "¿En tu trabajo pagan más que el mínimo?",
+ "post": "Tu salario mínimo cambia en 18 días. Esto es lo que se aprobó.\n\nLa Conasami aprobó por unanimidad (trabajadores, empresas y gobierno) el aumento para 2027, anunciado el 7 de diciembre (Excélsior, El Contribuyente):\n• Zona general: de $315.04 a $348.12 diarios (+10.5 %).\n• Zona Libre de la Frontera Norte, donde está Ciudad Juárez: de $440.87 a $462.91 diarios (+5 %).\n\nEn pesos al mes (cálculo nuestro: salario diario × 30.4 días): unos $10,583 en la zona general, $1,006 más que hoy, y unos $14,072 en la frontera, $670 más.\n\nEntra en vigor el 1 de enero de 2027. Es el mínimo que se puede pagar por una jornada completa; los salarios mínimos profesionales (por oficio) tienen su propia tabla.\n\n¿En tu trabajo pagan más que el mínimo?",
+ "hashtags": ["#TuDinero", "#SalarioMinimo", "#Mexico"],
+ "sources": [
+  "https://www.excelsior.com.mx/nacional/sheinbaum-anuncia-aumento-10-5-salario-minimo",
+  "https://www.elcontribuyente.mx/2026/12/es-oficial-el-salario-minimo-sube-10-5-en-2027-y-5-en-la-frontera/"
+ ],
+ "nota": "Consultado el 14 dic 2026. Hecho: montos diarios (coinciden en 2 fuentes; 315.04×1.105 y 440.87×1.05 cuadran). Estimación propia: mensual = diario × 30.4 (calculado con código)."
+}
