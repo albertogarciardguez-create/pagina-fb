@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-14-ir-informa-nestle-ciberataque",
+ "pagina": "impulsoreal",
+ "motor": "post",
+ "historia": "posts/2026-12-14-ir-informa-nestle-ciberataque.json",
+ "hora": "2026-12-14 08:00",
+ "redes": ["facebook"],
+ "formato": "IR · Imagen noticia",
+ "tema": "Nestlé confirma ciberataque: lo que se sabe y qué hacer",
+ "franquicia": "Impulso Real Informa",
+ "objetivo": "descubrimiento",
+ "puntaje_tema": 84,
+ "experimento": "noticia de tendencia de Facebook con bloque «qué hacer» (utilidad) vs. noticia sola",
+ "origen": "tendencia FB"
+}

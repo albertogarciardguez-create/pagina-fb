@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-14-ir-informa-nestle-ciberataque",
+ "pagina": "impulsoreal",
+ "kicker": "IMPULSO REAL INFORMA · CIBERSEGURIDAD",
+ "texto": "Nestlé confirmó un ciberataque: accedieron a <em>datos de empleados, consumidores y socios.</em>",
+ "dibujo": [{"k": "servidor"}, {"k": "candado"}, {"k": "roto"}],
+ "autor": "Fuente: BleepingComputer y FOX Business (10 dic)",
+ "pregunta": "¿Revisas quién te escribe antes de dar clic?",
+ "post": "Si te llega un correo o mensaje «de Nestlé» en estos días, desconfía primero.\n\nLo que se sabe: Nestlé confirmó el 10 de diciembre que atacantes entraron a sus sistemas y accedieron a información de empleados, consumidores y socios comerciales. Dice que contuvo el incidente con expertos externos, que su operación no se afectó y que avisará directamente a las personas afectadas (BleepingComputer, FOX Business).\n\nLo que no se sabe: cuántas personas son. Nestlé no lo ha dicho. Dos grupos de extorsión se atribuyen el robo y uno pide 80 millones de dólares; eso es lo que ellos reclaman, no algo confirmado por la empresa.\n\nQué hacer: no des clic a ligas ni abras archivos de remitentes desconocidos, nunca compartas contraseñas ni datos de pago por mensaje, usa una contraseña distinta en cada cuenta y activa la verificación en dos pasos.\n\n¿Revisas quién te escribe antes de dar clic?",
+ "hashtags": ["#Noticias", "#Ciberseguridad", "#Nestle"],
+ "sources": [
+  "https://bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data",
+  "https://www.fox5ny.com/news/nestle-confirms-cyberattack-exposed-sensitive-employee-customer-partner-data"
+ ],
+ "nota": "Consultado el 14 dic 2026. Hecho: confirmación de Nestlé. Reclamo (no confirmado): grupos Emperador y The CABAL, 80 MDD."
+}
