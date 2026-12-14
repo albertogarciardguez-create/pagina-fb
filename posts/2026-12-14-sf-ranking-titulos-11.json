@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-14-sf-ranking-titulos-11",
+ "kicker": "LOS MÁS GANADORES · LIGA MX",
+ "texto": "Cruz Azul llega a <em>11 ligas</em>: ya está a una de Chivas y Toluca.",
+ "dibujo": [
+  {
+   "k": "camiseta",
+   "color": "#C8102E",
+   "franja": "#FFFFFF",
+   "nombre": "Chivas",
+   "num": "12",
+   "x": 0.22
+  },
+  {
+   "k": "camiseta",
+   "color": "#D6001C",
+   "nombre": "Toluca",
+   "num": "12",
+   "x": 0.5
+  },
+  {
+   "k": "camiseta",
+   "color": "#1B3F8F",
+   "nombre": "Cruz Azul",
+   "num": "11",
+   "x": 0.78
+  }
+ ],
+ "pregunta": "¿Cruz Azul los alcanza en 2027?",
+ "post": "Con el bicampeonato, Cruz Azul llega a 11 ligas y se queda a una de Chivas y Toluca.\n\nLos más ganadores: América 16 · Chivas 12 · Toluca 12 · Cruz Azul 11. La Máquina ganó el Clausura 2026 ante Pumas y el Apertura 2026 ante Chivas.\n\n¿Cruz Azul los alcanza en 2027?",
+ "hashtags": [
+  "#LigaMX",
+  "#CruzAzul",
+  "#Toluca"
+ ],
+ "sources": [
+  "https://www.clarosports.com/futbol/liga-mx/todos-los-campeones-de-la-liga-mx-palmares-historico-del-futbol-mexicano-quienes-son-los-mas-ganadores/",
+  "https://www.tvazteca.com/aztecadeportes/ultima-hora-chivas-rompe-el-silencio-y-toma-postura-tras-haber-sido-igualado-en-titulos-por-el-toluca",
+  "https://www.clarosports.com/futbol/liga-mx/cruz-azul-es-bicampeon-la-maquina-resiste-ante-chivas-y-conquista-la-undecima-en-penales/",
+  "https://www.elfinanciero.com.mx/deportes/2026/12/13/chivas-vs-cruz-azul-en-vivo-quien-es-campeon-del-apertura-2026-en-la-liga-mx/",
+  "verificado 2026-12-14 09:20 (Ciudad Juárez)"
+ ],
+ "pagina": "senorfutbol"
+}

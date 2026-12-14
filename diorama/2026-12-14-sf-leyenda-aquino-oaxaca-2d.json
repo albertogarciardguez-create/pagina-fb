@@ -1,0 +1,776 @@
+{
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "tts": "elevenlabs",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-2Hz",
+ "voice": "em_alex",
+ "speed": 1.1,
+ "pausaFrase": 0.3,
+ "pausaEscena": 0.35,
+ "inicio": 0.2,
+ "cola": 2.6,
+ "gancho_dur": 2.3,
+ "id": "2026-12-14-sf-leyenda-aquino-oaxaca-2d",
+ "tts_respaldo": "edge",
+ "titulo": "Javier Aquino: de un pueblo de Oaxaca a España… y a Bravos",
+ "kind": "leyenda",
+ "gancho": "Salió de un pueblo…\ny llegó a <em>España</em>",
+ "scenes": [
+  {
+   "say": "Salió de un pueblo de Oaxaca… y llegó a jugar en España.",
+   "fondo": "pueblo",
+   "fondoOpc": {
+    "luz": "atardecer"
+   },
+   "resalta": [
+    "Oaxaca",
+    "España"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.9
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.35
+   },
+   "mus": "foso",
+   "nivel": 0.9,
+   "props": [
+    {
+     "k": "balon",
+     "x": 700,
+     "y": 1470,
+     "radio": 26,
+     "capa": "frente",
+     "s": 0,
+     "at": 0.1,
+     "gira": 10,
+     "mov": {
+      "s": 0,
+      "at": 0.3,
+      "x": 900,
+      "y": 1470,
+      "dur": 0.6
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "n",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "playera",
+       "c": "#F4F4F0"
+      },
+      "pantalon": {
+       "c": "#3A4A6A",
+       "corto": true
+      },
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#B07A52"
+     },
+     "x": 420,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.25,
+       "x": 760,
+       "corre": true,
+       "dur": 1.0
+      },
+      {
+       "s": 0,
+       "at": 0.7,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Javier Aquino nació en San Francisco Ixhuatán, Oaxaca, y se formó en las fuerzas básicas de Cruz Azul.",
+   "fondo": "entrenamiento",
+   "trans": "barrido",
+   "resalta": [
+    "Ixhuatán",
+    "Cruz Azul"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1150,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 600,
+    "y": 1100,
+    "z": 1.6
+   },
+   "mus": "menor",
+   "props": [
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 820,
+     "t": "SAN FRANCISCO IXHUATÁN · OAXACA",
+     "size": 38,
+     "c": "#B5E12F",
+     "tc": "#121212",
+     "s": 0,
+     "at": 0.1
+    },
+    {
+     "k": "cono",
+     "x": 760,
+     "y": 1500,
+     "s": 1,
+     "at": 0.1
+    },
+    {
+     "k": "cono",
+     "x": 900,
+     "y": 1500,
+     "s": 1,
+     "at": 0.15
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#1B3F8F",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B3F8F",
+       "corto": true
+      },
+      "medias": "#1B3F8F",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#B07A52"
+     },
+     "x": 300,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "x": 700,
+       "corre": true,
+       "dur": 1.2
+      }
+     ]
+    },
+    {
+     "id": "t",
+     "p": "entrenador",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#1B3F8F",
+       "c2": "#FFFFFF"
+      }
+     },
+     "x": 800,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "senalar",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.5,
+       "habla": true
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Debutó con Cruz Azul en dos mil diez… y en dos mil trece, el Villarreal de España lo fichó.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.5
+   },
+   "trans": "corte",
+   "resalta": [
+    "diez",
+    "Villarreal"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1060,
+    "z": 1.7
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 760,
+     "t": "2013 · VILLARREAL",
+     "size": 46,
+     "c": "#FFE135",
+     "tc": "#121212",
+     "s": 1,
+     "at": 0.3
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#1B3F8F",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B3F8F",
+       "corto": true
+      },
+      "medias": "#1B3F8F",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#B07A52"
+     },
+     "x": 540,
+     "y": 1500,
+     "v": 0,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "cambia": {
+        "ropa": {
+         "t": "jersey",
+         "c": "#FFE135",
+         "c2": "#1B3F8F",
+         "num": ""
+        },
+        "pantalon": {
+         "c": "#1B3F8F",
+         "corto": true
+        },
+        "medias": "#FFE135",
+        "pelo": {
+         "c": "#1A1210",
+         "e": "corto"
+        },
+        "piel": "#B07A52"
+       },
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "flash": {
+    "s": 1,
+    "at": 0.3
+   },
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Jugó cedido en el Rayo Vallecano… y en dos mil quince volvió a México, con Tigres.",
+   "fondo": "tunel",
+   "trans": "barrido",
+   "resalta": [
+    "Rayo",
+    "Tigres"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1150,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1060,
+    "z": 1.7
+   },
+   "mus": "menor",
+   "props": [
+    {
+     "k": "maleta",
+     "x": 380,
+     "y": 1500,
+     "c": "#3A4A6A",
+     "s": 0,
+     "at": 0.1
+    },
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 800,
+     "t": "2015 · DE VUELTA A MÉXICO",
+     "size": 42,
+     "c": "#F5A300",
+     "tc": "#121212",
+     "s": 1,
+     "at": 0.2
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#FFFFFF",
+       "c2": "#E30613",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#FFFFFF",
+       "corto": true
+      },
+      "medias": "#FFFFFF",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#B07A52"
+     },
+     "x": 250,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.0,
+       "x": 620,
+       "dur": 1.4
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "cambia": {
+        "ropa": {
+         "t": "jersey",
+         "c": "#F5A300",
+         "c2": "#1B2A5A",
+         "num": ""
+        },
+        "pantalon": {
+         "c": "#1B2A5A",
+         "corto": true
+        },
+        "medias": "#F5A300",
+        "pelo": {
+         "c": "#1A1210",
+         "e": "corto"
+        },
+        "piel": "#B07A52"
+       }
+      },
+      {
+       "s": 1,
+       "at": 0.7,
+       "v": 0,
+       "pose": "puno",
+       "cara": "determinado",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.4
+    },
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.7,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Con Tigres ganó cinco ligas. Y fue mundialista en Brasil dos mil catorce y en Rusia dos mil dieciocho.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.9
+   },
+   "trans": "corte",
+   "resalta": [
+    "cinco",
+    "Brasil",
+    "Rusia"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1120,
+    "z": 1.15
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1140,
+    "z": 1.4
+   },
+   "mus": "mayor",
+   "props": [
+    {
+     "k": "pantalla",
+     "x": 540,
+     "y": 900,
+     "titulo": "JAVIER AQUINO",
+     "filas": [
+      [
+       "Ligas con Tigres",
+       "5"
+      ],
+      [
+       "Mundiales",
+       "2014 · 2018"
+      ]
+     ],
+     "marca": 0,
+     "col": "#F5A300",
+     "s": 0,
+     "at": 0.1,
+     "w": 720
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F5A300",
+       "c2": "#1B2A5A",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B2A5A",
+       "corto": true
+      },
+      "medias": "#F5A300",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#B07A52"
+     },
+     "x": 540,
+     "y": 1500,
+     "v": 0,
+     "pose": "celebrar",
+     "cara": "muyfeliz",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "cambia": {
+        "ropa": {
+         "t": "jersey",
+         "c": "#0B6E3B",
+         "c2": "#FFFFFF",
+         "num": ""
+        },
+        "pantalon": {
+         "c": "#FFFFFF",
+         "corto": true
+        },
+        "medias": "#0B6E3B",
+        "pelo": {
+         "c": "#1A1210",
+         "e": "corto"
+        },
+        "piel": "#B07A52"
+       },
+       "pose": "puno",
+       "cara": "determinado",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Pero lo que pocos esperaban: en enero de este año llegó a Bravos de Juárez… como agente libre.",
+   "fondo": "vestidor",
+   "trans": "fundido",
+   "resalta": [
+    "Bravos",
+    "libre"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1060,
+    "z": 1.75
+   },
+   "mus": "foso",
+   "nivel": 1.05,
+   "props": [
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 800,
+     "t": "ENERO 2026 · CD. JUÁREZ",
+     "size": 42,
+     "c": "#9BD12A",
+     "tc": "#121212",
+     "s": 0,
+     "at": 0.4
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#9BD12A",
+       "c2": "#111111",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#111111",
+       "corto": true
+      },
+      "medias": "#9BD12A",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#B07A52"
+     },
+     "x": 540,
+     "y": 1500,
+     "v": 0,
+     "pose": "pie",
+     "cara": "sorpresa",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "saludar",
+       "cara": "feliz",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "En noviembre, Juárez anunció su salida. Él se despidió con un mensaje: gracias por este año.",
+   "fondo": "tunel",
+   "trans": "barrido",
+   "resalta": [
+    "salida",
+    "gracias"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.6
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1150,
+    "z": 1.25
+   },
+   "mus": "menor",
+   "nivel": 0.9,
+   "globos": [
+    {
+     "de": "a",
+     "t": "Gracias por este año",
+     "s": 1,
+     "at": 0.5
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#9BD12A",
+       "c2": "#111111",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#111111",
+       "corto": true
+      },
+      "medias": "#9BD12A",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#B07A52"
+     },
+     "x": 540,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "triste",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "saludar",
+       "cara": "feliz",
+       "dur": 0.3
+      },
+      {
+       "s": 1,
+       "at": 0.85,
+       "x": 200,
+       "dur": 1.6
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.4,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "¿Te hubiera gustado que se quedara en Bravos? El niño que salió de un pueblo de Oaxaca… y llegó a España.",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Debió quedarse",
+    "en Bravos?"
+   ],
+   "opts": [
+    "SÍ",
+    "NO"
+   ]
+  }
+ ],
+ "post": "Salió de un pueblo de Oaxaca… y llegó a jugar en España.\n\nJavier Aquino nació en San Francisco Ixhuatán, Oaxaca, y se formó en Cruz Azul, donde debutó en 2010. En 2013 lo fichó el Villarreal; en la 2014-15 jugó cedido en el Rayo Vallecano y en 2015 volvió a México con Tigres, donde ganó cinco ligas. Fue mundialista en Brasil 2014 y Rusia 2018. En enero de 2026 llegó a Bravos como agente libre y en noviembre el club anunció su salida.\n\n¿Te hubiera gustado que se quedara en Bravos?",
+ "hashtags": [
+  "#FCJuárez",
+  "#JavierAquino",
+  "#FútbolMexicano"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Javier_Aquino",
+  "https://us.soccerway.com/player/aquino-javier/SKe8yFgN/transfers/",
+  "https://www.telemundo.com/deportes/liga-mx/juarez-se-despide-de-cinco-jugadores-tras-terminar-su-participacion-en-rcna611371",
+  "https://abcnoticias.mx/deportes/2026/11/21/javier-aquino-se-despide-de-juarez-la-leyenda-de-tigres-cierra-otra-etapa-296198.html",
+  "https://planoinformativo.com/planodeportivo/346767/fc-juarez-anuncia-cinco-bajas-para-el-clausura-2027-javier-aquino-encabeza-la-lista",
+  "verificado 2026-12-14 09:20 (Ciudad Juárez)"
+ ],
+ "redes_textos": {
+  "facebook": "Salió de un pueblo de Oaxaca… y llegó a jugar en España.\n\nJavier Aquino nació en San Francisco Ixhuatán, Oaxaca, y se formó en Cruz Azul, donde debutó en 2010. En 2013 lo fichó el Villarreal; en la 2014-15 jugó cedido en el Rayo Vallecano y en 2015 volvió a México con Tigres, donde ganó cinco ligas. Fue mundialista en Brasil 2014 y Rusia 2018. En enero de 2026 llegó a Bravos como agente libre y en noviembre el club anunció su salida.\n\n¿Te hubiera gustado que se quedara en Bravos?\n\n#FCJuárez #JavierAquino #FútbolMexicano",
+  "instagram": "Salió de un pueblo de Oaxaca… y llegó a España. Cruz Azul, Villarreal, Rayo, Tigres, dos Mundiales… y Bravos.\n¿Debió quedarse en Juárez?\n#FCJuárez #JavierAquino #FútbolMexicano",
+  "youtube": {
+   "titulo": "Javier Aquino: de un pueblo de Oaxaca a España… y a Bravos de Juárez #Shorts",
+   "descripcion": "Cruz Azul, Villarreal, Rayo Vallecano, cinco ligas con Tigres, Brasil 2014 y Rusia 2018. En 2026 jugó con Bravos.\n#FCJuárez #JavierAquino #Tigres"
+  },
+  "tiktok": "Salió de un pueblo de Oaxaca y llegó a España. ¿Debió quedarse en Bravos? #fcjuarez #javieraquino #futbolmexicano"
+ }
+}

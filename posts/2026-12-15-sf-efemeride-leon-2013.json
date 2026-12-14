@@ -1,0 +1,37 @@
+{
+ "id": "2026-12-15-sf-efemeride-leon-2013",
+ "kicker": "UN DÍA COMO HOY · 15 DIC 2013",
+ "texto": "León le ganó 3-1 al América en el Azteca y fue campeón: <em>5-1 global</em>.",
+ "dibujo": [
+  {
+   "k": "camiseta",
+   "color": "#00684A",
+   "nombre": "León",
+   "x": 0.28
+  },
+  {
+   "k": "trofeo",
+   "x": 0.5
+  },
+  {
+   "k": "camiseta",
+   "color": "#FFD100",
+   "franja": "#1B2A5A",
+   "nombre": "América",
+   "x": 0.72
+  }
+ ],
+ "pregunta": "¿Te acuerdas de ese León?",
+ "post": "Un día como hoy, hace 13 años, León fue campeón en el Estadio Azteca.\n\nYa había ganado 2-0 la ida y en la vuelta le ganó 3-1 al América con goles de Mauro Boselli, Nacho González y Edwin Hernández: 5-1 global. Fue su sexta liga y la primera desde 1992.\n\n¿Te acuerdas de ese León?",
+ "hashtags": [
+  "#LigaMX",
+  "#León",
+  "#América"
+ ],
+ "sources": [
+  "https://expansion.mx/deportes/2013/12/15/america-leon-final-vuelta-futbol-mexicano-apertura-2013-estadio-azteca",
+  "https://www.si.com/soccer/2013/12/16/leon-captures-mexican-apertura-championship-club-america",
+  "verificado 2026-12-14 09:20 (Ciudad Juárez)"
+ ],
+ "pagina": "senorfutbol"
+}

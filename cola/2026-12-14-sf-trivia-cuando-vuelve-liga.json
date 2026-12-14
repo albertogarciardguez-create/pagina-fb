@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-14-sf-trivia-cuando-vuelve-liga",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-14-sf-trivia-cuando-vuelve-liga.json",
+ "hora": "2026-12-14 11:30",
+ "redes": [
+  "facebook"
+ ],
+ "formato": "SF · Trivia (imagen)",
+ "tema": "Trivia: ¿cuándo vuelve la Liga MX? (Clausura 2027 arranca el 8 de enero)",
+ "franquicia": "Adivina / El Dato del Día",
+ "objetivo": "conversación",
+ "puntaje_tema": 81,
+ "experimento": "trivia de opción múltiple con respuesta escondida en el post"
+}

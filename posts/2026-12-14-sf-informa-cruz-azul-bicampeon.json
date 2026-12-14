@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-14-sf-informa-cruz-azul-bicampeon",
+ "kicker": "RESULTADO · FINAL APERTURA 2026",
+ "texto": "Cruz Azul es <em>bicampeón</em>: 3-3 en el global y 5-4 en penales ante Chivas.",
+ "dibujo": [
+  {
+   "k": "camiseta",
+   "color": "#1B3F8F",
+   "nombre": "Cruz Azul",
+   "num": "11",
+   "x": 0.28
+  },
+  {
+   "k": "trofeo",
+   "x": 0.5
+  },
+  {
+   "k": "camiseta",
+   "color": "#C8102E",
+   "franja": "#FFFFFF",
+   "nombre": "Chivas",
+   "x": 0.72
+  }
+ ],
+ "pregunta": "¿Quién fue la figura de la final?",
+ "post": "Cruz Azul es bicampeón del fútbol mexicano.\n\nChivas ganó la vuelta 2-1 en el Akron: José Castillo anotó al 50', Paradela descontó para Cruz Azul y el Piojo Alvarado puso el 3-3 global al 107'. En penales, Cruz Azul ganó 5-4 y Christian Ebere metió el último. Es la liga número 11 de La Máquina y su primer bicampeonato en torneos cortos.\n\n¿Quién fue la figura de la final?",
+ "hashtags": [
+  "#LigaMX",
+  "#CruzAzul",
+  "#Chivas"
+ ],
+ "sources": [
+  "https://www.clarosports.com/futbol/liga-mx/cruz-azul-es-bicampeon-la-maquina-resiste-ante-chivas-y-conquista-la-undecima-en-penales/",
+  "https://www.elfinanciero.com.mx/deportes/2026/12/13/chivas-vs-cruz-azul-en-vivo-quien-es-campeon-del-apertura-2026-en-la-liga-mx/",
+  "https://www.excelsior.com.mx/deportes/cruz-azul-final-y-busca-primer-bicampeonato-torneos-cortos",
+  "verificado 2026-12-14 09:20 (Ciudad Juárez)"
+ ],
+ "pagina": "senorfutbol"
+}

@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-14-sf-intercontinental-psg-mamelodi",
+ "kicker": "COPA INTERCONTINENTAL · FINAL",
+ "texto": "Mamelodi eliminó a Palmeiras, el que eliminó a Toluca. El miércoles va contra el <em>PSG</em>.",
+ "dibujo": [
+  {
+   "k": "camiseta",
+   "color": "#FFD100",
+   "franja": "#0B7A3E",
+   "nombre": "Mamelodi",
+   "x": 0.28
+  },
+  {
+   "k": "trofeo",
+   "x": 0.5
+  },
+  {
+   "k": "camiseta",
+   "color": "#0A1F44",
+   "franja": "#DA291C",
+   "nombre": "PSG",
+   "x": 0.72
+  }
+ ],
+ "pregunta": "¿Hay sorpresa o gana el PSG?",
+ "post": "Palmeiras le ganó 2-1 a Toluca en Qatar (Nicolás Castro anotó para los Diablos). Después, Mamelodi Sundowns eliminó a Palmeiras en penales tras un 0-0 de 120 minutos.\n\nLa final de la Copa Intercontinental es el miércoles 16 de diciembre: Mamelodi vs PSG, 9:00 am de Juárez (10:00 del centro), en el estadio Ahmad Bin Ali.\n\n¿Hay sorpresa o gana el PSG?",
+ "hashtags": [
+  "#Fútbol",
+  "#PSG",
+  "#Toluca"
+ ],
+ "sources": [
+  "https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final",
+  "https://redgol.cl/internacional/palmeiras-2-1-toluca-avanza-copa-intercontinental-espera-mamelodi-sundowns-marcelo-allende",
+  "https://bolavip.com/mx/futbol-internacional/psg-vs-mamelodi-sundowns-por-la-copa-intercontinental-2026-dia-hora-y-como-ver-en-vivo-el-partido",
+  "https://noticiasargentinas.com/deportes/palmeiras-le-gano-al-toluca-y-esta-a-un-partido-de-enfrentarse-al-psg-en-la-copa-intercontinental_a6b19a4024c6370a760209a1d",
+  "verificado 2026-12-14 09:20 (Ciudad Juárez)"
+ ],
+ "pagina": "senorfutbol"
+}

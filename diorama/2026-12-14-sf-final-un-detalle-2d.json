@@ -1,0 +1,708 @@
+{
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-2Hz",
+ "voice": "em_alex",
+ "speed": 1.1,
+ "pausaFrase": 0.3,
+ "pausaEscena": 0.35,
+ "inicio": 0.2,
+ "cola": 2.6,
+ "gancho_dur": 2.3,
+ "id": "2026-12-14-sf-final-un-detalle-2d",
+ "titulo": "Cruz Azul bicampeón: la final se decidió en un detalle",
+ "kind": "noticia",
+ "gancho": "Ya hay campeón…\nen un <em>detalle</em>",
+ "scenes": [
+  {
+   "say": "Ya hay campeón… y se decidió en un detalle.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.9
+   },
+   "resalta": [
+    "campeón",
+    "detalle"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1000,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1080,
+    "z": 1.6
+   },
+   "mus": "foso",
+   "nivel": 1.0,
+   "props": [
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 700,
+     "t": "FINAL · APERTURA 2026",
+     "size": 44,
+     "c": "#B5E12F",
+     "tc": "#121212",
+     "s": 0,
+     "at": 0.05
+    },
+    {
+     "k": "trofeo",
+     "x": 540,
+     "y": 1000,
+     "s_": 1.1,
+     "s": 0,
+     "at": 0.5
+    }
+   ],
+   "actores": [
+    {
+     "id": "c",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#1B3F8F",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B3F8F",
+       "corto": true
+      },
+      "medias": "#1B3F8F",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "rizado"
+      },
+      "piel": "#B07A52"
+     },
+     "x": 380,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "manos_cabeza",
+     "cara": "preocupado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "salto": 60,
+       "dur": 0.4
+      }
+     ]
+    },
+    {
+     "id": "g",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#C8102E",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B2A5A",
+       "corto": true
+      },
+      "medias": "#C8102E",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 700,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "puno",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "manos_cabeza",
+       "cara": "triste",
+       "dur": 0.4
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.5
+    },
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Cruz Azul traía el dos a uno de la ida. Castillo empató el global al cincuenta.",
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "porteriaX": 1300,
+    "puntoX": 1040
+   },
+   "trans": "barrido",
+   "resalta": [
+    "dos",
+    "Castillo",
+    "cincuenta"
+   ],
+   "cam": {
+    "x": 760,
+    "y": 1150,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 1020,
+    "y": 1150,
+    "z": 1.6
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "marcador",
+     "x": 760,
+     "y": 820,
+     "local": "CHIVAS",
+     "visita": "CRUZ AZUL",
+     "gl": 1,
+     "gv": 0,
+     "min": "50'",
+     "cl": "#C8102E",
+     "cv": "#1B3F8F",
+     "s": 1,
+     "at": 0.6
+    },
+    {
+     "k": "balon",
+     "x": 880,
+     "y": 1440,
+     "radio": 24,
+     "capa": "frente",
+     "s": 1,
+     "at": 0.25,
+     "gira": 14,
+     "mov": {
+      "s": 0,
+      "at": 0.4,
+      "x": 1335,
+      "y": 1360,
+      "dur": 0.4,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "j",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#C8102E",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B2A5A",
+       "corto": true
+      },
+      "medias": "#C8102E",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 820,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "patear",
+       "dur": 0.3
+      },
+      {
+       "s": 1,
+       "at": 0.6,
+       "pose": "celebrar",
+       "cara": "grito",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#2A2F3A",
+       "c2": "#B5E12F"
+      }
+     },
+     "x": 1270,
+     "y": 1500,
+     "v": 0.85,
+     "dir": -1,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.45,
+       "pose": "lanzarse_der",
+       "salto": 80,
+       "dur": 0.45
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 1,
+     "at": 0.35,
+     "g": 0.6
+    },
+    {
+     "k": "rugido",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ],
+   "chips": [
+    {
+     "t": "IDA: CRUZ AZUL 2-1",
+     "x": 540,
+     "y": 1650,
+     "s": 0,
+     "at": 0.2,
+     "lleno": true
+    }
+   ]
+  },
+  {
+   "say": "Paradela anotó… y el bicampeonato se veía cerca.",
+   "fondo": "gradas",
+   "trans": "corte",
+   "resalta": [
+    "Paradela",
+    "bicampeonato"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1050,
+    "z": 1.7
+   },
+   "mus": "menor",
+   "chips": [
+    {
+     "t": "GLOBAL 3-2",
+     "x": 540,
+     "y": 1650,
+     "s": 0,
+     "at": 0.4,
+     "lleno": true
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "aficionado",
+     "cambia": {
+      "ropa": {
+       "t": "playera",
+       "c": "#1B3F8F"
+      }
+     },
+     "x": 540,
+     "y": 1500,
+     "pose": "celebrar",
+     "cara": "muyfeliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.35,
+       "salto": 70,
+       "dur": 0.5
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.35,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Al ciento siete, el Piojo Alvarado puso el tres a tres global.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.9
+   },
+   "trans": "barrido",
+   "resalta": [
+    "Piojo",
+    "tres"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1060,
+    "z": 1.75
+   },
+   "mus": "foso",
+   "nivel": 1.1,
+   "props": [
+    {
+     "k": "marcador",
+     "x": 540,
+     "y": 800,
+     "local": "CHIVAS",
+     "visita": "CRUZ AZUL",
+     "gl": 2,
+     "gv": 1,
+     "min": "107'",
+     "cl": "#C8102E",
+     "cv": "#1B3F8F",
+     "s": 0,
+     "at": 0.5
+    }
+   ],
+   "actores": [
+    {
+     "id": "p",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#C8102E",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B2A5A",
+       "corto": true
+      },
+      "medias": "#C8102E",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "peinado"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 540,
+     "y": 1500,
+     "v": 0,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "pose": "celebrar",
+       "cara": "grito",
+       "salto": 90,
+       "dur": 0.4
+      }
+     ]
+    }
+   ],
+   "flash": {
+    "s": 0,
+    "at": 0.5
+   },
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.48,
+     "g": 0.6
+    },
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.52,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Y en penales, el detalle: el único que falló… fue el Piojo.",
+   "fondo": "porteria_frente",
+   "trans": "fundido",
+   "resalta": [
+    "detalle",
+    "único",
+    "Piojo"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1150,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1120,
+    "z": 1.8
+   },
+   "mus": "foso",
+   "nivel": 1.15,
+   "pausa": {
+    "s": 0,
+    "at": 0.95
+   },
+   "chips": [
+    {
+     "t": "CHIVAS 4 de 5 · CRUZ AZUL 5 de 5",
+     "x": 540,
+     "y": 1660,
+     "s": 0,
+     "at": 0.55,
+     "lleno": true
+    }
+   ],
+   "actores": [
+    {
+     "id": "k",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#2A2F3A",
+       "c2": "#B5E12F"
+      }
+     },
+     "x": 540,
+     "y": 1500,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "pose": "lanzarse_izq",
+       "salto": 90,
+       "dur": 0.45
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "balon",
+     "x": 540,
+     "y": 1700,
+     "radio": 30,
+     "capa": "frente",
+     "s": 0,
+     "at": 0.4,
+     "gira": 10,
+     "mov": {
+      "s": 0,
+      "at": 0.45,
+      "x": 1000,
+      "y": 1050,
+      "dur": 0.5,
+      "lineal": true
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.5
+    },
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.45,
+     "g": 0.6
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.9,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Ebere metió el último: cinco a cuatro. Cruz Azul, bicampeón.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 1.0
+   },
+   "trans": "barrido",
+   "resalta": [
+    "cinco",
+    "bicampeón"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.6
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1000,
+    "z": 1.25
+   },
+   "mus": "mayor",
+   "props": [
+    {
+     "k": "cartel",
+     "x": 540,
+     "y": 720,
+     "t": "PENALES 5-4 · LIGA 11",
+     "size": 44,
+     "c": "#1B3F8F",
+     "tc": "#FFFFFF",
+     "s": 0,
+     "at": 0.4
+    },
+    {
+     "k": "trofeo",
+     "x": 540,
+     "y": 980,
+     "s_": 1.1,
+     "s": 1,
+     "at": 0.1
+    }
+   ],
+   "actores": [
+    {
+     "id": "e",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#1B3F8F",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B3F8F",
+       "corto": true
+      },
+      "medias": "#1B3F8F",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "rapado"
+      },
+      "piel": "#6B4630"
+     },
+     "x": 540,
+     "y": 1500,
+     "v": 0,
+     "pose": "pie",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.35,
+       "pose": "celebrar",
+       "cara": "grito",
+       "salto": 110,
+       "dur": 0.4
+      }
+     ]
+    }
+   ],
+   "flash": {
+    "s": 0,
+    "at": 0.35
+   },
+   "sfx": [
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0.35,
+     "g": 0.7
+    },
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "¿Campeón merecido? Y en la noche: el adiós de Aquino.",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Campeón",
+    "merecido?"
+   ],
+   "opts": [
+    "SÍ",
+    "NO"
+   ]
+  }
+ ],
+ "post": "Ya hay campeón… y la final se decidió en un detalle.\n\nCruz Azul ganó la ida 2-1. En la vuelta, en el Akron, José Castillo puso el 1-0 al 50', Paradela descontó y el Piojo Alvarado empató el global 3-3 al 107'. En penales, Chivas solo falló uno, el del Piojo, y Christian Ebere metió el último: 5-4. Cruz Azul suma su liga 11 y su primer bicampeonato en torneos cortos.\n\n¿Campeón merecido?",
+ "hashtags": [
+  "#LigaMX",
+  "#CruzAzul",
+  "#Chivas"
+ ],
+ "sources": [
+  "https://www.clarosports.com/futbol/liga-mx/cruz-azul-es-bicampeon-la-maquina-resiste-ante-chivas-y-conquista-la-undecima-en-penales/",
+  "https://www.elfinanciero.com.mx/deportes/2026/12/13/chivas-vs-cruz-azul-en-vivo-quien-es-campeon-del-apertura-2026-en-la-liga-mx/",
+  "https://www.excelsior.com.mx/deportes/chivas-vs-cruz-azul-vivo-sigue-definicion-gran-final-apertura-2026-liga-mx",
+  "verificado 2026-12-14 09:20 (Ciudad Juárez)"
+ ],
+ "redes_textos": {
+  "facebook": "Ya hay campeón… y la final se decidió en un detalle.\n\nCruz Azul ganó la ida 2-1. En la vuelta, en el Akron, José Castillo puso el 1-0 al 50', Paradela descontó y el Piojo Alvarado empató el global 3-3 al 107'. En penales, Chivas solo falló uno, el del Piojo, y Christian Ebere metió el último: 5-4. Cruz Azul suma su liga 11 y su primer bicampeonato en torneos cortos.\n\n¿Campeón merecido?\n\n#LigaMX #CruzAzul #Chivas",
+  "instagram": "Ya hay campeón… y se decidió en un detalle. 3-3 global y 5-4 en penales: Cruz Azul bicampeón.\n¿Campeón merecido?\n#LigaMX #CruzAzul #Chivas",
+  "youtube": {
+   "titulo": "Cruz Azul bicampeón: la final contra Chivas se decidió en un detalle #Shorts",
+   "descripcion": "Global 3-3 y penales 5-4. El Piojo Alvarado empató al 107'… y fue el único que falló en la tanda.\n#LigaMX #CruzAzul #Chivas"
+  },
+  "tiktok": "Ya hay campeón… y se decidió en un detalle. ¿Cruz Azul campeón merecido? #ligamx #cruzazul #chivas"
+ }
+}
