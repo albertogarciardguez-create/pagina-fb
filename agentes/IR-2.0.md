@@ -57,6 +57,15 @@ Cada pieza lleva su franquicia: en reels, en el chip/`tag` de la primera escena;
 
 **Mascota:** el carnero con bufanda naranja ya puede salir como personaje en los reels (`{"k": "carnero", "lupa": true}` = investigador; ver `engine/p2d/LEEME.md`). No se cambian sus rasgos ni colores. Sale cuando ayuda a la historia (investigador en «Lo que Nadie te Explica» y «Así Funciona»), no en todas.
 
+## Tendencias de Facebook (pedido de Alberto, 13 dic)
+
+Cada corrida revisa las **Tendencias del Panel para empresas** de Facebook («Tendencias actuales») como fuente de temas:
+- **Cómo se ven:** la tarea en la nube **no tiene acceso a Facebook** (no hay navegador ni permiso en el token). Se leen las capturas que Alberto deje en Google Drive, carpeta **«IR Panel profesional»** (o «IR Tendencias»). Si la tarea tiene Claude in Chrome («Requerir esta computadora»), se abre business.facebook.com → Tendencias **solo para leer**.
+- **Filtro:** solo sirve una tendencia que se pueda contar con un ángulo de IR (dinero, negocio, tecnología que le toca a la gente, curiosidad, protección del consumidor) y que le importe al público de México. Se descarta la política de otro país, las acusaciones contra personas (van a la lista de retención), el espectáculo sin ángulo y los deportes (esos son de SF).
+- **Siempre se verifica:** la tendencia es una pista, no un dato. Se lee la nota completa en 2 fuentes y se atribuye lo que es reclamo o rumor («según los hackers…»).
+- Una tendencia que pasa el filtro tiene prioridad en las 07:30 (Informa) o en el reel de las 12:30, siempre que su puntaje sea ≥ 80. En `cola/<id>.json` va `"origen": "tendencia FB"`, para medir si las tendencias rinden más que los temas propios.
+- 13 dic (primera captura): Nestlé confirma ciberataque → 14 dic 07:30 · Spotify «Audio Twin» → 14 dic 12:30. Descartadas: Maryland/Wes Moore (política de EE. UU. y acusación), Edge 158 (poco interés en México), Scream 8 y Cesafi (sin ángulo IR).
+
 ## Antes de producir: puntaje del tema (sección 11)
 
 Relevancia para la audiencia 25 · Curiosidad 20 · Utilidad 15 · Que se comparta 15 · Actualidad o vigencia 10 · Originalidad 10 · Viabilidad 5.
