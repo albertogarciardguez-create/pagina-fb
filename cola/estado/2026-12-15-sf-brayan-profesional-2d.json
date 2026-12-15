@@ -2,13 +2,15 @@
  "redes": {
   "facebook": {
    "ok": true,
-   "id": "1563199306865896",
-   "url": "https://www.facebook.com/reel/1563199306865896",
+   "id": "1411596967526305",
+   "url": "https://www.facebook.com/reel/1411596967526305",
    "programado": true,
-   "fecha": "2026-12-15 09:28"
+   "via": "windsor",
+   "fecha": "2026-12-15 14:25"
   }
  },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-15-sf-brayan-profesional-2d.mp4",
  "estado": "completo",
- "actualizado": "2026-12-15 09:28"
+ "actualizado": "2026-12-15 09:28",
+ "nota": "Reprogramado por Windsor a las 20:00; se borró la copia del publicador (19:30)"
 }

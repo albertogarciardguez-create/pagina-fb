@@ -1,0 +1,64 @@
+{
+ "id": "2026-12-15-sf-presentador-champions",
+ "voz": "es-MX-JorgeNeural",
+ "tono": "-2Hz",
+ "rate": "+6%",
+ "gancho": "Un solo equipo va <em>perfecto</em>",
+ "escenario": "noticiero",
+ "segmentos": [
+  {
+   "t": "P",
+   "plano": "cerca",
+   "say": "Un solo equipo ha ganado todo en esta Champions… y sí, es el Real Madrid."
+  },
+  {
+   "t": "G",
+   "img": "posts/2026-12-15-sf-champions-madrid-perfecto.json",
+   "chip": "REAL MADRID",
+   "say": "Seis partidos, seis victorias. Dieciocho puntos de dieciocho, y el primero en octavos."
+  },
+  {
+   "t": "G",
+   "img": "posts/2026-12-15-sf-champions-los-de-arriba.json",
+   "chip": "LA TABLA",
+   "say": "El Barcelona lo persigue con quince, pero todavía no tiene su boleto directo."
+  },
+  {
+   "t": "P",
+   "plano": "medio",
+   "say": "¿Y la Premier? De cinco equipos ingleses, solo el Liverpool está hoy entre los ocho primeros."
+  },
+  {
+   "t": "P",
+   "plano": "cerca",
+   "say": "¿Quién llega más lejos: el Madrid, el Barça… o un inglés? Te leo."
+  }
+ ],
+ "resalta": [
+  "Madrid",
+  "seis",
+  "dieciocho",
+  "Barcelona",
+  "quince",
+  "Premier",
+  "Liverpool",
+  "Barça",
+  "inglés"
+ ],
+ "post": "Un solo equipo ha ganado todo en esta Champions… y es el Real Madrid.\n\nSeis partidos, seis victorias y 18 puntos: fue el primero en asegurar los octavos. El Barcelona es segundo con 15 y todavía no amarra su boleto directo. Y de los cinco equipos ingleses, solo el Liverpool (séptimo, 12 puntos) está hoy entre los ocho que pasan directo. La fase de liga se reanuda en enero.\n\n¿Quién llega más lejos: el Madrid, el Barça o un inglés?\n\n(Video con animación y voz generadas con IA a partir de la imagen de Alberto García.)",
+ "hashtags": [
+  "#ChampionsLeague",
+  "#RealMadrid",
+  "#Barcelona",
+  "#PremierLeague"
+ ],
+ "sources": [
+  "https://www.excelsior.com.mx/deportes/champions-league-tabla-posiciones-tras-jornada-6-fase-liga-2026",
+  "https://www.elespectador.com/deportes/futbol-mundial/asi-quedo-la-tabla-de-posiciones-de-la-champions-league-tras-la-sexta-fecha/",
+  "https://www.si.com/es-us/uefa-champions-league-2026-27-los-equipos-que-estan-clasificados-directamente-a-octavos-de-final",
+  "https://es.uefa.com/uefachampionsleague/news/02ac-223f7f8cf595-90766f4bf780-1000--octavos-de-final-y-play-offs-eliminatorios-de-la-champio/"
+ ],
+ "redes_textos": {
+  "tiktok": "Seis de seis: el Madrid va perfecto en Champions. ¿Quién lo para? #championsleague #realmadrid #barcelona #premierleague"
+ }
+}

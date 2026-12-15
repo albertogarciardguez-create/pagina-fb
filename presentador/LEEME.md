@@ -1,7 +1,8 @@
 # Señor Fútbol · Presentador a cámara (talking head)
 
 **Pedido de Alberto (15 dic 2026):** agregar a Señor Fútbol videos con un presentador humano que habla a cámara (noticias, resultados del día y eventos principales). Alberto eligió que el presentador sea **él mismo** (su cara, con su permiso) y probar primero el motor gratuito.
-Es la **pieza 9 del día, a las 17:30**, y **no reemplaza** a ninguna de las 8. Se prueba 7 días contra los formatos actuales (15–21 dic).
+Sale **todos los días a las 18:00** y no reemplaza a nada. Se prueba del 15 al 21 de diciembre.
+**Temas (Alberto, 15 dic por la tarde):** no solo Liga MX; rota entre **Real Madrid, Barcelona, Champions League y Premier League**, con Liga MX máximo 2 de cada 7. El horario y la forma de publicar (por Windsor) están en `agentes/AGENTES.md`, bloque «SEÑOR FÚTBOL 3.0 + pedido del 15 dic».
 
 ## Personaje
 - **Rostro:** Alberto García, con traje gris y corbata oscura (foto de origen enviada por él el 15 dic).
@@ -32,7 +33,7 @@ Herramientas revisadas el 15 dic:
 2. Ideal: un video de 15–20 s hablando a cámara. Con un video real el lipsync se ve mucho más natural.
 3. 1 minuto de su voz para clonarla.
 
-## Producción diaria (agente SF, pieza de las 17:30)
+## Producción diaria (agente SF, pieza de las 18:00)
 1. `bash presentador/instalar.sh` (unos 5 min). Baja los 3 escenarios del Drive a `~/.config/senorfutbol/`.
 2. Elige el tema más fuerte del día que **no** repita las otras 8 piezas: resultado, noticia, evento grande o debate con datos. Verifícalo igual que todo (2 fuentes si es sensible). Aplica la lista de retención de SF-2.0.
 3. Escribe `presentador/AAAA-MM-DD-sf-presentador-<tema>.json` (esquema en el docstring de `engine/presentador.py`):

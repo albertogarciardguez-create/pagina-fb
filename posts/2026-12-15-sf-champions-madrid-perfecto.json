@@ -1,0 +1,35 @@
+{
+ "id": "2026-12-15-sf-champions-madrid-perfecto",
+ "pagina": "senorfutbol",
+ "estilo": "editorial",
+ "kicker": "CHAMPIONS LEAGUE · TRAS LA JORNADA 6",
+ "fuente": "Fuentes: UEFA, Excélsior y SI · tabla al 9 de diciembre",
+ "sources": [
+  "https://www.excelsior.com.mx/deportes/champions-league-tabla-posiciones-tras-jornada-6-fase-liga-2026",
+  "https://www.elespectador.com/deportes/futbol-mundial/asi-quedo-la-tabla-de-posiciones-de-la-champions-league-tras-la-sexta-fecha/",
+  "https://www.si.com/es-us/uefa-champions-league-2026-27-los-equipos-que-estan-clasificados-directamente-a-octavos-de-final",
+  "https://es.uefa.com/uefachampionsleague/news/02ac-223f7f8cf595-90766f4bf780-1000--octavos-de-final-y-play-offs-eliminatorios-de-la-champio/"
+ ],
+ "post": "",
+ "hashtags": [],
+ "fondo": "negro",
+ "texto": "El Real Madrid va <em>perfecto</em>",
+ "texto_alto": 330,
+ "texto_max": 170,
+ "pregunta": "¿Quién lo para?",
+ "n_ancho": 340,
+ "filas": [
+  {
+   "n": "6 de 6",
+   "t": "partidos ganados en la fase de liga"
+  },
+  {
+   "n": "18",
+   "t": "puntos de 18 posibles"
+  },
+  {
+   "n": "1.º",
+   "t": "en amarrar su boleto a octavos"
+  }
+ ]
+}

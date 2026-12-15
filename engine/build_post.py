@@ -17,6 +17,7 @@ Esquema (posts/<id>.json):
    "columnas": [{"titulo": "SE VAN\nA QATAR", "sub": "según Récord", "grupos": [{"pos": "Defensas", "nombres": ["..."]}]},
                 {"titulo": "...", "grupos": [...]}],  # opcional: dos listas bajo el texto (alto del texto: "alto_texto")
    "estilo": "editorial", "fondo": "negro" | "claro", "ilustracion": "luna", "filas": [{"n": "1/3", "t": "texto corto"}], "fuente": "…",
+        # SF 3.0: con "pagina": "senorfutbol" sale en Bebas Neue, negro/blanco cálido y verde lima, con la mascota en la banda
         # IR 3.0 (15 dic 2026): infografía editorial minimalista (#111111, #FF6D19, #F2F1EB); "texto" = titular, máx. 4 filas
    "post": "texto del post con pregunta 👇", "hashtags": ["#..."], "sources": ["https://..."]}
 Formato 1080×1350 (4:5, el que más ocupa en el feed). Sin fotos, escudos ni logos de terceros.
@@ -51,7 +52,7 @@ def font(n, s):
             pass
         return f
     return ImageFont.truetype(os.path.join(F, {"xb": "Montserrat-ExtraBold.ttf", "sb": "Montserrat-SemiBold.ttf",
-                                                "rg": "Montserrat-Regular.ttf"}[n]), s)
+                                                "rg": "Montserrat-Regular.ttf", "bb": "BebasNeue-Regular.ttf"}[n]), s)
 
 
 def tokens(texto):
@@ -80,13 +81,13 @@ def envolver(d, toks, f, ancho):
     return lineas, sp
 
 
-def ajustar(d, toks, ancho, alto, maxs=112, mins=54):
+def ajustar(d, toks, ancho, alto, maxs=112, mins=54, fn="xb"):
     for s in range(maxs, mins - 1, -4):
-        f = font("xb", s)
+        f = font(fn, s)
         lineas, sp = envolver(d, toks, f, ancho)
         if len(lineas) * s * 1.18 <= alto and max(d.textlength(w, font=f) for w, _ in toks) <= ancho:
             return f, s, lineas, sp
-    f = font("xb", mins)
+    f = font(fn, mins)
     return (f, mins, *envolver(d, toks, f, ancho))
 
 
@@ -95,6 +96,11 @@ def editorial(h):
     import math, random
     claro = h.get("fondo") == "claro"
     bg, fg, acc, gris = ("#F2F1EB", "#111111", "#FF6D19", "#444444") if claro else ("#111111", "#F2F1EB", "#FF6D19", "#A9A7A0")
+    sf = h.get("pagina") == "senorfutbol"  # SF 3.0: Bebas Neue y verde lima (sobre claro, el acento va como resaltador)
+    tit = "bb" if sf else "xb"
+    if sf:
+        acc = "#C4F52B"
+    tinta = "#111111" if sf and claro else acc
     S = 2  # supermuestreo: bordes limpios en círculos y líneas
     im = Image.new("RGB", (W * S, H * S), bg)
     d = ImageDraw.Draw(im)
@@ -116,13 +122,15 @@ def editorial(h):
     d = ImageDraw.Draw(im)
     x0 = 80
     if h.get("kicker"):
-        d.text((x0, 96), h["kicker"].upper(), font=font("sb", 30), fill=acc, anchor="lm")
+        d.text((x0, 96), h["kicker"].upper(), font=font("sb", 30), fill=tinta, anchor="lm")
     y = h.get("texto_y", 150)
-    f, s, lineas, sp = ajustar(d, tokens(h["texto"]), h.get("texto_ancho", W - 160), h.get("texto_alto", 420), h.get("texto_max", 84), 48)
+    f, s, lineas, sp = ajustar(d, tokens(h["texto"]), h.get("texto_ancho", W - 160), h.get("texto_alto", 420), h.get("texto_max", 150 if sf else 84), 48, tit)
     for ln in lineas:
         x = x0
         for w, em, lw in ln:
-            d.text((x, y), w, font=f, fill=acc if em else fg)
+            if em and sf and claro:
+                d.rectangle([x - 10, y + s * 0.02, x + lw + 10, y + s * 1.06], fill=acc)
+            d.text((x, y + (s * 0.08 if sf else 0)), w, font=f, fill=(tinta if em else fg))
             x += lw + sp
         y += s * 1.1
     filas = h.get("filas", [])
@@ -132,10 +140,10 @@ def editorial(h):
     for k, fl in enumerate(filas):
         yy = fy0 + k * alto
         d.line([(x0, yy), (W - x0, yy)], fill="#CFCCC2" if claro else "#3A3936", width=3)
-        fs = 92
-        while d.textlength(fl["n"], font=font("xb", fs)) > nw - 30:
+        fs = 128 if sf else 92
+        while d.textlength(fl["n"], font=font(tit, fs)) > nw - 30:
             fs -= 4
-        d.text((x0, yy + alto / 2 + 2), fl["n"], font=font("xb", fs), fill=acc, anchor="lm")
+        d.text((x0, yy + alto / 2 + 2), fl["n"], font=font(tit, fs), fill=tinta, anchor="lm")
         ff = font("sb", h.get("fila_tam", 36))
         tl, _ = envolver(d, [(w, False) for w in fl["t"].split()], ff, W - x0 * 2 - nw)
         lh = h.get("fila_tam", 36) * 1.24
@@ -146,11 +154,17 @@ def editorial(h):
     if h.get("fuente"):
         d.text((x0, 1180), h["fuente"], font=font("rg", 25), fill=gris, anchor="lm")
     d.rectangle([0, 1215, W, H], fill=acc)
-    fq = font("xb", 40)
-    while d.textlength(h["pregunta"], font=fq) > W - 440:
-        fq = font("xb", fq.size - 2)
+    fq = font(tit, 62 if sf else 40)
+    while d.textlength(h["pregunta"], font=fq) > W - (300 if sf else 440):
+        fq = font(tit, fq.size - 2)
     d.text((x0, 1282), h["pregunta"], font=fq, fill="#111111", anchor="lm")
-    d.text((W - x0, 1282), "IMPULSO REAL", font=font("xb", 22), fill="#111111", anchor="rm")
+    if sf:  # la mascota, en la banda
+        logo = Image.open(os.path.join(ROOT, "engine", "assets", "senorfutbol_logo.png")).convert("RGBA").resize((118, 118), Image.LANCZOS)
+        m = Image.new("L", (118, 118), 0)
+        ImageDraw.Draw(m).ellipse([0, 0, 117, 117], fill=255)
+        im.paste(logo, (W - x0 - 118, 1224), m)
+    else:
+        d.text((W - x0, 1282), "IMPULSO REAL", font=font("xb", 22), fill="#111111", anchor="rm")
     return im
 
 

@@ -31,7 +31,23 @@ Los videos diarios de Impulso Real son dos: **cómic** a las 12:30 (`"motor": "c
 
 Alberto emitió el 13 dic el «Mandato permanente de Dirección General · Impulso Real 2.0». **El agente IR sigue `agentes/IR-2.0.md`**: medio digital («Entiende el mundo. Descubre lo que hay detrás.») con dinero, negocios, curiosidades, noticias explicadas e historias; 6 publicaciones diarias en Facebook (07:30, 09:30, 12:30 reel, 15:30, 18:30 reel, 20:30 reel); autorización automática con retención de lo delicado; franquicias; puntaje de temas; control diario en `agentes/ir-control/` y reporte semanal con benchmark los domingos. Del PLAN 8 DIC se conservan la plantilla 2D, las voces, la lista de retención y las reglas de YouTube. Señor Fútbol sigue con `SF-2.0.md`.
 
-## 🟩 SEÑOR FÚTBOL 2.0 (desde el 13 dic 2026) — para Señor Fútbol manda sobre todo lo de abajo
+## 🟢 SEÑOR FÚTBOL 3.0 + pedido de Alberto del 15 dic 2026 (tarde) — manda sobre SF 2.0 y sobre el máximo de 2 piezas
+
+Alberto contestó: «Súbelos tú en horarios con mayor audiencia en Facebook», presentador «diario, no solo de Liga MX: Real Madrid, Barcelona, Champions League y Premier League», y «agrega lo nuevo, no lo quites, para ver si generamos más tráfico». Prueba hasta el 21 dic:
+
+| Hora (Juárez) | Pieza |
+|---|---|
+| 12:30 | Gráfica SF 3.0 (`"estilo": "editorial"`, `"pagina": "senorfutbol"`: Bebas Neue y verde lima) |
+| 14:00 | Plan anterior, 1.ª fila de Alberto del día en la hoja |
+| 16:00 | Plan anterior, 2.ª fila del día |
+| 18:00 | Presentador a cámara (`presentador/LEEME.md`): Real Madrid, Barcelona, Champions y Premier; Liga MX máximo 2 de cada 7 |
+| 20:00 | Reel del Deportivo La Cuota (SF 3.0) |
+
+- **Horario:** Sprout Social 2026 da martes y miércoles de 12:00 a 20:00 como lo mejor (dato global, hora local). En la página, las subidas manuales alcanzaron 221–268 personas entre las 12:00 y las 22:00, sin una hora ganadora. Se ajusta con datos propios el 21 dic.
+- **Publicar por Windsor, no por el publicador**, hasta que la app de Meta esté en modo «En vivo»: ver `CONFIGURAR.md`, sección 1. Pasos: (1) renderiza aquí; (2) sube el MP4 o JPG al release `cola` con `gh api`; (3) prográmalo con `facebook_organic_create_video_post` o `facebook_organic_create_photo_post` (`scheduled_publish_time` en UTC); (4) comprueba que quedó programado; (5) crea `cola/<id>.json` junto con `cola/estado/<id>.json` con `"estado": "completo"` y `"via": "windsor"`, en el mismo commit, para que el publicador no lo duplique.
+- Siguen vigentes el puntaje de calidad ≥ 85, la lista de RETÉN y las 2 fuentes.
+
+## 🟩 SEÑOR FÚTBOL 2.0 (desde el 13 dic 2026) — solo referencia técnica; manda el bloque de arriba
 
 **Presentador a cámara (desde el 15 dic):** pieza 9 diaria de SF a las 17:30 con la cara de Alberto (autorizada por él) y lipsync gratis (SadTalker). Todo el proceso está en `presentador/LEEME.md`: las fotos viven en su Drive («SF Presentador») y nunca en git.
 

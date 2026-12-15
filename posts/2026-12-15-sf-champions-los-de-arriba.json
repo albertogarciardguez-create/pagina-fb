@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-15-sf-champions-los-de-arriba",
+ "pagina": "senorfutbol",
+ "estilo": "editorial",
+ "kicker": "CHAMPIONS LEAGUE · TRAS LA JORNADA 6",
+ "fuente": "Fuentes: UEFA, Excélsior y SI · tabla al 9 de diciembre",
+ "sources": [
+  "https://www.excelsior.com.mx/deportes/champions-league-tabla-posiciones-tras-jornada-6-fase-liga-2026",
+  "https://www.elespectador.com/deportes/futbol-mundial/asi-quedo-la-tabla-de-posiciones-de-la-champions-league-tras-la-sexta-fecha/",
+  "https://www.si.com/es-us/uefa-champions-league-2026-27-los-equipos-que-estan-clasificados-directamente-a-octavos-de-final",
+  "https://es.uefa.com/uefachampionsleague/news/02ac-223f7f8cf595-90766f4bf780-1000--octavos-de-final-y-play-offs-eliminatorios-de-la-champio/"
+ ],
+ "post": "",
+ "hashtags": [],
+ "fondo": "claro",
+ "texto": "¿Y los <em>demás?</em>",
+ "texto_alto": 180,
+ "texto_max": 170,
+ "pregunta": "¿Madrid, Barça o un inglés?",
+ "n_ancho": 290,
+ "fila_tam": 40,
+ "filas": [
+  {
+   "n": "15 PTS",
+   "t": "Barcelona, segundo lugar"
+  },
+  {
+   "n": "14 PTS",
+   "t": "PSG, tercero"
+  },
+  {
+   "n": "12 PTS",
+   "t": "Liverpool, séptimo: el único inglés entre los 8"
+  },
+  {
+   "n": "11 PTS",
+   "t": "Arsenal, noveno"
+  }
+ ]
+}
