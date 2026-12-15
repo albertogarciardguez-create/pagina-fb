@@ -1,0 +1,664 @@
+{
+ "id": "presentador-ia-empleo-2030",
+ "titulo": "¿La IA te va a quitar el trabajo?",
+ "categoria": "B · Inteligencia artificial",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+3%",
+ "edge_tono": "+0Hz",
+ "scenes": [
+  {
+   "say": "¿La inteligencia artificial te va a quitar el trabajo? Mira los números.",
+   "fondo": [
+    "#F4EAD5",
+    "#F8C53A"
+   ],
+   "rayos": true,
+   "x": 300,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "t": "¿ADIÓS A\nTU TRABAJO?",
+     "x": 540,
+     "y": -1352,
+     "tam": 124,
+     "r": 0.05,
+     "rot": -0.04,
+     "hasta": {
+      "p": "Mira",
+      "d": -0.05
+     }
+    },
+    {
+     "k": "robot",
+     "id": "rob",
+     "x": 830,
+     "y": -330,
+     "r": 0.25
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "abre_der",
+     "cara": "sorpresa",
+     "yaw": 0.75,
+     "dur": 0.3
+    },
+    {
+     "p": "quitar",
+     "g": "encoge",
+     "cara": "preocupado",
+     "yaw": 0.1
+    },
+    {
+     "p": "Mira",
+     "g": "explica",
+     "cara": "picaro",
+     "yaw": 0,
+     "lean": 0.5
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 350,
+     "y": 720,
+     "z": 1.75,
+     "p": "Mira",
+     "d": -0.05,
+     "corte": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "r": 0.05,
+     "g": 0.8
+    },
+    {
+     "k": "pop",
+     "r": 0.25
+    },
+    {
+     "k": "whoosh",
+     "p": "Mira"
+    }
+   ]
+  },
+  {
+   "say": "El Foro Económico Mundial le preguntó a más de mil grandes empresas qué va a pasar de aquí a dos mil treinta.",
+   "fondo": [
+    "#F4EAD5",
+    "#7FC7BF"
+   ],
+   "x": 370,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "informe",
+     "id": "inf",
+     "x": 800,
+     "y": -1010,
+     "r": 0.1,
+     "hasta": {
+      "p": "mil",
+      "d": -0.1
+     }
+    },
+    {
+     "k": "empresas",
+     "x": 690,
+     "y": -1250,
+     "p": "mil",
+     "d": -0.1,
+     "hasta": {
+      "p": "qué",
+      "d": 0.12
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0.05,
+     "cara": "serio",
+     "yaw": 0.8,
+     "I": [
+      -165,
+      -600,
+      "relajada"
+     ],
+     "D": {
+      "ancla": "inf",
+      "mano": "plana"
+     }
+    },
+    {
+     "p": "mil",
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.85
+    },
+    {
+     "p": "qué",
+     "g": "explica",
+     "cara": "duda",
+     "yaw": 0
+    },
+    {
+     "p": "treinta",
+     "g": "para",
+     "cara": "enfasis",
+     "yaw": 0.15
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 400,
+     "y": 760,
+     "z": 1.55,
+     "p": "qué",
+     "dur": 0.5
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "treinta",
+     "d": 0.15,
+     "dur": 0.5
+    }
+   ],
+   "fuente": "Fuente: Foro Económico Mundial, Future of Jobs 2025",
+   "sfx": [
+    {
+     "k": "papel",
+     "r": 0.1
+    },
+    {
+     "k": "pop",
+     "p": "mil"
+    }
+   ]
+  },
+  {
+   "say": "Primero, lo malo: noventa y dos millones de empleos desaparecerían. Y no solo por la tecnología.",
+   "fondo": [
+    "#F4EAD5",
+    "#F08A7C"
+   ],
+   "x": 320,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "barra",
+     "id": "b1",
+     "x": 760,
+     "h": 560,
+     "v": 92,
+     "c": "#D8392B",
+     "p": "noventa",
+     "d": -0.1,
+     "dur": 1.0,
+     "curva": "mano",
+     "l": "SE PIERDEN"
+    },
+    {
+     "k": "golpe",
+     "t": "¡UF!",
+     "x": 760,
+     "y": -1010,
+     "p": "desaparecerían",
+     "capa": "frente",
+     "hasta": {
+      "p": "Y",
+      "n": 2,
+      "d": -0.05
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "cadera",
+     "cara": "preocupado",
+     "yaw": 0
+    },
+    {
+     "p": "noventa",
+     "D": {
+      "ancla": "b1",
+      "mano": "plana",
+      "off": [
+       -70,
+       -6
+      ]
+     },
+     "I": [
+      -165,
+      -600,
+      "relajada"
+     ],
+     "cara": "serio",
+     "yaw": 0.8,
+     "dur": 0.3
+    },
+    {
+     "p": "desaparecerían",
+     "g": "abre",
+     "cara": "sorpresa",
+     "yaw": 0.2
+    },
+    {
+     "p": "no",
+     "g": "para",
+     "cara": "enfasis",
+     "yaw": 0,
+     "lean": 0.4
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 350,
+     "y": 730,
+     "z": 1.7,
+     "p": "Y",
+     "n": 2,
+     "d": -0.02,
+     "corte": true
+    }
+   ],
+   "fuente": "Empleos desplazados en el mundo, 2025–2030",
+   "sfx": [
+    {
+     "k": "piedra",
+     "p": "noventa",
+     "g": 0.8
+    },
+    {
+     "k": "sello",
+     "p": "desaparecerían"
+    }
+   ]
+  },
+  {
+   "say": "Ahora, lo bueno: se crearían ciento setenta millones.",
+   "fondo": [
+    "#F4EAD5",
+    "#FFB066"
+   ],
+   "x": 540,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "barra",
+     "id": "b1",
+     "x": 190,
+     "h": 500,
+     "v": 92,
+     "c": "#D8392B",
+     "r": 0,
+     "dur": 0.01,
+     "l": "SE PIERDEN",
+     "w": 160,
+     "tn": 100
+    },
+    {
+     "k": "barra",
+     "id": "b2",
+     "x": 885,
+     "h": 925,
+     "v": 170,
+     "c": "#FF6B00",
+     "p": "ciento",
+     "d": -0.15,
+     "dur": 1.15,
+     "curva": "mano",
+     "l": "SE CREAN",
+     "w": 190
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "senala_izq",
+     "cara": "neutral",
+     "yaw": -0.6
+    },
+    {
+     "p": "bueno",
+     "g": "abre_der",
+     "cara": "feliz",
+     "yaw": 0.6
+    },
+    {
+     "p": "ciento",
+     "D": {
+      "ancla": "b2",
+      "mano": "plana",
+      "off": [
+       -165,
+       95
+      ]
+     },
+     "I": [
+      -165,
+      -600,
+      "relajada"
+     ],
+     "cara": "feliz",
+     "yaw": 0.8,
+     "dur": 0.3
+    },
+    {
+     "p": "millones",
+     "d": 0.35,
+     "g": "ancho",
+     "cara": "feliz",
+     "yaw": 0.1
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "fuente": "Fuente: Foro Económico Mundial, Future of Jobs 2025",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "p": "ciento"
+    },
+    {
+     "k": "campana",
+     "p": "millones",
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Haz la cuenta… quedan setenta y ocho millones de empleos más.",
+   "fondo": [
+    "#FFE3B8",
+    "#7FC7BF"
+   ],
+   "rayos": true,
+   "x": 540,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "numero",
+     "v": 78,
+     "pre": "+",
+     "x": 540,
+     "y": -1338,
+     "tam": 185,
+     "p": "setenta",
+     "d": -0.1,
+     "l": "MILLONES DE EMPLEOS"
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.25,
+     "dur": 0.3
+    },
+    {
+     "p": "quedan",
+     "g": "junta",
+     "cara": "picaro",
+     "yaw": 0
+    },
+    {
+     "p": "setenta",
+     "g": "ancho",
+     "cara": "feliz",
+     "yaw": 0,
+     "dur": 0.5
+    }
+   ],
+   "cam": [
+    {
+     "x": 550,
+     "y": 750,
+     "z": 1.6
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "quedan",
+     "d": -0.35,
+     "dur": 0.45
+    }
+   ],
+   "fuente": "170 − 92 = 78",
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.3
+    },
+    {
+     "k": "tick",
+     "r": 0.6
+    },
+    {
+     "k": "tick",
+     "r": 0.9
+    },
+    {
+     "k": "tambor",
+     "p": "setenta"
+    }
+   ]
+  },
+  {
+   "say": "¿Entonces todo tranquilo? No tanto. Casi cuatro de cada diez habilidades que usas hoy van a cambiar.",
+   "fondo": [
+    "#F4EAD5",
+    "#A9B8E8"
+   ],
+   "x": 320,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "habilidades",
+     "id": "hab",
+     "x": 715,
+     "y": -1230,
+     "p": "Casi",
+     "d": -0.15,
+     "cambia": {
+      "p": "cambiar",
+      "d": -0.75
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "encoge",
+     "cara": "picaro",
+     "yaw": 0,
+     "dur": 0.3
+    },
+    {
+     "p": "No",
+     "g": "para",
+     "cara": "serio",
+     "yaw": 0,
+     "lean": 0.5
+    },
+    {
+     "p": "Casi",
+     "g": "abre_der",
+     "cara": "enfasis",
+     "yaw": 0.7,
+     "lean": 0
+    },
+    {
+     "p": "usas",
+     "D": {
+      "ancla": "hab",
+      "mano": "senala",
+      "off": [
+       -60,
+       20
+      ]
+     },
+     "I": [
+      -165,
+      -600,
+      "relajada"
+     ],
+     "cara": "sorpresa",
+     "yaw": 0.85,
+     "dur": 0.3
+    }
+   ],
+   "cam": [
+    {
+     "x": 350,
+     "y": 720,
+     "z": 1.75
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "Casi",
+     "d": -0.1,
+     "corte": true
+    }
+   ],
+   "fuente": "39 % de las habilidades actuales, según el mismo informe",
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "Casi"
+    },
+    {
+     "k": "papel",
+     "p": "cambiar",
+     "d": -0.6
+    },
+    {
+     "k": "papel",
+     "p": "cambiar",
+     "d": -0.2
+    },
+    {
+     "k": "papel",
+     "p": "cambiar",
+     "d": 0.1
+    }
+   ]
+  },
+  {
+   "say": "Así que te pregunto: ¿qué estás aprendiendo tú este año?",
+   "fondo": [
+    "#FFE3B8",
+    "#FF6B00"
+   ],
+   "rayos": true,
+   "x": 540,
+   "mus": "mayor",
+   "tinta": "#17141A",
+   "graficos": [
+    {
+     "k": "titulo",
+     "t": "¿QUÉ ESTÁS\nAPRENDIENDO?",
+     "x": 540,
+     "y": -1352,
+     "tam": 124,
+     "p": "qué",
+     "rot": -0.03,
+     "c": "#F8C53A"
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "pecho",
+     "cara": "neutral",
+     "yaw": 0,
+     "dur": 0.3
+    },
+    {
+     "p": "qué",
+     "g": "abre",
+     "cara": "duda",
+     "yaw": 0
+    },
+    {
+     "p": "tú",
+     "g": "camara",
+     "cara": "feliz",
+     "yaw": 0,
+     "lean": 0.5
+    },
+    {
+     "p": "año",
+     "d": 0.35,
+     "g": "cadera",
+     "cara": "feliz"
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 760,
+     "z": 1.55
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "qué",
+     "d": -0.1,
+     "dur": 0.45
+    }
+   ],
+   "marca": true,
+   "sfx": [
+    {
+     "k": "whoosh",
+     "p": "qué"
+    },
+    {
+     "k": "campana",
+     "p": "tú",
+     "g": 0.5
+    }
+   ]
+  }
+ ],
+ "post": "¿La inteligencia artificial te va a quitar el trabajo?\n\nSegún el Foro Económico Mundial, que consultó a más de mil grandes empresas, de aquí a 2030 se perderían 92 millones de empleos y se crearían 170 millones: 78 millones más. No todo es por la tecnología; también pesan la economía y los cambios de población. El dato que sí te toca: 39 % de las habilidades que hoy se usan van a cambiar o quedar viejas.\n\n¿Qué estás aprendiendo este año?",
+ "hashtags": [
+  "#InteligenciaArtificial",
+  "#Trabajo",
+  "#Habilidades"
+ ],
+ "sources": [
+  "https://weforum.org/publications/the-future-of-jobs-report-2025/digest/"
+ ]
+}

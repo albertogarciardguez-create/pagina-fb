@@ -28,7 +28,9 @@ import redes  # noqa: E402
 TZ = ZoneInfo("America/Ciudad_Juarez")
 MOTORES = {"reel": "engine/build.py", "diorama": "engine/build_diorama.py", "anime": "engine/build_anime.py", "largo": "engine/build_largo.py",
            "post": "engine/build_post.py",  # post = foto de Facebook (no reel), solo red "facebook"
-           "presentador": "engine/presentador.py"}  # Alberto a cámara (lipsync); el agente sube el MP4 al release antes
+           "presentador": "engine/presentador.py",  # Alberto a cámara (lipsync); el agente sube el MP4 al release antes
+           "plastilina": "engine/build_plastilina.py",  # documental 3D de IR; plastilina.yml deja el MP4 en el release antes
+           "comic": "engine/build_comic.py"}  # presentador ilustrado de IR (2D, lip sync)
 PREF = {"senorfutbol": "SF", "impulsoreal": "IR", "pulsofronterizo": "PF"}
 ESPERAN_HORA = {"instagram": 5 * 60, "tiktok": 30 * 60}  # se mandan hasta (hora - margen); FB y YouTube se programan desde ya
 MAX_INTENTOS = 3

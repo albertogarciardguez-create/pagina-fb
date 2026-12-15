@@ -177,7 +177,7 @@ def vineta():
     y, x = np.mgrid[0:H, 0:W]; r = np.sqrt(((x - W / 2) / (W * .72)) ** 2 + ((y - H / 2) / (H * .66)) ** 2); return np.clip(1.05 - .42 * np.clip(r - .45, 0, 1) ** 1.4, 0, 1.05)[..., None].astype(np.float32)
 
 
-def armar(h, tm, out, dcu, mp4, t_ini=0, t_fin=None, crf="20"):
+def armar(h, tm, out, dcu, mp4, t_ini=0, t_fin=None, crf="23"):
     from gancho import capa as capa_gancho
     C, T = Capa(h, tm), Transicion(); V = vineta(); cuts = tm["cuts"]; rn = np.random.default_rng(3); GR = [rn.normal(0, 4.2, (H // 2, W // 2, 1)).astype(np.float32).repeat(2, 0).repeat(2, 1) for _ in range(6)]; cache = {}
 

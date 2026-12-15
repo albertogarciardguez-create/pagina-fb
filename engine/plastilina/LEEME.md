@@ -1,0 +1,28 @@
+# Plastilina 3D y presentador de cómic (Impulso Real, 15 dic 2026)
+
+Estado: **pilotos hechos, pendientes de aprobación de Alberto**. Mientras no los apruebe, el agente diario sigue con el sistema anterior.
+Respaldo del sistema 2D: etiqueta de git `respaldo-2d-2026-12-15` (volver: `git checkout respaldo-2d-2026-12-15 -- engine agentes`).
+
+## A. Documental de plastilina (`"motor": "plastilina"`)
+3D real en Blender 5.3 (paquete `bpy`, gratis), 12 poses por segundo, MP4 1080×1920 a 30 fps.
+
+1. Escribe `plastilina/<id>.json`. Copia el piloto más parecido: `piloto-plastilina-starship-16` (noticia), `-nvidia-30-dias` (negocios), `-grinberg` (misterio).
+2. `python3 engine/build_plastilina.py plastilina/<id>.json --preview` (unos 2 min) y revisa `salida/<id>/revision.png`. Local: `python3 -m venv /opt/bl --system-site-packages && /opt/bl/bin/pip install bpy==5.3.1`.
+3. Commit y push: `.github/workflows/plastilina.yml` lo renderiza en 18 partes y deja `<id>.mp4` y `<id>-portada.jpg` en el release `cola`. **No publica.**
+4. Cuando el MP4 esté en el release, revísalo y sube `cola/<id>.json`. Antes no: el publicador fallaría por falta de video.
+
+Tiempo medido el 15 dic: 39 min en promedio por parte (máx. 60) a 900 px y 24 muestras; 3 videos juntos tardaron 2 h 26 min. `"ancho": 720, "muestras": 20` es más rápido y menos nítido.
+
+- Personajes (`munecos.py`, ELENCO): cientifico, chamana, detective, agente, ejecutivo, fundador, fundadora, japones, ingeniera, ingeniero, trabajador, periodista, robot, carnero. `"cambia"` ajusta ropa, pelo o piel. Las personas reales salen como personaje genérico y con `"recreacion": true`.
+- Escenarios (`escenarios.py`, `s_…`): estudio_noche, laboratorio, casa_adobe, oficina90, cafeteria, sala_juntas, servidores, plataforma, mar, espacio, control, mesa (fondo liso para gráficas), calle_mexico.
+- Utilería (`p_…`): cohete, torre, reflector, chip, tarjeta, servidor, barras, flecha, letras, mapa (mexico, eua, japon, china, taiwan), tierra, calendario, tablero, expediente, ventana, puerta, librero, pilalibros, eeg, matraces, vela, moneda, pila, maletin, consola_juego, crt, maquina y más.
+- Escena: `say`, `set`, `setOpc`, `actores` (pose, cara, mira, gira, acc), `props`, `cam` [{de 0–1, pos, mira, lente, corte}], `textos` (golpe, sube, maquina, cuenta), `trans` (latigo, zoom, plastilina, flash, fundido, corte), `resalta`, `mus`, `sfx`. Tiempos: `{"s": oración, "at": 0–1}` o `{"r": segundos}`.
+
+## B. Presentador de cómic (`"motor": "comic"`)
+Personaje 2D de cuerpo completo con esqueleto, sincronización labial por palabra, parpadeo y gestos; mueve y señala los gráficos. Se genera en unos 2 min. Esquema en el docstring de `engine/build_comic.py`; ejemplo: `comic/presentador-ia-empleo-2030.json`. Ojo: `{"p": "y"}` toma la primera «y» de la escena; usa `"n"` para otra.
+
+## Límites
+- La boca de los muñecos de plastilina es aproximada (narra una voz en off); la del presentador sí va sincronizada con cada palabra.
+- Los gestos del presentador están programados; no hay captura de movimiento porque no hay cámara ni actor.
+- Los movimientos de la plastilina salen de poses predefinidas; una acción nueva (pelear, manejar) requiere programarla.
+- Voz gratuita es-MX-JorgeNeural. ElevenLabs solo con autorización de Alberto.

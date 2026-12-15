@@ -1,0 +1,97 @@
+#!/usr/bin/env python3
+"""Presentador de cómic editorial (2D, cuerpo completo, lip sync). Voz gratis de Microsoft con tiempos reales por palabra; $0.
+
+  python3 engine/build_comic.py comic/<id>.json --preview    # hoja salida/<id>/revision.png
+  python3 engine/build_comic.py comic/<id>.json              # MP4 1080×1920 a 30 fps + post.txt
+
+Escena: say; fondo [papel, banda]; rayos; x (dónde se para, 540 = centro); cam [{x,y,z, <tiempo>, corte, dur}]; fuente; marca;
+  gestos [{<tiempo>, g, cara, yaw (−1 izq … 1 der), lean, dur, x (camina hasta), I/D: [x,y,mano] o {"ancla": id, "mano", "off"}}];
+  graficos [{k, id, <tiempo>, hasta, capa: atras|frente, …}]: titulo, barra, informe, empresas, numero, habilidades, robot, golpe.
+Tiempo: {"p": "palabra", "n": 2 (segunda vez), "d": ±s} = cuando dice esa palabra · {"r": s} = segundos desde el inicio de la escena.
+Gestos g: relajado, abre, abre_der, abre_izq, senala_der, senala_izq, senala_arriba, camara, pecho, junta, ancho, encoge, piensa, para, cadera, explica.
+Caras: neutral, feliz, serio, sorpresa, duda, preocupado, picaro, enfasis. Manos: relajada, abierta, plana, senala, puno, pinza, camara.
+"""
+import asyncio, base64, io, json, os, re, subprocess, sys
+import numpy as np, soundfile as sf
+
+ENGINE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(ENGINE); sys.path.insert(0, ENGINE); FPS = 30
+
+
+def log(*a):
+    print("[comic]", *a, flush=True)
+
+
+def hablar(tx, voz, rate, tono, mp3):
+    import edge_tts
+
+    async def f():
+        b, w = b"", []
+        async for x in edge_tts.Communicate(tx, voz, rate=rate, pitch=tono, boundary="WordBoundary").stream():
+            if x["type"] == "audio":
+                b += x["data"]
+            else:
+                w.append((x["offset"] / 1e7, (x["offset"] + x["duration"]) / 1e7, x["text"]))
+        open(mp3, "wb").write(b); return w
+    for k in range(3):
+        try:
+            return asyncio.run(f())
+        except Exception as e:
+            if k == 2:
+                raise
+            log("reintento de voz:", e.__class__.__name__)
+
+
+def voz(h, out):
+    sr = 24000; t = h.get("inicio", .1); P = [np.zeros(int(t * sr), np.float32)]; cuts, words, scenes = [], [], []
+    for i, s in enumerate(h["scenes"]):
+        mp3 = os.path.join(out, f"v{i}.mp3"); W = hablar(s["say"], h.get("edge_voz", "es-MX-JorgeNeural"), s.get("rate", h.get("rate", "+4%")), h.get("edge_tono", "+0Hz"), mp3)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp3, "-ac", "1", "-ar", str(sr), mp3[:-3] + "wav"], check=True); a, _ = sf.read(mp3[:-3] + "wav", dtype="float32"); a0 = max(0, W[0][0] - .06); a1 = min(len(a) / sr, W[-1][1] + .12); a = a[int(a0 * sr):int(a1 * sr)]
+        cuts.append(0.0 if i == 0 else round(t - .1, 3)); vis = s["say"].split(); j = 0
+        for x, y, tx in W:  # empareja cada palabra hablada con la escrita (para conservar signos y acentos)
+            lim = lambda z: re.sub(r"[^\wáéíóúüñ]", "", z.lower())
+            while j < len(vis) - 1 and lim(tx) not in lim(vis[j]):
+                j += 1
+            words.append({"i": i, "t": tx, "v": vis[j] if lim(tx) == lim(vis[j]) else tx, "a": round(t + x - a0, 3), "b": round(t + y - a0, 3)}); j = min(j + 1, len(vis) - 1)
+        d = len(a) / sr; scenes.append({"i": i, "start": t, "end": t + d, "sents": [{"start": t, "end": t + d, "text": s["say"]}]}); P += [a, np.zeros(int(sr * s.get("gap", .18)), np.float32)]; t += d + s.get("gap", .18)
+    P.append(np.zeros(int(sr * h.get("cola", 1.3)), np.float32)); t += h.get("cola", 1.3); y = np.concatenate(P); y /= max(1e-6, np.abs(y).max()) / .92; raw = os.path.join(out, "voz_raw.wav"); sf.write(raw, y, sr)
+    n = int(sr / 60); m = len(y) // n; e = np.sqrt((y[:m * n].reshape(m, n) ** 2).mean(1)); e = np.convolve(e, np.ones(3) / 3, "same"); e = np.clip(e / max(1e-6, np.percentile(e[e > .01], 88)), 0, 1.15); tm = {"total": round(t, 3), "cuts": cuts, "words": words, "scenes": scenes, "env": [round(float(v), 3) for v in e]}
+
+    def T(i, q):
+        if "p" in q:
+            l = lambda z: re.sub(r"[^\wáéíóúüñ]", "", z.lower()); ws = [w for w in words if w["i"] == i and l(w["t"]) == l(q["p"])]; return ws[q.get("n", 1) - 1]["a"] + q.get("d", 0)
+        return cuts[i] + q.get("r", 0)
+    tm["ev"] = [{"titles": [], "sfx": [T(i, x) for x in s.get("sfx", [])]} for i, s in enumerate(h["scenes"])]; json.dump(tm, open(os.path.join(out, "timing.json"), "w"), ensure_ascii=False); log(f"voz: {t:.1f} s · {len(words)} palabras con tiempo real"); return raw, tm
+
+
+def main():
+    h = json.load(open(sys.argv[1], encoding="utf-8")); out = os.path.join(ROOT, "salida", h["id"]); os.makedirs(out, exist_ok=True); raw, tm = voz(h, out)
+    from PIL import Image
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as pw:
+        br = pw.chromium.launch(args=["--disable-gpu", "--allow-file-access-from-files"]); pg = br.new_page(viewport={"width": 1080, "height": 1920}); er = []; pg.on("pageerror", lambda e: er.append(str(e))); pg.add_init_script(f"window.STORY={json.dumps(h, ensure_ascii=False)};window.TIMING={json.dumps(tm, ensure_ascii=False)};"); pg.goto(f"file://{ENGINE}/comic.html")
+        try:
+            pg.wait_for_function("window.READY===true", timeout=30000)
+        except Exception:
+            sys.exit("Error en la plantilla: " + "; ".join(er))
+        cua = lambda t: base64.b64decode(pg.evaluate("t=>window.frame(t)", t)); fin = tm["cuts"][1:] + [tm["total"]]; ts = [a + f * (b - a) for a, b in zip(tm["cuts"], fin) for f in (.22, .55, .9)]
+        if "--t" in sys.argv:
+            ts = [float(x) for x in sys.argv[sys.argv.index("--t") + 1].split(",")]
+        if "--preview" in sys.argv or "--t" in sys.argv:
+            c = 7; hj = Image.new("RGB", (c * 280, -(-len(ts) // c) * 490), (30, 30, 30))
+            for k, t in enumerate(ts):
+                hj.paste(Image.open(io.BytesIO(cua(t))).resize((270, 480)), (k % c * 280 + 5, k // c * 490 + 5))
+            hj.save(os.path.join(out, "revision.png")); log("hoja lista"); br.close(); return
+        import build_diorama as D
+        au = D.mezcla(h, out, raw, tm); mp4 = os.path.join(out, h["id"] + ".mp4"); ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "mjpeg", "-i", "-", "-i", au, "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", mp4], stdin=subprocess.PIPE); n = int(tm["total"] * FPS)
+        for f in range(n):
+            b = cua(f / FPS); ff.stdin.write(b)
+            if f == 20:
+                open(os.path.join(out, "portada.jpg"), "wb").write(b)
+            if f % 200 == 0:
+                log(f"cuadro {f}/{n}")
+        ff.stdin.close(); ff.wait(); br.close()
+    open(os.path.join(out, "post.txt"), "w", encoding="utf-8").write((h.get("post", "") + "\n\n" + " ".join(h.get("hashtags", []))).strip() + "\n"); log("listo:", mp4)
+
+
+if __name__ == "__main__":
+    main()
