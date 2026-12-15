@@ -12,9 +12,13 @@
   },
   "tiktok": {
    "omitido": "faltan secretos: IR_TIKTOK_REFRESH"
+  },
+  "instagram": {
+   "omitido": "faltan secretos: IR_IG_ID"
   }
  },
  "aviso": "[diorama] AVISO: la voz no salió con el motor elegido; se usó el respaldo (falta la llave de ElevenLabs (ELEVENLABS_API_KEY o ~/.config/senorfutbol/elevenlabs.key)).",
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-14-ir-lauda-42-dias-2d.mp4",
- "actualizado": "2026-12-14 20:01"
+ "actualizado": "2026-12-14 20:26",
+ "estado": "completo"
 }
