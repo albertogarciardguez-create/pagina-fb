@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-15-ir-si-desaparece-la-luna",
+ "pagina": "impulsoreal",
+ "estilo": "editorial",
+ "fondo": "negro",
+ "ilustracion": "luna",
+ "kicker": "¿Qué pasaría si…?",
+ "texto": "Si mañana desapareciera la Luna, el mar <em>no se quedaría quieto.</em>",
+ "texto_y": 150,
+ "texto_ancho": 760,
+ "texto_alto": 430,
+ "texto_max": 78,
+ "filas_y": 640,
+ "filas": [
+  {
+   "n": "1/3",
+   "t": "Las mareas medirían cerca de un tercio de las de hoy. El Sol también mueve el mar."
+  },
+  {
+   "n": "2,000×",
+   "t": "Eso brilla de más la Luna llena frente a Venus. Sin ella, noches mucho más oscuras."
+  },
+  {
+   "n": "23.5°",
+   "t": "La inclinación de la Tierra sería menos estable. Muy despacio, cambiarían las estaciones."
+  }
+ ],
+ "fuente": "Escenario hipotético. Fuentes: AIP Inside Science y Astronomy.com",
+ "pregunta": "¿Sabías que la Luna mueve el mar?",
+ "post": "Si mañana desapareciera la Luna, el mar no se quedaría quieto.\n\nEl Sol también jala el agua, así que seguiría habiendo mareas, pero mucho más chicas: cerca de un tercio de las de hoy. Las noches serían mucho más oscuras: la Luna llena brilla casi 2,000 veces más que Venus, lo siguiente más brillante del cielo nocturno. Y la inclinación de la Tierra, que nos da las estaciones, dejaría de ser tan estable. Eso no lo notarías en tu vida: sería un cambio muy lento.\n\nEs un escenario hipotético, pero explica algo muy real: cuánto depende tu día de algo que casi nunca volteas a ver.\n\n¿Cuándo fue la última vez que te detuviste a ver la Luna?",
+ "hashtags": [
+  "#Ciencia",
+  "#Luna",
+  "#DatosCuriosos"
+ ],
+ "sources": [
+  "https://www.aip.org/inside-science/what-would-happen-if-there-were-no-moon",
+  "https://www.astronomy.com/science/what-if-the-moon-disappeared-tomorrow/"
+ ],
+ "nota": "Consultado 15 dic 2026. AIP: mareas ~1/3, Luna llena casi 2,000 veces más brillante que Venus, eje 23.5° variaría. Astronomy.com: mareas menos de la mitad (el Sol sigue), bamboleo del eje mayor y gradual, no perceptible en una vida. Fila autorizada de Alberto (15 dic 12:00): mismo tema y gancho; formato pasa de reel a gráfica por IR 3.0 (1 reel al día)."
+}

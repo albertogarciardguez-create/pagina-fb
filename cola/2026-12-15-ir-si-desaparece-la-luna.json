@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-15-ir-si-desaparece-la-luna",
+ "pagina": "impulsoreal",
+ "motor": "post",
+ "historia": "posts/2026-12-15-ir-si-desaparece-la-luna.json",
+ "hora": "2026-12-15 12:30",
+ "redes": [
+  "facebook"
+ ],
+ "formato": "IR 3.0 · Gráfica",
+ "tema": "¿Qué pasaría si mañana desapareciera la Luna?",
+ "serie": "¿Qué pasaría si…? (dato curioso)",
+ "modelo": "gráfica",
+ "gancho": "Si mañana desapareciera la Luna, el mar no se quedaría quieto.",
+ "estilo": "infografía editorial negra",
+ "objetivo": "guardados y comentarios",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 17,
+  "retencion": 17,
+  "originalidad": 12,
+  "valor": 13,
+  "interaccion": 8,
+  "audiovisual": 9,
+  "monetizable": 10,
+  "total": 86,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "primera infografía editorial #111111 / #FF6D19"
+}

@@ -16,6 +16,8 @@ Esquema (posts/<id>.json):
         # arriba (engine/dibujos.py; elementos y marcas en su docstring; muestra: python3 engine/dibujos.py)
    "columnas": [{"titulo": "SE VAN\nA QATAR", "sub": "según Récord", "grupos": [{"pos": "Defensas", "nombres": ["..."]}]},
                 {"titulo": "...", "grupos": [...]}],  # opcional: dos listas bajo el texto (alto del texto: "alto_texto")
+   "estilo": "editorial", "fondo": "negro" | "claro", "ilustracion": "luna", "filas": [{"n": "1/3", "t": "texto corto"}], "fuente": "…",
+        # IR 3.0 (15 dic 2026): infografía editorial minimalista (#111111, #FF6D19, #F2F1EB); "texto" = titular, máx. 4 filas
    "post": "texto del post con pregunta 👇", "hashtags": ["#..."], "sources": ["https://..."]}
 Formato 1080×1350 (4:5, el que más ocupa en el feed). Sin fotos, escudos ni logos de terceros.
 """
@@ -88,8 +90,74 @@ def ajustar(d, toks, ancho, alto, maxs=112, mins=54):
     return (f, mins, *envolver(d, toks, f, ancho))
 
 
+def editorial(h):
+    """Infografía editorial de Impulso Real 3.0: titular grande, filas dato + explicación y una ilustración geométrica."""
+    import math, random
+    claro = h.get("fondo") == "claro"
+    bg, fg, acc, gris = ("#F2F1EB", "#111111", "#FF6D19", "#444444") if claro else ("#111111", "#F2F1EB", "#FF6D19", "#A9A7A0")
+    S = 2  # supermuestreo: bordes limpios en círculos y líneas
+    im = Image.new("RGB", (W * S, H * S), bg)
+    d = ImageDraw.Draw(im)
+    if h.get("ilustracion") == "luna":  # la Luna que falta: contorno punteado con un gajo que se borra
+        rnd = random.Random(7)
+        for _ in range(90):
+            x, y, r = rnd.randint(0, W), rnd.randint(0, 560), rnd.choice([1, 1, 2])
+            if 130 < y < 500 and x < 880:
+                continue
+            d.ellipse([(x - r) * S, (y - r) * S, (x + r) * S, (y + r) * S], fill="#5A5852")
+        cx, cy, R = 925, 130, 172
+        d.ellipse([(cx - R) * S, (cy - R) * S, (cx + R) * S, (cy + R) * S], fill="#1B1B1B")
+        for k in range(48):
+            if k % 2 == 0:
+                d.arc([(cx - R) * S, (cy - R) * S, (cx + R) * S, (cy + R) * S], k * 7.5, k * 7.5 + 7.5, fill=acc, width=6 * S)
+        for x, y, r in [(-70, -40, 36), (50, 30, 46), (-40, 90, 22), (80, -80, 18)]:
+            d.ellipse([(cx + x - r) * S, (cy + y - r) * S, (cx + x + r) * S, (cy + y + r) * S], outline="#3A3936", width=4 * S)
+    im = im.resize((W, H), Image.LANCZOS)
+    d = ImageDraw.Draw(im)
+    x0 = 80
+    if h.get("kicker"):
+        d.text((x0, 96), h["kicker"].upper(), font=font("sb", 30), fill=acc, anchor="lm")
+    y = h.get("texto_y", 150)
+    f, s, lineas, sp = ajustar(d, tokens(h["texto"]), h.get("texto_ancho", W - 160), h.get("texto_alto", 420), h.get("texto_max", 84), 48)
+    for ln in lineas:
+        x = x0
+        for w, em, lw in ln:
+            d.text((x, y), w, font=f, fill=acc if em else fg)
+            x += lw + sp
+        y += s * 1.1
+    filas = h.get("filas", [])
+    fy0, fy1 = h.get("filas_y", y + 60), 1150
+    alto = (fy1 - fy0) / max(1, len(filas))
+    nw = h.get("n_ancho", 330)
+    for k, fl in enumerate(filas):
+        yy = fy0 + k * alto
+        d.line([(x0, yy), (W - x0, yy)], fill="#CFCCC2" if claro else "#3A3936", width=3)
+        fs = 92
+        while d.textlength(fl["n"], font=font("xb", fs)) > nw - 30:
+            fs -= 4
+        d.text((x0, yy + alto / 2 + 2), fl["n"], font=font("xb", fs), fill=acc, anchor="lm")
+        ff = font("sb", h.get("fila_tam", 36))
+        tl, _ = envolver(d, [(w, False) for w in fl["t"].split()], ff, W - x0 * 2 - nw)
+        lh = h.get("fila_tam", 36) * 1.24
+        ty = yy + alto / 2 - len(tl) * lh / 2 + 4
+        for ln in tl:
+            d.text((x0 + nw, ty), " ".join(w for w, _, _ in ln), font=ff, fill=fg)
+            ty += lh
+    if h.get("fuente"):
+        d.text((x0, 1180), h["fuente"], font=font("rg", 25), fill=gris, anchor="lm")
+    d.rectangle([0, 1215, W, H], fill=acc)
+    fq = font("xb", 40)
+    while d.textlength(h["pregunta"], font=fq) > W - 440:
+        fq = font("xb", fq.size - 2)
+    d.text((x0, 1282), h["pregunta"], font=fq, fill="#111111", anchor="lm")
+    d.text((W - x0, 1282), "IMPULSO REAL", font=font("xb", 22), fill="#111111", anchor="rm")
+    return im
+
+
 def construir(path):
     h = json.load(open(path, encoding="utf-8"))
+    if h.get("estilo") == "editorial":
+        return guardar(h, editorial(h))
     m = MARCA[h["pagina"]]
     im = Image.new("RGB", (W, H), m["bg"])
     d = ImageDraw.Draw(im)
@@ -214,6 +282,10 @@ def construir(path):
         im.paste(logo, (W - 96 - ls, banda_y + (30 if (dib or cols) else 40)), logo)
         d.text((W - 96 - ls // 2, banda_y + (30 if (dib or cols) else 40) + ls + 22), m["nombre"], font=font("sb", 22), fill="#F2EFE8", anchor="mm")
 
+    return guardar(h, im)
+
+
+def guardar(h, im):
     out = os.path.join(ROOT, "salida", h["id"])
     os.makedirs(out, exist_ok=True)
     jpg = os.path.join(out, f"{h['id']}.jpg")

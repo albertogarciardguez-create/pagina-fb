@@ -1,0 +1,36 @@
+{
+ "id": "2026-12-15-ir-petrov-cinco-misiles-2d",
+ "pagina": "impulsoreal",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-15-ir-petrov-cinco-misiles-2d.json",
+ "hora": "2026-12-15 19:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR 3.0 · Reel",
+ "tema": "Stanislav Petrov: cinco misiles en la pantalla y una decisión (1983)",
+ "titulo": "El hombre que dudó y pudo evitar una guerra nuclear | Stanislav Petrov #Shorts",
+ "serie": "Decisiones que cambiaron la historia",
+ "piloto": "IR-2",
+ "modelo": "A",
+ "duracion_s": 73,
+ "gancho": "Una pantalla decía que venían cinco misiles. Él tenía minutos para decidir.",
+ "estilo": "2D personas, búnker en rojo y verde, reloj en pantalla",
+ "objetivo": "compartidos ≥ 5 por mil; retención",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 13,
+  "valor": 13,
+  "interaccion": 9,
+  "audiovisual": 8,
+  "monetizable": 9,
+  "total": 87,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "primer reel IR 3.0: minidocumental de suspenso a las 19:30"
+}

@@ -73,6 +73,7 @@ P2.POSES = {
   manos_cadera: { ...Z, ai: [0.55, -1.9], ad: [0.55, -1.9] },
   telefono: { ...Z, hd: 0.12, ai: [0.1, 0.1], ad: [-0.32, -2.5] },
   telefono2: { ...Z, hd: 0.15, ai: [-0.1, -2.0], ad: [-0.15, -2.15] },
+  auricular: { ...Z, ai: [0.08, 0.15], ad: [0.55, 2.78] },  // teléfono de disco al oído, de frente (obj: 'auricular'; 15 dic 2026)
   saludar: { ...Z, ad: [2.5, 0.5] },
   senalar: { ...Z, ad: [1.45, 0.05] },
   manos_cabeza: { ...Z, ai: [2.35, 1.95], ad: [2.35, 1.95] },
@@ -272,6 +273,7 @@ P2.objetoMano = function (g, k, t, dir) {
   if (k === 'telefono') { g.save(); g.rotate(-0.25 * dir); g.fillStyle = '#18191D'; g.beginPath(); g.roundRect(-16, -44, 32, 58, 6); g.fill(); g.fillStyle = '#7FC4FF'; g.globalAlpha = 0.85; g.beginPath(); g.roundRect(-12, -40, 24, 48, 3); g.fill(); g.restore(); }
   else if (k === 'balon') { P2.balon(g, 0, 0, 22, t); }
   else if (k === 'pelota') { P2.pelota(g, 0, 0, 13); }
+  else if (k === 'auricular') { g.save(); g.rotate(-0.15 * dir); const c = '#C8281E'; g.fillStyle = c; g.beginPath(); g.roundRect(-11, -62, 22, 112, 10); g.fill(); g.beginPath(); g.roundRect(-17, -72, 36, 32, 10); g.fill(); g.beginPath(); g.roundRect(-17, 30, 36, 32, 10); g.fill(); g.restore(); }  // teléfono de disco (15 dic 2026)
   else if (k === 'palo') { g.save(); g.rotate(-0.6 * dir); const cs = ['#FF4B6E', '#FFD45A', '#3BA9FF', '#7FD6A8']; for (let j = 0; j < 8; j++) { g.fillStyle = cs[j % 4]; g.fillRect(-7, -200 + j * 30, 14, 30); } g.restore(); }
   else if (k === 'taza') { g.fillStyle = '#F4F1EA'; g.beginPath(); g.roundRect(-14, -30, 28, 34, 5); g.fill(); }
 };

@@ -1,0 +1,1479 @@
+{
+ "plantilla": "personas",
+ "marca": "impulso",
+ "serie": "Decisiones que cambiaron la historia",
+ "modelo": "A",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-6Hz",
+ "voice": "em_alex",
+ "speed": 1.1,
+ "pausaFrase": 0.34,
+ "pausaEscena": 0.32,
+ "inicio": 0.1,
+ "cola": 2.2,
+ "id": "2026-12-15-ir-petrov-cinco-misiles-2d",
+ "titulo": "Stanislav Petrov: 5 misiles, 1 decisión",
+ "gancho": "5 misiles.\n<em>1 decisión.</em>",
+ "gancho_dur": 2.2,
+ "scenes": [
+  {
+   "say": "Una pantalla decía que venían cinco misiles. Él tenía minutos para decidir.",
+   "fondo": "bunker",
+   "fondoOpc": {
+    "alerta": true
+   },
+   "subY": 1600,
+   "resalta": [
+    "cinco",
+    "misiles",
+    "minutos"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1010,
+    "z": 1.05
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1060,
+    "z": 1.22
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.05,
+     "cam": {
+      "x": 540,
+      "y": 980,
+      "z": 1.5
+     },
+     "dur": 0.5
+    }
+   ],
+   "mus": "foso",
+   "nivel": 1.1,
+   "props": [
+    {
+     "k": "muro_radar",
+     "x": 540,
+     "y": 760,
+     "w": 900,
+     "h": 480,
+     "alerta": {
+      "r": 0
+     },
+     "misiles": [
+      {
+       "r": 0.0
+      },
+      {
+       "r": 0.25
+      },
+      {
+       "r": 0.5
+      },
+      {
+       "r": 0.75
+      },
+      {
+       "r": 1.0
+      }
+     ]
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 540,
+     "y": 1560,
+     "v": 0,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "sorpresa",
+     "cambia": {
+      "ropa": {
+       "t": "camisa",
+       "c": "#6E7A52",
+       "c2": "#4E5838"
+      },
+      "pelo": {
+       "c": "#6A4A30",
+       "e": "peinado"
+      },
+      "lentes": false,
+      "barba": 0,
+      "pantalon": {
+       "c": "#3A4230"
+      },
+      "zapatos": "#17130F"
+     },
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "cara": "preocupado",
+       "mira": [
+        0,
+        0.2
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "r": 0,
+     "g": 0.9
+    },
+    {
+     "k": "sirena",
+     "r": 0.1,
+     "g": 0.5
+    },
+    {
+     "k": "sirena",
+     "r": 2.6,
+     "g": 0.35
+    }
+   ]
+  },
+  {
+   "say": "Veintiséis de septiembre de mil novecientos ochenta y tres. Un centro secreto, al sur de Moscú.",
+   "fondo": "bunker",
+   "trans": "fundido",
+   "resalta": [
+    "secreto",
+    "Moscú"
+   ],
+   "cam": {
+    "x": 300,
+    "y": 1100,
+    "z": 1.15
+   },
+   "cam2": {
+    "x": 640,
+    "y": 1100,
+    "z": 1.3
+   },
+   "mus": "menor",
+   "nivel": 0.8,
+   "props": [
+    {
+     "k": "muro_radar",
+     "x": 540,
+     "y": 760,
+     "w": 820,
+     "h": 430
+    },
+    {
+     "k": "silla",
+     "x": 330,
+     "y": 1500,
+     "alto": 150
+    },
+    {
+     "k": "consola",
+     "x": 690,
+     "y": 1520,
+     "w": 560,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 330,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "escribir",
+     "cara": "cansado",
+     "cambia": {
+      "ropa": {
+       "t": "camisa",
+       "c": "#6E7A52",
+       "c2": "#4E5838"
+      },
+      "pelo": {
+       "c": "#6A4A30",
+       "e": "peinado"
+      },
+      "lentes": false,
+      "barba": 0,
+      "pantalon": {
+       "c": "#3A4230"
+      },
+      "zapatos": "#17130F"
+     }
+    }
+   ],
+   "chips": [
+    {
+     "t": "26 SEP 1983 · 00:15",
+     "x": 540,
+     "y": 1650,
+     "s": 0,
+     "at": 0.25,
+     "size": 54,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.3
+    },
+    {
+     "k": "tick",
+     "r": 1.3
+    },
+    {
+     "k": "tick",
+     "r": 2.3
+    },
+    {
+     "k": "tick",
+     "r": 3.3
+    },
+    {
+     "k": "tick",
+     "r": 4.3
+    }
+   ]
+  },
+  {
+   "say": "Stanislav Petrov vigila los satélites. De pronto… suena la sirena.",
+   "fondo": "bunker",
+   "fondoOpc": {},
+   "trans": "corte",
+   "resalta": [
+    "Petrov",
+    "sirena"
+   ],
+   "cam": {
+    "x": 430,
+    "y": 1080,
+    "z": 1.7
+   },
+   "cam2": {
+    "x": 430,
+    "y": 1060,
+    "z": 1.85
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.55,
+     "cam": {
+      "x": 540,
+      "y": 980,
+      "z": 1.15
+     },
+     "dur": 0.35
+    }
+   ],
+   "mus": "menor",
+   "nivel": 0.7,
+   "props": [
+    {
+     "k": "muro_radar",
+     "x": 540,
+     "y": 760,
+     "w": 820,
+     "h": 430,
+     "alerta": {
+      "s": 1,
+      "at": 0.55
+     },
+     "misiles": [
+      {
+       "s": 1,
+       "at": 0.7
+      }
+     ]
+    },
+    {
+     "k": "silla",
+     "x": 330,
+     "y": 1500,
+     "alto": 150,
+     "hasta": {
+      "s": 1,
+      "at": 0.55
+     }
+    },
+    {
+     "k": "consola",
+     "x": 690,
+     "y": 1520,
+     "w": 560,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 330,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "escribir",
+     "cara": "concentrado",
+     "cambia": {
+      "ropa": {
+       "t": "camisa",
+       "c": "#6E7A52",
+       "c2": "#4E5838"
+      },
+      "pelo": {
+       "c": "#6A4A30",
+       "e": "peinado"
+      },
+      "lentes": false,
+      "barba": 0,
+      "pantalon": {
+       "c": "#3A4230"
+      },
+      "zapatos": "#17130F"
+     },
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.55,
+       "pose": "pie",
+       "cara": "sorpresa"
+      }
+     ]
+    }
+   ],
+   "tiembla": {
+    "s": 1,
+    "at": 0.55
+   },
+   "flash": {
+    "s": 1,
+    "at": 0.55
+   },
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.5
+    },
+    {
+     "k": "tick",
+     "r": 1.5
+    },
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.55,
+     "g": 1
+    },
+    {
+     "k": "sirena",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Un misil desde Estados Unidos. Luego otro. Y otro. Hasta cinco.",
+   "fondo": "bunker",
+   "fondoOpc": {
+    "alerta": true
+   },
+   "trans": "corte",
+   "resalta": [
+    "Estados",
+    "Unidos",
+    "cinco"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1010,
+    "z": 1.08
+   },
+   "cam2": {
+    "x": 540,
+    "y": 960,
+    "z": 1.2
+   },
+   "mus": "foso",
+   "nivel": 1.1,
+   "subY": 300,
+   "props": [
+    {
+     "k": "muro_radar",
+     "x": 540,
+     "y": 700,
+     "w": 820,
+     "h": 450,
+     "alerta": {
+      "r": 0
+     },
+     "texto": "ATAQUE",
+     "misiles": [
+      {
+       "s": 0,
+       "at": 0.1
+      },
+      {
+       "s": 1,
+       "at": 0.2
+      },
+      {
+       "s": 2,
+       "at": 0.1
+      },
+      {
+       "s": 3,
+       "at": 0.1
+      },
+      {
+       "s": 3,
+       "at": 0.4
+      }
+     ]
+    }
+   ],
+   "actores": [
+    {
+     "id": "o1",
+     "p": "marco",
+     "x": 170,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "manos_cabeza",
+     "cara": "asustado",
+     "cambia": {
+      "ropa": {
+       "t": "camisa",
+       "c": "#6E7A52",
+       "c2": "#3E4630"
+      },
+      "lentes": false,
+      "gorra": {
+       "t": "gorra",
+       "c": "#5A6346",
+       "c2": "#8A2A22"
+      },
+      "pantalon": {
+       "c": "#3A4230"
+      },
+      "zapatos": "#17130F"
+     }
+    },
+    {
+     "id": "o2",
+     "p": "ernesto",
+     "x": 930,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "senalar",
+     "cara": "asustado",
+     "cambia": {
+      "ropa": {
+       "t": "camisa",
+       "c": "#7A7A52",
+       "c2": "#3E4630"
+      },
+      "lentes": false,
+      "gorra": {
+       "t": "gorra",
+       "c": "#5A6346",
+       "c2": "#8A2A22"
+      },
+      "pantalon": {
+       "c": "#3A4230"
+      },
+      "zapatos": "#17130F"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.7
+    },
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.7
+    },
+    {
+     "k": "tambor",
+     "s": 2,
+     "at": 0.1,
+     "g": 0.7
+    },
+    {
+     "k": "tambor",
+     "s": 3,
+     "at": 0.1,
+     "g": 0.8
+    },
+    {
+     "k": "tambor",
+     "s": 3,
+     "at": 0.4,
+     "g": 0.9
+    },
+    {
+     "k": "sirena",
+     "r": 0.2,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "La orden era clara: avisar de inmediato a sus superiores. Si era real, faltaba menos de media hora para el impacto.",
+   "fondo": "bunker",
+   "fondoOpc": {
+    "alerta": true
+   },
+   "trans": "corte",
+   "resalta": [
+    "orden",
+    "media",
+    "hora"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1120,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1080,
+    "z": 1.5
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.1,
+     "cam": {
+      "x": 600,
+      "y": 960,
+      "z": 2.3
+     },
+     "dur": 0.6
+    }
+   ],
+   "mus": "foso",
+   "nivel": 1.1,
+   "props": [
+    {
+     "k": "reloj_digital",
+     "x": 600,
+     "y": 850,
+     "t": "30:00",
+     "hasta": {
+      "s": 1,
+      "at": 0.25
+     }
+    },
+    {
+     "k": "reloj_digital",
+     "x": 600,
+     "y": 850,
+     "t": "29:59",
+     "s": 1,
+     "at": 0.25,
+     "sinPop": true,
+     "hasta": {
+      "s": 1,
+      "at": 0.5
+     }
+    },
+    {
+     "k": "reloj_digital",
+     "x": 600,
+     "y": 850,
+     "t": "29:58",
+     "s": 1,
+     "at": 0.5,
+     "sinPop": true,
+     "hasta": {
+      "s": 1,
+      "at": 0.75
+     }
+    },
+    {
+     "k": "reloj_digital",
+     "x": 600,
+     "y": 850,
+     "t": "29:57",
+     "s": 1,
+     "at": 0.75,
+     "sinPop": true
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 600,
+     "y": 1500,
+     "v": 0,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "preocupado",
+     "cambia": {
+      "ropa": {
+       "t": "camisa",
+       "c": "#6E7A52",
+       "c2": "#4E5838"
+      },
+      "pelo": {
+       "c": "#6A4A30",
+       "e": "peinado"
+      },
+      "lentes": false,
+      "barba": 0,
+      "pantalon": {
+       "c": "#3A4230"
+      },
+      "zapatos": "#17130F"
+     }
+    },
+    {
+     "id": "o1",
+     "p": "marco",
+     "x": 250,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "senalar",
+     "cara": "grito",
+     "cambia": {
+      "ropa": {
+       "t": "camisa",
+       "c": "#6E7A52",
+       "c2": "#3E4630"
+      },
+      "lentes": false,
+      "gorra": {
+       "t": "gorra",
+       "c": "#5A6346",
+       "c2": "#8A2A22"
+      },
+      "pantalon": {
+       "c": "#3A4230"
+      },
+      "zapatos": "#17130F"
+     },
+     "acc": [
+      {
+       "r": 0,
+       "habla": true
+      }
+     ]
+    }
+   ],
+   "globos": [
+    {
+     "de": "o1",
+     "t": "¡Avisa ya!",
+     "s": 0,
+     "at": 0.4,
+     "hasta": {
+      "s": 1,
+      "at": 0.0
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "k": "latido",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.9
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.25
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.75
+    }
+   ]
+  },
+  {
+   "say": "Él no tenía un botón para disparar. Tenía algo más pesado… un teléfono.",
+   "fondo": "bunker",
+   "fondoOpc": {
+    "alerta": true
+   },
+   "trans": "corte",
+   "resalta": [
+    "botón",
+    "teléfono"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1100,
+    "z": 1.5
+   },
+   "cam2": {
+    "x": 600,
+    "y": 1100,
+    "z": 1.6
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.35,
+     "cam": {
+      "x": 760,
+      "y": 1170,
+      "z": 2.6
+     },
+     "dur": 0.8
+    }
+   ],
+   "mus": "foso",
+   "nivel": 0.9,
+   "props": [
+    {
+     "k": "consola",
+     "x": 720,
+     "y": 1520,
+     "w": 560,
+     "monitor": false,
+     "capa": "frente",
+     "alerta": true
+    },
+    {
+     "k": "telefono_disco",
+     "x": 770,
+     "y": 1262,
+     "s_": 1.1,
+     "suena": true,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 400,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "preocupado",
+     "cambia": {
+      "ropa": {
+       "t": "camisa",
+       "c": "#6E7A52",
+       "c2": "#4E5838"
+      },
+      "pelo": {
+       "c": "#6A4A30",
+       "e": "peinado"
+      },
+      "lentes": false,
+      "barba": 0,
+      "pantalon": {
+       "c": "#3A4230"
+      },
+      "zapatos": "#17130F"
+     },
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "mira": [
+        0.6,
+        0.6
+       ],
+       "cara": "asustado"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "vibra",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.8
+    },
+    {
+     "k": "latido",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "say": "Pero algo no le cuadraba. ¿Quién empieza una guerra con solo cinco misiles? Un ataque real serían cientos.",
+   "fondo": "bunker",
+   "fondoOpc": {},
+   "trans": "fundido",
+   "resalta": [
+    "cinco",
+    "cientos"
+   ],
+   "cam": {
+    "x": 520,
+    "y": 1080,
+    "z": 1.6
+   },
+   "cam2": {
+    "x": 520,
+    "y": 1000,
+    "z": 1.9
+   },
+   "camSteps": [
+    {
+     "s": 2,
+     "at": 0.0,
+     "cam": {
+      "x": 540,
+      "y": 1060,
+      "z": 1.2
+     },
+     "dur": 0.6
+    }
+   ],
+   "mus": "menor",
+   "nivel": 0.8,
+   "tono": "rgba(90,140,170,.35)",
+   "props": [
+    {
+     "k": "muro_radar",
+     "x": 540,
+     "y": 700,
+     "w": 820,
+     "h": 430,
+     "calma": " "
+    }
+   ],
+   "chips": [
+    {
+     "t": "5",
+     "x": 300,
+     "y": 620,
+     "s": 1,
+     "at": 0.65,
+     "size": 110,
+     "lleno": true,
+     "hasta": {
+      "s": 2,
+      "at": 0.95
+     }
+    },
+    {
+     "t": "CIENTOS",
+     "x": 700,
+     "y": 620,
+     "s": 2,
+     "at": 0.55,
+     "size": 70
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 520,
+     "y": 1500,
+     "v": 0,
+     "dir": 1,
+     "pose": "pensar",
+     "cara": "concentrado",
+     "cambia": {
+      "ropa": {
+       "t": "camisa",
+       "c": "#6E7A52",
+       "c2": "#4E5838"
+      },
+      "pelo": {
+       "c": "#6A4A30",
+       "e": "peinado"
+      },
+      "lentes": false,
+      "barba": 0,
+      "pantalon": {
+       "c": "#3A4230"
+      },
+      "zapatos": "#17130F"
+     },
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.0,
+       "mira": [
+        0.5,
+        -0.5
+       ]
+      },
+      {
+       "s": 2,
+       "at": 0.2,
+       "pose": "pie",
+       "cara": "determinado"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.4
+    },
+    {
+     "k": "tick",
+     "r": 1.4
+    },
+    {
+     "k": "tick",
+     "r": 2.4
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "say": "Los radares en tierra no veían nada. Levantó el teléfono y reportó: es una falla del sistema.",
+   "fondo": "bunker",
+   "fondoOpc": {
+    "alerta": true
+   },
+   "trans": "corte",
+   "resalta": [
+    "nada",
+    "falla"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1100,
+    "z": 1.4
+   },
+   "cam2": {
+    "x": 500,
+    "y": 1060,
+    "z": 1.6
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.35,
+     "cam": {
+      "x": 440,
+      "y": 960,
+      "z": 2.2
+     },
+     "dur": 0.7
+    }
+   ],
+   "mus": "foso",
+   "nivel": 1,
+   "props": [
+    {
+     "k": "consola",
+     "x": 760,
+     "y": 1520,
+     "w": 560,
+     "monitor": false,
+     "capa": "frente",
+     "alerta": true
+    },
+    {
+     "k": "telefono_disco",
+     "x": 800,
+     "y": 1262,
+     "capa": "frente",
+     "descolgado": {
+      "s": 1,
+      "at": 0.1
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 440,
+     "y": 1500,
+     "v": 0,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "cambia": {
+      "ropa": {
+       "t": "camisa",
+       "c": "#6E7A52",
+       "c2": "#4E5838"
+      },
+      "pelo": {
+       "c": "#6A4A30",
+       "e": "peinado"
+      },
+      "lentes": false,
+      "barba": 0,
+      "pantalon": {
+       "c": "#3A4230"
+      },
+      "zapatos": "#17130F"
+     },
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "pose": "auricular",
+       "obj": "auricular"
+      },
+      {
+       "s": 1,
+       "at": 0.35,
+       "habla": true
+      }
+     ]
+    }
+   ],
+   "globos": [
+    {
+     "de": "d",
+     "t": "Es falsa alarma.",
+     "s": 1,
+     "at": 0.55
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "No estaba seguro. Solo quedaba esperar. Diez minutos… veinte… Y no cayó nada.",
+   "fondo": "bunker",
+   "fondoOpc": {},
+   "trans": "fundido",
+   "resalta": [
+    "esperar",
+    "nada"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 980,
+    "z": 1.4
+   },
+   "cam2": {
+    "x": 540,
+    "y": 930,
+    "z": 1.75
+   },
+   "mus": "foso",
+   "nivel": 0.7,
+   "gap": 0.5,
+   "tono": "rgba(70,90,120,.4)",
+   "camSteps": [
+    {
+     "s": 3,
+     "at": 0.2,
+     "cam": {
+      "x": 540,
+      "y": 1000,
+      "z": 1.3
+     },
+     "dur": 0.9
+    }
+   ],
+   "props": [
+    {
+     "k": "reloj_digital",
+     "x": 540,
+     "y": 850,
+     "t": "00:20",
+     "s_": 1.1,
+     "hasta": {
+      "s": 2,
+      "at": 0.1
+     }
+    },
+    {
+     "k": "reloj_digital",
+     "x": 540,
+     "y": 850,
+     "t": "00:30",
+     "s_": 1.1,
+     "s": 2,
+     "at": 0.1,
+     "sinPop": true,
+     "hasta": {
+      "s": 2,
+      "at": 0.6
+     }
+    },
+    {
+     "k": "reloj_digital",
+     "x": 540,
+     "y": 850,
+     "t": "00:40",
+     "s_": 1.1,
+     "s": 2,
+     "at": 0.6,
+     "sinPop": true
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 540,
+     "y": 1500,
+     "v": 0,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "asustado",
+     "cambia": {
+      "ropa": {
+       "t": "camisa",
+       "c": "#6E7A52",
+       "c2": "#4E5838"
+      },
+      "pelo": {
+       "c": "#6A4A30",
+       "e": "peinado"
+      },
+      "lentes": false,
+      "barba": 0,
+      "pantalon": {
+       "c": "#3A4230"
+      },
+      "zapatos": "#17130F"
+     },
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.2,
+       "cara": "preocupado"
+      },
+      {
+       "s": 3,
+       "at": 0.5,
+       "cara": "cansado",
+       "pose": "manos_cabeza"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "latido",
+     "r": 0.2,
+     "g": 0.9
+    },
+    {
+     "k": "latido",
+     "r": 1.6,
+     "g": 0.9
+    },
+    {
+     "k": "latido",
+     "r": 3.0,
+     "g": 0.9
+    },
+    {
+     "k": "tick",
+     "s": 2,
+     "at": 0.1,
+     "g": 1.2
+    },
+    {
+     "k": "tick",
+     "s": 2,
+     "at": 0.6,
+     "g": 1.2
+    }
+   ]
+  },
+  {
+   "say": "¿Qué había visto el satélite? El reflejo del sol… en las nubes.",
+   "fondo": "espacio",
+   "trans": "fundido",
+   "resalta": [
+    "sol",
+    "nubes"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 960,
+    "z": 1.05
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1000,
+    "z": 1.12
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.45,
+     "cam": {
+      "x": 560,
+      "y": 1150,
+      "z": 1.35
+     },
+     "dur": 0.8
+    }
+   ],
+   "mus": "mayor",
+   "nivel": 0.9,
+   "props": [
+    {
+     "k": "sol",
+     "x": 170,
+     "y": 760,
+     "radio": 110
+    },
+    {
+     "k": "orbe",
+     "x": 540,
+     "y": 1250,
+     "radio": 1500,
+     "destello": {
+      "s": 1,
+      "at": 0.5
+     },
+     "dx": 90,
+     "dy": 215
+    },
+    {
+     "k": "satelite",
+     "x": 760,
+     "y": 760,
+     "s_": 0.95,
+     "mov": {
+      "r": 0,
+      "x": 700,
+      "y": 790,
+      "dur": 4
+     }
+    }
+   ],
+   "flechas": [
+    {
+     "de": [
+      250,
+      850
+     ],
+     "a": [
+      605,
+      1430
+     ],
+     "s": 1,
+     "at": 0.3
+    },
+    {
+     "de": [
+      655,
+      1425
+     ],
+     "a": [
+      705,
+      935
+     ],
+     "s": 1,
+     "at": 0.65
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "El premio que le prometieron nunca llegó. Lo que sí llegó fue un regaño… por no llenar el papeleo.",
+   "fondo": "bunker",
+   "fondoOpc": {},
+   "trans": "fundido",
+   "resalta": [
+    "premio",
+    "regaño",
+    "papeleo"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1110,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 520,
+    "y": 1080,
+    "z": 1.5
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.6,
+     "cam": {
+      "x": 560,
+      "y": 1030,
+      "z": 1.6
+     },
+     "dur": 0.7
+    }
+   ],
+   "mus": "menor",
+   "nivel": 0.8,
+   "props": [
+    {
+     "k": "nota",
+     "x": 600,
+     "y": 1180,
+     "t": "ACTA",
+     "c": "#F4F1EA",
+     "s": 1,
+     "at": 0.45
+    }
+   ],
+   "actores": [
+    {
+     "id": "d",
+     "p": "daniel",
+     "x": 380,
+     "y": 1500,
+     "v": 0,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "cansado",
+     "cambia": {
+      "ropa": {
+       "t": "camisa",
+       "c": "#6E7A52",
+       "c2": "#4E5838"
+      },
+      "pelo": {
+       "c": "#6A4A30",
+       "e": "peinado"
+      },
+      "lentes": false,
+      "barba": 0,
+      "pantalon": {
+       "c": "#3A4230"
+      },
+      "zapatos": "#17130F"
+     },
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.45,
+       "cara": "triste"
+      }
+     ]
+    },
+    {
+     "id": "o1",
+     "p": "ernesto",
+     "x": 800,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "brazos_cruzados",
+     "cara": "enojado",
+     "cambia": {
+      "ropa": {
+       "t": "camisa",
+       "c": "#5A6346",
+       "c2": "#3E4630"
+      },
+      "lentes": false,
+      "gorra": {
+       "t": "gorra",
+       "c": "#5A6346",
+       "c2": "#8A2A22"
+      },
+      "pantalon": {
+       "c": "#3A4230"
+      },
+      "zapatos": "#17130F"
+     },
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "pose": "senalar",
+       "habla": true
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0.45,
+     "g": 1
+    }
+   ]
+  },
+  {
+   "say": "A veces, lo más valiente es atreverse a dudar. ¿Tú habrías seguido la orden… o tu instinto?",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "Lo valiente fue dudar.",
+    "¿Orden o instinto?"
+   ],
+   "resalta": [
+    "dudar",
+    "instinto"
+   ]
+  }
+ ],
+ "post": "Una pantalla decía que venían cinco misiles. Él tenía minutos para decidir.\n\n26 de septiembre de 1983, en plena Guerra Fría. El teniente coronel Stanislav Petrov cubría el turno en un centro secreto de alerta, al sur de Moscú, cuando el sistema anunció un lanzamiento desde Estados Unidos. Luego otro. Hasta cinco.\n\nPetrov no tenía un botón para disparar: su trabajo era avisar hacia arriba. Pensó que nadie empezaría una guerra con solo cinco misiles, los radares en tierra no confirmaban nada… y reportó una falla del sistema. No estaba seguro. Tuvo razón: el satélite había confundido el reflejo del sol en las nubes con misiles.\n\nLos historiadores aclaran que la decisión final no dependía solo de él. Aun así, pocas dudas han pesado tanto.\n\n¿Tú habrías seguido la orden o tu instinto?",
+ "hashtags": [
+  "#Historia",
+  "#GuerraFria",
+  "#Decisiones"
+ ],
+ "sources": [
+  "https://www.aps.org/apsnews/2026/09/1983-averting-potential-nuclear-war",
+  "https://www.rferl.org/a/soviet-colonel-averted-nuclear-war/25118749.html",
+  "https://www.history.com/news/nuclear-attack-warning-cold-war-petrov"
+ ],
+ "nota": "Consultado 15 dic 2026. APS News: 00:15 del 26 sep 1983, centro al sur de Moscú, LAUNCH en rojo y sirena, un misil desde Montana y luego cuatro más, ~30 min de vuelo, no del todo seguro reportó falla, confirmado a los ~25 min, reflejo del sol en nubes altas, reprendido por el papeleo. RFE/RL: 5 misiles, órdenes de pasar la alerta arriba, radares sin confirmación, premio prometido que no llegó. History.com (Podvig): no podía lanzar ni autorizar nada; por eso el guion corrige «el botón» del piloto IR-2. Relojes en pantalla: ilustrativos. Personajes genéricos, sin banderas ni insignias reales.",
+ "redes_textos": {
+  "facebook": "Una pantalla decía que venían cinco misiles. Él tenía minutos para decidir.\n\n26 de septiembre de 1983, en plena Guerra Fría. El teniente coronel Stanislav Petrov cubría el turno en un centro secreto de alerta, al sur de Moscú, cuando el sistema anunció un lanzamiento desde Estados Unidos. Luego otro. Hasta cinco.\n\nPetrov no tenía un botón para disparar: su trabajo era avisar hacia arriba. Pensó que nadie empezaría una guerra con solo cinco misiles, los radares en tierra no confirmaban nada… y reportó una falla del sistema. No estaba seguro. Tuvo razón: el satélite había confundido el reflejo del sol en las nubes con misiles.\n\nLos historiadores aclaran que la decisión final no dependía solo de él. Aun así, pocas dudas han pesado tanto.\n\n¿Tú habrías seguido la orden o tu instinto?\n\n#Historia #GuerraFria #Decisiones",
+  "instagram": "Cinco misiles en la pantalla y minutos para decidir. Stanislav Petrov, 1983.\n¿La orden o tu instinto?\n#Historia #GuerraFria #Decisiones",
+  "youtube": {
+   "titulo": "El hombre que dudó y pudo evitar una guerra nuclear | Stanislav Petrov #Shorts",
+   "descripcion": "26 de septiembre de 1983: un sistema soviético anuncia cinco misiles en camino. Stanislav Petrov sospecha y reporta una falsa alarma. La causa fue el reflejo del sol en las nubes.\n\nFuentes: APS News, RFE/RL e History.com.\n#StanislavPetrov #GuerraFria #Historia"
+  },
+  "tiktok": "Cinco misiles en la pantalla. Minutos para decidir. ¿Habrías seguido la orden o tu instinto? #historia #guerrafria #decisiones #stanislavpetrov"
+ }
+}

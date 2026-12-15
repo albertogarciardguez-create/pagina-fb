@@ -162,6 +162,10 @@ def sfx_sig(k, rng):
         return np.sin(2 * np.pi * np.cumsum(f) / SR) * (0.8 + 0.2 * (rng.random(len(x)) - 0.5)) * env * 0.35
     if k == "patada":  # golpe seco al balón
         x = xs(0.3); return (np.sin(2 * np.pi * np.cumsum(90 + 260 * np.exp(-x / 0.01)) / SR) * np.exp(-x / 0.05) + rng.standard_normal(len(x)) * np.exp(-x / 0.006) * 0.7) * 0.9
+    if k == "sirena":  # sirena de alerta grave, lejana (2.4 s)
+        x = xs(2.4); f = 430 + 210 * np.sin(2 * np.pi * x / 2.4 - np.pi / 2)
+        ph = 2 * np.pi * np.cumsum(f) / SR
+        return lp(np.sin(ph) + 0.4 * np.sin(2 * ph), 0.25) * np.sin(np.pi * x / 2.4) ** 0.6 * 0.5
     if k == "alarma":  # despertador: pitidos dobles
         x = xs(1.6); on = ((x % 0.4) < 0.09) | (((x % 0.4) > 0.13) & ((x % 0.4) < 0.22))
         return np.sin(2 * np.pi * 2350 * x) * on * 0.45
