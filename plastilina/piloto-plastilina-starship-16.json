@@ -1,0 +1,918 @@
+{
+ "plantilla": "plastilina",
+ "marca": "impulso",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-7Hz",
+ "voice": "em_alex",
+ "speed": 1.0,
+ "ancho": 900,
+ "muestras": 24,
+ "pausaFrase": 0.22,
+ "pausaEscena": 0.26,
+ "inicio": 0.08,
+ "cola": 1.6,
+ "id": "piloto-plastilina-starship-16",
+ "titulo": "Starship: atrapar el cohete completo",
+ "gancho": "Un cohete.\n<em>Dos brazos.</em>",
+ "categoria": "C · Tecnología espacial",
+ "scenes": [
+  {
+   "say": "Quieren lanzar un cohete más alto que un edificio de treinta pisos… y atraparlo en el aire, con dos brazos.",
+   "set": "plataforma",
+   "setOpc": {
+    "hora": "noche"
+   },
+   "mus": "foso",
+   "resalta": [
+    "atraparlo",
+    "brazos"
+   ],
+   "props": [
+    {
+     "k": "cohete",
+     "x": 0,
+     "y": 0.6,
+     "z": 0.2,
+     "humo": true,
+     "fuego": {
+      "desde": 0.5
+     },
+     "mov": [
+      {
+       "s": 0,
+       "at": 0.16,
+       "z": 7.5,
+       "dur": 3.4,
+       "acelera": true
+      }
+     ]
+    },
+    {
+     "k": "torre",
+     "x": -1.2,
+     "y": 0.95
+    },
+    {
+     "k": "reflector",
+     "x": 1.55,
+     "y": -0.4,
+     "rot": 35
+    },
+    {
+     "k": "reflector",
+     "x": -1.75,
+     "y": -0.7,
+     "rot": -35
+    }
+   ],
+   "actores": [
+    {
+     "p": "ingeniera",
+     "x": 0.8,
+     "y": -1.6,
+     "esc": 0.55,
+     "rot": 165,
+     "pose": "brazo_alto",
+     "cara": "sorpresa"
+    }
+   ],
+   "tiembla": {
+    "r": 0.5,
+    "dur": 3.5,
+    "g": 0.05
+   },
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.3,
+      -6.6,
+      0.7
+     ],
+     "mira": [
+      0,
+      0.6,
+      2.0
+     ],
+     "lente": 44
+    },
+    {
+     "de": 0.42,
+     "pos": [
+      0.2,
+      -7.6,
+      1.0
+     ],
+     "mira": [
+      0,
+      0.6,
+      4.6
+     ],
+     "lente": 40
+    },
+    {
+     "de": 0.6,
+     "pos": [
+      1.6,
+      -5.0,
+      0.95
+     ],
+     "mira": [
+      0.7,
+      -1.4,
+      0.95
+     ],
+     "lente": 50,
+     "corte": true
+    },
+    {
+     "de": 1,
+     "pos": [
+      1.3,
+      -4.4,
+      0.95
+     ],
+     "mira": [
+      0.75,
+      -1.4,
+      0.95
+     ],
+     "lente": 50
+    }
+   ],
+   "sfx": [
+    {
+     "k": "trueno",
+     "r": 0.45,
+     "g": 1.1
+    },
+    {
+     "k": "rugido",
+     "r": 0.7,
+     "g": 1.2
+    }
+   ]
+  },
+  {
+   "say": "Se llama Starship. Y su vuelo dieciséis podría despegar el veinte de diciembre.",
+   "set": "mesa",
+   "setOpc": {
+    "c": "#28508C"
+   },
+   "trans": "latigo",
+   "mus": "menor",
+   "resalta": [
+    "Starship",
+    "veinte",
+    "diciembre"
+   ],
+   "props": [
+    {
+     "k": "cohete",
+     "x": -0.6,
+     "y": 0.3,
+     "z": 0,
+     "esc": 0.46
+    },
+    {
+     "k": "calendario",
+     "x": 0.48,
+     "y": 0.2,
+     "z": 0.75,
+     "dia": 20,
+     "mes": "DIC",
+     "rot": -10,
+     "esc": 1.05,
+     "s": 1,
+     "at": 0.45
+    }
+   ],
+   "actores": [
+    {
+     "p": "ingeniero",
+     "x": 0.0,
+     "y": -0.7,
+     "esc": 0.46,
+     "rot": 0,
+     "pose": "reposo",
+     "cara": "habla",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.4,
+       "pose": "senalar",
+       "manos": [
+        "abierta",
+        "senala"
+       ],
+       "rot": 25,
+       "gira": 0.4
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "t": "VUELO 16",
+     "tipo": "golpe",
+     "y": 330,
+     "tam": 130,
+     "s": 1,
+     "at": 0.05
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      -0.5,
+      -4.6,
+      1.2
+     ],
+     "mira": [
+      -0.4,
+      0.2,
+      0.95
+     ],
+     "lente": 48
+    },
+    {
+     "de": 0.45,
+     "pos": [
+      0,
+      -5.2,
+      1.35
+     ],
+     "mira": [
+      0.05,
+      0.2,
+      0.95
+     ],
+     "lente": 48
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.45
+    }
+   ]
+  },
+  {
+   "say": "Saldría de Texas, a un lado de la frontera con Matamoros.",
+   "set": "mesa",
+   "setOpc": {
+    "c": "#17787A"
+   },
+   "trans": "zoom",
+   "mus": "menor",
+   "resalta": [
+    "Texas",
+    "Matamoros"
+   ],
+   "props": [
+    {
+     "k": "mapa",
+     "pais": "mexico",
+     "x": 0,
+     "y": 0.4,
+     "alto": 1.0,
+     "w": 1.75,
+     "c": "verde",
+     "incl": 58,
+     "marca": [
+      -97.4,
+      25.9
+     ],
+     "d": 0.7
+    }
+   ],
+   "actores": [
+    {
+     "p": "periodista",
+     "x": -0.42,
+     "y": -0.9,
+     "esc": 0.5,
+     "rot": 22,
+     "pose": "senalar",
+     "cara": "habla",
+     "habla": true,
+     "manos": [
+      "abierta",
+      "senala"
+     ]
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0,
+      -5.2,
+      2.0
+     ],
+     "mira": [
+      0,
+      0.1,
+      0.95
+     ],
+     "lente": 46
+    },
+    {
+     "de": 1,
+     "pos": [
+      0.15,
+      -4.5,
+      1.9
+     ],
+     "mira": [
+      0.12,
+      0.2,
+      1.05
+     ],
+     "lente": 46
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "r": 0.8
+    }
+   ]
+  },
+  {
+   "say": "En noviembre ya hicieron la mitad: los brazos de la torre atraparon la nave. Pero el propulsor se perdió en el mar.",
+   "set": "mar",
+   "trans": "latigo",
+   "mus": "foso",
+   "resalta": [
+    "mitad",
+    "perdió",
+    "mar"
+   ],
+   "props": [
+    {
+     "k": "cohete",
+     "solo_propulsor": true,
+     "x": 0.75,
+     "y": 2.6,
+     "z": 6.4,
+     "ry": 12,
+     "fuego": 0.5,
+     "mov": [
+      {
+       "s": 1,
+       "at": 0.0,
+       "z": -1.6,
+       "x": 0.55,
+       "ry": 38,
+       "dur": 1.7,
+       "acelera": true
+      }
+     ]
+    },
+    {
+     "k": "torre",
+     "x": -1.35,
+     "y": 4.0,
+     "z": -0.6,
+     "esc": 0.9,
+     "zb": 2.9,
+     "cierra": 1.3
+    },
+    {
+     "k": "cohete",
+     "solo_nave": true,
+     "x": -0.18,
+     "y": 4.0,
+     "z": 5.2,
+     "esc": 0.9,
+     "fuego": {
+      "hasta": 1.6
+     },
+     "mov": [
+      {
+       "r": 0,
+       "z": 1.35,
+       "dur": 1.5
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "t": "NAVE",
+     "l": "atrapada",
+     "tipo": "golpe",
+     "y": 300,
+     "x": 300,
+     "tam": 84,
+     "col": "#57E0B5",
+     "s": 0,
+     "at": 0.45
+    },
+    {
+     "t": "PROPULSOR",
+     "l": "perdido",
+     "tipo": "golpe",
+     "y": 300,
+     "x": 750,
+     "tam": 76,
+     "col": "#FF9F43",
+     "s": 1,
+     "at": 0.45
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0,
+      -5.4,
+      1.5
+     ],
+     "mira": [
+      0,
+      2.4,
+      2.3
+     ],
+     "lente": 40
+    },
+    {
+     "de": 0.62,
+     "pos": [
+      0,
+      -5.0,
+      1.4
+     ],
+     "mira": [
+      0,
+      2.4,
+      2.2
+     ],
+     "lente": 40
+    },
+    {
+     "de": 1,
+     "pos": [
+      0.2,
+      -4.0,
+      1.2
+     ],
+     "mira": [
+      0,
+      2.4,
+      0.8
+     ],
+     "lente": 42
+    }
+   ],
+   "tiembla": {
+    "s": 1,
+    "at": 0.5,
+    "dur": 0.8,
+    "g": 0.08
+   },
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.45,
+     "g": 0.5
+    },
+    {
+     "k": "agua",
+     "s": 1,
+     "at": 0.55,
+     "g": 1.4
+    }
+   ]
+  },
+  {
+   "say": "Ahora quieren atrapar las dos partes en el mismo vuelo. Según SpaceX, nunca se ha recuperado completo un cohete orbital.",
+   "set": "plataforma",
+   "setOpc": {
+    "hora": "tarde"
+   },
+   "trans": "plastilina",
+   "mus": "menor",
+   "resalta": [
+    "dos",
+    "partes",
+    "nunca"
+   ],
+   "props": [
+    {
+     "k": "torre",
+     "x": -1.2,
+     "y": 0.6,
+     "zb": 2.3,
+     "cierra": 2.1
+    },
+    {
+     "k": "cohete",
+     "solo_propulsor": true,
+     "x": 0.05,
+     "y": 0.6,
+     "z": 5.5,
+     "fuego": 1,
+     "mov": [
+      {
+       "r": 0,
+       "z": 0.75,
+       "dur": 2.4
+      }
+     ]
+    }
+   ],
+   "actores": [
+    {
+     "p": "ingeniera",
+     "x": 0.95,
+     "y": -1.2,
+     "esc": 0.5,
+     "rot": 150,
+     "pose": "reposo",
+     "acc": [
+      {
+       "r": 2.3,
+       "pose": "celebrar",
+       "rot": 20,
+       "cara": "muyfeliz"
+      }
+     ]
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.6,
+      -6.8,
+      2.0
+     ],
+     "mira": [
+      -0.2,
+      0.6,
+      3.0
+     ],
+     "lente": 44
+    },
+    {
+     "de": 0.4,
+     "pos": [
+      0.5,
+      -6.2,
+      1.7
+     ],
+     "mira": [
+      -0.1,
+      0.6,
+      2.1
+     ],
+     "lente": 44
+    },
+    {
+     "de": 0.55,
+     "pos": [
+      1.5,
+      -3.9,
+      1.0
+     ],
+     "mira": [
+      0.85,
+      -1.1,
+      0.85
+     ],
+     "lente": 50,
+     "corte": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "rugido",
+     "r": 0.2,
+     "g": 0.9
+    },
+    {
+     "k": "sello",
+     "r": 2.2,
+     "g": 1
+    },
+    {
+     "k": "ovacion",
+     "r": 2.4,
+     "g": 0.35
+    }
+   ]
+  },
+  {
+   "say": "¿Por qué importa? Tirar un cohete en cada viaje es como tirar el avión cada vez que aterriza.",
+   "set": "mesa",
+   "setOpc": {
+    "c": "#8A3D22"
+   },
+   "trans": "latigo",
+   "mus": "menor",
+   "resalta": [
+    "tirar",
+    "avión"
+   ],
+   "props": [
+    {
+     "k": "pila",
+     "x": -0.62,
+     "y": 0.2,
+     "n": 4,
+     "esc": 1.1
+    },
+    {
+     "k": "pila",
+     "x": -0.05,
+     "y": 0.2,
+     "n": 9,
+     "esc": 1.1,
+     "s": 0,
+     "at": 0.9
+    },
+    {
+     "k": "pila",
+     "x": 0.55,
+     "y": 0.2,
+     "n": 17,
+     "esc": 1.1,
+     "s": 1,
+     "at": 0.2
+    }
+   ],
+   "actores": [
+    {
+     "p": "ejecutivo",
+     "x": 0.1,
+     "y": -0.75,
+     "esc": 0.58,
+     "pose": "encoger",
+     "cara": "preocupado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.35,
+       "pose": "manos_cabeza",
+       "cara": "miedo"
+      }
+     ]
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      -0.6,
+      -4.3,
+      1.3
+     ],
+     "mira": [
+      0,
+      0,
+      0.85
+     ],
+     "lente": 46
+    },
+    {
+     "de": 1,
+     "pos": [
+      0.5,
+      -4.0,
+      1.3
+     ],
+     "mira": [
+      0.1,
+      0,
+      0.85
+     ],
+     "lente": 46
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.9
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "Aún falta el permiso oficial, y la fecha puede moverse.",
+   "set": "control",
+   "setOpc": {
+    "t": "?",
+    "tam": 0.7
+   },
+   "trans": "latigo",
+   "mus": "foso",
+   "resalta": [
+    "permiso",
+    "moverse"
+   ],
+   "actores": [
+    {
+     "p": "ingeniero",
+     "x": -0.35,
+     "y": 0.2,
+     "pose": "cadera",
+     "cara": "concentrado",
+     "gira": 0.2,
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "pose": "pensar",
+       "cara": "preocupado"
+      }
+     ]
+    },
+    {
+     "p": "fundadora",
+     "x": 0.5,
+     "y": 0.35,
+     "pose": "brazo_alto",
+     "cara": "habla",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.3,
+       "pose": "explicar",
+       "gira": -0.3
+      }
+     ]
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.3,
+      -4.6,
+      1.7
+     ],
+     "mira": [
+      0.05,
+      0,
+      1.4
+     ],
+     "lente": 48
+    },
+    {
+     "de": 1,
+     "pos": [
+      -0.2,
+      -4.3,
+      1.65
+     ],
+     "mira": [
+      0.05,
+      0,
+      1.42
+     ],
+     "lente": 46
+    }
+   ],
+   "textos": [
+    {
+     "t": "EN ESPERA",
+     "tipo": "golpe",
+     "y": 300,
+     "tam": 118,
+     "caja": "naranja",
+     "col": "#101010",
+     "rot": -3,
+     "s": 0,
+     "at": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "say": "¿Tú crees que logren atrapar las dos partes?",
+   "set": "mesa",
+   "setOpc": {
+    "c": "#34363F",
+    "rim": "#FF8A3C"
+   },
+   "trans": "plastilina",
+   "mus": "mayor",
+   "resalta": [
+    "atrapar"
+   ],
+   "subY": 1500,
+   "actores": [
+    {
+     "p": "carnero",
+     "x": 0,
+     "y": 0.25,
+     "esc": 1.25,
+     "pose": "reposo",
+     "cara": "feliz",
+     "mira": [
+      0,
+      0
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "letras",
+     "t": "IMPULSO REAL",
+     "x": 0,
+     "y": -0.95,
+     "z": 0.02,
+     "tam": 0.21,
+     "c": "naranja",
+     "s": 0,
+     "at": 0.35
+    }
+   ],
+   "textos": [
+    {
+     "t": "¿Atraparán",
+     "tipo": "sube",
+     "y": 205,
+     "tam": 76,
+     "r": 0.1
+    },
+    {
+     "t": "las dos partes?",
+     "tipo": "golpe",
+     "y": 325,
+     "tam": 88,
+     "caja": "naranja",
+     "col": "#101010",
+     "s": 0,
+     "at": 0.4
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.9,
+      -6.0,
+      1.75
+     ],
+     "mira": [
+      0,
+      0,
+      1.3
+     ],
+     "lente": 46
+    },
+    {
+     "de": 1,
+     "pos": [
+      -0.3,
+      -5.6,
+      1.65
+     ],
+     "mira": [
+      0,
+      0,
+      1.28
+     ],
+     "lente": 46
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.4
+    }
+   ]
+  }
+ ],
+ "post": "Quieren lanzar un cohete más alto que un edificio… y atraparlo en el aire.\n\nEl vuelo 16 de Starship apunta al 20 de diciembre desde Starbase, Texas, junto a la frontera con Matamoros; falta el permiso y la fecha puede moverse. En noviembre la torre atrapó la nave, pero el propulsor se perdió en el Golfo. Esta vez SpaceX quiere recuperar las dos partes.\n\n¿Lo lograrán?\n\nRecreación en animación de plastilina 3D.",
+ "hashtags": [
+  "#Starship",
+  "#Espacio",
+  "#Tecnologia"
+ ],
+ "sources": [
+  "https://starlust.org/spacex-sets-december-20-launch-window-for-starship-flight-16-heres-what-could-delay-it-until-2027/",
+  "https://newspaceeconomy.ca/2026/12/11/starship-flight-16-december-20-provisional-launch-date/",
+  "https://cbsaustin.com/news/nation-world/spacex-catches-starship-after-orbit-in-historic-first-as-booster-explodes-over-gulf",
+  "https://abc7news.com/20040779/"
+ ]
+}

@@ -24,7 +24,7 @@ ELENCO = {
     "ejecutivo": dict(piel="piel", pelo="copete", pelocol="#8A3F1E", ropa="traje", c="azul", c2="naranja", pant="azulnoche"),
     "fundador": dict(piel="piel", pelo="peinado", pelocol="#1A1716", ropa="chamarra", c="#1E1F23", c2="#6E7278", pant="#23283A", lentes=True),
     "fundadora": dict(piel="piel2", pelo="largo", pelocol="#23150F", ropa="traje", c="#7A2E4A", c2="crema", pant="carbon", mujer=True),
-    "japones": dict(piel="#DDA47C", pelo="peinado", pelocol="#2A2726", ropa="traje", c="#3A3E48", c2="rojo", pant="#2A2D35", lentes=True, edad=1),
+    "japones": dict(piel="#DDA47C", pelo="calvo", pelocol="#B9B4AC", ceja=1.2, ropa="traje", c="#3A3E48", c2="rojo", pant="#2A2D35", lentes=True, edad=1),
     "ingeniera": dict(piel="piel2", pelo="chongo", pelocol="#2A1710", ropa="chaleco", c="naranja", c2="azulnoche", pant="#33425E", mujer=True, casco="blanco"),
     "ingeniero": dict(piel="piel3", pelo="corto", pelocol="#17110E", ropa="chaleco", c="amarillo", c2="#34495E", pant="#2A3346", casco="amarillo", barba="corta"),
     "trabajador": dict(piel="piel2", pelo="corto", pelocol="#1E1511", ropa="camisa", c="#4B76A8", c2="blanco", pant="#2C3448"),
@@ -61,7 +61,7 @@ class Muneco:
         dentro = largo and d["ropa"] != "rebozo"
         objeto("torso", torno(per, 44, g, .74 * g, .02, 3), C, T)
         if d["ropa"] in ("bata", "abrigo", "traje", "chamarra", "chaleco"):  # pechera en V, solapas, corbata o botones
-            F = lambda z, r=.0: -(.185 * g + r) if z < .44 else -(.185 * g + r - (z - .44) * .5)
+            F = lambda z, r=.0: -(.198 * g + r) if z < .42 else -(.198 * g + r - (z - .42) * .45)
             me = malla([(0, F(.1, .012), .12), (-.085, F(.4, .006), .5), (-.07, F(.56, -.01), .60), (.07, F(.56, -.01), .60), (.085, F(.4, .006), .5)], [(0, 4, 3, 2, 1)], 0)
             o = objeto("pechera", me, C2 if d["ropa"] != "traje" else mat("blanco"), T); m = o.modifiers.new("s", "SOLIDIFY"); m.thickness = .03; m = o.modifiers.new("b", "BEVEL"); m.width = .012; m.segments = 3
             for q in (-1, 1):
@@ -104,7 +104,7 @@ class Muneco:
         objeto("cabeza", torno(per, 48, 1.0, .95, .012, rnd.randint(1, 99)), P, H)
         for q in (-1, 1):
             bola(.06, P, H, (q * .235, .02, .25), (.5, .8, 1.15), 20); bola(.03, mat(d["piel"], "arcilla", rug=.7), H, (q * .256, -.005, .25), (.5, .7, 1.1), 12)
-            bola(.055, P, H, (q * .115, -.165, .165), (1.1, .6, .85), 16)
+            bola(.075, P, H, (q * .118, -.135, .16), (1.0, .72, .85), 22)
         bola(.052 if d.get("mujer") else .064, P, H, (0, -.25, .225), (.82, 1.1, 1.05), 24); tubo([(0, -.205, .33), (0, -.232, .28), (0, -.25, .235)], [.022, .03, .04], P, H)
         s.ojos = []; s.pup = []; s.par = []
         for q in (-1, 1):
@@ -283,7 +283,7 @@ class Carnero:
             tubo(pts, rad, K, H); bola(.06, N, H, (q * .22, -.02, .12), (1.4, .4, .7), 16, rot=(0, q * .4, 0)); bola(.014, mat("#0A0707"), H, (q * .035, -.195, -.04), seg=10)
         s.ojos, s.pup, s.par = [], [], []
         for q in (-1, 1):
-            e = vacio((q * .07, -.135, .20), H); bola(.052, mat("#F6F1E8", "ojo"), e, seg=20, abollar=0); p2 = vacio((0, 0, 0), e); bola(.022, mat("#0A0707", "ojo"), p2, (0, -.04, 0), (1, .5, 1), 14, 0); cap = [(max(.0004, .057 * math.sin(a)), .057 * math.cos(a)) for a in [math.pi * .5 * k / 8 for k in range(8, -1, -1)]]
+            e = vacio((q * .07, -.135, .20), H); bola(.052, mat("#F6F1E8", "ojo"), e, seg=20, abollar=0); p2 = vacio((0, 0, 0), e); bola(.026, mat("#0A0707", "ojo"), p2, (0, -.047, 0), (1, .5, 1), 14, 0); cap = [(max(.0004, .057 * math.sin(a)), .057 * math.cos(a)) for a in [math.pi * .5 * k / 8 for k in range(8, -1, -1)]]
             l = objeto("p", torno(cap, 20, 1, 1, 0), N, vacio((0, 0, 0), e)); s.par.append(l.parent); s.pup.append(p2)
         s.labio = tubo([(0, 0, 0)] * 3, .009, mat("#8A5A50"), H, res=2); O = mat("naranja")
         tubo([(math.cos(a) * .25, math.sin(a) * .24 - .10, .60 + .02 * math.sin(a * 3)) for a in [k * math.pi / 5 for k in range(10)]], .065, O, T, cerrado=True); tubo([(.10, -.33, .58), (.15, -.40, .40), (.13, -.40, .20)], [.05, .06, .055], O, T)

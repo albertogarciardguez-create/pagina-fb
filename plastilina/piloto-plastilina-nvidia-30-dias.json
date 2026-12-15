@@ -1,0 +1,999 @@
+{
+ "plantilla": "plastilina",
+ "marca": "impulso",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-7Hz",
+ "voice": "em_alex",
+ "speed": 1.0,
+ "ancho": 900,
+ "muestras": 24,
+ "pausaFrase": 0.22,
+ "pausaEscena": 0.26,
+ "inicio": 0.08,
+ "cola": 1.6,
+ "id": "piloto-plastilina-nvidia-30-dias",
+ "titulo": "NVIDIA estuvo a 30 días de quebrar",
+ "gancho": "30 días\n<em>para quebrar</em>",
+ "categoria": "D · Empresas, dinero y poder",
+ "scenes": [
+  {
+   "say": "La empresa más valiosa del mundo estuvo a treinta días de quebrar.",
+   "set": "oficina90",
+   "mus": "foso",
+   "resalta": [
+    "treinta",
+    "días",
+    "quebrar"
+   ],
+   "subY": 1420,
+   "props": [
+    {
+     "k": "escritorio",
+     "x": 0,
+     "y": -0.45,
+     "w": 1.7
+    },
+    {
+     "k": "crt",
+     "x": 0.52,
+     "y": -0.35,
+     "z": 0.78,
+     "rot": -18,
+     "t": "$0",
+     "pantalla": "#5A1010",
+     "ct": "#FF6A50",
+     "tam": 0.17
+    },
+    {
+     "k": "papeles",
+     "x": -0.4,
+     "y": -0.55,
+     "z": 0.78
+    },
+    {
+     "k": "taza",
+     "x": -0.05,
+     "y": -0.75,
+     "z": 0.78,
+     "c": "blanco"
+    }
+   ],
+   "actores": [
+    {
+     "p": "fundador",
+     "x": -0.1,
+     "y": 0.2,
+     "pose": "manos_cabeza",
+     "cara": "miedo",
+     "gira": 0.15,
+     "mira": [
+      0.5,
+      -0.4
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.55,
+       "gira": -0.1,
+       "mira": [
+        0,
+        0
+       ],
+       "cara": "preocupado"
+      }
+     ]
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.5,
+      -3.9,
+      1.75
+     ],
+     "mira": [
+      0.05,
+      0,
+      1.36
+     ],
+     "lente": 48
+    },
+    {
+     "de": 1,
+     "pos": [
+      0.1,
+      -3.2,
+      1.65
+     ],
+     "mira": [
+      0,
+      0,
+      1.42
+     ],
+     "lente": 48
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "r": 0.05
+    },
+    {
+     "k": "latido",
+     "r": 1.2
+    }
+   ]
+  },
+  {
+   "say": "Es mil novecientos noventa y cinco. NVIDIA, una empresa recién nacida, lanza su primer chip.",
+   "set": "mesa",
+   "setOpc": {
+    "c": "#2C6B4A"
+   },
+   "trans": "latigo",
+   "mus": "menor",
+   "resalta": [
+    "primer",
+    "chip"
+   ],
+   "props": [
+    {
+     "k": "chip",
+     "x": 0,
+     "y": 0.2,
+     "z": 0.1,
+     "e": 1.2,
+     "parado": true,
+     "t": "1",
+     "mov": [
+      {
+       "r": 0,
+       "rot": -16,
+       "dur": 0.1
+      },
+      {
+       "r": 0.1,
+       "rot": 18,
+       "dur": 5
+      }
+     ]
+    }
+   ],
+   "actores": [
+    {
+     "p": "fundador",
+     "x": -0.72,
+     "y": -0.7,
+     "esc": 0.5,
+     "rot": 20,
+     "pose": "celebrar",
+     "cara": "muyfeliz"
+    },
+    {
+     "p": "trabajador",
+     "x": 0.72,
+     "y": -0.7,
+     "esc": 0.5,
+     "rot": -20,
+     "pose": "celebrar",
+     "cara": "feliz"
+    }
+   ],
+   "textos": [
+    {
+     "t": "1995",
+     "tipo": "golpe",
+     "y": 330,
+     "tam": 190,
+     "r": 0.15
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.7,
+      -4.5,
+      1.5
+     ],
+     "mira": [
+      0,
+      0,
+      0.75
+     ],
+     "lente": 46
+    },
+    {
+     "de": 1,
+     "pos": [
+      -0.5,
+      -4.0,
+      1.25
+     ],
+     "mira": [
+      0,
+      0,
+      0.75
+     ],
+     "lente": 46
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "r": 0.15
+    }
+   ]
+  },
+  {
+   "say": "Pero apostó mal. Su chip dibujaba con curvas… y toda la industria eligió los triángulos.",
+   "set": "mesa",
+   "setOpc": {
+    "c": "#4E3A86"
+   },
+   "trans": "corte",
+   "mus": "foso",
+   "resalta": [
+    "mal",
+    "curvas",
+    "triángulos"
+   ],
+   "props": [
+    {
+     "k": "chip",
+     "x": 0,
+     "y": 0.4,
+     "z": 0.75,
+     "e": 0.9,
+     "parado": true,
+     "t": "1",
+     "hasta": {
+      "s": 1,
+      "at": 0.05
+     },
+     "mov": [
+      {
+       "r": 0,
+       "rot": 25,
+       "dur": 2
+      }
+     ]
+    },
+    {
+     "k": "curva3d",
+     "x": -0.5,
+     "y": 0.2,
+     "z": 0.85,
+     "s": 1,
+     "at": 0.1
+    },
+    {
+     "k": "triangulos3d",
+     "x": 0.52,
+     "y": 0.2,
+     "z": 0.75,
+     "s": 1,
+     "at": 0.62
+    }
+   ],
+   "actores": [
+    {
+     "p": "fundador",
+     "x": 0.02,
+     "y": -0.95,
+     "esc": 0.5,
+     "pose": "cadera",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.65,
+       "pose": "encoger",
+       "cara": "sorpresa",
+       "gira": 0.5,
+       "mira": [
+        0.8,
+        0.3
+       ]
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "t": "CURVAS",
+     "tipo": "sube",
+     "y": 360,
+     "x": 300,
+     "tam": 78,
+     "s": 1,
+     "at": 0.15
+    },
+    {
+     "t": "TRIÁNGULOS",
+     "tipo": "sube",
+     "y": 360,
+     "x": 760,
+     "tam": 66,
+     "col": "#FF9F43",
+     "s": 1,
+     "at": 0.65
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0,
+      -4.6,
+      1.4
+     ],
+     "mira": [
+      0,
+      0,
+      0.85
+     ],
+     "lente": 46
+    },
+    {
+     "de": 1,
+     "pos": [
+      0.25,
+      -4.1,
+      1.35
+     ],
+     "mira": [
+      0.1,
+      0,
+      0.85
+     ],
+     "lente": 46
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.1
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.62
+    }
+   ]
+  },
+  {
+   "say": "Entonces su fundador, Jensen Huang, le pidió cinco millones de dólares a Sega… y avisó que lo más probable era perderlos.",
+   "set": "sala_juntas",
+   "trans": "latigo",
+   "mus": "foso",
+   "resalta": [
+    "cinco",
+    "millones",
+    "perderlos"
+   ],
+   "recreacion": true,
+   "props": [
+    {
+     "k": "escritorio",
+     "x": 0,
+     "y": -0.55,
+     "w": 2.3,
+     "d": 0.6
+    },
+    {
+     "k": "consola_juego",
+     "x": 0.1,
+     "y": -0.45,
+     "z": 0.78,
+     "esc": 0.55
+    }
+   ],
+   "actores": [
+    {
+     "p": "fundador",
+     "x": -0.6,
+     "y": 0.15,
+     "rot": 28,
+     "pose": "explicar",
+     "cara": "preocupado",
+     "habla": true,
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.65,
+       "pose": "encoger"
+      }
+     ]
+    },
+    {
+     "p": "japones",
+     "x": 0.62,
+     "y": 0.15,
+     "rot": -28,
+     "pose": "reposo",
+     "cara": "sospecha",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.75,
+       "cara": "sorpresa"
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "cuenta",
+     "de": 0,
+     "a": 5,
+     "pre": "$",
+     "suf": " MILLONES",
+     "y": 330,
+     "tam": 104,
+     "dur": 0.8,
+     "s": 0,
+     "at": 0.4
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.1,
+      -4.9,
+      1.7
+     ],
+     "mira": [
+      0,
+      0,
+      1.3
+     ],
+     "lente": 48
+    },
+    {
+     "de": 0.38,
+     "pos": [
+      0.5,
+      -2.9,
+      1.6
+     ],
+     "mira": [
+      -0.5,
+      0.1,
+      1.42
+     ],
+     "lente": 50,
+     "corte": true
+    },
+    {
+     "de": 0.7,
+     "pos": [
+      -0.5,
+      -2.8,
+      1.6
+     ],
+     "mira": [
+      0.55,
+      0.1,
+      1.42
+     ],
+     "lente": 50,
+     "corte": true
+    }
+   ]
+  },
+  {
+   "say": "Sega dijo que sí. Eso les compró seis meses de vida.",
+   "set": "sala_juntas",
+   "setOpc": {
+    "cielo": "#F2B04A"
+   },
+   "trans": "corte",
+   "mus": "mayor",
+   "resalta": [
+    "sí",
+    "seis",
+    "meses"
+   ],
+   "recreacion": true,
+   "props": [
+    {
+     "k": "maletin",
+     "x": 0,
+     "y": -0.35,
+     "z": 0.35,
+     "esc": 0.9,
+     "mov": [
+      {
+       "r": 0,
+       "z": 0.75,
+       "dur": 0.6
+      }
+     ]
+    },
+    {
+     "k": "moneda",
+     "x": -0.35,
+     "y": -0.5,
+     "z": 1.95,
+     "s": 0,
+     "at": 0.6,
+     "esc": 0.7
+    },
+    {
+     "k": "moneda",
+     "x": 0.32,
+     "y": -0.5,
+     "z": 2.1,
+     "s": 0,
+     "at": 0.8,
+     "esc": 0.7
+    }
+   ],
+   "actores": [
+    {
+     "p": "fundador",
+     "x": -0.55,
+     "y": 0.1,
+     "rot": 35,
+     "pose": "sostener",
+     "cara": "sorpresa",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.0,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "rot": 10
+      }
+     ]
+    },
+    {
+     "p": "japones",
+     "x": 0.55,
+     "y": 0.1,
+     "rot": -35,
+     "pose": "sostener",
+     "cara": "feliz"
+    }
+   ],
+   "textos": [
+    {
+     "t": "6 MESES",
+     "l": "de vida",
+     "tipo": "golpe",
+     "y": 330,
+     "tam": 130,
+     "s": 1,
+     "at": 0.3
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0,
+      -3.7,
+      1.6
+     ],
+     "mira": [
+      0,
+      0,
+      1.3
+     ],
+     "lente": 48
+    },
+    {
+     "de": 1,
+     "pos": [
+      0,
+      -4.5,
+      1.7
+     ],
+     "mira": [
+      0,
+      0,
+      1.3
+     ],
+     "lente": 48
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.7
+    },
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Con ese dinero hicieron otro chip. En mil novecientos noventa y siete… vendieron un millón en cuatro meses.",
+   "set": "mesa",
+   "setOpc": {
+    "c": "#6A3413"
+   },
+   "trans": "plastilina",
+   "mus": "mayor",
+   "resalta": [
+    "un",
+    "millón",
+    "cuatro"
+   ],
+   "props": [
+    {
+     "k": "tarjeta",
+     "x": 0,
+     "y": 0.35,
+     "z": 0.35,
+     "esc": 0.95,
+     "ry": 0,
+     "hasta": {
+      "s": 1,
+      "at": 0.28
+     }
+    },
+    {
+     "k": "barras",
+     "x": 0,
+     "y": 0.3,
+     "z": 0.06,
+     "h": 1.45,
+     "w": 1.5,
+     "s": 1,
+     "at": 0.3,
+     "sinPop": true,
+     "d": 0,
+     "tn": 0.13,
+     "tl": 0.1,
+     "datos": [
+      {
+       "l": "MES 1",
+       "v": 2.2,
+       "n": " ",
+       "c": "gris"
+      },
+      {
+       "l": "MES 2",
+       "v": 4.4,
+       "n": " ",
+       "c": "amarillo"
+      },
+      {
+       "l": "MES 3",
+       "v": 7,
+       "n": " ",
+       "c": "naranja2"
+      },
+      {
+       "l": "MES 4",
+       "v": 10,
+       "n": "1 M",
+       "c": "naranja"
+      }
+     ]
+    }
+   ],
+   "actores": [
+    {
+     "p": "fundador",
+     "x": -0.62,
+     "y": -0.95,
+     "esc": 0.5,
+     "rot": 25,
+     "pose": "senalar",
+     "cara": "feliz",
+     "manos": [
+      "abierta",
+      "senala"
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.6,
+       "pose": "celebrar",
+       "cara": "muyfeliz"
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "cuenta",
+     "de": 0,
+     "a": 1000000,
+     "y": 320,
+     "tam": 128,
+     "dur": 1.6,
+     "s": 1,
+     "at": 0.35
+    },
+    {
+     "t": "crecimiento ilustrativo",
+     "tipo": "sube",
+     "y": 1230,
+     "tam": 30,
+     "s": 1,
+     "at": 0.4
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      -0.3,
+      -4.2,
+      1.2
+     ],
+     "mira": [
+      0,
+      0.2,
+      0.8
+     ],
+     "lente": 46
+    },
+    {
+     "de": 1,
+     "pos": [
+      0.3,
+      -4.9,
+      1.45
+     ],
+     "mira": [
+      0,
+      0.2,
+      0.95
+     ],
+     "lente": 46
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.35
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.45
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.55
+    },
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "say": "Hoy sus chips son una pieza clave de la inteligencia artificial. Y Sega… vendió su parte por unos quince millones.",
+   "set": "servidores",
+   "trans": "latigo",
+   "mus": "menor",
+   "resalta": [
+    "inteligencia",
+    "artificial",
+    "quince"
+   ],
+   "actores": [
+    {
+     "p": "robot",
+     "x": -0.45,
+     "y": 0.2,
+     "pose": "saludar",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "pose": "encoger",
+       "gira": 0.4
+      }
+     ]
+    },
+    {
+     "p": "japones",
+     "x": 0.5,
+     "y": -0.1,
+     "rot": -15,
+     "pose": "reposo",
+     "cara": "neutral",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.15,
+       "pose": "manos_cabeza",
+       "cara": "miedo"
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "t": "$15 MILLONES",
+     "tipo": "golpe",
+     "y": 215,
+     "tam": 104,
+     "caja": "negro",
+     "s": 1,
+     "at": 0.55
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      -0.5,
+      -4.0,
+      1.5
+     ],
+     "mira": [
+      -0.15,
+      0,
+      1.2
+     ],
+     "lente": 46
+    },
+    {
+     "de": 0.52,
+     "pos": [
+      -0.2,
+      -4.4,
+      1.6
+     ],
+     "mira": [
+      0,
+      0,
+      1.25
+     ],
+     "lente": 46
+    },
+    {
+     "de": 0.56,
+     "pos": [
+      0.75,
+      -2.7,
+      1.6
+     ],
+     "mira": [
+      0.5,
+      -0.1,
+      1.45
+     ],
+     "lente": 48,
+     "corte": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.15,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "¿Tú le prestarías a alguien que te avisa que lo vas a perder?",
+   "set": "mesa",
+   "setOpc": {
+    "c": "#34363F",
+    "rim": "#FF8A3C"
+   },
+   "trans": "plastilina",
+   "mus": "mayor",
+   "resalta": [
+    "prestarías",
+    "perder"
+   ],
+   "subY": 1500,
+   "actores": [
+    {
+     "p": "carnero",
+     "x": 0,
+     "y": 0.25,
+     "esc": 1.25,
+     "pose": "reposo",
+     "cara": "feliz",
+     "mira": [
+      0,
+      0
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "letras",
+     "t": "IMPULSO REAL",
+     "x": 0,
+     "y": -0.95,
+     "z": 0.02,
+     "tam": 0.21,
+     "c": "naranja",
+     "s": 0,
+     "at": 0.35
+    }
+   ],
+   "textos": [
+    {
+     "t": "Si te dice la verdad,",
+     "tipo": "sube",
+     "y": 205,
+     "tam": 76,
+     "r": 0.1
+    },
+    {
+     "t": "¿le prestas?",
+     "tipo": "golpe",
+     "y": 325,
+     "tam": 88,
+     "caja": "naranja",
+     "col": "#101010",
+     "s": 0,
+     "at": 0.4
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.9,
+      -6.0,
+      1.75
+     ],
+     "mira": [
+      0,
+      0,
+      1.3
+     ],
+     "lente": 46
+    },
+    {
+     "de": 1,
+     "pos": [
+      -0.3,
+      -5.6,
+      1.65
+     ],
+     "mira": [
+      0,
+      0,
+      1.28
+     ],
+     "lente": 46
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.4
+    }
+   ]
+  }
+ ],
+ "post": "La empresa más valiosa del mundo estuvo a 30 días de quebrar.\n\nEn 1995, NVIDIA apostó por la tecnología equivocada. Jensen Huang le pidió a Sega 5 millones de dólares y le avisó que lo más probable era perderlos. Sega dijo que sí. Con ese dinero salió el RIVA 128, que vendió un millón de unidades en cuatro meses. Sega vendió su parte años después por unos 15 millones.\n\n¿Le habrías prestado?\n\nRecreación en animación de plastilina 3D.",
+ "hashtags": [
+  "#NVIDIA",
+  "#Negocios",
+  "#InteligenciaArtificial"
+ ],
+ "sources": [
+  "https://thenextweb.com/news/nvidia-sega-1995-5-million-rescue",
+  "https://www.inc.com/peter-cohan/against-a-wall-how-jensen-huang-saved-nvidia-in-the-1990s/91065579"
+ ]
+}

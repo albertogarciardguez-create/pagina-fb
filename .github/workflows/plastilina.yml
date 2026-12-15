@@ -1,0 +1,104 @@
+# Render de los documentales de plastilina (Impulso Real): 3D real en Blender, sin GPU y sin costo (repositorio público).
+# Al subir plastilina/<id>.json reparte las poses entre varias máquinas, arma el MP4 y lo deja en el release "cola" como <id>.mp4.
+# NO publica nada: la publicación sigue dependiendo de cola/<id>.json. Guía: engine/plastilina/LEEME.md
+name: Plastilina (render 3D)
+
+on:
+  push:
+    branches: [main]
+    paths: ["plastilina/*.json"]
+  workflow_dispatch:
+    inputs:
+      historias:
+        description: "Archivos separados por espacio, p. ej. plastilina/piloto.json"
+        required: true
+
+permissions:
+  contents: write
+
+env:
+  PARTES: 18
+
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    outputs:
+      historias: ${{ steps.l.outputs.historias }}
+      partes: ${{ steps.l.outputs.partes }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: l
+        env:
+          PEDIDAS: ${{ inputs.historias }}
+        run: |
+          if [ -n "$PEDIDAS" ]; then F="$PEDIDAS"; else F=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'plastilina/*.json'); fi
+          python3 - $F <<'P' >> "$GITHUB_OUTPUT"
+          import json, os, re, sys
+          f = [x for x in sys.argv[1:] if re.fullmatch(r"plastilina/[\w.-]+\.json", x) and os.path.exists(x)]
+          print("historias=" + json.dumps([os.path.basename(x)[:-5] for x in f])); print("partes=" + json.dumps(list(range(int(os.environ["PARTES"])))))
+          P
+      - name: Voz y música
+        if: steps.l.outputs.historias != '[]'
+        env:
+          HISTORIAS: ${{ steps.l.outputs.historias }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          python3 -m pip install --break-system-packages -q numpy scipy soundfile edge-tts pillow kokoro-onnx
+          for h in $(echo "$HISTORIAS" | jq -r '.[]'); do python3 engine/build_plastilina.py "plastilina/$h.json" voz; done
+      - uses: actions/upload-artifact@v4
+        if: steps.l.outputs.historias != '[]'
+        with: { name: voz, path: "salida/*/*.*", retention-days: 2 }
+
+  cuadros:
+    needs: preparar
+    if: needs.preparar.outputs.historias != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        historia: ${{ fromJSON(needs.preparar.outputs.historias) }}
+        parte: ${{ fromJSON(needs.preparar.outputs.partes) }}
+    env:
+      H: ${{ matrix.historia }}
+      K: ${{ matrix.parte }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      - uses: actions/download-artifact@v4
+        with: { name: voz, path: salida }
+      - name: Blender
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libgl1 libegl1 >/dev/null
+          python -m pip install -q bpy==5.3.1 numpy pillow
+      - name: Render
+        run: BLENDER_PY=$(which python) python engine/build_plastilina.py "plastilina/$H.json" cuadros "$K/$PARTES"
+      - uses: actions/upload-artifact@v4
+        with: { name: "c-${{ matrix.historia }}-${{ matrix.parte }}", path: "salida/${{ matrix.historia }}/cuadros/*.jpg", retention-days: 2 }
+
+  armar:
+    needs: [preparar, cuadros]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        historia: ${{ fromJSON(needs.preparar.outputs.historias) }}
+    env:
+      H: ${{ matrix.historia }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: voz, path: salida }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "c-${{ matrix.historia }}-*", path: "salida/${{ matrix.historia }}/cuadros", merge-multiple: true }
+      - name: Armar y guardar en el release
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          python3 -m pip install --break-system-packages -q numpy scipy pillow soundfile
+          python3 engine/build_plastilina.py "plastilina/$H.json" armar
+          cp "salida/$H/portada.jpg" "salida/$H/$H-portada.jpg"
+          gh release upload cola "salida/$H/$H.mp4" "salida/$H/$H-portada.jpg" --clobber

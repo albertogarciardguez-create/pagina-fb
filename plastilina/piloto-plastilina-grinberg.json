@@ -1,0 +1,915 @@
+{
+ "plantilla": "plastilina",
+ "marca": "impulso",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-7Hz",
+ "voice": "em_alex",
+ "speed": 1.0,
+ "ancho": 900,
+ "muestras": 24,
+ "pausaFrase": 0.22,
+ "pausaEscena": 0.26,
+ "inicio": 0.08,
+ "cola": 1.6,
+ "id": "piloto-plastilina-grinberg",
+ "titulo": "¿Qué pasó con Jacobo Grinberg?",
+ "gancho": "Estudió la mente.\n<em>Y desapareció.</em>",
+ "categoria": "A · Misterios y ciencia",
+ "scenes": [
+  {
+   "say": "Un científico mexicano estudió los misterios de la mente… y un día, desapareció.",
+   "set": "estudio_noche",
+   "mus": "foso",
+   "resalta": [
+    "mente",
+    "desapareció"
+   ],
+   "recreacion": true,
+   "props": [
+    {
+     "k": "silla",
+     "x": 0,
+     "y": 0.35
+    },
+    {
+     "k": "escritorio",
+     "x": 0,
+     "y": -0.5
+    },
+    {
+     "k": "maquina",
+     "x": -0.45,
+     "y": -0.5,
+     "z": 0.78,
+     "rot": 14
+    },
+    {
+     "k": "papeles",
+     "x": 0.3,
+     "y": -0.5,
+     "z": 0.78
+    },
+    {
+     "k": "taza",
+     "x": 0.68,
+     "y": -0.7,
+     "z": 0.78,
+     "humo": true
+    },
+    {
+     "k": "ventana",
+     "x": -0.72,
+     "y": 1.84,
+     "z": 1.15,
+     "lluvia": true,
+     "silueta": true
+    },
+    {
+     "k": "librero",
+     "x": 1.15,
+     "y": 1.6,
+     "w": 1.1
+    }
+   ],
+   "actores": [
+    {
+     "p": "cientifico",
+     "x": 0,
+     "y": 0.15,
+     "sentado": true,
+     "pose": "teclear",
+     "cara": "concentrado",
+     "mira": [
+      -0.2,
+      -0.6
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "cara": "curioso",
+       "gira": -0.45,
+       "mira": [
+        -0.7,
+        0.1
+       ],
+       "pose": "apoyado"
+      }
+     ],
+     "hasta": null
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.5,
+      -4.0,
+      1.9
+     ],
+     "mira": [
+      0,
+      0,
+      1.2
+     ],
+     "lente": 48
+    },
+    {
+     "de": 1,
+     "pos": [
+      -0.1,
+      -3.1,
+      1.7
+     ],
+     "mira": [
+      -0.1,
+      0,
+      1.28
+     ],
+     "lente": 48
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.2
+    },
+    {
+     "k": "tick",
+     "r": 0.45
+    },
+    {
+     "k": "tick",
+     "r": 0.7
+    },
+    {
+     "k": "trueno",
+     "s": 0,
+     "at": 0.62,
+     "g": 1
+    }
+   ]
+  },
+  {
+   "say": "Jacobo Grinberg era neurofisiólogo, formado en la UNAM. Escribió cerca de cincuenta libros.",
+   "set": "laboratorio",
+   "trans": "latigo",
+   "mus": "menor",
+   "resalta": [
+    "Grinberg",
+    "cincuenta",
+    "libros"
+   ],
+   "recreacion": true,
+   "props": [
+    {
+     "k": "pilalibros",
+     "x": 0.62,
+     "y": -0.25,
+     "z": 0,
+     "n": 13,
+     "s": 1,
+     "at": 0.1,
+     "sinPop": true
+    }
+   ],
+   "actores": [
+    {
+     "p": "cientifico",
+     "x": -0.3,
+     "y": 0.1,
+     "rot": 8,
+     "pose": "explicar",
+     "cara": "habla",
+     "habla": true,
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "pose": "senalar",
+       "cara": "feliz",
+       "gira": 0.35,
+       "manos": [
+        "abierta",
+        "senala"
+       ]
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "cuenta",
+     "de": 0,
+     "a": 50,
+     "pre": "≈ ",
+     "l": "libros",
+     "x": 690,
+     "y": 215,
+     "tam": 150,
+     "dur": 1.1,
+     "s": 1,
+     "at": 0.25
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      -0.4,
+      -3.5,
+      1.65
+     ],
+     "mira": [
+      -0.15,
+      0,
+      1.4
+     ],
+     "lente": 48
+    },
+    {
+     "de": 1,
+     "pos": [
+      0.3,
+      -4.4,
+      1.6
+     ],
+     "mira": [
+      0.1,
+      0,
+      1.15
+     ],
+     "lente": 48
+    }
+   ]
+  },
+  {
+   "say": "Investigaba algo polémico: si dos cerebros, en cuartos separados, podían conectarse.",
+   "set": "laboratorio",
+   "trans": "latigo",
+   "mus": "foso",
+   "resalta": [
+    "dos",
+    "cerebros",
+    "conectarse"
+   ],
+   "recreacion": true,
+   "props": [
+    {
+     "k": "escritorio",
+     "x": 0,
+     "y": -0.75,
+     "w": 1.5,
+     "d": 0.6,
+     "c": "acero"
+    },
+    {
+     "k": "eeg",
+     "x": 0,
+     "y": -0.7,
+     "z": 0.78,
+     "sincroniza": 2.6,
+     "esc": 0.95
+    }
+   ],
+   "actores": [
+    {
+     "p": "trabajador",
+     "x": -0.68,
+     "y": 0.2,
+     "rot": 14,
+     "pose": "reposo",
+     "cara": "dormido",
+     "cambia": {
+      "casco": "crema"
+     }
+    },
+    {
+     "p": "fundadora",
+     "x": 0.68,
+     "y": 0.2,
+     "rot": -14,
+     "pose": "reposo",
+     "cara": "dormido",
+     "cambia": {
+      "casco": "crema"
+     }
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0,
+      -4.9,
+      1.75
+     ],
+     "mira": [
+      0,
+      -0.2,
+      1.2
+     ],
+     "lente": 48
+    },
+    {
+     "de": 0.55,
+     "pos": [
+      0,
+      -4.2,
+      1.6
+     ],
+     "mira": [
+      0,
+      -0.4,
+      1.2
+     ],
+     "lente": 48
+    },
+    {
+     "de": 0.58,
+     "pos": [
+      0.1,
+      -2.6,
+      1.35
+     ],
+     "mira": [
+      0,
+      -0.7,
+      1.12
+     ],
+     "lente": 50,
+     "corte": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "latido",
+     "r": 0.4
+    },
+    {
+     "k": "latido",
+     "r": 1.6
+    },
+    {
+     "k": "campana",
+     "r": 2.9,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "También estudió a Pachita, una curandera a la que le atribuían cirugías imposibles. Ninguna está comprobada por la ciencia.",
+   "set": "casa_adobe",
+   "trans": "zoom",
+   "mus": "foso",
+   "resalta": [
+    "Pachita",
+    "imposibles",
+    "Ninguna"
+   ],
+   "recreacion": true,
+   "props": [
+    {
+     "k": "mesa",
+     "x": 0,
+     "y": -0.55,
+     "c": "madera",
+     "r": 0.62
+    },
+    {
+     "k": "vela",
+     "x": -0.35,
+     "y": -0.6,
+     "z": 0.74
+    },
+    {
+     "k": "vela",
+     "x": 0.36,
+     "y": -0.5,
+     "z": 0.74,
+     "h": 0.3
+    },
+    {
+     "k": "vela",
+     "x": 0.12,
+     "y": -0.8,
+     "z": 0.74,
+     "h": 0.15
+    }
+   ],
+   "actores": [
+    {
+     "p": "chamana",
+     "x": -0.1,
+     "y": 0.1,
+     "pose": "explicar",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "pose": "celebrar",
+       "cara": "concentrado"
+      },
+      {
+       "s": 1,
+       "at": 0,
+       "pose": "reposo",
+       "cara": "neutral"
+      }
+     ]
+    },
+    {
+     "p": "cientifico",
+     "x": 0.85,
+     "y": 0.55,
+     "rot": -30,
+     "pose": "pensar",
+     "cara": "curioso",
+     "gira": -0.3
+    }
+   ],
+   "textos": [
+    {
+     "t": "SIN PRUEBA\nCIENTÍFICA",
+     "tipo": "golpe",
+     "y": 350,
+     "tam": 96,
+     "caja": "naranja",
+     "col": "#101010",
+     "rot": -4,
+     "s": 1,
+     "at": 0.2
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      -0.5,
+      -4.0,
+      1.6
+     ],
+     "mira": [
+      0.1,
+      0,
+      1.25
+     ],
+     "lente": 46
+    },
+    {
+     "de": 0.62,
+     "pos": [
+      0.1,
+      -3.3,
+      1.5
+     ],
+     "mira": [
+      0,
+      0,
+      1.35
+     ],
+     "lente": 46
+    },
+    {
+     "de": 1,
+     "pos": [
+      0.4,
+      -3.8,
+      1.6
+     ],
+     "mira": [
+      0.2,
+      0,
+      1.3
+     ],
+     "lente": 46
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "Muchos colegas rechazaron su trabajo. Él siguió.",
+   "set": "mesa",
+   "setOpc": {
+    "c": "#4A6076"
+   },
+   "trans": "latigo",
+   "mus": "menor",
+   "resalta": [
+    "rechazaron",
+    "siguió"
+   ],
+   "recreacion": true,
+   "actores": [
+    {
+     "p": "cientifico",
+     "x": 0,
+     "y": -0.5,
+     "pose": "reposo",
+     "cara": "triste",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "cara": "determinado",
+       "y": -1.3,
+       "dur": 1.3
+      }
+     ]
+    },
+    {
+     "p": "japones",
+     "x": -0.85,
+     "y": 0.5,
+     "rot": 30,
+     "pose": "cadera",
+     "cara": "enojado"
+    },
+    {
+     "p": "ejecutivo",
+     "x": 0.85,
+     "y": 0.5,
+     "rot": -30,
+     "pose": "senalar",
+     "cara": "enojado",
+     "manos": [
+      "abierta",
+      "senala"
+     ]
+    },
+    {
+     "p": "agente",
+     "x": 0.25,
+     "y": 1.0,
+     "pose": "cadera",
+     "cara": "sospecha"
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0,
+      -5.0,
+      1.9
+     ],
+     "mira": [
+      0,
+      0,
+      1.2
+     ],
+     "lente": 46
+    },
+    {
+     "de": 1,
+     "pos": [
+      0,
+      -4.6,
+      1.5
+     ],
+     "mira": [
+      0,
+      -0.6,
+      1.3
+     ],
+     "lente": 46
+    }
+   ]
+  },
+  {
+   "say": "El ocho de diciembre de mil novecientos noventa y cuatro se le perdió la pista, días antes de cumplir cuarenta y ocho.",
+   "set": "mesa",
+   "setOpc": {
+    "c": "#22304C",
+    "key": "#8FB0FF",
+    "rim": "#FF6B2A"
+   },
+   "trans": "plastilina",
+   "mus": "foso",
+   "nivel": 1.2,
+   "resalta": [
+    "ocho",
+    "diciembre",
+    "pista"
+   ],
+   "props": [
+    {
+     "k": "puerta",
+     "x": 0.48,
+     "y": 0.75,
+     "abre": 0.9
+    },
+    {
+     "k": "calendario",
+     "x": -0.6,
+     "y": 0.1,
+     "z": 0.55,
+     "mes": "DIC",
+     "dia": 8,
+     "anio": 1994,
+     "rot": 12,
+     "r": 0.15
+    }
+   ],
+   "actores": [
+    {
+     "p": "cientifico",
+     "x": 0.15,
+     "y": -0.95,
+     "rot": 180,
+     "pose": "reposo",
+     "esc": 0.72,
+     "acc": [
+      {
+       "r": 1.5,
+       "x": 0.48,
+       "y": 0.85,
+       "dur": 2.6
+      },
+      {
+       "r": 4.1,
+       "z": -9,
+       "dur": 0.02,
+       "desliza": true
+      }
+     ]
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      -0.5,
+      -4.6,
+      1.7
+     ],
+     "mira": [
+      -0.15,
+      0.2,
+      1.1
+     ],
+     "lente": 46
+    },
+    {
+     "de": 0.5,
+     "pos": [
+      0.2,
+      -4.6,
+      1.6
+     ],
+     "mira": [
+      0.2,
+      0.4,
+      1.05
+     ],
+     "lente": 46
+    },
+    {
+     "de": 1,
+     "pos": [
+      0.45,
+      -2.9,
+      1.35
+     ],
+     "mira": [
+      0.48,
+      0.8,
+      1.1
+     ],
+     "lente": 46
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "r": 0.15
+    },
+    {
+     "k": "tambor",
+     "r": 4.1
+    }
+   ]
+  },
+  {
+   "say": "Según su familia, su departamento apareció vacío y recién pintado. Hay muchas teorías. Ninguna está probada.",
+   "set": "mesa",
+   "setOpc": {
+    "c": "#B9B4A6",
+    "mundo": "#8FA0B8"
+   },
+   "trans": "latigo",
+   "mus": "foso",
+   "resalta": [
+    "vacío",
+    "teorías",
+    "Ninguna"
+   ],
+   "props": [
+    {
+     "k": "tablero",
+     "x": 0,
+     "y": 0.6,
+     "z": 1.05,
+     "w": 1.9,
+     "h": 1.25,
+     "hilo": 0.1,
+     "s": 1,
+     "at": 0
+    },
+    {
+     "k": "expediente",
+     "x": 0.6,
+     "y": -0.35,
+     "z": 0,
+     "t": "1994",
+     "s": 1,
+     "at": 0.3,
+     "rot": -12
+    }
+   ],
+   "actores": [
+    {
+     "p": "detective",
+     "x": -0.25,
+     "y": -0.5,
+     "esc": 0.82,
+     "pose": "reposo",
+     "cara": "cansado",
+     "gira": 0.4,
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "pose": "lupa",
+       "cara": "sospecha",
+       "gira": 0.1,
+       "manos": [
+        "puno",
+        "puno"
+       ]
+      },
+      {
+       "s": 2,
+       "at": 0,
+       "pose": "encoger",
+       "cara": "preocupado",
+       "gira": 0,
+       "manos": [
+        "abierta",
+        "abierta"
+       ]
+      }
+     ]
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.5,
+      -4.8,
+      1.5
+     ],
+     "mira": [
+      0,
+      0,
+      1.1
+     ],
+     "lente": 46
+    },
+    {
+     "de": 1,
+     "pos": [
+      -0.2,
+      -4.2,
+      1.6
+     ],
+     "mira": [
+      0,
+      0,
+      1.25
+     ],
+     "lente": 46
+    }
+   ]
+  },
+  {
+   "say": "El caso sigue sin resolverse. ¿Qué crees que pasó?",
+   "set": "mesa",
+   "setOpc": {
+    "c": "#34363F",
+    "rim": "#FF8A3C"
+   },
+   "trans": "plastilina",
+   "mus": "mayor",
+   "resalta": [
+    "resolverse",
+    "pasó"
+   ],
+   "subY": 1500,
+   "actores": [
+    {
+     "p": "carnero",
+     "x": 0,
+     "y": 0.25,
+     "esc": 1.25,
+     "pose": "reposo",
+     "cara": "feliz",
+     "mira": [
+      0,
+      0
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "letras",
+     "t": "IMPULSO REAL",
+     "x": 0,
+     "y": -0.95,
+     "z": 0.02,
+     "tam": 0.21,
+     "c": "naranja",
+     "s": 0,
+     "at": 0.35
+    }
+   ],
+   "textos": [
+    {
+     "t": "Sigue sin resolverse.",
+     "tipo": "sube",
+     "y": 205,
+     "tam": 76,
+     "r": 0.1
+    },
+    {
+     "t": "¿Qué crees que pasó?",
+     "tipo": "golpe",
+     "y": 325,
+     "tam": 88,
+     "caja": "naranja",
+     "col": "#101010",
+     "s": 0,
+     "at": 0.4
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.9,
+      -6.0,
+      1.75
+     ],
+     "mira": [
+      0,
+      0,
+      1.3
+     ],
+     "lente": 46
+    },
+    {
+     "de": 1,
+     "pos": [
+      -0.3,
+      -5.6,
+      1.65
+     ],
+     "mira": [
+      0,
+      0,
+      1.28
+     ],
+     "lente": 46
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.4
+    }
+   ]
+  }
+ ],
+ "post": "Un científico mexicano estudió los misterios de la mente… y desapareció.\n\nJacobo Grinberg, neurofisiólogo formado en la UNAM, investigó si dos cerebros podían conectarse y estudió a la curandera Pachita. Su trabajo fue muy cuestionado y las cirugías que se le atribuían a ella no están comprobadas. El 8 de diciembre de 1994 se le perdió la pista. Lo del departamento vacío es testimonio de su familia; ninguna teoría está probada.\n\n¿Qué crees que pasó?\n\nRecreación artística en animación de plastilina 3D.",
+ "hashtags": [
+  "#JacoboGrinberg",
+  "#Misterios",
+  "#Mexico"
+ ],
+ "sources": [
+  "https://www.infobae.com/mexico/2025/06/12/que-paso-con-jacobo-grinberg-familiares-revelaron-detalles-de-su-desaparicion-en-entrevista-inedita/",
+  "https://en.wikipedia.org/wiki/Jacobo_Grinberg",
+  "https://psi-encyclopedia.spr.ac.uk/?p=2301",
+  "https://www.mexicodesconocido.com.mx/jacobo-grinberg-el-cientifico-que-investigo-el-chamanismo-y-desaparecio-misteriosamente.html"
+ ]
+}
