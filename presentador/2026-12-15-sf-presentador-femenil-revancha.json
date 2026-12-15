@@ -1,0 +1,59 @@
+{
+ "id": "2026-12-15-sf-presentador-femenil-revancha",
+ "voz": "es-MX-JorgeNeural",
+ "tono": "-2Hz",
+ "rate": "+6%",
+ "gancho": "La final femenil es una <em>revancha</em>",
+ "escenario": "pizarra",
+ "segmentos": [
+  {
+   "t": "P",
+   "plano": "cerca",
+   "say": "Ya hay final en la Liga Femenil… y es una revancha."
+  },
+  {
+   "t": "G",
+   "img": "salida/2026-12-15-sf-graf-femenil-revancha/2026-12-15-sf-graf-femenil-revancha.jpg",
+   "chip": "SEMIFINAL",
+   "say": "América le metió cuatro a cero a Pumas. Doblete de Geyse… y seis a dos en el global."
+  },
+  {
+   "t": "P",
+   "plano": "medio",
+   "say": "Su rival: Rayadas. El mismo equipo al que América le ganó la final pasada."
+  },
+  {
+   "t": "P",
+   "plano": "cerca",
+   "say": "¿América bicampeón… o se vengan las Rayadas?"
+  }
+ ],
+ "resalta": [
+  "revancha",
+  "cuatro",
+  "Geyse",
+  "Rayadas",
+  "bicampeón"
+ ],
+ "post": "Ya hay final en la Liga MX Femenil… y es una revancha.\n\nAmérica goleó 4-0 a Pumas en la vuelta (doblete de Geyse, más Nancy Antonio e Isa Haas) y avanzó 6-2 en el global. Su rival es Rayadas, el mismo equipo al que le ganó la final del Clausura 2026.\n\n¿América bicampeón o se vengan las Rayadas?\n\n(Video con animación y voz generadas con IA a partir de la imagen de Alberto García.)",
+ "hashtags": [
+  "#LigaMXFemenil",
+  "#América",
+  "#Rayadas"
+ ],
+ "sources": [
+  "https://www.razon.com.mx/deportes/2026/12/14/america-golea-a-pumas-y-se-instala-en-la-final-del-apertura-2026-para-ir-por-el-bicampeonato-en-la-liga-mx-femenil/",
+  "https://www.oncediario.com/notas/65362-america-pumas-liga-femenil-apertura-2026-liguilla-semifinales-vuelta-estadio-azteca-cronica-resultado-goles",
+  "https://www.si.com/mx/liga-mx/america-femenil-elimina-a-pumas-y-jugara-la-final-ante-rayadas",
+  "https://www.elfinanciero.com.mx/deportes/2026/12/14/america-vs-pumas-en-vivo-quien-pasa-a-la-final-del-apertura-2026-en-la-liga-mx-femenil/",
+  "https://www.nmas.com.mx/deportes/rayadas-avanzan-a-la-final-de-la-liga-mx-femenil-america-o-pumas-sera-su-rival/",
+  "verificado 2026-12-15 (Ciudad Juárez)"
+ ],
+ "redes_textos": {
+  "tiktok": "La final femenil es una revancha: América vs Rayadas otra vez. ¿Bicampeón o venganza? #ligamxfemenil #america #rayadas",
+  "youtube": {
+   "titulo": "América vs Rayadas: la final femenil es una revancha #Shorts",
+   "descripcion": "América goleó 4-0 a Pumas (6-2 global) y va por el bicampeonato contra Rayadas.\n#LigaMXFemenil #América #Rayadas"
+  }
+ }
+}

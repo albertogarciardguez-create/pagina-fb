@@ -25,10 +25,11 @@ Windsor muestra que el alcance de la página cayó de ~376 personas/día (12–1
 | 13:15 | **Reel 1** (2D «personas» o juego semanal) | Polémica del Día, ¿Qué Fue de Él?, Cara a Cara, juegos |
 | 14:45 | Imagen · Estadística o análisis | Resultados y Posiciones, Cara a Cara, El Negocio del Fútbol |
 | 16:00 | Imagen · Debate | La Polémica del Día, La Voz del Aficionado |
+| **17:30** | **Reel · Presentador a cámara** (Alberto, lipsync; desde el 15 dic, prueba de 7 días) | Señor Fútbol Informa, resultados, evento del día, opinión con datos — ver `presentador/LEEME.md` |
 | 19:00 | **Reel 2** (2D «personas») | Leyendas del Fútbol, Historias que No Conocías, Pizarra (viernes) |
 | 20:30 | Imagen · Noticia destacada o conversación | Señor Fútbol Informa, Fútbol Femenil |
 
-Son 8 al día (2 reels + 6 imágenes). Cada corrida deja lista la de 07:00 del día siguiente. Las 8 piezas no pueden repetir tema ni competir entre sí: si dos tocan el mismo partido, cada una con un ángulo distinto (calendario, dato, debate, historia).
+Son 9 al día desde el 15 dic (3 reels, uno de ellos del presentador, + 6 imágenes; Alberto, 15 dic: «agrega videos de este tipo», pieza 9 a las 17:30). Cada corrida deja lista la de 07:00 del día siguiente. Las 8 piezas no pueden repetir tema ni competir entre sí: si dos tocan el mismo partido, cada una con un ángulo distinto (calendario, dato, debate, historia).
 
 - IG, YouTube y TikTok: solo los reels (como hoy). Las imágenes van `"redes": ["facebook"]`.
 - **Límite que el agente no puede cumplir solo:** resultados a 10–15 min del final de un partido. La tarea corre una vez al día; para cubrir partidos de noche haría falta otra corrida (decisión de Alberto). Mientras tanto, el resultado de anoche sale a las 10:00.

@@ -197,6 +197,12 @@ Imágenes/clips en `anime/img/<carpeta>/tNN.png|mp4` y audios propios en `anime/
 
 ---
 
+# Presentador a cámara de Señor Fútbol (talking head, desde el 15 dic 2026)
+
+`engine/presentador.py presentador/<id>.json`: Alberto habla a cámara (su foto con lipsync de SadTalker, voz edge Jorge) mezclado con gráficos de los posts del día, subtítulos palabra por palabra y la etiqueta «Animación y voz con IA». Instalación: `bash presentador/instalar.sh`. Las fotos de los escenarios están en el Drive de Alberto («SF Presentador») y **no van en git**. Proceso, costos y límites: `presentador/LEEME.md`.
+
+---
+
 # Posts de foto para Facebook (no reels)
 
 `engine/build_post.py posts/<id>.json` → `salida/<id>/<id>.jpg` (1080×1350) + `post.txt`. Frase o dato grande (`texto` con `<em>`), `kicker`, `autor` o `dato`, y `pregunta` en la banda de abajo con el logo de la página (`pagina`: impulsoreal = negro/naranja; senorfutbol = papel/verde). En la cola van con `"motor": "post"` y `"redes": ["facebook"]`; el publicador los programa con `/photos` (`scheduled_publish_time`). Horarios y reglas en `agentes/AGENTES.md`.

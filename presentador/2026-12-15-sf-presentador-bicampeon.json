@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-15-sf-presentador-bicampeon",
+ "voz": "es-MX-JorgeNeural",
+ "tono": "-2Hz",
+ "rate": "+6%",
+ "gancho": "Algo que <em>nadie</em> está diciendo",
+ "segmentos": [
+  {
+   "t": "P",
+   "say": "Cruz Azul es bicampeón… y hay algo que casi nadie está diciendo.",
+   "plano": "cerca"
+  },
+  {
+   "t": "G",
+   "say": "Tres a tres en el global, cinco a cuatro en penales… y su liga número once.",
+   "img": "salida/2026-12-14-sf-informa-cruz-azul-bicampeon/2026-12-14-sf-informa-cruz-azul-bicampeon.jpg",
+   "chip": "RESULTADO"
+  },
+  {
+   "t": "G",
+   "say": "Ya está a una sola de Chivas y de Toluca.",
+   "img": "salida/2026-12-14-sf-ranking-titulos-11/2026-12-14-sf-ranking-titulos-11.jpg",
+   "chip": "LOS MÁS GANADORES"
+  },
+  {
+   "t": "P",
+   "say": "Mi opinión: no fue suerte. En la tanda, Cruz Azul cobró sus cinco penales… y no falló ninguno.",
+   "plano": "medio"
+  },
+  {
+   "t": "G",
+   "say": "Pero Chivas fue el líder del torneo… y en la final, la tabla no contó.",
+   "img": "salida/2026-12-14-sf-debate-lider-sin-ventaja/2026-12-14-sf-debate-lider-sin-ventaja.jpg",
+   "chip": "EL DEBATE"
+  },
+  {
+   "t": "P",
+   "say": "¿Campeón merecido… o Chivas merecía más? Te leo.",
+   "plano": "cerca"
+  }
+ ],
+ "resalta": [
+  "bicampeón",
+  "once",
+  "penales",
+  "líder",
+  "merecido",
+  "Toluca",
+  "Chivas"
+ ],
+ "post": "Cruz Azul es bicampeón… y hay algo que casi nadie está diciendo.\n\nGlobal 3-3 ante Chivas y 5-4 en penales: Cruz Azul anotó sus cinco penales y llegó a su liga 11, a una de Chivas y Toluca (12). Chivas fue el líder del torneo con 33 puntos, pero en la final la tabla no cuenta.\n\nMi opinión: no fue suerte. ¿Campeón merecido o Chivas merecía más?\n\n(Video con animación y voz generadas con IA a partir de la imagen de Alberto García.)",
+ "hashtags": [
+  "#LigaMX",
+  "#CruzAzul",
+  "#Chivas"
+ ],
+ "sources": [
+  "https://www.clarosports.com/futbol/liga-mx/cruz-azul-es-bicampeon-la-maquina-resiste-ante-chivas-y-conquista-la-undecima-en-penales/",
+  "https://www.elfinanciero.com.mx/deportes/2026/12/13/chivas-vs-cruz-azul-en-vivo-quien-es-campeon-del-apertura-2026-en-la-liga-mx/",
+  "https://www.tvazteca.com/aztecadeportes/ultima-hora-chivas-rompe-el-silencio-y-toma-postura-tras-haber-sido-igualado-en-titulos-por-el-toluca",
+  "https://www.tudn.com/futbol/liga-mx/guadalajara-vs-cruz-azul-liga-mx-ap-2026-12-13",
+  "verificado 2026-12-14 09:20 (Ciudad Juárez)"
+ ],
+ "redes_textos": {
+  "tiktok": "Cruz Azul bicampeón… y hay algo que casi nadie dice. ¿Campeón merecido? #ligamx #cruzazul #chivas",
+  "youtube": {
+   "titulo": "Cruz Azul bicampeón: lo que casi nadie está diciendo #Shorts",
+   "descripcion": "3-3 global, 5-4 en penales y la liga 11. ¿Campeón merecido o Chivas merecía más?\n#LigaMX #CruzAzul #Chivas"
+  }
+ },
+ "escenario": "podcast"
+}

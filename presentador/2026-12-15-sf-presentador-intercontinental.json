@@ -1,0 +1,58 @@
+{
+ "id": "2026-12-15-sf-presentador-intercontinental",
+ "voz": "es-MX-JorgeNeural",
+ "tono": "-2Hz",
+ "rate": "+6%",
+ "gancho": "El que eliminó a Toluca… <em>no llegó</em>",
+ "escenario": "noticiero",
+ "segmentos": [
+  {
+   "t": "P",
+   "plano": "cerca",
+   "say": "Mañana se juega una final… y el equipo que eliminó a Toluca ni siquiera llegó."
+  },
+  {
+   "t": "G",
+   "img": "salida/2026-12-14-sf-intercontinental-psg-mamelodi/2026-12-14-sf-intercontinental-psg-mamelodi.jpg",
+   "chip": "COPA INTERCONTINENTAL",
+   "say": "Palmeiras le ganó dos a uno a Toluca. Después, Mamelodi Sundowns lo eliminó en penales."
+  },
+  {
+   "t": "P",
+   "plano": "medio",
+   "say": "Y ahora Mamelodi va contra el PSG, el campeón de Europa. Mañana, nueve de la mañana, hora de Juárez."
+  },
+  {
+   "t": "P",
+   "plano": "cerca",
+   "say": "¿Hay sorpresa… o gana el PSG? Te leo."
+  }
+ ],
+ "resalta": [
+  "Toluca",
+  "penales",
+  "PSG",
+  "Mamelodi",
+  "sorpresa",
+  "nueve"
+ ],
+ "post": "Mañana se juega la final de la Copa Intercontinental… y el equipo que eliminó a Toluca ni siquiera llegó.\n\nPalmeiras le ganó 2-1 a Toluca y después Mamelodi Sundowns lo eliminó en penales. La final es el miércoles 16 de diciembre: Mamelodi vs PSG, 9:00 am de Juárez (10:00 del centro), en el estadio Ahmad Bin Ali de Qatar.\n\n¿Hay sorpresa o gana el PSG?\n\n(Video con animación y voz generadas con IA a partir de la imagen de Alberto García.)",
+ "hashtags": [
+  "#Fútbol",
+  "#PSG",
+  "#Toluca"
+ ],
+ "sources": [
+  "https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final",
+  "https://redgol.cl/internacional/palmeiras-2-1-toluca-avanza-copa-intercontinental-espera-mamelodi-sundowns-marcelo-allende",
+  "https://bolavip.com/mx/futbol-internacional/psg-vs-mamelodi-sundowns-por-la-copa-intercontinental-2026-dia-hora-y-como-ver-en-vivo-el-partido",
+  "verificado 2026-12-15 (Ciudad Juárez)"
+ ],
+ "redes_textos": {
+  "tiktok": "El que eliminó a Toluca ni llegó a la final. Mañana: Mamelodi vs PSG. ¿Hay sorpresa? #psg #toluca #futbol",
+  "youtube": {
+   "titulo": "El que eliminó a Toluca no llegó a la final: Mamelodi vs PSG #Shorts",
+   "descripcion": "Palmeiras eliminó a Toluca y cayó con Mamelodi en penales. Final Intercontinental: miércoles 16 de diciembre.\n#PSG #Toluca #CopaIntercontinental"
+  }
+ }
+}
