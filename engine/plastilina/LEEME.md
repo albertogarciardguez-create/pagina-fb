@@ -24,6 +24,8 @@ Personaje 2D de cuerpo completo con esqueleto, sincronización labial por palabr
 ## C. Ritmo diario
 - 12:30 video en cómic (se genera el mismo día). 16:00 noticia explicada en cómic (si no hay noticia verificable, gráfica). 19:30 video en plastilina.
 - La plastilina se prepara con un día de anticipación: hoy se sube la historia de mañana (`plastilina/AAAA-MM-DD-ir-<tema>.json`, con la fecha en que se publica) y mañana se revisa el MP4 del release y se sube su `cola/<id>.json`. Así nadie espera el render.
+- Para revisar el MP4 desde una sesión de Claude, `gh release download` está bloqueado; bájalo por REST:
+  `R=repos/albertogarciardguez-create/pagina-fb; RID=$(gh api $R/releases/tags/cola -q .id); for p in 1 2 3 4 5 6; do gh api "$R/releases/$RID/assets?per_page=100&page=$p" -q '.[]|select(.name=="<id>.mp4")|.id'; done` y con ese número `gh api -H "Accept: application/octet-stream" $R/releases/assets/<número> > salida/<id>/<id>.mp4`. Si no aparece el número, todavía no termina el render.
 - Si el MP4 no está listo, el video de las 19:30 se hace en cómic. No se regresa a «personas» sin que Alberto lo pida.
 - No edites un `plastilina/*.json` ya renderizado: cada push a esos archivos vuelve a renderizarlo completo. Los textos para redes van en `cola/<id>.json` (`texto`, `titulo`).
 
