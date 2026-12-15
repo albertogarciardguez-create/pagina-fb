@@ -173,6 +173,21 @@ def sfx_sig(k, rng):
         x = xs(0.18); return np.sin(2 * np.pi * np.cumsum(500 + 900 * np.exp(-x / 0.02)) / SR) * np.exp(-x / 0.04) * 0.6
     if k == "vibra":  # teléfono vibrando
         x = xs(0.8); return lp(rng.standard_normal(len(x)), 0.02) * np.sin(2 * np.pi * 160 * x) * ((x % 0.4) < 0.25) * 2.5
+    if k == "golpe":  # costalazo cómico: golpe grave + resorte
+        x = xs(0.9); return (np.sin(2 * np.pi * np.cumsum(48 + 150 * np.exp(-x / 0.03)) / SR) * np.exp(-x / 0.12) * 1.1 + rng.standard_normal(len(x)) * np.exp(-x / 0.012) * 0.6
+                             + np.sin(2 * np.pi * np.cumsum(190 + 60 * np.sin(2 * np.pi * 13 * x)) / SR) * np.exp(-np.maximum(0, x - 0.08) / 0.2) * (x > 0.08) * 0.35)
+    if k == "resbalon":  # silbato de émbolo que cae
+        x = xs(0.9); return np.sin(2 * np.pi * np.cumsum(1500 - 1050 * (x / 0.9) ** 1.3 + 14 * np.sin(2 * np.pi * 9 * x)) / SR) * np.minimum(1, x / 0.04) * np.minimum(1, (0.9 - x) / 0.1) * 0.4
+    if k == "grillos":
+        x = xs(1.8); return np.sin(2 * np.pi * 4300 * x) * (np.sin(2 * np.pi * 32 * x) > 0) * ((x % 0.6) < 0.3) * 0.22
+    if k == "asado":  # chisporroteo de la carne
+        x = xs(3.0); z = rng.standard_normal(len(x)); z = z - lp(z, 0.4)
+        return (z * 0.10 + z * (rng.random(len(x)) > 0.9985).astype(float) * 2.0) * np.sin(np.pi * x / 3.0) ** 0.4
+    if k == "llano":  # cancha de barrio: viento suave y pájaros
+        x = xs(4.0); v = lp(rng.standard_normal(len(x)), 0.02) * (0.7 + 0.3 * np.sin(2 * np.pi * 0.5 * x)) * 2.2
+        for t0 in rng.uniform(0.3, 3.4, 3):
+            y = x - t0; v += np.sin(2 * np.pi * np.cumsum(3100 + 700 * np.sin(2 * np.pi * 11 * x)) / SR) * ((y > 0) & (y < 0.28)) * np.sin(np.pi * np.clip(y / 0.28, 0, 1)) * 0.22
+        return v * np.sin(np.pi * x / 4.0) ** 0.5
     if k == "latido":
         x = xs(1.0); b = np.sin(2 * np.pi * np.cumsum(45 + 30 * np.exp(-x / 0.03)) / SR) * np.exp(-x / 0.09)
         return b + np.roll(b, int(0.24 * SR)) * 0.7
@@ -208,6 +223,24 @@ def mezcla(story, out, raw, timing):
             if i0 < N:
                 lat[i0:i1] += kb[:i1 - i0] * gn
     capas["foso"] = dron / max(1e-6, np.abs(dron).max()) * 0.5 + lat / max(1e-6, np.abs(lat).max()) * 0.9
+    if any(sc.get("mus") == "comedia" for sc in story["scenes"]):  # tuba y pizzicato juguetón, 116 bpm (SF 3.0)
+        com = np.zeros(N); bt = 60 / 116
+        bajo, ac = [65.41, 98.0, 87.31, 98.0], [[261.63, 329.63, 392.0], [246.94, 293.66, 392.0], [261.63, 349.23, 440.0], [246.94, 349.23, 392.0]]
+        mel = [659.25, 0, 587.33, 523.25, 587.33, 0, 493.88, 392.0, 440.0, 0, 523.25, 587.33, 493.88, 440.0, 392.0, 0]
+
+        def nota(at, f, d, g, arm):
+            i0 = int(at * SR); n = min(int(d * SR * 5), N - i0)
+            if n > 0 and f:
+                y = np.arange(n) / SR; com[i0:i0 + n] += _tono(f, y, 0, arm) * np.exp(-y / d) * np.minimum(1, y / 0.006) * g
+        for b in range(int(total / bt) + 1):
+            c = (b // 2) % 4
+            if b % 2 == 0:
+                nota(b * bt, bajo[c], 0.16, 1.0, (1, .55, .3, .15))
+            else:
+                for f in ac[c]:
+                    nota(b * bt, f, 0.07, 0.3, (1, .4, .15))
+            nota(b * bt, mel[b % 16], 0.11, 0.32, (1, .25, .1)); nota((b + 0.5) * bt, mel[(b * 3 + 5) % 16] if b % 4 == 3 else 0, 0.08, 0.22, (1, .25))
+        capas["comedia"] = com
     gan = {k: np.zeros(N) for k in capas}
     mask = np.ones(N)
     for i, sc in enumerate(story["scenes"]):
@@ -260,6 +293,10 @@ def mezcla(story, out, raw, timing):
             fin = cuts[i + 1] if i + 1 < len(cuts) else total
             for at in np.arange(cuts[i], fin, 3.0):
                 add("estadio", at, 0.55)
+        if sc.get("ambiente") == "llano":
+            fin = cuts[i + 1] if i + 1 < len(cuts) else total
+            for at in np.arange(cuts[i], fin, 3.0):
+                add("llano", at, 0.4)
         if sc.get("ambiente") == "olas":
             fin = cuts[i + 1] if i + 1 < len(cuts) else total
             for at in np.arange(cuts[i], fin - 1.0, 2.4):
@@ -474,6 +511,10 @@ def miniatura(pg, story, timing, out):
 def main():
     path = os.path.abspath(sys.argv[1]); preview = "--preview" in sys.argv; solo_mini = "--miniatura" in sys.argv
     story = json.load(open(path, encoding="utf-8"))
+    if story.get("elenco"):  # personajes y voces fijos de una serie: diorama/personajes/<elenco>.json
+        el = json.load(open(os.path.join(ROOT, "diorama", "personajes", story["elenco"] + ".json"), encoding="utf-8"))
+        story["elencoDatos"] = el
+        story["voces"] = {**{k: p["voz"] for k, p in el["personajes"].items() if p.get("voz")}, **story.get("voces", {})}
     out = os.path.join(ROOT, "salida", story["id"]); os.makedirs(out, exist_ok=True)
     raw, timing = voz(story, path, out)
     timing = eventos(story, timing)

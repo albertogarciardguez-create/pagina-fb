@@ -28,6 +28,14 @@ Cada uno se puede ajustar sin tocar código con `"cambia": {"ropa": {"t": "playe
 
 Capas de cada personaje: pierna lejana, brazo lejano, torso, pierna cercana, brazo cercano, cuello y cabeza (orejas, cara, ojos con párpados y brillo, cejas, nariz, mejillas, barba, boca, pelo de atrás y de enfrente). Articulaciones: hombro, codo, cadera, rodilla y cuello. Vistas: frente (`"v": 0`), lado (`"v": 1` con `"dir": 1/-1`) y espalda (`"esp": true`, con número en la camiseta).
 
+## Deportivo La Cuota: personajes fijos y diálogos (SF 3.0, 15 dic 2026)
+
+`"elenco": "la-cuota"` carga `diorama/personajes/la-cuota.json` (apariencia **y voz** de cada uno; no se cambian entre episodios): `brayan`, `chuy`, `tacho`, `kevin`, `tono`, `memo`, y secundarios `beto` (niño reportero) y `arbi` (árbitro). Ejemplo: `diorama/2026-12-15-sf-brayan-profesional-2d.json`.
+- Diálogo: `"voz": "brayan"` en la escena, o una lista con una voz por oración (`"voz": ["beto", "brayan"]`). Mueve la boca quien habla y sale su nombre sobre el subtítulo. Las voces distintas solo salen con `"tts": "edge"`.
+- Fondo `llano` (cancha de tierra, malla ciclónica, sierra; `luz`: dia|tarde|atardecer, `porteriaX`, `solX`). Utilería: asador, hielera, mesa_plegable, polvo (`radio`, `dur`), rodadora. En la mano (`obj`, y `objI` para la izquierda): libreta, pinzas, taco.
+- Poses: chilena, tirado, sentado_piso (de lado), reclamar, jarras, anotar, microfono, asar. Música `"mus": "comedia"`; `"corte": true` = silencio para el remate; `"ambiente": "llano"`. Efectos: golpe, resbalon, grillos, asado.
+- Rasgos nuevos de un personaje: `grosor`, `ancho`, `barriga`, `cinta`, `bigote`, `pluma`, `rodilleras`, `delantal`, `cangurera`, `guantesT`, `zapatoI`, `ropa.nombre` (espalda); peinados `copete`, `revuelto`. Escena: `vineta` 0–1 y `subFondo` (banda oscura tras el subtítulo).
+
 ## Expresiones (`"cara"`)
 
 neutral, feliz, muyfeliz, triste, sorpresa, preocupado, frustrado, enojado, determinado, cansado, concentrado, dormido, asustado, grito.

@@ -1,0 +1,32 @@
+{
+ "id": "2026-12-15-sf-brayan-profesional-2d",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-15-sf-brayan-profesional-2d.json",
+ "hora": "2026-12-15 19:30",
+ "redes": [
+  "facebook"
+ ],
+ "formato": "SF · Comedia 2D",
+ "serie": "Deportivo La Cuota",
+ "episodio": 1,
+ "personaje": "Brayan «El Fenómeno»",
+ "tema": "El delantero que se cree profesional (piloto SF-1)",
+ "titulo": "El delantero que se cree profesional",
+ "franquicia": "Deportivo La Cuota",
+ "objetivo": "retención y comentarios",
+ "puntaje_tema": 87,
+ "calidad": {
+  "total": 87,
+  "gancho": 17,
+  "retencion": 17,
+  "originalidad": 13,
+  "comico_emocional": 13,
+  "interaccion": 9,
+  "audiovisual": 8,
+  "monetizable": 10
+ },
+ "riesgos": "ninguno: personajes ficticios, sin escudos, marcas ni jugadores reales; música y efectos generados",
+ "costo": "$0",
+ "experimento": "primer reel de comedia con diálogos y 5 voces (sin narrador)"
+}

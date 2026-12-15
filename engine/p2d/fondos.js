@@ -128,6 +128,24 @@ F.entrenamiento = (g, t, o) => { cielo(g, -1600, -800, 4400, 1900, o.luz || 'tar
   pasto(g, 1080, true); g.strokeStyle = 'rgba(255,255,255,.5)'; g.lineWidth = 3; for (let x = -1600; x < 2800; x += 30) { g.beginPath(); g.moveTo(x, 900); g.lineTo(x, 1080); g.stroke(); }
   for (let k = 0; k < 6; k++) { const x = -100 + k * 260; g.fillStyle = '#FF6A3D'; g.beginPath(); g.moveTo(x - 26, 1440); g.lineTo(x + 26, 1440); g.lineTo(x, 1370); g.fill(); } };
 
+// ---------- Deportivo La Cuota (SF 3.0, 15 dic 2026): cancha de tierra, malla ciclónica y sierra del desierto ----------
+F.llano = (g, t, o) => { const luz = o.luz || 'tarde', at = luz === 'atardecer'; cielo(g, -1600, -800, 4400, 1960, luz, t);
+  circ(g, o.solX || 860, at ? 900 : 420, 70, at ? '#FFD08A' : '#FFF3CF'); luzCalida(g, o.solX || 860, at ? 900 : 420, 620, 0.5);
+  for (let k = 0; k < 4; k++) { const x = -900 + k * 760 + ((t * 7) % 760), y = 250 + rnd(k) * 260; g.save(); g.globalAlpha = 0.5; for (let j = 0; j < 4; j++) ell(g, x + j * 62, y - (j % 2) * 20, 78, 30, '#FFF6E8'); g.restore(); }
+  const sierra = (y, h, c, sd) => { g.fillStyle = c; g.beginPath(); g.moveTo(-1600, 1160); for (let k = 0; k <= 22; k++) g.lineTo(-1600 + k * 200, y - h * (0.25 + 0.75 * rnd(k + sd)) * (0.7 + 0.3 * Math.sin(k * 0.9))); g.lineTo(2800, 1160); g.fill(); };
+  sierra(1010, 270, at ? '#7A4A5E' : '#9A7F8E', 4); sierra(1080, 190, at ? '#5E3A4A' : '#8A6A62', 31);
+  for (let k = 0; k < 15; k++) { const x = -1500 + k * 290 + rnd(k) * 90, h = 70 + rnd(k + 3) * 60, c = ['#D9A66B', '#C97B5A', '#8FB0B8', '#E3CFA4', '#B5655A'][k % 5]; rect(g, x, 1150 - h, 190, h, at ? shade(c, -0.3) : c); rect(g, x + 26, 1150 - h + 24, 34, 34, '#3A3440'); rect(g, x + 120, 1150 - h + 26, 38, h - 26, '#5A4A40'); circ(g, x + 160, 1150 - h - 14, 17, '#2E3036'); }
+  // malla ciclónica
+  g.strokeStyle = 'rgba(225,230,235,.42)'; g.lineWidth = 2; g.beginPath(); for (let x = -1800; x < 2900; x += 34) { g.moveTo(x, 850); g.lineTo(x + 330, 1180); g.moveTo(x + 330, 850); g.lineTo(x, 1180); } g.stroke();
+  for (let x = -1560; x < 2800; x += 320) seg(g, x, 836, x, 1185, 12, '#AEB5BC'); seg(g, -1600, 846, 2800, 846, 9, '#AEB5BC');
+  // tierra con pasto sintético gastado
+  const gr = g.createLinearGradient(0, 1170, 0, 2100); gr.addColorStop(0, at ? '#B07A4E' : '#CFA06C'); gr.addColorStop(1, at ? '#7A4E30' : '#A87446'); g.fillStyle = gr; g.fillRect(-1600, 1170, 4400, 1500);
+  for (let k = 0; k < 26; k++) { const y = 1200 + rnd(k) * 720; ell(g, -1500 + rnd(k + 40) * 4200, y, 120 + rnd(k + 7) * 190, 12 + (y - 1170) * 0.05, k % 3 ? 'rgba(96,128,62,.55)' : 'rgba(122,150,74,.45)'); }
+  for (let k = 0; k < 70; k++) ell(g, -1550 + rnd(k + 90) * 4300, 1190 + rnd(k + 130) * 760, 5 + rnd(k) * 7, 3, 'rgba(90,58,34,.4)');
+  g.save(); g.globalAlpha = 0.75; g.strokeStyle = '#F4EFE2'; g.lineWidth = 11; g.setLineDash([130, 14, 60, 26]); g.beginPath(); g.moveTo(-1600, 1300); g.lineTo(2800, 1300); g.stroke(); g.setLineDash([]); g.restore();
+  if (o.porteriaX !== undefined) { const x = o.porteriaX; g.strokeStyle = 'rgba(255,255,255,.4)'; g.lineWidth = 2; g.beginPath(); for (let k = 0; k < 15; k++) { g.moveTo(x - 190 + k * 27, 905); g.lineTo(x - 180 + k * 26, 1280); } for (let k = 0; k < 13; k++) { g.moveTo(x - 190, 905 + k * 29); g.lineTo(x + 190, 905 + k * 29 + (k === 6 ? 16 : 0)); } g.stroke();
+    seg(g, x - 196, 1300, x - 196, 900, 15, '#F4F1E8'); seg(g, x + 196, 1300, x + 196, 900, 15, '#F4F1E8'); seg(g, x - 196, 900, x + 196, 900, 15, '#F4F1E8'); seg(g, x - 196, 1170, x - 196, 1300, 15, '#A8643C'); } };
+
 // ---------- utilería ----------
 const PR = P2.PROPS = {};
 PR.alarma = (g, o, t, r) => { const suena = o.suena ? Math.sin(t * 60) * 5 : 0; g.save(); g.translate(suena, 0); circ(g, 0, -60, 58, '#C8352A'); circ(g, 0, -60, 46, '#F4F1EA'); circ(g, -40, -112, 18, '#C8352A'); circ(g, 40, -112, 18, '#C8352A'); rect(g, -40, -10, 14, 16, '#2A2A2E'); rect(g, 26, -10, 14, 16, '#2A2A2E');
@@ -374,4 +392,14 @@ PR.orbe = (g, o, t, r, ctx) => { const R = o.radio || 1500; luzCalida(g, 0, R, R
   for (let k = 0; k < 16; k++) { const x = -900 + k * 120 + Math.sin(t * 0.3 + k) * 10, y = 70 + rnd(k) * 260 + (x * x) / (2 * R); for (let j = 0; j < 4; j++) ell(g, x + j * 40, y - (j % 2) * 16, 62, 24, 'rgba(255,255,255,.82)'); }
   g.restore(); if (o.destello) { const d = t - ctx.at(o.destello); if (d > 0) { const p = cl(d / 0.5, 0, 1), q = p * (0.85 + 0.15 * Math.sin(t * 8)); luzCalida(g, o.dx || 0, o.dy || 160, 420 * q, 0, 'rgba(255,245,200,.95)'); for (let k = 0; k < 8; k++) { const a = k * Math.PI / 4; seg(g, o.dx || 0, o.dy || 160, (o.dx || 0) + Math.cos(a) * (k % 2 ? 130 : 240) * q, (o.dy || 160) + Math.sin(a) * (k % 2 ? 130 : 240) * q, 9, 'rgba(255,250,225,.95)'); } circ(g, o.dx || 0, o.dy || 160, 34 * q, '#FFFFFF'); } } };
 PR.reloj_digital = (g, o, t) => { rect(g, -175, -120, 350, 120, '#141917', 14); rect(g, -163, -108, 326, 96, '#1E0806', 8); g.fillStyle = '#FF5A3C'; g.font = '800 76px MB'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(o.t || '00:15', 0, -56); };
+
+// Deportivo La Cuota (15 dic 2026)
+PR.polvo = (g, o, t, r) => { const R = o.radio || 170, d = o.dur || 1.3; if (r > d) return; for (let k = 0; k < 14; k++) { const a = Math.PI * (1 + k / 13), p = ease(r / d * 1.3), q = 0.5 + rnd(k) * 0.6; g.save(); g.globalAlpha = 0.72 * (1 - cl(r / d, 0, 1)); circ(g, Math.cos(a) * R * p * q * 1.5, Math.sin(a) * R * p * q * 0.55 - 10, 24 + 44 * p * q, k % 2 ? '#DDB98A' : '#C99C68'); g.restore(); } };
+PR.rodadora = (g, o, t) => { const R = o.radio || 62; g.translate(0, -R - Math.abs(Math.sin(t * 5)) * 34); g.rotate(t * 6); g.lineWidth = 4; g.lineCap = 'round'; for (let k = 0; k < 22; k++) { g.strokeStyle = k % 3 ? '#9A7240' : '#6E4E28'; g.beginPath(); g.ellipse(0, 0, R * (0.45 + 0.55 * rnd(k)), R * (0.3 + 0.6 * rnd(k + 8)), k * 0.6, rnd(k) * 3, rnd(k) * 3 + 3.6); g.stroke(); } };
+PR.asador = (g, o, t) => { for (const x of [-120, 120]) seg(g, x, -150, x * 1.15, 0, 13, '#2A2A2E'); g.fillStyle = '#2E3036'; g.beginPath(); g.moveTo(-170, -210); g.lineTo(170, -210); g.quadraticCurveTo(150, -110, 0, -110); g.quadraticCurveTo(-150, -110, -170, -210); g.fill();
+  for (let k = 0; k < 11; k++) { const h = 20 + 16 * Math.abs(Math.sin(t * 8 + k * 1.7)); g.fillStyle = k % 2 ? '#FF8A2E' : '#FFC04A'; g.beginPath(); g.moveTo(-150 + k * 29, -208); g.quadraticCurveTo(-138 + k * 29, -208 - h * 1.6, -126 + k * 29, -208); g.fill(); }
+  rect(g, -178, -222, 356, 10, '#8A939F', 4); [['#8A3B22', -110], ['#9A4426', -10], ['#7A331E', 96]].forEach(([c, x], k) => { ell(g, x, -234, 48, 16, c); ell(g, x - 6, -239, 34, 8, shade(c, 0.18)); });
+  for (let k = 0; k < 7; k++) { const p = ((t * 0.35 + k / 7) % 1); g.save(); g.globalAlpha = 0.2 * (1 - p); circ(g, Math.sin(t * 1.4 + k * 2) * 34 * p - 20 + k * 6 + 60 * p, -250 - p * 360, 18 + 40 * p, '#F3EEE4'); g.restore(); } luzCalida(g, 0, -220, 300, 0.45); };
+PR.hielera = (g, o) => { rect(g, -105, -120, 210, 120, o.c || '#D2342B', 14); rect(g, -112, -146, 224, 36, '#F4F1EA', 12); rect(g, -40, -84, 80, 14, 'rgba(0,0,0,.22)', 7); };
+PR.mesa_plegable = (g, o) => { const w = o.w || 420; rect(g, -w / 2, -170, w, 16, '#E9E3D8', 5); seg(g, -w / 2 + 30, -156, -w / 2 + 70, 0, 9, '#8A939F'); seg(g, w / 2 - 30, -156, w / 2 - 70, 0, 9, '#8A939F'); rect(g, -w / 2 + 40, -206, 70, 36, '#3E7A4A', 10); ell(g, -w / 2 + 75, -206, 35, 9, '#7FC24A'); rect(g, w / 2 - 120, -202, 70, 32, '#B3261E', 10); ell(g, w / 2 - 85, -202, 35, 9, '#E8523A'); ell(g, 0, -176, 62, 10, '#FFFFFF'); };
 })();

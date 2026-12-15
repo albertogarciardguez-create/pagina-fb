@@ -92,15 +92,32 @@ def _tts(story, outdir, voz, aviso=""):
     plano = [f for fs in todas for f in fs]
     k = 0
     log(f"voz: {voz.motor} · {len(plano)} frases")
+    # diálogo entre personajes: "voz": "brayan" en la escena (o una lista, una por oración) + "voces" {nombre: {voz, tono, vel}}
+    reparto, hechas = story.get("voces") or {}, {}
+
+    def de_quien(s, j):
+        q = s.get("voz")
+        return (q[min(j, len(q) - 1)] if isinstance(q, list) else q) or None
+
+    def voz_de(q):
+        r = reparto.get(q)
+        if not r or voz.motor != "edge":  # las demás (kokoro, etc.) usan una sola voz
+            return voz, 1.0
+        if q not in hechas:
+            hechas[q] = voces.crear(dict(story, edge_voz=r.get("voz", story.get("edge_voz")), edge_tono=r.get("tono", "+0Hz")), "edge")
+        return hechas[q], r.get("vel", 1.0)
     for i, s in enumerate(story["scenes"]):
         if s["type"] == "chapter":
             parts.append(np.zeros(int(sr * 0.5), np.float32)); t += 0.5
         sents = []
         for j, f in enumerate(todas[i]):
-            a, sr_a = voz.decir(f, s.get("speed", vel), plano[k - 1] if k else "", plano[k + 1] if k + 1 < len(plano) else "")
+            quien = de_quien(s, j); vz, kv = voz_de(quien)
+            a, sr_a = vz.decir(f, s.get("speed", vel) * kv, plano[k - 1] if k else "", plano[k + 1] if k + 1 < len(plano) else "")
             a = voces.remuestrear(np.asarray(a, np.float32), sr_a, sr)
+            if quien:  # todas las voces al mismo volumen
+                a = a / max(1e-6, float(np.sqrt(np.mean(a ** 2)))) * 0.11
             d = len(a) / sr
-            sents.append({"start": round(t, 3), "end": round(t + d, 3), "text": f})
+            sents.append({"start": round(t, 3), "end": round(t + d, 3), "text": f, **({"quien": quien} if quien else {})})
             parts.append(a)
             t += d
             g = pausa_frase if j + 1 < len(todas[i]) else s.get("gap", pausa_escena + (0.6 if s["type"] == "chapter" else 0))
