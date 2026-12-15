@@ -12,8 +12,12 @@
   },
   "tiktok": {
    "omitido": "faltan secretos: IR_TIKTOK_REFRESH"
+  },
+  "instagram": {
+   "omitido": "faltan secretos: IR_IG_ID"
   }
  },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-14-ir-posadas-por-que-nueve-2d.mp4",
- "actualizado": "2026-12-14 18:01"
+ "actualizado": "2026-12-14 18:26",
+ "estado": "completo"
 }
