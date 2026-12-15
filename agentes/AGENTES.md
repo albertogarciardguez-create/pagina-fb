@@ -24,6 +24,9 @@ Columnas: A Fecha (AAAA-MM-DD) · B Hora (HH:MM, Ciudad Juárez) · C Página (`
 - Nunca pongas tokens ni llaves en el repositorio, en la hoja ni en mensajes. Los secretos viven solo en GitHub.
 - Clona con `git clone --depth 30 https://github.com/albertogarciardguez-create/pagina-fb ~/pagina-fb` (tiempo de espera generoso) y corre `bash setup.sh` antes de generar.
 
+## 🎬 FORMATO DE VIDEO DE IMPULSO REAL (desde el 16 dic 2026, aprobado por Alberto el 15 dic)
+Los videos diarios de Impulso Real son dos: **cómic** a las 12:30 (`"motor": "comic"`) y **plastilina 3D** a las 19:30 (`"motor": "plastilina"`). Reemplazan a la plantilla 2D «personas» solo en Impulso Real; Señor Fútbol no cambia. **Los temas no cambian**: mandan las filas autorizadas de la hoja Temario. La gráfica pasa a las 16:00. Guía: `engine/plastilina/LEEME.md`.
+
 ## 🟧 IMPULSO REAL 2.0 (desde el 14 dic 2026, 07:00) — para Impulso Real manda sobre todo lo de abajo
 
 Alberto emitió el 13 dic el «Mandato permanente de Dirección General · Impulso Real 2.0». **El agente IR sigue `agentes/IR-2.0.md`**: medio digital («Entiende el mundo. Descubre lo que hay detrás.») con dinero, negocios, curiosidades, noticias explicadas e historias; 6 publicaciones diarias en Facebook (07:30, 09:30, 12:30 reel, 15:30, 18:30 reel, 20:30 reel); autorización automática con retención de lo delicado; franquicias; puntaje de temas; control diario en `agentes/ir-control/` y reporte semanal con benchmark los domingos. Del PLAN 8 DIC se conservan la plantilla 2D, las voces, la lista de retención y las reglas de YouTube. Señor Fútbol sigue con `SF-2.0.md`.

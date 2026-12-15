@@ -1,6 +1,6 @@
 # Plastilina 3D y presentador de cómic (Impulso Real, 15 dic 2026)
 
-Estado: **pilotos hechos, pendientes de aprobación de Alberto**. Mientras no los apruebe, el agente diario sigue con el sistema anterior.
+Estado: **aprobado por Alberto el 15 dic 2026** como formato de los videos diarios de Impulso Real, en lugar de la plantilla 2D «personas». Solo cambió el formato: los temas siguen siendo los autorizados en la hoja Temario.
 Respaldo del sistema 2D: rama de git `respaldo-2d-2026-12-15` (volver: `git checkout origin/respaldo-2d-2026-12-15 -- engine agentes`).
 
 ## A. Documental de plastilina (`"motor": "plastilina"`)
@@ -20,6 +20,12 @@ Tiempo medido el 15 dic: 39 min en promedio por parte (máx. 60) a 900 px y 24 m
 
 ## B. Presentador de cómic (`"motor": "comic"`)
 Personaje 2D de cuerpo completo con esqueleto, sincronización labial por palabra, parpadeo y gestos; mueve y señala los gráficos. Se genera en unos 2 min. Esquema en el docstring de `engine/build_comic.py`; ejemplo: `comic/presentador-ia-empleo-2030.json`. Ojo: `{"p": "y"}` toma la primera «y» de la escena; usa `"n"` para otra.
+
+## C. Ritmo diario
+- 12:30 video en cómic (se genera el mismo día). 16:00 gráfica. 19:30 video en plastilina.
+- La plastilina se prepara con un día de anticipación: hoy se sube la historia de mañana (`plastilina/AAAA-MM-DD-ir-<tema>.json`, con la fecha en que se publica) y mañana se revisa el MP4 del release y se sube su `cola/<id>.json`. Así nadie espera el render.
+- Si el MP4 no está listo, el video de las 19:30 se hace en cómic. No se regresa a «personas» sin que Alberto lo pida.
+- No edites un `plastilina/*.json` ya renderizado: cada push a esos archivos vuelve a renderizarlo completo. Los textos para redes van en `cola/<id>.json` (`texto`, `titulo`).
 
 ## Límites
 - La boca de los muñecos de plastilina es aproximada (narra una voz en off); la del presentador sí va sincronizada con cada palabra.

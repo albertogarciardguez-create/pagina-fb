@@ -197,6 +197,17 @@ Imágenes/clips en `anime/img/<carpeta>/tNN.png|mp4` y audios propios en `anime/
 
 ---
 
+# Videos diarios de Impulso Real: plastilina 3D y cómic (desde el 16 dic 2026)
+
+Alberto los aprobó el 15 dic 2026 en lugar de la plantilla 2D «personas» (que sigue vigente en Señor Fútbol). Los temas no cambian: salen de la hoja Temario. Guía única: **`engine/plastilina/LEEME.md`**.
+
+```bash
+python3 engine/build_plastilina.py plastilina/<id>.json --preview   # hoja de revisión; el MP4 lo renderiza plastilina.yml al hacer push
+python3 engine/build_comic.py comic/<id>.json                       # presentador ilustrado, ~2 min
+```
+
+---
+
 # Presentador a cámara de Señor Fútbol (talking head, desde el 15 dic 2026)
 
 `engine/presentador.py presentador/<id>.json`: Alberto habla a cámara (su foto con lipsync de SadTalker, voz edge Jorge) mezclado con gráficos de los posts del día, subtítulos palabra por palabra y la etiqueta «Animación y voz con IA». Instalación: `bash presentador/instalar.sh`. Las fotos de los escenarios están en el Drive de Alberto («SF Presentador») y **no van en git**. Proceso, costos y límites: `presentador/LEEME.md`.
