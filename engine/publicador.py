@@ -368,6 +368,22 @@ def main():
                 comentar(item, est, ks)
         if est.get("estado") in ("completo", "caducado"):
             continue
+        if item.get("solo_render"):  # genera y guarda el MP4/JPG en el release, sin publicar: el agente lo programa por Windsor
+            if est.get("video") or est.get("estado") == "error":
+                continue
+            trabajo = generar = True
+            if revisar:
+                continue
+            try:
+                asegurar_video(item, est)
+            except Exception as e:
+                est["error_video"] = str(e)[-1500:]
+                est["intentos_video"] = est.get("intentos_video", 0) + 1
+                if est["intentos_video"] >= MAX_INTENTOS:
+                    est["estado"] = "error"
+                log("ERROR al generar", item["id"], e)
+            guardar_estado(item["id"], est)
+            continue
         ts = epoch(item["hora"])
         if ahora > ts + CADUCA and not any(r.get("ok") for r in est["redes"].values()):
             est["estado"] = "caducado"

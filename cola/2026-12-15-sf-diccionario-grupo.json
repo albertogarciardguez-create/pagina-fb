@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-15-sf-diccionario-grupo",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-15-sf-diccionario-grupo.json",
+ "hora": "2026-12-15 16:30",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Gráfica 3.0",
+ "serie": "Deportivo La Cuota",
+ "tema": "Diccionario del grupo del equipo",
+ "franquicia": "Deportivo La Cuota",
+ "objetivo": "comentarios",
+ "puntaje_tema": 87,
+ "experimento": "publicación por Windsor"
+}

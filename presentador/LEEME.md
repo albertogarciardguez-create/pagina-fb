@@ -41,8 +41,8 @@ Herramientas revisadas el 15 dic:
    - Orden: gancho a cámara (`plano: cerca`), datos con gráficos `G` (usa los JPG de los posts del día o haz uno con `build_post.py`), opinión o revelación a cámara (`medio`) y cierre con pregunta a cámara (`cerca`).
    - El texto del post termina con «(Video con animación y voz generadas con IA a partir de la imagen de Alberto García.)».
 4. Revisa con `python3 engine/presentador.py <json> --preview` (foto fija, segundos) y con Read de algunos cuadros. Luego render completo: `python3 engine/presentador.py <json>` en segundo plano, sin bloquear el resto de la corrida.
-5. Sube `salida/<id>/<id>.mp4` como `<id>.mp4` al release `cola` (API de subida de GitHub). Crea `cola/estado/<id>.json` con `{"redes": {}, "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/<id>.mp4"}` y `cola/<id>.json` con `"motor": "presentador"`, `"formato": "SF · Presentador"`, `"hora": "AAAA-MM-DD 17:30"`, redes FB, IG, YT y TikTok, franquicia, objetivo, `puntaje_tema` y `"experimento": "presentador vs 2D"`. El publicador baja el MP4 del release y lo programa (en GitHub no se puede renderizar porque no tiene la foto).
-6. Si el render no termina antes de las 17:05, la pieza se pasa a las 20:00 o al día siguiente. Nunca se publica a medias.
+5. Sube solo el MP4 terminado a la rama `videos` (`<id>.mp4`; Alberto lo autorizó el 15 dic) y prográmalo por Windsor con su liga raw. Crea `cola/<id>.json` con `"motor": "presentador"`, `"solo_render": true`, `"formato": "SF · Presentador"`, hora, franquicia, objetivo y puntaje, y `cola/estado/<id>.json` con `video` y `"via": "windsor"`. Detalle en `agentes/AGENTES.md`.
+6. Si el render no termina antes de las 17:30, la pieza se pasa a las 19:00 o al día siguiente. Nunca se publica a medias.
 
 ## Medición (7 días)
 Por cada video: vistas, retención de 3 s, tiempo promedio, % completo, reacciones, comentarios, compartidos, seguidores y costo (hoy $0). Se compara contra el reel 2D del día en `agentes/sf-control/`. El 21 dic se decide si sigue, cambia o se escala.
