@@ -53,3 +53,5 @@ Por cada video: vistas, retención de 3 s, tiempo promedio, % completo, reaccion
 | `2026-12-15-sf-presentador-bicampeon` | podcast | Cruz Azul bicampeón: opinión y debate | Claro Sports, El Financiero, TV Azteca, TUDN |
 | `2026-12-15-sf-presentador-intercontinental` | noticiero | Mamelodi (verdugo del verdugo de Toluca) vs PSG, mié 16 | Al Jazeera, Redgol, Bolavip |
 | `2026-12-15-sf-presentador-femenil-revancha` | pizarra | América golea 4-0 a Pumas; final femenil vs Rayadas, revancha | La Razón, Oncediario, SI, El Financiero, N+ |
+
+**Aviso (15 dic):** mientras corre el lipsync (~46 min por 19 s a cámara) la sesión no debe quedarse esperando una respuesta ni terminar: la máquina se reinicia y se pierde el avance. Si el MP4 de SadTalker ya existe, recompón en segundos con `LIPSYNC_LISTO=<ruta>`.

@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-15-sf-presentador-champions",
+ "pagina": "senorfutbol",
+ "motor": "presentador",
+ "historia": "presentador/2026-12-15-sf-presentador-champions.json",
+ "hora": "2026-12-15 18:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Presentador",
+ "serie": "Presentador a cámara",
+ "tema": "Champions tras la jornada 6: Madrid, Barça y la Premier",
+ "franquicia": "Presentador",
+ "objetivo": "descubrimiento",
+ "puntaje_tema": 85,
+ "calidad": {
+  "total": 85,
+  "gancho": 17,
+  "retencion": 16,
+  "originalidad": 12,
+  "informativo": 14,
+  "interaccion": 9,
+  "audiovisual": 7,
+  "monetizable": 10
+ },
+ "experimento": "presentador vs 2D, por Windsor"
+}

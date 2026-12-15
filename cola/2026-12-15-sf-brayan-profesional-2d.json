@@ -28,5 +28,6 @@
  },
  "riesgos": "ninguno: personajes ficticios, sin escudos, marcas ni jugadores reales; música y efectos generados",
  "costo": "$0",
- "experimento": "primer reel de comedia con diálogos y 5 voces (sin narrador)"
+ "experimento": "primer reel de comedia con diálogos y 5 voces (sin narrador)",
+ "solo_render": true
 }

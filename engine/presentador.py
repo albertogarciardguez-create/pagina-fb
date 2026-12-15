@@ -122,6 +122,10 @@ def subtitulo(d, words, t, resalta):
     piezas = [w[2] for w in grupo]
     anchos = [d.textlength(p, font=f) for p in piezas]
     total = sum(anchos) + 24 * (len(piezas) - 1)
+    if total > W - 100:  # palabras largas: baja la letra para que no se corte en los bordes
+        f = font("Montserrat-ExtraBold.ttf", int(76 * (W - 100) / total) - 1)
+        anchos = [d.textlength(p, font=f) for p in piezas]
+        total = sum(anchos) + 24 * (len(piezas) - 1)
     x, y = (W - total) / 2, 300
     for j, (p, a) in enumerate(zip(piezas, anchos)):
         es_act = g0 + j == i
@@ -150,13 +154,16 @@ def componer(h, tmp, total, st_video, salida):
                            f"-filter_complex \"[1:a][2:a]amix=inputs=2:duration=first:normalize=0[a]\" -map 0:v -map \"[a]\" "
                            f"-c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p -c:a aac -b:a 160k -shortest {salida}",
                            shell=True, stdin=subprocess.PIPE)
+    ult = None
     for s in h["segmentos"]:
         n = int(round(s["dur"] * FPS))
         g = img_grafico(s) if s["t"] == "G" else None
         for k in range(n):
             t = k / FPS
             if s["t"] == "P":
-                fr = next(pv) if pv else foto
+                if pv:  # si al lipsync le faltan unos cuadros al final, se sostiene el último
+                    ult = next(pv, None) or ult
+                fr = ult if pv else foto
                 fr = plano(fr, s.get("plano", "medio"), t / max(s["dur"], 1))
             else:
                 fr = Image.new("RGB", (W, H), (18, 18, 18))
