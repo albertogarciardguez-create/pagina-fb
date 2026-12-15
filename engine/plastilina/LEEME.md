@@ -1,7 +1,7 @@
 # Plastilina 3D y presentador de cómic (Impulso Real, 15 dic 2026)
 
 Estado: **pilotos hechos, pendientes de aprobación de Alberto**. Mientras no los apruebe, el agente diario sigue con el sistema anterior.
-Respaldo del sistema 2D: etiqueta de git `respaldo-2d-2026-12-15` (volver: `git checkout respaldo-2d-2026-12-15 -- engine agentes`).
+Respaldo del sistema 2D: rama de git `respaldo-2d-2026-12-15` (volver: `git checkout origin/respaldo-2d-2026-12-15 -- engine agentes`).
 
 ## A. Documental de plastilina (`"motor": "plastilina"`)
 3D real en Blender 5.3 (paquete `bpy`, gratis), 12 poses por segundo, MP4 1080×1920 a 30 fps.
