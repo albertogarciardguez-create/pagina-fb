@@ -1,0 +1,37 @@
+{
+ "id": "2026-12-15-sf-diccionario-grupo",
+ "pagina": "senorfutbol",
+ "estilo": "editorial",
+ "fondo": "claro",
+ "kicker": "Deportivo La Cuota",
+ "texto": "Diccionario del <em>grupo</em> <em>del</em> <em>equipo</em>",
+ "texto_alto": 330,
+ "texto_max": 150,
+ "n_ancho": 455, "n_tam": 76,
+ "fila_tam": 38,
+ "filas": [
+  {
+   "n": "“Ya voy”",
+   "t": "Se está metiendo a bañar."
+  },
+  {
+   "n": "“Solo un rato”",
+   "t": "Juega todo y no acepta el cambio."
+  },
+  {
+   "n": "“Yo te aviso”",
+   "t": "No va a ir."
+  },
+  {
+   "n": "“El domingo pago”",
+   "t": "No dijo cuál domingo."
+  }
+ ],
+ "pregunta": "¿Qué frase falta?",
+ "post": "Todo lo que se dice en el grupo del equipo… y lo que de verdad significa.\n\nDon Chuy lleva años traduciéndolo.\n\n¿Qué frase falta en el diccionario de tu equipo?",
+ "hashtags": [
+  "#FutbolAmateur",
+  "#FutbolLlanero",
+  "#Futbol7"
+ ]
+}

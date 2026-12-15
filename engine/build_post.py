@@ -140,7 +140,7 @@ def editorial(h):
     for k, fl in enumerate(filas):
         yy = fy0 + k * alto
         d.line([(x0, yy), (W - x0, yy)], fill="#CFCCC2" if claro else "#3A3936", width=3)
-        fs = 128 if sf else 92
+        fs = h.get("n_tam", 128 if sf else 92)  # n_tam: mismo tamaño para todas las filas
         while d.textlength(fl["n"], font=font(tit, fs)) > nw - 30:
             fs -= 4
         d.text((x0, yy + alto / 2 + 2), fl["n"], font=font(tit, fs), fill=tinta, anchor="lm")
