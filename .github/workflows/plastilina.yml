@@ -27,12 +27,14 @@ jobs:
       partes: ${{ steps.l.outputs.partes }}
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 2 }
+        with: { fetch-depth: 0 }
       - id: l
         env:
           PEDIDAS: ${{ inputs.historias }}
+          ANTES: ${{ github.event.before }}
         run: |
-          if [ -n "$PEDIDAS" ]; then F="$PEDIDAS"; else F=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'plastilina/*.json'); fi
+          git cat-file -e "$ANTES^{commit}" 2>/dev/null || ANTES=HEAD~1   # todo lo que trae el push, no solo su último commit
+          if [ -n "$PEDIDAS" ]; then F="$PEDIDAS"; else F=$(git diff --name-only --diff-filter=AM "$ANTES" HEAD -- 'plastilina/*.json'); fi
           python3 - $F <<'P' >> "$GITHUB_OUTPUT"
           import json, os, re, sys
           f = [x for x in sys.argv[1:] if re.fullmatch(r"plastilina/[\w.-]+\.json", x) and os.path.exists(x)]
