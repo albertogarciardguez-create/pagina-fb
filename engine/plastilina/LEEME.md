@@ -22,7 +22,7 @@ Tiempo medido el 15 dic: 39 min en promedio por parte (máx. 60) a 900 px y 24 m
 Personaje 2D de cuerpo completo con esqueleto, sincronización labial por palabra, parpadeo y gestos; mueve y señala los gráficos. Se genera en unos 2 min. Esquema en el docstring de `engine/build_comic.py`; ejemplo: `comic/presentador-ia-empleo-2030.json`. Ojo: `{"p": "y"}` toma la primera «y» de la escena; usa `"n"` para otra.
 
 ## C. Ritmo diario
-- 12:30 video en cómic (se genera el mismo día). 16:00 gráfica. 19:30 video en plastilina.
+- 12:30 video en cómic (se genera el mismo día). 16:00 noticia explicada en cómic (si no hay noticia verificable, gráfica). 19:30 video en plastilina.
 - La plastilina se prepara con un día de anticipación: hoy se sube la historia de mañana (`plastilina/AAAA-MM-DD-ir-<tema>.json`, con la fecha en que se publica) y mañana se revisa el MP4 del release y se sube su `cola/<id>.json`. Así nadie espera el render.
 - Si el MP4 no está listo, el video de las 19:30 se hace en cómic. No se regresa a «personas» sin que Alberto lo pida.
 - No edites un `plastilina/*.json` ya renderizado: cada push a esos archivos vuelve a renderizarlo completo. Los textos para redes van en `cola/<id>.json` (`texto`, `titulo`).

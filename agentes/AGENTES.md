@@ -25,7 +25,7 @@ Columnas: A Fecha (AAAA-MM-DD) · B Hora (HH:MM, Ciudad Juárez) · C Página (`
 - Clona con `git clone --depth 30 https://github.com/albertogarciardguez-create/pagina-fb ~/pagina-fb` (tiempo de espera generoso) y corre `bash setup.sh` antes de generar.
 
 ## 🎬 FORMATO DE VIDEO DE IMPULSO REAL (desde el 16 dic 2026, aprobado por Alberto el 15 dic)
-Los videos diarios de Impulso Real son dos: **cómic** a las 12:30 (`"motor": "comic"`) y **plastilina 3D** a las 19:30 (`"motor": "plastilina"`). Reemplazan a la plantilla 2D «personas» solo en Impulso Real; Señor Fútbol no cambia. **Los temas no cambian**: mandan las filas autorizadas de la hoja Temario. La gráfica pasa a las 16:00. Guía: `engine/plastilina/LEEME.md`.
+Los videos diarios de Impulso Real son dos: **cómic** a las 12:30 (`"motor": "comic"`) y **plastilina 3D** a las 19:30 (`"motor": "plastilina"`). Reemplazan a la plantilla 2D «personas» solo en Impulso Real; Señor Fútbol no cambia. **Los temas no cambian**: mandan las filas autorizadas de la hoja Temario. A las 16:00 va una **noticia explicada** en cómic (pedido de Alberto, 15 dic): un hecho de las últimas 72 h con 2 fuentes y qué significa para la gente; si ese día no hay noticia verificable, va la gráfica. Máximo 3 piezas al día. Guía: `engine/plastilina/LEEME.md`.
 
 ## 🟧 IMPULSO REAL 2.0 (desde el 14 dic 2026, 07:00) — para Impulso Real manda sobre todo lo de abajo
 
