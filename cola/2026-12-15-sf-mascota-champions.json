@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-15-sf-mascota-champions",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-15-sf-mascota-champions.json",
+ "hora": "2026-12-15 18:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Mascota",
+ "serie": "El Señor Fútbol",
+ "personaje": "El Señor Fútbol",
+ "tema": "Champions tras la jornada 6: Madrid, Barça y la Premier",
+ "franquicia": "El Señor Fútbol",
+ "objetivo": "descubrimiento",
+ "puntaje_tema": 89,
+ "calidad": {
+  "total": 89,
+  "gancho": 18,
+  "retencion": 18,
+  "originalidad": 14,
+  "informativo": 13,
+  "interaccion": 8,
+  "audiovisual": 8,
+  "monetizable": 10
+ },
+ "experimento": "mascota con cumbia, por Windsor"
+}

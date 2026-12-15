@@ -208,7 +208,11 @@ python3 engine/build_comic.py comic/<id>.json                       # presentado
 
 ---
 
-# Presentador a cámara de Señor Fútbol (talking head, desde el 15 dic 2026)
+# Presentador de Señor Fútbol: la mascota del logo (desde el 15 dic 2026)
+
+`engine/build_diorama.py diorama/<id>.json` con `"plantilla": "mascota"`: el Señor Fútbol del logo habla, baila y presenta la nota con cumbia. Guía: `presentador/LEEME.md`. Ejemplo: `diorama/2026-12-15-sf-mascota-champions.json`.
+
+## Retirado (no usar): presentador con la foto de Alberto
 
 `engine/presentador.py presentador/<id>.json`: Alberto habla a cámara (su foto con lipsync de SadTalker, voz edge Jorge) mezclado con gráficos de los posts del día, subtítulos palabra por palabra y la etiqueta «Animación y voz con IA». Instalación: `bash presentador/instalar.sh`. Las fotos de los escenarios están en el Drive de Alberto («SF Presentador») y **no van en git**. Proceso, costos y límites: `presentador/LEEME.md`.
 

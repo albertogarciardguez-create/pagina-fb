@@ -1,0 +1,139 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:BB;src:url(fonts/BebasNeue-Regular.ttf)}
+@font-face{font-family:MB;src:url(fonts/Montserrat-ExtraBold.ttf)}
+html,body{margin:0;background:#000}canvas{display:block}
+</style></head><body><canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// Plantilla "mascota" (15 dic 2026, pedido de Alberto): el Señor Fútbol del logo, con brazos y piernas, presenta la nota
+// hablando (la boca sigue el volumen real de la voz: TIMING.env), bailando al ritmo (TIMING.bpm) y con gráficos que brincan.
+// Todo depende del tiempo t: cualquier cuadro se renderiza suelto. Esquema en presentador/LEEME.md.
+const S = window.STORY, T = window.TIMING, W = 1080, H = 1920, g = document.getElementById('c').getContext('2d');
+const cl = (x, a, b) => Math.max(a, Math.min(b, x)), lerp = (a, b, p) => a + (b - a) * p, ease = p => { p = cl(p, 0, 1); return 0.5 - 0.5 * Math.cos(Math.PI * p); };
+const back = p => { p = cl(p, 0, 1); const c = 2.1; return 1 + (c + 1) * Math.pow(p - 1, 3) + c * Math.pow(p - 1, 2); };
+const rnd = n => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+const BT = 60 / (T.bpm || 104), LIMA = '#C4F52B', NEG = '#151515', BL = '#FFFFFF';
+const sceneAt = t => { let i = 0; while (i + 1 < T.cuts.length && t >= T.cuts[i + 1]) i++; return i; };
+const winEnd = i => i + 1 < T.cuts.length ? T.cuts[i + 1] : T.total;
+const tAt = (i, o, def) => { if (!o) return def; if (o.r !== undefined) return T.cuts[i] + o.r; const ss = T.scenes[i].sents, se = ss[Math.min(o.s || 0, ss.length - 1)]; return se.start + (o.at || 0) * (se.end - se.start); };
+const voz = t => { const e = T.env || [], k = t * 30, i = Math.floor(k); return lerp(e[i] || 0, e[i + 1] || 0, k - i); };
+const rr = (x, y, w, h, r, c) => { g.fillStyle = c; g.beginPath(); g.roundRect(x, y, w, h, r); g.fill(); };
+const circ = (x, y, r, c) => { g.fillStyle = c; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); };
+const ell = (x, y, a, b, c, rot) => { g.fillStyle = c; g.beginPath(); g.ellipse(x, y, Math.max(.1, a), Math.max(.1, b), rot || 0, 0, 7); g.fill(); };
+const lin = (x0, y0, x1, y1, w, c) => { g.strokeStyle = c; g.lineWidth = w; g.lineCap = 'round'; g.beginPath(); g.moveTo(x0, y0); g.lineTo(x1, y1); g.stroke(); };
+const txt = (s, x, y, z, c, f, borde) => { g.font = `${f === 'MB' ? 800 : 400} ${z}px ${f || 'BB'}`; g.textAlign = 'center'; g.textBaseline = 'middle'; if (borde) { g.lineJoin = 'round'; g.lineWidth = borde; g.strokeStyle = NEG; g.strokeText(s, x, y); } g.fillStyle = c; g.fillText(s, x, y); };
+
+// ---------- poses: manos y pies respecto al centro del balón (radio 273) ----------
+const P = {
+  jarras: { i: [-345, 130], d: [345, 130], ci: [-430, 10], cd: [430, 10] },
+  saludo: { i: [-345, 130], d: [430, -300], ci: [-430, 10], cd: [470, -40], agita: 1 },
+  arriba: { i: [-420, -330], d: [420, -330], ci: [-470, -60], cd: [470, -60] },
+  senala: { i: [-345, 130], d: [330, -420], ci: [-430, 10], cd: [470, -120] },
+  senala_izq: { i: [-330, -420], d: [345, 130], ci: [-470, -120], cd: [430, 10] },
+  encoger: { i: [-470, -70], d: [470, -70], ci: [-400, 130], cd: [400, 130] },
+  camara: { i: [-345, 130], d: [210, 190], ci: [-430, 10], cd: [440, 210], cerca: 1 },
+  baile: { i: [-390, -60], d: [390, -60], ci: [-440, 90], cd: [440, 90], baila: 1 },
+  sombrero: { i: [-345, 130], d: [250, -330], ci: [-430, 10], cd: [480, -130], quita: 1 },
+};
+const mix = (a, b, p) => { const o = {}; for (const k of ['i', 'd', 'ci', 'cd']) o[k] = [lerp(a[k][0], b[k][0], p), lerp(a[k][1], b[k][1], p)]; for (const k of ['agita', 'baila', 'quita', 'cerca']) o[k] = lerp(a[k] || 0, b[k] || 0, p); return o; };
+const CARA = { normal: { ce: 0, cy: 0, oj: 1 }, picaro: { ce: -.1, cy: 14, oj: .85, gui: 1 }, sorpresa: { ce: .75, cy: 42, oj: 1.3 }, feliz: { ce: .45, cy: 26, oj: 1, risa: 1 }, duda: { ce: .9, cy: 10, oj: .95 }, bravo: { ce: -.25, cy: -6, oj: .95 } };
+
+function guante(x, y, s, dir, dedo) { g.save(); g.translate(x, y); g.scale(s * dir, s);
+  for (const [k, c] of [[9, NEG], [0, BL]]) { if (dedo) { g.save(); g.rotate(-.5); rr(-17 - k, -118 - k, 34 + 2 * k, 100 + 2 * k, 18 + k, c); g.restore(); } else { for (let j = 0; j < 3; j++) { g.save(); g.rotate(-.62 + j * .5); rr(-17 - k, -82 - k, 34 + 2 * k, 60 + 2 * k, 18 + k, c); g.restore(); } }
+    g.save(); g.rotate(-1.75); rr(-15 - k, -70 - k, 30 + 2 * k, 50 + 2 * k, 16 + k, c); g.restore(); circ(0, 0, 47 + k, c); }
+  lin(-20, 12, 20, 12, 6, '#C9C2B4'); g.restore(); }
+function tubo(x0, y0, cx, cy, x1, y1) { for (const [w, c] of [[40, NEG], [0, 0]]) { if (!w) continue; g.strokeStyle = c; g.lineWidth = w; g.lineCap = 'round'; g.beginPath(); g.moveTo(x0, y0); g.quadraticCurveTo(cx, cy, x1, y1); g.stroke(); } }
+function zapato(x, y, dir, rot) { g.save(); g.translate(x, y); g.rotate(rot || 0); g.scale(dir, 1); for (let j = 0; j < 4; j++) rr(-34 + j * 32, 26, 16, 18, 4, NEG);
+  g.fillStyle = NEG; g.beginPath(); g.roundRect(-58, -44, 166, 78, [34, 60, 30, 26]); g.fill(); g.fillStyle = S.zapato || '#FF5A2B'; g.beginPath(); g.roundRect(-48, -34, 146, 58, [26, 50, 22, 18]); g.fill(); lin(6, -20, 34, -6, 7, BL); lin(28, -24, 56, -10, 7, BL); g.restore(); }
+
+function mascota(t, st) {  // st: x, y (centro del balón), s, pose, cara, rot, sq (aplasta), sombrero {dx, dy, rot}, abre
+  const p = st.pose, c = st.cara, v = st.abre, s = st.s, piso = 520;
+  g.save(); g.translate(st.x, st.y); g.scale(s, s);
+  g.save(); g.globalAlpha = .4; ell(0, piso + 46, 330 - st.alto * .3, 34, '#000'); g.restore();
+  // piernas (pies en el piso aunque el cuerpo brinque)
+  const al = -st.alto, pb = piso + Math.min(0, al + (st.alto > 60 ? 60 : st.alto)), pi = [-125 + st.paso * 34, pb - Math.max(0, st.paso) * 46], pd = [125 + st.paso * 34, pb - Math.max(0, -st.paso) * 46];
+  if (!st.bola) { tubo(-110, al + 230, -165, al + 360, pi[0], pi[1] - 34); tubo(110, al + 230, 165, al + 360, pd[0], pd[1] - 34); zapato(pi[0], pi[1], -1, st.paso * .12); zapato(pd[0], pd[1], 1, st.paso * .12); }
+  g.translate(0, al); g.rotate(st.rot); g.scale(1 + st.sq * .5, 1 - st.sq);
+  const ag = Math.sin(t * 13) * 55 * p.agita, bd = Math.sin(t * Math.PI / BT), bi = [p.i[0] - p.baila * 10, p.i[1] + p.baila * bd * 150 - v * 18], d2 = [p.d[0] + ag, p.d[1] - p.baila * bd * 150 - v * 18];
+  if (!st.bola) { tubo(-245, 60, p.ci[0], p.ci[1], bi[0], bi[1]); tubo(245, 60, p.cd[0], p.cd[1], d2[0], d2[1]); }
+  // balón (trazado del logo)
+  circ(0, 0, 273, NEG); circ(0, 0, 247, BL);
+  g.save(); g.beginPath(); g.arc(0, 0, 258, 0, 7); g.clip(); if (st.bola) g.rotate(st.giro);
+  const pol = a => { g.fillStyle = NEG; g.beginPath(); a.forEach(([x, y], k) => k ? g.lineTo(x, y) : g.moveTo(x, y)); g.fill(); };
+  for (const m of [1, -1]) { g.save(); g.scale(m, 1); for (const a of [[-148, -111, -220, -19], [-220, 47, -122, 122], [-94, 122, -58, 179]]) lin(...a, 10, '#C9C2B4'); pol([[-175, -181], [-148, -165], [-68, -203], [-68, -290], [-220, -260]]); pol([[-244, -61], [-220, -47], [-226, 44], [-247, 53], [-290, 53], [-290, -61]]); g.restore(); }
+  pol([[-58, 177], [58, 177], [81, 239], [60, 290], [-60, 290], [-81, 239]]);
+  if (st.bola) { pol([[0, -70], [66, -22], [41, 56], [-41, 56], [-66, -22]]); }
+  g.fillStyle = 'rgba(0,0,0,.07)'; g.beginPath(); g.ellipse(90, 60, 190, 220, .5, -1.2, 1.9); g.fill(); g.restore();
+  if (!st.bola) {
+    // boca: se abre con el volumen de la voz, bajo el bigote
+    const bo = Math.max(v, c.risa ? .28 : 0), bh = 14 + 78 * bo, bw = 46 + 26 * bo + (c.risa ? 18 : 0);
+    if (bo > .04) { g.save(); g.beginPath(); g.ellipse(0, 84 + bh * .42, bw, bh, 0, 0, 7); g.fillStyle = '#5A1216'; g.fill(); g.clip(); ell(0, 84 + bh * 1.2, bw * .8, bh * .55, '#FF6B6B'); rr(-bw, 62, bw * 2, 20 + bh * .16, 6, BL); g.restore(); g.lineWidth = 7; g.strokeStyle = NEG; g.beginPath(); g.ellipse(0, 84 + bh * .42, bw, bh, 0, 0, 7); g.stroke(); }
+    // ojos y cejas
+    const bl = (t % 2.9) < .1 ? .08 : 1, mx = st.mira[0] * 14, my = st.mira[1] * 12;
+    for (const m of [-1, 1]) { const gui = c.gui && m === 1 && (t % 2.2) < .5, ey = -21 + my; if (gui || bl < 1) { g.lineCap = 'round'; g.lineWidth = 12; g.strokeStyle = NEG; g.beginPath(); g.arc(m * 68 + mx, ey + 8, 24, Math.PI * 1.12, Math.PI * 1.88); g.stroke(); } else { ell(m * 68 + mx, ey, 22 * Math.min(1.15, c.oj), 30 * c.oj, NEG); circ(m * 68 + mx + 7, ey - 11, 7, BL); }
+      const inn = -64 - c.cy - v * 12 - c.ce * 26, out = -82 - c.cy - v * 12 + c.ce * 10; lin(m * 32, inn, m * 115, out, 21, NEG); }
+    ell(-140, 30, 26, 15, 'rgba(255,110,110,.45)'); ell(140, 30, 26, 15, 'rgba(255,110,110,.45)');
+    // bigote: puntas que brincan con la voz
+    const q = 10 * v + 5 * Math.sin(t * 7); g.save(); g.translate(0, -v * 9); g.fillStyle = NEG; g.beginPath(); g.moveTo(0, 40); g.bezierCurveTo(35, 9, 100, 14, 140, 39); g.bezierCurveTo(165, 56, 185, 69 - q, 206, 63 - q * 2); g.bezierCurveTo(190, 95 - q, 155, 104, 120, 98); g.bezierCurveTo(80, 91, 50, 74, 0, 76); g.bezierCurveTo(-50, 74, -80, 91, -120, 98); g.bezierCurveTo(-155, 104, -190, 95 - q, -206, 63 - q * 2); g.bezierCurveTo(-185, 69 - q, -165, 56, -140, 39); g.bezierCurveTo(-100, 14, -35, 9, 0, 40); g.fill(); g.restore();
+    if (st.suda) for (let k = 0; k < 3; k++) { const u = (t * 1.4 + k / 3) % 1; g.save(); g.globalAlpha = 1 - u; g.translate((k % 2 ? 1 : -1) * (220 + u * 90), -150 + u * u * 190); g.rotate((k % 2 ? -.6 : .6)); g.fillStyle = '#6FD3FF'; g.beginPath(); g.moveTo(0, -30); g.quadraticCurveTo(22, 4, 0, 16); g.quadraticCurveTo(-22, 4, 0, -30); g.fill(); g.restore(); }
+  }
+  // sombrero
+  const so = st.som; if (so) { g.save(); g.translate(so.dx + p.quita * 190, so.dy - p.quita * 170 - v * 16); g.rotate(so.rot + p.quita * .45);
+    ell(0, -251, 272, 37, NEG, -.156); g.fillStyle = NEG; g.beginPath(); g.moveTo(-151, -270); g.bezierCurveTo(-155, -390, -95, -456, -10, -456); g.bezierCurveTo(68, -456, 120, -395, 141, -300); g.lineTo(140, -290); g.lineTo(-149, -252); g.fill();
+    g.fillStyle = '#F2EFE8'; g.beginPath(); g.moveTo(-151, -290); g.lineTo(133, -334); g.lineTo(140, -308); g.lineTo(-149, -263); g.fill(); ell(0, -243, 272, 30, NEG, -.156);
+    g.strokeStyle = '#4A4A4A'; g.lineWidth = 15; g.lineCap = 'round'; g.beginPath(); g.moveTo(-108, -336); g.bezierCurveTo(-110, -385, -85, -410, -52, -422); g.stroke(); g.restore(); }
+  if (!st.bola) { guante(bi[0], bi[1], 1, -1, st.dedoI); guante(d2[0], d2[1], 1 + .45 * p.cerca, 1, st.dedoD); }
+  g.restore(); }
+
+// ---------- escenario ----------
+const FON = { lima: ['#C4F52B', '#A8DC12', '#1B2A08'], noche: ['#2B2F8F', '#20246E', '#0C0E2C'], blanco: ['#FFFFFF', '#FFE9A8', '#4A3A10'], blaugrana: ['#C8204A', '#1E4FB0', '#140A28'], morado: ['#8B2BE2', '#6A1BB8', '#1C0838'], fiesta: ['#FF8A1F', '#FFC21F', '#4A1C08'] };
+function fondo(t, f, gol) { const [a, b, o] = FON[f] || FON.lima; g.fillStyle = a; g.fillRect(-200, -200, W + 400, H + 400); g.save(); g.translate(540, 1080); g.rotate(t * .16); g.fillStyle = b;
+  for (let k = 0; k < 14; k++) { g.beginPath(); g.moveTo(0, 0); g.arc(0, 0, 1900, k * Math.PI / 7, k * Math.PI / 7 + Math.PI / 14); g.fill(); } g.restore();
+  const gl = g.createRadialGradient(540, 1080, 100, 540, 1080, 900); gl.addColorStop(0, 'rgba(255,255,255,.5)'); gl.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = gl; g.fillRect(0, 0, W, H);
+  // afición que brinca al ritmo
+  for (let fl = 0; fl < 3; fl++) for (let k = -1; k < 12; k++) { const x = k * 100 + (fl % 2) * 50, n = k * 7 + fl * 31, br = Math.abs(Math.sin(t * Math.PI / BT + n)) * 34, y = 1420 + fl * 66 - br; g.fillStyle = o; circ(x, y, 34, o); rr(x - 42, y + 26, 84, 160, 30, o); if (rnd(n) > .45) { lin(x - 34, y + 50, x - 52, y - 44, 17, o); lin(x + 34, y + 50, x + 52, y - 44, 17, o); } if (rnd(n + 3) > .78) { g.save(); g.translate(x + 52, y - 60); g.rotate(Math.sin(t * 8 + n) * .35); lin(0, 0, 0, -84, 7, o); g.fillStyle = k % 2 ? BL : LIMA; g.fillRect(0, -84, 74, 46); g.restore(); } }
+  const gr = g.createLinearGradient(0, 1600, 0, H); gr.addColorStop(0, '#2FA046'); gr.addColorStop(1, '#166B2A'); g.fillStyle = gr; g.beginPath(); g.ellipse(540, 2080, 1150, 500, 0, 0, 7); g.fill(); g.lineWidth = 10; g.strokeStyle = 'rgba(255,255,255,.85)'; g.beginPath(); g.ellipse(540, 2080, 1060, 420, 0, 0, 7); g.stroke(); }
+function confeti(t, n, sem) { for (let k = 0; k < n; k++) { const y = ((rnd(k + sem) * 2100 + t * (330 + 260 * rnd(k + 5))) % 2100) - 90, x = rnd(k + 9) * W + Math.sin(t * 3 + k) * 46; g.save(); g.translate(x, y); g.rotate(t * 5 + k); g.scale(1, Math.sin(t * 7 + k)); g.fillStyle = [LIMA, '#FF5A2B', '#3BA9FF', BL, '#FFD23B', '#FF4B8B'][k % 6]; g.fillRect(-13, -8, 26, 16); g.restore(); } }
+function balon(x, y, r, rot) { g.save(); g.translate(x, y); g.rotate(rot); circ(0, 0, r + 5, NEG); circ(0, 0, r, BL); g.beginPath(); g.arc(0, 0, r, 0, 7); g.clip(); const p = (cx, cy, s) => { g.fillStyle = NEG; g.beginPath(); for (let k = 0; k < 5; k++) { const a = -1.57 + k * 1.2566; g.lineTo(cx + Math.cos(a) * s, cy + Math.sin(a) * s); } g.fill(); }; p(0, 0, r * .4); for (let k = 0; k < 5; k++) { const a = -.94 + k * 1.2566; p(Math.cos(a) * r * .98, Math.sin(a) * r * .98, r * .34); } g.restore(); }
+function camiseta(x, y, s, c, nom, sub, t, on) { g.save(); g.translate(x, y); g.scale(s, s); g.fillStyle = c; g.strokeStyle = NEG; g.lineWidth = 10; g.lineJoin = 'round'; g.beginPath(); g.moveTo(-40, -100); g.lineTo(-84, -86); g.lineTo(-138, -26); g.lineTo(-96, 12); g.lineTo(-80, -6); g.lineTo(-80, 104); g.lineTo(80, 104); g.lineTo(80, -6); g.lineTo(96, 12); g.lineTo(138, -26); g.lineTo(84, -86); g.lineTo(40, -100); g.quadraticCurveTo(0, -62, -40, -100); g.closePath(); g.stroke(); g.fill();
+  txt(sub, 0, 34, 74, BL, 'BB'); g.restore(); txt(nom, x, y + 142 * s, 48 * Math.max(.9, s), BL, 'BB', 13); }
+
+// ---------- gráficos de cada nota (o.k). Todos aparecen con rebote ----------
+const G = {
+  grande(o, t, r) { const p = back(r / .34), z = o.z || 250, pul = 1 + .035 * Math.sin(t * Math.PI * 2 / BT); g.save(); g.translate(o.x || 540, o.y || 560); g.rotate((o.rot || -.05)); g.scale(p * pul, p * pul); txt(o.t, 0, 0, z, o.c || LIMA, 'BB', z * .13); if (o.sub) { g.font = '800 44px MB'; const w = g.measureText(o.sub).width + 54; rr(-w / 2, z * .47, w, 78, 16, NEG); txt(o.sub, 0, z * .47 + 41, 44, BL, 'MB'); } g.restore(); },
+  cuenta(o, t, r) { const q = cl((r - .05) / (o.dur || .9), 0, 1); G.grande({ ...o, t: (o.pre || '') + Math.round(lerp(o.de || 0, o.a, ease(q))) + (o.suf || '') }, t, r); },
+  balones(o, t, r) { for (let k = 0; k < o.n; k++) { const q = r - k * (o.cada || .16); if (q < 0) continue; const x = 540 + (k - (o.n - 1) / 2) * 158, y = (o.y || 800) - Math.abs(Math.sin(q * 6)) * 60 * Math.exp(-q * 1.6) - 10 * Math.sin(t * 6 + k); balon(x, y, 60 * back(q / .25), q * 3); if (q > .2) { const s = back((q - .2) / .2); g.save(); g.translate(x + 40, y + 42); g.scale(s, s); circ(0, 0, 33, '#1FA33C'); g.lineWidth = 11; g.strokeStyle = BL; g.lineCap = 'round'; g.lineJoin = 'round'; g.beginPath(); g.moveTo(-14, 1); g.lineTo(-3, 12); g.lineTo(16, -11); g.stroke(); g.restore(); } } },
+  camisetas(o, t, r) { o.items.forEach((c, k) => { const q = r - k * .13; if (q < 0) return; const arr = k === 0, x = [540, 160, 413, 667, 920][k], y = arr ? 500 : 775, s = (arr ? 1.22 : .78) * back(q / .3); const baja = arr ? 0 : ease((r - 1.6) / .5); g.save(); g.globalAlpha = 1 - .28 * baja; camiseta(x, y + (arr ? Math.sin(t * 7) * 10 : baja * 18), s, arr ? c.c : c.c, c.t, c.p, t); g.restore(); }); },
+  carrera(o, t, r) { const p = ease(r / .9); o.items.forEach((c, k) => { const y = 425 + k * 150, w = lerp(0, c.v / 18 * 820, ease((r - k * .22) / .8)); rr(96, y, 888, 126, 30, 'rgba(0,0,0,.35)'); if (w > 40) rr(96, y, w + 68, 126, 30, c.c); g.save(); g.font = '400 80px BB'; g.textAlign = 'left'; g.textBaseline = 'middle'; g.lineJoin = 'round'; g.lineWidth = 14; g.strokeStyle = NEG; g.strokeText(c.t, 130, y + 68); g.fillStyle = BL; g.fillText(c.t, 130, y + 68); g.restore(); const n = Math.round(c.v * ease((r - k * .22) / .8)); txt(String(n), 900, y + 68, 100, LIMA, 'BB', 15); }); },
+  trofeo(o, t, r) { const s = back(r / .35) * (o.s || 1); g.save(); g.translate(o.x || 540, (o.y || 620) + Math.sin(t * 5) * 14); g.rotate(Math.sin(t * 3) * .09); g.scale(s, s); for (const m of [-1, 1]) { g.lineWidth = 34; g.strokeStyle = NEG; g.beginPath(); g.arc(m * 108, -66, 54, 0, 7); g.stroke(); g.lineWidth = 16; g.strokeStyle = '#FFC21F'; g.stroke(); }
+    g.fillStyle = '#FFC21F'; g.strokeStyle = NEG; g.lineWidth = 12; g.beginPath(); g.moveTo(-112, -150); g.lineTo(112, -150); g.quadraticCurveTo(104, 34, 26, 62); g.lineTo(26, 112); g.lineTo(-26, 112); g.lineTo(-26, 62); g.quadraticCurveTo(-104, 34, -112, -150); g.closePath(); g.stroke(); g.fill(); rr(-92, 106, 184, 54, 12, NEG); rr(-82, 114, 164, 38, 8, '#FF8A1F'); g.save(); g.globalAlpha = .6; rr(-78, -130, 26, 110, 13, BL); g.restore(); txt('?', 8, -54, 150, NEG, 'BB'); g.restore(); },
+  globo(o, t, r) { const p = back(r / .28); g.save(); g.translate(o.x || 540, o.y || 520); g.rotate(o.rot || .03); g.scale(p, p); const z = o.z || 112; g.font = `400 ${z}px BB`; const w = g.measureText(o.t).width + 96, h = z * 1.5; g.fillStyle = NEG; g.beginPath(); g.moveTo(-30, h / 2 - 6); g.lineTo(46, h / 2 - 6); g.lineTo(26, h / 2 + 74); g.fill(); rr(-w / 2 - 10, -h / 2 - 10, w + 20, h + 20, 46, NEG); rr(-w / 2, -h / 2, w, h, 38, o.c || BL); txt(o.t, 0, 8, z, o.ct || NEG, 'BB'); g.restore(); },
+};
+
+// ---------- subtítulos: 1–3 palabras que brincan ----------
+const PAL = {}, norm = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9ñ]/g, '');
+function palabras(i) { if (PAL[i]) return PAL[i]; const out = []; for (const se of T.scenes[i].sents) { const ws = se.text.split(/\s+/).filter(Boolean), tot = ws.reduce((a, w) => a + w.length + 2, 0); let ac = 0, n = 0, gr = []; ws.forEach((w, k) => { const a = se.start + ac / tot * (se.end - se.start); ac += w.length + 2; gr.push({ w, a, b: se.start + ac / tot * (se.end - se.start) }); if (gr.length >= 3 || /[,.!?…:]$/.test(w) || gr.map(x => x.w).join(' ').length > 15 || k === ws.length - 1) { out.push(gr); gr = []; } }); } return PAL[i] = out; }
+function subtitulo(sc, i, t) { const gs = palabras(i); let gr = gs.find((q, k) => t >= q[0].a - .04 && t < (gs[k + 1] ? gs[k + 1][0].a - .04 : q[q.length - 1].b + .35)); if (!gr) return; const cla = new Set((sc.resalta || []).map(norm)), y = sc.subY || 262, p = back((t - gr[0].a + .05) / .2); let z = 118; const med = () => { g.font = `400 ${z}px BB`; return gr.map(w => g.measureText(w.w.toUpperCase()).width); }; let an = med(); while (an.reduce((a, b) => a + b, 0) + 30 * (gr.length - 1) > 930 && z > 60) { z -= 6; an = med(); }
+  const tot = an.reduce((a, b) => a + b, 0) + 30 * (gr.length - 1); g.save(); g.translate(540, y); g.scale(p, p); g.rotate(-.018); let x = -tot / 2; rr(-tot / 2 - 40, -z * .68, tot + 80, z * 1.36, 26, 'rgba(17,17,17,.94)');
+  gr.forEach((w, k) => { const act = t >= w.a && t < w.b + .02, cx = x + an[k] / 2, s = act ? 1.09 : 1; g.save(); g.translate(cx, 7 + (act ? -6 : 0)); g.scale(s, s); txt(w.w.toUpperCase(), 0, 0, z, cla.has(norm(w.w)) ? LIMA : t >= w.a ? BL : '#8A8A8A'); g.restore(); x += an[k] + 30; }); g.restore(); }
+
+function estado(sc, i, t) { let pose = mix(P[sc.pose || 'jarras'], P[sc.pose || 'jarras'], 0), cara = CARA[sc.cara || 'normal'], x = sc.x || 540, y = sc.y || 1170, s = sc.s_ || .93, dD = 0, dI = 0, suda = sc.suda, mira = sc.mira || [0, 0], salto = 0, gira = 0; const nom = [sc.pose]; let np = sc.pose;
+  for (const a of (sc.acc || [])) { const t0 = tAt(i, a, 0); if (t < t0) break; const d = a.dur || .2, p = ease((t - t0) / d); if (a.pose) { pose = mix(pose, P[a.pose], back((t - t0) / (d * 1.4))); np = a.pose; } if (a.cara) cara = CARA[a.cara]; if (a.mira) mira = [lerp(mira[0], a.mira[0], p), lerp(mira[1], a.mira[1], p)]; if (a.x !== undefined) x = lerp(x, a.x, p); if (a.y !== undefined) y = lerp(y, a.y, p); if (a.s_ !== undefined) s = lerp(s, a.s_, p); if (a.suda !== undefined) suda = a.suda;
+    if (a.salto) { const q = (t - t0) / .5; if (q < 1) salto = Math.max(salto, Math.sin(Math.PI * q) * a.salto); } if (a.gira) { const q = cl((t - t0) / .55, 0, 1); gira = ease(q) * Math.PI * 2 * a.gira; } }
+  const f = t / BT, ba = (np === 'baile' ? 1 : .55), bo = Math.abs(Math.sin(f * Math.PI)), v = voz(t);
+  return { x: x + Math.sin(f * Math.PI) * 22 * ba, y, s, pose, cara, mira, suda, abre: v, alto: bo * 34 * ba + salto, rot: Math.sin(f * Math.PI) * .085 * ba + gira, sq: (1 - bo) * .05 * ba - v * .03 - (salto > 5 ? .05 : 0), paso: np === 'baile' ? Math.sin(f * Math.PI) : 0, som: { dx: 0, dy: -bo * 9 - salto * .22, rot: Math.sin(f * Math.PI + .6) * .03 }, dedoD: np === 'senala' || np === 'camara', dedoI: np === 'senala_izq' }; }
+function dibuja(t) { const i = sceneAt(t), sc = S.scenes[i], r = t - T.cuts[i], D = winEnd(i) - T.cuts[i]; g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1;
+  // cámara: golpe de zoom en cada corte y empuje constante
+  let z = 1 + .05 * r / D + .16 * Math.exp(-r * 9), dx = 0, dy = 0; for (const b of (sc.golpes || [])) { const q = t - tAt(i, b, 0); if (q > 0 && q < .45) { z += .07 * Math.exp(-q * 9); dx += Math.sin(q * 90) * 16 * (1 - q / .45); dy += Math.cos(q * 70) * 12 * (1 - q / .45); } }
+  g.save(); g.translate(540 + dx, 1000 + dy); g.scale(z, z); g.translate(-540, -1000); fondo(t, sc.fondo, 0); if (sc.confeti) confeti(t, sc.confeti, i * 100);
+  const gr = (sc.graf || []), capa = c => gr.forEach(o => { if ((o.frente ? 1 : 0) !== c) return; const t0 = tAt(i, o, T.cuts[i]); if (t < t0 || (o.hasta && t > tAt(i, o.hasta, 1e9))) return; G[o.k](o, t, t - t0 + (o.ya ? 2 : 0)); });
+  capa(0); const st = estado(sc, i, t);
+  if (sc.entra === 'rodando' && r < 1.0) { const q = r / .62; if (q < 1) { st.bola = 1; const p = ease(q); st.x = lerp(190, st.x, p); st.giro = -(1 - p) * 12; st.alto = Math.abs(Math.sin(q * 9)) * 110 * (1 - q) - 225; st.som = null; st.rot = 0; } else { const u = (r - .62) / .38; st.alto += Math.sin(Math.PI * cl(u, 0, 1)) * 150; st.som = { dx: 0, dy: -(1 - back(u)) * 700, rot: (1 - cl(u, 0, 1)) * 2.4 }; } }
+  mascota(t, st); capa(1); g.restore();
+  if (r < .16 && i > 0) { g.globalAlpha = .5 * (1 - r / .16); g.fillStyle = BL; g.fillRect(0, 0, W, H); g.globalAlpha = 1; }
+  subtitulo(sc, i, t);
+  if (sc.firma) { const q = back((t - tAt(i, sc.firma, 0)) / .35); if (q > 0) { g.save(); g.translate(540, 1800); g.scale(q, q); rr(-270, -54, 540, 108, 30, NEG); txt('SEÑOR FÚTBOL', 0, 7, 92, LIMA); g.restore(); } } }
+window.render = dibuja; window.frame = t => { dibuja(t); return document.getElementById('c').toDataURL('image/jpeg', .92).split(',')[1]; };
+(async () => { await document.fonts.load('80px BB'); await document.fonts.load('800 40px MB'); window.READY = true; })();
+</script></body></html>

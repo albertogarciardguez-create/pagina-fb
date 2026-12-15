@@ -1,0 +1,544 @@
+{
+ "id": "2026-12-15-sf-mascota-champions",
+ "titulo": "¿Quién para al Madrid?",
+ "serie": "El Señor Fútbol",
+ "plantilla": "mascota",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+10Hz",
+ "voice": "em_alex",
+ "voces": {
+  "grito": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+26Hz",
+   "vel": 1.12
+  },
+  "alegre": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+16Hz",
+   "vel": 1.16
+  },
+  "misterio": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+2Hz",
+   "vel": 1.0
+  },
+  "rapido": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+12Hz",
+   "vel": 1.24
+  }
+ },
+ "speed": 1.12,
+ "pausaFrase": 0.12,
+ "pausaEscena": 0.2,
+ "inicio": 0.75,
+ "cola": 1.9,
+ "bpm": 104,
+ "musica_vol": 2.3,
+ "gancho": "",
+ "sources": [
+  "https://www.excelsior.com.mx/deportes/champions-league-tabla-posiciones-tras-jornada-6-fase-liga-2026",
+  "https://www.elespectador.com/deportes/futbol-mundial/asi-quedo-la-tabla-de-posiciones-de-la-champions-league-tras-la-sexta-fecha/",
+  "https://www.si.com/es-us/uefa-champions-league-2026-27-los-equipos-que-estan-clasificados-directamente-a-octavos-de-final",
+  "https://es.uefa.com/uefachampionsleague/news/02ac-223f7f8cf595-90766f4bf780-1000--octavos-de-final-y-play-offs-eliminatorios-de-la-champio/"
+ ],
+ "scenes": [
+  {
+   "say": "¡Ay, caramba! ¿Quién para al Real Madrid?",
+   "voz": [
+    "grito",
+    "alegre"
+   ],
+   "fondo": "lima",
+   "entra": "rodando",
+   "pose": "arriba",
+   "cara": "sorpresa",
+   "resalta": [
+    "real",
+    "madrid"
+   ],
+   "mus": "cumbia",
+   "acc": [
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "camara",
+     "cara": "picaro"
+    },
+    {
+     "s": 1,
+     "at": 0.6,
+     "pose": "encoger",
+     "cara": "sorpresa",
+     "salto": 90
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "graf": [
+    {
+     "k": "grande",
+     "t": "¿QUIÉN PARA",
+     "z": 230,
+     "y": 330,
+     "c": "#FFFFFF",
+     "ya": true,
+     "r": 0,
+     "hasta": {
+      "r": 0.6
+     }
+    },
+    {
+     "k": "grande",
+     "t": "AL MADRID?",
+     "z": 270,
+     "y": 560,
+     "c": "#FFD23B",
+     "ya": true,
+     "r": 0,
+     "hasta": {
+      "r": 0.6
+     }
+    },
+    {
+     "k": "trofeo",
+     "s": 1,
+     "at": 0.3,
+     "x": 540,
+     "y": 560,
+     "s_": 0.88
+    }
+   ],
+   "sfx": [
+    {
+     "k": "corneta",
+     "s": 0,
+     "at": 0,
+     "d": -0.6,
+     "g": 0.8
+    },
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.3
+    }
+   ]
+  },
+  {
+   "say": "¡Seis partidos, seis triunfos! ¡Dieciocho puntos de dieciocho! ¡Ya está en octavos!",
+   "voz": [
+    "grito",
+    "alegre",
+    "grito"
+   ],
+   "fondo": "noche",
+   "pose": "arriba",
+   "cara": "feliz",
+   "confeti": 40,
+   "resalta": [
+    "seis",
+    "dieciocho",
+    "octavos"
+   ],
+   "mus": "cumbia",
+   "acc": [
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "senala",
+     "cara": "sorpresa",
+     "mira": [
+      0.3,
+      -1
+     ]
+    },
+    {
+     "s": 2,
+     "at": 0,
+     "pose": "baile",
+     "cara": "feliz",
+     "mira": [
+      0,
+      0
+     ],
+     "salto": 60
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0.05
+    },
+    {
+     "s": 2,
+     "at": 0.1
+    }
+   ],
+   "graf": [
+    {
+     "k": "balones",
+     "n": 6,
+     "y": 540,
+     "s": 0,
+     "at": 0.05,
+     "hasta": {
+      "s": 1,
+      "at": 0
+     }
+    },
+    {
+     "k": "cuenta",
+     "a": 18,
+     "suf": " DE 18",
+     "z": 225,
+     "y": 478,
+     "s": 1,
+     "at": 0,
+     "dur": 0.9,
+     "sub": "REAL MADRID",
+     "hasta": {
+      "s": 2,
+      "at": 0
+     }
+    },
+    {
+     "k": "grande",
+     "t": "¡EN OCTAVOS!",
+     "z": 220,
+     "y": 560,
+     "c": "#FFD23B",
+     "s": 2,
+     "at": 0.05
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.1
+    },
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.5
+    },
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.7,
+     "g": 0.8
+    },
+    {
+     "k": "ovacion",
+     "s": 2,
+     "at": 0.2,
+     "g": 0.45
+    }
+   ]
+  },
+  {
+   "say": "¿Y el Barça? Segundo, con quince. ¡Ahí viene, ahí viene! Pero todavía sin boleto directo.",
+   "voz": [
+    "misterio",
+    "alegre",
+    "rapido",
+    "misterio"
+   ],
+   "fondo": "blaugrana",
+   "y": 1200,
+   "s_": 0.88,
+   "pose": "encoger",
+   "cara": "duda",
+   "resalta": [
+    "barça",
+    "segundo",
+    "quince",
+    "boleto"
+   ],
+   "mus": "cumbia",
+   "acc": [
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "senala",
+     "cara": "normal",
+     "mira": [
+      0.4,
+      -1
+     ]
+    },
+    {
+     "s": 2,
+     "at": 0,
+     "pose": "baile",
+     "cara": "feliz",
+     "mira": [
+      0,
+      0
+     ]
+    },
+    {
+     "s": 3,
+     "at": 0,
+     "pose": "jarras",
+     "cara": "duda",
+     "suda": true,
+     "mira": [
+      0,
+      0.3
+     ]
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0.1
+    }
+   ],
+   "graf": [
+    {
+     "k": "carrera",
+     "items": [
+      {
+       "t": "REAL MADRID",
+       "v": 18,
+       "c": "#8C7BE8"
+      },
+      {
+       "t": "BARCELONA",
+       "v": 15,
+       "c": "#E8A020"
+      }
+     ],
+     "s": 1,
+     "at": 0
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0
+    },
+    {
+     "k": "tick",
+     "s": 2,
+     "at": 0.1
+    },
+    {
+     "k": "tick",
+     "s": 2,
+     "at": 0.5
+    },
+    {
+     "k": "resbalon",
+     "s": 3,
+     "at": 0.5,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "¡Y agárrate, Premier! De cinco ingleses, solo el Liverpool está entre los ocho.",
+   "voz": [
+    "grito",
+    "rapido"
+   ],
+   "fondo": "morado",
+   "pose": "senala_izq",
+   "cara": "sorpresa",
+   "resalta": [
+    "premier",
+    "cinco",
+    "liverpool",
+    "ocho"
+   ],
+   "mus": "cumbia",
+   "y": 1310,
+   "s_": 0.7,
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.4,
+     "pose": "arriba",
+     "salto": 80
+    },
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "senala",
+     "cara": "normal",
+     "mira": [
+      0.1,
+      -1
+     ]
+    },
+    {
+     "s": 1,
+     "at": 0.75,
+     "pose": "encoger",
+     "cara": "duda"
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.3
+    }
+   ],
+   "graf": [
+    {
+     "k": "camisetas",
+     "s": 1,
+     "at": 0,
+     "items": [
+      {
+       "t": "LIVERPOOL",
+       "p": "7.º",
+       "c": "#D2202E"
+      },
+      {
+       "t": "ARSENAL",
+       "p": "9.º",
+       "c": "#E05A3A"
+      },
+      {
+       "t": "VILLA",
+       "p": "10.º",
+       "c": "#7A2A4A"
+      },
+      {
+       "t": "CITY",
+       "p": "11.º",
+       "c": "#4FA8E0"
+      },
+      {
+       "t": "UNITED",
+       "p": "20.º",
+       "c": "#A81820"
+      }
+     ]
+    },
+    {
+     "k": "globo",
+     "t": "¡PREMIER!",
+     "y": 590,
+     "z": 200,
+     "c": "#C4F52B",
+     "s": 0,
+     "at": 0.15,
+     "hasta": {
+      "s": 1,
+      "at": 0
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "k": "corneta",
+     "s": 0,
+     "at": 0,
+     "g": 0.8
+    },
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0.78,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Entonces, ¿quién la levanta? ¿Madrid, Barça o un inglés? ¡Te leo, compadre!",
+   "voz": [
+    "alegre",
+    "rapido",
+    "grito"
+   ],
+   "fondo": "fiesta",
+   "pose": "camara",
+   "cara": "picaro",
+   "confeti": 80,
+   "resalta": [
+    "madrid",
+    "barça",
+    "inglés",
+    "compadre"
+   ],
+   "mus": "cumbia",
+   "acc": [
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "baile",
+     "cara": "feliz"
+    },
+    {
+     "s": 2,
+     "at": 0,
+     "pose": "sombrero",
+     "cara": "picaro",
+     "salto": 110
+    },
+    {
+     "s": 2,
+     "at": 1.5,
+     "pose": "baile",
+     "cara": "feliz"
+    }
+   ],
+   "golpes": [
+    {
+     "s": 2,
+     "at": 0
+    }
+   ],
+   "graf": [
+    {
+     "k": "trofeo",
+     "y": 560,
+     "s_": 0.88,
+     "s": 0,
+     "at": 0.2
+    }
+   ],
+   "firma": {
+    "s": 2,
+    "at": 0.4
+   },
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 2,
+     "at": 0,
+     "d": -0.35,
+     "g": 0.5
+    },
+    {
+     "k": "ovacion",
+     "s": 2,
+     "at": 0.9,
+     "g": 0.7
+    }
+   ]
+  }
+ ],
+ "post": "¿Quién para al Real Madrid? 🎩⚽\n\nSeis partidos, seis triunfos y 18 puntos de 18: ya está en octavos de la Champions. El Barcelona viene atrás con 15, pero todavía no amarra su boleto directo. Y de los cinco ingleses, solo el Liverpool (séptimo) está hoy entre los ocho que pasan directo.\n\n¿Quién la levanta: el Madrid, el Barça o un inglés?",
+ "hashtags": [
+  "#ChampionsLeague",
+  "#RealMadrid",
+  "#Barcelona",
+  "#PremierLeague"
+ ],
+ "redes_textos": {
+  "facebook": "¿Quién para al Real Madrid? 🎩⚽\n\nSeis partidos, seis triunfos y 18 puntos de 18: ya está en octavos de la Champions. El Barcelona viene atrás con 15, pero todavía no amarra su boleto directo. Y de los cinco ingleses, solo el Liverpool (séptimo) está hoy entre los ocho que pasan directo.\n\n¿Quién la levanta: el Madrid, el Barça o un inglés?\n\n#ChampionsLeague #RealMadrid #Barcelona #PremierLeague",
+  "tiktok": "¿Quién para al Madrid? 🎩⚽ Seis de seis y ya está en octavos. ¿Madrid, Barça o un inglés? #championsleague #realmadrid #barcelona #premierleague"
+ }
+}

@@ -178,6 +178,9 @@ def sfx_sig(k, rng):
                              + np.sin(2 * np.pi * np.cumsum(190 + 60 * np.sin(2 * np.pi * 13 * x)) / SR) * np.exp(-np.maximum(0, x - 0.08) / 0.2) * (x > 0.08) * 0.35)
     if k == "resbalon":  # silbato de émbolo que cae
         x = xs(0.9); return np.sin(2 * np.pi * np.cumsum(1500 - 1050 * (x / 0.9) ** 1.3 + 14 * np.sin(2 * np.pi * 9 * x)) / SR) * np.minimum(1, x / 0.04) * np.minimum(1, (0.9 - x) / 0.1) * 0.4
+    if k == "corneta":  # corneta de estadio, dos toques
+        x = xs(0.75); on = ((x < 0.2) | (x > 0.3)).astype(float); on = lp(on, 0.004)
+        return sum(np.sin(2 * np.pi * f * h * x) / h for f in (466.2, 587.3) for h in range(1, 8)) * on * np.minimum(1, (0.75 - x) / 0.06) * 0.16
     if k == "grillos":
         x = xs(1.8); return np.sin(2 * np.pi * 4300 * x) * (np.sin(2 * np.pi * 32 * x) > 0) * ((x % 0.6) < 0.3) * 0.22
     if k == "asado":  # chisporroteo de la carne
@@ -241,6 +244,40 @@ def mezcla(story, out, raw, timing):
                     nota(b * bt, f, 0.07, 0.3, (1, .4, .15))
             nota(b * bt, mel[b % 16], 0.11, 0.32, (1, .25, .1)); nota((b + 0.5) * bt, mel[(b * 3 + 5) % 16] if b % 4 == 3 else 0, 0.08, 0.22, (1, .25))
         capas["comedia"] = com
+    if any(sc.get("mus") == "cumbia" for sc in story["scenes"]):  # cumbia original generada: güira, congas, bajo, acordeón y trompetas
+        com = np.zeros(N); bt = 60 / story.get("bpm", 104)
+        bajo = [[65.41, 98.0, 82.41], [87.31, 130.81, 110.0], [98.0, 146.83, 123.47], [65.41, 98.0, 82.41]]
+        ac = [[523.25, 659.25, 783.99], [523.25, 698.46, 880.0], [493.88, 587.33, 783.99], [523.25, 659.25, 783.99]]
+        riff = [[783.99, 880, 783.99, 659.25, 0, 659.25, 783.99, 0], [880, 880, 1046.5, 880, 0, 698.46, 880, 0], [783.99, 987.77, 880, 783.99, 0, 587.33, 698.46, 0], [659.25, 783.99, 659.25, 523.25, 0, 523.25, 587.33, 659.25]]
+
+        def pon(at, s, g):
+            i0 = int(at * SR); n = min(len(s), N - i0)
+            if n > 0 and i0 >= 0:
+                com[i0:i0 + n] += s[:n] * g
+
+        def acord(f, d):  # lengüetas: dos sierras un poco desafinadas
+            y = np.arange(int(d * SR)) / SR
+            return sum(sum(np.sin(2 * np.pi * f * k * det * y) / k for k in range(1, 9)) for det in (0.996, 1.004)) * np.minimum(1, y / 0.012) * np.minimum(1, (d - y) / 0.03)
+        y = np.arange(int(0.07 * SR)) / SR; z = rng.standard_normal(len(y)); gui = (z - lp(z, 0.5)) * np.exp(-y / 0.022); guil = (z - lp(z, 0.5)) * np.exp(-y / 0.05)
+        y = np.arange(int(0.3 * SR)) / SR; conga = lambda f: np.sin(2 * np.pi * np.cumsum(f + f * 0.5 * np.exp(-y / 0.012)) / SR) * np.exp(-y / 0.07)
+        kb2 = bombo(0.3, 52, 90)
+        for b in range(int(total / bt) + 1):
+            a = b * bt; c = (b // 4) % 4; q = b % 4
+            pon(a, kb2, 1.0 if q % 2 == 0 else 0.55)
+            pon(a, guil, 0.5); pon(a + bt / 2, gui, 0.42); pon(a + bt * 0.75, gui, 0.42)
+            pon(a + bt / 2, conga(210), 0.55); pon(a + bt * 0.75, conga(210), 0.4)
+            if q == 3:
+                pon(a + bt / 4, conga(160), 0.5)
+            yb = np.arange(int(bt * 0.85 * SR)) / SR
+            for f, off in ([(bajo[c][0], 0)] if q % 2 == 0 else [(bajo[c][1], 0), (bajo[c][2], bt / 2)]):
+                pon(a + off, _tono(f, yb[:int((bt * 0.85 if not off else bt * 0.42) * SR)], 0, (1, .5, .22, .1)) * np.exp(-yb[:int((bt * 0.85 if not off else bt * 0.42) * SR)] / 0.28), 0.85)
+            for f in ac[c]:
+                pon(a + bt / 2, acord(f / 2, bt * 0.3), 0.075)
+            for h in (0, 1):
+                f = riff[c][(q * 2 + h) % 8]
+                if f:
+                    pon(a + h * bt / 2, acord(f, bt * 0.42), 0.13)
+        capas["cumbia"] = com
     gan = {k: np.zeros(N) for k in capas}
     mask = np.ones(N)
     for i, sc in enumerate(story["scenes"]):
@@ -263,7 +300,7 @@ def mezcla(story, out, raw, timing):
     mus = mus * 0.6 + irfft(rfft(mus, L) * rfft(ir, L), L)[:N] * 0.4
     mus = mus / max(1e-6, np.abs(mus).max()) * mask
     w = int(.08 * SR); ve = np.convolve(np.abs(v), np.ones(w) / w, mode="same")
-    mus = mus * 0.2 * lp(np.where(ve > 0.015, 0.55, 1.0), 0.00025)
+    mus = mus * 0.2 * story.get("musica_vol", 1.0) * lp(np.where(ve > 0.015, 0.55, 1.0), 0.00025)
     f = int(2.0 * SR); mus[-f:] *= np.linspace(1, 0, f)
     sfx = np.zeros(N)
 
@@ -285,6 +322,8 @@ def mezcla(story, out, raw, timing):
                 sa = sc["recorte"].get("selloAt"); add("sello", cuts[i] + (sa * dur if sa is not None else dur * 0.55), 0.7)
         elif sc.get("tipo") == "capitulo":
             add("whoosh", cuts[i] - 0.3)
+        elif i > 0 and story.get("plantilla") == "mascota":
+            add("whoosh", cuts[i] - 0.18, 0.9); add("pop", cuts[i] + 0.1, 0.9)
         elif i > 0 and story.get("plantilla") == "toon":
             add("whoosh", cuts[i] - 0.12, 0.35)
         elif i > 0 and story.get("plantilla") != "cine":
@@ -518,6 +557,11 @@ def main():
     out = os.path.join(ROOT, "salida", story["id"]); os.makedirs(out, exist_ok=True)
     raw, timing = voz(story, path, out)
     timing = eventos(story, timing)
+    if story.get("plantilla") == "mascota":  # volumen de la voz a 30 cuadros por segundo: mueve la boca
+        a, sr = sf.read(raw); a = a if a.ndim == 1 else a.mean(1); n = int(timing["total"] * FPS) + 2; w = sr // FPS
+        e = np.array([np.sqrt(np.mean(a[k * w:(k + 1) * w] ** 2)) if len(a[k * w:(k + 1) * w]) else 0 for k in range(n)])
+        e = np.clip(e / max(1e-6, np.percentile(e[e > 0.004], 92)), 0, 1) ** 0.8; e[e < 0.12] = 0
+        timing["env"], timing["bpm"] = [round(float(x), 3) for x in e], story.get("bpm", 104)
     json.dump(timing, open(os.path.join(out, "timing.json"), "w"), indent=1, ensure_ascii=False)
     log(f"duración: {timing['total']:.1f} s · {len(story['scenes'])} escenas")
     imgs = imagenes(story)

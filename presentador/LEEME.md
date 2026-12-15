@@ -1,3 +1,27 @@
+# Presentador de Señor Fútbol: la mascota del logo (desde el 15 dic 2026, tarde)
+
+**Pedido de Alberto:** «en vez de mi cara y mi foto, cambia a la mascota del logo hablando… algo más alegre, más movido, más sabor». **Ya no se usa su foto ni su cara.** Sale todos los días a las 18:00. Temas: Real Madrid, Barcelona, Champions y Premier; Liga MX máximo 2 de cada 7. Datos con 2 fuentes.
+
+```bash
+python3 engine/build_diorama.py diorama/<id>.json --preview   # y luego sin --preview: ~45 s de render
+```
+Copia `diorama/2026-12-15-sf-mascota-champions.json` (25 s) y cambia guion, gráficos y colores. Cola: `"motor": "diorama"`, `"solo_render": true`, `"formato": "SF · Mascota"`.
+
+**Tono (obligatorio):** alegre y de barrio, nunca de noticiero. Frases de 3 a 9 palabras, exclamaciones, dichos («¡Ay, caramba!», «¡agárrate!», «compadre»). No copies las mismas muletillas cada día. 20–30 s y 4–6 escenas, cada una con otro color, otra pose y otro gráfico. Nada de burlas a personas, apuestas ni escudos.
+
+**Esquema** (`"plantilla": "mascota"`; motor `engine/mascota.html`):
+- Historia: `voces` {nombre: {voz, tono, vel}}; `voz` por escena o lista, una por oración (grito, alegre, misterio, rapido); `bpm` 104; `musica_vol` 2.3; `mus: "cumbia"` (original, generada). La voz debe quedar unos 9 dB o más sobre la música.
+- Escena: `fondo` lima|noche|blanco|blaugrana|morado|fiesta, `entra: "rodando"` (solo la primera: llega como balón y le cae el sombrero), `pose` jarras|saludo|arriba|senala|senala_izq|encoger|camara|baile|sombrero, `cara` normal|picaro|sorpresa|feliz|duda|bravo, `suda`, `confeti` n, `resalta`, `x` `y` `s_` (tamaño), `golpes` [{s, at}] (sacudida), `firma` {s, at}.
+- `acc` [{s, at, pose, cara, mira [x, y], salto px, gira vueltas, suda, x, y, s_}].
+- `graf` [{k, s, at | r, hasta, ya (visible desde el cuadro 0), x, y, z}]: `grande` {t, sub, c}, `cuenta` {de, a, pre, suf, sub}, `balones` {n}, `camisetas` {items [{t, p, c}], la primera va grande}, `carrera` {items [{t, v, c}], base 18}, `trofeo`, `globo` {t, c}.
+- Efectos: corneta, silbato, ovacion, pop, golpe, resbalon, sello, tick.
+- **Portada:** el cuadro 0 lleva el gancho en `grande` con `"ya": true, "r": 0`.
+- Revisa que el sombrero no tape los gráficos y que nada pase de y = 1670, salvo la firma.
+
+---
+
+# Archivo: versión anterior con la foto de Alberto (retirada el 15 dic; no usar)
+
 # Señor Fútbol · Presentador a cámara (talking head)
 
 **Pedido de Alberto (15 dic 2026):** agregar a Señor Fútbol videos con un presentador humano que habla a cámara (noticias, resultados del día y eventos principales). Alberto eligió que el presentador sea **él mismo** (su cara, con su permiso) y probar primero el motor gratuito.
