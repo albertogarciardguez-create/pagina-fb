@@ -1,0 +1,1083 @@
+{
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-2Hz",
+ "voice": "em_alex",
+ "speed": 1.12,
+ "pausaFrase": 0.22,
+ "pausaEscena": 0.25,
+ "inicio": 0.2,
+ "cola": 2.2,
+ "gancho_dur": 2.3,
+ "id": "2026-12-16-sf-cinco-decidieron-final-2d",
+ "titulo": "Los 5 que decidieron la final",
+ "kind": "noticia",
+ "gancho": "El 1 de la final…\n<em>no fue campeón</em>",
+ "post": "El número uno de la final… no fue campeón.\n\n5. Nico Ibáñez: la chilena que decidió la ida (2-1).\n4. José Castillo: gol en la ida y gol en la vuelta.\n3. José Paradela: el gol al arrancar el tiempo extra.\n2. Christian Ebere: el quinto penal, el del título.\n1. Piojo Alvarado: revivió a Chivas con el 3-3 global… y fue el único que falló en los penales.\n\n¿A quién pones tú en el uno?",
+ "hashtags": [
+  "#LigaMX",
+  "#CruzAzul",
+  "#Chivas"
+ ],
+ "sources": [
+  "https://www.nmas.com.mx/deportes/cruz-azul-se-acerca-al-bicampeonato-al-ganarle-al-guadalajara-en-la-final-de-ida/",
+  "https://www.diariodemexico.com/arena-deportiva/cruz-azul-remonta-saca-ventaja-en-final-ida",
+  "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17639233/cruz-azul-campeon-chivas-penales-apertura-2026-final",
+  "https://www.excelsior.com.mx/deportes/chivas-vs-cruz-azul-vivo-sigue-definicion-gran-final-apertura-2026-liga-mx",
+  "verificado 2026-12-16 09:40 (Ciudad Juárez)"
+ ],
+ "redes_textos": {
+  "facebook": "El número uno de la final… no fue campeón.\n\n5. Nico Ibáñez: la chilena que decidió la ida (2-1).\n4. José Castillo: gol en la ida y gol en la vuelta.\n3. José Paradela: el gol al arrancar el tiempo extra.\n2. Christian Ebere: el quinto penal, el del título.\n1. Piojo Alvarado: revivió a Chivas con el 3-3 global… y fue el único que falló en los penales.\n\n¿A quién pones tú en el uno?\n\n#LigaMX #CruzAzul #Chivas",
+  "tiktok": "El número uno de la final no fue campeón. ¿Piojo o Ebere? #ligamx #cruzazul #chivas #futbolmexicano"
+ },
+ "scenes": [
+  {
+   "say": "Cinco nombres decidieron la final… y el número uno no fue campeón.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.9
+   },
+   "resalta": [
+    "cinco",
+    "uno",
+    "no",
+    "campeón"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1060,
+    "z": 1.1
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1110,
+    "z": 1.45
+   },
+   "mus": "foso",
+   "nivel": 1,
+   "actores": [
+    {
+     "id": "a",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#1B3F8F",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B3F8F",
+       "corto": true
+      },
+      "medias": "#1B3F8F",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "rizado"
+      },
+      "piel": "#E2B08A"
+     },
+     "x": 130,
+     "y": 1440,
+     "esc": 0.82,
+     "z": -2,
+     "pose": "brazos_cruzados",
+     "cara": "determinado"
+    },
+    {
+     "id": "b",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#C8102E",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B2A5A",
+       "corto": true
+      },
+      "medias": "#C8102E",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 950,
+     "y": 1440,
+     "esc": 0.82,
+     "z": -2,
+     "pose": "manos_cadera",
+     "cara": "determinado"
+    },
+    {
+     "id": "c",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#1B3F8F",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B3F8F",
+       "corto": true
+      },
+      "medias": "#1B3F8F",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "peinado"
+      },
+      "piel": "#D9A07A"
+     },
+     "x": 325,
+     "y": 1470,
+     "esc": 0.9,
+     "z": -1,
+     "pose": "puno",
+     "cara": "feliz"
+    },
+    {
+     "id": "d",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#1B3F8F",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B3F8F",
+       "corto": true
+      },
+      "medias": "#1B3F8F",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "rapado"
+      },
+      "piel": "#6B4630"
+     },
+     "x": 755,
+     "y": 1470,
+     "esc": 0.9,
+     "z": -1,
+     "pose": "celebrar",
+     "cara": "muyfeliz"
+    },
+    {
+     "id": "e",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#C8102E",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B2A5A",
+       "corto": true
+      },
+      "medias": "#C8102E",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "peinado"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 540,
+     "y": 1530,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "manos_cabeza",
+       "cara": "triste",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0,
+     "g": 0.5
+    },
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Cinco. Nicolás Ibáñez: chilena al ochenta y uno. Y la ida fue de Cruz Azul.",
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "porteriaX": 1300,
+    "puntoX": 1040
+   },
+   "trans": "barrido",
+   "resalta": [
+    "ibáñez",
+    "chilena",
+    "ochenta"
+   ],
+   "cam": {
+    "x": 760,
+    "y": 1040,
+    "z": 1.2
+   },
+   "cam2": {
+    "x": 820,
+    "y": 1090,
+    "z": 1.4
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "balon",
+     "x": 1060,
+     "y": 820,
+     "radio": 26,
+     "capa": "frente",
+     "r": 0.2,
+     "gira": 12,
+     "mov": {
+      "s": 1,
+      "at": 0.18,
+      "x": 870,
+      "y": 1140,
+      "dur": 0.35,
+      "lineal": true
+     },
+     "hasta": {
+      "s": 1,
+      "at": 0.48
+     }
+    },
+    {
+     "k": "balon",
+     "x": 870,
+     "y": 1140,
+     "radio": 26,
+     "capa": "frente",
+     "s": 1,
+     "at": 0.48,
+     "gira": 14,
+     "mov": {
+      "s": 1,
+      "at": 0.48,
+      "x": 1380,
+      "y": 1230,
+      "dur": 0.35,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "i",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#1B3F8F",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B3F8F",
+       "corto": true
+      },
+      "medias": "#1B3F8F",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#E2B08A"
+     },
+     "x": 820,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "carrera_tiro",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "chilena",
+       "cara": "grito",
+       "dur": 0.35
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "y": 1290,
+       "dur": 0.35,
+       "paso": false
+      },
+      {
+       "s": 1,
+       "at": 0.62,
+       "y": 1500,
+       "dur": 0.35,
+       "paso": false
+      },
+      {
+       "s": 1,
+       "at": 0.62,
+       "pose": "sentado_piso",
+       "cara": "feliz",
+       "dur": 0.3
+      },
+      {
+       "s": 2,
+       "at": 0.1,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "dur": 0.3,
+       "v": 0
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "N.º 5",
+     "size": 84,
+     "x": 540,
+     "y": 450,
+     "s": 0,
+     "at": 0,
+     "lleno": true
+    },
+    {
+     "t": "NICO IBÁÑEZ",
+     "size": 52,
+     "x": 540,
+     "y": 580,
+     "s": 0,
+     "at": 0.2,
+     "lleno": true,
+     "col": "#FFFFFF"
+    },
+    {
+     "t": "IDA: CRUZ AZUL 2-1",
+     "x": 540,
+     "y": 1650,
+     "s": 2,
+     "at": 0.1,
+     "lleno": true
+    }
+   ],
+   "lento": {
+    "s": 1,
+    "at": 0.2,
+    "hasta": {
+     "s": 1,
+     "at": 0.6
+    }
+   },
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.8
+    },
+    {
+     "k": "patada",
+     "s": 1,
+     "at": 0.47,
+     "g": 0.8
+    },
+    {
+     "k": "rugido",
+     "s": 1,
+     "at": 0.65,
+     "g": 0.6
+    }
+   ],
+   "camSteps": [
+    {
+     "s": 2,
+     "at": 0,
+     "cam": {
+      "x": 820,
+      "y": 1090,
+      "z": 1.4
+     },
+     "dur": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Cuatro. José Castillo: gol en la ida… y gol en la vuelta.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.9
+   },
+   "trans": "barrido",
+   "resalta": [
+    "castillo",
+    "ida",
+    "vuelta"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1040,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.5
+   },
+   "mus": "foso",
+   "props": [],
+   "actores": [
+    {
+     "id": "c",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#C8102E",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B2A5A",
+       "corto": true
+      },
+      "medias": "#C8102E",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#B97E58"
+     },
+     "x": 540,
+     "y": 1530,
+     "v": 0,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.4,
+       "pose": "puno",
+       "cara": "grito",
+       "salto": 70,
+       "dur": 0.3
+      },
+      {
+       "s": 1,
+       "at": 0.85,
+       "pose": "celebrar",
+       "cara": "grito",
+       "salto": 110,
+       "dur": 0.35
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "N.º 4",
+     "size": 84,
+     "x": 540,
+     "y": 450,
+     "s": 0,
+     "at": 0,
+     "lleno": true
+    },
+    {
+     "t": "JOSÉ CASTILLO",
+     "size": 52,
+     "x": 540,
+     "y": 580,
+     "s": 0,
+     "at": 0.2,
+     "lleno": true,
+     "col": "#FFFFFF"
+    },
+    {
+     "t": "11' DE LA IDA",
+     "x": 330,
+     "y": 1650,
+     "s": 1,
+     "at": 0.45,
+     "lleno": true
+    },
+    {
+     "t": "50' DE LA VUELTA",
+     "x": 740,
+     "y": 1650,
+     "s": 1,
+     "at": 0.85,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.45
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.85
+    },
+    {
+     "k": "rugido",
+     "s": 1,
+     "at": 0.9,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Tres. José Paradela: arrancó el tiempo extra… y otra vez ganaba Cruz Azul.",
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "porteriaX": 1300,
+    "puntoX": 1040
+   },
+   "trans": "barrido",
+   "resalta": [
+    "paradela",
+    "tiempo",
+    "extra"
+   ],
+   "cam": {
+    "x": 880,
+    "y": 1070,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 960,
+    "y": 1120,
+    "z": 1.4
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "balon",
+     "x": 700,
+     "y": 1460,
+     "radio": 24,
+     "capa": "frente",
+     "r": 0.1,
+     "gira": 14,
+     "mov": {
+      "s": 1,
+      "at": 0.1,
+      "x": 1010,
+      "y": 1465,
+      "dur": 0.5,
+      "lineal": true
+     },
+     "hasta": {
+      "s": 1,
+      "at": 0.45
+     }
+    },
+    {
+     "k": "balon",
+     "x": 1010,
+     "y": 1465,
+     "radio": 24,
+     "capa": "frente",
+     "s": 1,
+     "at": 0.45,
+     "gira": 14,
+     "mov": {
+      "s": 1,
+      "at": 0.45,
+      "x": 1390,
+      "y": 1400,
+      "dur": 0.3,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "p",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#1B3F8F",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B3F8F",
+       "corto": true
+      },
+      "medias": "#1B3F8F",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "peinado"
+      },
+      "piel": "#D9A07A"
+     },
+     "x": 720,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "x": 960,
+       "dur": 0.55,
+       "corre": true
+      },
+      {
+       "s": 1,
+       "at": 0.4,
+       "pose": "patear",
+       "dur": 0.2
+      },
+      {
+       "s": 1,
+       "at": 0.65,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "dur": 0.3,
+       "salto": 60,
+       "v": 0
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#2A2F3A",
+       "c2": "#B5E12F"
+      }
+     },
+     "x": 1230,
+     "y": 1500,
+     "v": 0.85,
+     "dir": -1,
+     "pose": "portero_listo",
+     "cara": "asustado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.5,
+       "pose": "manos_cabeza",
+       "cara": "frustrado",
+       "dur": 0.4
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "N.º 3",
+     "size": 84,
+     "x": 540,
+     "y": 450,
+     "s": 0,
+     "at": 0,
+     "lleno": true
+    },
+    {
+     "t": "JOSÉ PARADELA",
+     "size": 52,
+     "x": 540,
+     "y": 580,
+     "s": 0,
+     "at": 0.2,
+     "lleno": true,
+     "col": "#FFFFFF"
+    },
+    {
+     "t": "GLOBAL: CRUZ AZUL 3-2",
+     "x": 540,
+     "y": 1650,
+     "s": 1,
+     "at": 0.7,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 1,
+     "at": 0.45,
+     "g": 0.8
+    },
+    {
+     "k": "rugido",
+     "s": 1,
+     "at": 0.55,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Dos. Christian Ebere: el quinto penal, el del título. Adentro.",
+   "fondo": "porteria_frente",
+   "trans": "fundido",
+   "resalta": [
+    "ebere",
+    "quinto",
+    "título",
+    "adentro"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1050,
+    "z": 1.2
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1120,
+    "z": 1.4
+   },
+   "mus": "foso",
+   "nivel": 1.1,
+   "props": [
+    {
+     "k": "balon",
+     "x": 540,
+     "y": 1690,
+     "radio": 32,
+     "capa": "frente",
+     "r": 0,
+     "gira": 12,
+     "mov": {
+      "s": 2,
+      "at": 0,
+      "x": 310,
+      "y": 1180,
+      "dur": 0.35,
+      "s_": 0.6,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "k",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#2A2F3A",
+       "c2": "#B5E12F"
+      }
+     },
+     "x": 540,
+     "y": 1500,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 2,
+       "at": 0,
+       "pose": "lanzarse_izq",
+       "salto": 80,
+       "dur": 0.4
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "N.º 2",
+     "size": 84,
+     "x": 540,
+     "y": 450,
+     "s": 0,
+     "at": 0,
+     "lleno": true
+    },
+    {
+     "t": "CHRISTIAN EBERE",
+     "size": 52,
+     "x": 540,
+     "y": 580,
+     "s": 0,
+     "at": 0.2,
+     "lleno": true,
+     "col": "#FFFFFF"
+    },
+    {
+     "t": "PENALES: 5-4",
+     "x": 540,
+     "y": 1790,
+     "s": 2,
+     "at": 0.4,
+     "lleno": true
+    }
+   ],
+   "gap": 0.5,
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.5
+    },
+    {
+     "k": "patada",
+     "s": 2,
+     "at": 0,
+     "g": 0.9
+    },
+    {
+     "k": "rugido",
+     "s": 2,
+     "at": 0.35,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "say": "¿Y el uno? El Piojo Alvarado. Al ciento siete revivió a Chivas…",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 1
+   },
+   "trans": "barrido",
+   "resalta": [
+    "uno",
+    "piojo",
+    "alvarado",
+    "revivió"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1040,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1070,
+    "z": 1.6
+   },
+   "mus": "foso",
+   "nivel": 1.15,
+   "props": [],
+   "actores": [
+    {
+     "id": "p",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#C8102E",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B2A5A",
+       "corto": true
+      },
+      "medias": "#C8102E",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "peinado"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 540,
+     "y": 1530,
+     "v": 0,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.15,
+       "pose": "celebrar",
+       "cara": "grito",
+       "salto": 120,
+       "dur": 0.4
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "N.º 1",
+     "size": 84,
+     "x": 540,
+     "y": 450,
+     "s": 1,
+     "at": 0,
+     "lleno": true
+    },
+    {
+     "t": "PIOJO ALVARADO",
+     "size": 52,
+     "x": 540,
+     "y": 580,
+     "s": 1,
+     "at": 0.2,
+     "lleno": true,
+     "col": "#FFFFFF"
+    },
+    {
+     "t": "GLOBAL 3-3",
+     "x": 540,
+     "y": 1650,
+     "s": 2,
+     "at": 0.4,
+     "lleno": true
+    }
+   ],
+   "flash": {
+    "s": 2,
+    "at": 0.15
+   },
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0,
+     "g": 0.8
+    },
+    {
+     "k": "rugido",
+     "s": 2,
+     "at": 0.15,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "y en los penales… fue el único que falló.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.2
+   },
+   "trans": "corte",
+   "resalta": [
+    "único",
+    "falló"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.5
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1040,
+    "z": 2.1
+   },
+   "mus": "no",
+   "corte": true,
+   "actores": [
+    {
+     "id": "p",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#C8102E",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B2A5A",
+       "corto": true
+      },
+      "medias": "#C8102E",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "peinado"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 540,
+     "y": 1530,
+     "v": 0,
+     "pose": "manos_cabeza",
+     "cara": "triste",
+     "mira": [
+      0,
+      0.6
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "manos_cadera",
+       "cara": "frustrado",
+       "mira": [
+        -0.5,
+        0.6
+       ],
+       "dur": 0.4
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "CHIVAS 4 DE 5 · CRUZ AZUL 5 DE 5",
+     "x": 540,
+     "y": 1580,
+     "size": 34,
+     "s": 0,
+     "at": 0.65,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.55,
+     "g": 0.9
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "say": "¿A quién pones en el uno? ¿Al Piojo… o a Ebere?",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Quién es",
+    "tu número uno?"
+   ],
+   "opts": [
+    "EL PIOJO",
+    "EBERE"
+   ]
+  }
+ ]
+}

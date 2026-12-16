@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-16-sf-reglamento-cascarita",
+ "pagina": "senorfutbol",
+ "estilo": "editorial",
+ "fondo": "negro",
+ "ilustracion": "porteria_calle",
+ "marco": [80, 1000, 160, 610],
+ "kicker": "Cascarita de la cuadra",
+ "texto": "Reglamento oficial de la <em>cascarita</em>",
+ "texto_x": 175,
+ "texto_y": 232,
+ "texto_ancho": 730,
+ "texto_alto": 330,
+ "texto_max": 150,
+ "filas_y": 650,
+ "n_ancho": 470,
+ "n_tam": 72,
+ "fila_tam": 37,
+ "filas": [
+  {"n": "¡Carro!", "t": "Tiempo fuera oficial."},
+  {"n": "Travesaño", "t": "Imaginario. Se discute a gritos."},
+  {"n": "Dueño del balón", "t": "Juega todo. Si se enoja, se acaba."},
+  {"n": "Último gol gana", "t": "Aunque vayan 14 a 3."}
+ ],
+ "pregunta": "¿Qué regla había en tu cuadra?",
+ "post": "Nadie lo escribió, pero todos nos lo sabíamos.\n\nDos ladrillos, un balón medio ponchado y el reglamento más serio del mundo: el de la cuadra.\n\n¿Qué regla había en tu calle que nadie más entendía?",
+ "hashtags": ["#Cascarita", "#FutbolCallejero", "#FutbolLlanero"]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-16-sf-mascota-united",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-16-sf-mascota-united.json",
+ "hora": "2026-12-16 18:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Mascota",
+ "serie": "El Señor Fútbol",
+ "franquicia": "El Señor Fútbol",
+ "personaje": "El Señor Fútbol",
+ "tema": "Manchester United en descenso: 19.º, 2 triunfos en 15, y el domingo visita al líder Arsenal",
+ "objetivo": "descubrimiento",
+ "puntaje_tema": 88,
+ "calidad": {
+  "total": 88,
+  "gancho": 19,
+  "retencion": 17,
+  "originalidad": 14,
+  "comico_emocional_o_informativo": 13,
+  "interaccion": 8,
+  "audiovisual": 8,
+  "monetizable": 9
+ },
+ "costo": "$0",
+ "experimento": "gancho de humor + titular que se queda 3 s"
+}

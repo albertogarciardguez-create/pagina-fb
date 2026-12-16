@@ -302,8 +302,14 @@ P2.objetoMano = function (g, k, t, dir) {
   else if (k === 'libreta') { g.save(); g.rotate(-0.12 * dir); rect2(g, -34, -52, 68, 84, '#2E5E4E'); g.fillStyle = '#FBF7EA'; g.fillRect(-27, -45, 54, 70); for (let j = 0; j < 5; j++) seg(g, -20, -34 + j * 12, 18 - (j % 2) * 10, -34 + j * 12, 3, '#7A8490'); g.restore(); }  // Don Chuy
   else if (k === 'pinzas') { seg(g, 0, 0, 26 * dir, -78, 7, '#C9CED6'); seg(g, 0, 0, 10 * dir, -84, 7, '#9AA1AD'); }  // Memo
   else if (k === 'taco') { g.save(); g.rotate(0.5 * dir); g.fillStyle = '#F2C14E'; g.beginPath(); g.roundRect(-18, -14, 58, 24, 10); g.fill(); for (let j = 0; j < 3; j++) rect2(g, -12 + j * 17, 8, 8, 9, '#2A2A2E'); g.restore(); }  // zapato en la mano (Toño)
+  else if (k === 'zapato_dorado') { g.save(); g.translate(2 * dir, -30); g.rotate(-1.5 * dir); g.scale(dir * 1.1, -1.1); zapatoF(g, '#F2B92E'); g.restore(); }  // Brayan: el taco como teléfono (16 dic)
+  else if (k === 'tacos_colgados') { g.save(); const m = Math.sin(t * 4) * 0.12; for (const [s1, dy] of [[-1, 96], [1, 122]]) { g.save(); g.rotate(m * s1 + s1 * 0.16); seg(g, 0, 0, 0, dy - 34, 4, '#F4F1EA'); g.translate(-8, dy); g.rotate(0.5 * s1); g.scale(1.25, 1.25); zapatoF(g, '#F2B92E'); g.restore(); } g.restore(); }  // prenda de Don Chuy (16 dic)
   else if (k === 'taza') { g.fillStyle = '#F4F1EA'; g.beginPath(); g.roundRect(-14, -30, 28, 34, 5); g.fill(); }
 };
+function zapatoF(g, c) {  // taco de futbol de lado: cuello, empeine, punta, agujetas, suela y tachones
+  g.fillStyle = c; g.beginPath(); g.moveTo(-34, -34); g.quadraticCurveTo(-20, -28, -6, -34); g.quadraticCurveTo(8, -14, 34, -10); g.quadraticCurveTo(54, -4, 50, 12); g.lineTo(-34, 12); g.quadraticCurveTo(-44, -10, -34, -34); g.fill();
+  g.strokeStyle = '#B9801A'; g.lineWidth = 3; g.stroke(); rect2(g, -38, 9, 90, 7, '#2A2A2E'); for (const x of [-32, -12, 14, 34]) { g.fillStyle = '#2A2A2E'; g.fillRect(x, 14, 9, 10); }
+  for (let j = 0; j < 3; j++) seg(g, 0 + j * 9, -24 + j * 5, 8 + j * 9, -30 + j * 6, 3.5, '#FFFFFF'); }
 function rect2(g, x, y, w, h, c) { g.fillStyle = c; g.beginPath(); g.roundRect(x, y, w, h, 10); g.fill(); }
 P2.pelota = function (g, x, y, r) { circ(g, x, y, r, '#F7F5EE'); g.strokeStyle = '#D9452B'; g.lineWidth = 2; g.beginPath(); g.arc(x - r * 1.25, y, r * 0.95, -0.7, 0.7); g.stroke(); g.beginPath(); g.arc(x + r * 1.25, y, r * 0.95, Math.PI - 0.7, Math.PI + 0.7); g.stroke(); };
 P2.balon = function (g, x, y, r, t, spin) { g.save(); g.translate(x, y); g.rotate(spin || 0); circ(g, 0, 0, r, '#F7F7F2'); g.fillStyle = '#1A1A1A';

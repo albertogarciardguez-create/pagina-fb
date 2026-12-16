@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-16-sf-cuadricula-raul",
+ "pagina": "senorfutbol",
+ "motor": "reel",
+ "historia": "stories/2026-12-16-b-cuadricula-raul.json",
+ "hora": "2026-12-16 16:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Cuadrícula",
+ "serie": "Plan anterior",
+ "franquicia": "Plan anterior",
+ "tema": "Cuadrícula #2 con Raúl Jiménez: América, Pumas y Santos vs Premier, LaLiga y Mundial",
+ "objetivo": "comentarios",
+ "puntaje_tema": 85,
+ "calidad": {
+  "total": 85,
+  "gancho": 17,
+  "retencion": 16,
+  "originalidad": 13,
+  "comico_emocional_o_informativo": 12,
+  "interaccion": 10,
+  "audiovisual": 8,
+  "monetizable": 9
+ },
+ "costo": "$0",
+ "experimento": "juego publicado por Windsor, sin link del juego"
+}

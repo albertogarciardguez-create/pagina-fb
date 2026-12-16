@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-16-sf-cinco-decidieron-final-2d",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-16-sf-cinco-decidieron-final-2d.json",
+ "hora": "2026-12-16 14:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Noticia 2D",
+ "serie": "Plan anterior",
+ "franquicia": "Plan anterior",
+ "tema": "Los 5 que decidieron la final (Toluca eliminado: cambio previsto por Alberto)",
+ "objetivo": "comentarios",
+ "puntaje_tema": 85,
+ "calidad": {
+  "total": 85,
+  "gancho": 18,
+  "retencion": 16,
+  "originalidad": 12,
+  "comico_emocional_o_informativo": 13,
+  "interaccion": 9,
+  "audiovisual": 8,
+  "monetizable": 9
+ },
+ "costo": "$0",
+ "experimento": "plan anterior publicado por Windsor: ¿llega a las mismas ~230 personas?"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-16-sf-reglamento-cascarita",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-16-sf-reglamento-cascarita.json",
+ "hora": "2026-12-16 12:30",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Gráfica 3.0",
+ "serie": "Nostalgia de barrio",
+ "franquicia": "Nostalgia de barrio",
+ "tema": "Reglamento oficial de la cascarita",
+ "objetivo": "comentarios",
+ "puntaje_tema": 87,
+ "calidad": {
+  "total": 87,
+  "gancho": 17,
+  "retencion": 17,
+  "originalidad": 14,
+  "comico_emocional_o_informativo": 14,
+  "interaccion": 10,
+  "audiovisual": 8,
+  "monetizable": 7
+ },
+ "costo": "$0",
+ "experimento": "nostalgia y composición nueva (titular dentro de la portería de ladrillos)"
+}

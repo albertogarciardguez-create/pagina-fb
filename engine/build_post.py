@@ -18,6 +18,7 @@ Esquema (posts/<id>.json):
                 {"titulo": "...", "grupos": [...]}],  # opcional: dos listas bajo el texto (alto del texto: "alto_texto")
    "estilo": "editorial", "fondo": "negro" | "claro", "ilustracion": "luna", "filas": [{"n": "1/3", "t": "texto corto"}], "fuente": "…",
         # SF 3.0: con "pagina": "senorfutbol" sale en Bebas Neue, negro/blanco cálido y verde lima, con la mascota en la banda
+        # "ilustracion": "porteria_calle" + "marco" [x0, x1, y0, y1] + "texto_x": el titular va dentro de una portería de ladrillos (16 dic)
         # IR 3.0 (15 dic 2026): infografía editorial minimalista (#111111, #FF6D19, #F2F1EB); "texto" = titular, máx. 4 filas
    "post": "texto del post con pregunta 👇", "hashtags": ["#..."], "sources": ["https://..."]}
 Formato 1080×1350 (4:5, el que más ocupa en el feed). Sin fotos, escudos ni logos de terceros.
@@ -118,6 +119,26 @@ def editorial(h):
                 d.arc([(cx - R) * S, (cy - R) * S, (cx + R) * S, (cy + R) * S], k * 7.5, k * 7.5 + 7.5, fill=acc, width=6 * S)
         for x, y, r in [(-70, -40, 36), (50, 30, 46), (-40, 90, 22), (80, -80, 18)]:
             d.ellipse([(cx + x - r) * S, (cy + y - r) * S, (cx + x + r) * S, (cy + y + r) * S], outline="#3A3936", width=4 * S)
+    if h.get("ilustracion") == "porteria_calle":  # cascarita: dos ladrillos y la portería imaginaria punteada alrededor del titular
+        gx0, gx1, gy0, gy1 = h.get("marco", [80, 1000, 180, 600])
+        for (ax, ay), (bx, by) in [((gx0 + 40, gy1 - 60), (gx0 + 40, gy0)), ((gx0 + 40, gy0), (gx1 - 40, gy0)), ((gx1 - 40, gy0), (gx1 - 40, gy1 - 60))]:
+            n = int(math.hypot(bx - ax, by - ay) // 34)
+            for k in range(n):
+                if k % 2 == 0:
+                    d.line([((ax + (bx - ax) * k / n) * S, (ay + (by - ay) * k / n) * S), ((ax + (bx - ax) * (k + 1) / n) * S, (ay + (by - ay) * (k + 1) / n) * S)], fill=acc, width=9 * S)
+        for cx in (gx0 + 40, gx1 - 40):
+            d.rounded_rectangle([(cx - 62) * S, (gy1 - 52) * S, (cx + 62) * S, (gy1 + 6) * S], 8 * S, fill="#C4552D")
+            for q in (-30, 0, 30):
+                d.ellipse([(cx + q - 8) * S, (gy1 - 31) * S, (cx + q + 8) * S, (gy1 - 15) * S], fill="#7E2F16")
+        d.line([(0, (gy1 + 8) * S), (W * S, (gy1 + 8) * S)], fill="#5A5852", width=4 * S)
+        bx, by, R = gx1 - 190, gy1 - 34, 40  # balón
+        d.ellipse([(bx - R) * S, (by - R) * S, (bx + R) * S, (by + R) * S], fill="#F2F1EB")
+        pent = [(bx + 17 * math.cos(math.radians(a - 90)), by + 17 * math.sin(math.radians(a - 90))) for a in range(0, 360, 72)]
+        d.polygon([(x * S, y * S) for x, y in pent], fill="#111111")
+        for x, y in pent:
+            ux, uy = (x - bx) / 17, (y - by) / 17
+            d.line([(x * S, y * S), ((bx + ux * 31) * S, (by + uy * 31) * S)], fill="#111111", width=4 * S)
+            d.ellipse([(bx + ux * 34 - 6) * S, (by + uy * 34 - 6) * S, (bx + ux * 34 + 6) * S, (by + uy * 34 + 6) * S], fill="#111111")
     im = im.resize((W, H), Image.LANCZOS)
     d = ImageDraw.Draw(im)
     x0 = 80
@@ -126,7 +147,7 @@ def editorial(h):
     y = h.get("texto_y", 150)
     f, s, lineas, sp = ajustar(d, tokens(h["texto"]), h.get("texto_ancho", W - 160), h.get("texto_alto", 420), h.get("texto_max", 150 if sf else 84), 48, tit)
     for ln in lineas:
-        x = x0
+        x = h.get("texto_x", x0)
         for w, em, lw in ln:
             if em and sf and claro:
                 d.rectangle([x - 10, y + s * 0.02, x + lw + 10, y + s * 1.06], fill=acc)

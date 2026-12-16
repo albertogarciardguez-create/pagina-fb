@@ -1,0 +1,883 @@
+{
+ "id": "2026-12-16-sf-nunca-paga-cuota-2d",
+ "titulo": "El que nunca paga la cuota",
+ "serie": "Deportivo La Cuota",
+ "episodio": 2,
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "acento": "#C4F52B",
+ "elenco": "la-cuota",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.1,
+ "pausaFrase": 0.18,
+ "pausaEscena": 0.3,
+ "inicio": 0.15,
+ "cola": 1.8,
+ "gancho": "El que <em>nunca paga</em>\nla cuota",
+ "gancho_dur": 1.9,
+ "post": "«Te la paso en la quincena», dijo. Nunca aclaró de qué año.\n\nDon Chuy ya cerró la libreta: los tacos dorados de Brayan se quedan de garantía hasta que pague.\n\n¿Cuántas quincenas te debe el de tu equipo?",
+ "hashtags": [
+  "#FutbolAmateur",
+  "#FutbolLlanero",
+  "#Futbol7",
+  "#DeportivoLaCuota"
+ ],
+ "redes_textos": {
+  "facebook": "«Te la paso en la quincena», dijo. Nunca aclaró de qué año.\n\nDon Chuy ya cerró la libreta: los tacos dorados de Brayan se quedan de garantía hasta que pague.\n\n¿Cuántas quincenas te debe el de tu equipo?\n\n#FutbolAmateur #FutbolLlanero #Futbol7 #DeportivoLaCuota",
+  "tiktok": "Contestó el zapato para no pagar la cuota 😅 ¿Quién es el que nunca paga en tu equipo? #futbolamateur #futbolllanero #humorfutbolero #futbol7"
+ },
+ "sources": [],
+ "nota": "Piloto SF-2 del Mandato 3.0. Comedia original con personajes ficticios: sin jugadores, clubes ni marcas reales.",
+ "scenes": [
+  {
+   "say": "¿Y la cuota, campeón?",
+   "voz": "chuy",
+   "fondo": "llano",
+   "ambiente": "llano",
+   "vineta": 0.22,
+   "fondoOpc": {
+    "luz": "dia",
+    "solX": 220
+   },
+   "subY": 1580,
+   "subFondo": true,
+   "resalta": [
+    "cuota"
+   ],
+   "cam": {
+    "x": 520,
+    "y": 1060,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 500,
+    "y": 1080,
+    "z": 1.55
+   },
+   "mus": "comedia",
+   "nivel": 1,
+   "actores": [
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 880,
+     "y": 1360,
+     "esc": 0.6,
+     "z": -2,
+     "pose": "relajado",
+     "cara": "cansado",
+     "mira": [
+      -0.7,
+      0
+     ]
+    },
+    {
+     "id": "c",
+     "p": "chuy",
+     "x": 290,
+     "y": 1530,
+     "v": 0.3,
+     "dir": 1,
+     "pose": "anotar",
+     "cara": "determinado",
+     "obj": "libreta",
+     "mira": [
+      0.9,
+      0
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "pose": "jarras",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 690,
+     "y": 1550,
+     "v": 0.2,
+     "dir": 1,
+     "pose": "celebrar",
+     "cara": "muyfeliz",
+     "mira": [
+      0.6,
+      -0.3
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.45,
+       "pose": "relajado",
+       "cara": "asustado",
+       "mira": [
+        -0.9,
+        0
+       ],
+       "dur": 0.12,
+       "salto": 55
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 0,
+     "at": 0,
+     "g": 0.4
+    },
+    {
+     "k": "resbalon",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.7
+    }
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "¡Te la paso en la quincena, Don Chuy!",
+   "voz": "brayan",
+   "fondo": "llano",
+   "ambiente": "llano",
+   "vineta": 0.22,
+   "fondoOpc": {
+    "luz": "dia"
+   },
+   "resalta": [
+    "quincena"
+   ],
+   "trans": "corte",
+   "cam": {
+    "x": 620,
+    "y": 1090,
+    "z": 1.6
+   },
+   "cam2": {
+    "x": 620,
+    "y": 1075,
+    "z": 1.85
+   },
+   "mus": "comedia",
+   "actores": [
+    {
+     "id": "t",
+     "p": "tacho",
+     "x": 370,
+     "y": 1430,
+     "esc": 0.8,
+     "z": -2,
+     "pose": "brazos_cruzados",
+     "cara": "enojado",
+     "mira": [
+      0.9,
+      0
+     ]
+    },
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 620,
+     "y": 1540,
+     "pose": "reclamar",
+     "cara": "muyfeliz",
+     "mira": [
+      -0.6,
+      0
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "pose": "puno",
+       "cara": "feliz",
+       "mira": [
+        0,
+        0
+       ],
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "gap": 0.15
+  },
+  {
+   "say": "Esa quincena… era de dos mil veinticuatro.",
+   "voz": "chuy",
+   "fondo": "llano",
+   "ambiente": "llano",
+   "vineta": 0.22,
+   "fondoOpc": {
+    "luz": "dia",
+    "solX": 220
+   },
+   "resalta": [
+    "dos",
+    "mil",
+    "veinticuatro"
+   ],
+   "trans": "corte",
+   "cam": {
+    "x": 430,
+    "y": 1110,
+    "z": 1.6
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.35,
+     "cam": {
+      "x": 430,
+      "y": 1070,
+      "z": 2.0
+     },
+     "dur": 0.4
+    }
+   ],
+   "mus": "comedia",
+   "corte": true,
+   "actores": [
+    {
+     "id": "c",
+     "p": "chuy",
+     "x": 430,
+     "y": 1530,
+     "pose": "anotar",
+     "cara": "concentrado",
+     "obj": "libreta",
+     "mira": [
+      0,
+      0.8
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.4,
+       "cara": "enojado",
+       "mira": [
+        0.6,
+        -0.1
+       ],
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "DEBE: 2024 · 2025 · 2026",
+     "s": 0,
+     "at": 0.6,
+     "x": 430,
+     "y": 1640,
+     "size": 42,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.05,
+     "g": 0.9
+    },
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.25,
+     "g": 0.8
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 1.0,
+     "g": 0.8
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "¿Bueno? ¿Bueno? ¡Se corta, se corta!",
+   "voz": "brayan",
+   "fondo": "llano",
+   "ambiente": "llano",
+   "vineta": 0.22,
+   "fondoOpc": {
+    "luz": "dia"
+   },
+   "resalta": [
+    "bueno",
+    "corta"
+   ],
+   "trans": "corte",
+   "cam": {
+    "x": 560,
+    "y": 1090,
+    "z": 1.5
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1060,
+    "z": 2.05
+   },
+   "mus": "comedia",
+   "actores": [
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 560,
+     "y": 1540,
+     "pose": "relajado",
+     "cara": "asustado",
+     "mira": [
+      -0.8,
+      0
+     ],
+     "acc": [
+      {
+       "r": 0.05,
+       "pose": {
+        "ad": [
+         0.5,
+         2.85
+        ],
+        "ai": [
+         0.12,
+         0.08
+        ],
+        "hd": 0.1
+       },
+       "obj": "zapato_dorado",
+       "cara": "preocupado",
+       "mira": [
+        0.7,
+        -0.3
+       ],
+       "dur": 0.18
+      },
+      {
+       "s": 2,
+       "at": 0,
+       "cara": "grito",
+       "mira": [
+        0.3,
+        -0.6
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0,
+     "g": 0.6
+    }
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Brayan… eso es un zapato.",
+   "voz": "tacho",
+   "fondo": "llano",
+   "ambiente": "llano",
+   "vineta": 0.22,
+   "fondoOpc": {
+    "luz": "dia",
+    "solX": 220
+   },
+   "resalta": [
+    "zapato"
+   ],
+   "trans": "corte",
+   "cam": {
+    "x": 500,
+    "y": 1110,
+    "z": 1.35
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.8,
+     "cam": {
+      "x": 700,
+      "y": 1010,
+      "z": 2.2
+     },
+     "dur": 0.35
+    }
+   ],
+   "mus": "no",
+   "actores": [
+    {
+     "id": "t",
+     "p": "tacho",
+     "x": 300,
+     "y": 1520,
+     "v": 0.2,
+     "dir": 1,
+     "pose": "brazos_cruzados",
+     "cara": "neutral",
+     "mira": [
+      0.9,
+      0
+     ]
+    },
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 700,
+     "y": 1540,
+     "pose": {
+      "ad": [
+       0.5,
+       2.85
+      ],
+      "ai": [
+       0.12,
+       0.08
+      ],
+      "hd": 0.1
+     },
+     "obj": "zapato_dorado",
+     "cara": "feliz",
+     "mira": [
+      0.6,
+      -0.4
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.8,
+       "cara": "sorpresa",
+       "mira": [
+        0.9,
+        -0.3
+       ],
+       "dur": 0.15
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "grillos",
+     "s": 0,
+     "at": 0.95,
+     "g": 0.9
+    }
+   ],
+   "gap": 1.0
+  },
+  {
+   "say": "¡Mis tacos! ¿Quién agarró mis tacos?",
+   "voz": "brayan",
+   "fondo": "llano",
+   "ambiente": "llano",
+   "vineta": 0.22,
+   "fondoOpc": {
+    "luz": "tarde",
+    "porteriaX": 1250
+   },
+   "resalta": [
+    "mis",
+    "tacos"
+   ],
+   "trans": "fundido",
+   "cam": {
+    "x": 560,
+    "y": 1160,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 580,
+    "y": 1190,
+    "z": 1.45
+   },
+   "mus": "comedia",
+   "actores": [
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 180,
+     "y": 1400,
+     "esc": 0.72,
+     "z": -2,
+     "pose": "relajado",
+     "cara": "cansado",
+     "mira": [
+      0.6,
+      0
+     ]
+    },
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 580,
+     "y": 1540,
+     "cambia": {
+      "zapatos": "#F4F1EA"
+     },
+     "pose": "manos_cabeza",
+     "cara": "grito",
+     "mira": [
+      -0.5,
+      0.6
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "mira": [
+        0.6,
+        0.6
+       ],
+       "dur": 0.2
+      },
+      {
+       "s": 1,
+       "at": 0.1,
+       "pose": "reclamar",
+       "mira": [
+        0,
+        0
+       ],
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "DOMINGO · 5 MINUTOS PARA EMPEZAR",
+     "s": 0,
+     "at": 0,
+     "x": 560,
+     "y": 1660,
+     "size": 38
+    }
+   ],
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 0,
+     "at": 0,
+     "g": 0.5
+    }
+   ],
+   "gap": 0.12
+  },
+  {
+   "say": "¿De asada o de pastor?",
+   "voz": "memo",
+   "fondo": "llano",
+   "ambiente": "llano",
+   "vineta": 0.22,
+   "fondoOpc": {
+    "luz": "tarde"
+   },
+   "resalta": [
+    "asada",
+    "pastor"
+   ],
+   "trans": "corte",
+   "cam": {
+    "x": 450,
+    "y": 1170,
+    "z": 1.45
+   },
+   "cam2": {
+    "x": 450,
+    "y": 1140,
+    "z": 1.7
+   },
+   "mus": "comedia",
+   "corte": true,
+   "actores": [
+    {
+     "id": "m",
+     "p": "memo",
+     "x": 450,
+     "y": 1540,
+     "pose": "asar",
+     "cara": "muyfeliz",
+     "obj": "pinzas",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.3,
+       "pose": "encoger",
+       "cara": "feliz",
+       "dur": 0.25
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "asador",
+     "x": 450,
+     "y": 1590,
+     "capa": "frente"
+    },
+    {
+     "k": "hielera",
+     "x": 800,
+     "y": 1600,
+     "capa": "frente"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "asado",
+     "s": 0,
+     "at": 0,
+     "g": 1.0
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "say": "Los dorados… se quedan de garantía.",
+   "voz": "chuy",
+   "fondo": "llano",
+   "ambiente": "llano",
+   "vineta": 0.22,
+   "fondoOpc": {
+    "luz": "tarde",
+    "solX": 220
+   },
+   "resalta": [
+    "dorados",
+    "garantía"
+   ],
+   "trans": "corte",
+   "cam": {
+    "x": 540,
+    "y": 1090,
+    "z": 1.55
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.8
+   },
+   "mus": "comedia",
+   "actores": [
+    {
+     "id": "c",
+     "p": "chuy",
+     "x": 540,
+     "y": 1530,
+     "pose": "puno",
+     "obj": "tacos_colgados",
+     "objI": "libreta",
+     "cara": "feliz",
+     "mira": [
+      0,
+      0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.5
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "¿Y con qué juego, Don Chuy?",
+   "voz": "brayan",
+   "fondo": "llano",
+   "ambiente": "llano",
+   "vineta": 0.22,
+   "fondoOpc": {
+    "luz": "tarde"
+   },
+   "resalta": [
+    "juego"
+   ],
+   "trans": "corte",
+   "cam": {
+    "x": 600,
+    "y": 1080,
+    "z": 1.7
+   },
+   "cam2": {
+    "x": 600,
+    "y": 1070,
+    "z": 1.95
+   },
+   "mus": "comedia",
+   "actores": [
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 600,
+     "y": 1540,
+     "pose": "encoger",
+     "cambia": {
+      "zapatos": "#F4F1EA"
+     },
+     "cara": "triste",
+     "mira": [
+      -0.8,
+      0
+     ]
+    }
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Con compromiso. Aquí todo se anota.",
+   "voz": "chuy",
+   "fondo": "llano",
+   "ambiente": "llano",
+   "vineta": 0.22,
+   "fondoOpc": {
+    "luz": "tarde",
+    "solX": 220
+   },
+   "resalta": [
+    "compromiso",
+    "anota"
+   ],
+   "trans": "corte",
+   "cam": {
+    "x": 520,
+    "y": 1120,
+    "z": 1.35
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0,
+     "cam": {
+      "x": 430,
+      "y": 1060,
+      "z": 2.0
+     },
+     "dur": 0.35
+    }
+   ],
+   "mus": "comedia",
+   "corte": true,
+   "actores": [
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 880,
+     "y": 1400,
+     "esc": 0.75,
+     "z": -2,
+     "pose": "relajado",
+     "cara": "muyfeliz",
+     "mira": [
+      -0.5,
+      0
+     ]
+    },
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 700,
+     "y": 1540,
+     "cambia": {
+      "zapatos": "#F4F1EA"
+     },
+     "v": 0.2,
+     "dir": -1,
+     "pose": "relajado",
+     "cara": "triste",
+     "mira": [
+      -0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.8,
+       "pose": "manos_cabeza",
+       "cara": "asustado",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "p": "chuy",
+     "x": 380,
+     "y": 1530,
+     "pose": "anotar",
+     "obj": "libreta",
+     "cara": "determinado",
+     "mira": [
+      0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "mira": [
+        0,
+        0.8
+       ],
+       "cara": "concentrado",
+       "dur": 0.2
+      },
+      {
+       "s": 1,
+       "at": 0.7,
+       "mira": [
+        0,
+        0
+       ],
+       "cara": "feliz",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.8
+    },
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.95,
+     "g": 0.8
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Cuántas quincenas te debe el de tu equipo?",
+   "voz": "beto",
+   "q": [
+    "¿Cuántas quincenas",
+    "te debe el de tu equipo?"
+   ],
+   "mus": "comedia",
+   "vineta": 0.22
+  }
+ ]
+}

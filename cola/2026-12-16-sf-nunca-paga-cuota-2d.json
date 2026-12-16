@@ -1,0 +1,31 @@
+{
+ "id": "2026-12-16-sf-nunca-paga-cuota-2d",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-16-sf-nunca-paga-cuota-2d.json",
+ "hora": "2026-12-16 20:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Comedia 2D",
+ "serie": "Deportivo La Cuota",
+ "franquicia": "Deportivo La Cuota",
+ "personaje": "Don Chuy y Brayan",
+ "episodio": 2,
+ "tema": "El que nunca paga la cuota (piloto SF-2)",
+ "objetivo": "retención y comentarios",
+ "puntaje_tema": 89,
+ "calidad": {
+  "total": 89,
+  "gancho": 17,
+  "retencion": 18,
+  "originalidad": 14,
+  "comico_emocional_o_informativo": 14,
+  "interaccion": 9,
+  "audiovisual": 8,
+  "monetizable": 9
+ },
+ "costo": "$0",
+ "experimento": "gag visual y más remates por minuto que SF-1"
+}

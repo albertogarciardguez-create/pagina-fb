@@ -1,0 +1,322 @@
+{
+ "id": "2026-12-16-b-cuadricula-raul",
+ "header": "CUADRÍCULA #2 · MEXICANOS EN EUROPA",
+ "voice": "em_alex",
+ "kind": "noticia",
+ "captionMode": "words",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "gancho": "Raúl te regala 3.\n¿Llenas las <em>nueve</em>?",
+ "scenes": [
+  {
+   "type": "grid",
+   "cols": [
+    {
+     "t": "PREMIER\nLEAGUE"
+    },
+    {
+     "t": "LALIGA"
+    },
+    {
+     "t": "FUE A UN\nMUNDIAL"
+    }
+   ],
+   "rows": [
+    {
+     "t": "AMÉRICA",
+     "c": "#FFD100",
+     "tc": "#0A2240"
+    },
+    {
+     "t": "PUMAS",
+     "c": "#0A2A5E",
+     "tc": "#F2C14E"
+    },
+    {
+     "t": "SANTOS",
+     "c": "#0B7A3B",
+     "tc": "#FFFFFF"
+    }
+   ],
+   "gap": 0.1,
+   "hl": [
+    {
+     "cell": "A1",
+     "at": 0.55
+    }
+   ],
+   "say": "Nueve casillas… y Raúl Jiménez te regala tres.",
+   "captions": [
+    "<em>9</em> casillas…",
+    "y <em>Raúl Jiménez</em>",
+    "te regala <em>tres</em>."
+   ]
+  },
+  {
+   "type": "grid",
+   "inherit": true,
+   "gap": 0.12,
+   "fill": [
+    {
+     "cell": "A1",
+     "t": "RAÚL",
+     "at": 0.2
+    },
+    {
+     "cell": "B1",
+     "t": "RAÚL",
+     "at": 0.48
+    },
+    {
+     "cell": "C1",
+     "t": "RAÚL",
+     "at": 0.78
+    }
+   ],
+   "say": "América y Premier, Raúl. América y LaLiga, Raúl. América y Mundial… también Raúl.",
+   "captions": [
+    "América y <em>Premier</em>,",
+    "<em>Raúl</em>.",
+    "América y <em>LaLiga</em>,",
+    "<em>Raúl</em>.",
+    "América y <em>Mundial</em>…",
+    "también <em>Raúl</em>."
+   ]
+  },
+  {
+   "type": "grid",
+   "inherit": true,
+   "gap": 0.12,
+   "hl": [
+    {
+     "cell": "A2",
+     "at": 0.1,
+     "color": "red",
+     "label": "DIFÍCIL"
+    },
+    {
+     "cell": "B2",
+     "at": 0.45
+    },
+    {
+     "cell": "C2",
+     "at": 0.6
+    }
+   ],
+   "say": "Ahora, la trampa: en Pumas también hay uno que llena toda la fila. Y casi nadie se acuerda de él.",
+   "captions": [
+    "Ahora, la <em>trampa</em>:",
+    "en <em>Pumas</em>",
+    "también hay uno",
+    "que llena <em>toda</em>",
+    "la fila.",
+    "Y casi <em>nadie</em>",
+    "se acuerda de él."
+   ]
+  },
+  {
+   "type": "grid",
+   "inherit": true,
+   "gap": 0.12,
+   "hl": [
+    {
+     "cell": "A3",
+     "at": 0.1
+    }
+   ],
+   "say": "Santos y Premier. Pista: metió cuarenta y seis goles con la Selección.",
+   "captions": [
+    "<em>Santos</em>",
+    "y <em>Premier</em>.",
+    "Pista: metió",
+    "<em>46 goles</em>",
+    "con la Selección."
+   ]
+  },
+  {
+   "type": "grid",
+   "inherit": true,
+   "gap": 0.5,
+   "say": "Te quedan seis. Pausa el video… y llénalas sin buscar.",
+   "captions": [
+    "Te quedan <em>6</em>.",
+    "<em>Pausa</em> el video…",
+    "y llénalas",
+    "<em>sin buscar</em>."
+   ]
+  },
+  {
+   "type": "grid",
+   "inherit": true,
+   "gap": 0.5,
+   "hl": [
+    {
+     "cell": "A2",
+     "at": 0.15,
+     "color": "red"
+    }
+   ],
+   "say": "¿Ya sabes quién es el de Pumas? Escríbelo… sin hacer trampa.",
+   "captions": [
+    "¿Ya sabes",
+    "quién es",
+    "el de <em>Pumas</em>?",
+    "Escríbelo…",
+    "sin hacer <em>trampa</em>."
+   ]
+  }
+ ],
+ "post": "Nueve casillas… y Raúl Jiménez te regala tres.\n\nUn jugador por casilla que cumpla su fila y su columna. Ejemplo: A1 = Raúl (América y Premier League).\nOjo con Pumas: hay uno que llena la fila completa y casi nadie se acuerda de él.\n\n¿Quién es?",
+ "hashtags": [
+  "#LigaMX",
+  "#RaúlJiménez",
+  "#FútbolMexicano"
+ ],
+ "respuestas": {
+  "A1": "Raúl Jiménez, Edson Álvarez, Miguel Layún",
+  "B1": "Raúl Jiménez, Guillermo Ochoa, Diego Lainez, Miguel Layún",
+  "C1": "Raúl Jiménez, Guillermo Ochoa, Edson Álvarez, Miguel Layún",
+  "A2": "Pablo Barrera",
+  "B2": "Pablo Barrera, Hugo Sánchez, Efraín Juárez",
+  "C2": "Pablo Barrera, Hugo Sánchez, Efraín Juárez",
+  "A3": "Jared Borgetti",
+  "B3": "Néstor Araujo",
+  "C3": "Jared Borgetti, Néstor Araujo, Oribe Peralta"
+ },
+ "sources": [
+  "https://www.goal.com/es/noticias/cuantos-mexicanos-jugado-premier-league/65821089uhls16yjl96tqcyci",
+  "https://expansion.mx/tendencias/2026/07/01/los-mexicanos-que-jugaron-en-inglaterra",
+  "https://www.tudn.com/futbol/la-liga/todos-futbolistas-mexicanos-laliga-espana",
+  "https://www.clarosports.com/futbol/laliga/futbolistas-mexicanos-que-han-jugado-en-laliga-de-espana/",
+  "https://www.razon.com.mx/deportes/2026/06/10/raul-jimenez-la-esperanza-goleadora-de-mexico-en-el-mundial-2026-conoce-su-trayectoria/",
+  "https://www.tvazteca.com/aztecadeportes/termino-llano-leyenda-pumas-pablo-barrera-jugo-europa-asistio-mundial-sudafrica"
+ ],
+ "redes_textos": {
+  "facebook": "Nueve casillas… y Raúl Jiménez te regala tres.\n\nUn jugador por casilla que cumpla su fila y su columna. Ejemplo: A1 = Raúl (América y Premier League).\nOjo con Pumas: hay uno que llena la fila completa y casi nadie se acuerda de él.\n\n¿Quién es?\n\n#LigaMX #RaúlJiménez #FútbolMexicano",
+  "tiktok": "Raúl te regala 3 casillas. ¿Quién llena la fila de Pumas? #LigaMX #RaulJimenez #FutbolMexicano #Trivia"
+ },
+ "juego": {
+  "n": 2,
+  "titulo": "Cuadrícula Señor Fútbol #2",
+  "vidas": 5,
+  "jugadores": [
+   {
+    "n": "Raúl Jiménez",
+    "ap": "RAÚL",
+    "alias": [
+     "raul"
+    ],
+    "celdas": [
+     "A1",
+     "B1",
+     "C1"
+    ]
+   },
+   {
+    "n": "Edson Álvarez",
+    "ap": "EDSON",
+    "alias": [
+     "el machin"
+    ],
+    "celdas": [
+     "A1",
+     "C1"
+    ]
+   },
+   {
+    "n": "Guillermo Ochoa",
+    "ap": "OCHOA",
+    "alias": [
+     "memo ochoa"
+    ],
+    "celdas": [
+     "B1",
+     "C1"
+    ]
+   },
+   {
+    "n": "Miguel Layún",
+    "ap": "LAYÚN",
+    "alias": [],
+    "celdas": [
+     "A1",
+     "B1",
+     "C1"
+    ]
+   },
+   {
+    "n": "Diego Lainez",
+    "ap": "LAINEZ",
+    "alias": [],
+    "celdas": [
+     "B1"
+    ]
+   },
+   {
+    "n": "Pablo Barrera",
+    "ap": "BARRERA",
+    "alias": [
+     "dinamita"
+    ],
+    "celdas": [
+     "A2",
+     "B2",
+     "C2"
+    ]
+   },
+   {
+    "n": "Hugo Sánchez",
+    "ap": "HUGO",
+    "alias": [
+     "hugol",
+     "pentapichichi"
+    ],
+    "celdas": [
+     "B2",
+     "C2"
+    ]
+   },
+   {
+    "n": "Efraín Juárez",
+    "ap": "JUÁREZ",
+    "alias": [],
+    "celdas": [
+     "B2",
+     "C2"
+    ]
+   },
+   {
+    "n": "Jared Borgetti",
+    "ap": "BORGETTI",
+    "alias": [
+     "zorro"
+    ],
+    "celdas": [
+     "A3",
+     "C3"
+    ]
+   },
+   {
+    "n": "Néstor Araujo",
+    "ap": "ARAUJO",
+    "alias": [],
+    "celdas": [
+     "B3",
+     "C3",
+     "B1"
+    ]
+   },
+   {
+    "n": "Oribe Peralta",
+    "ap": "PERALTA",
+    "alias": [
+     "cepillo"
+    ],
+    "celdas": [
+     "C3",
+     "C1"
+    ]
+   }
+  ]
+ }
+}

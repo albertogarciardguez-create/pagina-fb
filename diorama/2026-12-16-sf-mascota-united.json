@@ -1,0 +1,657 @@
+{
+ "id": "2026-12-16-sf-mascota-united",
+ "titulo": "¡No manches, Manchester!",
+ "serie": "El Señor Fútbol",
+ "plantilla": "mascota",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+10Hz",
+ "voice": "em_alex",
+ "voces": {
+  "grito": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+26Hz",
+   "vel": 1.12
+  },
+  "alegre": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+16Hz",
+   "vel": 1.16
+  },
+  "misterio": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+2Hz",
+   "vel": 1.0
+  },
+  "rapido": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+12Hz",
+   "vel": 1.24
+  },
+  "susto": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+22Hz",
+   "vel": 1.02
+  }
+ },
+ "speed": 1.12,
+ "pausaFrase": 0.12,
+ "pausaEscena": 0.2,
+ "inicio": 0.75,
+ "cola": 1.9,
+ "bpm": 112,
+ "musica_vol": 2.3,
+ "gancho": "",
+ "sources": [
+  "https://cyprus-mail.com/2026/12/13/man-united-misery-deepens-arsenal-thrash-bournemouth",
+  "https://blog.ke.sportpesa.com/2026/12/14/manchester-united-relegation-battle/",
+  "https://www.beinsports.com/en-us/soccer/premier-league/articles/the-terrifying-christmas-curse-threatening-manchester-united-2026-12-14",
+  "https://www.clarosports.com/us/pochettino-contra-la-pared-una-supercomputadora-ve-al-united-descender-en-el-39-4-de-los-casos/"
+ ],
+ "scenes": [
+  {
+   "say": "¡No manches, Manchester! ¿El United… en descenso?",
+   "voz": [
+    "grito",
+    "susto"
+   ],
+   "fondo": "morado",
+   "entra": "rodando",
+   "pose": "encoger",
+   "cara": "sorpresa",
+   "suda": true,
+   "resalta": [
+    "manchester",
+    "united",
+    "descenso"
+   ],
+   "mus": "cumbia",
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.35,
+     "pose": "arriba",
+     "cara": "bravo",
+     "salto": 110
+    },
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "camara",
+     "cara": "duda"
+    },
+    {
+     "s": 1,
+     "at": 0.6,
+     "pose": "encoger",
+     "cara": "sorpresa",
+     "salto": 80
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0
+    },
+    {
+     "s": 1,
+     "at": 0.6
+    }
+   ],
+   "graf": [
+    {
+     "k": "grande",
+     "t": "¡NO MANCHES,",
+     "z": 165,
+     "y": 435,
+     "c": "#FFFFFF",
+     "ya": true,
+     "r": 0,
+     "hasta": {
+      "s": 1,
+      "at": 0
+     }
+    },
+    {
+     "k": "grande",
+     "t": "MANCHESTER!",
+     "z": 190,
+     "y": 610,
+     "c": "#FFD23B",
+     "ya": true,
+     "r": 0,
+     "hasta": {
+      "s": 1,
+      "at": 0
+     }
+    },
+    {
+     "k": "grande",
+     "t": "¿DESCENSO?",
+     "z": 200,
+     "y": 520,
+     "c": "#FF5A5A",
+     "rot": 0.06,
+     "s": 1,
+     "at": 0.45
+    }
+   ],
+   "sfx": [
+    {
+     "k": "corneta",
+     "s": 0,
+     "at": 0,
+     "d": -0.6,
+     "g": 0.8
+    },
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.9
+    },
+    {
+     "k": "resbalon",
+     "s": 1,
+     "at": 0.75,
+     "g": 0.6
+    }
+   ],
+   "subY": 200
+  },
+  {
+   "say": "¡Quince partidos y solo dos triunfos! Lugar diecinueve… ¡de veinte!",
+   "voz": [
+    "rapido",
+    "grito"
+   ],
+   "fondo": "noche",
+   "pose": "jarras",
+   "cara": "duda",
+   "resalta": [
+    "dos",
+    "triunfos",
+    "diecinueve",
+    "veinte"
+   ],
+   "mus": "cumbia",
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.5,
+     "pose": "encoger",
+     "cara": "sorpresa"
+    },
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "senala_izq",
+     "cara": "normal",
+     "mira": [
+      -0.3,
+      -1
+     ]
+    },
+    {
+     "s": 1,
+     "at": 0.55,
+     "pose": "arriba",
+     "cara": "sorpresa",
+     "salto": 100,
+     "mira": [
+      0,
+      0
+     ]
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0.5
+    }
+   ],
+   "graf": [
+    {
+     "k": "grande",
+     "t": "2 DE 15",
+     "z": 240,
+     "y": 490,
+     "c": "#FFFFFF",
+     "sub": "PARTIDOS GANADOS",
+     "s": 0,
+     "at": 0.3,
+     "hasta": {
+      "s": 1,
+      "at": 0
+     }
+    },
+    {
+     "k": "cuenta",
+     "de": 1,
+     "a": 19,
+     "suf": ".º",
+     "z": 290,
+     "y": 490,
+     "c": "#FF5A5A",
+     "dur": 0.8,
+     "s": 1,
+     "at": 0,
+     "sub": "DE 20 EQUIPOS"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.3
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.05
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.2
+    },
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.55,
+     "g": 0.9
+    }
+   ],
+   "y": 1240,
+   "s_": 0.84,
+   "subY": 200
+  },
+  {
+   "say": "¿Y el Arsenal? ¡Treinta y cuatro puntos! ¡Más del triple, compadre!",
+   "voz": [
+    "misterio",
+    "alegre",
+    "rapido"
+   ],
+   "fondo": "lima",
+   "pose": "jarras",
+   "cara": "picaro",
+   "y": 1200,
+   "s_": 0.88,
+   "resalta": [
+    "arsenal",
+    "treinta",
+    "cuatro",
+    "triple"
+   ],
+   "mus": "cumbia",
+   "acc": [
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "senala",
+     "cara": "feliz",
+     "mira": [
+      0.4,
+      -1
+     ]
+    },
+    {
+     "s": 2,
+     "at": 0,
+     "pose": "baile",
+     "cara": "feliz",
+     "mira": [
+      0,
+      0
+     ]
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0.1
+    }
+   ],
+   "graf": [
+    {
+     "k": "carrera",
+     "base": 36,
+     "items": [
+      {
+       "t": "ARSENAL",
+       "v": 34,
+       "c": "#E0342B"
+      },
+      {
+       "t": "MAN UNITED",
+       "v": 11,
+       "c": "#7A1420"
+      }
+     ],
+     "s": 0,
+     "at": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0
+    },
+    {
+     "k": "ovacion",
+     "s": 2,
+     "at": 0.1,
+     "g": 0.35
+    }
+   ],
+   "subY": 200
+  },
+  {
+   "say": "¿Y contra quién va este domingo? ¡Contra el Arsenal! ¡Ay, nanita!",
+   "voz": [
+    "misterio",
+    "grito",
+    "susto"
+   ],
+   "fondo": "fiesta",
+   "pose": "camara",
+   "cara": "picaro",
+   "resalta": [
+    "domingo",
+    "arsenal",
+    "nanita"
+   ],
+   "mus": "cumbia",
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.7,
+     "pose": "jarras",
+     "cara": "duda"
+    },
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "arriba",
+     "cara": "sorpresa",
+     "salto": 130
+    },
+    {
+     "s": 2,
+     "at": 0,
+     "pose": "sombrero",
+     "cara": "sorpresa",
+     "suda": true
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0.1
+    },
+    {
+     "s": 2,
+     "at": 0.1
+    }
+   ],
+   "graf": [
+    {
+     "k": "globo",
+     "t": "DOMINGO 20",
+     "y": 520,
+     "z": 190,
+     "c": "#FFFFFF",
+     "s": 0,
+     "at": 0.5,
+     "hasta": {
+      "s": 1,
+      "at": 0
+     }
+    },
+    {
+     "k": "camisetas",
+     "s": 1,
+     "at": 0,
+     "items": [
+      {
+       "t": "EN LONDRES",
+       "p": "1.º",
+       "c": "#E0342B"
+      }
+     ],
+     "hasta": {
+      "s": 2,
+      "at": 0
+     }
+    },
+    {
+     "k": "globo",
+     "t": "¡AY, NANITA!",
+     "y": 520,
+     "z": 185,
+     "c": "#C4F52B",
+     "s": 2,
+     "at": 0
+    }
+   ],
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 1,
+     "at": 0,
+     "g": 0.5
+    },
+    {
+     "k": "resbalon",
+     "s": 2,
+     "at": 0.1,
+     "g": 0.7
+    }
+   ],
+   "subY": 200
+  },
+  {
+   "say": "¡No baja desde el setenta y cuatro! ¡Ni mi sombrero es tan viejo!",
+   "voz": [
+    "rapido",
+    "alegre"
+   ],
+   "fondo": "blanco",
+   "pose": "jarras",
+   "cara": "normal",
+   "resalta": [
+    "setenta",
+    "cuatro",
+    "sombrero",
+    "viejo"
+   ],
+   "mus": "cumbia",
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.5,
+     "pose": "encoger",
+     "cara": "duda"
+    },
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "sombrero",
+     "cara": "picaro"
+    },
+    {
+     "s": 1,
+     "at": 0.75,
+     "pose": "baile",
+     "cara": "feliz",
+     "salto": 70
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.5
+    }
+   ],
+   "graf": [
+    {
+     "k": "cuenta",
+     "de": 2026,
+     "a": 1974,
+     "z": 290,
+     "y": 490,
+     "c": "#FF5A2B",
+     "dur": 1.1,
+     "s": 0,
+     "at": 0.1,
+     "sub": "ÚLTIMO DESCENSO"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.15
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.35
+    },
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.7
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0
+    }
+   ],
+   "y": 1240,
+   "s_": 0.84,
+   "subY": 200
+  },
+  {
+   "say": "¿Entonces qué? ¿Se salva… o se nos va? ¡Suéltalo, vecino!",
+   "voz": [
+    "alegre",
+    "misterio",
+    "grito"
+   ],
+   "fondo": "morado",
+   "pose": "camara",
+   "cara": "picaro",
+   "confeti": 70,
+   "resalta": [
+    "salva",
+    "va",
+    "vecino"
+   ],
+   "mus": "cumbia",
+   "acc": [
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "senala_izq",
+     "cara": "feliz"
+    },
+    {
+     "s": 1,
+     "at": 0.5,
+     "pose": "senala",
+     "cara": "duda"
+    },
+    {
+     "s": 2,
+     "at": 0,
+     "pose": "arriba",
+     "cara": "feliz",
+     "salto": 120
+    },
+    {
+     "s": 2,
+     "at": 1.2,
+     "pose": "baile",
+     "cara": "feliz"
+    }
+   ],
+   "golpes": [
+    {
+     "s": 2,
+     "at": 0
+    }
+   ],
+   "graf": [
+    {
+     "k": "globo",
+     "t": "SE SALVA",
+     "x": 300,
+     "y": 470,
+     "z": 140,
+     "c": "#C4F52B",
+     "rot": -0.06,
+     "s": 1,
+     "at": 0
+    },
+    {
+     "k": "globo",
+     "t": "SE VA",
+     "x": 780,
+     "y": 630,
+     "z": 165,
+     "c": "#FF8A1F",
+     "rot": 0.06,
+     "s": 1,
+     "at": 0.5
+    }
+   ],
+   "firma": {
+    "s": 2,
+    "at": 0.4
+   },
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.5
+    },
+    {
+     "k": "silbato",
+     "s": 2,
+     "at": 0,
+     "d": -0.3,
+     "g": 0.5
+    },
+    {
+     "k": "ovacion",
+     "s": 2,
+     "at": 0.8,
+     "g": 0.6
+    }
+   ],
+   "subY": 200
+  }
+ ],
+ "post": "¡No manches, Manchester! 🎩⚽\n\nEl Manchester United lleva 15 partidos en la Premier, solo 2 triunfos y 11 puntos: lugar 19 de 20. Este domingo visita al Arsenal, el líder, que tiene 34. No desciende desde 1974.\n\n¿Se salva o se nos va?",
+ "hashtags": [
+  "#ManchesterUnited",
+  "#PremierLeague",
+  "#Arsenal",
+  "#FutbolInternacional"
+ ],
+ "redes_textos": {
+  "facebook": "¡No manches, Manchester! 🎩⚽\n\nEl Manchester United lleva 15 partidos en la Premier, solo 2 triunfos y 11 puntos: lugar 19 de 20. Este domingo visita al Arsenal, el líder, que tiene 34. No desciende desde 1974.\n\n¿Se salva o se nos va?\n\n#ManchesterUnited #PremierLeague #Arsenal #FutbolInternacional",
+  "tiktok": "¡No manches, Manchester! 🎩 Lugar 19 de 20 y el domingo le toca el líder. ¿Se salva o se va? #manchesterunited #premierleague #arsenal #futbol"
+ }
+}
