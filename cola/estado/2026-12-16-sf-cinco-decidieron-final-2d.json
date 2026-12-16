@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1842556743530287",
+   "url": "https://www.facebook.com/reel/1842556743530287",
+   "programado": true,
+   "via": "windsor",
+   "fecha": "2026-12-16 09:20"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-16-sf-cinco-decidieron-final-2d.mp4",
- "actualizado": "2026-12-16 09:11"
+ "actualizado": "2026-12-16 09:11",
+ "estado": "completo"
 }
