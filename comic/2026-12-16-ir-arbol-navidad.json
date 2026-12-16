@@ -1,0 +1,965 @@
+{
+ "id": "2026-12-16-ir-arbol-navidad",
+ "titulo": "¿Tu árbol de Navidad lo trajo un emperador?",
+ "categoria": "Historias que parecen inventadas",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+10%",
+ "edge_tono": "+0Hz",
+ "cola": 1.5,
+ "scenes": [
+  {
+   "say": "Lo pones cada año… y llegó a México con un emperador. Al menos, eso nos contaron.",
+   "fondo": [
+    "#F4EAD5",
+    "#D8392B"
+   ],
+   "rayos": true,
+   "x": 300,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "t": "¿TU ÁRBOL LO TRAJO\nUN EMPERADOR?",
+     "x": 540,
+     "y": -1370,
+     "tam": 112,
+     "r": -0.4,
+     "rot": -0.04,
+     "hasta": {
+      "p": "Al",
+      "d": -0.05
+     }
+    },
+    {
+     "k": "arbol",
+     "id": "a",
+     "x": 780,
+     "esc": 1.02,
+     "r": 0.0,
+     "deco": [
+      {
+       "k": "luces",
+       "r": 0.5,
+       "paso": 3,
+       "off": 1
+      },
+      {
+       "k": "esferas",
+       "r": 0.6,
+       "paso": 3,
+       "off": 0
+      }
+     ]
+    },
+    {
+     "k": "corona",
+     "x": 780,
+     "y": -875,
+     "esc": 1.0,
+     "p": "emperador",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "abre_der",
+     "cara": "feliz",
+     "yaw": 0.75,
+     "dur": 0.3
+    },
+    {
+     "p": "emperador",
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.8
+    },
+    {
+     "p": "Al",
+     "g": "explica",
+     "cara": "picaro",
+     "yaw": 0,
+     "lean": 0.5
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 350,
+     "y": 720,
+     "z": 1.7,
+     "p": "Al",
+     "d": -0.05,
+     "corte": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "r": 0.05,
+     "g": 0.8
+    },
+    {
+     "k": "pop",
+     "r": 0.5
+    },
+    {
+     "k": "sello",
+     "p": "emperador",
+     "g": 0.7
+    },
+    {
+     "k": "whoosh",
+     "p": "Al"
+    }
+   ]
+  },
+  {
+   "say": "El árbol nació en tierras alemanas. Ya en mil seiscientos cinco lo adornaban con manzanas, dulces y rosas de papel.",
+   "fondo": [
+    "#F4EAD5",
+    "#7FC7BF"
+   ],
+   "x": 290,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "arbol",
+     "id": "a",
+     "x": 775,
+     "esc": 1.08,
+     "r": 0.1,
+     "deco": [
+      {
+       "k": "manzanas",
+       "p": "manzanas",
+       "d": -0.1,
+       "paso": 3,
+       "off": 0
+      },
+      {
+       "k": "dulces",
+       "p": "dulces",
+       "d": -0.1,
+       "paso": 3,
+       "off": 1
+      },
+      {
+       "k": "rosas",
+       "p": "rosas",
+       "d": -0.1,
+       "paso": 3,
+       "off": 2
+      }
+     ]
+    },
+    {
+     "k": "cartel",
+     "t": "1605",
+     "l": "ESTRASBURGO",
+     "x": 300,
+     "y": -1265,
+     "w": 400,
+     "h": 235,
+     "tam": 128,
+     "tl": 36,
+     "c": "#D8392B",
+     "p": "mil",
+     "d": -0.1,
+     "hasta": {
+      "p": "manzanas",
+      "d": -0.1
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0.05,
+     "g": "abre_der",
+     "cara": "neutral",
+     "yaw": 0.7
+    },
+    {
+     "p": "mil",
+     "g": "senala_arriba",
+     "cara": "enfasis",
+     "yaw": 0.1
+    },
+    {
+     "p": "manzanas",
+     "D": {
+      "ancla": "a",
+      "mano": "plana",
+      "off": [
+       -60,
+       -60
+      ]
+     },
+     "I": [
+      -165,
+      -600,
+      "relajada"
+     ],
+     "cara": "feliz",
+     "yaw": 0.85
+    },
+    {
+     "p": "papel",
+     "g": "abre",
+     "cara": "feliz",
+     "yaw": 0.2
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 700,
+     "y": 900,
+     "z": 1.35,
+     "p": "manzanas",
+     "d": -0.1,
+     "dur": 0.6
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "rosas",
+     "d": 0.2,
+     "dur": 0.5
+    }
+   ],
+   "fuente": "Fuente: UNAM Global Revista",
+   "sfx": [
+    {
+     "k": "papel",
+     "p": "mil"
+    },
+    {
+     "k": "pop",
+     "p": "manzanas"
+    },
+    {
+     "k": "pop",
+     "p": "dulces"
+    },
+    {
+     "k": "pop",
+     "p": "rosas"
+    }
+   ]
+  },
+  {
+   "say": "¿Y a México? La versión más repetida: Maximiliano y Carlota pusieron el primero en mil ochocientos sesenta y cuatro, en Chapultepec.",
+   "fondo": [
+    "#F4EAD5",
+    "#F8C53A"
+   ],
+   "x": 235,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "castillo",
+     "id": "c",
+     "x": 700,
+     "esc": 1.0,
+     "p": "La",
+     "d": -0.1
+    },
+    {
+     "k": "arbol",
+     "x": 905,
+     "esc": 0.5,
+     "p": "pusieron",
+     "deco": [
+      {
+       "k": "velas",
+       "p": "primero",
+       "paso": 2,
+       "off": 0
+      },
+      {
+       "k": "estrella",
+       "p": "mil"
+      }
+     ]
+    },
+    {
+     "k": "corona",
+     "x": 640,
+     "y": -1010,
+     "esc": 0.8,
+     "p": "Maximiliano",
+     "d": -0.1
+    },
+    {
+     "k": "corona",
+     "x": 860,
+     "y": -985,
+     "esc": 0.62,
+     "p": "Carlota",
+     "d": -0.1
+    },
+    {
+     "k": "cartel",
+     "t": "1864",
+     "x": 300,
+     "y": -1290,
+     "w": 380,
+     "h": 205,
+     "tam": 130,
+     "c": "#2E9E5F",
+     "p": "mil",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "encoge",
+     "cara": "duda",
+     "yaw": 0,
+     "dur": 0.3
+    },
+    {
+     "p": "La",
+     "g": "abre_der",
+     "cara": "neutral",
+     "yaw": 0.8
+    },
+    {
+     "p": "Maximiliano",
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.85
+    },
+    {
+     "p": "mil",
+     "g": "senala_arriba",
+     "cara": "serio",
+     "yaw": 0.2
+    },
+    {
+     "p": "Chapultepec",
+     "g": "abre_der",
+     "cara": "feliz",
+     "yaw": 0.8
+    }
+   ],
+   "cam": [
+    {
+     "x": 300,
+     "y": 720,
+     "z": 1.7
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "La",
+     "d": -0.1,
+     "corte": true
+    },
+    {
+     "x": 640,
+     "y": 930,
+     "z": 1.18,
+     "p": "Chapultepec",
+     "d": -0.2,
+     "dur": 0.7
+    }
+   ],
+   "fuente": "Versión difundida por Excélsior, Chilango y La Razón",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "p": "La"
+    },
+    {
+     "k": "pop",
+     "p": "Maximiliano"
+    },
+    {
+     "k": "pop",
+     "p": "Carlota"
+    },
+    {
+     "k": "sello",
+     "p": "mil"
+    }
+   ]
+  },
+  {
+   "say": "Pero ojo: no hay prueba concluyente. Otras versiones dicen que familias alemanas ya lo ponían antes.",
+   "fondo": [
+    "#F4EAD5",
+    "#F08A7C"
+   ],
+   "x": 320,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "1864",
+     "l": "EL PRIMERO",
+     "x": 800,
+     "y": -1010,
+     "w": 430,
+     "h": 270,
+     "tam": 145,
+     "tl": 36,
+     "c": "#2E9E5F",
+     "r": 0,
+     "rot": 0.04
+    },
+    {
+     "k": "sello",
+     "t": "SIN PRUEBA\nCONCLUYENTE",
+     "x": 800,
+     "y": -1010,
+     "tam": 76,
+     "p": "prueba",
+     "d": -0.1
+    },
+    {
+     "k": "arbol",
+     "x": 800,
+     "esc": 0.78,
+     "p": "Otras",
+     "deco": [
+      {
+       "k": "velas",
+       "p": "alemanas",
+       "paso": 2,
+       "off": 1
+      },
+      {
+       "k": "manzanas",
+       "p": "familias",
+       "paso": 2,
+       "off": 0
+      }
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "para",
+     "cara": "serio",
+     "yaw": 0,
+     "lean": 0.4,
+     "dur": 0.3
+    },
+    {
+     "p": "prueba",
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.75,
+     "lean": 0
+    },
+    {
+     "p": "Otras",
+     "g": "abre",
+     "cara": "duda",
+     "yaw": 0.3
+    },
+    {
+     "p": "antes",
+     "d": -0.1,
+     "g": "encoge",
+     "cara": "picaro",
+     "yaw": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 350,
+     "y": 720,
+     "z": 1.7
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "no",
+     "d": -0.08,
+     "corte": true
+    }
+   ],
+   "fuente": "Fuente: Mexico News Daily",
+   "sfx": [
+    {
+     "k": "sello",
+     "p": "prueba"
+    },
+    {
+     "k": "pop",
+     "p": "Otras"
+    }
+   ]
+  },
+  {
+   "say": "Y aquí viene lo que casi nadie cuenta. Tres años después cae el imperio… y la costumbre se apaga.",
+   "fondo": [
+    "#E9DCC4",
+    "#8A93A8"
+   ],
+   "x": 300,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "arbol",
+     "id": "a",
+     "x": 780,
+     "esc": 1.02,
+     "r": 0,
+     "apaga": {
+      "p": "apaga",
+      "d": -0.15
+     },
+     "deco": [
+      {
+       "k": "luces",
+       "r": 0.3,
+       "paso": 3,
+       "off": 1
+      },
+      {
+       "k": "velas",
+       "r": 0.3,
+       "paso": 3,
+       "off": 0
+      }
+     ]
+    },
+    {
+     "k": "corona",
+     "x": 780,
+     "y": -875,
+     "r": 0,
+     "cae": {
+      "p": "cae"
+     },
+     "cy": -60,
+     "dx": -215,
+     "giro": -2.6,
+     "capa": "frente"
+    },
+    {
+     "k": "cartel",
+     "t": "1867",
+     "x": 300,
+     "y": -1290,
+     "w": 380,
+     "h": 205,
+     "tam": 130,
+     "c": "#17141A",
+     "p": "Tres",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "explica",
+     "cara": "picaro",
+     "yaw": 0,
+     "lean": 0.5,
+     "dur": 0.3
+    },
+    {
+     "p": "Tres",
+     "g": "senala_arriba",
+     "cara": "serio",
+     "yaw": 0.2,
+     "lean": 0
+    },
+    {
+     "p": "cae",
+     "g": "abre_der",
+     "cara": "sorpresa",
+     "yaw": 0.8
+    },
+    {
+     "p": "apaga",
+     "g": "encoge",
+     "cara": "preocupado",
+     "yaw": 0.5
+    }
+   ],
+   "cam": [
+    {
+     "x": 330,
+     "y": 720,
+     "z": 1.75
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "Tres",
+     "d": -0.1,
+     "corte": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.1
+    },
+    {
+     "k": "papel",
+     "p": "Tres"
+    },
+    {
+     "k": "piedra",
+     "p": "cae",
+     "d": 0.5
+    },
+    {
+     "k": "tambor",
+     "p": "apaga",
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Once años después la retoma un general, Miguel Negrete. Según la prensa de entonces, su árbol escondía más de doscientos cincuenta juguetes.",
+   "fondo": [
+    "#F4EAD5",
+    "#FFB066"
+   ],
+   "rayos": true,
+   "x": 285,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "arbol",
+     "id": "a",
+     "x": 772,
+     "esc": 1.1,
+     "r": 0.1,
+     "deco": [
+      {
+       "k": "luces",
+       "p": "general",
+       "paso": 3,
+       "off": 1
+      },
+      {
+       "k": "esferas",
+       "p": "Miguel",
+       "paso": 3,
+       "off": 0
+      },
+      {
+       "k": "dulces",
+       "p": "árbol",
+       "paso": 3,
+       "off": 2
+      },
+      {
+       "k": "estrella",
+       "p": "Negrete"
+      }
+     ]
+    },
+    {
+     "k": "cartel",
+     "t": "1878",
+     "x": 290,
+     "y": -1290,
+     "w": 400,
+     "h": 235,
+     "tam": 126,
+     "c": "#FF6B00",
+     "p": "Once",
+     "hasta": {
+      "p": "más",
+      "d": -0.1
+     },
+     "l": "GRAL. MIGUEL NEGRETE",
+     "tl": 29
+    },
+    {
+     "k": "numero",
+     "v": 250,
+     "pre": "+",
+     "x": 300,
+     "y": -1300,
+     "tam": 165,
+     "p": "más",
+     "d": -0.1,
+     "l": "JUGUETES"
+    },
+    {
+     "k": "regalos",
+     "x": 760,
+     "por": 5,
+     "capa": "frente",
+     "p": "escondía",
+     "cajas": 14,
+     "sep": 94
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "senala_arriba",
+     "cara": "enfasis",
+     "yaw": 0.2
+    },
+    {
+     "p": "general",
+     "g": "abre_der",
+     "cara": "feliz",
+     "yaw": 0.75
+    },
+    {
+     "p": "prensa",
+     "g": "junta",
+     "cara": "picaro",
+     "yaw": 0
+    },
+    {
+     "p": "escondía",
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.85
+    },
+    {
+     "p": "juguetes",
+     "d": 0.2,
+     "g": "abre",
+     "cara": "feliz",
+     "yaw": 0.1
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 350,
+     "y": 740,
+     "z": 1.5,
+     "p": "Según",
+     "d": -0.05,
+     "dur": 0.45
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "su",
+     "d": -0.1,
+     "dur": 0.45
+    }
+   ],
+   "fuente": "Prensa de la época, citada por Excélsior y Chilango",
+   "sfx": [
+    {
+     "k": "tambor",
+     "r": 0.05
+    },
+    {
+     "k": "campana",
+     "p": "Negrete",
+     "g": 0.6
+    },
+    {
+     "k": "pop",
+     "p": "escondía"
+    },
+    {
+     "k": "pop",
+     "p": "escondía",
+     "d": 0.35
+    },
+    {
+     "k": "tambor",
+     "p": "doscientos"
+    }
+   ]
+  },
+  {
+   "say": "El emperador se llevó la fama… y el general casi ni suena. Y en tu casa, ¿qué ponen: árbol o nacimiento?",
+   "fondo": [
+    "#FFE3B8",
+    "#2E9E5F"
+   ],
+   "rayos": true,
+   "x": 540,
+   "mus": "mayor",
+   "tinta": "#17141A",
+   "marca": true,
+   "graficos": [
+    {
+     "k": "corona",
+     "x": 850,
+     "y": -1000,
+     "esc": 0.9,
+     "r": 0.15,
+     "hasta": {
+      "p": "Y",
+      "d": -0.05,
+      "n": 2
+     }
+    },
+    {
+     "k": "titulo",
+     "t": "EN TU CASA,\n¿CUÁL PONEN?",
+     "x": 540,
+     "y": -1370,
+     "tam": 118,
+     "p": "casa",
+     "d": -0.2
+    },
+    {
+     "k": "arbol",
+     "x": 185,
+     "esc": 0.78,
+     "p": "árbol",
+     "d": -0.1,
+     "deco": [
+      {
+       "k": "luces",
+       "r": 7,
+       "paso": 2,
+       "off": 1
+      },
+      {
+       "k": "esferas",
+       "p": "árbol",
+       "d": 0.2,
+       "paso": 2,
+       "off": 0
+      },
+      {
+       "k": "estrella",
+       "p": "árbol",
+       "d": 0.3
+      }
+     ]
+    },
+    {
+     "k": "nacimiento",
+     "x": 880,
+     "esc": 0.74,
+     "p": "nacimiento",
+     "d": -0.1
+    },
+    {
+     "k": "cartel",
+     "t": "A",
+     "x": 185,
+     "y": -790,
+     "w": 110,
+     "h": 130,
+     "tam": 84,
+     "c": "#FF6B00",
+     "capa": "frente",
+     "p": "árbol",
+     "d": 0.35
+    },
+    {
+     "k": "cartel",
+     "t": "B",
+     "x": 880,
+     "y": -530,
+     "w": 110,
+     "h": 130,
+     "tam": 84,
+     "c": "#FF6B00",
+     "capa": "frente",
+     "p": "nacimiento",
+     "d": 0.3
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "abre_der",
+     "cara": "picaro",
+     "yaw": 0.6,
+     "dur": 0.3
+    },
+    {
+     "p": "general",
+     "g": "encoge",
+     "cara": "duda",
+     "yaw": 0
+    },
+    {
+     "p": "árbol",
+     "g": "abre_izq",
+     "cara": "feliz",
+     "yaw": -0.6
+    },
+    {
+     "p": "nacimiento",
+     "g": "abre",
+     "cara": "feliz",
+     "yaw": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 620,
+     "y": 790,
+     "z": 1.4
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "Y",
+     "d": -0.05,
+     "n": 2,
+     "dur": 0.45
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "árbol"
+    },
+    {
+     "k": "pop",
+     "p": "nacimiento"
+    },
+    {
+     "k": "campana",
+     "p": "nacimiento",
+     "d": 0.5,
+     "g": 0.6
+    }
+   ]
+  }
+ ],
+ "post": "Lo pones cada año… y dicen que llegó a México con un emperador.\n\nEl árbol de Navidad nació en tierras alemanas: en 1605, en Estrasburgo, ya lo adornaban con manzanas, dulces y rosas de papel. La versión más repetida dice que Maximiliano y Carlota pusieron el primero de México en 1864, en el Castillo de Chapultepec, pero no hay prueba concluyente: otras versiones cuentan que familias alemanas ya lo ponían antes.\n\nCayó el imperio en 1867 y la costumbre se apagó. En 1878 la retomó el general Miguel Negrete, con un árbol que, según la prensa de la época, escondía más de 250 juguetes.\n\nEn tu casa, ¿árbol o nacimiento?",
+ "hashtags": [
+  "#Navidad",
+  "#HistoriaDeMexico",
+  "#Tradiciones"
+ ],
+ "sources": [
+  "https://unamglobal.unam.mx/global_revista/origenes-del-arbol-de-navidad/",
+  "https://www.excelsior.com.mx/trending/como-llego-la-tradicion-del-arbol-de-navidad-a-mexico/1281140",
+  "https://www.chilango.com/noticias/primer-arbol-navidad-mexico-emperatriz-carlota/",
+  "https://www.razon.com.mx/cultura/navidad-2020-significa-arbol-navidad-pone-411894",
+  "https://mexiconewsdaily.com/culture/a-brief-history-of-the-christmas-tree-in-mexico",
+  "https://www.uv.mx/investigacion/general/nota-el-arbol-de-navidad/"
+ ]
+}

@@ -396,7 +396,13 @@ def p_pantalla(v, o):
 
 def p_puerta(v, o):
     caja(1.0, .08, 2.15, mat("madera2"), v, (0, .06, 0), bisel=.02); g = vacio((-.44, 0, .02), v); caja(.88, .06, 2.05, mat(o.get("c", "#3E5C56")), g, (.44, 0, 0), bisel=.02); bola(.04, mat("amarillo", "metal"), g, (.8, -.05, .98), seg=14)
-    caja(.86, .02, 2.05, mat("#020304", "liso"), v, (0, .012, .02), bisel=0, abollar=0)
+    caja(.86, .02, 2.05, mat("#FFD27A", "luz", fuerza=o.get("f", 5)) if o.get("brilla") else mat("#020304", "liso"), v, (0, .012, .02), bisel=0, abollar=0)
+    if o.get("num"):  # número en relieve pegado a la hoja (y "no": true = letrero rojo)
+        caja(.46, .025, .36, mat("crema"), g, (.44, -.045, 1.38), bisel=.02);
+        for k, ch in enumerate(str(o["num"])):  # dígito por dígito: juntos no se leen
+            letras(ch, .27, mat("#1B1512", "liso"), g, (.44 + (k - (len(str(o["num"])) - 1) / 2) * .205, -.064, 1.465), grosor=.03)
+    if o.get("no"):
+        caja(.62, .03, .36, mat("rojo"), g, (.44, -.05, .72), (0, -.12, 0), bisel=.03); letras("NO", .30, mat("blanco"), g, (.44, -.075, .79), (PI / 2, -.12, 0), grosor=.12)
 
     def anim(t, r):
         if o.get("abre") is not None:
@@ -455,6 +461,39 @@ def p_pilalibros(v, o):
     return anim
 
 
+def p_sobre(v, o):
+    """Carta con sello: t = texto (NO / SÍ), ct = color del sello."""
+    caja(.62, .03, .42, mat(o.get("c", "papel")), v, (0, 0, 0), bisel=.015); L = mat("#B9A98A", "liso")
+    for q in (-1, 1):
+        tubo([(q * .30, -.02, .40), (q * .15, -.022, .31), (0, -.022, .22)], .008, L, v, res=2)
+    if o.get("t"):
+        letras(o["t"], o.get("tam", .24), mat(o.get("ct", "rojo")), v, (0, -.035, .07), (PI / 2, o.get("ladea", -.14), 0), grosor=.12)
+
+
+def p_manuscrito(v, o):
+    """Montón de hojas escritas; parado (para leer) con "parado": true."""
+    g = vacio((0, 0, 0), v, (PI / 2 - .25, 0, 0) if o.get("parado") else (0, 0, 0)); n = o.get("n", 7); T = mat("#6E6A66", "liso"); rnd = random.Random(4)
+    for k in range(n):
+        caja(.30, .40, .012, mat("papel" if k % 2 else "blanco"), g, (rnd.uniform(-.008, .008), rnd.uniform(-.008, .008), k * .012), (0, 0, rnd.uniform(-.04, .04)), bisel=.003, abollar=.003, semilla=k)
+    for k in range(9):
+        w = .24 if k % 4 != 3 else .15; caja(w, .010, .003, T, g, (-.12 + w / 2, .15 - k * .036, n * .012), bisel=0, abollar=0)
+
+
+def p_carriola(v, o):
+    c = mat(o.get("c", "azul")); M = mat("acero", "metal"); caja(.62, .40, .24, c, v, (0, 0, .42), bisel=.10)
+    caja(.54, .32, .05, mat("crema"), v, (0, 0, .64), bisel=.05); bola(.10, mat("piel"), v, (-.17, -.02, .74), (1, .95, 1), 20); bola(.16, mat("blanco"), v, (.10, 0, .68), (1.35, .9, .55), 20)
+    for k in range(9):  # capota
+        a = PI * .52 + k * .19; q = (-.02 + math.cos(a) * .31, .60 + math.sin(a) * .34); tubo([(q[0], -.20, q[1]), (q[0] - .01, 0, q[1] + .02), (q[0], .20, q[1])], .048, c, v, res=3)
+    tubo([(.30, .16, .52), (.46, .16, .72), (.60, .16, .92)], .016, M, v, res=2); tubo([(.30, -.16, .52), (.46, -.16, .72), (.60, -.16, .92)], .016, M, v, res=2); tubo([(.60, -.18, .92), (.61, 0, .925), (.60, .18, .92)], .026, mat("negro"), v, res=2)
+    for x in (-.22, .22):
+        for y in (-.20, .20):
+            cilindro(.12, .04, mat("carbon"), v, (x, y + .02, .12), (PI / 2, 0, 0)); cilindro(.04, .05, mat("crema"), v, (x, y + .025, .12), (PI / 2, 0, 0)); tubo([(x, y * .8, .12), (x * .8, y * .7, .28), (x * .5, y * .6, .44)], .014, M, v, res=2)
+
+
+def p_lampara(v, o):
+    cilindro(.10, .03, mat("cafe"), v); cilindro(.018, .34, mat("amarillo", "metal"), v); cilindro(.17, .20, mat("#FFC873", "luz", fuerza=o.get("f", 2.2)), v, (0, 0, .30), r2=.10)
+
+
 PROPS = {k[2:]: f for k, f in list(globals().items()) if k.startswith("p_")}
 
 
@@ -493,7 +532,7 @@ def s_oficina90(o):
 
 
 def s_cafeteria(o):
-    _cuarto("#1F5F63", "#E2D2B0", 2.1, zocalo="rojo"); mundo("#20304A", .5); p_ventana(vacio((0, 2.0, 1.15)), {"w": 2.3, "h": 1.0, "cielo": "#1B2E5C", "f": .9}); letras("CAFÉ 24 H", .22, mat("#FF7A2E", "luz", fuerza=5), None, (0, 1.86, 2.36), grosor=.1)
+    _cuarto("#1F5F63", "#E2D2B0", 2.1, zocalo="rojo"); mundo("#20304A", .5); p_ventana(vacio((0, 2.0, 1.15)), {"w": 2.3, "h": 1.0, "cielo": "#1B2E5C", "f": .9}); letras(o.get("letrero", "CAFÉ 24 H"), .22, mat("#FF7A2E", "luz", fuerza=5), None, (0, 1.86, 2.36), grosor=.1)
     for x in (-3, 3):
         p_gabinete(vacio((x, 1.2, 0)), {})
     cilindro(.22, .2, mat("naranja"), None, (0, .2, 2.75), r2=.06); luz((0, .1, 2.68), (0, .2, 0), 60, .25, "#FFC27A"); luz((-2.8, -3, 3), (0, 0, 1.1), 170, 1.2, "#FFD0A0"); luz((3, -.5, 2.4), (0, 0, 1.2), 120, .8, "#4FA8FF"); luz((0, -5, 2), (0, 0, 1.1), 35, 3, "#FFFFFF")

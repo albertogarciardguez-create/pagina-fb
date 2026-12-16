@@ -6,7 +6,8 @@
 
 Escena: say; fondo [papel, banda]; rayos; x (dónde se para, 540 = centro); cam [{x,y,z, <tiempo>, corte, dur}]; fuente; marca;
   gestos [{<tiempo>, g, cara, yaw (−1 izq … 1 der), lean, dur, x (camina hasta), I/D: [x,y,mano] o {"ancla": id, "mano", "off"}}];
-  graficos [{k, id, <tiempo>, hasta, capa: atras|frente, …}]: titulo, barra, informe, empresas, numero, habilidades, robot, golpe.
+  graficos [{k, id, <tiempo>, hasta, capa: atras|frente, …}]: titulo, barra, informe, empresas, numero, habilidades, robot, golpe;
+  y genéricos: cartel {t, l, w, h, c}, sello {t}, regalos {cajas}, arbol {deco, apaga}, corona {cae, cy}, castillo, nacimiento (campos en engine/comic.html, sobre cada uno).
 Tiempo: {"p": "palabra", "n": 2 (segunda vez), "d": ±s} = cuando dice esa palabra · {"r": s} = segundos desde el inicio de la escena.
 Gestos g: relajado, abre, abre_der, abre_izq, senala_der, senala_izq, senala_arriba, camara, pecho, junta, ancho, encoge, piensa, para, cadera, explica.
 Caras: neutral, feliz, serio, sorpresa, duda, preocupado, picaro, enfasis. Manos: relajada, abierta, plana, senala, puno, pinza, camara.

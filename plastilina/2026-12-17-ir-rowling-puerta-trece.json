@@ -1,0 +1,1728 @@
+{
+ "plantilla": "plastilina",
+ "marca": "impulso",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-7Hz",
+ "voice": "em_alex",
+ "speed": 1.0,
+ "ancho": 900,
+ "muestras": 24,
+ "pausaFrase": 0.22,
+ "pausaEscena": 0.26,
+ "inicio": 0.08,
+ "cola": 1.6,
+ "id": "2026-12-17-ir-rowling-puerta-trece",
+ "titulo": "Doce editoriales le dijeron que no",
+ "gancho": "12 editoriales\n<em>le dijeron que no</em>",
+ "categoria": "Historias extraordinarias",
+ "scenes": [
+  {
+   "say": "Doce editoriales le dijeron que no… la trece le cambió la vida.",
+   "set": "mesa",
+   "setOpc": {
+    "c": "#7A2430"
+   },
+   "mus": "foso",
+   "resalta": [
+    "Doce",
+    "no",
+    "trece"
+   ],
+   "subY": 1420,
+   "props": [
+    {
+     "k": "puerta",
+     "x": -0.92,
+     "y": 0.9,
+     "esc": 0.86,
+     "num": 10,
+     "c": "#3E5C56",
+     "hasta": {
+      "r": 2.42
+     }
+    },
+    {
+     "k": "puerta",
+     "x": 0,
+     "y": 1.0,
+     "esc": 0.86,
+     "num": 11,
+     "c": "#46506E",
+     "hasta": {
+      "r": 2.42
+     }
+    },
+    {
+     "k": "puerta",
+     "x": 0.92,
+     "y": 0.9,
+     "esc": 0.86,
+     "num": 12,
+     "c": "#5C4A3E",
+     "hasta": {
+      "r": 2.42
+     }
+    },
+    {
+     "k": "sobre",
+     "t": "NO",
+     "x": -0.92,
+     "y": 0.62,
+     "z": 0.66,
+     "esc": 1.05,
+     "r": 0.12,
+     "hasta": {
+      "r": 2.42
+     }
+    },
+    {
+     "k": "sobre",
+     "t": "NO",
+     "x": 0,
+     "y": 0.72,
+     "z": 0.86,
+     "esc": 1.05,
+     "r": 0.55,
+     "hasta": {
+      "r": 2.42
+     }
+    },
+    {
+     "k": "sobre",
+     "t": "NO",
+     "x": 0.92,
+     "y": 0.62,
+     "z": 0.66,
+     "esc": 1.05,
+     "r": 1.0,
+     "hasta": {
+      "r": 2.42
+     }
+    },
+    {
+     "k": "puerta",
+     "x": 0.45,
+     "y": 0.8,
+     "num": 13,
+     "c": "#FF6B00",
+     "brilla": true,
+     "f": 6,
+     "abre": 0.45,
+     "r": 2.42,
+     "sinPop": true
+    }
+   ],
+   "actores": [
+    {
+     "p": "periodista",
+     "x": 0,
+     "y": -0.35,
+     "cambia": {
+      "pelo": "largo",
+      "pelocol": "#4A2A1C",
+      "ropa": "camisa",
+      "c": "#3E7C6A",
+      "c2": "crema",
+      "pant": "#3A3F55"
+     },
+     "esc": 0.9,
+     "pose": "manos_cabeza",
+     "cara": "preocupado",
+     "gira": 0.2,
+     "mira": [
+      0.4,
+      0.2
+     ],
+     "acc": [
+      {
+       "r": 0.6,
+       "gira": -0.35,
+       "mira": [
+        -0.5,
+        0.2
+       ]
+      },
+      {
+       "r": 1.1,
+       "gira": 0.35,
+       "mira": [
+        0.5,
+        0.2
+       ],
+       "cara": "triste"
+      },
+      {
+       "r": 2.41,
+       "x": -0.42,
+       "y": -0.15,
+       "rot": 24,
+       "dur": 0.01,
+       "desliza": true,
+       "pose": "sostener",
+       "cara": "sorpresa",
+       "gira": 0.25,
+       "mira": [
+        0.5,
+        0.1
+       ]
+      },
+      {
+       "r": 3.32,
+       "cara": "muyfeliz"
+      }
+     ]
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.25,
+      -4.7,
+      1.5
+     ],
+     "mira": [
+      0,
+      0,
+      1.18
+     ],
+     "lente": 44
+    },
+    {
+     "de": 0.545,
+     "pos": [
+      -0.1,
+      -4.2,
+      1.45
+     ],
+     "mira": [
+      0,
+      0,
+      1.18
+     ],
+     "lente": 44
+    },
+    {
+     "de": 0.55,
+     "pos": [
+      -0.15,
+      -4.3,
+      1.45
+     ],
+     "mira": [
+      0.12,
+      0,
+      1.15
+     ],
+     "lente": 44,
+     "corte": true
+    },
+    {
+     "de": 1,
+     "pos": [
+      0.25,
+      -3.7,
+      1.4
+     ],
+     "mira": [
+      0.12,
+      0,
+      1.18
+     ],
+     "lente": 44
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "r": 0.12
+    },
+    {
+     "k": "sello",
+     "r": 0.55
+    },
+    {
+     "k": "sello",
+     "r": 1.0
+    },
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.62,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Edimburgo, años noventa. Una mamá sola, con ayuda del gobierno, escribe en cafés mientras su bebé duerme.",
+   "set": "cafeteria",
+   "setOpc": {
+    "letrero": " "
+   },
+   "trans": "latigo",
+   "mus": "menor",
+   "resalta": [
+    "mamá",
+    "sola",
+    "bebé"
+   ],
+   "recreacion": true,
+   "props": [
+    {
+     "k": "mesa",
+     "x": -0.2,
+     "y": -0.42,
+     "r": 0.62
+    },
+    {
+     "k": "manuscrito",
+     "x": -0.25,
+     "y": -0.55,
+     "z": 0.745,
+     "n": 9
+    },
+    {
+     "k": "taza",
+     "x": 0.16,
+     "y": -0.5,
+     "z": 0.745,
+     "c": "naranja",
+     "humo": true
+    },
+    {
+     "k": "silla",
+     "x": -0.2,
+     "y": 0.3
+    },
+    {
+     "k": "carriola",
+     "x": 0.98,
+     "y": -0.15,
+     "rot": -20,
+     "c": "teal",
+     "mov": [
+      {
+       "s": 1,
+       "at": 0.55,
+       "rot": -12,
+       "dur": 0.8
+      },
+      {
+       "s": 1,
+       "at": 0.8,
+       "rot": -22,
+       "dur": 0.8
+      }
+     ]
+    }
+   ],
+   "actores": [
+    {
+     "p": "periodista",
+     "x": -0.2,
+     "y": 0.28,
+     "cambia": {
+      "pelo": "largo",
+      "pelocol": "#4A2A1C",
+      "ropa": "camisa",
+      "c": "#3E7C6A",
+      "c2": "crema",
+      "pant": "#3A3F55"
+     },
+     "sentado": true,
+     "pose": "teclear",
+     "cara": "curioso",
+     "mira": [
+      -0.1,
+      -0.6
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.72,
+       "gira": 0.5,
+       "mira": [
+        0.6,
+        -0.4
+       ],
+       "cara": "feliz"
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "t": "EDIMBURGO",
+     "l": "años 90",
+     "tipo": "golpe",
+     "y": 250,
+     "tam": 104,
+     "r": 0.15
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      -0.5,
+      -4.9,
+      1.75
+     ],
+     "mira": [
+      0.15,
+      0,
+      1.15
+     ],
+     "lente": 46
+    },
+    {
+     "de": 0.62,
+     "pos": [
+      -0.15,
+      -4.1,
+      1.6
+     ],
+     "mira": [
+      0.1,
+      0,
+      1.1
+     ],
+     "lente": 46
+    },
+    {
+     "de": 0.64,
+     "pos": [
+      0.75,
+      -2.7,
+      1.45
+     ],
+     "mira": [
+      0.8,
+      -0.1,
+      0.75
+     ],
+     "lente": 42,
+     "corte": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "r": 0.15
+    }
+   ]
+  },
+  {
+   "say": "Su historia: un niño que descubre que es mago. La manda a una editorial… y le dicen que no.",
+   "set": "mesa",
+   "setOpc": {
+    "c": "#4E3A86"
+   },
+   "trans": "plastilina",
+   "mus": "menor",
+   "resalta": [
+    "mago",
+    "no"
+   ],
+   "props": [
+    {
+     "k": "manuscrito",
+     "x": 0.2,
+     "y": 0.15,
+     "z": 0.72,
+     "n": 10,
+     "parado": true,
+     "esc": 2.1,
+     "mov": [
+      {
+       "r": 0,
+       "rot": -10,
+       "dur": 0.1
+      },
+      {
+       "r": 0.1,
+       "rot": 10,
+       "dur": 4
+      },
+      {
+       "s": 1,
+       "at": 0.1,
+       "z": 0.35,
+       "esc": 0.9,
+       "y": 0.5,
+       "dur": 0.5
+      }
+     ]
+    },
+    {
+     "k": "estrella_cine",
+     "x": -0.62,
+     "y": 0.1,
+     "z": 1.75,
+     "s": 0,
+     "at": 0.45,
+     "esc": 0.75
+    },
+    {
+     "k": "estrella_cine",
+     "x": 0.6,
+     "y": 0.1,
+     "z": 1.95,
+     "s": 0,
+     "at": 0.6,
+     "esc": 0.6
+    },
+    {
+     "k": "estrella_cine",
+     "x": 0.72,
+     "y": 0.1,
+     "z": 1.15,
+     "s": 0,
+     "at": 0.75,
+     "esc": 0.5
+    },
+    {
+     "k": "sobre",
+     "t": "NO",
+     "x": 0.36,
+     "y": -0.35,
+     "z": 1.0,
+     "esc": 1.75,
+     "s": 1,
+     "at": 0.72
+    }
+   ],
+   "actores": [
+    {
+     "p": "periodista",
+     "x": -0.36,
+     "y": -0.75,
+     "cambia": {
+      "pelo": "largo",
+      "pelocol": "#4A2A1C",
+      "ropa": "camisa",
+      "c": "#3E7C6A",
+      "c2": "crema",
+      "pant": "#3A3F55"
+     },
+     "esc": 0.56,
+     "rot": 24,
+     "pose": "explicar",
+     "cara": "feliz",
+     "gira": 0.2,
+     "mira": [
+      0.5,
+      0.5
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.72,
+       "pose": "encoger",
+       "cara": "sorpresa"
+      }
+     ]
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.5,
+      -4.5,
+      1.4
+     ],
+     "mira": [
+      0,
+      0,
+      1.1
+     ],
+     "lente": 46
+    },
+    {
+     "de": 1,
+     "pos": [
+      -0.2,
+      -4.0,
+      1.3
+     ],
+     "mira": [
+      0,
+      0,
+      1.1
+     ],
+     "lente": 46
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.45
+    },
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.6
+    },
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.72
+    }
+   ]
+  },
+  {
+   "say": "Otra… y no. Otra más… y no. Doce veces, según la versión más conocida. El propio editor habla de ocho.",
+   "set": "mesa",
+   "setOpc": {
+    "c": "#2B3550"
+   },
+   "trans": "corte",
+   "mus": "foso",
+   "resalta": [
+    "no",
+    "Doce",
+    "ocho"
+   ],
+   "props": [
+    {
+     "k": "sobre",
+     "t": "NO",
+     "x": -0.72,
+     "y": 0.55,
+     "z": 3.2,
+     "rot": 8,
+     "ladea": -0.2,
+     "esc": 1.15,
+     "s": 0,
+     "at": 0.1,
+     "sinPop": true,
+     "mov": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "z": 0.02,
+       "dur": 0.32,
+       "acelera": true
+      }
+     ]
+    },
+    {
+     "k": "sobre",
+     "t": "NO",
+     "x": 0.7,
+     "y": 0.5,
+     "z": 3.2,
+     "rot": -10,
+     "ladea": 0.15,
+     "esc": 1.15,
+     "s": 0,
+     "at": 0.6,
+     "sinPop": true,
+     "mov": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "z": 0.02,
+       "dur": 0.32,
+       "acelera": true
+      }
+     ]
+    },
+    {
+     "k": "sobre",
+     "t": "NO",
+     "x": -0.15,
+     "y": 0.75,
+     "z": 3.2,
+     "rot": 0,
+     "ladea": -0.1,
+     "esc": 1.15,
+     "s": 1,
+     "at": 0.1,
+     "sinPop": true,
+     "mov": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "z": 0.05,
+       "dur": 0.32,
+       "acelera": true
+      }
+     ]
+    },
+    {
+     "k": "sobre",
+     "t": "NO",
+     "x": 0.32,
+     "y": 0.85,
+     "z": 3.2,
+     "rot": -6,
+     "ladea": 0.2,
+     "esc": 1.15,
+     "s": 1,
+     "at": 0.5,
+     "sinPop": true,
+     "mov": [
+      {
+       "s": 1,
+       "at": 0.5,
+       "z": 0.35,
+       "dur": 0.32,
+       "acelera": true
+      }
+     ]
+    },
+    {
+     "k": "sobre",
+     "t": "NO",
+     "x": -0.55,
+     "y": 0.7,
+     "z": 3.2,
+     "rot": 12,
+     "ladea": 0.1,
+     "esc": 1.15,
+     "s": 2,
+     "at": 0,
+     "sinPop": true,
+     "mov": [
+      {
+       "s": 2,
+       "at": 0,
+       "z": 0.42,
+       "dur": 0.32,
+       "acelera": true
+      }
+     ]
+    },
+    {
+     "k": "sobre",
+     "t": "NO",
+     "x": 0.72,
+     "y": 0.75,
+     "z": 3.2,
+     "rot": -4,
+     "ladea": -0.2,
+     "esc": 1.15,
+     "s": 2,
+     "at": 0.1,
+     "sinPop": true,
+     "mov": [
+      {
+       "s": 2,
+       "at": 0.1,
+       "z": 0.46,
+       "dur": 0.32,
+       "acelera": true
+      }
+     ]
+    },
+    {
+     "k": "sobre",
+     "t": "NO",
+     "x": -0.1,
+     "y": 0.9,
+     "z": 3.2,
+     "rot": 4,
+     "ladea": 0.15,
+     "esc": 1.15,
+     "s": 2,
+     "at": 0.2,
+     "sinPop": true,
+     "mov": [
+      {
+       "s": 2,
+       "at": 0.2,
+       "z": 0.55,
+       "dur": 0.32,
+       "acelera": true
+      }
+     ]
+    },
+    {
+     "k": "sobre",
+     "t": "NO",
+     "x": -0.75,
+     "y": 0.8,
+     "z": 3.2,
+     "rot": -6,
+     "ladea": -0.12,
+     "esc": 1.15,
+     "s": 2,
+     "at": 0.3,
+     "sinPop": true,
+     "mov": [
+      {
+       "s": 2,
+       "at": 0.3,
+       "z": 0.82,
+       "dur": 0.32,
+       "acelera": true
+      }
+     ]
+    },
+    {
+     "k": "sobre",
+     "t": "NO",
+     "x": 0.35,
+     "y": 0.95,
+     "z": 3.2,
+     "rot": 8,
+     "ladea": 0.1,
+     "esc": 1.15,
+     "s": 2,
+     "at": 0.4,
+     "sinPop": true,
+     "mov": [
+      {
+       "s": 2,
+       "at": 0.4,
+       "z": 0.82,
+       "dur": 0.32,
+       "acelera": true
+      }
+     ]
+    },
+    {
+     "k": "sobre",
+     "t": "NO",
+     "x": 0.8,
+     "y": 0.9,
+     "z": 3.2,
+     "rot": -9,
+     "ladea": 0.2,
+     "esc": 1.15,
+     "s": 2,
+     "at": 0.5,
+     "sinPop": true,
+     "mov": [
+      {
+       "s": 2,
+       "at": 0.5,
+       "z": 0.92,
+       "dur": 0.32,
+       "acelera": true
+      }
+     ]
+    },
+    {
+     "k": "sobre",
+     "t": "NO",
+     "x": -0.3,
+     "y": 1.0,
+     "z": 3.2,
+     "rot": 0,
+     "ladea": -0.2,
+     "esc": 1.15,
+     "s": 2,
+     "at": 0.6,
+     "sinPop": true,
+     "mov": [
+      {
+       "s": 2,
+       "at": 0.6,
+       "z": 1.02,
+       "dur": 0.32,
+       "acelera": true
+      }
+     ]
+    },
+    {
+     "k": "sobre",
+     "t": "NO",
+     "x": 0.15,
+     "y": 1.05,
+     "z": 3.2,
+     "rot": 5,
+     "ladea": 0.12,
+     "esc": 1.15,
+     "s": 2,
+     "at": 0.7,
+     "sinPop": true,
+     "mov": [
+      {
+       "s": 2,
+       "at": 0.7,
+       "z": 1.3,
+       "dur": 0.32,
+       "acelera": true
+      }
+     ]
+    }
+   ],
+   "actores": [
+    {
+     "p": "periodista",
+     "x": 0,
+     "y": -0.45,
+     "cambia": {
+      "pelo": "largo",
+      "pelocol": "#4A2A1C",
+      "ropa": "camisa",
+      "c": "#3E7C6A",
+      "c2": "crema",
+      "pant": "#3A3F55"
+     },
+     "esc": 0.72,
+     "pose": "reposo",
+     "cara": "preocupado",
+     "mira": [
+      0,
+      0.6
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "cara": "triste"
+      },
+      {
+       "s": 2,
+       "at": 0.1,
+       "pose": "manos_cabeza",
+       "cara": "cansado"
+      },
+      {
+       "s": 3,
+       "at": 0.2,
+       "pose": "encoger",
+       "cara": "sospecha",
+       "mira": [
+        0,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "cuenta",
+     "de": 0,
+     "a": 12,
+     "suf": " VECES NO",
+     "y": 330,
+     "tam": 118,
+     "dur": 1.5,
+     "s": 2,
+     "at": 0
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      -0.4,
+      -4.4,
+      1.35
+     ],
+     "mira": [
+      0,
+      0,
+      0.95
+     ],
+     "lente": 46
+    },
+    {
+     "de": 1,
+     "pos": [
+      0.3,
+      -4.8,
+      1.5
+     ],
+     "mira": [
+      0,
+      0,
+      1.05
+     ],
+     "lente": 46
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.1
+    },
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.6
+    },
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0.1
+    },
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0.5
+    },
+    {
+     "k": "tambor",
+     "s": 2,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": "Hasta que el jefe de Bloomsbury, una editorial de Londres, le dio unas páginas a su hija de ocho años.",
+   "set": "estudio_noche",
+   "trans": "latigo",
+   "mus": "menor",
+   "resalta": [
+    "hija",
+    "ocho",
+    "años"
+   ],
+   "recreacion": true,
+   "props": [
+    {
+     "k": "librero",
+     "x": 0.95,
+     "y": 1.45,
+     "w": 1.3,
+     "h": 2.2,
+     "sem": 3
+    },
+    {
+     "k": "escritorio",
+     "x": -1.05,
+     "y": 0.95,
+     "w": 1.1,
+     "d": 0.5
+    },
+    {
+     "k": "lampara",
+     "x": -1.0,
+     "y": 0.9,
+     "z": 0.78
+    },
+    {
+     "k": "manuscrito",
+     "x": -0.02,
+     "y": -0.38,
+     "z": 1.02,
+     "n": 6,
+     "parado": true,
+     "esc": 0.9,
+     "mov": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "x": 0.36,
+       "y": -0.42,
+       "z": 0.72,
+       "dur": 0.8
+      }
+     ]
+    }
+   ],
+   "actores": [
+    {
+     "p": "ejecutivo",
+     "x": -0.4,
+     "y": 0.1,
+     "cambia": {
+      "pelo": "peinado",
+      "pelocol": "#6E6A66",
+      "c": "#34495E",
+      "c2": "rojo",
+      "lentes": true
+     },
+     "rot": 32,
+     "pose": "sostener",
+     "cara": "curioso",
+     "gira": 0.15,
+     "mira": [
+      0.5,
+      -0.4
+     ],
+     "habla": true
+    },
+    {
+     "p": "fundadora",
+     "x": 0.58,
+     "y": 0,
+     "cambia": {
+      "pelo": "trenzas",
+      "pelocol": "#7A4522",
+      "ropa": "camisa",
+      "c": "amarillo",
+      "c2": "blanco",
+      "pant": "#4A6FA5",
+      "piel": "piel"
+     },
+     "esc": 0.68,
+     "rot": -22,
+     "pose": "reposo",
+     "cara": "curioso",
+     "gira": -0.25,
+     "mira": [
+      -0.4,
+      0.5
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.7,
+       "pose": "sostener",
+       "cara": "sorpresa",
+       "mira": [
+        -0.2,
+        -0.5
+       ],
+       "gira": 0
+      }
+     ]
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.5,
+      -4.6,
+      1.6
+     ],
+     "mira": [
+      0,
+      0,
+      1.12
+     ],
+     "lente": 46
+    },
+    {
+     "de": 0.55,
+     "pos": [
+      0.2,
+      -4.0,
+      1.5
+     ],
+     "mira": [
+      0,
+      0,
+      1.12
+     ],
+     "lente": 46
+    },
+    {
+     "de": 0.57,
+     "pos": [
+      0.1,
+      -2.5,
+      1.2
+     ],
+     "mira": [
+      0.5,
+      0,
+      1.0
+     ],
+     "lente": 46,
+     "corte": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.62
+    }
+   ]
+  },
+  {
+   "say": "Una hora después, la niña bajó emocionada: «Papá, esto es mucho mejor que todo lo demás».",
+   "set": "estudio_noche",
+   "trans": "corte",
+   "mus": "mayor",
+   "resalta": [
+    "mucho",
+    "mejor"
+   ],
+   "recreacion": true,
+   "props": [
+    {
+     "k": "librero",
+     "x": 0.95,
+     "y": 1.45,
+     "w": 1.3,
+     "h": 2.2,
+     "sem": 3
+    },
+    {
+     "k": "escritorio",
+     "x": -1.05,
+     "y": 0.95,
+     "w": 1.1,
+     "d": 0.5
+    },
+    {
+     "k": "lampara",
+     "x": -1.0,
+     "y": 0.9,
+     "z": 0.78
+    },
+    {
+     "k": "manuscrito",
+     "x": 0.95,
+     "y": -0.45,
+     "z": 1.55,
+     "n": 6,
+     "parado": true,
+     "esc": 0.9,
+     "s": 0,
+     "at": 0.3
+    }
+   ],
+   "actores": [
+    {
+     "p": "ejecutivo",
+     "x": -0.46,
+     "y": 0.2,
+     "cambia": {
+      "pelo": "peinado",
+      "pelocol": "#6E6A66",
+      "c": "#34495E",
+      "c2": "rojo",
+      "lentes": true
+     },
+     "rot": 30,
+     "pose": "reposo",
+     "cara": "sospecha",
+     "gira": 0.2,
+     "mira": [
+      0.5,
+      -0.3
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "manos_cabeza",
+       "cara": "sorpresa"
+      }
+     ]
+    },
+    {
+     "p": "fundadora",
+     "x": 1.9,
+     "y": -0.1,
+     "cambia": {
+      "pelo": "trenzas",
+      "pelocol": "#7A4522",
+      "ropa": "camisa",
+      "c": "amarillo",
+      "c2": "blanco",
+      "pant": "#4A6FA5",
+      "piel": "piel"
+     },
+     "esc": 0.68,
+     "rot": -70,
+     "pose": "reposo",
+     "cara": "feliz",
+     "acc": [
+      {
+       "r": 0.05,
+       "x": 0.5,
+       "dur": 1.1
+      },
+      {
+       "s": 0,
+       "at": 0.32,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "rot": -15,
+       "mira": [
+        -0.3,
+        0.4
+       ],
+       "habla": true
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "t": "«MUCHO MEJOR»",
+     "tipo": "golpe",
+     "y": 320,
+     "tam": 104,
+     "caja": "naranja",
+     "col": "#101010",
+     "s": 0,
+     "at": 0.72
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      -0.2,
+      -4.7,
+      1.6
+     ],
+     "mira": [
+      0.05,
+      0,
+      1.15
+     ],
+     "lente": 46
+    },
+    {
+     "de": 0.42,
+     "pos": [
+      0,
+      -4.3,
+      1.5
+     ],
+     "mira": [
+      0.05,
+      0,
+      1.12
+     ],
+     "lente": 46
+    },
+    {
+     "de": 0.44,
+     "pos": [
+      0.15,
+      -2.6,
+      1.2
+     ],
+     "mira": [
+      0.5,
+      0,
+      1.05
+     ],
+     "lente": 44,
+     "corte": true
+    },
+    {
+     "de": 1,
+     "pos": [
+      -0.15,
+      -4.5,
+      1.5
+     ],
+     "mira": [
+      0.02,
+      0,
+      1.12
+     ],
+     "lente": 45
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.32
+    },
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.72,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Le pagaron dos mil quinientas libras de adelanto. Ella era Joanne Rowling… y el libro, Harry Potter.",
+   "set": "mesa",
+   "setOpc": {
+    "c": "#1F5F63"
+   },
+   "trans": "plastilina",
+   "mus": "mayor",
+   "resalta": [
+    "Rowling",
+    "Harry",
+    "Potter"
+   ],
+   "recreacion": true,
+   "props": [
+    {
+     "k": "pila",
+     "x": 0.62,
+     "y": 0.1,
+     "z": 0.02,
+     "esc": 0.9,
+     "s": 0,
+     "at": 0.2,
+     "hasta": {
+      "s": 1,
+      "at": 0.0
+     }
+    },
+    {
+     "k": "puerta",
+     "x": 0.5,
+     "y": 0.75,
+     "num": 13,
+     "c": "#FF6B00",
+     "brilla": true,
+     "abre": 0.1,
+     "s": 1,
+     "at": 0.02,
+     "esc": 0.8
+    }
+   ],
+   "actores": [
+    {
+     "p": "periodista",
+     "x": -0.24,
+     "y": -0.2,
+     "cambia": {
+      "pelo": "largo",
+      "pelocol": "#4A2A1C",
+      "ropa": "camisa",
+      "c": "#3E7C6A",
+      "c2": "crema",
+      "pant": "#3A3F55"
+     },
+     "esc": 0.92,
+     "rot": 10,
+     "pose": "sostener",
+     "cara": "sorpresa",
+     "mira": [
+      0.4,
+      -0.2
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.05,
+       "pose": "pecho",
+       "cara": "feliz",
+       "mira": [
+        0,
+        0
+       ]
+      },
+      {
+       "s": 1,
+       "at": 0.6,
+       "pose": "celebrar",
+       "cara": "muyfeliz"
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "cuenta",
+     "de": 0,
+     "a": 2500,
+     "pre": "£",
+     "y": 270,
+     "tam": 150,
+     "dur": 1.0,
+     "s": 0,
+     "at": 0.2,
+     "hasta": {
+      "s": 1,
+      "at": 0
+     }
+    },
+    {
+     "t": "J. K. ROWLING",
+     "l": "publicado en 1997",
+     "tipo": "golpe",
+     "y": 250,
+     "tam": 104,
+     "s": 1,
+     "at": 0.25
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.5,
+      -4.3,
+      1.45
+     ],
+     "mira": [
+      0.1,
+      0,
+      1.15
+     ],
+     "lente": 46
+    },
+    {
+     "de": 1,
+     "pos": [
+      -0.15,
+      -4.4,
+      1.45
+     ],
+     "mira": [
+      0.05,
+      0,
+      1.2
+     ],
+     "lente": 46
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.25
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.4
+    },
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.25
+    }
+   ]
+  },
+  {
+   "say": "Hoy la saga pasa de quinientos millones de libros vendidos.",
+   "set": "mesa",
+   "setOpc": {
+    "c": "#6A3413"
+   },
+   "trans": "latigo",
+   "mus": "mayor",
+   "resalta": [
+    "quinientos",
+    "millones"
+   ],
+   "props": [
+    {
+     "k": "pilalibros",
+     "x": -0.55,
+     "y": 0.35,
+     "n": 15
+    },
+    {
+     "k": "pilalibros",
+     "x": 0.1,
+     "y": 0.6,
+     "n": 19,
+     "rot": 40
+    },
+    {
+     "k": "pilalibros",
+     "x": 0.72,
+     "y": 0.35,
+     "n": 12,
+     "rot": -25
+    }
+   ],
+   "actores": [
+    {
+     "p": "fundadora",
+     "x": 0,
+     "y": -0.75,
+     "cambia": {
+      "pelo": "trenzas",
+      "pelocol": "#7A4522",
+      "ropa": "camisa",
+      "c": "amarillo",
+      "c2": "blanco",
+      "pant": "#4A6FA5",
+      "piel": "piel"
+     },
+     "esc": 0.5,
+     "pose": "celebrar",
+     "cara": "muyfeliz",
+     "mira": [
+      0,
+      0.4
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "cuenta",
+     "de": 0,
+     "a": 500,
+     "pre": "+",
+     "suf": " MILLONES",
+     "y": 320,
+     "tam": 96,
+     "dur": 1.4,
+     "r": 0.3
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.4,
+      -3.9,
+      1.1
+     ],
+     "mira": [
+      0.05,
+      0,
+      0.9
+     ],
+     "lente": 44
+    },
+    {
+     "de": 1,
+     "pos": [
+      -0.3,
+      -4.7,
+      1.5
+     ],
+     "mira": [
+      0.05,
+      0,
+      1.0
+     ],
+     "lente": 44
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "r": 0.3
+    },
+    {
+     "k": "campana",
+     "r": 1.7,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Después de doce no… ¿tú habrías tocado la puerta número trece?",
+   "set": "mesa",
+   "setOpc": {
+    "c": "#34363F",
+    "rim": "#FF8A3C"
+   },
+   "trans": "plastilina",
+   "mus": "mayor",
+   "resalta": [
+    "tocado",
+    "trece"
+   ],
+   "subY": 1500,
+   "props": [
+    {
+     "k": "puerta",
+     "x": 0.5,
+     "y": 0.7,
+     "num": 13,
+     "c": "#FF6B00",
+     "esc": 0.98
+    },
+    {
+     "k": "letras",
+     "t": "IMPULSO REAL",
+     "x": 0,
+     "y": -0.95,
+     "z": 0.02,
+     "tam": 0.21,
+     "c": "naranja",
+     "s": 0,
+     "at": 0.5
+    }
+   ],
+   "actores": [
+    {
+     "p": "carnero",
+     "x": -0.45,
+     "y": 0.05,
+     "esc": 1.05,
+     "rot": 12,
+     "pose": "reposo",
+     "cara": "feliz",
+     "mira": [
+      0,
+      0
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "t": "¿Tocarías otra vez?",
+     "tipo": "sube",
+     "y": 215,
+     "tam": 82,
+     "s": 0,
+     "at": 0.35
+    },
+    {
+     "t": "SÍ / NO",
+     "tipo": "golpe",
+     "y": 355,
+     "tam": 96,
+     "caja": "naranja",
+     "col": "#101010",
+     "s": 0,
+     "at": 0.8
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.9,
+      -5.8,
+      1.7
+     ],
+     "mira": [
+      0,
+      0,
+      1.2
+     ],
+     "lente": 46
+    },
+    {
+     "de": 1,
+     "pos": [
+      -0.2,
+      -5.3,
+      1.6
+     ],
+     "mira": [
+      0,
+      0,
+      1.18
+     ],
+     "lente": 46
+    }
+   ],
+   "sfx": [
+    {
+     "k": "piedra",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.5
+    },
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.8
+    }
+   ]
+  }
+ ],
+ "post": "Doce editoriales le dijeron que no… la trece le cambió la vida.\n\nJ. K. Rowling escribió el primer Harry Potter en cafés de Edimburgo, como mamá sola y con apoyo del gobierno. La versión más conocida habla de doce rechazos; Nigel Newton, de Bloomsbury, cuenta ocho. Lo que cambió todo fue que él le dio unas páginas a su hija de ocho años. El adelanto fue de 2,500 libras. Hoy la saga pasa de 500 millones de libros.\n\n¿Tú habrías tocado la puerta número trece?\n\nRecreación en animación de plastilina 3D.",
+ "hashtags": [
+  "#Historias",
+  "#JKRowling",
+  "#Perseverancia"
+ ],
+ "sources": [
+  "https://www.scotsman.com/node/3744319",
+  "https://www.cbc.ca/lite/story/1.4093971",
+  "https://nzherald.co.nz/lifestyle/revealed-the-eight-year-old-girl-who-saved-harry-potter/UTQCYL6RAEUSL4V5JH7MMP3WTE",
+  "https://www.biography.com/authors-writers/a99894286/jk-rowling-harry-potter-facts",
+  "https://www.harrypotter.com/pt/news/500-million-harry-potter-books-have-now-been-sold-worldwide"
+ ]
+}

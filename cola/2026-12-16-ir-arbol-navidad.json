@@ -1,0 +1,35 @@
+{
+ "id": "2026-12-16-ir-arbol-navidad",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-16-ir-arbol-navidad.json",
+ "hora": "2026-12-16 12:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Historias que parecen inventadas",
+ "modelo": "A minidocumental",
+ "tema": "El árbol de Navidad: de dónde viene y cómo llegó a México",
+ "titulo": "¿Quién trajo el árbol de Navidad a México? La historia del emperador y el general #Shorts",
+ "texto": "Lo pones cada año… y dicen que llegó a México con un emperador.\n\nEl árbol de Navidad nació en tierras alemanas: en 1605, en Estrasburgo, ya lo adornaban con manzanas, dulces y rosas de papel. La versión más repetida dice que Maximiliano y Carlota pusieron el primero de México en 1864, en el Castillo de Chapultepec, pero no hay prueba concluyente: otras versiones cuentan que familias alemanas ya lo ponían antes.\n\nCayó el imperio en 1867 y la costumbre se apagó. En 1878 la retomó el general Miguel Negrete, con un árbol que, según la prensa de la época, escondía más de 250 juguetes.\n\nEn tu casa, ¿árbol o nacimiento?\n\n#Navidad #HistoriaDeMexico #Tradiciones",
+ "gancho": "Lo pones cada año… y llegó a México con un emperador.",
+ "duracion_s": 52,
+ "estilo": "cómic, presentador con gráficos animados",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 13,
+  "valor": 13,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 88,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "primer cómic histórico con utilería nueva; cierre con pregunta A/B"
+}
