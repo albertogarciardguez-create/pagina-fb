@@ -32,7 +32,7 @@ Capas de cada personaje: pierna lejana, brazo lejano, torso, pierna cercana, bra
 
 `"elenco": "la-cuota"` carga `diorama/personajes/la-cuota.json` (apariencia **y voz** de cada uno; no se cambian entre episodios): `brayan`, `chuy`, `tacho`, `kevin`, `tono`, `memo`, y secundarios `beto` (niño reportero) y `arbi` (árbitro). Ejemplo: `diorama/2026-12-15-sf-brayan-profesional-2d.json`.
 - Diálogo: `"voz": "brayan"` en la escena, o una lista con una voz por oración (`"voz": ["beto", "brayan"]`). Mueve la boca quien habla y sale su nombre sobre el subtítulo. Las voces distintas solo salen con `"tts": "edge"`.
-- Fondo `llano` (cancha de tierra, malla ciclónica, sierra; `luz`: dia|tarde|atardecer, `porteriaX`, `solX`). Utilería: asador, hielera, mesa_plegable, polvo (`radio`, `dur`), rodadora. En la mano (`obj`, y `objI` para la izquierda): libreta, pinzas, taco.
+- Fondo `llano` (cancha de tierra, malla ciclónica, sierra; `luz`: dia|tarde|atardecer, `porteriaX`, `solX`). Utilería: asador, hielera, mesa_plegable, polvo (`radio`, `dur`), rodadora. En la mano (`obj`, y `objI` para la izquierda): libreta, pinzas, taco, zapato_dorado (el taco de Brayan como teléfono), tacos_colgados (la prenda de Don Chuy) (16 dic).
 - Poses: chilena, tirado, sentado_piso (de lado), reclamar, jarras, anotar, microfono, asar. Música `"mus": "comedia"`; `"corte": true` = silencio para el remate; `"ambiente": "llano"`. Efectos: golpe, resbalon, grillos, asado.
 - Rasgos nuevos de un personaje: `grosor`, `ancho`, `barriga`, `cinta`, `bigote`, `pluma`, `rodilleras`, `delantal`, `cangurera`, `guantesT`, `zapatoI`, `ropa.nombre` (espalda); peinados `copete`, `revuelto`. Escena: `vineta` 0–1 y `subFondo` (banda oscura tras el subtítulo).
 
