@@ -1,0 +1,846 @@
+{
+ "id": "2026-12-17-ir-nasa-filamento",
+ "titulo": "La NASA vio algo nuevo en el borde del sistema solar",
+ "categoria": "Actualidad explicada",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+14%",
+ "edge_tono": "-2Hz",
+ "cola": 1.4,
+ "scenes": [
+  {
+   "say": "La NASA vio algo nuevo en el borde del sistema solar. Y no… no es una nave.",
+   "fondo": [
+    "#F4EAD5",
+    "#2B2F63"
+   ],
+   "rayos": true,
+   "x": 275,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "t": "¿QUÉ HAY EN EL BORDE\nDEL SISTEMA SOLAR?",
+     "x": 540,
+     "y": -1385,
+     "tam": 100,
+     "r": -0.4,
+     "rot": -0.03
+    },
+    {
+     "k": "helio",
+     "id": "h",
+     "x": 765,
+     "y": -720,
+     "w": 540,
+     "h": 760,
+     "r": -0.3,
+     "burbuja": {
+      "r": -0.6
+     },
+     "filamento": {
+      "p": "algo",
+      "d": -0.1
+     },
+     "hasta": {
+      "p": "Y",
+      "d": -0.05
+     },
+     "nota": "Ilustración, no es una imagen real"
+    },
+    {
+     "k": "ovni",
+     "x": 775,
+     "y": -860,
+     "p": "Y",
+     "d": 0,
+     "esc": 1.1
+    },
+    {
+     "k": "marcax",
+     "tipo": "no",
+     "x": 775,
+     "y": -640,
+     "p": "nave",
+     "d": -0.05,
+     "capa": "frente",
+     "esc": 1.5
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "abre_der",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "dur": 0.3
+    },
+    {
+     "p": "borde",
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.85
+    },
+    {
+     "p": "Y",
+     "g": "encoge",
+     "cara": "picaro",
+     "yaw": 0.2
+    },
+    {
+     "p": "nave",
+     "g": "para",
+     "cara": "picaro",
+     "yaw": 0.3
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "fuente": "NASA, 8 de diciembre de 2026",
+   "sfx": [
+    {
+     "k": "tambor",
+     "r": 0.05,
+     "g": 0.8
+    },
+    {
+     "k": "whoosh",
+     "p": "algo"
+    },
+    {
+     "k": "pop",
+     "p": "Y"
+    },
+    {
+     "k": "sello",
+     "p": "nave"
+    }
+   ]
+  },
+  {
+   "say": "El Sol nos envuelve en una burbuja gigante: la heliosfera. Nos ayuda a frenar los rayos cósmicos que vienen de afuera.",
+   "fondo": [
+    "#F4EAD5",
+    "#F8C53A"
+   ],
+   "x": 255,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "helio",
+     "id": "h",
+     "x": 705,
+     "y": -860,
+     "w": 690,
+     "h": 900,
+     "r": 0,
+     "burbuja": {
+      "p": "burbuja",
+      "d": -0.2
+     },
+     "rayos": {
+      "p": "frenar",
+      "d": -0.2
+     },
+     "nota": "Ilustración, no es una imagen real"
+    },
+    {
+     "k": "cartel",
+     "t": "HELIOSFERA",
+     "x": 700,
+     "y": -1370,
+     "w": 560,
+     "h": 160,
+     "tam": 92,
+     "c": "#FF6B00",
+     "p": "heliosfera",
+     "d": -0.1,
+     "capa": "frente"
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "abre_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "dur": 0.3
+    },
+    {
+     "p": "burbuja",
+     "g": "ancho",
+     "cara": "sorpresa",
+     "yaw": 0.5
+    },
+    {
+     "p": "heliosfera",
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8
+    },
+    {
+     "p": "frenar",
+     "g": "para",
+     "cara": "serio",
+     "yaw": 0.7
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 640,
+     "y": 820,
+     "z": 1.16,
+     "p": "frenar",
+     "d": -0.2,
+     "dur": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "burbuja"
+    },
+    {
+     "k": "papel",
+     "p": "heliosfera"
+    },
+    {
+     "k": "tick",
+     "p": "rayos"
+    },
+    {
+     "k": "tick",
+     "p": "cósmicos"
+    }
+   ]
+  },
+  {
+   "say": "En su orilla, la misión IMAP encontró un filamento: una estructura muy tenue, como un hilo de humo.",
+   "fondo": [
+    "#F4EAD5",
+    "#7FC7BF"
+   ],
+   "x": 250,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "helio",
+     "id": "h",
+     "x": 715,
+     "y": -800,
+     "w": 660,
+     "h": 880,
+     "r": -0.5,
+     "burbuja": {
+      "r": -1
+     },
+     "filamento": {
+      "p": "filamento",
+      "d": -0.15
+     },
+     "zoom": {
+      "p": "filamento",
+      "d": 0.35,
+      "e": 2.3
+     },
+     "nota": "Ilustración, no es una imagen real"
+    },
+    {
+     "k": "sonda",
+     "x": 360,
+     "y": -1330,
+     "esc": 0.82,
+     "p": "misión",
+     "d": -0.1,
+     "haz": [
+      560,
+      -1000
+     ],
+     "capa": "frente"
+    },
+    {
+     "k": "cartel",
+     "t": "FILAMENTO",
+     "x": 760,
+     "y": -1330,
+     "w": 520,
+     "h": 150,
+     "tam": 88,
+     "c": "#FF6B00",
+     "p": "filamento",
+     "d": 0.1,
+     "capa": "frente"
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "senala_der",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "dur": 0.3
+    },
+    {
+     "p": "misión",
+     "g": "senala_arriba",
+     "cara": "feliz",
+     "yaw": 0.2
+    },
+    {
+     "p": "filamento",
+     "D": {
+      "ancla": "h",
+      "mano": "senala",
+      "off": [
+       -60,
+       40
+      ]
+     },
+     "I": [
+      -165,
+      -600,
+      "relajada"
+     ],
+     "cara": "sorpresa",
+     "yaw": 0.85
+    },
+    {
+     "p": "hilo",
+     "g": "junta",
+     "cara": "picaro",
+     "yaw": 0.3
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "fuente": "NASA, 8 de diciembre de 2026",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "p": "misión"
+    },
+    {
+     "k": "campana",
+     "p": "filamento",
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Ya se sospechaba que existía, pero ningún aparato lo alcanzaba a ver. Este tiene hasta cien veces más sensibilidad.",
+   "fondo": [
+    "#F4EAD5",
+    "#F08A7C"
+   ],
+   "x": 255,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "helio",
+     "id": "h",
+     "x": 715,
+     "y": -780,
+     "w": 660,
+     "h": 860,
+     "r": -0.5,
+     "burbuja": {
+      "r": -1
+     },
+     "filamento": {
+      "r": -1.5
+     },
+     "zoom": {
+      "r": -1,
+      "e": 1.7
+     },
+     "borroso": {
+      "r": -0.1
+     },
+     "nitido": {
+      "p": "Este",
+      "d": 0.15
+     },
+     "nota": "Ilustración, no es una imagen real"
+    },
+    {
+     "k": "cartel",
+     "t": "ANTES",
+     "x": 715,
+     "y": -1330,
+     "w": 330,
+     "h": 150,
+     "tam": 90,
+     "c": "#17141A",
+     "r": 0.2,
+     "hasta": {
+      "p": "Este",
+      "d": 0.1
+     },
+     "capa": "frente"
+    },
+    {
+     "k": "cartel",
+     "t": "HASTA 100×",
+     "l": "MÁS SENSIBILIDAD",
+     "x": 715,
+     "y": -1340,
+     "w": 570,
+     "h": 230,
+     "tam": 118,
+     "tl": 38,
+     "c": "#FF6B00",
+     "p": "cien",
+     "d": -0.15,
+     "capa": "frente"
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.4,
+     "dur": 0.3
+    },
+    {
+     "p": "ningún",
+     "g": "abre_der",
+     "cara": "preocupado",
+     "yaw": 0.8
+    },
+    {
+     "p": "Este",
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.85
+    },
+    {
+     "p": "cien",
+     "g": "ancho",
+     "cara": "feliz",
+     "yaw": 0.3
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 600,
+     "y": 850,
+     "z": 1.12,
+     "p": "ningún",
+     "dur": 0.6
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "Este",
+     "dur": 0.4
+    }
+   ],
+   "fuente": "Comparado con los instrumentos anteriores · NASA",
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.3
+    },
+    {
+     "k": "papel",
+     "p": "ningún"
+    },
+    {
+     "k": "whoosh",
+     "p": "Este"
+    },
+    {
+     "k": "tambor",
+     "p": "cien"
+    }
+   ]
+  },
+  {
+   "say": "¿Qué creen que es? La huella de un remolino, donde el viento rápido del Sol choca con el lento.",
+   "fondo": [
+    "#F4EAD5",
+    "#A9B8E8"
+   ],
+   "rayos": true,
+   "x": 250,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "helio",
+     "id": "h",
+     "x": 715,
+     "y": -800,
+     "w": 660,
+     "h": 900,
+     "r": -0.5,
+     "burbuja": {
+      "r": -1
+     },
+     "filamento": {
+      "r": -1.5
+     },
+     "zoom": {
+      "p": "remolino",
+      "d": -0.2,
+      "e": 2.8
+     },
+     "remolino": {
+      "p": "remolino",
+      "d": -0.15
+     },
+     "nota": "Ilustración, no es una imagen real"
+    },
+    {
+     "k": "cartel",
+     "t": "REMOLINO",
+     "x": 740,
+     "y": -1345,
+     "w": 500,
+     "h": 150,
+     "tam": 90,
+     "c": "#FF6B00",
+     "p": "remolino",
+     "d": 0.1,
+     "capa": "frente"
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "camara",
+     "cara": "duda",
+     "yaw": 0,
+     "lean": 0.4,
+     "dur": 0.3
+    },
+    {
+     "p": "huella",
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "lean": 0
+    },
+    {
+     "p": "rápido",
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.4
+    },
+    {
+     "p": "choca",
+     "g": "junta",
+     "cara": "sorpresa",
+     "yaw": 0.2
+    }
+   ],
+   "cam": [
+    {
+     "x": 330,
+     "y": 740,
+     "z": 1.65
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "La",
+     "d": -0.1,
+     "dur": 0.45
+    }
+   ],
+   "fuente": "Explicación del equipo científico; primera evidencia de este tipo",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "p": "remolino"
+    },
+    {
+     "k": "golpe",
+     "p": "choca",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Ojo: falta confirmar su origen. Y en la cola hay otra estructura… que nadie ha podido explicar.",
+   "fondo": [
+    "#E9DCC4",
+    "#8A93A8"
+   ],
+   "x": 250,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "helio",
+     "id": "h",
+     "x": 715,
+     "y": -780,
+     "w": 680,
+     "h": 860,
+     "r": -0.5,
+     "burbuja": {
+      "r": -1
+     },
+     "filamento": {
+      "r": -1.5
+     },
+     "cola": {
+      "p": "cola",
+      "d": -0.1
+     },
+     "nota": "Ilustración, no es una imagen real"
+    },
+    {
+     "k": "sello",
+     "t": "FALTA\nCONFIRMAR",
+     "x": 700,
+     "y": -960,
+     "tam": 80,
+     "p": "confirmar",
+     "d": -0.1,
+     "capa": "frente",
+     "hasta": {
+      "p": "cola",
+      "d": -0.15
+     }
+    },
+    {
+     "k": "cartel",
+     "t": "CAUSA DESCONOCIDA",
+     "x": 690,
+     "y": -1330,
+     "w": 600,
+     "h": 140,
+     "tam": 70,
+     "c": "#7B4FA0",
+     "p": "nadie",
+     "d": -0.1,
+     "capa": "frente"
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "para",
+     "cara": "serio",
+     "yaw": 0,
+     "lean": 0.4,
+     "dur": 0.3
+    },
+    {
+     "p": "cola",
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.85,
+     "lean": 0
+    },
+    {
+     "p": "nadie",
+     "g": "encoge",
+     "cara": "duda",
+     "yaw": 0.1
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 880,
+     "z": 1.12
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "cola",
+     "d": -0.5,
+     "dur": 0.45
+    }
+   ],
+   "fuente": "NASA e IFLScience",
+   "sfx": [
+    {
+     "k": "sello",
+     "p": "confirmar"
+    },
+    {
+     "k": "pop",
+     "p": "cola"
+    },
+    {
+     "k": "papel",
+     "p": "nadie"
+    }
+   ]
+  },
+  {
+   "say": "¿Y a ti en qué te toca? Ese escudo ayuda a que la Tierra sea habitable. ¿Tú crees que haya otros mundos así?",
+   "fondo": [
+    "#FFE3B8",
+    "#FF6B00"
+   ],
+   "rayos": true,
+   "x": 540,
+   "mus": "mayor",
+   "tinta": "#17141A",
+   "marca": true,
+   "graficos": [
+    {
+     "k": "helio",
+     "id": "h",
+     "x": 205,
+     "y": -760,
+     "w": 330,
+     "h": 480,
+     "p": "Ese",
+     "d": -0.1,
+     "burbuja": {
+      "p": "escudo",
+      "d": -0.2
+     },
+     "rayos": {
+      "p": "ayuda",
+      "d": 0
+     },
+     "rot": -0.04
+    },
+    {
+     "k": "titulo",
+     "t": "¿HAY OTROS MUNDOS\nCOMO EL NUESTRO?",
+     "x": 540,
+     "y": -1375,
+     "tam": 106,
+     "p": "Tú",
+     "d": -0.15,
+     "c": "#F8C53A"
+    },
+    {
+     "k": "cartel",
+     "t": "SÍ",
+     "x": 905,
+     "y": -900,
+     "w": 200,
+     "h": 150,
+     "tam": 96,
+     "c": "#2E9E5F",
+     "p": "otros",
+     "d": -0.1
+    },
+    {
+     "k": "cartel",
+     "t": "NO",
+     "x": 905,
+     "y": -690,
+     "w": 200,
+     "h": 150,
+     "tam": 96,
+     "c": "#D8392B",
+     "p": "otros",
+     "d": 0.15
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "pecho",
+     "cara": "picaro",
+     "yaw": 0,
+     "dur": 0.3
+    },
+    {
+     "p": "escudo",
+     "g": "abre_izq",
+     "cara": "enfasis",
+     "yaw": -0.7
+    },
+    {
+     "p": "habitable",
+     "g": "abre",
+     "cara": "feliz",
+     "yaw": 0
+    },
+    {
+     "p": "otros",
+     "g": "abre_der",
+     "cara": "duda",
+     "yaw": 0.6
+    },
+    {
+     "p": "así",
+     "d": 0.3,
+     "g": "cadera",
+     "cara": "feliz",
+     "yaw": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 760,
+     "z": 1.5
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "Ese",
+     "d": -0.15,
+     "dur": 0.45
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "p": "Ese"
+    },
+    {
+     "k": "pop",
+     "p": "otros"
+    },
+    {
+     "k": "campana",
+     "p": "así",
+     "d": 0.3,
+     "g": 0.5
+    }
+   ]
+  }
+ ],
+ "post": "La NASA vio algo nuevo en el borde del sistema solar. Y no, no es una nave.\n\nEs un «filamento»: una estructura muy tenue en la orilla de la heliosfera, la burbuja que forma el Sol a nuestro alrededor y que ayuda a frenar los rayos cósmicos. Lo detectó la misión IMAP y la NASA lo presentó el 8 de diciembre.\n\nLo que se sabe: ya se había predicho, pero ningún instrumento tenía la resolución para verlo. El equipo cree que es la huella de un remolino, donde chocan el viento solar rápido y el lento.\nLo que falta: confirmar su origen. Y hay otra estructura, en la cola de la burbuja, cuya causa todavía no se conoce.\n\n¿Tú crees que haya otros mundos con un escudo como el nuestro?\n\nIlustración animada con voz generada con IA.",
+ "hashtags": [
+  "#NASA",
+  "#Espacio",
+  "#Ciencia"
+ ],
+ "redes_textos": {
+  "tiktok": "La NASA vio algo nuevo en el borde del sistema solar… y no es una nave. ¿Crees que haya otros mundos como este? #NASA #Espacio #Ciencia",
+  "youtube": {
+   "titulo": "La NASA encontró un “filamento” en el borde del sistema solar: qué se sabe #Shorts",
+   "descripcion": "La misión IMAP detectó una estructura que se había predicho y nunca se había visto, en la orilla de la heliosfera. Qué es, qué falta confirmar y por qué importa.\n\nFuentes: NASA (8 dic 2026) e IFLScience.\n\n#NASA #IMAP #SistemaSolar"
+  }
+ },
+ "sources": [
+  "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+  "https://www.iflscience.com/nasa-telescope-finds-enormous-unknown-structure-tailing-the-solar-system-and-evidence-of-a-cosmic-vortex-85412"
+ ]
+}

@@ -1,0 +1,985 @@
+{
+ "id": "2026-12-17-ir-arbol-toda-la-noche",
+ "persona": "ella",
+ "titulo": "¿Dejas el árbol prendido toda la noche?",
+ "categoria": "Cosas que nadie te explicó",
+ "edge_voz": "es-MX-DaliaNeural",
+ "rate": "+8%",
+ "edge_tono": "+0Hz",
+ "cola": 1.4,
+ "scenes": [
+  {
+   "say": "¿Dejas el árbol prendido toda la noche? Tres reglas sencillas para que no se queme tu casa.",
+   "fondo": [
+    "#F4EAD5",
+    "#3B4A8C"
+   ],
+   "x": 300,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "t": "¿TODA LA NOCHE\nPRENDIDO?",
+     "x": 540,
+     "y": -1375,
+     "tam": 122,
+     "r": -0.4,
+     "rot": -0.04,
+     "hasta": {
+      "p": "Tres",
+      "d": -0.05
+     }
+    },
+    {
+     "k": "luna",
+     "x": 560,
+     "y": -1010,
+     "r_": 0,
+     "r": 0.0
+    },
+    {
+     "k": "arbol",
+     "id": "a",
+     "x": 785,
+     "esc": 1.04,
+     "r": -0.3,
+     "deco": [
+      {
+       "k": "luces",
+       "r": 0.15,
+       "paso": 3,
+       "off": 1
+      },
+      {
+       "k": "esferas",
+       "r": 0.1,
+       "paso": 3,
+       "off": 0
+      },
+      {
+       "k": "estrella",
+       "r": 0.2
+      }
+     ]
+    },
+    {
+     "k": "numero",
+     "v": 3,
+     "dur": 0.2,
+     "x": 800,
+     "y": -1372,
+     "tam": 180,
+     "l": "REGLAS",
+     "p": "Tres",
+     "d": -0.1
+    },
+    {
+     "k": "fuego",
+     "x": 785,
+     "esc": 1.25,
+     "capa": "frente",
+     "p": "queme",
+     "d": -0.15
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "abre_der",
+     "cara": "duda",
+     "yaw": 0.75,
+     "dur": 0.3
+    },
+    {
+     "p": "Tres",
+     "g": "senala_arriba",
+     "cara": "enfasis",
+     "yaw": 0.1
+    },
+    {
+     "p": "queme",
+     "g": "encoge",
+     "cara": "preocupado",
+     "yaw": 0.6
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 600,
+     "y": 930,
+     "z": 1.16,
+     "p": "queme",
+     "d": -0.15,
+     "dur": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "r": 0.05,
+     "g": 0.8
+    },
+    {
+     "k": "pop",
+     "p": "Tres"
+    },
+    {
+     "k": "rugido",
+     "p": "queme",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Esto se probó en laboratorio: la misma fuente de fuego en dos árboles. El regado no se prendió. El seco, sí.",
+   "fondo": [
+    "#F4EAD5",
+    "#F08A7C"
+   ],
+   "x": 540,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "arbol",
+     "x": 190,
+     "esc": 0.86,
+     "r": 0.1
+    },
+    {
+     "k": "arbol",
+     "x": 890,
+     "esc": 0.86,
+     "r": 0.2,
+     "apaga": {
+      "r": 0.0
+     }
+    },
+    {
+     "k": "cartel",
+     "t": "REGADO",
+     "x": 205,
+     "y": -985,
+     "w": 320,
+     "h": 150,
+     "tam": 84,
+     "c": "#2E9E5F",
+     "p": "dos",
+     "d": -0.1
+    },
+    {
+     "k": "cartel",
+     "t": "SECO",
+     "x": 875,
+     "y": -985,
+     "w": 300,
+     "h": 150,
+     "tam": 84,
+     "c": "#D8392B",
+     "p": "dos",
+     "d": 0.1
+    },
+    {
+     "k": "marcax",
+     "tipo": "ok",
+     "x": 205,
+     "y": -420,
+     "capa": "frente",
+     "p": "no",
+     "esc": 1.1
+    },
+    {
+     "k": "fuego",
+     "x": 890,
+     "esc": 1.45,
+     "capa": "frente",
+     "p": "seco",
+     "d": 0.1
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0
+    },
+    {
+     "p": "dos",
+     "g": "ancho",
+     "cara": "enfasis",
+     "yaw": 0
+    },
+    {
+     "p": "regado",
+     "g": "abre_izq",
+     "cara": "feliz",
+     "yaw": -0.7
+    },
+    {
+     "p": "seco",
+     "g": "abre_der",
+     "cara": "sorpresa",
+     "yaw": 0.8
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 740,
+     "z": 1.6
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "misma",
+     "d": -0.1,
+     "dur": 0.45
+    }
+   ],
+   "fuente": "Prueba del NIST, laboratorio del gobierno de EE. UU.",
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "dos"
+    },
+    {
+     "k": "campana",
+     "p": "no",
+     "g": 0.5
+    },
+    {
+     "k": "rugido",
+     "p": "seco",
+     "d": 0.1,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Regla uno: apaga y desconecta las luces antes de dormir… y también cada vez que salgas.",
+   "fondo": [
+    "#F4EAD5",
+    "#3B4A8C"
+   ],
+   "x": 560,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "REGLA 1",
+     "x": 540,
+     "y": -1330,
+     "w": 420,
+     "h": 190,
+     "tam": 118,
+     "c": "#FF6B00",
+     "r": 0
+    },
+    {
+     "k": "arbol",
+     "x": 870,
+     "esc": 0.95,
+     "r": 0.05,
+     "luzoff": {
+      "p": "apaga",
+      "d": 0.28
+     },
+     "deco": [
+      {
+       "k": "luces",
+       "r": 0.15,
+       "paso": 3,
+       "off": 1
+      },
+      {
+       "k": "esferas",
+       "r": 0.1,
+       "paso": 3,
+       "off": 0
+      },
+      {
+       "k": "estrella",
+       "r": 0.2
+      }
+     ]
+    },
+    {
+     "k": "apagador",
+     "id": "ap",
+     "x": 185,
+     "y": -760,
+     "esc": 1.15,
+     "r": 0.15,
+     "off": {
+      "p": "apaga",
+      "d": 0.28
+     }
+    },
+    {
+     "k": "luna",
+     "x": 860,
+     "y": -1060,
+     "r": 0.0,
+     "p": "dormir",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "senala_arriba",
+     "cara": "enfasis",
+     "yaw": 0.1,
+     "dur": 0.3
+    },
+    {
+     "p": "apaga",
+     "d": -0.15,
+     "I": {
+      "ancla": "ap",
+      "mano": "senala",
+      "off": [
+       88,
+       10
+      ]
+     },
+     "D": [
+      168,
+      -590,
+      "relajada"
+     ],
+     "cara": "serio",
+     "yaw": -0.8,
+     "dur": 0.35
+    },
+    {
+     "p": "dormir",
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.1
+    },
+    {
+     "p": "cada",
+     "g": "para",
+     "cara": "enfasis",
+     "yaw": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 475,
+     "y": 880,
+     "z": 1.14,
+     "p": "apaga",
+     "d": -0.2,
+     "dur": 0.4
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "antes",
+     "d": 0.1,
+     "dur": 0.5
+    }
+   ],
+   "fuente": "Protección Civil de la Ciudad de México",
+   "sfx": [
+    {
+     "k": "sello",
+     "r": 0.05,
+     "g": 0.6
+    },
+    {
+     "k": "tick",
+     "p": "apaga",
+     "d": 0.28
+    },
+    {
+     "k": "pop",
+     "p": "dormir"
+    }
+   ]
+  },
+  {
+   "say": "Regla dos: no cuelgues todas las series de un solo contacto, ni escondas extensiones bajo el tapete.",
+   "fondo": [
+    "#F4EAD5",
+    "#F8C53A"
+   ],
+   "x": 280,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "REGLA 2",
+     "x": 540,
+     "y": -1330,
+     "w": 420,
+     "h": 190,
+     "tam": 118,
+     "c": "#FF6B00",
+     "r": 0,
+     "hasta": {
+      "p": "extensiones",
+      "d": -0.15
+     }
+    },
+    {
+     "k": "contacto",
+     "id": "c",
+     "x": 770,
+     "y": -830,
+     "esc": 1.02,
+     "clavijas": 7,
+     "p": "todas",
+     "d": -0.2,
+     "chispa": {
+      "p": "solo",
+      "d": 0
+     }
+    },
+    {
+     "k": "marcax",
+     "tipo": "no",
+     "x": 990,
+     "y": -1010,
+     "capa": "frente",
+     "p": "contacto",
+     "d": 0.1
+    },
+    {
+     "k": "tapete",
+     "x": 760,
+     "w": 430,
+     "p": "extensiones",
+     "d": -0.15,
+     "capa": "frente"
+    },
+    {
+     "k": "marcax",
+     "tipo": "no",
+     "x": 1000,
+     "y": -190,
+     "capa": "frente",
+     "p": "tapete",
+     "d": 0.05
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "senala_arriba",
+     "cara": "enfasis",
+     "yaw": 0.1,
+     "dur": 0.3
+    },
+    {
+     "p": "todas",
+     "g": "abre_der",
+     "cara": "duda",
+     "yaw": 0.8
+    },
+    {
+     "p": "solo",
+     "g": "encoge",
+     "cara": "sorpresa",
+     "yaw": 0.7
+    },
+    {
+     "p": "extensiones",
+     "D": [
+      300,
+      -470,
+      "senala"
+     ],
+     "I": [
+      -165,
+      -600,
+      "relajada"
+     ],
+     "cara": "preocupado",
+     "yaw": 0.8
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 660,
+     "y": 800,
+     "z": 1.35,
+     "p": "todas",
+     "d": -0.1,
+     "dur": 0.5
+    },
+    {
+     "x": 590,
+     "y": 1030,
+     "z": 1.12,
+     "p": "extensiones",
+     "d": -0.1,
+     "dur": 0.5
+    }
+   ],
+   "fuente": "Protección Civil de la Ciudad de México",
+   "sfx": [
+    {
+     "k": "sello",
+     "r": 0.05,
+     "g": 0.6
+    },
+    {
+     "k": "pop",
+     "p": "todas"
+    },
+    {
+     "k": "golpe",
+     "p": "solo",
+     "g": 0.7
+    },
+    {
+     "k": "pop",
+     "p": "tapete"
+    }
+   ]
+  },
+  {
+   "say": "Regla tres: el árbol, a un metro del calentador y de las velas. Y si es natural, agua todos los días.",
+   "fondo": [
+    "#F4EAD5",
+    "#7FC7BF"
+   ],
+   "x": 540,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "REGLA 3",
+     "x": 540,
+     "y": -1330,
+     "w": 420,
+     "h": 190,
+     "tam": 118,
+     "c": "#FF6B00",
+     "r": 0
+    },
+    {
+     "k": "arbol",
+     "id": "a",
+     "x": 880,
+     "esc": 0.95,
+     "r": 0.05,
+     "deco": [
+      {
+       "k": "luces",
+       "r": 0.15,
+       "paso": 3,
+       "off": 1
+      },
+      {
+       "k": "esferas",
+       "r": 0.1,
+       "paso": 3,
+       "off": 0
+      },
+      {
+       "k": "estrella",
+       "r": 0.2
+      }
+     ]
+    },
+    {
+     "k": "calefactor",
+     "x": 170,
+     "esc": 1.1,
+     "p": "calentador",
+     "d": -0.25,
+     "hasta": {
+      "p": "natural",
+      "d": -0.1
+     }
+    },
+    {
+     "k": "metro",
+     "x": 490,
+     "y": -110,
+     "w": 390,
+     "t": "1 METRO",
+     "tam": 100,
+     "capa": "frente",
+     "p": "metro",
+     "d": -0.1,
+     "hasta": {
+      "p": "natural",
+      "d": -0.1
+     }
+    },
+    {
+     "k": "regadera",
+     "x": 560,
+     "y": -560,
+     "esc": 1.0,
+     "cae": 340,
+     "dir": -1,
+     "capa": "frente",
+     "p": "agua",
+     "d": -0.35
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "senala_arriba",
+     "cara": "enfasis",
+     "yaw": 0.1,
+     "dur": 0.3
+    },
+    {
+     "p": "metro",
+     "g": "ancho",
+     "cara": "serio",
+     "yaw": 0
+    },
+    {
+     "p": "natural",
+     "g": "abre_der",
+     "cara": "neutral",
+     "yaw": 0.8
+    },
+    {
+     "p": "todos",
+     "g": "senala_der",
+     "cara": "feliz",
+     "yaw": 0.8
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "fuente": "NIST (EE. UU.) y guía de protección civil publicada por la UNAM",
+   "sfx": [
+    {
+     "k": "sello",
+     "r": 0.05,
+     "g": 0.6
+    },
+    {
+     "k": "whoosh",
+     "p": "metro"
+    },
+    {
+     "k": "agua",
+     "p": "agua",
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "¿Y si de todos modos se prende? Sal de la casa, aléjate y llama al nueve once.",
+   "fondo": [
+    "#E9DCC4",
+    "#D8392B"
+   ],
+   "rayos": true,
+   "x": 320,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "arbol",
+     "x": 850,
+     "esc": 0.95,
+     "r": 0,
+     "apaga": {
+      "r": 0
+     }
+    },
+    {
+     "k": "fuego",
+     "x": 850,
+     "esc": 1.75,
+     "r": 0.1,
+     "capa": "atras"
+    },
+    {
+     "k": "titulo",
+     "t": "SAL Y LLAMA",
+     "x": 540,
+     "y": -1400,
+     "tam": 112,
+     "p": "Sal",
+     "k_": 0,
+     "hasta": {
+      "p": "nueve",
+      "d": -0.12
+     }
+    },
+    {
+     "k": "titulo",
+     "t": "LLAMA\n911",
+     "x": 760,
+     "y": -1330,
+     "tam": 175,
+     "p": "nueve",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "encoge",
+     "cara": "preocupado",
+     "yaw": 0.5,
+     "dur": 0.3
+    },
+    {
+     "p": "Sal",
+     "g": "senala_izq",
+     "cara": "enfasis",
+     "yaw": -0.5
+    },
+    {
+     "p": "aléjate",
+     "g": "para",
+     "cara": "serio",
+     "yaw": 0.5
+    },
+    {
+     "p": "nueve",
+     "g": "senala_arriba",
+     "cara": "enfasis",
+     "yaw": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 620,
+     "y": 880,
+     "z": 1.3
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "Sal",
+     "d": -0.1,
+     "dur": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "k": "rugido",
+     "r": 0.1,
+     "g": 0.5
+    },
+    {
+     "k": "tambor",
+     "p": "Sal"
+    },
+    {
+     "k": "sello",
+     "p": "nueve"
+    }
+   ]
+  },
+  {
+   "say": "Entonces, hoy en la noche… ¿tú apagas las luces o las dejas prendidas?",
+   "fondo": [
+    "#FFE3B8",
+    "#FF6B00"
+   ],
+   "rayos": true,
+   "x": 540,
+   "mus": "mayor",
+   "tinta": "#17141A",
+   "marca": true,
+   "graficos": [
+    {
+     "k": "titulo",
+     "t": "ANTES DE DORMIR,\n¿LAS APAGAS?",
+     "x": 540,
+     "y": -1370,
+     "tam": 116,
+     "p": "tú",
+     "d": -0.15,
+     "c": "#F8C53A"
+    },
+    {
+     "k": "arbol",
+     "x": 185,
+     "esc": 0.78,
+     "r": 0.1,
+     "luzoff": {
+      "p": "apagas",
+      "d": 0.1
+     },
+     "deco": [
+      {
+       "k": "luces",
+       "r": 0.15,
+       "paso": 3,
+       "off": 1
+      },
+      {
+       "k": "esferas",
+       "r": 0.1,
+       "paso": 3,
+       "off": 0
+      },
+      {
+       "k": "estrella",
+       "r": 0.2
+      }
+     ]
+    },
+    {
+     "k": "arbol",
+     "x": 895,
+     "esc": 0.78,
+     "r": 0.15,
+     "deco": [
+      {
+       "k": "luces",
+       "r": 0.15,
+       "paso": 3,
+       "off": 1
+      },
+      {
+       "k": "esferas",
+       "r": 0.1,
+       "paso": 3,
+       "off": 0
+      },
+      {
+       "k": "estrella",
+       "r": 0.2
+      }
+     ]
+    },
+    {
+     "k": "cartel",
+     "t": "SÍ",
+     "x": 185,
+     "y": -800,
+     "w": 170,
+     "h": 140,
+     "tam": 92,
+     "c": "#2E9E5F",
+     "capa": "frente",
+     "p": "apagas",
+     "d": 0.15
+    },
+    {
+     "k": "cartel",
+     "t": "NO",
+     "x": 895,
+     "y": -800,
+     "w": 170,
+     "h": 140,
+     "tam": 92,
+     "c": "#D8392B",
+     "capa": "frente",
+     "p": "dejas",
+     "d": 0.1
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "pecho",
+     "cara": "picaro",
+     "yaw": 0,
+     "dur": 0.3
+    },
+    {
+     "p": "apagas",
+     "g": "abre_izq",
+     "cara": "feliz",
+     "yaw": -0.6
+    },
+    {
+     "p": "dejas",
+     "g": "abre_der",
+     "cara": "duda",
+     "yaw": 0.6
+    },
+    {
+     "p": "prendidas",
+     "d": 0.35,
+     "g": "cadera",
+     "cara": "picaro",
+     "yaw": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 760,
+     "z": 1.5
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "tú",
+     "d": -0.15,
+     "dur": 0.45
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "apagas"
+    },
+    {
+     "k": "pop",
+     "p": "dejas"
+    },
+    {
+     "k": "campana",
+     "p": "prendidas",
+     "d": 0.3,
+     "g": 0.5
+    }
+   ]
+  }
+ ],
+ "post": "¿Dejas el árbol prendido toda la noche?\n\nTres reglas que recomiendan protección civil y los bomberos:\n\n1. Apaga y desconecta las luces antes de dormir y cada vez que salgas.\n2. No conectes todas las series en un solo contacto ni pases extensiones bajo el tapete.\n3. Deja un metro entre el árbol y el calentador o las velas. Si es natural, ponle agua todos los días.\n\nEn una prueba del NIST, el laboratorio de estándares de Estados Unidos, la misma fuente de fuego prendió el árbol seco, pero no el que estaba regado. Si algo se prende: sal, aléjate y llama al 911.\n\nY tú, ¿apagas las luces antes de dormir?",
+ "hashtags": [
+  "#Navidad",
+  "#Hogar",
+  "#ProteccionCivil"
+ ],
+ "redes_textos": {
+  "tiktok": "¿Dejas el árbol prendido toda la noche? 3 reglas para que no se queme tu casa. ¿Tú apagas las luces? #Navidad #Hogar #ProteccionCivil",
+  "youtube": {
+   "titulo": "¿Dejas el árbol de Navidad prendido toda la noche? 3 reglas para evitar un incendio #Shorts",
+   "descripcion": "Qué hacer con las luces antes de dormir, cuántas series conectar y a qué distancia va el calentador. Con recomendaciones de Protección Civil de la CDMX y del NIST.\n\n#Navidad #SeguridadEnCasa #ProteccionCivil"
+  }
+ },
+ "sources": [
+  "https://coyoacan.cdmx.gob.mx/docs/recomendaciones_navidenas2.pdf",
+  "https://www.cronica.com.mx/metropoli/2026/12/15/benito-juarez-emite-recomendaciones-para-prevenir-accidentes-durante-fiestas-decembrinas/",
+  "https://www.nist.gov/fire/holiday-fire-safety",
+  "https://secretariadeplaneacion.fmvz.unam.mx/cls/PROTECCIONCIVIL/RECOMENDACIONESPARAEVITARACCIDENTESCONARBOLESDENAVIDADdgsg.pdf",
+  "https://www.nmas.com.mx/sociedad/arboles-de-navidad-secos-pueden-causar-incendios-asi-puedes-evitarlos/"
+ ]
+}

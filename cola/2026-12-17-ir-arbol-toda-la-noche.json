@@ -1,0 +1,36 @@
+{
+ "id": "2026-12-17-ir-arbol-toda-la-noche",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-17-ir-arbol-toda-la-noche.json",
+ "hora": "2026-12-17 12:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Cosas que nadie te explicó",
+ "modelo": "C conocimiento práctico",
+ "tema": "El árbol prendido toda la noche: 3 reglas para evitar un incendio",
+ "titulo": "¿Dejas el árbol de Navidad prendido toda la noche? 3 reglas para evitar un incendio #Shorts",
+ "texto": "¿Dejas el árbol prendido toda la noche?\n\nTres reglas que recomiendan protección civil y los bomberos:\n\n1. Apaga y desconecta las luces antes de dormir y cada vez que salgas.\n2. No conectes todas las series en un solo contacto ni pases extensiones bajo el tapete.\n3. Deja un metro entre el árbol y el calentador o las velas. Si es natural, ponle agua todos los días.\n\nEn una prueba del NIST, el laboratorio de estándares de Estados Unidos, la misma fuente de fuego prendió el árbol seco, pero no el que estaba regado. Si algo se prende: sal, aléjate y llama al 911.\n\nY tú, ¿apagas las luces antes de dormir?\n\n#Navidad #Hogar #ProteccionCivil",
+ "gancho": "¿Dejas el árbol prendido toda la noche?",
+ "duracion_s": 45,
+ "estilo": "cómic, presentador con gráficos animados",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 17,
+  "retencion": 17,
+  "originalidad": 13,
+  "valor": 15,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 10,
+  "total": 90,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "presentadora con la voz de Dalia; consejo en 3 reglas",
+ "solo_render": true
+}
