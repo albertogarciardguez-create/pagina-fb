@@ -494,6 +494,54 @@ def p_lampara(v, o):
     cilindro(.10, .03, mat("cafe"), v); cilindro(.018, .34, mat("amarillo", "metal"), v); cilindro(.17, .20, mat("#FFC873", "luz", fuerza=o.get("f", 2.2)), v, (0, 0, .30), r2=.10)
 
 
+def p_oveja(v, o):
+    """Oveja parada, mirando a −X (o +X con rot 180)."""
+    W, N = mat(o.get("c", "blanco")), mat("carbon"); rnd = random.Random(o.get("sem", 1)); bola(.22, W, v, (0, 0, .40), (1.35, .95, .95), 22)
+    for k in range(34):
+        a, b = rnd.random() * 6.283, rnd.uniform(-.75, 1.2); bola(rnd.uniform(.07, .10), W, v, (math.cos(a) * math.cos(b) * .29, math.sin(a) * math.cos(b) * .20, .40 + math.sin(b) * .20), seg=12, semilla=k)
+    c = vacio((-.36, 0, .50), v); bola(.10, N, c, (0, 0, 0), (1.25, .85, .95), 18); bola(.075, W, c, (.06, 0, .09), (1, 1.1, .7), 14)
+    for q in (-1, 1):
+        bola(.045, N, c, (.05, q * .11, .02), (.6, 1.3, .5), 12); bola(.022, mat("blanco", "liso"), c, (-.075, q * .055, .04), seg=10, abollar=0); bola(.011, mat("negro", "liso"), c, (-.093, q * .06, .04), seg=8, abollar=0)
+        for x in (-.17, .17):
+            cilindro(.032, .24, N, v, (x, q * .10, 0))
+
+    def anim(t, r):
+        c.rotation_euler = (0, math.sin(t * 1.7 + o.get("sem", 1)) * .16, 0)
+    return anim
+
+
+def p_casita(v, o):
+    """Casa antigua de adobe con techo plano. cae {"r"/"s"…} no: se tira con mov (ry)."""
+    A = mat(o.get("c", "#C98B55")); caja(1.5, 1.0, 1.15, A, v, bisel=.07); caja(1.62, 1.12, .12, mat("#A86C3C"), v, (0, 0, 1.15), bisel=.04); caja(.40, .06, .72, mat("#3A2114"), v, (-.25, -.50, 0), bisel=.03); caja(.26, .06, .24, mat("#FFD27A", "luz", fuerza=o.get("f", 1.6)), v, (.38, -.50, .62), bisel=.02)
+    for k in range(5):
+        cilindro(.04, .16, mat("madera2"), v, (-.6 + k * .3, -.46, 1.06), (PI / 2, 0, 0))
+
+
+def p_torbellino(v, o):
+    """Remolino de viento que gira, con piedritas y brillo adentro. h = altura."""
+    h = o.get("h", 3.0); G = []; C = ["#8FA6C8", "#C9D6EA", "#6E86B0", "#E7EDF7"]
+    for k in range(11):
+        u = k / 10; R = .14 + u ** 1.25 * 1.05; g = vacio((math.sin(u * 5) * .10, 0, .08 + u * h), v); pts = [(math.cos(a) * R, math.sin(a) * R, a * .035) for a in [j * 5.2 / 9 for j in range(10)]]; tubo(pts, [.012] + [.075 + u * .06] * 8 + [.012], mat(C[k % 4]), g, res=4); G.append((g, 3.6 - u * 1.9, u))
+        for j in range(2):
+            bola(.035 + .03 * ((k + j) % 3), mat("#8A6040"), g, (math.cos(j * 3 + k) * R * 1.22, math.sin(j * 3 + k) * R * 1.22, .05), seg=10, semilla=k + j)
+    bola(.20, mat("#FFE2A0", "luz", fuerza=o.get("f", 9)), v, (0, 0, h * .62), (1, 1, 1.9), 16, abollar=0)
+
+    def anim(t, r):
+        for g, w, u in G:
+            g.rotation_euler = (math.sin(t * 2 + u * 4) * .07, math.cos(t * 1.7 + u * 3) * .07, t * w); g.location.x = math.sin(t * 1.6 + u * 4) * .13 * (.3 + u)
+    return anim
+
+
+def p_libro(v, o):
+    """Libro antiguo de pie, cerrado, con t en la portada."""
+    caja(1.15, .30, 1.55, mat(o.get("c", "#6B2A1E")), v, bisel=.05); caja(1.10, .24, 1.47, mat("papel"), v, (.05, 0, .04), bisel=.02); L = mat("amarillo", "metal")
+    for z in (.16, 1.36):
+        tubo([(-.46, -.165, z), (.46, -.165, z)], .016, L, v, res=2)
+    for x in (-.46, .46):
+        tubo([(x, -.165, .16), (x, -.165, 1.36)], .016, L, v, res=2)
+    letras(o.get("t", ""), o.get("tam", .42), L, v, (0, -.17, .62), (PI / 2, 0, 0), grosor=.12)
+
+
 PROPS = {k[2:]: f for k, f in list(globals().items()) if k.startswith("p_")}
 
 
@@ -625,6 +673,24 @@ def s_calle_mexico(o):
         for k in range(15):
             xx = -3.1 + k * .44; caja(.3, .012, .24, mat(["rosa", "amarillo", "menta", "naranja", "morado", "azul"][(k + j) % 6]), None, (xx, y, z0 + .3 * (xx / 3.4) ** 2 - .25), (0, math.sin(k * 2) * .1, 0), bisel=.004)
     luz((-3, -3, 4), (0, 0, 1), 280, 1, "#FFC080"); luz((3, 1, 3), (0, 0, 1.3), 180, .8, "#FF5A8A"); luz((0, -6, 2.5), (0, 0, 1), 60, 3, "#FFFFFF")
+
+
+def s_desierto(o):
+    """Desierto antiguo con dunas y piedras. hora: atardecer | noche | tormenta."""
+    h = o.get("hora", "atardecer"); cie, f, pi, mu = {"atardecer": ("#F0914A", .8, "arena", "#E79A5E"), "noche": ("#101A3C", .4, "#7A5A48", "#0E1734"), "tormenta": ("#3A4560", .45, "#8A7058", "#26304A")}[h]; mundo(mu, .7 if h == "atardecer" else .45); rnd = random.Random(7)
+    caja(60, .3, 30, mat(cie, "luz", fuerza=f), None, (0, 16, -4), bisel=0, abollar=0); N, K = 50, 46
+    vs = malla([(x * .6 - 15, y * .45 - 7, max(0, y * .45 - 9) * .16 * (1 + math.sin(x * .33 + y * .12))) for y in range(K) for x in range(N)], [(y * N + x, y * N + x + 1, (y + 1) * N + x + 1, (y + 1) * N + x) for y in range(K - 1) for x in range(N - 1)], .10, .5, 3); objeto("arena", vs, mat(pi), None, (0, 0, -.06))
+    for k in range(20):
+        a = rnd.random() * 3.14; d = rnd.uniform(2.6, 7); bola(rnd.uniform(.06, .30), mat("#8A6040" if h == "atardecer" else "#5A4A48"), None, (math.cos(a) * d, math.sin(a) * d * .9 + .4, .0), (1, 1, .7), 16, semilla=k)
+    if h == "atardecer":
+        bola(1.2, mat("#FFE3A0", "luz", fuerza=2.4), None, (-2.6, 15, 3.4), (1, .2, 1))
+        luz((-4, -3.5, 4.5), (0, 0, 1), 430, 1.1, "#FFC07A"); luz((4, 1, 3), (0, 0, 1.2), 190, .9, "#FF7A50"); luz((0, -7, 2.6), (0, 0, 1), 80, 3, "#FFEBD0")
+    elif h == "noche":
+        for k in range(60):
+            bola(rnd.uniform(.02, .05), mat("#FFF6DC", "luz", fuerza=4), None, (rnd.uniform(-8, 8), 15.5, rnd.uniform(2, 13)), seg=6, abollar=0)
+        bola(.7, mat("#FFF3CF", "luz", fuerza=2.2), None, (2.4, 15.2, 7.4), (1, .2, 1)); luz((-3, -3.2, 3.6), (0, 0, 1), 190, .9, "#FFB777"); luz((4, 1.5, 4), (0, 0, 1.1), 300, .9, "#6E93FF"); luz((0, -7, 2.4), (0, 0, 1), 60, 3, "#BFD0FF")
+    else:
+        luz((-3.6, -3.4, 3.8), (0, 0, 1), 250, 1, "#FFD9A8"); luz((2.2, 3.4, 4.2), (0, 0, 1.3), 560, .8, "#FFE2A0"); luz((0, -7, 2.4), (0, 0, 1), 70, 3, "#C8D6F5")
 
 
 SETS = {k[2:]: f for k, f in list(globals().items()) if k.startswith("s_")}

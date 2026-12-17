@@ -1,0 +1,1600 @@
+{
+ "plantilla": "plastilina",
+ "marca": "impulso",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-8Hz",
+ "voice": "em_alex",
+ "speed": 1.0,
+ "ancho": 900,
+ "muestras": 24,
+ "pausaFrase": 0.24,
+ "pausaEscena": 0.3,
+ "inicio": 0.08,
+ "cola": 1.6,
+ "id": "2026-12-18-ir-job-por-que",
+ "titulo": "¿Por qué sufres si hiciste todo bien?",
+ "gancho": "¿Por qué sufres\n<em>si hiciste todo bien?</em>",
+ "categoria": "Historias que nos hacen reflexionar",
+ "scenes": [
+  {
+   "say": "¿Por qué sufres… si hiciste todo bien?",
+   "set": "estudio_noche",
+   "mus": "foso",
+   "resalta": [
+    "sufres",
+    "bien"
+   ],
+   "subY": 1420,
+   "props": [
+    {
+     "k": "mesa",
+     "x": 0,
+     "y": -0.55,
+     "r": 0.6
+    },
+    {
+     "k": "lampara",
+     "x": 0.36,
+     "y": -0.45,
+     "z": 0.745,
+     "f": 3
+    },
+    {
+     "k": "ventana",
+     "x": -1.05,
+     "y": 1.8,
+     "z": 1.15,
+     "w": 1.1,
+     "h": 1.1
+    },
+    {
+     "k": "silla",
+     "x": 0,
+     "y": 0.25
+    }
+   ],
+   "actores": [
+    {
+     "p": "trabajador",
+     "x": 0,
+     "y": 0.22,
+     "sentado": true,
+     "pose": "manos_cabeza",
+     "cara": "triste",
+     "mira": [
+      0,
+      -0.5
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.45,
+       "pose": "apoyado",
+       "cara": "cansado",
+       "gira": 0.15,
+       "mira": [
+        0.1,
+        0.2
+       ]
+      },
+      {
+       "s": 0,
+       "at": 0.85,
+       "cara": "triste",
+       "gira": 0,
+       "mira": [
+        0,
+        0.5
+       ]
+      }
+     ]
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.3,
+      -4.6,
+      1.7
+     ],
+     "mira": [
+      0,
+      0,
+      1.15
+     ],
+     "lente": 46
+    },
+    {
+     "de": 1,
+     "pos": [
+      -0.1,
+      -2.9,
+      1.45
+     ],
+     "mira": [
+      0,
+      0,
+      1.22
+     ],
+     "lente": 46
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "r": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Hace más de dos mil años, un libro se atrevió a preguntarlo. Es la historia de Job.",
+   "set": "mesa",
+   "setOpc": {
+    "c": "#4A2A1A",
+    "rim": "#FF9A4A"
+   },
+   "trans": "plastilina",
+   "mus": "menor",
+   "resalta": [
+    "libro",
+    "preguntarlo",
+    "Job"
+   ],
+   "recreacion": true,
+   "props": [
+    {
+     "k": "libro",
+     "t": "JOB",
+     "x": 0.42,
+     "y": 0.55,
+     "esc": 0.98,
+     "rot": -8,
+     "mov": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "rot": 4,
+       "dur": 1.4
+      }
+     ]
+    }
+   ],
+   "actores": [
+    {
+     "p": "cientifico",
+     "cambia": {
+      "pelo": "largo",
+      "pelocol": "#4E3F38",
+      "barba": true,
+      "lentes": false,
+      "ropa": "rebozo",
+      "c": "#9A6A3E",
+      "c2": "crema",
+      "pant": "#6E4A2E",
+      "piel": "piel2"
+     },
+     "x": -0.58,
+     "y": 0,
+     "rot": 14,
+     "pose": "reposo",
+     "cara": "neutral",
+     "gira": 0.2,
+     "mira": [
+      0.4,
+      0.1
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "pensar",
+       "cara": "curioso"
+      },
+      {
+       "s": 1,
+       "at": 0.5,
+       "pose": "pecho",
+       "cara": "feliz",
+       "gira": 0,
+       "mira": [
+        0,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "t": "+2,000 AÑOS",
+     "tipo": "golpe",
+     "y": 300,
+     "tam": 112,
+     "r": 0.3,
+     "hasta": {
+      "s": 1,
+      "at": 0
+     }
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.7,
+      -5.9,
+      1.3
+     ],
+     "mira": [
+      0,
+      0,
+      1.0
+     ],
+     "lente": 46
+    },
+    {
+     "de": 1,
+     "pos": [
+      -0.2,
+      -5.2,
+      1.5
+     ],
+     "mira": [
+      0,
+      0,
+      1.05
+     ],
+     "lente": 46
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "r": 0.3
+    },
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Según el relato, era un hombre bueno. Y en un solo día perdió su ganado, su casa… y a sus diez hijos.",
+   "set": "desierto",
+   "setOpc": {
+    "hora": "atardecer"
+   },
+   "trans": "latigo",
+   "mus": "foso",
+   "resalta": [
+    "bueno",
+    "perdió",
+    "diez",
+    "hijos"
+   ],
+   "recreacion": true,
+   "props": [
+    {
+     "k": "oveja",
+     "x": -1.25,
+     "y": 0.9,
+     "rot": 0,
+     "sem": 1,
+     "esc": 0.95,
+     "hasta": {
+      "s": 1,
+      "at": 0.36
+     }
+    },
+    {
+     "k": "oveja",
+     "x": -0.55,
+     "y": 1.3,
+     "rot": 180,
+     "sem": 2,
+     "esc": 0.95,
+     "hasta": {
+      "s": 1,
+      "at": 0.41
+     }
+    },
+    {
+     "k": "oveja",
+     "x": 0.95,
+     "y": -0.05,
+     "rot": 0,
+     "sem": 3,
+     "esc": 0.95,
+     "hasta": {
+      "s": 1,
+      "at": 0.45999999999999996
+     }
+    },
+    {
+     "k": "oveja",
+     "x": -1.05,
+     "y": 0.1,
+     "rot": 180,
+     "sem": 4,
+     "esc": 0.95,
+     "hasta": {
+      "s": 1,
+      "at": 0.51
+     }
+    },
+    {
+     "k": "casita",
+     "x": 0.85,
+     "y": 1.9,
+     "esc": 1.05,
+     "mov": [
+      {
+       "s": 1,
+       "at": 0.6,
+       "ry": 16,
+       "z": -0.5,
+       "dur": 0.35,
+       "acelera": true
+      },
+      {
+       "s": 1,
+       "at": 0.67,
+       "z": -2.2,
+       "dur": 0.6,
+       "acelera": true
+      }
+     ]
+    }
+   ],
+   "tiembla": {
+    "s": 1,
+    "at": 0.6,
+    "dur": 0.7,
+    "g": 0.05
+   },
+   "actores": [
+    {
+     "p": "cientifico",
+     "cambia": {
+      "pelo": "largo",
+      "pelocol": "#4E3F38",
+      "barba": true,
+      "lentes": false,
+      "ropa": "rebozo",
+      "c": "#9A6A3E",
+      "c2": "crema",
+      "pant": "#6E4A2E",
+      "piel": "piel2"
+     },
+     "x": 0,
+     "y": 0,
+     "pose": "cadera",
+     "cara": "feliz",
+     "mira": [
+      -0.3,
+      -0.1
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "pose": "reposo",
+       "cara": "sorpresa"
+      },
+      {
+       "s": 1,
+       "at": 0.36,
+       "gira": -0.5,
+       "mira": [
+        -0.5,
+        -0.3
+       ],
+       "cara": "miedo"
+      },
+      {
+       "s": 1,
+       "at": 0.58,
+       "gira": 0.6,
+       "mira": [
+        0.5,
+        0
+       ],
+       "pose": "manos_cabeza"
+      },
+      {
+       "s": 1,
+       "at": 0.8,
+       "gira": 0,
+       "mira": [
+        0,
+        -0.5
+       ],
+       "cara": "triste",
+       "pose": "reposo"
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "t": "UN SOLO DÍA",
+     "tipo": "golpe",
+     "y": 300,
+     "tam": 112,
+     "s": 1,
+     "at": 0.08
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.4,
+      -5.6,
+      1.9
+     ],
+     "mira": [
+      0,
+      0,
+      1.0
+     ],
+     "lente": 42
+    },
+    {
+     "de": 0.72,
+     "pos": [
+      0,
+      -5.0,
+      1.7
+     ],
+     "mira": [
+      0,
+      0,
+      1.0
+     ],
+     "lente": 42
+    },
+    {
+     "de": 0.74,
+     "pos": [
+      0.2,
+      -2.9,
+      1.5
+     ],
+     "mira": [
+      0,
+      0,
+      1.3
+     ],
+     "lente": 46,
+     "corte": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.08
+    },
+    {
+     "k": "whoosh",
+     "s": 1,
+     "at": 0.36
+    },
+    {
+     "k": "piedra",
+     "s": 1,
+     "at": 0.62
+    }
+   ]
+  },
+  {
+   "say": "Enfermó. Y llegaron tres amigos. Siete días se sentaron con él… sin decir una palabra.",
+   "set": "desierto",
+   "setOpc": {
+    "hora": "noche"
+   },
+   "trans": "fundido",
+   "mus": "menor",
+   "resalta": [
+    "tres",
+    "amigos",
+    "Siete",
+    "días"
+   ],
+   "recreacion": true,
+   "props": [],
+   "actores": [
+    {
+     "p": "cientifico",
+     "cambia": {
+      "pelo": "largo",
+      "pelocol": "#4E3F38",
+      "barba": true,
+      "lentes": false,
+      "ropa": "rebozo",
+      "c": "#6E6258",
+      "c2": "#8E8274",
+      "pant": "#6E4A2E",
+      "piel": "piel2"
+     },
+     "x": 0.12,
+     "y": -0.2,
+     "sentado": true,
+     "pose": "reposo",
+     "cara": "triste",
+     "mira": [
+      0,
+      -0.5
+     ]
+    },
+    {
+     "p": "cientifico",
+     "cambia": {
+      "pelo": "calvo",
+      "pelocol": "#B9B4AC",
+      "barba": true,
+      "lentes": false,
+      "ropa": "rebozo",
+      "c": "teal",
+      "c2": "crema",
+      "pant": "#22464A",
+      "piel": "piel"
+     },
+     "x": -0.78,
+     "y": 0.45,
+     "rot": 26,
+     "sentado": true,
+     "pose": "reposo",
+     "cara": "triste",
+     "mira": [
+      0.2,
+      -0.4
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.5,
+       "cara": "preocupado"
+      }
+     ]
+    },
+    {
+     "p": "cientifico",
+     "cambia": {
+      "pelo": "corto",
+      "pelocol": "#2A1C16",
+      "barba": true,
+      "lentes": false,
+      "ropa": "rebozo",
+      "c": "#7B4FA0",
+      "c2": "amarillo",
+      "pant": "#3E2A55",
+      "piel": "piel3"
+     },
+     "x": 0.92,
+     "y": 0.45,
+     "rot": -26,
+     "sentado": true,
+     "pose": "reposo",
+     "cara": "triste",
+     "mira": [
+      -0.2,
+      -0.4
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.5,
+       "cara": "preocupado"
+      }
+     ]
+    },
+    {
+     "p": "cientifico",
+     "cambia": {
+      "pelo": "largo",
+      "pelocol": "#7A6A5E",
+      "barba": true,
+      "lentes": false,
+      "ropa": "rebozo",
+      "c": "rojo",
+      "c2": "#E8C27A",
+      "pant": "#5B2018",
+      "piel": "piel2"
+     },
+     "x": -0.2,
+     "y": 1.25,
+     "rot": 8,
+     "sentado": true,
+     "pose": "reposo",
+     "cara": "triste",
+     "mira": [
+      0.2,
+      -0.4
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.5,
+       "cara": "preocupado"
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "cuenta",
+     "de": 1,
+     "a": 7,
+     "suf": " DÍAS EN SILENCIO",
+     "y": 300,
+     "tam": 92,
+     "dur": 1.5,
+     "s": 2,
+     "at": 0
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      -0.2,
+      -2.8,
+      1.25
+     ],
+     "mira": [
+      0.1,
+      0,
+      0.95
+     ],
+     "lente": 46
+    },
+    {
+     "de": 0.28,
+     "pos": [
+      0,
+      -6.7,
+      1.9
+     ],
+     "mira": [
+      0.06,
+      0,
+      0.85
+     ],
+     "lente": 44
+    },
+    {
+     "de": 1,
+     "pos": [
+      0.4,
+      -6.0,
+      1.75
+     ],
+     "mira": [
+      0.06,
+      0,
+      0.85
+     ],
+     "lente": 44
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 2,
+     "at": 0
+    },
+    {
+     "k": "tick",
+     "s": 2,
+     "at": 0.2
+    },
+    {
+     "k": "tick",
+     "s": 2,
+     "at": 0.4
+    },
+    {
+     "k": "campana",
+     "s": 2,
+     "at": 0.8,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Fue lo mejor que hicieron. Porque cuando hablaron… fue para culparlo: algo malo habrás hecho.",
+   "set": "desierto",
+   "setOpc": {
+    "hora": "noche"
+   },
+   "trans": "corte",
+   "mus": "foso",
+   "resalta": [
+    "mejor",
+    "culparlo",
+    "malo"
+   ],
+   "recreacion": true,
+   "actores": [
+    {
+     "p": "cientifico",
+     "cambia": {
+      "pelo": "largo",
+      "pelocol": "#4E3F38",
+      "barba": true,
+      "lentes": false,
+      "ropa": "rebozo",
+      "c": "#6E6258",
+      "c2": "#8E8274",
+      "pant": "#6E4A2E",
+      "piel": "piel2"
+     },
+     "x": 0.12,
+     "y": -0.2,
+     "sentado": true,
+     "pose": "reposo",
+     "cara": "triste",
+     "mira": [
+      0,
+      -0.5
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.35,
+       "cara": "sorpresa",
+       "mira": [
+        -0.4,
+        0.4
+       ],
+       "gira": -0.3
+      },
+      {
+       "s": 1,
+       "at": 0.6,
+       "gira": 0.3,
+       "mira": [
+        0.4,
+        0.4
+       ],
+       "cara": "preocupado"
+      },
+      {
+       "s": 1,
+       "at": 0.8,
+       "pose": "encoger",
+       "gira": 0,
+       "mira": [
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "p": "cientifico",
+     "cambia": {
+      "pelo": "calvo",
+      "pelocol": "#B9B4AC",
+      "barba": true,
+      "lentes": false,
+      "ropa": "rebozo",
+      "c": "teal",
+      "c2": "crema",
+      "pant": "#22464A",
+      "piel": "piel"
+     },
+     "x": -0.8,
+     "y": 0.35,
+     "rot": 38,
+     "pose": "reposo",
+     "cara": "neutral",
+     "mira": [
+      0.3,
+      -0.5
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "senalar",
+       "cara": "enojado",
+       "habla": true
+      }
+     ]
+    },
+    {
+     "p": "cientifico",
+     "cambia": {
+      "pelo": "corto",
+      "pelocol": "#2A1C16",
+      "barba": true,
+      "lentes": false,
+      "ropa": "rebozo",
+      "c": "#7B4FA0",
+      "c2": "amarillo",
+      "pant": "#3E2A55",
+      "piel": "piel3"
+     },
+     "x": 0.98,
+     "y": 0.35,
+     "rot": -38,
+     "pose": "reposo",
+     "cara": "neutral",
+     "mira": [
+      -0.3,
+      -0.5
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.4,
+       "pose": "senalar",
+       "cara": "enojado",
+       "habla": true
+      }
+     ]
+    },
+    {
+     "p": "cientifico",
+     "cambia": {
+      "pelo": "largo",
+      "pelocol": "#7A6A5E",
+      "barba": true,
+      "lentes": false,
+      "ropa": "rebozo",
+      "c": "rojo",
+      "c2": "#E8C27A",
+      "pant": "#5B2018",
+      "piel": "piel2"
+     },
+     "x": -0.2,
+     "y": 1.3,
+     "rot": 5,
+     "pose": "reposo",
+     "cara": "neutral",
+     "mira": [
+      0.3,
+      -0.5
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.5,
+       "pose": "explicar",
+       "cara": "enojado",
+       "habla": true
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "t": "«ALGO HABRÁS HECHO»",
+     "tipo": "golpe",
+     "y": 300,
+     "tam": 84,
+     "caja": "negro",
+     "s": 1,
+     "at": 0.6
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0,
+      -6.6,
+      1.8
+     ],
+     "mira": [
+      0.08,
+      0,
+      1.0
+     ],
+     "lente": 44
+    },
+    {
+     "de": 0.5,
+     "pos": [
+      0.2,
+      -5.9,
+      1.6
+     ],
+     "mira": [
+      0.08,
+      0,
+      1.02
+     ],
+     "lente": 44
+    },
+    {
+     "de": 0.8,
+     "pos": [
+      0.1,
+      -5.2,
+      1.45
+     ],
+     "mira": [
+      0.1,
+      0,
+      1.02
+     ],
+     "lente": 44
+    }
+   ],
+   "sfx": [
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.5
+    },
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.6
+    }
+   ],
+   "props": []
+  },
+  {
+   "say": "Job no se calló. Reclamó, lloró y preguntó… ¿por qué a mí?",
+   "set": "desierto",
+   "setOpc": {
+    "hora": "tormenta"
+   },
+   "trans": "latigo",
+   "mus": "foso",
+   "resalta": [
+    "Reclamó",
+    "lloró",
+    "preguntó"
+   ],
+   "recreacion": true,
+   "props": [
+    {
+     "k": "letras",
+     "t": "¿POR QUÉ?",
+     "x": 0,
+     "y": 0.9,
+     "z": 2.28,
+     "tam": 0.46,
+     "c": "naranja",
+     "s": 1,
+     "at": 0.55
+    }
+   ],
+   "actores": [
+    {
+     "p": "cientifico",
+     "cambia": {
+      "pelo": "largo",
+      "pelocol": "#4E3F38",
+      "barba": true,
+      "lentes": false,
+      "ropa": "rebozo",
+      "c": "#6E6258",
+      "c2": "#8E8274",
+      "pant": "#6E4A2E",
+      "piel": "piel2"
+     },
+     "x": 0,
+     "y": 0,
+     "pose": "reposo",
+     "cara": "determinado",
+     "mira": [
+      0,
+      0.2
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.02,
+       "pose": "brazo_alto",
+       "cara": "grito",
+       "mira": [
+        0.2,
+        0.8
+       ]
+      },
+      {
+       "s": 1,
+       "at": 0.22,
+       "pose": "manos_cabeza",
+       "cara": "triste",
+       "mira": [
+        0,
+        -0.4
+       ]
+      },
+      {
+       "s": 1,
+       "at": 0.45,
+       "pose": "celebrar",
+       "cara": "grito",
+       "mira": [
+        0,
+        0.9
+       ],
+       "habla": true
+      }
+     ]
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.2,
+      -3.0,
+      1.5
+     ],
+     "mira": [
+      0,
+      0,
+      1.35
+     ],
+     "lente": 46
+    },
+    {
+     "de": 0.3,
+     "pos": [
+      -0.4,
+      -5.6,
+      1.0
+     ],
+     "mira": [
+      0,
+      0,
+      1.5
+     ],
+     "lente": 42,
+     "corte": true
+    },
+    {
+     "de": 1,
+     "pos": [
+      0.3,
+      -5.0,
+      0.9
+     ],
+     "mira": [
+      0,
+      0,
+      1.55
+     ],
+     "lente": 42
+    }
+   ],
+   "sfx": [
+    {
+     "k": "trueno",
+     "s": 1,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "piedra",
+     "s": 1,
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "say": "Y cuando Dios por fin responde, desde un torbellino… no le explica por qué.",
+   "set": "desierto",
+   "setOpc": {
+    "hora": "tormenta"
+   },
+   "trans": "corte",
+   "mus": "menor",
+   "resalta": [
+    "Dios",
+    "torbellino",
+    "no"
+   ],
+   "recreacion": true,
+   "props": [
+    {
+     "k": "torbellino",
+     "x": 0.75,
+     "y": 2.2,
+     "esc": 1.15,
+     "h": 3.1,
+     "r": 0.15,
+     "mov": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "x": 0.35,
+       "y": 1.7,
+       "dur": 3.5
+      }
+     ]
+    }
+   ],
+   "actores": [
+    {
+     "p": "cientifico",
+     "cambia": {
+      "pelo": "largo",
+      "pelocol": "#4E3F38",
+      "barba": true,
+      "lentes": false,
+      "ropa": "rebozo",
+      "c": "#6E6258",
+      "c2": "#8E8274",
+      "pant": "#6E4A2E",
+      "piel": "piel2"
+     },
+     "x": -0.62,
+     "y": -0.1,
+     "rot": -125,
+     "pose": "encoger",
+     "cara": "sorpresa",
+     "mira": [
+      0,
+      0.5
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.72,
+       "pose": "reposo",
+       "rot": -60,
+       "cara": "curioso"
+      }
+     ]
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      -0.6,
+      -5.4,
+      1.2
+     ],
+     "mira": [
+      0.1,
+      0,
+      1.6
+     ],
+     "lente": 40
+    },
+    {
+     "de": 1,
+     "pos": [
+      0.3,
+      -4.6,
+      1.1
+     ],
+     "mira": [
+      0.05,
+      0,
+      1.55
+     ],
+     "lente": 40
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0.1
+    },
+    {
+     "k": "trueno",
+     "s": 0,
+     "at": 0.35,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Pero a los amigos los regaña. Y dice que el que habló bien… fue Job. El que preguntó.",
+   "set": "desierto",
+   "setOpc": {
+    "hora": "atardecer"
+   },
+   "trans": "flash",
+   "mus": "mayor",
+   "resalta": [
+    "regaña",
+    "bien",
+    "Job",
+    "preguntó"
+   ],
+   "recreacion": true,
+   "actores": [
+    {
+     "p": "cientifico",
+     "cambia": {
+      "pelo": "largo",
+      "pelocol": "#4E3F38",
+      "barba": true,
+      "lentes": false,
+      "ropa": "rebozo",
+      "c": "#9A6A3E",
+      "c2": "crema",
+      "pant": "#6E4A2E",
+      "piel": "piel2"
+     },
+     "x": 0.5,
+     "y": -0.35,
+     "rot": -8,
+     "pose": "reposo",
+     "cara": "curioso",
+     "mira": [
+      -0.2,
+      0.4
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "pecho",
+       "cara": "sorpresa",
+       "mira": [
+        0,
+        0.3
+       ]
+      },
+      {
+       "s": 2,
+       "at": 0.1,
+       "cara": "feliz",
+       "mira": [
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "p": "cientifico",
+     "cambia": {
+      "pelo": "calvo",
+      "pelocol": "#B9B4AC",
+      "barba": true,
+      "lentes": false,
+      "ropa": "rebozo",
+      "c": "teal",
+      "c2": "crema",
+      "pant": "#22464A",
+      "piel": "piel"
+     },
+     "x": -0.88,
+     "y": 0.35,
+     "rot": 14,
+     "esc": 0.92,
+     "pose": "reposo",
+     "cara": "preocupado",
+     "mira": [
+      0.3,
+      -0.6
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "pose": "encoger",
+       "cara": "miedo"
+      },
+      {
+       "s": 1,
+       "at": 0.4,
+       "gira": 0.4,
+       "mira": [
+        0.5,
+        -0.1
+       ],
+       "pose": "reposo",
+       "cara": "triste"
+      }
+     ]
+    },
+    {
+     "p": "cientifico",
+     "cambia": {
+      "pelo": "corto",
+      "pelocol": "#2A1C16",
+      "barba": true,
+      "lentes": false,
+      "ropa": "rebozo",
+      "c": "#7B4FA0",
+      "c2": "amarillo",
+      "pant": "#3E2A55",
+      "piel": "piel3"
+     },
+     "x": -0.3,
+     "y": 0.95,
+     "rot": 8,
+     "esc": 0.92,
+     "pose": "reposo",
+     "cara": "preocupado",
+     "mira": [
+      0.3,
+      -0.6
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.58,
+       "pose": "manos_cabeza",
+       "cara": "miedo"
+      },
+      {
+       "s": 1,
+       "at": 0.4,
+       "gira": 0.4,
+       "mira": [
+        0.5,
+        -0.1
+       ],
+       "pose": "reposo",
+       "cara": "triste"
+      }
+     ]
+    },
+    {
+     "p": "cientifico",
+     "cambia": {
+      "pelo": "largo",
+      "pelocol": "#7A6A5E",
+      "barba": true,
+      "lentes": false,
+      "ropa": "rebozo",
+      "c": "rojo",
+      "c2": "#E8C27A",
+      "pant": "#5B2018",
+      "piel": "piel2"
+     },
+     "x": -1.05,
+     "y": 1.5,
+     "rot": 16,
+     "esc": 0.92,
+     "pose": "reposo",
+     "cara": "preocupado",
+     "mira": [
+      0.3,
+      -0.6
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.66,
+       "pose": "encoger",
+       "cara": "miedo"
+      },
+      {
+       "s": 1,
+       "at": 0.4,
+       "gira": 0.4,
+       "mira": [
+        0.5,
+        -0.1
+       ],
+       "pose": "reposo",
+       "cara": "triste"
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "t": "EL QUE PREGUNTÓ",
+     "tipo": "golpe",
+     "y": 250,
+     "tam": 84,
+     "caja": "naranja",
+     "col": "#101010",
+     "s": 2,
+     "at": 0.05
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      -0.5,
+      -6.2,
+      1.75
+     ],
+     "mira": [
+      -0.2,
+      0,
+      1.05
+     ],
+     "lente": 44
+    },
+    {
+     "de": 0.45,
+     "pos": [
+      -0.1,
+      -5.8,
+      1.65
+     ],
+     "mira": [
+      -0.14,
+      0,
+      1.08
+     ],
+     "lente": 44
+    },
+    {
+     "de": 0.72,
+     "pos": [
+      0.5,
+      -2.9,
+      1.5
+     ],
+     "mira": [
+      0.45,
+      0,
+      1.3
+     ],
+     "lente": 46,
+     "corte": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "trueno",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.4
+    },
+    {
+     "k": "campana",
+     "s": 2,
+     "at": 0.1,
+     "g": 0.7
+    }
+   ],
+   "props": []
+  },
+  {
+   "say": "Tal vez preguntar no es falta de fe. Y tú… ¿alguna vez le preguntaste a Dios por qué?",
+   "set": "mesa",
+   "setOpc": {
+    "c": "#2B3550",
+    "rim": "#FF8A3C"
+   },
+   "trans": "plastilina",
+   "mus": "mayor",
+   "resalta": [
+    "preguntar",
+    "fe",
+    "Dios"
+   ],
+   "subY": 1500,
+   "props": [
+    {
+     "k": "mesa",
+     "x": 0.45,
+     "y": 0.1,
+     "r": 0.5
+    },
+    {
+     "k": "vela",
+     "x": 0.42,
+     "y": 0.05,
+     "z": 0.745,
+     "esc": 1.3
+    },
+    {
+     "k": "letras",
+     "t": "IMPULSO REAL",
+     "x": 0,
+     "y": -0.95,
+     "z": 0.02,
+     "tam": 0.21,
+     "c": "naranja",
+     "s": 1,
+     "at": 0.4
+    }
+   ],
+   "actores": [
+    {
+     "p": "carnero",
+     "x": -0.5,
+     "y": 0.05,
+     "esc": 1.05,
+     "rot": 14,
+     "pose": "reposo",
+     "cara": "curioso",
+     "mira": [
+      0.3,
+      0.1
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "cara": "feliz",
+       "mira": [
+        0,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "t": "¿Le has preguntado por qué?",
+     "tipo": "sube",
+     "y": 215,
+     "tam": 66,
+     "s": 1,
+     "at": 0.2
+    },
+    {
+     "t": "SÍ / NO",
+     "tipo": "golpe",
+     "y": 345,
+     "tam": 96,
+     "caja": "naranja",
+     "col": "#101010",
+     "s": 1,
+     "at": 0.7
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.9,
+      -5.6,
+      1.7
+     ],
+     "mira": [
+      0,
+      0,
+      1.15
+     ],
+     "lente": 46
+    },
+    {
+     "de": 1,
+     "pos": [
+      -0.2,
+      -5.2,
+      1.6
+     ],
+     "mira": [
+      0,
+      0,
+      1.15
+     ],
+     "lente": 46
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.7
+    }
+   ]
+  }
+ ],
+ "post": "¿Por qué sufres, si hiciste todo bien?\n\nHace más de dos mil años, un libro se atrevió a preguntarlo. Según el relato, Job era un hombre bueno y en un solo día lo perdió todo. Tres amigos se sentaron con él siete días en silencio… y cuando hablaron, lo culparon. Dios responde desde un torbellino, pero no le explica por qué. A quienes regaña es a los amigos: dice que Job, el que preguntó, fue quien habló bien (Job 42, 7).\n\nTal vez preguntar no es falta de fe.\n\n¿Alguna vez le preguntaste a Dios por qué?\n\nRecreación en animación de plastilina 3D.",
+ "hashtags": [
+  "#Fe",
+  "#Job",
+  "#Reflexion"
+ ],
+ "sources": [
+  "https://www.worldhistory.org/Book_of_Job",
+  "https://www.myjewishlearning.com/article/summary-of-the-book-of-job/",
+  "https://www.vatican.va/archive/ESL0506/__PKC.HTM"
+ ]
+}
