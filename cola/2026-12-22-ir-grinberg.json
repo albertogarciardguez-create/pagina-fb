@@ -18,5 +18,6 @@
  "gancho": "Un científico mexicano estudió los misterios de la mente… y un día, desapareció.",
  "duracion_s": 51,
  "costo": "$0 de generación",
- "experimento": "plastilina 3D, misterio"
+ "experimento": "plastilina 3D, misterio",
+ "solo_render": true
 }

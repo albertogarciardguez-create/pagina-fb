@@ -29,6 +29,8 @@ Personaje 2D de cuerpo completo con esqueleto, sincronización labial por palabr
 - Si el MP4 no está listo, el video de las 19:30 se hace en cómic. No se regresa a «personas» sin que Alberto lo pida.
 - No edites un `plastilina/*.json` ya renderizado: cada push a esos archivos vuelve a renderizarlo completo. Los textos para redes van en `cola/<id>.json` (`texto`, `titulo`).
 
+- Desde el 17 dic 2026 la pieza se publica por Windsor: `cola/<id>.json` lleva `"solo_render": true` (pasos en `agentes/AGENTES.md`, «FORMATO DE VIDEO DE IMPULSO REAL»).
+
 ## Límites
 - La boca de los muñecos de plastilina es aproximada (narra una voz en off); la del presentador sí va sincronizada con cada palabra.
 - Los gestos del presentador están programados; no hay captura de movimiento porque no hay cámara ni actor.
