@@ -1,5 +1,25 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1177818817973396",
+   "url": "https://www.facebook.com/1177818817973396",
+   "post_id": "148464441688589_122276465126101860",
+   "programado": true,
+   "hora": "2026-12-17 19:30",
+   "via": "windsor"
+  },
+  "youtube": {
+   "omitido": "faltan secretos: IR_YT_REFRESH"
+  },
+  "tiktok": {
+   "omitido": "faltan secretos: IR_TIKTOK_REFRESH"
+  },
+  "instagram": {
+   "omitido": "faltan secretos: IR_IG_ID"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-17-ir-rowling-puerta-trece.mp4",
- "actualizado": "2026-12-17 07:26"
+ "actualizado": "2026-12-17 07:26",
+ "estado": "completo"
 }

@@ -1,5 +1,25 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "28827573683583458",
+   "url": "https://www.facebook.com/28827573683583458",
+   "post_id": "148464441688589_122276465804101860",
+   "programado": true,
+   "hora": "2026-12-17 12:30",
+   "via": "windsor"
+  },
+  "youtube": {
+   "omitido": "faltan secretos: IR_YT_REFRESH"
+  },
+  "tiktok": {
+   "omitido": "faltan secretos: IR_TIKTOK_REFRESH"
+  },
+  "instagram": {
+   "omitido": "faltan secretos: IR_IG_ID"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-17-ir-arbol-toda-la-noche.mp4",
- "actualizado": "2026-12-17 07:32"
+ "actualizado": "2026-12-17 07:32",
+ "estado": "completo"
 }
