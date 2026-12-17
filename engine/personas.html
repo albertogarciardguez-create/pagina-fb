@@ -69,7 +69,8 @@ function actores(sc, i, t) { const L = (sc.actores || []).map(a => ({ a, st: est
     g.restore(); pos[a.id] = { x: st.x, y: st.y, esc: st.esc, mano: r.manoD, tel: st.obj === 'telefono' }; }
   return pos; }
 function brilloTelefono(pos, sc) { if (sc.fondo === 'llano') return;  // de día no se nota
-  for (const id in pos) { const p = pos[id]; if (!p.tel) continue; const hx = p.x, hy = p.y - 470 * p.esc; const gl = g.createRadialGradient(hx, hy, 10, hx, hy, 260 * p.esc); gl.addColorStop(0, 'rgba(110,170,255,.32)'); gl.addColorStop(1, 'rgba(110,170,255,0)'); g.fillStyle = gl; g.fillRect(hx - 300, hy - 300, 600, 600); } }
+  for (const id in pos) { const p = pos[id]; if (!p.tel || ['bano', 'llano'].includes(sc.fondo)) continue;  // de día el teléfono no alumbra la cara
+    const hx = p.x, hy = p.y - 470 * p.esc; const gl = g.createRadialGradient(hx, hy, 10, hx, hy, 260 * p.esc); gl.addColorStop(0, 'rgba(110,170,255,.32)'); gl.addColorStop(1, 'rgba(110,170,255,0)'); g.fillStyle = gl; g.fillRect(hx - 300, hy - 300, 600, 600); } }
 function anotaciones(sc, i, t) {  // flechas y círculos de análisis, en coordenadas del mundo
   (sc.flechas || []).forEach(o => { const t0 = tAt(i, o, T.cuts[i]); if (t < t0 || (o.hasta && t > tAt(i, o.hasta, 1e9))) return; const p = ease((t - t0) / (o.dur || 0.6)), [x0, y0] = o.de, [x1, y1] = o.a, cu = o.curva || 0;
     const mx = (x0 + x1) / 2 - (y1 - y0) * cu, my = (y0 + y1) / 2 + (x1 - x0) * cu, pt = u => [(1 - u) * (1 - u) * x0 + 2 * (1 - u) * u * mx + u * u * x1, (1 - u) * (1 - u) * y0 + 2 * (1 - u) * u * my + u * u * y1];

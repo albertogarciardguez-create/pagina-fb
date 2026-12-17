@@ -170,7 +170,7 @@ function torso(g, sp, v, esp, dir) { const an = sp.ancho || 1, sw = M.sw * an * 
   if (esp && sp.ropa.nombre) { g.fillStyle = sp.ropa.c2 || '#FFFFFF'; let z = 22; g.font = `800 ${z}px MB`; while (g.measureText(sp.ropa.nombre).width > sw * 1.9 && z > 12) g.font = `800 ${--z}px MB`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(sp.ropa.nombre, 0, -T * 0.82); }
   if (sp.delantal && !esp) { const dx = v * (dir || 1) * 12; g.fillStyle = sp.delantal; g.beginPath(); g.moveTo(dx - sw * 0.5, -T + 46); g.lineTo(dx + sw * 0.5, -T + 46); g.lineTo(dx + hw + 22, -30); g.lineTo(dx + hw + 20, 74); g.lineTo(dx - hw - 20, 74); g.lineTo(dx - hw - 22, -30); g.fill(); seg(g, dx - sw * 0.45, -T + 48, dx - sw * 0.4, -T - 2, 7, shade(sp.delantal, -0.15)); seg(g, dx + sw * 0.45, -T + 48, dx + sw * 0.4, -T - 2, 7, shade(sp.delantal, -0.15)); rect2(g, dx - 26, -26, 52, 36, shade(sp.delantal, -0.12)); }
   if (sp.cangurera && !esp) { seg(g, -hw - 14, -22, hw + 14, -22, 12, shade(sp.cangurera, -0.3)); rect2(g, -32, -38, 64, 36, sp.cangurera); seg(g, -22, -28, 22, -28, 4, 'rgba(255,255,255,.45)'); }
-  if (t !== 'saco' && t !== 'jersey' && t !== 'portero' && t !== 'pechera') { g.fillStyle = shade(sp.pantalon.c, -0.1); g.fillRect(-hw - 6, -6, (hw + 6) * 2, 12); }
+  if (!sp.toalla && t !== 'saco' && t !== 'jersey' && t !== 'portero' && t !== 'pechera') { g.fillStyle = shade(sp.pantalon.c, -0.1); g.fillRect(-hw - 6, -6, (hw + 6) * 2, 12); }
 }
 
 function pelo(g, sp, r, fx, v, dir, capa, esp) { const c = sp.pelo.c, e = sp.pelo.e, rx = r * (0.93 - 0.08 * v);
@@ -263,6 +263,10 @@ function boca(g, tipo, x, y, piel) { const lab = '#7A2E2A', os = '#4A1A18';
   else if (tipo === 'grito') { g.fillStyle = os; g.beginPath(); g.ellipse(x, y + 5, 15, 16, 0, 0, 7); g.fill(); g.fillStyle = '#FF7A7A'; g.beginPath(); g.ellipse(x, y + 13, 9, 6, 0, 0, 7); g.fill(); }
 }
 
+// toalla a la cintura, de frente (Toño recién bañado; 17 dic 2026): "cambia": {"toalla": "#F4F1EA", "ropa": {"t": "playera", "c": <piel>}}
+function toalla(g, sp) { const w = M.hw + 26, c = sp.toalla; g.fillStyle = c; g.beginPath(); g.moveTo(-w + 8, -34); g.lineTo(w - 8, -34); g.lineTo(w + 12, 128); g.quadraticCurveTo(0, 142, -w - 12, 128); g.fill();
+  seg(g, -w - 8, 98, w + 8, 98, 9, shade(c, -0.14)); seg(g, 14, -26, 26, 126, 5, shade(c, -0.2)); g.save(); g.translate(0, -34); rect2(g, -w + 2, -12, (w - 2) * 2, 22, shade(c, -0.08)); g.restore(); }
+
 // persona completa. o: {v (0 frente → 1 lado), dir, esp (espalda), blink, mira, hablando, barba, objeto, sombra}
 P2.persona = function (g, sp, P, F, t, o) {
   const v = o.v || 0, dir = o.dir || 1, lado = v >= 0.5, esp = !!o.esp, esc = sp.nino ? 0.72 : 1;
@@ -288,7 +292,7 @@ P2.persona = function (g, sp, P, F, t, o) {
       cabeza(g, sp, F, v, dir, t, o); g.restore(); });
   if (lado) { dibBrazoI(); dibPiernaI(); dibTorso(); dibPiernaD(); dibBrazoD(); }
   else if (esp) { dibPiernaI(); dibPiernaD(); dibBrazoI(); dibBrazoD(); dibTorso(); }
-  else { dibPiernaI(); dibPiernaD(); dibTorso(); dibBrazoI(); dibBrazoD(); }
+  else { dibPiernaI(); dibPiernaD(); if (sp.toalla) toalla(g, sp); dibTorso(); dibBrazoI(); dibBrazoD(); }
   g.restore(); return L;
 };
 
@@ -301,7 +305,7 @@ P2.objetoMano = function (g, k, t, dir) {
   else if (k === 'palo') { g.save(); g.rotate(-0.6 * dir); const cs = ['#FF4B6E', '#FFD45A', '#3BA9FF', '#7FD6A8']; for (let j = 0; j < 8; j++) { g.fillStyle = cs[j % 4]; g.fillRect(-7, -200 + j * 30, 14, 30); } g.restore(); }
   else if (k === 'libreta') { g.save(); g.rotate(-0.12 * dir); rect2(g, -34, -52, 68, 84, '#2E5E4E'); g.fillStyle = '#FBF7EA'; g.fillRect(-27, -45, 54, 70); for (let j = 0; j < 5; j++) seg(g, -20, -34 + j * 12, 18 - (j % 2) * 10, -34 + j * 12, 3, '#7A8490'); g.restore(); }  // Don Chuy
   else if (k === 'pinzas') { seg(g, 0, 0, 26 * dir, -78, 7, '#C9CED6'); seg(g, 0, 0, 10 * dir, -84, 7, '#9AA1AD'); }  // Memo
-  else if (k === 'taco') { g.save(); g.rotate(0.5 * dir); g.fillStyle = '#F2C14E'; g.beginPath(); g.roundRect(-18, -14, 58, 24, 10); g.fill(); for (let j = 0; j < 3; j++) rect2(g, -12 + j * 17, 8, 8, 9, '#2A2A2E'); g.restore(); }  // zapato en la mano (Toño)
+  else if (k === 'taco') { g.save(); g.translate(2 * dir, 10); g.rotate(0.5 * dir); g.scale(dir * 1.25, 1.25); zapatoF(g, '#3BA9FF'); g.restore(); }  // el otro taco de Toño, en la mano
   else if (k === 'zapato_dorado') { g.save(); g.translate(2 * dir, -30); g.rotate(-1.5 * dir); g.scale(dir * 1.1, -1.1); zapatoF(g, '#F2B92E'); g.restore(); }  // Brayan: el taco como teléfono (16 dic)
   else if (k === 'tacos_colgados') { g.save(); const m = Math.sin(t * 4) * 0.12; for (const [s1, dy] of [[-1, 96], [1, 122]]) { g.save(); g.rotate(m * s1 + s1 * 0.16); seg(g, 0, 0, 0, dy - 34, 4, '#F4F1EA'); g.translate(-8, dy); g.rotate(0.5 * s1); g.scale(1.25, 1.25); zapatoF(g, '#F2B92E'); g.restore(); } g.restore(); }  // prenda de Don Chuy (16 dic)
   else if (k === 'taza') { g.fillStyle = '#F4F1EA'; g.beginPath(); g.roundRect(-14, -30, 28, 34, 5); g.fill(); }

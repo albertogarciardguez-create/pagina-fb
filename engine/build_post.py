@@ -19,6 +19,7 @@ Esquema (posts/<id>.json):
    "estilo": "editorial", "fondo": "negro" | "claro", "ilustracion": "luna", "filas": [{"n": "1/3", "t": "texto corto"}], "fuente": "…",
         # SF 3.0: con "pagina": "senorfutbol" sale en Bebas Neue, negro/blanco cálido y verde lima, con la mascota en la banda
         # "ilustracion": "porteria_calle" + "marco" [x0, x1, y0, y1] + "texto_x": el titular va dentro de una portería de ladrillos (16 dic)
+        # "ilustracion": "dos_canchas" + "canchas" [{titulo, jug [[x, y, color]], balon, flechas [[[x,y],[x,y]]], notas [[x, y, texto]]} × 2] (% de la cancha; 17 dic)
         # IR 3.0 (15 dic 2026): infografía editorial minimalista (#111111, #FF6D19, #F2F1EB); "texto" = titular, máx. 4 filas
    "post": "texto del post con pregunta 👇", "hashtags": ["#..."], "sources": ["https://..."]}
 Formato 1080×1350 (4:5, el que más ocupa en el feed). Sin fotos, escudos ni logos de terceros.
@@ -139,9 +140,45 @@ def editorial(h):
             ux, uy = (x - bx) / 17, (y - by) / 17
             d.line([(x * S, y * S), ((bx + ux * 31) * S, (by + uy * 31) * S)], fill="#111111", width=4 * S)
             d.ellipse([(bx + ux * 34 - 6) * S, (by + uy * 34 - 6) * S, (bx + ux * 34 + 6) * S, (by + uy * 34 + 6) * S], fill="#111111")
+    if h.get("ilustracion") == "dos_canchas":  # el plan del pizarrón contra lo que pasa en la cancha (17 dic)
+        rosa = h.get("canchas")
+        for n, c in enumerate(rosa):
+            X, Y, A, B = (80, 560)[n], h.get("canchas_y", 560), 440, 560
+            P = lambda q: ((X + A * q[0] / 100) * S, (Y + B * q[1] / 100) * S)
+            verde = "#1F3B22" if n == 0 else "#6B4A2C"
+            d.rounded_rectangle([X * S, Y * S, (X + A) * S, (Y + B) * S], 18 * S, fill=verde)
+            ln = "#8FB08A" if n == 0 else "#B8946A"
+            d.rounded_rectangle([(X + 14) * S, (Y + 14) * S, (X + A - 14) * S, (Y + B - 14) * S], 6 * S, outline=ln, width=4 * S)
+            d.line([P((3.5, 50)), P((96.5, 50))], fill=ln, width=4 * S)
+            cx, cy = P((50, 50)); d.ellipse([cx - 56 * S, cy - 56 * S, cx + 56 * S, cy + 56 * S], outline=ln, width=4 * S)
+            for y0, y1 in ((2.6, 15), (85, 97.4)):
+                d.rectangle([P((28, y0)), P((72, y1))], outline=ln, width=4 * S)
+            for a0, a1 in c.get("flechas", []):
+                (ax, ay), (bx, by) = P(a0), P(a1); an = math.atan2(by - ay, bx - ax); L = math.hypot(bx - ax, by - ay); m = int(L // (26 * S))
+                for k in range(m):
+                    if k % 2 == 0:
+                        d.line([(ax + (bx - ax) * k / m, ay + (by - ay) * k / m), (ax + (bx - ax) * (k + 1) / m, ay + (by - ay) * (k + 1) / m)], fill=acc, width=7 * S)
+                d.polygon([(bx + math.cos(an) * 22 * S, by + math.sin(an) * 22 * S), (bx + math.cos(an + 2.3) * 20 * S, by + math.sin(an + 2.3) * 20 * S), (bx + math.cos(an - 2.3) * 20 * S, by + math.sin(an - 2.3) * 20 * S)], fill=acc)
+            for q in c["jug"]:
+                x, y = P(q); R = 23 * S
+                d.ellipse([x - R - 4 * S, y - R - 4 * S, x + R + 4 * S, y + R + 4 * S], fill="#111111")
+                d.ellipse([x - R, y - R, x + R, y + R], fill="#C8202B" if len(q) < 3 else q[2])
+            x, y = P(c["balon"]); R = 13 * S
+            d.ellipse([x - R - 4 * S, y - R - 4 * S, x + R + 4 * S, y + R + 4 * S], fill="#111111"); d.ellipse([x - R, y - R, x + R, y + R], fill="#FFFFFF")
+            if n:  # polvareda alrededor de la bola de gente
+                for k in range(10):
+                    q = math.radians(k * 36); px, py = x + math.cos(q) * 116 * S, y + 8 * S + math.sin(q) * 112 * S
+                    d.arc([px - 20 * S, py - 20 * S, px + 20 * S, py + 20 * S], k * 36 - 90, k * 36 + 90, fill="#D9B98A", width=5 * S)
     im = im.resize((W, H), Image.LANCZOS)
     d = ImageDraw.Draw(im)
     x0 = 80
+    for n, c in enumerate(h.get("canchas", [])):
+        X, Y, A = (80, 560)[n], h.get("canchas_y", 560), 440
+        d.text((X, Y - 36), c["titulo"], font=font("bb", 56), fill=(fg if n == 0 else acc), anchor="lm")
+        for x, y, t in c.get("notas", []):
+            fn = font("sb", 25); w = d.textlength(t, font=fn); px, py = X + A * x / 100, Y + 560 * y / 100
+            px = min(max(px, X + w / 2 + 22), X + A - w / 2 - 22)
+            d.rounded_rectangle([px - w / 2 - 14, py - 21, px + w / 2 + 14, py + 21], 12, fill="#F2F1EB"); d.text((px, py), t, font=fn, fill="#111111", anchor="mm")
     if h.get("kicker"):
         d.text((x0, 96), h["kicker"].upper(), font=font("sb", 30), fill=tinta, anchor="lm")
     y = h.get("texto_y", 150)

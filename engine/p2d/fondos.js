@@ -146,6 +146,18 @@ F.llano = (g, t, o) => { const luz = o.luz || 'tarde', at = luz === 'atardecer';
   if (o.porteriaX !== undefined) { const x = o.porteriaX; g.strokeStyle = 'rgba(255,255,255,.4)'; g.lineWidth = 2; g.beginPath(); for (let k = 0; k < 15; k++) { g.moveTo(x - 190 + k * 27, 905); g.lineTo(x - 180 + k * 26, 1280); } for (let k = 0; k < 13; k++) { g.moveTo(x - 190, 905 + k * 29); g.lineTo(x + 190, 905 + k * 29 + (k === 6 ? 16 : 0)); } g.stroke();
     seg(g, x - 196, 1300, x - 196, 900, 15, '#F4F1E8'); seg(g, x + 196, 1300, x + 196, 900, 15, '#F4F1E8'); seg(g, x - 196, 900, x + 196, 900, 15, '#F4F1E8'); seg(g, x - 196, 1170, x - 196, 1300, 15, '#A8643C'); } };
 
+// baño de casa en la mañana, con la regadera abierta (Toño; 17 dic 2026). o: {agua: false apaga la regadera, vapor: false}
+F.bano = (g, t, o) => { g.fillStyle = '#BFE3E0'; g.fillRect(-1600, -800, 4400, 2300); g.strokeStyle = 'rgba(255,255,255,.75)'; g.lineWidth = 5; g.beginPath(); for (let x = -1600; x < 2800; x += 96) { g.moveTo(x, -800); g.lineTo(x, 1500); } for (let y = -800; y < 1500; y += 96) { g.moveTo(-1600, y); g.lineTo(2800, y); } g.stroke();
+  rect(g, -1600, 980, 4400, 34, '#4FA7A0'); rect(g, -1600, 1500, 4400, 700, '#8FA9AE'); g.strokeStyle = 'rgba(255,255,255,.35)'; g.lineWidth = 5; g.beginPath(); for (let k = 0; k < 24; k++) { g.moveTo(-1600 + k * 190, 1500); g.lineTo(-2300 + k * 250, 2200); } for (let y = 1580; y < 2200; y += 110) { g.moveTo(-1600, y); g.lineTo(2800, y); } g.stroke();
+  // regadera y cortina
+  rect(g, 1010, 420, 520, 1080, '#A6D3D0'); seg(g, 1400, 520, 1400, 900, 16, '#8A97A0'); seg(g, 1400, 520, 1230, 520, 16, '#8A97A0'); g.fillStyle = '#6E7A84'; g.beginPath(); g.moveTo(1185, 560); g.lineTo(1275, 560); g.lineTo(1250, 515); g.lineTo(1210, 515); g.fill();
+  if (o.agua !== false) { g.strokeStyle = 'rgba(255,255,255,.85)'; g.lineWidth = 5; g.lineCap = 'round'; for (let k = 0; k < 26; k++) { const p = (t * 1.9 + rnd(k)) % 1, x = 1192 + (k % 9) * 10 + (k % 9 - 4) * 12 * p, y = 575 + p * 880; g.beginPath(); g.moveTo(x, y); g.lineTo(x + (k % 9 - 4) * 0.8, y + 44); g.stroke(); } ell(g, 1230, 1480, 190, 20, 'rgba(255,255,255,.6)'); }
+  seg(g, 930, 400, 1600, 400, 14, '#8A97A0'); for (let k = 0; k < 5; k++) { const x = 925 + k * 36 + Math.sin(t * 1.3 + k) * 4; g.fillStyle = k % 2 ? '#F2C14E' : '#F6D27A'; g.beginPath(); g.moveTo(x, 404); g.lineTo(x + 40, 404); g.lineTo(x + 46, 1440); g.lineTo(x - 4, 1440); g.fill(); }
+  // lavabo y espejo
+  rect(g, 60, 470, 330, 430, '#8A97A0', 26); rect(g, 78, 488, 294, 394, '#DDF1F2', 18); g.save(); g.globalAlpha = 0.7; g.strokeStyle = '#FFFFFF'; g.lineWidth = 16; g.beginPath(); g.moveTo(130, 720); g.lineTo(260, 560); g.moveTo(190, 770); g.lineTo(320, 610); g.stroke(); g.restore();
+  rect(g, 170, 1150, 110, 350, '#E4ECEC', 10); rect(g, 50, 1070, 350, 100, '#F7FAF9', 40); seg(g, 225, 1070, 225, 1010, 14, '#8A97A0'); seg(g, 225, 1010, 265, 1020, 14, '#8A97A0'); rect(g, 320, 1010, 34, 62, '#FF6A3D', 6); seg(g, 334, 1010, 326, 965, 7, '#3BA9FF'); seg(g, 344, 1010, 356, 972, 7, '#F04E6E');
+  if (o.vapor !== false) for (let k = 0; k < 9; k++) { const p = (t * 0.16 + k / 9) % 1; g.save(); g.globalAlpha = 0.3 * Math.sin(Math.PI * p); circ(g, 1180 - k * 70 + Math.sin(t + k) * 40, 1250 - p * 900, 90 + 90 * p, '#FFFFFF'); g.restore(); } };
+
 // ---------- utilería ----------
 const PR = P2.PROPS = {};
 PR.alarma = (g, o, t, r) => { const suena = o.suena ? Math.sin(t * 60) * 5 : 0; g.save(); g.translate(suena, 0); circ(g, 0, -60, 58, '#C8352A'); circ(g, 0, -60, 46, '#F4F1EA'); circ(g, -40, -112, 18, '#C8352A'); circ(g, 40, -112, 18, '#C8352A'); rect(g, -40, -10, 14, 16, '#2A2A2E'); rect(g, 26, -10, 14, 16, '#2A2A2E');

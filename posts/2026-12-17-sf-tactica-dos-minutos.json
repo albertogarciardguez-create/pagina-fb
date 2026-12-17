@@ -1,0 +1,27 @@
+{
+ "id": "2026-12-17-sf-tactica-dos-minutos",
+ "pagina": "senorfutbol",
+ "estilo": "editorial",
+ "fondo": "negro",
+ "ilustracion": "dos_canchas",
+ "kicker": "El pizarrón del Profe Tacho",
+ "texto": "La táctica duró <em>dos minutos</em>",
+ "texto_y": 140,
+ "texto_alto": 340,
+ "texto_max": 168,
+ "canchas_y": 610,
+ "canchas": [
+  {"titulo": "Minuto 0: el plan",
+   "jug": [[50, 91, "#8FE82A"], [24, 74], [76, 74], [50, 62], [18, 44], [82, 44], [50, 27]],
+   "balon": [57, 64],
+   "flechas": [[[18, 39], [18, 20]], [[82, 39], [82, 20]], [[56, 60], [75, 49]]],
+   "notas": []},
+  {"titulo": "Minuto 2: la realidad",
+   "jug": [[50, 91, "#8FE82A"], [36, 34], [50, 24], [64, 34], [43, 47], [58, 46], [90, 68]],
+   "balon": [50, 36],
+   "notas": [[50, 80, "¿Y mi defensa?"], [74, 60, "Voy por agua"], [50, 11, "¡Mía, mía, mía!"]]}
+ ],
+ "pregunta": "¿Cuánto dura la de tu equipo?",
+ "post": "El Profe Tacho explicó la táctica quince minutos. En la cancha duró dos.\n\nEn el pizarrón: salida limpia, amplitud y paciencia. En la realidad: todos detrás del balón y el portero preguntando por su defensa.\n\n¿Qué es lo primero que se le olvida a tu equipo cuando pita el árbitro?",
+ "hashtags": ["#FutbolAmateur", "#FutbolLlanero", "#Futbol7"]
+}

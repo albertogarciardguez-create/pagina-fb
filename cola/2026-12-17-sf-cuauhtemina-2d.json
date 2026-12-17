@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-17-sf-cuauhtemina-2d",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-17-sf-cuauhtemina-2d.json",
+ "hora": "2026-12-17 16:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Leyenda 2D",
+ "serie": "Plan anterior",
+ "franquicia": "Plan anterior",
+ "tema": "La cuauhtemiña en Francia 98",
+ "objetivo": "retención",
+ "puntaje_tema": 87,
+ "calidad": {
+  "total": 87,
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 13,
+  "comico_emocional_o_informativo": 14,
+  "interaccion": 8,
+  "audiovisual": 8,
+  "monetizable": 9
+ },
+ "costo": "$0",
+ "experimento": "la jugada se ve en los primeros 3 s"
+}

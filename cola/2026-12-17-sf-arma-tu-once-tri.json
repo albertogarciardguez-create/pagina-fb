@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-17-sf-arma-tu-once-tri",
+ "pagina": "senorfutbol",
+ "motor": "reel",
+ "historia": "stories/2026-12-17-a-arma-tu-once-tri.json",
+ "hora": "2026-12-17 14:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Arma tu Once",
+ "serie": "Plan anterior",
+ "franquicia": "Plan anterior",
+ "tema": "Arma tu Once #2: el Tri en Mundiales, ¿Hugo o Borgetti?",
+ "objetivo": "comentarios",
+ "puntaje_tema": 85,
+ "calidad": {
+  "total": 85,
+  "gancho": 17,
+  "retencion": 16,
+  "originalidad": 13,
+  "comico_emocional_o_informativo": 13,
+  "interaccion": 10,
+  "audiovisual": 7,
+  "monetizable": 9
+ },
+ "costo": "$0",
+ "experimento": "el juego abre con un duelo y un dato que contradice, no con las instrucciones"
+}

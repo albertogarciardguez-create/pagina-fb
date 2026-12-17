@@ -1,0 +1,1356 @@
+{
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-2Hz",
+ "voice": "em_alex",
+ "speed": 1.17,
+ "pausaFrase": 0.18,
+ "pausaEscena": 0.25,
+ "inicio": 0.15,
+ "cola": 2.2,
+ "gancho_dur": 2.0,
+ "id": "2026-12-17-sf-cuauhtemina-2d",
+ "titulo": "La cuauhtemiña: la jugada con su nombre",
+ "kind": "leyenda",
+ "gancho": "Le puso <em>su nombre</em>\na una jugada",
+ "post": "Se burlaban de cómo se paraba. Y le puso su nombre a una jugada en un Mundial.\n\n13 de junio de 1998, Lyon. México debuta en Francia 98 contra Corea del Sur: empieza perdiendo y termina ganando 3-1, con gol de Peláez y dos de Luis Hernández. Cerca de la banda, Cuauhtémoc Blanco queda entre dos rivales, aprieta el balón con los pies y salta por en medio. Ya la hacía en la liga mexicana; ese día la vio el mundo.\n\nEn Corea le dicen «el salto de la rana».\n\n¿Fue el mejor mexicano de su generación?",
+ "hashtags": [
+  "#Cuauhtemiña",
+  "#SelecciónMexicana",
+  "#Francia98"
+ ],
+ "sources": [
+  "https://www.clarosports.com/futbol/seleccion-mexicana/el-dia-que-cuauhtemoc-blanco-inmortalizo-la-cuauhtemina-en-un-mexico-vs-corea/",
+  "https://www.record.com.mx/historia/nos-humillo-un-poco-periodistas-coreanos-recuerdan-con-admiracion-la-cuauhteminha-2026061600262761148",
+  "https://www.goal.com/it/notizie/cuauhtemoc-blanco-lattaccante-con-pancetta-che-stupi-ai-mondiali-con-tenaglia/bvkl0385sg4h1f83d3iiai8dk",
+  "https://futdados.com/mx/la-cuauhtemina-todo-lo-que-debes-saber/",
+  "https://www.sopitas.com/deportes/el-dia-que-cuauhtemoc-blanco-invento-cuauhtemina-corea-del-sur-mundial-francia-98/",
+  "https://www.chilango.com/general/cap-2-el-titan-encorvado/"
+ ],
+ "nota": "Solo la jugada y el partido; nada de su vida política ni legal. Se corrigió el gancho: no la inventó en el Mundial, ya la hacía en la liga.",
+ "redes_textos": {
+  "facebook": "Se burlaban de cómo se paraba. Y le puso su nombre a una jugada en un Mundial.\n\n13 de junio de 1998, Lyon. México debuta en Francia 98 contra Corea del Sur: empieza perdiendo y termina ganando 3-1, con gol de Peláez y dos de Luis Hernández. Cerca de la banda, Cuauhtémoc Blanco queda entre dos rivales, aprieta el balón con los pies y salta por en medio. Ya la hacía en la liga mexicana; ese día la vio el mundo.\n\nEn Corea le dicen «el salto de la rana».\n\n¿Fue el mejor mexicano de su generación?\n\n#Cuauhtemiña #SelecciónMexicana #Francia98",
+  "tiktok": "En Corea le dicen «el salto de la rana». Aquí lleva su nombre. ¿La hiciste en la cascarita? #cuauhtemina #seleccionmexicana #francia98 #futbolmexicano"
+ },
+ "scenes": [
+  {
+   "say": "Se burlaban de cómo se paraba… y le puso su nombre a una jugada.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.5
+   },
+   "resalta": [
+    "burlaban",
+    "nombre",
+    "jugada"
+   ],
+   "cam": {
+    "x": 470,
+    "y": 1000,
+    "z": 1.55
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.5,
+     "cam": {
+      "x": 600,
+      "y": 1040,
+      "z": 1.3
+     },
+     "dur": 0.5
+    }
+   ],
+   "mus": "foso",
+   "nivel": 0.95,
+   "props": [
+    {
+     "k": "balon",
+     "x": 505,
+     "y": 1496,
+     "radio": 27,
+     "capa": "frente",
+     "hasta": {
+      "s": 0,
+      "at": 0.6
+     }
+    },
+    {
+     "k": "balon",
+     "x": 505,
+     "y": 1440,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "s": 0,
+     "at": 0.6,
+     "mov": {
+      "s": 0,
+      "at": 0.6,
+      "x": 885,
+      "y": 1496,
+      "arco": 300,
+      "dur": 0.62,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "m",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#B97E58",
+      "barriga": 0.28,
+      "ancho": 1.08
+     },
+     "x": 440,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": {
+      "ai": [
+       0.15,
+       0.3
+      ],
+      "ad": [
+       0.15,
+       0.3
+      ],
+      "lean": 0.28,
+      "hd": 0.22
+     },
+     "cara": "neutral",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.25,
+       "cara": "determinado"
+      },
+      {
+       "s": 0,
+       "at": 0.6,
+       "x": 820,
+       "dur": 0.62,
+       "lineal": true,
+       "paso": false,
+       "salto": 300,
+       "pose": {
+        "ai": [
+         1.9,
+         0.4
+        ],
+        "ad": [
+         1.9,
+         0.4
+        ],
+        "pi": [
+         0.55,
+         -1.05
+        ],
+        "pd": [
+         0.7,
+         -1.2
+        ],
+        "lean": 0.12
+       },
+       "cara": "determinado"
+      },
+      {
+       "s": 0,
+       "at": 0.9,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 0,
+     "at": 0,
+     "g": 0.35
+    },
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.58,
+     "g": 0.7
+    },
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0.75,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Francia noventa y ocho. México debuta contra Corea del Sur… y empieza perdiendo.",
+   "fondo": "gradas",
+   "trans": "corte",
+   "subFondo": true,
+   "resalta": [
+    "Francia",
+    "Corea",
+    "perdiendo"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1060,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1040,
+    "z": 1.6
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "marcador",
+     "x": 540,
+     "y": 880,
+     "local": "MÉXICO",
+     "visita": "COREA",
+     "gl": 0,
+     "gv": 1,
+     "min": "13 · JUN · 1998 · LYON",
+     "cl": "#0B7A3B",
+     "cv": "#D2232A",
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "f",
+     "p": "aficionado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      }
+     },
+     "x": 380,
+     "y": 1500,
+     "v": 0,
+     "pose": "relajado",
+     "cara": "preocupado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.6,
+       "pose": "manos_cabeza",
+       "cara": "frustrado",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "h",
+     "p": "aficionado",
+     "cambia": {
+      "ropa": {
+       "t": "playera",
+       "c": "#F4F4F0"
+      },
+      "pelo": {
+       "c": "#3A2A1E",
+       "e": "rizado"
+      },
+      "piel": "#D9A07A"
+     },
+     "x": 700,
+     "y": 1500,
+     "v": 0,
+     "pose": "brazos_cruzados",
+     "cara": "preocupado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.7,
+       "pose": "encoger",
+       "cara": "triste",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0.7,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Pero le da la vuelta: gol de Peláez… ¡y dos del Matador!",
+   "fondo": "gradas",
+   "trans": "corte",
+   "subFondo": true,
+   "resalta": [
+    "vuelta",
+    "Peláez",
+    "Matador"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1050,
+    "z": 1.6
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1060,
+    "z": 1.35
+   },
+   "mus": "mayor",
+   "props": [
+    {
+     "k": "marcador",
+     "x": 540,
+     "y": 880,
+     "local": "MÉXICO",
+     "visita": "COREA",
+     "gl": 1,
+     "gv": 1,
+     "cl": "#0B7A3B",
+     "cv": "#D2232A",
+     "capa": "frente",
+     "hasta": {
+      "s": 1,
+      "at": 0.35
+     }
+    },
+    {
+     "k": "marcador",
+     "x": 540,
+     "y": 880,
+     "local": "MÉXICO",
+     "visita": "COREA",
+     "gl": 3,
+     "gv": 1,
+     "cl": "#0B7A3B",
+     "cv": "#D2232A",
+     "capa": "frente",
+     "s": 1,
+     "at": 0.35
+    }
+   ],
+   "actores": [
+    {
+     "id": "f",
+     "p": "aficionado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      }
+     },
+     "x": 380,
+     "y": 1500,
+     "v": 0,
+     "pose": "puno",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "dur": 0.2,
+       "salto": 70
+      },
+      {
+       "s": 1,
+       "at": 0.35,
+       "salto": 120,
+       "cara": "grito",
+       "dur": 0.5
+      }
+     ]
+    },
+    {
+     "id": "h",
+     "p": "aficionado",
+     "cambia": {
+      "ropa": {
+       "t": "playera",
+       "c": "#F4F4F0"
+      },
+      "pelo": {
+       "c": "#3A2A1E",
+       "e": "rizado"
+      },
+      "piel": "#D9A07A"
+     },
+     "x": 700,
+     "y": 1500,
+     "v": 0,
+     "pose": "relajado",
+     "cara": "sorpresa",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.7,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "dur": 0.2,
+       "salto": 60
+      },
+      {
+       "s": 1,
+       "at": 0.45,
+       "salto": 110,
+       "dur": 0.5
+      }
+     ]
+    }
+   ],
+   "flash": {
+    "s": 1,
+    "at": 0.35
+   },
+   "sfx": [
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    },
+    {
+     "k": "ovacion",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Y entonces, junto a la banda, dos coreanos lo encierran. No hay por dónde.",
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "luz": "noche",
+    "puntoX": 3000
+   },
+   "trans": "corte",
+   "resalta": [
+    "dos",
+    "encierran"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1130,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1180,
+    "z": 1.6
+   },
+   "mus": "foso",
+   "corte": true,
+   "props": [
+    {
+     "k": "balon",
+     "x": 455,
+     "y": 1496,
+     "radio": 27,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "m",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#B97E58",
+      "barriga": 0.28,
+      "ancho": 1.08
+     },
+     "x": 390,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": {
+      "ai": [
+       0.15,
+       0.3
+      ],
+      "ad": [
+       0.15,
+       0.3
+      ],
+      "lean": 0.28,
+      "hd": 0.22
+     },
+     "cara": "concentrado",
+     "mira": [
+      0.6,
+      0.3
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "cara": "preocupado"
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#D2232A",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B2A5A",
+       "corto": true
+      },
+      "medias": "#D2232A",
+      "pelo": {
+       "c": "#121014",
+       "e": "corto"
+      },
+      "piel": "#E9BE97"
+     },
+     "x": 1250,
+     "y": 1470,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "determinado",
+     "z": -1,
+     "esc": 0.97,
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.3,
+       "x": 690,
+       "corre": true,
+       "dur": 0.8
+      },
+      {
+       "s": 0,
+       "at": 0.75,
+       "pose": "portero_listo",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "l",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#D2232A",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B2A5A",
+       "corto": true
+      },
+      "medias": "#D2232A",
+      "pelo": {
+       "c": "#121014",
+       "e": "peinado"
+      },
+      "piel": "#E9BE97"
+     },
+     "x": 1450,
+     "y": 1545,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "determinado",
+     "z": 1,
+     "esc": 1.03,
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.35,
+       "x": 750,
+       "corre": true,
+       "dur": 0.9
+      },
+      {
+       "s": 0,
+       "at": 0.8,
+       "pose": "portero_listo",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "circulos": [
+    {
+     "x": 690,
+     "y": 1300,
+     "r": 120,
+     "s": 1,
+     "at": 0.0
+    },
+    {
+     "x": 760,
+     "y": 1370,
+     "r": 120,
+     "s": 1,
+     "at": 0.25
+    }
+   ],
+   "sfx": [
+    {
+     "k": "latido",
+     "s": 1,
+     "at": 0,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "say": "Aprieta el balón con los pies… y salta en medio de los dos.",
+   "gap": 0.75,
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "luz": "noche",
+    "puntoX": 3000
+   },
+   "trans": "corte",
+   "resalta": [
+    "aprieta",
+    "pies",
+    "salta"
+   ],
+   "cam": {
+    "x": 430,
+    "y": 1400,
+    "z": 2.5
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.5,
+     "cam": {
+      "x": 700,
+      "y": 1120,
+      "z": 1.35
+     },
+     "dur": 0.35
+    }
+   ],
+   "mus": "foso",
+   "props": [
+    {
+     "k": "balon",
+     "x": 452,
+     "y": 1496,
+     "radio": 27,
+     "capa": "frente",
+     "hasta": {
+      "s": 0,
+      "at": 0.6
+     }
+    },
+    {
+     "k": "balon",
+     "x": 452,
+     "y": 1450,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "s": 0,
+     "at": 0.6,
+     "mov": {
+      "s": 0,
+      "at": 0.6,
+      "x": 1105,
+      "y": 1496,
+      "arco": 330,
+      "dur": 1.25,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "m",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#B97E58",
+      "barriga": 0.28,
+      "ancho": 1.08
+     },
+     "x": 390,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "z": 0,
+     "pose": {
+      "ai": [
+       0.15,
+       0.3
+      ],
+      "ad": [
+       0.15,
+       0.3
+      ],
+      "lean": 0.28,
+      "hd": 0.22
+     },
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.3,
+       "pose": {
+        "hy": -60,
+        "pi": [
+         0.75,
+         -1.3
+        ],
+        "pd": [
+         0.65,
+         -1.15
+        ],
+        "ai": [
+         -0.6,
+         -0.4
+        ],
+        "ad": [
+         -0.5,
+         -0.4
+        ],
+        "lean": 0.35
+       },
+       "dur": 0.35
+      },
+      {
+       "s": 0,
+       "at": 0.6,
+       "x": 1040,
+       "dur": 1.25,
+       "lineal": true,
+       "paso": false,
+       "salto": 330,
+       "pose": {
+        "ai": [
+         1.9,
+         0.4
+        ],
+        "ad": [
+         1.9,
+         0.4
+        ],
+        "pi": [
+         0.55,
+         -1.05
+        ],
+        "pd": [
+         0.7,
+         -1.2
+        ],
+        "lean": 0.12
+       },
+       "cara": "determinado"
+      },
+      {
+       "s": 0,
+       "at": 1.02,
+       "pose": {
+        "ai": [
+         0.15,
+         0.3
+        ],
+        "ad": [
+         0.15,
+         0.3
+        ],
+        "lean": 0.28,
+        "hd": 0.22
+       },
+       "cara": "feliz",
+       "dur": 0.25
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#D2232A",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B2A5A",
+       "corto": true
+      },
+      "medias": "#D2232A",
+      "pelo": {
+       "c": "#121014",
+       "e": "corto"
+      },
+      "piel": "#E9BE97"
+     },
+     "x": 690,
+     "y": 1470,
+     "v": 1,
+     "dir": -1,
+     "pose": "portero_listo",
+     "cara": "determinado",
+     "z": -1,
+     "esc": 0.97,
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.75,
+       "cara": "sorpresa",
+       "mira": [
+        0,
+        -0.9
+       ]
+      },
+      {
+       "s": 0,
+       "at": 1.0,
+       "dir": 1,
+       "pose": "manos_cabeza",
+       "dur": 0.25
+      }
+     ]
+    },
+    {
+     "id": "l",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#D2232A",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B2A5A",
+       "corto": true
+      },
+      "medias": "#D2232A",
+      "pelo": {
+       "c": "#121014",
+       "e": "peinado"
+      },
+      "piel": "#E9BE97"
+     },
+     "x": 750,
+     "y": 1545,
+     "v": 1,
+     "dir": -1,
+     "pose": "portero_listo",
+     "cara": "determinado",
+     "z": 1,
+     "esc": 1.03,
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.75,
+       "cara": "sorpresa",
+       "mira": [
+        0,
+        -0.9
+       ]
+      },
+      {
+       "s": 0,
+       "at": 1.05,
+       "dir": 1,
+       "pose": "encoger",
+       "dur": 0.25
+      }
+     ]
+    }
+   ],
+   "lento": {
+    "s": 0,
+    "at": 0.6,
+    "hasta": {
+     "s": 0,
+     "at": 1.0
+    }
+   },
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.9
+    },
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0.95,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "say": "En Corea le dicen el salto de la rana. Un periodista de allá lo contó entre risas: sentimos que nos humilló un poco.",
+   "fondo": "gradas",
+   "trans": "corte",
+   "subFondo": true,
+   "resalta": [
+    "rana",
+    "risas",
+    "humilló"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.35
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0,
+     "cam": {
+      "x": 540,
+      "y": 1060,
+      "z": 1.8
+     },
+     "dur": 0.4
+    },
+    {
+     "s": 1,
+     "at": 0.6,
+     "cam": {
+      "x": 540,
+      "y": 1080,
+      "z": 1.4
+     },
+     "dur": 0.5
+    }
+   ],
+   "mus": "mayor",
+   "chips": [
+    {
+     "t": "«SALTO DE LA RANA»",
+     "s": 0,
+     "at": 0.5,
+     "x": 540,
+     "y": 1640,
+     "size": 46,
+     "lleno": true
+    }
+   ],
+   "actores": [
+    {
+     "id": "x",
+     "p": "aficionado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#D2232A",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B2A5A",
+       "corto": true
+      },
+      "medias": "#D2232A",
+      "pelo": {
+       "c": "#121014",
+       "e": "corto"
+      },
+      "piel": "#E9BE97"
+     },
+     "x": 270,
+     "y": 1470,
+     "v": 0,
+     "z": -1,
+     "pose": "manos_cabeza",
+     "cara": "asustado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.5,
+       "pose": "encoger",
+       "cara": "muyfeliz",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "y",
+     "p": "aficionado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#D2232A",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B2A5A",
+       "corto": true
+      },
+      "medias": "#D2232A",
+      "pelo": {
+       "c": "#121014",
+       "e": "peinado"
+      },
+      "piel": "#E9BE97"
+     },
+     "x": 810,
+     "y": 1470,
+     "v": 0,
+     "z": -1,
+     "pose": "relajado",
+     "cara": "sorpresa",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "pose": "manos_cabeza",
+       "dur": 0.2
+      },
+      {
+       "s": 1,
+       "at": 0.6,
+       "cara": "muyfeliz",
+       "salto": 50
+      }
+     ]
+    },
+    {
+     "id": "p",
+     "p": "periodista",
+     "cambia": {
+      "pelo": {
+       "c": "#121014",
+       "e": "corto"
+      },
+      "piel": "#E9BE97",
+      "lentes": true
+     },
+     "x": 540,
+     "y": 1500,
+     "v": 0,
+     "pose": "relajado",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.4,
+       "pose": "senalar",
+       "dur": 0.25
+      },
+      {
+       "s": 1,
+       "at": 0.35,
+       "pose": "encoger",
+       "cara": "muyfeliz",
+       "habla": 2.2,
+       "dur": 0.25
+      },
+      {
+       "s": 1,
+       "at": 0.8,
+       "pose": "manos_cabeza",
+       "dur": 0.25
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Y no fue suerte. Ya la hacía en México… y ese día la hizo otra vez.",
+   "gap": 0.3,
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "luz": "noche",
+    "puntoX": 3000
+   },
+   "trans": "corte",
+   "resalta": [
+    "suerte",
+    "México",
+    "vez"
+   ],
+   "cam": {
+    "x": 520,
+    "y": 1150,
+    "z": 1.5
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.5,
+     "cam": {
+      "x": 640,
+      "y": 1100,
+      "z": 1.3
+     },
+     "dur": 0.4
+    }
+   ],
+   "mus": "mayor",
+   "props": [
+    {
+     "k": "balon",
+     "x": 415,
+     "y": 1496,
+     "radio": 27,
+     "capa": "frente",
+     "hasta": {
+      "s": 1,
+      "at": 0.62
+     }
+    },
+    {
+     "k": "balon",
+     "x": 415,
+     "y": 1450,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "s": 1,
+     "at": 0.62,
+     "mov": {
+      "s": 1,
+      "at": 0.62,
+      "x": 945,
+      "y": 1496,
+      "arco": 320,
+      "dur": 0.75,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "m",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#B97E58",
+      "barriga": 0.28,
+      "ancho": 1.08
+     },
+     "x": 350,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "z": 0,
+     "pose": {
+      "ai": [
+       0.15,
+       0.3
+      ],
+      "ad": [
+       0.15,
+       0.3
+      ],
+      "lean": 0.28,
+      "hd": 0.22
+     },
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.62,
+       "x": 880,
+       "dur": 0.75,
+       "lineal": true,
+       "paso": false,
+       "salto": 320,
+       "pose": {
+        "ai": [
+         1.9,
+         0.4
+        ],
+        "ad": [
+         1.9,
+         0.4
+        ],
+        "pi": [
+         0.55,
+         -1.05
+        ],
+        "pd": [
+         0.7,
+         -1.2
+        ],
+        "lean": 0.12
+       },
+       "cara": "determinado"
+      },
+      {
+       "s": 1,
+       "at": 0.97,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#D2232A",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B2A5A",
+       "corto": true
+      },
+      "medias": "#D2232A",
+      "pelo": {
+       "c": "#121014",
+       "e": "corto"
+      },
+      "piel": "#E9BE97"
+     },
+     "x": 640,
+     "y": 1475,
+     "v": 1,
+     "dir": -1,
+     "z": -1,
+     "pose": "portero_listo",
+     "cara": "preocupado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.75,
+       "cara": "asustado",
+       "mira": [
+        0,
+        -0.9
+       ]
+      },
+      {
+       "s": 1,
+       "at": 0.95,
+       "dir": 1,
+       "pose": "manos_cabeza",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 1,
+     "at": 0.62,
+     "g": 0.8
+    },
+    {
+     "k": "ovacion",
+     "s": 1,
+     "at": 0.85,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "say": "Cuauhtémoc Blanco: ¿el mejor mexicano de su generación?",
+   "q": [
+    "¿El mejor mexicano",
+    "de su generación?"
+   ],
+   "opts": [
+    "SÍ",
+    "NO"
+   ],
+   "mus": "mayor"
+  }
+ ]
+}

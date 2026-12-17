@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-17-sf-mascota-cancelo",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-17-sf-mascota-cancelo.json",
+ "hora": "2026-12-17 18:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Mascota",
+ "serie": "El Señor Fútbol",
+ "franquicia": "El Señor Fútbol",
+ "personaje": "El Señor Fútbol",
+ "tema": "Barcelona 3-0 Zaragoza: Cancelo, tres asistencias y roja por el gesto de los lentes",
+ "objetivo": "descubrimiento",
+ "puntaje_tema": 90,
+ "calidad": {
+  "total": 90,
+  "gancho": 19,
+  "retencion": 17,
+  "originalidad": 14,
+  "comico_emocional_o_informativo": 14,
+  "interaccion": 9,
+  "audiovisual": 8,
+  "monetizable": 9
+ },
+ "costo": "$0",
+ "experimento": "gancho con contradicción y gesto propio de la mascota"
+}

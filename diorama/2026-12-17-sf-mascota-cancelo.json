@@ -1,0 +1,759 @@
+{
+ "id": "2026-12-17-sf-mascota-cancelo",
+ "titulo": "Tres pases de gol… y roja por unos lentes",
+ "serie": "El Señor Fútbol",
+ "plantilla": "mascota",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+10Hz",
+ "voice": "em_alex",
+ "voces": {
+  "grito": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+26Hz",
+   "vel": 1.12
+  },
+  "alegre": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+16Hz",
+   "vel": 1.16
+  },
+  "misterio": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+2Hz",
+   "vel": 1.0
+  },
+  "rapido": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+12Hz",
+   "vel": 1.24
+  },
+  "susto": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+22Hz",
+   "vel": 1.02
+  }
+ },
+ "speed": 1.12,
+ "pausaFrase": 0.12,
+ "pausaEscena": 0.2,
+ "inicio": 0.75,
+ "cola": 1.9,
+ "bpm": 116,
+ "musica_vol": 2.3,
+ "gancho": "",
+ "zapato": "#FFD23B",
+ "post": "Tres pases de gol… y roja por unos lentes. 🎩⚽\n\nEl Barcelona le ganó 3-0 al Zaragoza en la Copa del Rey, con dos goles de Gabriel Jesús y uno de Adeyemi, los tres de cabeza y los tres servidos por João Cancelo. Al 66', según el acta, Cancelo le hizo al árbitro el gesto de los lentes: roja directa.\n\nEl Barça ya está en octavos y en la liga le saca ocho puntos al Real Madrid.\n\n¿Era roja o con amarilla alcanzaba?",
+ "hashtags": [
+  "#Barcelona",
+  "#CopaDelRey",
+  "#FutbolInternacional"
+ ],
+ "redes_textos": {
+  "facebook": "Tres pases de gol… y roja por unos lentes. 🎩⚽\n\nEl Barcelona le ganó 3-0 al Zaragoza en la Copa del Rey, con dos goles de Gabriel Jesús y uno de Adeyemi, los tres de cabeza y los tres servidos por João Cancelo. Al 66', según el acta, Cancelo le hizo al árbitro el gesto de los lentes: roja directa.\n\nEl Barça ya está en octavos y en la liga le saca ocho puntos al Real Madrid.\n\n¿Era roja o con amarilla alcanzaba?\n\n#Barcelona #CopaDelRey #FutbolInternacional",
+  "tiktok": "Dio los 3 pases de gol y lo corrieron por hacer unos lentes 👓 ¿Era roja? #barcelona #copadelrey #cancelo #futbol"
+ },
+ "sources": [
+  "https://okdiario.com/deportes/barcelona-avanza-octavos-copa-cabeza-superar-zaragoza-via-rapida-21409583",
+  "https://sports.yahoo.com/soccer/articles/referee-report-reveals-why-joao-110000575.html",
+  "https://worldsoccertalk.com/news/fc-barcelona-news-and-rumors-today-december-16-2026/",
+  "https://www.eldebate.com/deportes/futbol/la-liga/20261213/asi-queda-clasificacion-liga-jornada-16-barca-mantiene-ocho-puntos-real-madrid_491294.html"
+ ],
+ "scenes": [
+  {
+   "say": "¡Tres pases de gol! Y lo corrieron… ¡por unos lentes!",
+   "voz": [
+    "grito",
+    "susto"
+   ],
+   "fondo": "blaugrana",
+   "entra": "rodando",
+   "pose": "baile",
+   "cara": "feliz",
+   "resalta": [
+    "tres",
+    "gol",
+    "lentes"
+   ],
+   "mus": "cumbia",
+   "subY": 200,
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.5,
+     "pose": "arriba",
+     "cara": "feliz",
+     "salto": 110
+    },
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "encoger",
+     "cara": "duda"
+    },
+    {
+     "s": 1,
+     "at": 0.5,
+     "pose": "lentes",
+     "cara": "sorpresa",
+     "salto": 80
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0
+    },
+    {
+     "s": 1,
+     "at": 0.55
+    }
+   ],
+   "graf": [
+    {
+     "k": "grande",
+     "t": "¿ROJA POR",
+     "z": 175,
+     "y": 455,
+     "c": "#FFFFFF",
+     "ya": true,
+     "r": 0,
+     "hasta": {
+      "s": 1,
+      "at": 0.5
+     }
+    },
+    {
+     "k": "grande",
+     "t": "UNOS LENTES?",
+     "z": 175,
+     "y": 622,
+     "c": "#FFD23B",
+     "ya": true,
+     "r": 0,
+     "hasta": {
+      "s": 1,
+      "at": 0.5
+     }
+    },
+    {
+     "k": "grande",
+     "t": "¡LENTES!",
+     "z": 250,
+     "y": 520,
+     "c": "#FFD23B",
+     "rot": 0.06,
+     "s": 1,
+     "at": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "k": "corneta",
+     "s": 0,
+     "at": 0,
+     "d": -0.6,
+     "g": 0.8
+    },
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0.55,
+     "g": 0.9
+    },
+    {
+     "k": "resbalon",
+     "s": 1,
+     "at": 0.75,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "¡Copa del Rey, señores! ¡El Barça le mete tres al Zaragoza!",
+   "voz": [
+    "alegre",
+    "rapido"
+   ],
+   "fondo": "lima",
+   "pose": "baile",
+   "cara": "feliz",
+   "y": 1240,
+   "s_": 0.84,
+   "resalta": [
+    "copa",
+    "rey",
+    "barça",
+    "tres"
+   ],
+   "mus": "cumbia",
+   "subY": 200,
+   "acc": [
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "senala",
+     "cara": "feliz",
+     "mira": [
+      0.3,
+      -1
+     ]
+    },
+    {
+     "s": 1,
+     "at": 0.6,
+     "pose": "arriba",
+     "salto": 110,
+     "mira": [
+      0,
+      0
+     ]
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0.5
+    }
+   ],
+   "graf": [
+    {
+     "k": "trofeo",
+     "s": 0,
+     "at": 0.1,
+     "y": 560,
+     "hasta": {
+      "s": 1,
+      "at": 0
+     }
+    },
+    {
+     "k": "grande",
+     "t": "3 - 0",
+     "z": 330,
+     "y": 490,
+     "c": "#FFFFFF",
+     "sub": "BARCELONA · ZARAGOZA",
+     "s": 1,
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.1
+    },
+    {
+     "k": "ovacion",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.5
+    },
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.12,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "¡Y los tres de cabeza! Dos Gabriel Jesús, uno Adeyemi.",
+   "voz": [
+    "grito",
+    "rapido"
+   ],
+   "fondo": "noche",
+   "pose": "jarras",
+   "cara": "picaro",
+   "y": 1240,
+   "s_": 0.84,
+   "resalta": [
+    "tres",
+    "cabeza",
+    "jesús",
+    "adeyemi"
+   ],
+   "mus": "cumbia",
+   "subY": 200,
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.4,
+     "salto": 150,
+     "cara": "feliz"
+    },
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "senala_izq",
+     "mira": [
+      -0.4,
+      -1
+     ]
+    },
+    {
+     "s": 1,
+     "at": 0.6,
+     "pose": "senala",
+     "mira": [
+      0.4,
+      -1
+     ]
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.5
+    }
+   ],
+   "graf": [
+    {
+     "k": "balones",
+     "n": 3,
+     "y": 560,
+     "s": 0,
+     "at": 0.05,
+     "hasta": {
+      "s": 1,
+      "at": 0
+     }
+    },
+    {
+     "k": "globo",
+     "t": "GABRIEL JESÚS ×2",
+     "y": 430,
+     "z": 118,
+     "c": "#FFFFFF",
+     "s": 1,
+     "at": 0,
+     "rot": -0.04
+    },
+    {
+     "k": "globo",
+     "t": "ADEYEMI ×1",
+     "y": 640,
+     "z": 118,
+     "c": "#FFD23B",
+     "s": 1,
+     "at": 0.55,
+     "rot": 0.04
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.05
+    },
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.25
+    },
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.45
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.55
+    }
+   ]
+  },
+  {
+   "say": "¿Y quién sirvió los tres? ¡Cancelo! ¡El mesero de la noche!",
+   "voz": [
+    "misterio",
+    "grito",
+    "alegre"
+   ],
+   "fondo": "fiesta",
+   "pose": "camara",
+   "cara": "picaro",
+   "y": 1230,
+   "s_": 0.86,
+   "resalta": [
+    "cancelo",
+    "mesero",
+    "noche"
+   ],
+   "mus": "cumbia",
+   "subY": 200,
+   "acc": [
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "arriba",
+     "cara": "feliz",
+     "salto": 130
+    },
+    {
+     "s": 2,
+     "at": 0,
+     "pose": "saludo",
+     "cara": "picaro"
+    },
+    {
+     "s": 2,
+     "at": 0.6,
+     "pose": "baile",
+     "cara": "feliz"
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0.1
+    }
+   ],
+   "graf": [
+    {
+     "k": "grande",
+     "t": "¿QUIÉN?",
+     "z": 280,
+     "y": 500,
+     "c": "#FFFFFF",
+     "s": 0,
+     "at": 0.1,
+     "hasta": {
+      "s": 1,
+      "at": 0
+     }
+    },
+    {
+     "k": "grande",
+     "t": "CANCELO",
+     "z": 270,
+     "y": 480,
+     "c": "#C4F52B",
+     "sub": "3 PASES DE GOL EN 42 MINUTOS",
+     "s": 1,
+     "at": 0
+    }
+   ],
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 1,
+     "at": 0,
+     "g": 0.4
+    },
+    {
+     "k": "campana",
+     "s": 2,
+     "at": 0.1,
+     "g": 0.6
+    },
+    {
+     "k": "ovacion",
+     "s": 2,
+     "at": 0.2,
+     "g": 0.35
+    }
+   ]
+  },
+  {
+   "say": "Minuto sesenta y seis: le hace los lentes al árbitro… ¡y roja directa! ¡Ay, mijo!",
+   "voz": [
+    "misterio",
+    "grito"
+   ],
+   "fondo": "morado",
+   "pose": "jarras",
+   "cara": "normal",
+   "y": 1240,
+   "s_": 0.86,
+   "resalta": [
+    "lentes",
+    "árbitro",
+    "roja",
+    "mijo"
+   ],
+   "mus": "cumbia",
+   "subY": 200,
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.35,
+     "pose": "lentes",
+     "cara": "picaro"
+    },
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "encoger",
+     "cara": "sorpresa",
+     "salto": 120,
+     "suda": true
+    },
+    {
+     "s": 2,
+     "at": 0,
+     "pose": "sombrero",
+     "cara": "duda"
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0
+    }
+   ],
+   "graf": [
+    {
+     "k": "cuenta",
+     "de": 1,
+     "a": 66,
+     "suf": "'",
+     "z": 300,
+     "y": 490,
+     "c": "#FFFFFF",
+     "dur": 0.7,
+     "s": 0,
+     "at": 0,
+     "sub": "LE HACE LOS LENTES",
+     "hasta": {
+      "s": 1,
+      "at": 0
+     }
+    },
+    {
+     "k": "tarjeta",
+     "y": 520,
+     "s": 1,
+     "at": 0
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.05
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.15
+    },
+    {
+     "k": "silbato",
+     "s": 1,
+     "at": 0,
+     "d": -0.1,
+     "g": 0.8
+    },
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.9
+    },
+    {
+     "k": "resbalon",
+     "s": 2,
+     "at": 0,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "¿Y el Barça? ¡Feliz! En octavos… ¡y ocho puntos arriba del Madrid en la liga!",
+   "voz": [
+    "misterio",
+    "grito",
+    "rapido"
+   ],
+   "fondo": "blaugrana",
+   "pose": "jarras",
+   "cara": "duda",
+   "y": 1240,
+   "s_": 0.84,
+   "resalta": [
+    "barça",
+    "octavos",
+    "ocho",
+    "madrid"
+   ],
+   "mus": "cumbia",
+   "subY": 200,
+   "acc": [
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "baile",
+     "cara": "feliz"
+    },
+    {
+     "s": 2,
+     "at": 0.35,
+     "pose": "senala",
+     "cara": "feliz",
+     "mira": [
+      0.2,
+      -1
+     ]
+    }
+   ],
+   "golpes": [
+    {
+     "s": 2,
+     "at": 0.35
+    }
+   ],
+   "graf": [
+    {
+     "k": "globo",
+     "t": "¡A OCTAVOS!",
+     "y": 500,
+     "z": 180,
+     "c": "#C4F52B",
+     "s": 1,
+     "at": 0,
+     "hasta": {
+      "s": 2,
+      "at": 0.3
+     }
+    },
+    {
+     "k": "cuenta",
+     "de": 0,
+     "a": 8,
+     "pre": "+",
+     "z": 340,
+     "y": 480,
+     "c": "#FFD23B",
+     "dur": 0.5,
+     "s": 2,
+     "at": 0.3,
+     "sub": "PUNTOS SOBRE EL MADRID"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0
+    },
+    {
+     "k": "sello",
+     "s": 2,
+     "at": 0.4,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Entonces, ¿era roja… o con amarilla alcanzaba? ¡Saca tu tarjeta, árbitro!",
+   "voz": [
+    "misterio",
+    "grito"
+   ],
+   "fondo": "lima",
+   "pose": "camara",
+   "cara": "picaro",
+   "confeti": 70,
+   "resalta": [
+    "roja",
+    "amarilla",
+    "tarjeta"
+   ],
+   "mus": "cumbia",
+   "subY": 200,
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.25,
+     "pose": "senala_izq",
+     "cara": "duda"
+    },
+    {
+     "s": 0,
+     "at": 0.6,
+     "pose": "senala",
+     "cara": "picaro"
+    },
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "arriba",
+     "cara": "feliz",
+     "salto": 120
+    },
+    {
+     "s": 1,
+     "at": 0.8,
+     "pose": "baile",
+     "cara": "feliz"
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0
+    }
+   ],
+   "graf": [
+    {
+     "k": "tarjeta",
+     "x": 310,
+     "y": 540,
+     "z": 0.86,
+     "c": "#E3262E",
+     "t": "A",
+     "s": 0,
+     "at": 0.2
+    },
+    {
+     "k": "tarjeta",
+     "x": 770,
+     "y": 540,
+     "z": 0.86,
+     "c": "#FFC21F",
+     "t": "B",
+     "s": 0,
+     "at": 0.6
+    }
+   ],
+   "firma": {
+    "s": 1,
+    "at": 0.4
+   },
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.2
+    },
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.6
+    },
+    {
+     "k": "silbato",
+     "s": 1,
+     "at": 0,
+     "d": -0.2,
+     "g": 0.5
+    },
+    {
+     "k": "ovacion",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ]
+  }
+ ]
+}

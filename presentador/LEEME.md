@@ -11,9 +11,9 @@ Copia `diorama/2026-12-15-sf-mascota-champions.json` (25 s) y cambia guion, grá
 
 **Esquema** (`"plantilla": "mascota"`; motor `engine/mascota.html`):
 - Historia: `voces` {nombre: {voz, tono, vel}}; `voz` por escena o lista, una por oración (grito, alegre, misterio, rapido); `bpm` 104; `musica_vol` 2.3; `mus: "cumbia"` (original, generada). La voz debe quedar unos 9 dB o más sobre la música.
-- Escena: `fondo` lima|noche|blanco|blaugrana|morado|fiesta, `entra: "rodando"` (solo la primera: llega como balón y le cae el sombrero), `pose` jarras|saludo|arriba|senala|senala_izq|encoger|camara|baile|sombrero, `cara` normal|picaro|sorpresa|feliz|duda|bravo, `suda`, `confeti` n, `resalta`, `x` `y` `s_` (tamaño), `golpes` [{s, at}] (sacudida), `firma` {s, at}.
+- Escena: `fondo` lima|noche|blanco|blaugrana|morado|fiesta, `entra: "rodando"` (solo la primera: llega como balón y le cae el sombrero), `pose` jarras|saludo|arriba|senala|senala_izq|encoger|camara|baile|sombrero|lentes (hace los lentes con las manos; 17 dic), `cara` normal|picaro|sorpresa|feliz|duda|bravo, `suda`, `confeti` n, `resalta`, `x` `y` `s_` (tamaño), `golpes` [{s, at}] (sacudida), `firma` {s, at}.
 - `acc` [{s, at, pose, cara, mira [x, y], salto px, gira vueltas, suda, x, y, s_}].
-- `graf` [{k, s, at | r, hasta, ya (visible desde el cuadro 0), x, y, z}]: `grande` {t, sub, c}, `cuenta` {de, a, pre, suf, sub}, `balones` {n}, `camisetas` {items [{t, p, c}], la primera va grande}, `carrera` {items [{t, v, c}], base 18 (valor que llena la barra; cámbialo con `base`)}, `trofeo`, `globo` {t, c}.
+- `graf` [{k, s, at | r, hasta, ya (visible desde el cuadro 0), x, y, z}]: `grande` {t, sub, c}, `cuenta` {de, a, pre, suf, sub}, `balones` {n}, `camisetas` {items [{t, p, c}], la primera va grande}, `carrera` {items [{t, v, c}], base 18 (valor que llena la barra; cámbialo con `base`)}, `trofeo`, `globo` {t, c}, `tarjeta` {c, t, x, y, z} (roja o amarilla; 17 dic).
 - Efectos: corneta, silbato, ovacion, pop, golpe, resbalon, sello, tick.
 - **Portada:** el cuadro 0 lleva el gancho en `grande` con `"ya": true, "r": 0`.
 - Para que el subtítulo no tape los gráficos: `"subY": 200` en la escena, y en las de cifra grande `y` 1240, `s_` .84 (16 dic).

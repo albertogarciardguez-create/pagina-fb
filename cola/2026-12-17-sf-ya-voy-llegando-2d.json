@@ -1,0 +1,31 @@
+{
+ "id": "2026-12-17-sf-ya-voy-llegando-2d",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-17-sf-ya-voy-llegando-2d.json",
+ "hora": "2026-12-17 20:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Comedia 2D",
+ "serie": "Deportivo La Cuota",
+ "franquicia": "Deportivo La Cuota",
+ "personaje": "Toño",
+ "episodio": 3,
+ "tema": "El que siempre «ya va llegando» (piloto SF-3)",
+ "objetivo": "retención y comentarios",
+ "puntaje_tema": 90,
+ "calidad": {
+  "total": 90,
+  "gancho": 19,
+  "retencion": 18,
+  "originalidad": 14,
+  "comico_emocional_o_informativo": 14,
+  "interaccion": 9,
+  "audiovisual": 8,
+  "monetizable": 8
+ },
+ "costo": "$0",
+ "experimento": "llamada cruzada entre dos lugares y un remate cada 2–3 s"
+}

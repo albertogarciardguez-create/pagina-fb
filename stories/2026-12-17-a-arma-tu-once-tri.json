@@ -1,0 +1,717 @@
+{
+ "id": "2026-12-17-a-arma-tu-once-tri",
+ "header": "ARMA TU ONCE · EL TRI EN MUNDIALES",
+ "voice": "em_alex",
+ "kind": "noticia",
+ "captionMode": "words",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "gancho": "¿Hugo o Borgetti?\n<em>Solo cabe uno</em>",
+ "scenes": [
+  {
+   "type": "once",
+   "gap": 0.08,
+   "say": "Un solo once del Tri… y aquí solo cabe uno: ¿Hugo Sánchez, o Borgetti?",
+   "captions": [
+    "Un <em>solo once</em>",
+    "del <em>Tri</em>…",
+    "y aquí",
+    "solo cabe <em>uno</em>:",
+    "¿<em>Hugo Sánchez</em>,",
+    "o <em>Borgetti</em>?"
+   ],
+   "speed": 1.14,
+   "jug": [
+    {
+     "ap": "¿?",
+     "c": "#151515",
+     "c2": "#C4F52B",
+     "rayas": false,
+     "xy": [
+      50,
+      92
+     ],
+     "at": 0.02
+    },
+    {
+     "ap": "SALCIDO",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": 0.065
+    },
+    {
+     "ap": "MORENO",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "xy": [
+      36,
+      69
+     ],
+     "at": 0.11
+    },
+    {
+     "ap": "R. MÁRQUEZ",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "xy": [
+      64,
+      69
+     ],
+     "at": 0.155
+    },
+    {
+     "ap": "C. SUÁREZ",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": 0.2
+    },
+    {
+     "ap": "GUARDADO",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": 0.245
+    },
+    {
+     "ap": "TORRADO",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": 0.29
+    },
+    {
+     "ap": "G. ASPE",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": 0.335
+    },
+    {
+     "ap": "MATADOR",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": 0.38
+    },
+    {
+     "ap": "¿?",
+     "c": "#151515",
+     "c2": "#C4F52B",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "CHICHARITO",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": 0.47
+    }
+   ],
+   "hl": [
+    9
+   ],
+   "hlAt": 0.0
+  },
+  {
+   "type": "compare",
+   "gap": 0.1,
+   "title": "EN MUNDIALES",
+   "left": "HUGO",
+   "right": "BORGETTI",
+   "rows": [
+    {
+     "label": "MUNDIALES",
+     "l": 3,
+     "r": 2
+    },
+    {
+     "label": "PARTIDOS",
+     "l": 8,
+     "r": 6
+    },
+    {
+     "label": "GOLES",
+     "l": 1,
+     "r": 2
+    }
+   ],
+   "speed": 1.14,
+   "say": "Ojo: Hugo jugó tres Mundiales y metió un gol. ¡Borgetti metió dos!",
+   "captions": [
+    "Ojo:",
+    "<em>Hugo</em> jugó",
+    "<em>3 Mundiales</em>",
+    "y metió <em>1 gol</em>.",
+    "¡<em>Borgetti</em>",
+    "metió <em>2</em>!"
+   ]
+  },
+  {
+   "type": "once",
+   "gap": 0.08,
+   "say": "Atrás: Salcido, Moreno, Claudio Suárez… y Rafa Márquez, con cinco Mundiales.",
+   "captions": [
+    "Atrás:",
+    "<em>Salcido</em>,",
+    "<em>Moreno</em>,",
+    "<em>Claudio Suárez</em>…",
+    "y <em>Rafa Márquez</em>,",
+    "con <em>5 Mundiales</em>."
+   ],
+   "speed": 1.14,
+   "jug": [
+    {
+     "ap": "¿?",
+     "c": "#151515",
+     "c2": "#C4F52B",
+     "rayas": false,
+     "xy": [
+      50,
+      92
+     ],
+     "at": -1
+    },
+    {
+     "ap": "SALCIDO",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "MORENO",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "xy": [
+      36,
+      69
+     ],
+     "at": -1
+    },
+    {
+     "ap": "R. MÁRQUEZ",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "xy": [
+      64,
+      69
+     ],
+     "at": -1
+    },
+    {
+     "ap": "C. SUÁREZ",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "GUARDADO",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "TORRADO",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "G. ASPE",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "MATADOR",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "¿?",
+     "c": "#151515",
+     "c2": "#C4F52B",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "CHICHARITO",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    }
+   ],
+   "hl": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "hlAt": 0.12
+  },
+  {
+   "type": "once",
+   "gap": 0.08,
+   "say": "Arriba, el Matador y Chicharito: cuatro goles cada uno.",
+   "captions": [
+    "Arriba,",
+    "el <em>Matador</em>",
+    "y <em>Chicharito</em>:",
+    "<em>4 goles</em>",
+    "cada uno."
+   ],
+   "speed": 1.14,
+   "jug": [
+    {
+     "ap": "¿?",
+     "c": "#151515",
+     "c2": "#C4F52B",
+     "rayas": false,
+     "xy": [
+      50,
+      92
+     ],
+     "at": -1
+    },
+    {
+     "ap": "SALCIDO",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "MORENO",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "xy": [
+      36,
+      69
+     ],
+     "at": -1
+    },
+    {
+     "ap": "R. MÁRQUEZ",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "xy": [
+      64,
+      69
+     ],
+     "at": -1
+    },
+    {
+     "ap": "C. SUÁREZ",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "GUARDADO",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "TORRADO",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "G. ASPE",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "MATADOR",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "¿?",
+     "c": "#151515",
+     "c2": "#C4F52B",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "CHICHARITO",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    }
+   ],
+   "hl": [
+    8,
+    10
+   ],
+   "hlAt": 0.08,
+   "contador": "4 GOLES CADA UNO EN MUNDIALES",
+   "contadorAt": 0.5
+  },
+  {
+   "type": "once",
+   "gap": 0.08,
+   "say": "Otra bronca, en la portería: ¿Campos… o Memo Ochoa?",
+   "captions": [
+    "Otra <em>bronca</em>,",
+    "en la <em>portería</em>:",
+    "¿<em>Campos</em>…",
+    "o <em>Memo Ochoa</em>?"
+   ],
+   "speed": 1.14,
+   "jug": [
+    {
+     "ap": "¿?",
+     "c": "#151515",
+     "c2": "#C4F52B",
+     "rayas": false,
+     "xy": [
+      50,
+      92
+     ],
+     "at": -1
+    },
+    {
+     "ap": "SALCIDO",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "MORENO",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "xy": [
+      36,
+      69
+     ],
+     "at": -1
+    },
+    {
+     "ap": "R. MÁRQUEZ",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "xy": [
+      64,
+      69
+     ],
+     "at": -1
+    },
+    {
+     "ap": "C. SUÁREZ",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "GUARDADO",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "TORRADO",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "G. ASPE",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "MATADOR",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "¿?",
+     "c": "#151515",
+     "c2": "#C4F52B",
+     "rayas": false,
+     "at": -1
+    },
+    {
+     "ap": "CHICHARITO",
+     "c": "#0B7A3B",
+     "c2": "#FFFFFF",
+     "rayas": false,
+     "at": -1
+    }
+   ],
+   "hl": [
+    0
+   ],
+   "hlAt": 0.05,
+   "contador": "¿CAMPOS U OCHOA?",
+   "contadorAt": 0.45
+  },
+  {
+   "type": "question",
+   "gap": 0.35,
+   "pre": "SOLO CABE UNO",
+   "q": "¿QUIÉN ES\nEL 9?",
+   "opts": [
+    "HUGO",
+    "BORGETTI"
+   ],
+   "speed": 1.12,
+   "say": "Ciérrame el once. El nueve del Tri: ¿Hugo, o Borgetti?",
+   "captions": [
+    "Ciérrame",
+    "el <em>once</em>.",
+    "El <em>9</em> del Tri:",
+    "¿<em>Hugo</em>,",
+    "o <em>Borgetti</em>?"
+   ]
+  }
+ ],
+ "post": "Un solo once del Tri en Mundiales… y en el 9 solo cabe uno.\n\nHugo Sánchez jugó tres Mundiales (ocho partidos) y metió un gol. Jared Borgetti jugó dos y metió dos, los dos en 2002: a Ecuador y a Italia.\n\nEl resto del once: Salcido, Moreno, Rafa Márquez y Claudio Suárez; Guardado, Torrado y García Aspe; el Matador y Chicharito.\n\n¿A quién pones de 9 y quién me faltó?",
+ "hashtags": [
+  "#SelecciónMexicana",
+  "#FútbolMexicano",
+  "#ElTri"
+ ],
+ "sources": [
+  "https://www.clarosports.com/futbol/mundial-2026/mundial-2026-ellos-son-todos-los-goleadores-de-mexico-en-copas-del-mundo-lista-completa/",
+  "https://futdados.com/mx/hugo-sanchez-en-los-mundiales/",
+  "https://futdados.com/mx/todos-los-goles-borgetti-seleccion-mexico/",
+  "https://futdados.com/mx/jugadores-mas-partidos-mexico-copa-del-mundo/",
+  "https://www.90min.com/es/posts/el-once-ideal-de-la-seleccion-mexicana-en-la-historia-de-los-mundiales",
+  "https://www.excelsior.com.mx/deportes/maximos-goleadores-mexico-mundiales-julian-quinones-une-cima"
+ ],
+ "redes_textos": {
+  "facebook": "Un solo once del Tri en Mundiales… y en el 9 solo cabe uno.\n\nHugo Sánchez jugó tres Mundiales (ocho partidos) y metió un gol. Jared Borgetti jugó dos y metió dos, los dos en 2002: a Ecuador y a Italia.\n\nEl resto del once: Salcido, Moreno, Rafa Márquez y Claudio Suárez; Guardado, Torrado y García Aspe; el Matador y Chicharito.\n\n¿A quién pones de 9 y quién me faltó?\n\n#SelecciónMexicana #FútbolMexicano #ElTri",
+  "tiktok": "Hugo: 3 Mundiales, 1 gol. Borgetti: 2 goles en uno solo. ¿Quién es tu 9? #seleccionmexicana #eltri #hugosanchez #borgetti"
+ },
+ "juego": {
+  "tipo": "once",
+  "n": 2,
+  "titulo": "Arma tu Once: el Tri en Mundiales",
+  "sub": "Leyendas de la Selección. Elige un jugador por posición… ¿más clásicos o más del siglo XXI?",
+  "pregunta": "¿A quién dejaste fuera?",
+  "clubes": {
+   "clasico": {
+    "t": "CLÁSICOS",
+    "c": "#0B7A3B",
+    "c2": "#FFFFFF",
+    "rayas": false,
+    "emoji": "🟢"
+   },
+   "moderno": {
+    "t": "SIGLO XXI",
+    "c": "#B3122B",
+    "c2": "#FFFFFF",
+    "rayas": false,
+    "emoji": "🔴"
+   }
+  },
+  "jugadores": [
+   {
+    "n": "Hugo Sánchez",
+    "ap": "HUGO",
+    "club": "clasico",
+    "pos": "DEL",
+    "dato": "Tres Mundiales; le marcó a Bélgica en 1986"
+   },
+   {
+    "n": "Luis \"Matador\" Hernández",
+    "ap": "MATADOR",
+    "club": "clasico",
+    "pos": "DEL",
+    "dato": "Cuatro goles en Francia 98"
+   },
+   {
+    "n": "Ricardo Peláez",
+    "ap": "PELÁEZ",
+    "club": "clasico",
+    "pos": "DEL",
+    "dato": "Dos goles en Mundiales"
+   },
+   {
+    "n": "Luis García",
+    "ap": "L. GARCÍA",
+    "club": "clasico",
+    "pos": "DEL",
+    "dato": "Dos goles en Mundiales"
+   },
+   {
+    "n": "Jared Borgetti",
+    "ap": "BORGETTI",
+    "club": "moderno",
+    "pos": "DEL",
+    "dato": "Goles a Ecuador e Italia en 2002"
+   },
+   {
+    "n": "Javier \"Chicharito\" Hernández",
+    "ap": "CHICHARITO",
+    "club": "moderno",
+    "pos": "DEL",
+    "dato": "Goles en 2010, 2014 y 2018"
+   },
+   {
+    "n": "Raúl Jiménez",
+    "ap": "RAÚL",
+    "club": "moderno",
+    "pos": "DEL",
+    "dato": "Tres goles en el Mundial 2026"
+   },
+   {
+    "n": "Julián Quiñones",
+    "ap": "QUIÑONES",
+    "club": "moderno",
+    "pos": "DEL",
+    "dato": "Cuatro goles en el Mundial 2026"
+   },
+   {
+    "n": "Omar Bravo",
+    "ap": "BRAVO",
+    "club": "moderno",
+    "pos": "DEL",
+    "dato": "Dos goles en Mundiales"
+   },
+   {
+    "n": "Alberto García Aspe",
+    "ap": "G. ASPE",
+    "club": "clasico",
+    "pos": "MED",
+    "dato": "Goles a Bulgaria 94 y Bélgica 98"
+   },
+   {
+    "n": "Manuel Negrete",
+    "ap": "NEGRETE",
+    "club": "clasico",
+    "pos": "MED",
+    "dato": "Un gol en Mundiales"
+   },
+   {
+    "n": "Marcelino Bernal",
+    "ap": "BERNAL",
+    "club": "clasico",
+    "pos": "MED",
+    "dato": "Un gol en Mundiales"
+   },
+   {
+    "n": "Andrés Guardado",
+    "ap": "GUARDADO",
+    "club": "moderno",
+    "pos": "MED",
+    "dato": "Cinco Mundiales, 2006 a 2022"
+   },
+   {
+    "n": "Gerardo Torrado",
+    "ap": "TORRADO",
+    "club": "moderno",
+    "pos": "MED",
+    "dato": "Le marcó a Ecuador en 2002"
+   },
+   {
+    "n": "Sinha",
+    "ap": "SINHA",
+    "club": "moderno",
+    "pos": "MED",
+    "dato": "Un gol en Mundiales"
+   },
+   {
+    "n": "Claudio Suárez",
+    "ap": "C. SUÁREZ",
+    "club": "clasico",
+    "pos": "DEF",
+    "dato": "Mundiales 1994, 1998 y 2006"
+   },
+   {
+    "n": "Fernando Quirarte",
+    "ap": "QUIRARTE",
+    "club": "clasico",
+    "pos": "DEF",
+    "dato": "Dos goles en Mundiales"
+   },
+   {
+    "n": "Raúl Servín",
+    "ap": "SERVÍN",
+    "club": "clasico",
+    "pos": "DEF",
+    "dato": "Un gol en Mundiales"
+   },
+   {
+    "n": "Rafael Márquez",
+    "ap": "R. MÁRQUEZ",
+    "club": "moderno",
+    "pos": "DEF",
+    "dato": "Cinco Mundiales y 19 partidos"
+   },
+   {
+    "n": "Carlos Salcido",
+    "ap": "SALCIDO",
+    "club": "moderno",
+    "pos": "DEF",
+    "dato": "Mundiales 2006, 2010 y 2014"
+   },
+   {
+    "n": "Héctor Moreno",
+    "ap": "MORENO",
+    "club": "moderno",
+    "pos": "DEF",
+    "dato": "12 partidos en cuatro Mundiales"
+   },
+   {
+    "n": "Jesús Gallardo",
+    "ap": "GALLARDO",
+    "club": "moderno",
+    "pos": "DEF",
+    "dato": "Mundiales 2018, 2022 y 2026"
+   },
+   {
+    "n": "Jorge Campos",
+    "ap": "CAMPOS",
+    "club": "clasico",
+    "pos": "POR",
+    "dato": "Tres Mundiales, dos como titular"
+   },
+   {
+    "n": "Guillermo Ochoa",
+    "ap": "OCHOA",
+    "club": "moderno",
+    "pos": "POR",
+    "dato": "Convocado a seis Mundiales"
+   }
+  ]
+ }
+}

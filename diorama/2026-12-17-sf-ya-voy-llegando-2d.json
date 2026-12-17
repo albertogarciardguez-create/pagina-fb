@@ -1,0 +1,1188 @@
+{
+ "id": "2026-12-17-sf-ya-voy-llegando-2d",
+ "titulo": "El que siempre «ya va llegando»",
+ "serie": "Deportivo La Cuota",
+ "episodio": 3,
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "acento": "#C4F52B",
+ "elenco": "la-cuota",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.1,
+ "pausaFrase": 0.18,
+ "pausaEscena": 0.3,
+ "inicio": 0.15,
+ "cola": 1.8,
+ "gancho": "«Ya voy\n<em>llegando</em>»",
+ "gancho_dur": 1.9,
+ "nota": "Piloto SF-3 del Mandato 3.0 (Toño). Comedia original con personajes ficticios: sin jugadores, clubes ni marcas reales.",
+ "post": "«Ya voy llegando», dijo. Estaba en toalla.\n\nToño nunca ha visto un primer tiempo completo. Cuando llega, el partido ya va en el minuto 20, el marcador ya va feo y todavía entra sin calentar.\n\n¿A qué minuto llega el de tu equipo?",
+ "sources": [],
+ "hashtags": [
+  "#FutbolAmateur",
+  "#FutbolLlanero",
+  "#Futbol7",
+  "#DeportivoLaCuota"
+ ],
+ "redes_textos": {
+  "facebook": "«Ya voy llegando», dijo. Estaba en toalla.\n\nToño nunca ha visto un primer tiempo completo. Cuando llega, el partido ya va en el minuto 20, el marcador ya va feo y todavía entra sin calentar.\n\n¿A qué minuto llega el de tu equipo?\n\n#FutbolAmateur #FutbolLlanero #Futbol7 #DeportivoLaCuota",
+  "tiktok": "«Ya voy llegando»… y estaba en toalla 🧼 ¿A qué minuto llega el de tu equipo? #futbolamateur #futbolllanero #humorfutbolero #impuntual"
+ },
+ "scenes": [
+  {
+   "say": "¡Ya voy llegando! ¡Dos minutos!",
+   "voz": "tono",
+   "fondo": "bano",
+   "vineta": 0.22,
+   "trans": "corte",
+   "mus": "comedia",
+   "nivel": 1,
+   "subY": 1580,
+   "subFondo": true,
+   "resalta": [
+    "llegando",
+    "dos"
+   ],
+   "cam": {
+    "x": 690,
+    "y": 960,
+    "z": 1.9
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.5,
+     "cam": {
+      "x": 800,
+      "y": 1080,
+      "z": 1.18
+     },
+     "dur": 0.4
+    }
+   ],
+   "actores": [
+    {
+     "id": "t",
+     "p": "tono",
+     "cambia": {
+      "toalla": "#F4F1EA",
+      "ropa": {
+       "t": "playera",
+       "c": "#E9B48C",
+       "c2": "#E9B48C"
+      },
+      "medias": "#E9B48C",
+      "pantalon": {
+       "c": "#E9B48C",
+       "corto": true
+      },
+      "zapatos": "#3BA9FF",
+      "zapatoI": "#3BA9FF"
+     },
+     "x": 660,
+     "y": 1530,
+     "pose": {
+      "ad": [
+       0.5,
+       2.85
+      ],
+      "ai": [
+       0.12,
+       0.08
+      ],
+      "hd": 0.1
+     },
+     "obj": "telefono",
+     "cara": "muyfeliz",
+     "mira": [
+      0.4,
+      -0.2
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "salto": 40
+      },
+      {
+       "s": 1,
+       "at": 0.1,
+       "cara": "preocupado",
+       "mira": [
+        -0.7,
+        0.5
+       ]
+      },
+      {
+       "s": 1,
+       "at": 0.6,
+       "cara": "muyfeliz",
+       "mira": [
+        0,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "gota",
+     "x": 600,
+     "y": 1120,
+     "capa": "frente"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "agua",
+     "s": 0,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "resbalon",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ],
+   "gap": 0.15
+  },
+  {
+   "say": "¿Ya vienes en camino, Toño?",
+   "voz": "chuy",
+   "fondo": "llano",
+   "vineta": 0.22,
+   "trans": "corte",
+   "mus": "comedia",
+   "ambiente": "llano",
+   "fondoOpc": {
+    "luz": "dia",
+    "solX": 220
+   },
+   "resalta": [
+    "camino"
+   ],
+   "cam": {
+    "x": 520,
+    "y": 1090,
+    "z": 1.4
+   },
+   "cam2": {
+    "x": 480,
+    "y": 1070,
+    "z": 1.7
+   },
+   "actores": [
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 860,
+     "y": 1400,
+     "esc": 0.75,
+     "z": -2,
+     "pose": "relajado",
+     "cara": "cansado",
+     "mira": [
+      -0.6,
+      0
+     ]
+    },
+    {
+     "id": "c",
+     "p": "chuy",
+     "x": 470,
+     "y": 1530,
+     "pose": {
+      "ad": [
+       0.5,
+       2.85
+      ],
+      "ai": [
+       0.12,
+       0.08
+      ],
+      "hd": 0.1
+     },
+     "obj": "telefono",
+     "objI": "libreta",
+     "cara": "determinado",
+     "mira": [
+      0.5,
+      0
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "cara": "enojado"
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "MINUTO 1 · 0-0",
+     "s": 0,
+     "at": 0,
+     "x": 520,
+     "y": 1655,
+     "size": 44
+    }
+   ],
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 0,
+     "at": 0,
+     "g": 0.5
+    }
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "¡En la gasolinera! ¡Hay un tráfico, Don Chuy!",
+   "voz": "tono",
+   "fondo": "bano",
+   "vineta": 0.22,
+   "trans": "corte",
+   "mus": "comedia",
+   "resalta": [
+    "gasolinera",
+    "tráfico"
+   ],
+   "cam": {
+    "x": 800,
+    "y": 1080,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 730,
+    "y": 1020,
+    "z": 1.7
+   },
+   "actores": [
+    {
+     "id": "t",
+     "p": "tono",
+     "cambia": {
+      "toalla": "#F4F1EA",
+      "ropa": {
+       "t": "playera",
+       "c": "#E9B48C",
+       "c2": "#E9B48C"
+      },
+      "medias": "#E9B48C",
+      "pantalon": {
+       "c": "#E9B48C",
+       "corto": true
+      },
+      "zapatos": "#3BA9FF",
+      "zapatoI": "#3BA9FF"
+     },
+     "x": 660,
+     "y": 1530,
+     "pose": {
+      "ad": [
+       0.5,
+       2.85
+      ],
+      "ai": [
+       0.12,
+       0.08
+      ],
+      "hd": 0.1
+     },
+     "obj": "telefono",
+     "cara": "preocupado",
+     "mira": [
+      -0.5,
+      0
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.4,
+       "cara": "feliz",
+       "mira": [
+        0.7,
+        0
+       ]
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "cara": "grito",
+       "mira": [
+        0,
+        -0.5
+       ],
+       "pose": {
+        "ad": [
+         0.5,
+         2.85
+        ],
+        "ai": [
+         2.4,
+         0.4
+        ],
+        "hd": 0.1
+       },
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "agua",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.5
+    }
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Se oye… la regadera.",
+   "voz": "chuy",
+   "fondo": "llano",
+   "vineta": 0.22,
+   "trans": "corte",
+   "mus": "comedia",
+   "ambiente": "llano",
+   "fondoOpc": {
+    "luz": "dia",
+    "solX": 220
+   },
+   "corte": true,
+   "resalta": [
+    "regadera"
+   ],
+   "cam": {
+    "x": 480,
+    "y": 1080,
+    "z": 1.8
+   },
+   "cam2": {
+    "x": 480,
+    "y": 1060,
+    "z": 2.15
+   },
+   "actores": [
+    {
+     "id": "c",
+     "p": "chuy",
+     "x": 470,
+     "y": 1530,
+     "pose": {
+      "ad": [
+       0.5,
+       2.85
+      ],
+      "ai": [
+       0.12,
+       0.08
+      ],
+      "hd": 0.1
+     },
+     "obj": "telefono",
+     "objI": "libreta",
+     "cara": "neutral",
+     "mira": [
+      0,
+      0
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "cara": "enojado",
+       "mira": [
+        0.5,
+        0.2
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "agua",
+     "s": 0,
+     "at": 0,
+     "g": 0.35
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "¡Es que… está lloviendo!",
+   "voz": "tono",
+   "fondo": "bano",
+   "vineta": 0.22,
+   "trans": "corte",
+   "mus": "comedia",
+   "resalta": [
+    "lloviendo"
+   ],
+   "cam": {
+    "x": 690,
+    "y": 1010,
+    "z": 1.9
+   },
+   "cam2": {
+    "x": 850,
+    "y": 960,
+    "z": 1.35
+   },
+   "actores": [
+    {
+     "id": "t",
+     "p": "tono",
+     "cambia": {
+      "toalla": "#F4F1EA",
+      "ropa": {
+       "t": "playera",
+       "c": "#E9B48C",
+       "c2": "#E9B48C"
+      },
+      "medias": "#E9B48C",
+      "pantalon": {
+       "c": "#E9B48C",
+       "corto": true
+      },
+      "zapatos": "#3BA9FF",
+      "zapatoI": "#3BA9FF"
+     },
+     "x": 660,
+     "y": 1530,
+     "pose": {
+      "ad": [
+       0.5,
+       2.85
+      ],
+      "ai": [
+       0.12,
+       0.08
+      ],
+      "hd": 0.1
+     },
+     "obj": "telefono",
+     "cara": "asustado",
+     "mira": [
+      0.8,
+      -0.3
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.45,
+       "cara": "muyfeliz",
+       "mira": [
+        0,
+        0
+       ],
+       "salto": 25
+      }
+     ]
+    }
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "¿Lloviendo? ¿En Juárez?",
+   "voz": "tacho",
+   "fondo": "llano",
+   "vineta": 0.22,
+   "trans": "corte",
+   "mus": "no",
+   "ambiente": "llano",
+   "fondoOpc": {
+    "luz": "dia",
+    "solX": 700
+   },
+   "resalta": [
+    "juárez"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1060,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 520,
+    "y": 900,
+    "z": 1.35
+   },
+   "actores": [
+    {
+     "id": "c",
+     "p": "chuy",
+     "x": 770,
+     "y": 1530,
+     "pose": "relajado",
+     "obj": "telefono",
+     "cara": "cansado",
+     "mira": [
+      -0.5,
+      -0.8
+     ]
+    },
+    {
+     "id": "t",
+     "p": "tacho",
+     "x": 390,
+     "y": 1530,
+     "pose": "relajado",
+     "cara": "neutral",
+     "mira": [
+      0.2,
+      -1
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "pose": "brazos_cruzados",
+       "cara": "enojado",
+       "dur": 0.25
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "rodadora",
+     "x": -150,
+     "y": 1420,
+     "mov": {
+      "s": 1,
+      "at": 0,
+      "x": 1350,
+      "dur": 2.2,
+      "lineal": true
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "k": "grillos",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.9
+    }
+   ],
+   "gap": 0.85
+  },
+  {
+   "say": "¡Ya llegué! ¿Ya empezó?",
+   "voz": "tono",
+   "fondo": "llano",
+   "vineta": 0.22,
+   "trans": "fundido",
+   "mus": "comedia",
+   "ambiente": "llano",
+   "fondoOpc": {
+    "luz": "tarde"
+   },
+   "resalta": [
+    "llegué",
+    "empezó"
+   ],
+   "cam": {
+    "x": 360,
+    "y": 1120,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1130,
+    "z": 1.4
+   },
+   "actores": [
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 930,
+     "y": 1400,
+     "esc": 0.8,
+     "z": -2,
+     "pose": "brazos_cruzados",
+     "cara": "cansado",
+     "mira": [
+      -0.8,
+      0
+     ]
+    },
+    {
+     "id": "t",
+     "p": "tono",
+     "x": -80,
+     "y": 1530,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "obj": "taco",
+     "cara": "muyfeliz",
+     "acc": [
+      {
+       "r": 0.0,
+       "x": 560,
+       "corre": true,
+       "dur": 1.15
+      },
+      {
+       "s": 0,
+       "at": 1.0,
+       "v": 0,
+       "pose": "celebrar",
+       "salto": 60,
+       "dur": 0.25
+      },
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "encoger",
+       "mira": [
+        0.7,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "polvo",
+     "x": 240,
+     "y": 1540,
+     "r": 0.5,
+     "radio": 130
+    }
+   ],
+   "chips": [
+    {
+     "t": "MINUTO 20 · 0-3",
+     "s": 0,
+     "at": 0,
+     "x": 540,
+     "y": 1655,
+     "size": 46,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 0,
+     "at": 0,
+     "g": 0.4
+    }
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Vamos cero a tres.",
+   "voz": "kevin",
+   "fondo": "llano",
+   "vineta": 0.22,
+   "trans": "corte",
+   "mus": "comedia",
+   "ambiente": "llano",
+   "fondoOpc": {
+    "luz": "tarde",
+    "porteriaX": 700
+   },
+   "corte": true,
+   "resalta": [
+    "cero",
+    "tres"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1090,
+    "z": 1.8
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1080,
+    "z": 2.0
+   },
+   "actores": [
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 540,
+     "y": 1530,
+     "pose": "relajado",
+     "cara": "cansado",
+     "mira": [
+      0,
+      0
+     ]
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "¡Tranquilos! ¡Ya llegó el refuerzo!",
+   "voz": "tono",
+   "fondo": "llano",
+   "vineta": 0.22,
+   "trans": "corte",
+   "mus": "comedia",
+   "ambiente": "llano",
+   "fondoOpc": {
+    "luz": "tarde",
+    "porteriaX": 930
+   },
+   "resalta": [
+    "tranquilos",
+    "refuerzo"
+   ],
+   "cam": {
+    "x": 480,
+    "y": 1100,
+    "z": 1.35
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.75,
+     "cam": {
+      "x": 720,
+      "y": 1120,
+      "z": 1.35
+     },
+     "dur": 0.35
+    }
+   ],
+   "actores": [
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 930,
+     "y": 1400,
+     "esc": 0.8,
+     "z": -2,
+     "pose": "portero_listo",
+     "cara": "neutral",
+     "mira": [
+      -0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.95,
+       "pose": "manos_cabeza",
+       "cara": "grito",
+       "dur": 0.15
+      }
+     ]
+    },
+    {
+     "id": "t",
+     "p": "tono",
+     "x": 330,
+     "y": 1530,
+     "v": 0,
+     "dir": 1,
+     "pose": "jarras",
+     "cara": "muyfeliz",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "pose": "puno",
+       "dur": 0.2
+      },
+      {
+       "s": 1,
+       "at": 0.55,
+       "v": 1,
+       "pose": "carrera_tiro",
+       "dur": 0.15
+      },
+      {
+       "s": 1,
+       "at": 0.78,
+       "pose": "patear",
+       "dur": 0.1
+      },
+      {
+       "s": 1,
+       "at": 1.3,
+       "pose": "celebrar",
+       "v": 0,
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "balon",
+     "x": 455,
+     "y": 1535,
+     "radio": 26,
+     "capa": "frente",
+     "mov": {
+      "s": 1,
+      "at": 0.82,
+      "x": 835,
+      "y": 1030,
+      "dur": 0.45,
+      "lineal": true
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 1,
+     "at": 0.82,
+     "g": 0.9
+    },
+    {
+     "k": "ovacion",
+     "s": 1,
+     "at": 1.05,
+     "g": 0.2
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "say": "Esa… era la nuestra.",
+   "voz": "tacho",
+   "fondo": "llano",
+   "vineta": 0.22,
+   "trans": "corte",
+   "mus": "no",
+   "ambiente": "llano",
+   "fondoOpc": {
+    "luz": "tarde",
+    "solX": 220
+   },
+   "resalta": [
+    "nuestra"
+   ],
+   "cam": {
+    "x": 470,
+    "y": 1080,
+    "z": 1.8
+   },
+   "cam2": {
+    "x": 470,
+    "y": 1065,
+    "z": 2.1
+   },
+   "actores": [
+    {
+     "id": "t",
+     "p": "tacho",
+     "x": 470,
+     "y": 1530,
+     "pose": "brazos_cruzados",
+     "cara": "neutral",
+     "mira": [
+      0.3,
+      0
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "mira": [
+        0,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "0-4",
+     "s": 0,
+     "at": 0.1,
+     "x": 470,
+     "y": 1655,
+     "size": 64,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "grillos",
+     "s": 0,
+     "at": 0.8,
+     "g": 0.9
+    }
+   ],
+   "gap": 0.7
+  },
+  {
+   "say": "Bueno… ¡ya calenté! Ahora sí.",
+   "voz": "tono",
+   "fondo": "llano",
+   "vineta": 0.22,
+   "trans": "corte",
+   "mus": "comedia",
+   "ambiente": "llano",
+   "fondoOpc": {
+    "luz": "tarde"
+   },
+   "resalta": [
+    "calenté",
+    "ahora"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1080,
+    "z": 1.7
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1070,
+    "z": 1.9
+   },
+   "actores": [
+    {
+     "id": "t",
+     "p": "tono",
+     "x": 560,
+     "y": 1530,
+     "pose": "encoger",
+     "cara": "feliz",
+     "mira": [
+      -0.5,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "pose": "puno",
+       "cara": "muyfeliz",
+       "salto": 40,
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "El retardo son cincuenta pesos.",
+   "voz": "chuy",
+   "fondo": "llano",
+   "vineta": 0.22,
+   "trans": "corte",
+   "mus": "comedia",
+   "ambiente": "llano",
+   "fondoOpc": {
+    "luz": "tarde",
+    "solX": 220
+   },
+   "resalta": [
+    "retardo",
+    "cincuenta"
+   ],
+   "cam": {
+    "x": 500,
+    "y": 1090,
+    "z": 1.5
+   },
+   "cam2": {
+    "x": 440,
+    "y": 1070,
+    "z": 1.8
+   },
+   "actores": [
+    {
+     "id": "t",
+     "p": "tono",
+     "x": 730,
+     "y": 1530,
+     "pose": "relajado",
+     "cara": "feliz",
+     "mira": [
+      -0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "cara": "asustado"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "p": "chuy",
+     "x": 390,
+     "y": 1530,
+     "pose": "anotar",
+     "obj": "libreta",
+     "cara": "concentrado",
+     "mira": [
+      0,
+      0.8
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "mira": [
+        0.8,
+        0
+       ],
+       "cara": "determinado"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.8
+    }
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Te los paso en la quincena. ¡Oye! ¡Esa es mía!",
+   "voz": [
+    "tono",
+    "brayan",
+    "brayan"
+   ],
+   "fondo": "llano",
+   "vineta": 0.22,
+   "trans": "corte",
+   "mus": "comedia",
+   "ambiente": "llano",
+   "fondoOpc": {
+    "luz": "tarde",
+    "solX": 220
+   },
+   "resalta": [
+    "quincena",
+    "mía"
+   ],
+   "cam": {
+    "x": 620,
+    "y": 1080,
+    "z": 1.7
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0,
+     "cam": {
+      "x": 640,
+      "y": 1100,
+      "z": 1.35
+     },
+     "dur": 0.2
+    }
+   ],
+   "actores": [
+    {
+     "id": "t",
+     "p": "tono",
+     "x": 560,
+     "y": 1530,
+     "pose": "encoger",
+     "cara": "muyfeliz",
+     "mira": [
+      -0.7,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "mira": [
+        0.8,
+        0
+       ],
+       "cara": "sorpresa"
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "p": "chuy",
+     "x": 270,
+     "y": 1540,
+     "pose": "anotar",
+     "obj": "libreta",
+     "cara": "cansado",
+     "mira": [
+      0.7,
+      0
+     ]
+    },
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 1350,
+     "y": 1530,
+     "v": 0,
+     "pose": "reclamar",
+     "cara": "enojado",
+     "mira": [
+      -0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "x": 860,
+       "dur": 0.3,
+       "corre": true
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "sello",
+     "s": 2,
+     "at": 0.9,
+     "g": 0.7
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿A qué minuto llega el de tu equipo?",
+   "voz": "beto",
+   "q": [
+    "¿A qué minuto llega",
+    "el de tu equipo?"
+   ],
+   "mus": "comedia",
+   "vineta": 0.22
+  }
+ ]
+}
