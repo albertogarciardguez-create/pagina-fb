@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1655363858916942",
+   "url": "https://www.facebook.com/reel/1655363858916942",
+   "programado": true,
+   "via": "windsor",
+   "fecha": "2026-12-17 09:20"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-17-sf-mascota-cancelo.mp4",
- "actualizado": "2026-12-17 09:14"
+ "actualizado": "2026-12-17 09:14",
+ "estado": "completo"
 }

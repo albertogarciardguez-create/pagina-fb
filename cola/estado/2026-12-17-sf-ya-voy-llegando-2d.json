@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "2553509695138357",
+   "url": "https://www.facebook.com/reel/2553509695138357",
+   "programado": true,
+   "via": "windsor",
+   "fecha": "2026-12-17 09:20"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-17-sf-ya-voy-llegando-2d.mp4",
- "actualizado": "2026-12-17 09:16"
+ "actualizado": "2026-12-17 09:16",
+ "estado": "completo"
 }
