@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-17-ir-rowling-puerta-trece",
+ "pagina": "impulsoreal",
+ "motor": "plastilina",
+ "historia": "plastilina/2026-12-17-ir-rowling-puerta-trece.json",
+ "hora": "2026-12-17 19:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel plastilina 3D",
+ "serie": "Historias que parecen inventadas",
+ "modelo": "A minidocumental",
+ "tema": "J. K. Rowling: doce rechazos y la puerta número trece",
+ "titulo": "12 editoriales rechazaron Harry Potter… y una niña de 8 años lo cambió todo #Shorts",
+ "texto": "Doce editoriales le dijeron que no… la trece le cambió la vida.\n\nJ. K. Rowling escribió el primer Harry Potter en cafés de Edimburgo, como mamá sola y con apoyo del gobierno. La versión más conocida habla de doce rechazos; Nigel Newton, de Bloomsbury, cuenta ocho. Lo que cambió todo fue que él le dio unas páginas a su hija de ocho años. El adelanto fue de 2,500 libras. Hoy la saga pasa de 500 millones de libros.\n\n¿Tú habrías tocado la puerta número trece?\n\nRecreación en animación de plastilina 3D.\n\n#Historias #JKRowling #Perseverancia",
+ "redes_textos": {
+  "tiktok": "12 editoriales le dijeron que no a J. K. Rowling. Una niña de 8 años lo cambió todo. ¿Tú habrías tocado la puerta 13? #Historias #JKRowling #Perseverancia",
+  "youtube": {
+   "titulo": "12 editoriales rechazaron Harry Potter… y una niña de 8 años lo cambió todo #Shorts",
+   "descripcion": "J. K. Rowling escribía en cafés de Edimburgo mientras su bebé dormía. La versión más conocida habla de doce rechazos; el editor de Bloomsbury cuenta ocho. La opinión de una niña decidió la historia.\n\nRecreación en animación de plastilina 3D.\n\n#JKRowling #HarryPotter #Historias"
+  }
+ },
+ "gancho": "Doce editoriales le dijeron que no… la trece le cambió la vida.",
+ "duracion_s": 58,
+ "estilo": "plastilina 3D documental",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 13,
+  "valor": 13,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 88,
+  "evaluador": "autoevaluación del agente, con cuadros del MP4 final"
+ },
+ "experimento": "primer reel de IR publicado por Windsor",
+ "solo_render": true
+}
