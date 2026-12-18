@@ -1,5 +1,25 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1474841184768973",
+   "url": "https://www.facebook.com/1474841184768973",
+   "post_id": "148464441688589_122276552534101860",
+   "programado": true,
+   "hora": "2026-12-18 16:00",
+   "via": "windsor"
+  },
+  "youtube": {
+   "omitido": "faltan secretos: IR_YT_REFRESH"
+  },
+  "tiktok": {
+   "omitido": "faltan secretos: IR_TIKTOK_REFRESH"
+  },
+  "instagram": {
+   "omitido": "faltan secretos: IR_IG_ID"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-18-ir-banxico-tarjeta.mp4",
- "actualizado": "2026-12-18 07:33"
+ "actualizado": "2026-12-18 07:50",
+ "estado": "completo"
 }
