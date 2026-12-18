@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-18-ir-santa-claus",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-18-ir-santa-claus.json",
+ "hora": "2026-12-18 12:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Historias que parecen inventadas",
+ "modelo": "A minidocumental",
+ "tema": "Quién vistió de rojo a Santa Claus: San Nicolás, los dibujos del siglo XIX y el mito de Coca-Cola",
+ "titulo": "Coca-Cola NO vistió de rojo a Santa Claus: la historia real #Shorts",
+ "texto": "Te dijeron que Coca-Cola vistió de rojo a Santa Claus… y no es cierto.\n\nEn 1868 ya aparecía de rojo en un anuncio de dulces, y ese refresco nació hasta 1886.\n\nLa historia es más larga: un obispo, San Nicolás, cuya leyenda llegó a Nueva York con familias holandesas; un poema de 1823 que le puso trineo y renos; y Thomas Nast, caricaturista que publicó 33 dibujos suyos en Harper's Weekly a partir de 1863, primero con estrellas en el saco y años después de rojo.\n\n¿Y la marca? En 1931 le encargó al ilustrador Haddon Sundblom un Santa alegre y bonachón. No lo inventó: lo hizo famoso en el mundo.\n\nEn tu casa, ¿quién llega: Santa o el Niño Dios?\n\nIlustración animada con voz generada con IA.\n\n#Navidad #SantaClaus #Historia",
+ "redes_textos": {
+  "tiktok": "Santa ya vestía de rojo en 1868… y Coca-Cola nació hasta 1886. En tu casa, ¿quién llega: Santa o el Niño Dios? #Navidad #SantaClaus #Historia",
+  "youtube": {
+   "titulo": "Coca-Cola NO vistió de rojo a Santa Claus: la historia real #Shorts",
+   "descripcion": "De San Nicolás al poema de 1823, los dibujos de Thomas Nast y la campaña de 1931: quién le puso a Santa el traje rojo y qué hizo de verdad la marca.\n\nFuentes: Smithsonian Magazine, The Ferret, History.com y The Coca-Cola Company. Voz generada con IA.\n\n#Navidad #SantaClaus #Historia"
+  }
+ },
+ "gancho": "Te dijeron que Coca-Cola vistió de rojo a Santa Claus… y no es cierto.",
+ "duracion_s": 49,
+ "estilo": "cómic, presentador con estampas animadas",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 14,
+  "valor": 13,
+  "interaccion": 10,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 90,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "mito navideño desmentido con fechas",
+ "solo_render": true
+}

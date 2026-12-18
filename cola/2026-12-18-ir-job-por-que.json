@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-18-ir-job-por-que",
+ "pagina": "impulsoreal",
+ "motor": "plastilina",
+ "historia": "plastilina/2026-12-18-ir-job-por-que.json",
+ "hora": "2026-12-18 19:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel plastilina 3D",
+ "serie": "Historias que nos hacen reflexionar",
+ "modelo": "B cortometraje emocional",
+ "tema": "Job: por qué sufres si hiciste todo bien",
+ "titulo": "¿Por qué sufres si hiciste todo bien? La historia de Job #Shorts",
+ "texto": "¿Por qué sufres, si hiciste todo bien?\n\nHace más de dos mil años, un libro se atrevió a preguntarlo. Según el relato, Job era un hombre bueno y en un solo día lo perdió todo. Tres amigos se sentaron con él siete días en silencio… y cuando hablaron, lo culparon. Dios responde desde un torbellino, pero no le explica por qué. A quienes regaña es a los amigos: dice que Job, el que preguntó, fue quien habló bien (Job 42, 7).\n\nTal vez preguntar no es falta de fe.\n\n¿Alguna vez le preguntaste a Dios por qué?\n\nRecreación en animación de plastilina 3D.\n\n#Fe #Job #Reflexion",
+ "redes_textos": {
+  "tiktok": "Job lo perdió todo en un día y preguntó por qué. ¿Alguna vez le preguntaste a Dios por qué? #Fe #Job #Reflexion",
+  "youtube": {
+   "titulo": "¿Por qué sufres si hiciste todo bien? La historia de Job #Shorts",
+   "descripcion": "Job lo perdió todo en un solo día. Sus amigos lo culparon; él preguntó por qué. Lo que Dios le responde, y a quién regaña, sorprende (Job 42, 7).\n\nRecreación en animación de plastilina 3D. Fuentes: libro de Job; World History Encyclopedia; My Jewish Learning.\n\n#Job #Fe #Reflexion"
+  }
+ },
+ "gancho": "¿Por qué sufres si hiciste todo bien?",
+ "duracion_s": 52,
+ "estilo": "plastilina 3D documental",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 13,
+  "valor": 13,
+  "interaccion": 10,
+  "audiovisual": 9,
+  "monetizable": 8,
+  "total": 88,
+  "evaluador": "autoevaluación del agente, con cuadros del MP4 final"
+ },
+ "experimento": "plastilina, pregunta emocional en el segundo 0",
+ "solo_render": true
+}

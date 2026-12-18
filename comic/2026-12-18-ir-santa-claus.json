@@ -1,0 +1,831 @@
+{
+ "id": "2026-12-18-ir-santa-claus",
+ "titulo": "Coca-Cola no vistió de rojo a Santa Claus",
+ "categoria": "Historias que parecen inventadas",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+12%",
+ "edge_tono": "+2Hz",
+ "cola": 1.4,
+ "scenes": [
+  {
+   "say": "Te dijeron que Coca-Cola vistió de rojo a Santa Claus… y no es cierto.",
+   "fondo": [
+    "#F4EAD5",
+    "#D8392B"
+   ],
+   "rayos": true,
+   "x": 275,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "t": "¿QUIÉN LO VISTIÓ\nDE ROJO?",
+     "x": 540,
+     "y": -1385,
+     "tam": 118,
+     "r": -0.4,
+     "rot": -0.03,
+     "c": "#F8C53A"
+    },
+    {
+     "k": "santa",
+     "id": "s",
+     "x": 790,
+     "esc": 1.5,
+     "r": -0.3,
+     "traje": "rojo",
+     "saluda": true
+    },
+    {
+     "k": "sello",
+     "t": "MITO",
+     "x": 800,
+     "y": -960,
+     "tam": 170,
+     "capa": "frente",
+     "p": "cierto",
+     "d": -0.25
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "abre_der",
+     "cara": "duda",
+     "yaw": 0.8,
+     "dur": 0.3
+    },
+    {
+     "p": "Santa",
+     "d": 0,
+     "g": "senala_der",
+     "cara": "picaro",
+     "yaw": 0.85
+    },
+    {
+     "p": "no",
+     "d": -0.1,
+     "g": "para",
+     "cara": "enfasis",
+     "yaw": 0.2
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 570,
+     "y": 930,
+     "z": 1.05,
+     "p": "no",
+     "d": -0.1,
+     "dur": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "r": 0.05,
+     "g": 0.8
+    },
+    {
+     "k": "campana",
+     "p": "Santa",
+     "d": 0,
+     "g": 0.5
+    },
+    {
+     "k": "sello",
+     "p": "cierto",
+     "d": -0.1
+    }
+   ]
+  },
+  {
+   "say": "En mil ochocientos sesenta y ocho ya salía de rojo en un anuncio de dulces. ¡Y ese refresco nació hasta mil ochocientos ochenta y seis!",
+   "fondo": [
+    "#F4EAD5",
+    "#F8C53A"
+   ],
+   "x": 255,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "marco",
+     "id": "m",
+     "x": 750,
+     "y": -800,
+     "w": 560,
+     "h": 860,
+     "r": 0.05,
+     "t": "DULCES",
+     "tam": 84,
+     "l": "ANUNCIO DE 1868",
+     "tl": 40,
+     "hijo": {
+      "k": "santa",
+      "x": 0,
+      "y": 0,
+      "esc": 1.02,
+      "traje": "rojo"
+     }
+    },
+    {
+     "k": "numero",
+     "v": 1868,
+     "dur": 0.5,
+     "x": 352,
+     "y": -1378,
+     "tam": 140,
+     "r": 0.1,
+     "l": "SANTA YA VA DE ROJO",
+     "hasta": {
+      "p": "refresco",
+      "d": -0.2
+     }
+    },
+    {
+     "k": "numero",
+     "v": 1886,
+     "dur": 0.6,
+     "x": 352,
+     "y": -1378,
+     "tam": 140,
+     "l": "NACE COCA-COLA",
+     "c": "#D8392B",
+     "p": "refresco",
+     "d": -0.15
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "senala_arriba",
+     "cara": "enfasis",
+     "yaw": 0.3,
+     "dur": 0.3
+    },
+    {
+     "p": "rojo",
+     "d": 0,
+     "D": {
+      "ancla": "m",
+      "mano": "senala",
+      "off": [
+       10,
+       40
+      ]
+     },
+     "cara": "feliz",
+     "yaw": 0.85
+    },
+    {
+     "p": "refresco",
+     "d": 0,
+     "g": "encoge",
+     "cara": "picaro",
+     "yaw": 0.1
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 535,
+     "y": 930,
+     "z": 1.04,
+     "p": "rojo",
+     "d": -0.2,
+     "dur": 0.5
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "Y",
+     "d": -0.05,
+     "dur": 0.4
+    }
+   ],
+   "fuente": "The Ferret (verificación) y archivo de Coca-Cola",
+   "sfx": [
+    {
+     "k": "papel",
+     "r": 0.1
+    },
+    {
+     "k": "campana",
+     "p": "dulces",
+     "d": 0,
+     "g": 0.4
+    },
+    {
+     "k": "golpe",
+     "p": "refresco",
+     "d": 0,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "¿De dónde salió? De un obispo, San Nicolás. Familias holandesas llevaron su leyenda a Nueva York.",
+   "fondo": [
+    "#F4EAD5",
+    "#8C6BB1"
+   ],
+   "x": 270,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "obispo",
+     "x": 770,
+     "esc": 1.5,
+     "r": 0.35,
+     "p": "obispo",
+     "d": -0.25
+    },
+    {
+     "k": "cartel",
+     "t": "SAN NICOLÁS",
+     "l": "OBISPO DE MIRA, HOY TURQUÍA",
+     "tl": 32,
+     "x": 540,
+     "y": -1350,
+     "w": 640,
+     "h": 220,
+     "tam": 118,
+     "c": "#A33A4E",
+     "p": "San",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "encoge",
+     "cara": "duda",
+     "yaw": 0.1,
+     "dur": 0.3
+    },
+    {
+     "p": "obispo",
+     "d": -0.1,
+     "g": "abre_der",
+     "cara": "sorpresa",
+     "yaw": 0.85
+    },
+    {
+     "p": "holandesas",
+     "d": 0,
+     "g": "ancho",
+     "cara": "feliz",
+     "yaw": 0.2
+    },
+    {
+     "p": "Nueva",
+     "d": 0,
+     "g": "senala_izq",
+     "cara": "feliz",
+     "yaw": -0.5
+    }
+   ],
+   "cam": [
+    {
+     "x": 430,
+     "y": 800,
+     "z": 1.35
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "obispo",
+     "d": -0.25,
+     "dur": 0.4
+    }
+   ],
+   "fuente": "History.com: quién fue San Nicolás",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0.05
+    },
+    {
+     "k": "campana",
+     "p": "obispo",
+     "d": 0,
+     "g": 0.6
+    },
+    {
+     "k": "papel",
+     "p": "San",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "En mil ochocientos veintitrés, un poema le puso trineo y renos.",
+   "fondo": [
+    "#CFE0F0",
+    "#2B2F63"
+   ],
+   "x": 540,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "luna",
+     "x": 880,
+     "y": -890,
+     "r": 0.0
+    },
+    {
+     "k": "trineo",
+     "x": 655,
+     "y": -1290,
+     "esc": 1.04,
+     "p": "trineo",
+     "d": -0.45
+    },
+    {
+     "k": "cartel",
+     "t": "1823",
+     "l": "UN POEMA",
+     "tl": 36,
+     "x": 210,
+     "y": -870,
+     "w": 330,
+     "h": 210,
+     "tam": 120,
+     "r": 0.05
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": -0.2,
+     "dur": 0.3
+    },
+    {
+     "p": "trineo",
+     "d": -0.2,
+     "g": "senala_arriba",
+     "cara": "sorpresa",
+     "yaw": 0.2
+    },
+    {
+     "p": "renos",
+     "d": 0,
+     "g": "abre",
+     "cara": "feliz",
+     "yaw": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "fuente": "«Una visita de San Nicolás», 1823",
+   "sfx": [
+    {
+     "k": "pop",
+     "r": 0.1
+    },
+    {
+     "k": "whoosh",
+     "p": "trineo",
+     "d": -0.4
+    },
+    {
+     "k": "campana",
+     "p": "renos",
+     "d": 0,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Y en plena guerra civil de Estados Unidos, el caricaturista Thomas Nast le dio cuerpo. Primero con estrellas en el saco, luego café… y al final, rojo.",
+   "fondo": [
+    "#F4EAD5",
+    "#7FC7BF"
+   ],
+   "x": 245,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "marco",
+     "id": "m",
+     "x": 745,
+     "y": -790,
+     "w": 570,
+     "h": 880,
+     "r": 0.1,
+     "t": "1863–1886",
+     "tam": 88,
+     "l": "DIBUJOS DE THOMAS NAST",
+     "tl": 34,
+     "fondo": "#E9D6A8",
+     "hijo": {
+      "k": "santa",
+      "x": 0,
+      "y": 0,
+      "esc": 1.02,
+      "traje": "estrellas",
+      "cambia": [
+       {
+        "p": "café",
+        "d": -0.1,
+        "traje": "cafe"
+       },
+       {
+        "p": "rojo",
+        "d": -0.12,
+        "traje": "rojo"
+       }
+      ]
+     }
+    },
+    {
+     "k": "numero",
+     "v": 33,
+     "dur": 0.4,
+     "x": 352,
+     "y": -1378,
+     "tam": 140,
+     "l": "DIBUJOS PUBLICADOS",
+     "p": "Nast",
+     "d": 0.1,
+     "hasta": {
+      "p": "Primero",
+      "d": -0.1
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "abre_der",
+     "cara": "serio",
+     "yaw": 0.7,
+     "dur": 0.3
+    },
+    {
+     "p": "cuerpo",
+     "d": 0,
+     "g": "ancho",
+     "cara": "feliz",
+     "yaw": 0.4
+    },
+    {
+     "p": "estrellas",
+     "d": -0.15,
+     "D": {
+      "ancla": "m",
+      "mano": "senala",
+      "off": [
+       10,
+       0
+      ]
+     },
+     "cara": "sorpresa",
+     "yaw": 0.85
+    },
+    {
+     "p": "rojo",
+     "d": 0,
+     "g": "abre_der",
+     "cara": "enfasis",
+     "yaw": 0.6
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 680,
+     "y": 840,
+     "z": 1.3,
+     "p": "Primero",
+     "d": -0.1,
+     "dur": 0.5
+    }
+   ],
+   "fuente": "Smithsonian Magazine; archivo de Coca-Cola",
+   "sfx": [
+    {
+     "k": "tambor",
+     "r": 0.05,
+     "g": 0.7
+    },
+    {
+     "k": "papel",
+     "p": "estrellas",
+     "d": 0
+    },
+    {
+     "k": "papel",
+     "p": "café",
+     "d": 0
+    },
+    {
+     "k": "sello",
+     "p": "rojo",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "¿Entonces qué hizo la marca? En mil novecientos treinta y uno encargó un Santa alegre y bonachón, y sus anuncios lo hicieron famoso en el mundo.",
+   "fondo": [
+    "#F4EAD5",
+    "#FFB066"
+   ],
+   "rayos": true,
+   "x": 270,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "marco",
+     "id": "m",
+     "x": 760,
+     "y": -790,
+     "w": 550,
+     "h": 860,
+     "t": "1931",
+     "tam": 110,
+     "l": "CAMPAÑA DE NAVIDAD",
+     "tl": 36,
+     "fondo": "#FFF3DC",
+     "hijo": {
+      "k": "santa",
+      "x": 0,
+      "y": 0,
+      "esc": 1.02,
+      "traje": "rojo",
+      "saluda": true
+     },
+     "p": "mil",
+     "d": -0.2
+    },
+    {
+     "k": "sello",
+     "t": "NO LO INVENTÓ",
+     "x": 540,
+     "y": -1372,
+     "tam": 86,
+     "rot": -0.04,
+     "c": "#D8392B",
+     "hasta": {
+      "p": "famoso",
+      "d": -0.1
+     },
+     "p": "alegre",
+     "d": -0.1
+    },
+    {
+     "k": "sello",
+     "t": "LO HIZO FAMOSO",
+     "x": 540,
+     "y": -1372,
+     "tam": 86,
+     "rot": -0.04,
+     "c": "#2E9E5F",
+     "p": "famoso",
+     "d": -0.08
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.1,
+     "dur": 0.3
+    },
+    {
+     "p": "mil",
+     "d": 0,
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.85
+    },
+    {
+     "p": "alegre",
+     "d": 0,
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.4
+    },
+    {
+     "p": "famoso",
+     "d": 0,
+     "g": "ancho",
+     "cara": "sorpresa",
+     "yaw": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 400,
+     "y": 780,
+     "z": 1.4
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "mil",
+     "d": -0.2,
+     "dur": 0.4
+    }
+   ],
+   "fuente": "The Coca-Cola Company: Haddon Sundblom, 1931",
+   "sfx": [
+    {
+     "k": "papel",
+     "p": "mil",
+     "d": -0.1
+    },
+    {
+     "k": "sello",
+     "p": "alegre",
+     "d": -0.05
+    },
+    {
+     "k": "sello",
+     "p": "famoso",
+     "d": -0.03
+    }
+   ]
+  },
+  {
+   "say": "No lo inventó una marca: lo fuimos dibujando entre todos. Y en tu casa, ¿quién llega: Santa o el Niño Dios?",
+   "fondo": [
+    "#FFE3B8",
+    "#2E9E5F"
+   ],
+   "rayos": true,
+   "x": 540,
+   "mus": "mayor",
+   "tinta": "#17141A",
+   "marca": true,
+   "graficos": [
+    {
+     "k": "titulo",
+     "t": "EN TU CASA,\n¿QUIÉN LLEGA?",
+     "x": 540,
+     "y": -1370,
+     "tam": 118,
+     "p": "casa",
+     "d": -0.2,
+     "c": "#F8C53A"
+    },
+    {
+     "k": "santa",
+     "x": 175,
+     "esc": 0.95,
+     "r": 0.1,
+     "traje": "rojo",
+     "saluda": false
+    },
+    {
+     "k": "nacimiento",
+     "x": 888,
+     "esc": 0.72,
+     "p": "casa",
+     "d": -0.1
+    },
+    {
+     "k": "cartel",
+     "t": "A",
+     "x": 175,
+     "y": -760,
+     "w": 120,
+     "h": 140,
+     "tam": 92,
+     "c": "#D8392B",
+     "capa": "frente",
+     "p": "Santa",
+     "d": -0.05
+    },
+    {
+     "k": "cartel",
+     "t": "B",
+     "x": 888,
+     "y": -560,
+     "w": 120,
+     "h": 140,
+     "tam": 92,
+     "c": "#2E9E5F",
+     "capa": "frente",
+     "p": "Niño",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "explica",
+     "cara": "feliz",
+     "yaw": 0,
+     "dur": 0.3
+    },
+    {
+     "p": "todos",
+     "d": 0,
+     "g": "ancho",
+     "cara": "feliz",
+     "yaw": 0
+    },
+    {
+     "p": "Santa",
+     "d": -0.1,
+     "g": "abre_izq",
+     "cara": "feliz",
+     "yaw": -0.6
+    },
+    {
+     "p": "Niño",
+     "d": -0.1,
+     "g": "abre_der",
+     "cara": "feliz",
+     "yaw": 0.6
+    },
+    {
+     "p": "Dios",
+     "d": 0.4,
+     "g": "cadera",
+     "cara": "picaro",
+     "yaw": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 430,
+     "y": 860,
+     "z": 1.3
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "Y",
+     "d": -0.05,
+     "dur": 0.45
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "Santa",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "Niño",
+     "d": 0
+    },
+    {
+     "k": "campana",
+     "p": "Dios",
+     "d": 0.3,
+     "g": 0.5
+    }
+   ]
+  }
+ ],
+ "post": "Te dijeron que Coca-Cola vistió de rojo a Santa Claus… y no es cierto.\n\nEn 1868 ya aparecía de rojo en un anuncio de dulces, y ese refresco nació hasta 1886.\n\nLa historia es más larga: un obispo, San Nicolás, cuya leyenda llegó a Nueva York con familias holandesas; un poema de 1823 que le puso trineo y renos; y Thomas Nast, caricaturista que publicó 33 dibujos suyos en Harper's Weekly a partir de 1863, primero con estrellas en el saco y años después de rojo.\n\n¿Y la marca? En 1931 le encargó al ilustrador Haddon Sundblom un Santa alegre y bonachón. No lo inventó: lo hizo famoso en el mundo.\n\nEn tu casa, ¿quién llega: Santa o el Niño Dios?\n\nIlustración animada con voz generada con IA.",
+ "hashtags": [
+  "#Navidad",
+  "#SantaClaus",
+  "#Historia"
+ ],
+ "redes_textos": {
+  "tiktok": "Santa ya vestía de rojo en 1868… y Coca-Cola nació hasta 1886. En tu casa, ¿quién llega: Santa o el Niño Dios? #Navidad #SantaClaus #Historia",
+  "youtube": {
+   "titulo": "Coca-Cola NO vistió de rojo a Santa Claus: la historia real #Shorts",
+   "descripcion": "De San Nicolás al poema de 1823, los dibujos de Thomas Nast y la campaña de 1931: quién le puso a Santa el traje rojo y qué hizo de verdad la marca.\n\nFuentes: Smithsonian Magazine, The Ferret, History.com y The Coca-Cola Company. Voz generada con IA.\n\n#Navidad #SantaClaus #Historia"
+  }
+ },
+ "sources": [
+  "https://theferret.scot/fact-check-coca-cola-red-santa-claus-christmas/",
+  "https://www.coca-colacompany.com/about-us/history/haddon-sundblom-and-the-coca-cola-santas",
+  "https://www.smithsonianmag.com/history/civil-war-cartoonist-created-modern-image-santa-claus-union-propaganda-180971074/",
+  "https://www.history.com/topics/christmas/who-was-st-nicholas",
+  "https://www.georgiaencyclopedia.org/articles/business-economy/coca-cola-company"
+ ]
+}

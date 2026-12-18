@@ -1,0 +1,760 @@
+{
+ "id": "2026-12-18-ir-banxico-tarjeta",
+ "titulo": "Banxico ya decidió: esto pasa con tu tarjeta",
+ "categoria": "Actualidad explicada",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+18%",
+ "edge_tono": "-2Hz",
+ "cola": 1.0,
+ "scenes": [
+  {
+   "say": "Banxico ya decidió… y esto pasa con tu tarjeta.",
+   "fondo": [
+    "#F4EAD5",
+    "#1F7A7C"
+   ],
+   "rayos": true,
+   "x": 275,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "t": "BANXICO YA DECIDIÓ.\n¿Y TU TARJETA?",
+     "x": 540,
+     "y": -1385,
+     "tam": 112,
+     "r": -0.4,
+     "rot": -0.03,
+     "c": "#F8C53A"
+    },
+    {
+     "k": "banco",
+     "x": 770,
+     "esc": 0.95,
+     "r": -0.3,
+     "t": "BANXICO"
+    },
+    {
+     "k": "credito",
+     "id": "c",
+     "x": 785,
+     "y": -850,
+     "esc": 1.0,
+     "p": "esto",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "abre_der",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "dur": 0.3
+    },
+    {
+     "p": "tarjeta",
+     "d": -0.25,
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.85
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 575,
+     "y": 930,
+     "z": 1.05,
+     "p": "esto",
+     "d": -0.1,
+     "dur": 0.4
+    }
+   ],
+   "fuente": "Anuncio del 17 de diciembre de 2026",
+   "sfx": [
+    {
+     "k": "tambor",
+     "r": 0.05,
+     "g": 0.8
+    },
+    {
+     "k": "whoosh",
+     "p": "esto",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "tarjeta",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "La tasa se quedó igual: seis punto veinticinco por ciento. Cuatro votos por dejarla ahí… y uno por subirla.",
+   "fondo": [
+    "#F4EAD5",
+    "#F8C53A"
+   ],
+   "x": 540,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "6.25 %",
+     "l": "TASA DE BANXICO",
+     "tl": 38,
+     "x": 540,
+     "y": -1330,
+     "w": 560,
+     "h": 270,
+     "tam": 170,
+     "c": "#1F7A7C",
+     "r": 0.1
+    },
+    {
+     "k": "votos",
+     "x": 540,
+     "y": -330,
+     "a": 4,
+     "b": 1,
+     "sep": 196,
+     "esc": 1.35,
+     "capa": "frente",
+     "p": "Cuatro",
+     "d": -0.1,
+     "segundo": {
+      "p": "uno",
+      "d": -0.05
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "senala_arriba",
+     "cara": "serio",
+     "yaw": 0.1,
+     "dur": 0.3
+    },
+    {
+     "p": "Cuatro",
+     "d": 0,
+     "g": "ancho",
+     "cara": "neutral",
+     "yaw": 0
+    },
+    {
+     "p": "uno",
+     "d": 0,
+     "g": "abre_der",
+     "cara": "sorpresa",
+     "yaw": 0.6
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "fuente": "Banco de México, 17 de diciembre de 2026",
+   "sfx": [
+    {
+     "k": "sello",
+     "r": 0.1,
+     "g": 0.7
+    },
+    {
+     "k": "pop",
+     "p": "Cuatro",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "uno",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "¿Por qué no bajó? Porque los precios se aceleraron: tres punto ochenta y ocho por ciento en noviembre. La meta es tres.",
+   "fondo": [
+    "#F4EAD5",
+    "#F08A7C"
+   ],
+   "x": 245,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "INFLACIÓN",
+     "x": 700,
+     "y": -1370,
+     "w": 560,
+     "h": 150,
+     "tam": 92,
+     "c": "#D8392B",
+     "p": "precios",
+     "d": -0.15
+    },
+    {
+     "k": "curva",
+     "id": "g",
+     "x": 470,
+     "y": -610,
+     "w": 490,
+     "h": 480,
+     "pts": [
+      3.62,
+      3.88
+     ],
+     "min": 2.6,
+     "max": 4.15,
+     "meta": 3,
+     "tm": "META 3 %",
+     "tn": "3.88 %",
+     "dur": 1.6,
+     "p": "precios",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "encoge",
+     "cara": "duda",
+     "yaw": 0.1,
+     "dur": 0.3
+    },
+    {
+     "p": "precios",
+     "d": 0,
+     "g": "abre_der",
+     "cara": "preocupado",
+     "yaw": 0.8
+    },
+    {
+     "p": "ochenta",
+     "d": 0,
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.85
+    },
+    {
+     "p": "meta",
+     "d": 0,
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0.5
+    }
+   ],
+   "cam": [
+    {
+     "x": 400,
+     "y": 800,
+     "z": 1.35
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "precios",
+     "d": -0.2,
+     "dur": 0.4
+    }
+   ],
+   "fuente": "Banxico e INEGI: 1.ª quincena de octubre a noviembre de 2026",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "p": "precios",
+     "d": 0
+    },
+    {
+     "k": "golpe",
+     "p": "ochenta",
+     "d": 0,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "p": "meta",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "¿Tu tarjeta? No baja sola. Quien no paga el total carga, en promedio, casi treinta y siete por ciento al año. Si pagas todo a tiempo, ni te toca.",
+   "fondo": [
+    "#F4EAD5",
+    "#FFB066"
+   ],
+   "rayos": true,
+   "x": 250,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "credito",
+     "id": "c",
+     "x": 745,
+     "y": -960,
+     "esc": 1.12,
+     "r": 0
+    },
+    {
+     "k": "cartel",
+     "t": "36.7 %",
+     "l": "SI NO PAGAS EL TOTAL",
+     "tl": 36,
+     "x": 745,
+     "y": -560,
+     "w": 560,
+     "h": 260,
+     "tam": 165,
+     "c": "#D8392B",
+     "p": "treinta",
+     "d": -0.2
+    },
+    {
+     "k": "marcax",
+     "tipo": "ok",
+     "x": 960,
+     "y": -1110,
+     "capa": "frente",
+     "esc": 1.1,
+     "p": "todo",
+     "d": -0.05
+    },
+    {
+     "k": "cartel",
+     "t": "0 %",
+     "l": "INTERÉS SI PAGAS TODO",
+     "tl": 34,
+     "x": 745,
+     "y": -250,
+     "w": 480,
+     "h": 220,
+     "tam": 130,
+     "c": "#2E9E5F",
+     "p": "todo",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "abre_der",
+     "cara": "picaro",
+     "yaw": 0.8,
+     "dur": 0.3
+    },
+    {
+     "p": "No",
+     "d": 0,
+     "g": "para",
+     "cara": "serio",
+     "yaw": 0.3
+    },
+    {
+     "p": "treinta",
+     "d": 0,
+     "g": "senala_der",
+     "cara": "preocupado",
+     "yaw": 0.85
+    },
+    {
+     "p": "todo",
+     "d": 0,
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.4
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 590,
+     "y": 950,
+     "z": 1.08,
+     "p": "treinta",
+     "d": -0.2,
+     "dur": 0.4
+    }
+   ],
+   "fuente": "Banxico, tasa efectiva promedio, datos a diciembre de 2025",
+   "sfx": [
+    {
+     "k": "pop",
+     "r": 0.1
+    },
+    {
+     "k": "golpe",
+     "p": "treinta",
+     "d": 0,
+     "g": 0.7
+    },
+    {
+     "k": "campana",
+     "p": "todo",
+     "d": 0,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Tu hipoteca a tasa fija no se mueve. Y ahorros como los Cetes suelen seguir de cerca esta tasa.",
+   "fondo": [
+    "#F4EAD5",
+    "#7FC7BF"
+   ],
+   "x": 540,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "casa",
+     "x": 195,
+     "esc": 1.1,
+     "r": 0.05,
+     "candado": {
+      "p": "fija",
+      "d": -0.1
+     }
+    },
+    {
+     "k": "alcancia",
+     "x": 880,
+     "esc": 0.95,
+     "p": "ahorros",
+     "d": -0.2
+    },
+    {
+     "k": "cartel",
+     "t": "TASA FIJA",
+     "l": "NO CAMBIA",
+     "tl": 36,
+     "x": 262,
+     "y": -1310,
+     "w": 390,
+     "h": 210,
+     "tam": 96,
+     "c": "#FF6B00",
+     "p": "fija",
+     "d": -0.05
+    },
+    {
+     "k": "cartel",
+     "t": "CETES",
+     "l": "SIGUEN A LA TASA",
+     "tl": 34,
+     "x": 815,
+     "y": -1310,
+     "w": 390,
+     "h": 210,
+     "tam": 110,
+     "c": "#1F7A7C",
+     "p": "Cetes",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "abre_izq",
+     "cara": "neutral",
+     "yaw": -0.7,
+     "dur": 0.3
+    },
+    {
+     "p": "ahorros",
+     "d": -0.15,
+     "g": "abre_der",
+     "cara": "feliz",
+     "yaw": 0.8
+    },
+    {
+     "p": "cerca",
+     "d": 0,
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0.2
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "r": 0.1
+    },
+    {
+     "k": "sello",
+     "p": "fija",
+     "d": 0
+    },
+    {
+     "k": "tick",
+     "p": "ahorros",
+     "d": 0
+    },
+    {
+     "k": "tick",
+     "p": "Cetes",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "¿Qué falta saber? Hasta cuándo. Banxico solo habla de un tiempo prolongado.",
+   "fondo": [
+    "#F4EAD5",
+    "#8C6BB1"
+   ],
+   "x": 300,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "t": "LO QUE FALTA SABER",
+     "x": 540,
+     "y": -1390,
+     "tam": 96,
+     "r": 0
+    },
+    {
+     "k": "banco",
+     "x": 770,
+     "esc": 0.95,
+     "r": 0,
+     "t": "BANXICO"
+    },
+    {
+     "k": "cartel",
+     "t": "¿HASTA CUÁNDO?",
+     "x": 770,
+     "y": -900,
+     "w": 510,
+     "h": 180,
+     "tam": 76,
+     "c": "#8C6BB1",
+     "p": "Hasta",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.3,
+     "dur": 0.3
+    },
+    {
+     "p": "Hasta",
+     "d": 0,
+     "g": "encoge",
+     "cara": "duda",
+     "yaw": 0.2
+    },
+    {
+     "p": "tiempo",
+     "d": 0,
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0.8
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "fuente": "Comunicado de Banxico, 17 de diciembre de 2026",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0.05
+    },
+    {
+     "k": "papel",
+     "p": "Hasta",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Esa tasa no depende de ti. Tu pago, sí. Cada mes, ¿pagas el total… o el mínimo?",
+   "fondo": [
+    "#FFE3B8",
+    "#FF6B00"
+   ],
+   "rayos": true,
+   "x": 540,
+   "mus": "mayor",
+   "tinta": "#17141A",
+   "marca": true,
+   "graficos": [
+    {
+     "k": "titulo",
+     "t": "CADA MES,\n¿CUÁNTO PAGAS?",
+     "x": 540,
+     "y": -1370,
+     "tam": 118,
+     "p": "Cada",
+     "d": -0.15,
+     "c": "#F8C53A"
+    },
+    {
+     "k": "credito",
+     "x": 205,
+     "y": -560,
+     "esc": 0.68,
+     "c": "#2E9E5F",
+     "p": "total",
+     "d": -0.2
+    },
+    {
+     "k": "credito",
+     "x": 880,
+     "y": -560,
+     "esc": 0.68,
+     "rot": 0.1,
+     "c": "#D8392B",
+     "p": "mínimo",
+     "d": -0.2
+    },
+    {
+     "k": "cartel",
+     "t": "A · EL TOTAL",
+     "x": 210,
+     "y": -860,
+     "w": 300,
+     "h": 140,
+     "tam": 58,
+     "c": "#2E9E5F",
+     "capa": "frente",
+     "p": "total",
+     "d": -0.1
+    },
+    {
+     "k": "cartel",
+     "t": "B · EL MÍNIMO",
+     "x": 870,
+     "y": -860,
+     "w": 300,
+     "h": 140,
+     "tam": 58,
+     "c": "#D8392B",
+     "capa": "frente",
+     "p": "mínimo",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0,
+     "dur": 0.3
+    },
+    {
+     "p": "ti",
+     "d": -0.1,
+     "g": "pecho",
+     "cara": "picaro",
+     "yaw": 0
+    },
+    {
+     "p": "total",
+     "d": -0.1,
+     "g": "abre_izq",
+     "cara": "feliz",
+     "yaw": -0.6
+    },
+    {
+     "p": "mínimo",
+     "d": -0.1,
+     "g": "abre_der",
+     "cara": "duda",
+     "yaw": 0.6
+    },
+    {
+     "p": "mínimo",
+     "d": 0.6,
+     "g": "cadera",
+     "cara": "picaro",
+     "yaw": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 780,
+     "z": 1.45
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "Cada",
+     "d": -0.15,
+     "dur": 0.45
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "total",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "mínimo",
+     "d": 0
+    },
+    {
+     "k": "campana",
+     "p": "mínimo",
+     "d": 0.5,
+     "g": 0.5
+    }
+   ]
+  }
+ ],
+ "post": "Banxico ya decidió: su tasa se queda en 6.25 %.\n\nFue el 17 de diciembre, con cuatro votos por mantenerla y uno por subirla a 6.50 %. La razón: la inflación volvió a acelerarse, de 3.62 % en la primera quincena de octubre a 3.88 % en noviembre, y la meta es 3 %.\n\nQué significa para ti:\n• Tarjeta: el interés no baja solo. Quien no paga el total carga una tasa promedio de 36.7 % anual (Banxico, datos a diciembre de 2025). Si pagas el total a tiempo, no generas intereses por tus compras.\n• Hipoteca a tasa fija: no cambia.\n• Ahorros como Cetes: lo que pagan suele moverse cerca de esta tasa.\n\nLo que falta saber: hasta cuándo. El comunicado solo habla de «un tiempo prolongado».\n\nCada mes, ¿pagas el total o el mínimo?\n\nInformación general, no es una recomendación financiera. Ilustración animada con voz generada con IA.",
+ "hashtags": [
+  "#Banxico",
+  "#FinanzasPersonales",
+  "#TarjetaDeCredito"
+ ],
+ "redes_textos": {
+  "tiktok": "Banxico dejó su tasa en 6.25 %. Esto pasa con tu tarjeta, tu hipoteca y tus ahorros. ¿Pagas el total o el mínimo? #Banxico #FinanzasPersonales #TarjetaDeCredito",
+  "youtube": {
+   "titulo": "Banxico deja su tasa en 6.25 %: qué pasa con tu tarjeta de crédito #Shorts",
+   "descripcion": "Decisión del 17 de diciembre de 2026: cuatro votos por mantener y uno por subir. Qué cambia en tarjetas, hipotecas a tasa fija y ahorros, y qué falta por saber.\n\nFuentes: Banco de México (comunicado del 17 de diciembre e Indicadores básicos de tarjetas de crédito), INEGI y Expansión. Información general, no es recomendación financiera. Voz generada con IA.\n\n#Banxico #Inflacion #FinanzasPersonales"
+  }
+ },
+ "sources": [
+  "https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/%7B14AC4FB4-390E-3B0C-BA3D-C035E78959FF%7D.pdf",
+  "https://expansion.mx/economia/2026/12/17/banxico-mantiene-tasa-interes-6-25-ultimo-anuncio-2026",
+  "https://www.banxico.org.mx/publicaciones-y-prensa/rib-tarjetas-de-credito/%7BA9145143-BE61-345F-C1B9-8F4DD6993005%7D.pdf",
+  "https://lodehoy.com.mx/nacional/2026/12/17/39880/banxico-mantiene-la-tasa-en-625-como-afecta-tu-bolsillo"
+ ]
+}

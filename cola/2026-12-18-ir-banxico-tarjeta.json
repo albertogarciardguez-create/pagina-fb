@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-18-ir-banxico-tarjeta",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-18-ir-banxico-tarjeta.json",
+ "hora": "2026-12-18 16:00",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic, noticia explicada",
+ "serie": "Actualidad explicada",
+ "modelo": "C conocimiento práctico",
+ "tema": "Banxico mantuvo su tasa en 6.25 % el 17 de diciembre: qué pasa con tu tarjeta, tu hipoteca y tus ahorros",
+ "titulo": "Banxico deja su tasa en 6.25 %: qué pasa con tu tarjeta de crédito #Shorts",
+ "texto": "Banxico ya decidió: su tasa se queda en 6.25 %.\n\nFue el 17 de diciembre, con cuatro votos por mantenerla y uno por subirla a 6.50 %. La razón: la inflación volvió a acelerarse, de 3.62 % en la primera quincena de octubre a 3.88 % en noviembre, y la meta es 3 %.\n\nQué significa para ti:\n• Tarjeta: el interés no baja solo. Quien no paga el total carga una tasa promedio de 36.7 % anual (Banxico, datos a diciembre de 2025). Si pagas el total a tiempo, no generas intereses por tus compras.\n• Hipoteca a tasa fija: no cambia.\n• Ahorros como Cetes: lo que pagan suele moverse cerca de esta tasa.\n\nLo que falta saber: hasta cuándo. El comunicado solo habla de «un tiempo prolongado».\n\nCada mes, ¿pagas el total o el mínimo?\n\nInformación general, no es una recomendación financiera. Ilustración animada con voz generada con IA.\n\n#Banxico #FinanzasPersonales #TarjetaDeCredito",
+ "redes_textos": {
+  "tiktok": "Banxico dejó su tasa en 6.25 %. Esto pasa con tu tarjeta, tu hipoteca y tus ahorros. ¿Pagas el total o el mínimo? #Banxico #FinanzasPersonales #TarjetaDeCredito",
+  "youtube": {
+   "titulo": "Banxico deja su tasa en 6.25 %: qué pasa con tu tarjeta de crédito #Shorts",
+   "descripcion": "Decisión del 17 de diciembre de 2026: cuatro votos por mantener y uno por subir. Qué cambia en tarjetas, hipotecas a tasa fija y ahorros, y qué falta por saber.\n\nFuentes: Banco de México (comunicado del 17 de diciembre e Indicadores básicos de tarjetas de crédito), INEGI y Expansión. Información general, no es recomendación financiera. Voz generada con IA.\n\n#Banxico #Inflacion #FinanzasPersonales"
+  }
+ },
+ "gancho": "Banxico ya decidió… y esto pasa con tu tarjeta.",
+ "duracion_s": 45,
+ "estilo": "cómic, presentador con gráfica y tarjetas",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 17,
+  "retencion": 16,
+  "originalidad": 12,
+  "valor": 15,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 87,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "noticia de dinero con efecto directo en el bolsillo",
+ "solo_render": true
+}
