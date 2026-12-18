@@ -14,7 +14,9 @@ POSES = {"reposo": ((.34, .05, .62), (.34, .05, .62), 0, 0), "pensar": ((.30, .2
          "manos_cabeza": ((.36, .10, 1.66), (.36, .10, 1.66), -.03, .02), "celebrar": ((.50, .10, 1.82), (.50, .10, 1.82), -.05, -.08), "teclear": ((.17, .52, .86), (.17, .52, .86), .1, .12),
          "sostener": ((.16, .46, 1.0), (.16, .46, 1.0), .03, .12), "explicar": ((.44, .40, 1.02), (.44, .40, 1.08), .04, 0), "encoger": ((.50, .28, 1.08), (.50, .28, 1.08), -.02, 0),
          "saludar": ((.34, .05, .62), (.48, .18, 1.62), 0, 0), "brazo_alto": ((.34, .05, .62), (.30, .18, 1.86), -.03, -.1), "cadera": ((.36, .10, .72), (.36, .10, .72), 0, 0),
-         "lupa": ((.24, .36, .80), (.10, .50, 1.22), .10, .05), "pecho": ((.34, .05, .62), (.10, .28, 1.02), .02, .05), "telefono": ((.34, .05, .62), (.30, .12, 1.36), 0, .03), "apoyado": ((.30, .50, .84), (.30, .50, .84), .16, .08)}
+         "lupa": ((.24, .36, .80), (.10, .50, 1.22), .10, .05), "pecho": ((.34, .05, .62), (.10, .28, 1.02), .02, .05), "telefono": ((.34, .05, .62), (.30, .12, 1.36), 0, .03), "apoyado": ((.30, .50, .84), (.30, .50, .84), .16, .08),
+         # golf (18 dic 2026): las dos manos van juntas; con "palo": true en "cambia" el palo sigue a la mano derecha
+         "golf_listo": ((.03, .38, .80), (.03, .40, .76), .14, .12), "golf_atras": ((-.30, .26, 1.42), (.40, .16, 1.50), -.02, .0), "golf_fin": ((.42, .12, 1.56), (-.30, .24, 1.46), -.05, -.05), "copa": ((.30, .14, 1.86), (.30, .14, 1.86), -.04, -.08)}
 
 ELENCO = {
     "cientifico": dict(piel="piel", pelo="rizado", pelocol="#3A3434", barba="corta", lentes=True, ropa="bata", c="hueso", c2="#4F6F86", pant="carbon"),
@@ -124,6 +126,9 @@ class Muneco:
                 tubo([(q * .092 + math.cos(a) * .088, -.262 + abs(math.cos(a)) * .006, .30 + math.sin(a) * .08) for a in [k * math.pi / 4 for k in range(8)]], .0105, G, H, cerrado=True, res=3)
                 tubo([(q * .178, -.25, .315), (q * .232, -.1, .31), (q * .245, .04, .29)], .009, G, H, res=2)
             tubo([(-.012, -.268, .315), (0, -.272, .325), (.012, -.268, .315)], .009, G, H, res=2)
+        s.palo = None
+        if d.get("palo"):
+            s.palo = vacio((0, 0, 0), T); cilindro(.024, .24, mat("carbon"), s.palo, (0, 0, -.08), seg=14); cilindro(.013, .72, mat("acero", "metal"), s.palo, (0, 0, .14), seg=12); bola(.075, mat(d["palo"] if isinstance(d["palo"], str) else "acero", "metal"), s.palo, (.0, -.03, .87), (.75, 1.35, .62), 18)
         s.est = {"pose": POSES["reposo"], "cara": CARAS["neutral"], "mira": (0, 0), "gira": 0.0, "manos": ("abierta", "abierta")}; s.sentado = False
 
     def _pelo(s, rnd):
@@ -166,7 +171,7 @@ class Muneco:
             for k in range(13):
                 a = math.pi * (-.12 + 1.24 * k / 12); x, y = math.cos(a), math.sin(a)
                 tubo([(x * .20, y * .2, .48), (x * .262, y * .25 + .01, .28), (x * .27, y * .25 + .02, .06), (x * .235, y * .2 + .03, -.12)], [.04, .055, .05, .022], M, H, res=3)
-            for q in (-1, 1):
+            for q in (() if d.get("gorra") else (-1, 1)):
                 tubo([(0, -.16, .50), (q * .12, -.215, .46), (q * .225, -.10, .33)], [.03, .042, .025], M, H, res=3)
         elif e == "trenzas":
             for q in (-1, 1):
@@ -187,6 +192,9 @@ class Muneco:
             F = mat("#1B1D22"); cilindro(.36, .025, F, H, (0, .0, .43), (-.06, 0, 0)); objeto("copa", torno(suave([(.25, .44), (.245, .52), (.22, .62), (.15, .66), (.02, .64)], 20), 40, 1, .95, .012), F, H); objeto("cinta", torno([(.254, .455), (.256, .48), (.25, .505)], 40, 1, .95, .003), mat("naranja"), H)
         if d.get("casco"):
             K = mat(d["casco"]); objeto("casco", torno(suave([(.262, .37), (.268, .44), (.24, .55), (.15, .63), (.01, .655)], 22), 44, 1, 1.0, .006), K, H); tubo([(math.cos(a) * .275, math.sin(a) * .285 - .03, .375) for a in [k * math.pi / 6 for k in range(12)]], .018, K, H, cerrado=True, res=3); tubo([(0, -.25, .44), (0, -.1, .645), (0, .16, .60)], [.02, .028, .02], K, H, res=3)
+
+        if d.get("gorra"):  # gorra lisa con visera, sin marcas
+            K = mat(d["gorra"]); objeto("gorra", torno(suave([(.262, .40), (.266, .46), (.235, .56), (.14, .63), (.01, .645)], 22), 44, 1, 1.0, .006), K, H); bola(.2, K, H, (0, -.27, .415), (.98, .95, .13), 24, .004, rot=(.16, 0, 0)); bola(.022, K, H, (0, 0, .655), (1, 1, .7), 12)
 
     # ---------- animación ----------
     def poner(s, pose=None, cara=None, mira=None, gira=None, manos=None, camina=None, t=0.0, vivo=1.0, parp=0.0):
@@ -217,6 +225,8 @@ class Muneco:
                     f = camina + (math.pi if k else 0); pie.y = -math.sin(f) * .22; pie.z += max(0, math.cos(f)) * .12; zr = -max(0, math.cos(f)) * .35
                 rod = (cad + pie) / 2 + Vector((0, -.05 - abs(pie.y) * .25, .0))
             mover_tubo(s.pierna[k], [cad, rod, pie]); s.zapato[k].location = pie - Vector((0, 0, .10)); s.zapato[k].rotation_euler = (zr, 0, q * .18)
+        if s.palo:
+            m = s.mano[1][0].location; dr = Vector((m.x, m.y, m.z - .75 + abs(m.x) * 1.7)).normalized(); s.palo.location = m; s.palo.rotation_mode = "QUATERNION"; s.palo.rotation_quaternion = dr.to_track_quat("Z", "Y")
         s.cab.rotation_euler = (cab + math.sin(t * 1.1) * .012 * vivo, math.sin(t * .8 + 1) * .015 * vivo, gira or 0)
         ci, ce, pa, ba, bc, bo = C; pa = max(pa, parp); mx, my = mira or (0, 0)
         for k in (0, 1):

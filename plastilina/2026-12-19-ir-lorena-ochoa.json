@@ -1,0 +1,1751 @@
+{
+ "plantilla": "plastilina",
+ "marca": "impulso",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "voice": "em_alex",
+ "speed": 1.04,
+ "ancho": 900,
+ "muestras": 24,
+ "pausaFrase": 0.2,
+ "pausaEscena": 0.26,
+ "inicio": 0.08,
+ "cola": 1.6,
+ "id": "2026-12-19-ir-lorena-ochoa",
+ "titulo": "Era la número uno del mundo y se retiró a los 28",
+ "gancho": "La número 1 del mundo\n<em>se retiró a los 28</em>",
+ "categoria": "Historias que parecen inventadas",
+ "scenes": [
+  {
+   "say": "Era la número uno del mundo… y se retiró a los veintiocho.",
+   "set": "golf",
+   "mus": "foso",
+   "resalta": [
+    "uno",
+    "retiró",
+    "veintiocho"
+   ],
+   "subY": 1420,
+   "recreacion": false,
+   "props": [
+    {
+     "k": "podio",
+     "x": -0.12,
+     "y": 0.25,
+     "h": 0.62
+    },
+    {
+     "k": "bandera",
+     "x": 1.15,
+     "y": 1.5,
+     "t": "1"
+    },
+    {
+     "k": "trofeo",
+     "x": -0.12,
+     "y": -0.22,
+     "z": 1.42,
+     "esc": 0.8,
+     "mov": [
+      {
+       "s": 0,
+       "at": 0.46,
+       "y": -0.02,
+       "z": 0.62,
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "actores": [
+    {
+     "p": "periodista",
+     "x": -0.12,
+     "y": 0.25,
+     "z": 0.62,
+     "cambia": {
+      "pelo": "largo",
+      "pelocol": "#2E1A12",
+      "ropa": "camisa",
+      "c": "#D8392B",
+      "c2": "blanco",
+      "pant": "#F0E7D6",
+      "piel": "#CF9068",
+      "gorra": "blanco",
+      "zap": "#F4EFE6"
+     },
+     "pose": "sostener",
+     "cara": "feliz",
+     "mira": [
+      0,
+      0
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.44,
+       "pose": "reposo",
+       "cara": "neutral",
+       "dur": 0.25,
+       "manos": [
+        "abierta",
+        "abierta"
+       ]
+      },
+      {
+       "s": 0,
+       "at": 0.5,
+       "z": 0,
+       "dur": 0.22
+      },
+      {
+       "s": 0,
+       "at": 0.5,
+       "x": 0.62,
+       "y": -0.35,
+       "dur": 0.6
+      },
+      {
+       "s": 0,
+       "at": 0.74,
+       "pose": "saludar",
+       "cara": "feliz",
+       "gira": -0.1
+      }
+     ]
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.5,
+      -5.2,
+      1.7
+     ],
+     "mira": [
+      0,
+      0,
+      1.55
+     ],
+     "lente": 44
+    },
+    {
+     "de": 0.46,
+     "pos": [
+      0,
+      -4.5,
+      1.6
+     ],
+     "mira": [
+      0,
+      0,
+      1.5
+     ],
+     "lente": 44
+    },
+    {
+     "de": 1,
+     "pos": [
+      0.2,
+      -4.3,
+      1.35
+     ],
+     "mira": [
+      0.25,
+      0,
+      1.15
+     ],
+     "lente": 44
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "r": 0.1,
+     "g": 0.5
+    },
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Guadalajara, años ochenta. Una niña de cinco años toma un palo de golf… y ya no lo suelta.",
+   "set": "golf",
+   "setOpc": {
+    "sem": 9
+   },
+   "trans": "latigo",
+   "mus": "menor",
+   "resalta": [
+    "niña",
+    "cinco",
+    "golf"
+   ],
+   "recreacion": true,
+   "props": [
+    {
+     "k": "pelota",
+     "x": 0,
+     "y": -0.5,
+     "rad": 0.05,
+     "mov": [
+      {
+       "s": 1,
+       "at": 0.62,
+       "x": -3.4,
+       "z": 2.6,
+       "y": 1.5,
+       "dur": 0.7
+      }
+     ]
+    },
+    {
+     "k": "bandera",
+     "x": -1.25,
+     "y": 2.2,
+     "t": "5",
+     "c": "naranja"
+    }
+   ],
+   "actores": [
+    {
+     "p": "periodista",
+     "x": 0,
+     "y": 0,
+     "esc": 0.66,
+     "cambia": {
+      "pelo": "largo",
+      "pelocol": "#2E1A12",
+      "ropa": "camisa",
+      "c": "#F0B429",
+      "c2": "blanco",
+      "pant": "#3C6FA8",
+      "piel": "#CF9068",
+      "gorra": "rojo",
+      "zap": "#F4EFE6",
+      "palo": true
+     },
+     "pose": "golf_listo",
+     "cara": "concentrado",
+     "mira": [
+      0,
+      -0.8
+     ],
+     "manos": [
+      "puno",
+      "puno"
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "cara": "curioso",
+       "mira": [
+        -0.4,
+        0.1
+       ],
+       "gira": 0.3
+      },
+      {
+       "s": 1,
+       "at": 0.1,
+       "cara": "concentrado",
+       "mira": [
+        0,
+        -0.8
+       ],
+       "gira": 0
+      },
+      {
+       "s": 1,
+       "at": 0.36,
+       "pose": "golf_atras",
+       "dur": 0.5,
+       "cara": "determinado"
+      },
+      {
+       "s": 1,
+       "at": 0.58,
+       "pose": "golf_listo",
+       "dur": 0.14
+      },
+      {
+       "s": 1,
+       "at": 0.63,
+       "pose": "golf_fin",
+       "dur": 0.2,
+       "cara": "feliz",
+       "mira": [
+        -0.6,
+        0.5
+       ],
+       "gira": 0.35
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "t": "GUADALAJARA",
+     "l": "años 80",
+     "tipo": "golpe",
+     "y": 250,
+     "tam": 100,
+     "r": 0.15,
+     "hasta": {
+      "s": 1,
+      "at": 0.1
+     }
+    },
+    {
+     "t": "5 AÑOS",
+     "tipo": "golpe",
+     "y": 290,
+     "tam": 130,
+     "s": 1,
+     "at": 0.2
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      -0.7,
+      -4.4,
+      1.3
+     ],
+     "mira": [
+      0,
+      0,
+      0.85
+     ],
+     "lente": 46
+    },
+    {
+     "de": 0.55,
+     "pos": [
+      0.2,
+      -3.5,
+      1.05
+     ],
+     "mira": [
+      0,
+      0,
+      0.8
+     ],
+     "lente": 46
+    },
+    {
+     "de": 1,
+     "pos": [
+      0.5,
+      -4.3,
+      1.15
+     ],
+     "mira": [
+      -0.1,
+      0,
+      0.95
+     ],
+     "lente": 44
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "r": 0.15
+    },
+    {
+     "k": "whoosh",
+     "s": 1,
+     "at": 0.58
+    },
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0.62,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "En abril de dos mil siete llega a lo más alto del mundo. Y ahí se queda… ciento cincuenta y ocho semanas seguidas.",
+   "set": "mesa",
+   "setOpc": {
+    "c": "#1E4E8C"
+   },
+   "trans": "plastilina",
+   "mus": "mayor",
+   "resalta": [
+    "alto",
+    "ciento",
+    "cincuenta",
+    "ocho",
+    "semanas"
+   ],
+   "recreacion": true,
+   "props": [
+    {
+     "k": "tierra",
+     "x": 0,
+     "y": 1.15,
+     "z": 0.75,
+     "r": 0.95
+    },
+    {
+     "k": "podio",
+     "x": 0,
+     "y": 0,
+     "h": 0.55
+    },
+    {
+     "k": "calendario",
+     "x": -0.98,
+     "y": 0.35,
+     "z": 0.02,
+     "mes": "ABR",
+     "dia": 23,
+     "anio": 2007,
+     "esc": 0.72,
+     "rot": 12,
+     "s": 0,
+     "at": 0.2
+    },
+    {
+     "k": "trofeo",
+     "x": 0.95,
+     "y": 0.2,
+     "esc": 1.1,
+     "s": 1,
+     "at": 0.15
+    }
+   ],
+   "actores": [
+    {
+     "p": "periodista",
+     "x": -1.5,
+     "y": -0.3,
+     "z": 0,
+     "rot": 60,
+     "cambia": {
+      "pelo": "largo",
+      "pelocol": "#2E1A12",
+      "ropa": "camisa",
+      "c": "#D8392B",
+      "c2": "blanco",
+      "pant": "#F0E7D6",
+      "piel": "#CF9068",
+      "gorra": "blanco",
+      "zap": "#F4EFE6"
+     },
+     "pose": "reposo",
+     "cara": "determinado",
+     "acc": [
+      {
+       "r": 0.05,
+       "x": 0,
+       "y": 0,
+       "dur": 1.3
+      },
+      {
+       "s": 0,
+       "at": 0.42,
+       "z": 0.55,
+       "rot": 0,
+       "dur": 0.25
+      },
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "celebrar",
+       "cara": "feliz"
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "cadera",
+       "cara": "feliz",
+       "gira": 0.15
+      },
+      {
+       "s": 1,
+       "at": 0.75,
+       "pose": "celebrar",
+       "cara": "feliz",
+       "gira": 0
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "t": "N.º 1 DEL MUNDO",
+     "tipo": "golpe",
+     "y": 240,
+     "tam": 96,
+     "s": 0,
+     "at": 0.62,
+     "hasta": {
+      "s": 1,
+      "at": 0.2
+     }
+    },
+    {
+     "tipo": "cuenta",
+     "de": 0,
+     "a": 158,
+     "suf": " SEMANAS",
+     "y": 250,
+     "tam": 118,
+     "dur": 1.6,
+     "s": 1,
+     "at": 0.3
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.5,
+      -5.5,
+      1.7
+     ],
+     "mira": [
+      0,
+      0,
+      1.45
+     ],
+     "lente": 43
+    },
+    {
+     "de": 0.45,
+     "pos": [
+      0,
+      -5.2,
+      1.75
+     ],
+     "mira": [
+      0,
+      0,
+      1.72
+     ],
+     "lente": 43
+    },
+    {
+     "de": 1,
+     "pos": [
+      -0.4,
+      -4.9,
+      1.75
+     ],
+     "mira": [
+      0,
+      0,
+      1.78
+     ],
+     "lente": 43
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.2
+    },
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.62,
+     "g": 0.6
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.35
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.5
+    },
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "say": "Veintisiete torneos ganados. Dos de ellos, de los más importantes que existen. Nadie le quitaba el lugar.",
+   "set": "mesa",
+   "setOpc": {
+    "c": "#5B3E8C"
+   },
+   "trans": "corte",
+   "mus": "mayor",
+   "resalta": [
+    "Veintisiete",
+    "Dos",
+    "Nadie"
+   ],
+   "props": [
+    {
+     "k": "trofeo",
+     "x": -0.95,
+     "y": 0.75,
+     "z": 2.2,
+     "esc": 0.95,
+     "c": "amarillo",
+     "r": 0.08,
+     "sinPop": true,
+     "mov": [
+      {
+       "r": 0.08,
+       "z": 0,
+       "dur": 0.3,
+       "acelera": true
+      }
+     ]
+    },
+    {
+     "k": "trofeo",
+     "x": -0.48,
+     "y": 0.9,
+     "z": 2.2,
+     "esc": 0.95,
+     "c": "amarillo",
+     "r": 0.21000000000000002,
+     "sinPop": true,
+     "mov": [
+      {
+       "r": 0.21000000000000002,
+       "z": 0,
+       "dur": 0.3,
+       "acelera": true
+      }
+     ]
+    },
+    {
+     "k": "trofeo",
+     "x": 0,
+     "y": 0.95,
+     "z": 2.2,
+     "esc": 0.95,
+     "c": "naranja",
+     "r": 0.34,
+     "sinPop": true,
+     "mov": [
+      {
+       "r": 0.34,
+       "z": 0,
+       "dur": 0.3,
+       "acelera": true
+      }
+     ]
+    },
+    {
+     "k": "trofeo",
+     "x": 0.48,
+     "y": 0.9,
+     "z": 2.2,
+     "esc": 0.95,
+     "c": "amarillo",
+     "r": 0.47000000000000003,
+     "sinPop": true,
+     "mov": [
+      {
+       "r": 0.47000000000000003,
+       "z": 0,
+       "dur": 0.3,
+       "acelera": true
+      }
+     ]
+    },
+    {
+     "k": "trofeo",
+     "x": 0.95,
+     "y": 0.75,
+     "z": 2.2,
+     "esc": 0.95,
+     "c": "amarillo",
+     "r": 0.6,
+     "sinPop": true,
+     "mov": [
+      {
+       "r": 0.6,
+       "z": 0,
+       "dur": 0.3,
+       "acelera": true
+      }
+     ]
+    },
+    {
+     "k": "trofeo",
+     "x": -0.72,
+     "y": 1.35,
+     "z": 2.6500000000000004,
+     "esc": 0.95,
+     "c": "amarillo",
+     "r": 0.73,
+     "sinPop": true,
+     "mov": [
+      {
+       "r": 0.73,
+       "z": 0.45,
+       "dur": 0.3,
+       "acelera": true
+      }
+     ]
+    },
+    {
+     "k": "trofeo",
+     "x": -0.24,
+     "y": 1.45,
+     "z": 2.7,
+     "esc": 0.95,
+     "c": "amarillo",
+     "r": 0.86,
+     "sinPop": true,
+     "mov": [
+      {
+       "r": 0.86,
+       "z": 0.5,
+       "dur": 0.3,
+       "acelera": true
+      }
+     ]
+    },
+    {
+     "k": "trofeo",
+     "x": 0.24,
+     "y": 1.45,
+     "z": 2.7,
+     "esc": 0.95,
+     "c": "amarillo",
+     "r": 0.99,
+     "sinPop": true,
+     "mov": [
+      {
+       "r": 0.99,
+       "z": 0.5,
+       "dur": 0.3,
+       "acelera": true
+      }
+     ]
+    },
+    {
+     "k": "trofeo",
+     "x": 0.72,
+     "y": 1.35,
+     "z": 2.6500000000000004,
+     "esc": 0.95,
+     "c": "amarillo",
+     "r": 1.12,
+     "sinPop": true,
+     "mov": [
+      {
+       "r": 1.12,
+       "z": 0.45,
+       "dur": 0.3,
+       "acelera": true
+      }
+     ]
+    },
+    {
+     "k": "trofeo",
+     "x": 0,
+     "y": 1.8,
+     "z": 3.2,
+     "esc": 0.95,
+     "c": "naranja",
+     "r": 1.25,
+     "sinPop": true,
+     "mov": [
+      {
+       "r": 1.25,
+       "z": 1.0,
+       "dur": 0.3,
+       "acelera": true
+      }
+     ]
+    },
+    {
+     "k": "trofeo",
+     "x": -0.45,
+     "y": 1.75,
+     "z": 3.1500000000000004,
+     "esc": 0.95,
+     "c": "amarillo",
+     "r": 1.3800000000000001,
+     "sinPop": true,
+     "mov": [
+      {
+       "r": 1.3800000000000001,
+       "z": 0.95,
+       "dur": 0.3,
+       "acelera": true
+      }
+     ]
+    },
+    {
+     "k": "trofeo",
+     "x": 0.45,
+     "y": 1.75,
+     "z": 3.1500000000000004,
+     "esc": 0.95,
+     "c": "amarillo",
+     "r": 1.5100000000000002,
+     "sinPop": true,
+     "mov": [
+      {
+       "r": 1.5100000000000002,
+       "z": 0.95,
+       "dur": 0.3,
+       "acelera": true
+      }
+     ]
+    }
+   ],
+   "actores": [
+    {
+     "p": "periodista",
+     "x": 0,
+     "y": -0.2,
+     "esc": 0.82,
+     "cambia": {
+      "pelo": "largo",
+      "pelocol": "#2E1A12",
+      "ropa": "camisa",
+      "c": "#D8392B",
+      "c2": "blanco",
+      "pant": "#F0E7D6",
+      "piel": "#CF9068",
+      "gorra": "blanco",
+      "zap": "#F4EFE6"
+     },
+     "pose": "explicar",
+     "cara": "feliz",
+     "mira": [
+      0,
+      0.5
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "pose": "pecho",
+       "cara": "feliz",
+       "mira": [
+        0,
+        0
+       ]
+      },
+      {
+       "s": 2,
+       "at": 0,
+       "pose": "cadera",
+       "cara": "feliz"
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "cuenta",
+     "de": 0,
+     "a": 27,
+     "suf": " TORNEOS",
+     "y": 250,
+     "tam": 124,
+     "dur": 1.3,
+     "r": 0.2
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      -0.5,
+      -4.7,
+      1.5
+     ],
+     "mira": [
+      0,
+      0.3,
+      1.15
+     ],
+     "lente": 46
+    },
+    {
+     "de": 0.6,
+     "pos": [
+      0.35,
+      -4.2,
+      1.4
+     ],
+     "mira": [
+      0,
+      0.2,
+      1.15
+     ],
+     "lente": 46
+    },
+    {
+     "de": 1,
+     "pos": [
+      0.1,
+      -3.4,
+      1.35
+     ],
+     "mira": [
+      0,
+      0,
+      1.2
+     ],
+     "lente": 46
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "r": 0.1
+    },
+    {
+     "k": "pop",
+     "r": 0.5
+    },
+    {
+     "k": "pop",
+     "r": 0.95
+    },
+    {
+     "k": "campana",
+     "r": 1.5,
+     "g": 0.6
+    },
+    {
+     "k": "sello",
+     "s": 2,
+     "at": 0.1,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Y en abril de dos mil diez, a los veintiocho, llama a la prensa… y anuncia que se va.",
+   "set": "sala_juntas",
+   "trans": "latigo",
+   "mus": "foso",
+   "resalta": [
+    "veintiocho",
+    "prensa",
+    "va"
+   ],
+   "recreacion": true,
+   "props": [
+    {
+     "k": "escritorio",
+     "x": 0,
+     "y": -0.25,
+     "w": 1.7,
+     "d": 0.5
+    },
+    {
+     "k": "microfonos",
+     "x": 0,
+     "y": -0.35,
+     "z": 0.78,
+     "n": 5
+    },
+    {
+     "k": "silla",
+     "x": 0,
+     "y": 0.42
+    }
+   ],
+   "actores": [
+    {
+     "p": "periodista",
+     "x": 0,
+     "y": 0.4,
+     "sentado": true,
+     "cambia": {
+      "pelo": "largo",
+      "pelocol": "#2E1A12",
+      "ropa": "camisa",
+      "c": "#D8392B",
+      "c2": "blanco",
+      "pant": "#F0E7D6",
+      "piel": "#CF9068",
+      "gorra": null,
+      "zap": "#F4EFE6"
+     },
+     "pose": "apoyado",
+     "cara": "neutral",
+     "mira": [
+      0,
+      -0.1
+     ],
+     "habla": true,
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.45,
+       "gira": 0.2,
+       "mira": [
+        0.3,
+        0
+       ]
+      },
+      {
+       "s": 0,
+       "at": 0.7,
+       "gira": 0,
+       "cara": "preocupado",
+       "habla": false,
+       "pose": "pecho"
+      },
+      {
+       "s": 0,
+       "at": 0.85,
+       "cara": "feliz"
+      }
+     ]
+    },
+    {
+     "p": "agente",
+     "x": -0.8,
+     "y": -1.2,
+     "rot": 152,
+     "esc": 0.95,
+     "cambia": {
+      "sombrero": null,
+      "c": "#4F6F86"
+     },
+     "pose": "sostener",
+     "cara": "sorpresa",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.85,
+       "pose": "manos_cabeza"
+      }
+     ]
+    },
+    {
+     "p": "fundadora",
+     "x": 0.82,
+     "y": -1.15,
+     "rot": -152,
+     "esc": 0.92,
+     "cambia": {
+      "c": "#3E7C6A"
+     },
+     "pose": "sostener",
+     "cara": "sorpresa"
+    }
+   ],
+   "textos": [
+    {
+     "t": "ABRIL DE 2010",
+     "tipo": "golpe",
+     "y": 250,
+     "tam": 104,
+     "s": 0,
+     "at": 0.08
+    },
+    {
+     "t": "«ME VOY»",
+     "tipo": "golpe",
+     "y": 400,
+     "tam": 110,
+     "caja": "naranja",
+     "col": "#101010",
+     "s": 0,
+     "at": 0.86
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.6,
+      -6.0,
+      2.1
+     ],
+     "mira": [
+      0,
+      0,
+      1.2
+     ],
+     "lente": 44
+    },
+    {
+     "de": 0.62,
+     "pos": [
+      0.1,
+      -5.4,
+      2.0
+     ],
+     "mira": [
+      0,
+      0,
+      1.2
+     ],
+     "lente": 44
+    },
+    {
+     "de": 0.63,
+     "pos": [
+      0,
+      -2.7,
+      1.35
+     ],
+     "mira": [
+      0,
+      0.3,
+      1.25
+     ],
+     "lente": 42,
+     "corte": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.2
+    },
+    {
+     "k": "tick",
+     "r": 0.8
+    },
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.86
+    }
+   ]
+  },
+  {
+   "say": "Dijo que siempre quiso retirarse como la número uno. Y que quería devolverle a su familia el tiempo que el golf le había quitado.",
+   "set": "casa_adobe",
+   "trans": "plastilina",
+   "mus": "menor",
+   "resalta": [
+    "uno",
+    "familia",
+    "tiempo"
+   ],
+   "recreacion": true,
+   "props": [
+    {
+     "k": "trofeo",
+     "x": -1.0,
+     "y": 0.35,
+     "z": 0,
+     "esc": 1.15
+    }
+   ],
+   "actores": [
+    {
+     "p": "periodista",
+     "x": -1.55,
+     "y": -0.1,
+     "rot": 65,
+     "cambia": {
+      "pelo": "largo",
+      "pelocol": "#2E1A12",
+      "ropa": "camisa",
+      "c": "#3E7C6A",
+      "c2": "blanco",
+      "pant": "#F0E7D6",
+      "piel": "#CF9068",
+      "gorra": null,
+      "zap": "#F4EFE6"
+     },
+     "pose": "reposo",
+     "cara": "feliz",
+     "acc": [
+      {
+       "r": 0.1,
+       "x": -0.55,
+       "y": -0.05,
+       "dur": 1.5
+      },
+      {
+       "s": 0,
+       "at": 0.6,
+       "rot": 28,
+       "pose": "pecho"
+      },
+      {
+       "s": 1,
+       "at": 0.15,
+       "pose": "explicar",
+       "rot": 40
+      },
+      {
+       "s": 1,
+       "at": 0.5,
+       "cara": "muyfeliz",
+       "x": -0.38,
+       "dur": 0.5
+      }
+     ]
+    },
+    {
+     "p": "japones",
+     "x": 0.25,
+     "y": 0.12,
+     "rot": -32,
+     "cambia": {
+      "piel": "piel2",
+      "ropa": "camisa",
+      "c": "#4B76A8",
+      "c2": "blanco",
+      "lentes": true
+     },
+     "pose": "reposo",
+     "cara": "curioso",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.25,
+       "pose": "explicar",
+       "cara": "muyfeliz"
+      }
+     ]
+    },
+    {
+     "p": "chamana",
+     "x": 0.86,
+     "y": 0.3,
+     "rot": -35,
+     "esc": 0.92,
+     "cambia": {
+      "pelo": "chongo",
+      "pelocol": "#8A8178",
+      "ropa": "camisa",
+      "c": "#8E2F3C",
+      "c2": "crema"
+     },
+     "pose": "pecho",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.4,
+       "pose": "celebrar",
+       "cara": "muyfeliz"
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "t": "«COMO LA N.º 1»",
+     "tipo": "golpe",
+     "y": 280,
+     "tam": 98,
+     "s": 0,
+     "at": 0.62,
+     "hasta": {
+      "s": 1,
+      "at": 0.15
+     }
+    },
+    {
+     "t": "LA FAMILIA",
+     "tipo": "golpe",
+     "y": 280,
+     "tam": 110,
+     "caja": "naranja",
+     "col": "#101010",
+     "s": 1,
+     "at": 0.3
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      -0.5,
+      -5.0,
+      1.65
+     ],
+     "mira": [
+      0,
+      0,
+      1.15
+     ],
+     "lente": 45
+    },
+    {
+     "de": 1,
+     "pos": [
+      0.3,
+      -4.7,
+      1.6
+     ],
+     "mira": [
+      0.15,
+      0,
+      1.3
+     ],
+     "lente": 45
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0.1
+    },
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.62,
+     "g": 0.6
+    },
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Se despidió jugando en México. Y de la escuela que fundó en Guadalajara ya se graduaron más de cuatro mil alumnos.",
+   "set": "golf",
+   "setOpc": {
+    "hora": "atardecer",
+    "sem": 12
+   },
+   "trans": "latigo",
+   "mus": "mayor",
+   "resalta": [
+    "México",
+    "escuela",
+    "mil"
+   ],
+   "recreacion": true,
+   "props": [
+    {
+     "k": "bandera",
+     "x": 1.05,
+     "y": 1.1,
+     "t": "18",
+     "hasta": {
+      "s": 1,
+      "at": -0.02
+     }
+    },
+    {
+     "k": "escuela",
+     "x": 0.1,
+     "y": 1.25,
+     "esc": 1.0,
+     "s": 1,
+     "at": -0.02
+    }
+   ],
+   "actores": [
+    {
+     "p": "periodista",
+     "x": 0,
+     "y": 0,
+     "cambia": {
+      "pelo": "largo",
+      "pelocol": "#2E1A12",
+      "ropa": "camisa",
+      "c": "#D8392B",
+      "c2": "blanco",
+      "pant": "#F0E7D6",
+      "piel": "#CF9068",
+      "gorra": "blanco",
+      "zap": "#F4EFE6"
+     },
+     "pose": "saludar",
+     "cara": "feliz",
+     "mira": [
+      0,
+      0.1
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "gira": 0.3
+      },
+      {
+       "s": 1,
+       "at": 0,
+       "gira": -0.1,
+       "x": -0.78,
+       "y": -0.2,
+       "dur": 0.6,
+       "pose": "explicar",
+       "cara": "muyfeliz"
+      },
+      {
+       "s": 1,
+       "at": 0.7,
+       "pose": "celebrar"
+      }
+     ]
+    },
+    {
+     "p": "fundadora",
+     "x": 2.2,
+     "y": -0.2,
+     "rot": -60,
+     "esc": 0.58,
+     "cambia": {
+      "pelo": "trenzas",
+      "c": "amarillo",
+      "ropa": "camisa",
+      "c2": "blanco",
+      "pant": "#4A6FA5"
+     },
+     "pose": "reposo",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.02,
+       "x": -0.05,
+       "y": -0.75,
+       "dur": 1.1
+      },
+      {
+       "s": 1,
+       "at": 0.4,
+       "rot": 0,
+       "pose": "celebrar",
+       "cara": "muyfeliz"
+      }
+     ]
+    },
+    {
+     "p": "trabajador",
+     "x": 2.7,
+     "y": 0,
+     "rot": -60,
+     "esc": 0.6,
+     "cambia": {
+      "c": "#57B59A",
+      "pant": "#2C3448"
+     },
+     "pose": "reposo",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.06,
+       "x": 0.45,
+       "y": -0.6,
+       "dur": 1.2
+      },
+      {
+       "s": 1,
+       "at": 0.48,
+       "rot": 0,
+       "pose": "saludar",
+       "cara": "muyfeliz"
+      }
+     ]
+    },
+    {
+     "p": "ingeniera",
+     "x": 3.2,
+     "y": -0.4,
+     "rot": -60,
+     "esc": 0.55,
+     "cambia": {
+      "casco": null,
+      "ropa": "camisa",
+      "c": "#D9587C",
+      "c2": "blanco",
+      "pelo": "largo"
+     },
+     "pose": "reposo",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "x": 0.95,
+       "y": -0.75,
+       "dur": 1.2
+      },
+      {
+       "s": 1,
+       "at": 0.55,
+       "rot": -8,
+       "pose": "celebrar",
+       "cara": "muyfeliz"
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "t": "MORELIA",
+     "l": "mayo de 2010",
+     "tipo": "golpe",
+     "y": 250,
+     "tam": 110,
+     "r": 0.15,
+     "hasta": {
+      "s": 1,
+      "at": -0.02
+     }
+    },
+    {
+     "tipo": "cuenta",
+     "de": 0,
+     "a": 4000,
+     "pre": "+",
+     "suf": " GRADUADOS",
+     "y": 250,
+     "tam": 96,
+     "dur": 1.4,
+     "s": 1,
+     "at": 0.35
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      -0.4,
+      -5.0,
+      1.5
+     ],
+     "mira": [
+      0.1,
+      0,
+      1.35
+     ],
+     "lente": 45
+    },
+    {
+     "de": 0.28,
+     "pos": [
+      0,
+      -4.6,
+      1.5
+     ],
+     "mira": [
+      0.1,
+      0,
+      1.35
+     ],
+     "lente": 45
+    },
+    {
+     "de": 0.3,
+     "pos": [
+      0.6,
+      -6.2,
+      2.5
+     ],
+     "mira": [
+      0.1,
+      0,
+      1.2
+     ],
+     "lente": 44,
+     "corte": true
+    },
+    {
+     "de": 1,
+     "pos": [
+      0,
+      -5.5,
+      2.3
+     ],
+     "mira": [
+      0.1,
+      0,
+      1.15
+     ],
+     "lente": 44
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "r": 0.15,
+     "g": 0.6
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.4
+    },
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.75,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Hay quien espera a que lo bajen de la cima. Ella bajó sola. Y tú… ¿lo dejarías todo estando hasta arriba?",
+   "set": "mesa",
+   "setOpc": {
+    "c": "#34363F",
+    "rim": "#FF8A3C"
+   },
+   "trans": "plastilina",
+   "mus": "mayor",
+   "resalta": [
+    "sola",
+    "todo",
+    "arriba"
+   ],
+   "subY": 1500,
+   "props": [
+    {
+     "k": "podio",
+     "x": 0.62,
+     "y": 0.55,
+     "h": 0.62
+    },
+    {
+     "k": "trofeo",
+     "x": 0.62,
+     "y": 0.5,
+     "z": 0.62,
+     "esc": 1.0
+    },
+    {
+     "k": "letras",
+     "t": "IMPULSO REAL",
+     "x": 0,
+     "y": -0.95,
+     "z": 0.02,
+     "tam": 0.21,
+     "c": "naranja",
+     "s": 2,
+     "at": 0.45
+    }
+   ],
+   "actores": [
+    {
+     "p": "carnero",
+     "x": -0.45,
+     "y": 0.05,
+     "esc": 1.05,
+     "rot": 14,
+     "pose": "reposo",
+     "cara": "feliz",
+     "mira": [
+      0.4,
+      0.2
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0,
+       "rot": 8,
+       "mira": [
+        0,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "t": "¿Lo dejarías en la cima?",
+     "tipo": "sube",
+     "y": 215,
+     "tam": 72,
+     "s": 2,
+     "at": 0.2
+    },
+    {
+     "t": "SÍ / NO",
+     "tipo": "golpe",
+     "y": 345,
+     "tam": 96,
+     "caja": "naranja",
+     "col": "#101010",
+     "s": 2,
+     "at": 0.72
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.9,
+      -5.7,
+      1.7
+     ],
+     "mira": [
+      0,
+      0,
+      1.2
+     ],
+     "lente": 46
+    },
+    {
+     "de": 1,
+     "pos": [
+      -0.2,
+      -5.2,
+      1.6
+     ],
+     "mira": [
+      0,
+      0,
+      1.18
+     ],
+     "lente": 46
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.6
+    },
+    {
+     "k": "pop",
+     "s": 2,
+     "at": 0.72
+    }
+   ]
+  }
+ ],
+ "post": "Era la número uno del mundo… y se retiró a los 28.\n\nLorena Ochoa, de Guadalajara, llegó a la cima del golf femenil el 23 de abril de 2007 y ahí se quedó 158 semanas seguidas. Ganó 27 torneos de la LPGA, dos de ellos «majors». En abril de 2010 llamó a la prensa y anunció su retiro: quería irse como la número uno, despedirse en México y darle a su familia el tiempo que no le había podido dar en ocho años.\n\nJugó su despedida en Morelia. De la escuela que fundó en Guadalajara ya se graduaron más de 4,000 alumnos.\n\n¿Tú lo dejarías todo estando en la cima?\n\nRecreación en animación de plastilina 3D.",
+ "hashtags": [
+  "#LorenaOchoa",
+  "#Historias",
+  "#Golf"
+ ],
+ "sources": [
+  "https://www.lpga.com/news/2020-lorena-10-years-after",
+  "https://www.golfdigest.com/story/that-lorena-ochoa-retired-from-golf-at-age-28-and-as-world-no-1-is-still-shocking-10-years-later",
+  "https://guinnessworldrecords.com/world-records/629395-most-weeks-ranked-number-one-in-golf-female",
+  "https://www.eluniverso.com/2010/04/23/1/1442/mexicana-ochoa-retira-como-mejor-golf.html",
+  "https://expansion.mx/tendencias/2018/07/12/lorena-ochoa-cuando-la-familia-es-mas-importante-que-el-estrellato",
+  "https://en.wikipedia.org/wiki/Lorena_Ochoa"
+ ]
+}

@@ -542,6 +542,48 @@ def p_libro(v, o):
     letras(o.get("t", ""), o.get("tam", .42), L, v, (0, -.17, .62), (PI / 2, 0, 0), grosor=.12)
 
 
+def p_bandera(v, o):
+    """Hoyo de golf con banderín que ondea. t = número, c = color."""
+    cilindro(.13, .012, mat("#1A1411"), v, (0, 0, .004), abollar=0); cilindro(.016, 1.7, mat("blanco"), v, seg=12, abollar=.002); g = vacio((.02, 0, 1.28), v); caja(.62, .03, .40, mat(o.get("c", "rojo")), g, (.31, 0, 0), bisel=.012)
+    if o.get("t"):
+        letras(o["t"], .26, mat("blanco"), g, (.30, -.02, .10), grosor=.1)
+
+    def anim(t, r):
+        g.rotation_euler = (0, math.sin(t * 2.6) * .05, math.sin(t * 3.1) * .16)
+    return anim
+
+
+def p_pelota(v, o):
+    bola(o.get("rad", .055), mat("#FFFFFF", "liso"), v, (0, 0, o.get("rad", .055)), seg=18, abollar=0)
+
+
+def p_trofeo(v, o):
+    """Copa genérica. n = número en la base."""
+    M = mat(o.get("c", "amarillo"), "metal"); caja(.30, .30, .14, mat("madera2"), v, bisel=.02); objeto("copa", torno(suave([(.09, .14), (.035, .20), (.035, .28), (.12, .36), (.19, .50), (.20, .64), (.185, .645), (.16, .52), (.02, .40)], 34), 32, abollar=.004), M, v)
+    for q in (-1, 1):
+        tubo([(q * .185, 0, .60), (q * .30, 0, .57), (q * .27, 0, .44), (q * .14, 0, .40)], .02, M, v, res=3)
+    if o.get("n"):
+        letras(str(o["n"]), .10, mat("amarillo", "metal"), v, (0, -.155, .035), grosor=.12)
+
+
+def p_podio(v, o):
+    """Escalón de ganadores con el número al frente."""
+    h = o.get("h", .6); caja(1.05, .8, h, mat(o.get("c", "naranja")), v, bisel=.05); letras(o.get("t", "1"), o.get("tam", .42), mat("blanco"), v, (0, -.42, h * .5 - .16), grosor=.12)
+
+
+def p_microfonos(v, o):
+    rnd = random.Random(2)
+    for k in range(o.get("n", 5)):
+        x = (k - (o.get("n", 5) - 1) / 2) * .12; g = vacio((x, 0, 0), v, (.5 + rnd.uniform(-.08, .08), x * 1.2, 0)); cilindro(.012, .26, mat("carbon"), g, seg=10); bola(.045, mat(["rojo", "azul", "carbon", "naranja", "teal"][k % 5]), g, (0, 0, .29), (1, 1, 1.35), 14)
+
+
+def p_escuela(v, o):
+    """Escuela genérica de un piso con letrero y campana."""
+    W = mat(o.get("c", "#F0C46A")); caja(3.0, .9, 1.35, W, v, bisel=.05); caja(3.15, 1.02, .12, mat("#B5482E"), v, (0, 0, 1.35), bisel=.03); caja(.9, .95, .55, W, v, (0, 0, 1.40), bisel=.04); caja(1.0, 1.05, .10, mat("#B5482E"), v, (0, 0, 1.95), bisel=.03); caja(.5, .06, .92, mat("teal"), v, (0, -.46, 0), bisel=.03); caja(1.5, .05, .24, mat("blanco"), v, (0, -.47, 1.06), bisel=.02); letras(o.get("t", "ESCUELA"), .17, mat("#24506B"), v, (0, -.505, 1.11), grosor=.1); bola(.11, mat("amarillo", "metal"), v, (0, -.49, 1.70), (1, .6, 1.1), 16)
+    for x in (-1.05, 1.05):
+        caja(.58, .05, .5, mat("#9FD8EE", "luz", fuerza=.9), v, (x, -.45, .48), bisel=.02); caja(.05, .07, .5, mat("blanco"), v, (x, -.465, .48), bisel=.01); caja(.58, .07, .05, mat("blanco"), v, (x, -.465, .70), bisel=.01)
+
+
 PROPS = {k[2:]: f for k, f in list(globals().items()) if k.startswith("p_")}
 
 
@@ -691,6 +733,25 @@ def s_desierto(o):
         bola(.7, mat("#FFF3CF", "luz", fuerza=2.2), None, (2.4, 15.2, 7.4), (1, .2, 1)); luz((-3, -3.2, 3.6), (0, 0, 1), 190, .9, "#FFB777"); luz((4, 1.5, 4), (0, 0, 1.1), 300, .9, "#6E93FF"); luz((0, -7, 2.4), (0, 0, 1), 60, 3, "#BFD0FF")
     else:
         luz((-3.6, -3.4, 3.8), (0, 0, 1), 250, 1, "#FFD9A8"); luz((2.2, 3.4, 4.2), (0, 0, 1.3), 560, .8, "#FFE2A0"); luz((0, -7, 2.4), (0, 0, 1), 70, 3, "#C8D6F5")
+
+
+def s_golf(o):
+    """Campo de golf: lomas de pasto, árboles redondos y arena. hora: dia | atardecer."""
+    d = o.get("hora", "dia") == "dia"; mundo("#A9D3EE" if d else "#E79A5E", .75 if d else .6); rnd = random.Random(o.get("sem", 5)); caja(60, .3, 30, mat("#7CC3EA" if d else "#F0914A", "luz", fuerza=.85), None, (0, 16, -4), bisel=0, abollar=0); N, K = 50, 46
+    vs = malla([(x * .6 - 15, y * .45 - 7, max(0, y * .45 - 8.4) * .15 * (1.1 + math.sin(x * .38 + y * .1))) for y in range(K) for x in range(N)], [(y * N + x, y * N + x + 1, (y + 1) * N + x + 1, (y + 1) * N + x) for y in range(K - 1) for x in range(N - 1)], .05, .5, 3); objeto("pasto", vs, mat("#5FA53C" if d else "#5C8A38"), None, (0, 0, -.03))
+    cilindro(1.7, .03, mat("#7CC24C" if d else "#739F40"), None, (0, .1, -.012), abollar=.01); bola(1.0, mat("#EBD49A"), None, (2.5, 3.2, .02), (1.25, .7, .06), 24)
+    for k in range(13):
+        x = rnd.uniform(-5.6, 5.6); y = rnd.uniform(4.2, 8.5); z = max(0, y - 1.4) * .10; e = rnd.uniform(.8, 1.25); cilindro(.09 * e, .7 * e, mat("madera"), None, (x, y, z), seg=12)
+        for j in range(3):
+            bola(rnd.uniform(.42, .58) * e, mat(rnd.choice(["#2F7D3A", "#3E8F3F", "#27693A"])), None, (x + (j - 1) * .34 * e, y - .1 * j, z + (.95 + .24 * (j % 2)) * e), seg=18, semilla=k * 3 + j)
+    for k in range(4 if d else 2):
+        x = -4.5 + k * 3.1
+        for j in range(4):
+            bola(.5 - .07 * abs(j - 1.5), mat("#FFFFFF" if d else "#FFD2A6", "luz", fuerza=.9), None, (x + j * .5, 15, 6.1 + (k % 2) * 1.3 + .12 * (j % 2)), (1, .3, .75), 14, semilla=k + j)
+    if d:
+        luz((-4, -3.6, 5), (0, 0, 1), 520, 1.1, "#FFE9C4"); luz((4.2, 1, 3.4), (0, 0, 1.2), 210, .9, "#9AD0FF"); luz((0, -7, 2.6), (0, 0, 1), 110, 3, "#FFFFFF")
+    else:
+        bola(1.2, mat("#FFE3A0", "luz", fuerza=2.4), None, (-2.4, 15, 3.6), (1, .2, 1)); luz((-4, -3.5, 4.5), (0, 0, 1), 420, 1.1, "#FFC07A"); luz((4, 1, 3), (0, 0, 1.2), 200, .9, "#FF7A50"); luz((0, -7, 2.6), (0, 0, 1), 85, 3, "#FFEBD0")
 
 
 SETS = {k[2:]: f for k, f in list(globals().items()) if k.startswith("s_")}
