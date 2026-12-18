@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-18-sf-juarez-nueve-o-portero-2d",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-18-sf-juarez-nueve-o-portero-2d.json",
+ "hora": "2026-12-18 14:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Polémica 2D",
+ "serie": "Plan anterior",
+ "franquicia": "Plan anterior",
+ "personaje": "Lalo y Maru (La Tribuna)",
+ "tema": "¿A quién debe traer Juárez para 2027? Un 9 o un portero",
+ "objetivo": "comentarios",
+ "puntaje_tema": 87,
+ "calidad": {
+  "total": 87,
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 13,
+  "comico_emocional_o_informativo": 13,
+  "interaccion": 10,
+  "audiovisual": 8,
+  "monetizable": 8
+ },
+ "costo": "$0",
+ "experimento": "la polémica se discute entre dos aficionados con voz propia, sin narrador"
+}

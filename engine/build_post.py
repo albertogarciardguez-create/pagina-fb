@@ -20,6 +20,7 @@ Esquema (posts/<id>.json):
         # SF 3.0: con "pagina": "senorfutbol" sale en Bebas Neue, negro/blanco cálido y verde lima, con la mascota en la banda
         # "ilustracion": "porteria_calle" + "marco" [x0, x1, y0, y1] + "texto_x": el titular va dentro de una portería de ladrillos (16 dic)
         # "ilustracion": "dos_canchas" + "canchas" [{titulo, jug [[x, y, color]], balon, flechas [[[x,y],[x,y]]], notas [[x, y, texto]]} × 2] (% de la cancha; 17 dic)
+        # "ilustracion": "ticket" + "ticket" {cab [líneas], filas [[concepto, precio]], total [concepto, precio], pie, y, rot} y "fondo": "lima": nota de compra sobre verde lima, banda negra (18 dic)
         # IR 3.0 (15 dic 2026): infografía editorial minimalista (#111111, #FF6D19, #F2F1EB); "texto" = titular, máx. 4 filas
    "post": "texto del post con pregunta 👇", "hashtags": ["#..."], "sources": ["https://..."]}
 Formato 1080×1350 (4:5, el que más ocupa en el feed). Sin fotos, escudos ni logos de terceros.
@@ -102,7 +103,10 @@ def editorial(h):
     tit = "bb" if sf else "xb"
     if sf:
         acc = "#C4F52B"
-    tinta = "#111111" if sf and claro else acc
+    lima = h.get("fondo") == "lima"  # todo el fondo en verde lima y la banda en negro (18 dic)
+    if lima:
+        bg, fg = acc, "#111111"
+    tinta = "#111111" if sf and (claro or lima) else acc
     S = 2  # supermuestreo: bordes limpios en círculos y líneas
     im = Image.new("RGB", (W * S, H * S), bg)
     d = ImageDraw.Draw(im)
@@ -170,6 +174,37 @@ def editorial(h):
                     q = math.radians(k * 36); px, py = x + math.cos(q) * 116 * S, y + 8 * S + math.sin(q) * 112 * S
                     d.arc([px - 20 * S, py - 20 * S, px + 20 * S, py + 20 * S], k * 36 - 90, k * 36 + 90, fill="#D9B98A", width=5 * S)
     im = im.resize((W, H), Image.LANCZOS)
+    if h.get("ilustracion") == "ticket":  # nota de compra con el papel dentado, un poco girada
+        tk = h["ticket"]; tw, lh = 820, 66; n = len(tk["filas"])
+        th = 70 + 46 * len(tk["cab"]) + 40 + lh * n + 40 + 110 + 70
+        pap = Image.new("RGBA", (tw * 2, th * 2), (0, 0, 0, 0)); p = ImageDraw.Draw(pap)
+        dt = 20; pts = [(0, 30)]
+        for k in range(0, tw // dt):
+            pts += [(k * dt + dt / 2, 8), ((k + 1) * dt, 30)]
+        pts += [(tw, th - 30)]
+        for k in range(tw // dt, 0, -1):
+            pts += [(k * dt - dt / 2, th - 8), ((k - 1) * dt, th - 30)]
+        p.polygon([(a * 2, b * 2) for a, b in pts], fill="#FFFFFF")
+        mono = lambda z, b=True: ImageFont.truetype(next(f for f in ("/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf", os.path.join(F, "DejaVuSansMono-Bold.ttf"), os.path.join(F, "Montserrat-SemiBold.ttf")) if os.path.exists(f)), z * 2)
+        yy = 70
+        for k, t in enumerate(tk["cab"]):
+            p.text((tw, yy * 2), t, font=mono(34 if k == 0 else 25), fill="#111111", anchor="mm"); yy += 46
+        raya = lambda q: [p.line([(a * 2, q * 2), ((a + 12) * 2, q * 2)], fill="#8A8781", width=5) for a in range(44, tw - 50, 22)]
+        raya(yy); yy += 48
+        for a, b in tk["filas"]:
+            fm = mono(27); p.text((44 * 2, yy * 2), a, font=fm, fill="#111111", anchor="lm"); p.text(((tw - 44) * 2, yy * 2), b, font=fm, fill="#C8202B" if b.isupper() and not b.startswith("$") else "#111111", anchor="rm")
+            xa, xb = 44 + p.textlength(a, font=fm) / 2 + 14, tw - 44 - p.textlength(b, font=fm) / 2 - 14
+            while xa < xb:
+                p.ellipse([xa * 2 - 3, yy * 2 + 14, xa * 2 + 3, yy * 2 + 20], fill="#B5B1A8"); xa += 14
+            yy += lh
+        raya(yy); yy += 62
+        p.text((44 * 2, yy * 2), tk["total"][0], font=font("bb", 132), fill="#111111", anchor="lm"); p.text(((tw - 44) * 2, yy * 2 + 6), tk["total"][1], font=font("bb", 92), fill="#C8202B", anchor="rm"); yy += 72
+        p.text((tw, yy * 2), tk["pie"], font=mono(24), fill="#444444", anchor="mm")
+        pap = pap.rotate(tk.get("rot", 1.6), expand=True, resample=Image.BICUBIC)
+        pap = pap.resize((pap.width // 2, pap.height // 2), Image.LANCZOS)
+        px, py = (W - pap.width) // 2, tk.get("y", 400)
+        som = Image.new("RGBA", pap.size, (17, 17, 17, 0)); som.putalpha(pap.getchannel("A").point(lambda v: v * 90 // 255))
+        im.paste(som, (px + 12, py + 16), som); im.paste(pap, (px, py), pap)
     d = ImageDraw.Draw(im)
     x0 = 80
     for n, c in enumerate(h.get("canchas", [])):
@@ -186,9 +221,11 @@ def editorial(h):
     for ln in lineas:
         x = h.get("texto_x", x0)
         for w, em, lw in ln:
+            if em and lima:  # sobre lima, la palabra clave va en recuadro negro
+                d.rectangle([x - 12, y + s * 0.07, x + lw + 12, y + s * 1.19], fill="#111111")
             if em and sf and claro:
                 d.rectangle([x - 10, y + s * 0.02, x + lw + 10, y + s * 1.06], fill=acc)
-            d.text((x, y + (s * 0.08 if sf else 0)), w, font=f, fill=(tinta if em else fg))
+            d.text((x, y + (s * 0.08 if sf else 0)), w, font=f, fill=((acc if lima else tinta) if em else fg))
             x += lw + sp
         y += s * 1.1
     filas = h.get("filas", [])
@@ -211,11 +248,11 @@ def editorial(h):
             ty += lh
     if h.get("fuente"):
         d.text((x0, 1180), h["fuente"], font=font("rg", 25), fill=gris, anchor="lm")
-    d.rectangle([0, 1215, W, H], fill=acc)
+    d.rectangle([0, 1215, W, H], fill="#111111" if lima else acc)
     fq = font(tit, 62 if sf else 40)
     while d.textlength(h["pregunta"], font=fq) > W - (300 if sf else 440):
         fq = font(tit, fq.size - 2)
-    d.text((x0, 1282), h["pregunta"], font=fq, fill="#111111", anchor="lm")
+    d.text((x0, 1282), h["pregunta"], font=fq, fill=acc if lima else "#111111", anchor="lm")
     if sf:  # la mascota, en la banda
         logo = Image.open(os.path.join(ROOT, "engine", "assets", "senorfutbol_logo.png")).convert("RGBA").resize((118, 118), Image.LANCZOS)
         m = Image.new("L", (118, 118), 0)

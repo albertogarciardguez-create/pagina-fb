@@ -1,0 +1,31 @@
+{
+ "id": "2026-12-18-sf-portero-volado-2d",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-18-sf-portero-volado-2d.json",
+ "hora": "2026-12-18 20:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Comedia 2D",
+ "serie": "Deportivo La Cuota",
+ "franquicia": "Deportivo La Cuota",
+ "personaje": "Kevin",
+ "tema": "El portero que pierde todos los volados (piloto SF-4)",
+ "objetivo": "retención y comentarios",
+ "puntaje_tema": 92,
+ "calidad": {
+  "total": 92,
+  "gancho": 18,
+  "retencion": 18,
+  "originalidad": 15,
+  "comico_emocional_o_informativo": 15,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 8
+ },
+ "costo": "$0",
+ "experimento": "giro final: la moneda del gancho explica toda la historia",
+ "episodio": 4
+}

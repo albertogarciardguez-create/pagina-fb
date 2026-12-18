@@ -1,0 +1,1030 @@
+{
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "acento": "#C4F52B",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.1,
+ "pausaFrase": 0.18,
+ "pausaEscena": 0.28,
+ "inicio": 0.15,
+ "cola": 1.8,
+ "id": "2026-12-18-sf-juarez-nueve-o-portero-2d",
+ "titulo": "Juárez: ¿un 9 o un portero?",
+ "kind": "noticia",
+ "elenco": "la-tribuna",
+ "gancho": "Juárez: ¿un 9…\n<em>o un portero?</em>",
+ "gancho_dur": 1.9,
+ "scenes": [
+  {
+   "fondo": "gradas",
+   "subFondo": true,
+   "vineta": 0.2,
+   "trans": "corte",
+   "fondoOpc": {
+    "salta": 0.5,
+    "colorAfi": "#2E9E54",
+    "apaga": 0.58
+   },
+   "say": "¡Juárez necesita un nueve! ¡No! ¡Un portero!",
+   "voz": [
+    "lalo",
+    "maru",
+    "maru"
+   ],
+   "mus": "foso",
+   "nivel": 1,
+   "subY": 1600,
+   "resalta": [
+    "nueve",
+    "portero"
+   ],
+   "cam": {
+    "x": 480,
+    "y": 1060,
+    "z": 1.28
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0,
+     "cam": {
+      "x": 660,
+      "y": 1060,
+      "z": 1.5
+     },
+     "dur": 0.2
+    }
+   ],
+   "actores": [
+    {
+     "id": "l",
+     "p": "lalo",
+     "x": 330,
+     "y": 1530,
+     "pose": "reclamar",
+     "cara": "grito",
+     "mira": [
+      0.6,
+      0
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.4,
+       "salto": 50
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "manos_cadera",
+       "cara": "sorpresa",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "m",
+     "p": "maru",
+     "x": 750,
+     "y": 1530,
+     "pose": "brazos_cruzados",
+     "cara": "frustrado",
+     "mira": [
+      -0.7,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "pose": "reclamar",
+       "cara": "grito",
+       "dur": 0.15,
+       "salto": 50
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0,
+     "g": 0.8
+    },
+    {
+     "k": "rugido",
+     "s": 0,
+     "at": 0,
+     "g": 0.35
+    }
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "¡Dieciséis goles en diecisiete juegos! ¡Nadie metió menos!",
+   "voz": "lalo",
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "porteriaX": 1150,
+    "puntoX": 900
+   },
+   "vineta": 0.2,
+   "trans": "barrido",
+   "mus": "foso",
+   "resalta": [
+    "dieciséis",
+    "nadie",
+    "menos"
+   ],
+   "cam": {
+    "x": 760,
+    "y": 1080,
+    "z": 1.1
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.55,
+     "cam": {
+      "x": 860,
+      "y": 900,
+      "z": 1.1
+     },
+     "dur": 0.5
+    },
+    {
+     "s": 1,
+     "at": 0,
+     "cam": {
+      "x": 650,
+      "y": 1080,
+      "z": 1.55
+     },
+     "dur": 0.3
+    }
+   ],
+   "actores": [
+    {
+     "id": "j",
+     "p": "jugador",
+     "x": 540,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#1E7A3C",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#121212",
+       "corto": true
+      },
+      "medias": "#1E7A3C"
+     },
+     "pose": "carrera_tiro",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.35,
+       "pose": "patear",
+       "dur": 0.12
+      },
+      {
+       "s": 0,
+       "at": 0.8,
+       "pose": "manos_cabeza",
+       "cara": "frustrado",
+       "v": 0,
+       "dur": 0.25
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "balon",
+     "x": 640,
+     "y": 1490,
+     "radio": 27,
+     "capa": "frente",
+     "gira": 10,
+     "mov": {
+      "s": 0,
+      "at": 0.4,
+      "x": 1500,
+      "y": 330,
+      "dur": 0.7,
+      "lineal": true
+     }
+    }
+   ],
+   "chips": [
+    {
+     "t": "16",
+     "s": 0,
+     "at": 0.05,
+     "x": 540,
+     "y": 520,
+     "size": 150,
+     "lleno": true
+    },
+    {
+     "t": "GOLES A FAVOR · LOS MENOS, CON ATLANTE",
+     "s": 1,
+     "at": 0.05,
+     "x": 540,
+     "y": 1660,
+     "size": 32,
+     "lleno": true,
+     "col": "#FFFFFF"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.9
+    },
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.05,
+     "g": 0.6
+    }
+   ],
+   "gap": 0.15
+  },
+  {
+   "say": "¿Y los que nos metieron? ¡Treinta y siete! ¡Más que a nadie!",
+   "voz": "maru",
+   "fondo": "porteria_frente",
+   "vineta": 0.2,
+   "trans": "barrido",
+   "mus": "foso",
+   "resalta": [
+    "treinta",
+    "siete",
+    "nadie"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1060,
+    "z": 1.12
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1110,
+    "z": 1.4
+   },
+   "actores": [
+    {
+     "id": "p",
+     "p": "portero",
+     "x": 540,
+     "y": 1500,
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#F2C14E",
+       "c2": "#121212"
+      }
+     },
+     "pose": "portero_listo",
+     "cara": "asustado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.2,
+       "pose": "lanzarse_izq",
+       "dur": 0.3,
+       "salto": 60
+      },
+      {
+       "s": 0,
+       "at": 0.75,
+       "pose": "lanzarse_der",
+       "dur": 0.3,
+       "salto": 60
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "manos_cabeza",
+       "cara": "cansado",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "balon",
+     "x": 380,
+     "y": 1800,
+     "radio": 34,
+     "capa": "fondo",
+     "gira": 9,
+     "s": 0,
+     "at": 0.1,
+     "sinPop": true,
+     "mov": {
+      "s": 0,
+      "at": 0.1,
+      "x": 300,
+      "y": 960,
+      "dur": 0.4,
+      "s_": 0.6,
+      "lineal": true
+     }
+    },
+    {
+     "k": "balon",
+     "x": 540,
+     "y": 1800,
+     "radio": 34,
+     "capa": "frente",
+     "gira": 9,
+     "s": 0,
+     "at": 0.22,
+     "sinPop": true,
+     "mov": {
+      "s": 0,
+      "at": 0.22,
+      "x": 790,
+      "y": 930,
+      "dur": 0.4,
+      "s_": 0.6,
+      "lineal": true
+     }
+    },
+    {
+     "k": "balon",
+     "x": 700,
+     "y": 1800,
+     "radio": 34,
+     "capa": "fondo",
+     "gira": 9,
+     "s": 0,
+     "at": 0.33999999999999997,
+     "sinPop": true,
+     "mov": {
+      "s": 0,
+      "at": 0.33999999999999997,
+      "x": 380,
+      "y": 1180,
+      "dur": 0.4,
+      "s_": 0.6,
+      "lineal": true
+     }
+    },
+    {
+     "k": "balon",
+     "x": 380,
+     "y": 1800,
+     "radio": 34,
+     "capa": "frente",
+     "gira": 9,
+     "s": 0,
+     "at": 0.45999999999999996,
+     "sinPop": true,
+     "mov": {
+      "s": 0,
+      "at": 0.45999999999999996,
+      "x": 720,
+      "y": 1200,
+      "dur": 0.4,
+      "s_": 0.6,
+      "lineal": true
+     }
+    },
+    {
+     "k": "balon",
+     "x": 540,
+     "y": 1800,
+     "radio": 34,
+     "capa": "fondo",
+     "gira": 9,
+     "s": 0,
+     "at": 0.58,
+     "sinPop": true,
+     "mov": {
+      "s": 0,
+      "at": 0.58,
+      "x": 560,
+      "y": 900,
+      "dur": 0.4,
+      "s_": 0.6,
+      "lineal": true
+     }
+    },
+    {
+     "k": "balon",
+     "x": 700,
+     "y": 1800,
+     "radio": 34,
+     "capa": "frente",
+     "gira": 9,
+     "s": 0,
+     "at": 0.7,
+     "sinPop": true,
+     "mov": {
+      "s": 0,
+      "at": 0.7,
+      "x": 250,
+      "y": 1100,
+      "dur": 0.4,
+      "s_": 0.6,
+      "lineal": true
+     }
+    },
+    {
+     "k": "balon",
+     "x": 380,
+     "y": 1800,
+     "radio": 34,
+     "capa": "fondo",
+     "gira": 9,
+     "s": 0,
+     "at": 0.82,
+     "sinPop": true,
+     "mov": {
+      "s": 0,
+      "at": 0.82,
+      "x": 830,
+      "y": 1090,
+      "dur": 0.4,
+      "s_": 0.6,
+      "lineal": true
+     }
+    }
+   ],
+   "chips": [
+    {
+     "t": "37",
+     "s": 1,
+     "at": 0.05,
+     "x": 540,
+     "y": 520,
+     "size": 150,
+     "lleno": true
+    },
+    {
+     "t": "GOLES EN CONTRA · LOS MÁS DEL TORNEO",
+     "s": 2,
+     "at": 0.05,
+     "x": 540,
+     "y": 1660,
+     "size": 36,
+     "lleno": true,
+     "col": "#FFFFFF"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.6
+    },
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.6
+    },
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.7,
+     "g": 0.6
+    },
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.05,
+     "g": 0.7
+    }
+   ],
+   "gap": 0.15
+  },
+  {
+   "say": "Nueve de esos dieciséis… ¡los metió Estupiñán solito!",
+   "voz": "lalo",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.4
+   },
+   "vineta": 0.2,
+   "trans": "corte",
+   "mus": "foso",
+   "resalta": [
+    "nueve",
+    "Estupiñán",
+    "solito"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.1
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.5
+   },
+   "actores": [
+    {
+     "id": "a",
+     "p": "jugador",
+     "x": 190,
+     "y": 1440,
+     "esc": 0.8,
+     "z": -2,
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#1E7A3C",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#121212",
+       "corto": true
+      },
+      "medias": "#1E7A3C"
+     },
+     "pose": "brazos_cruzados",
+     "cara": "cansado",
+     "mira": [
+      0.7,
+      0
+     ]
+    },
+    {
+     "id": "b",
+     "p": "jugador",
+     "x": 890,
+     "y": 1440,
+     "esc": 0.8,
+     "z": -2,
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#1E7A3C",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#121212",
+       "corto": true
+      },
+      "medias": "#1E7A3C",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "rizado"
+      },
+      "piel": "#E2B08A"
+     },
+     "pose": "manos_cadera",
+     "cara": "cansado",
+     "mira": [
+      -0.7,
+      0
+     ]
+    },
+    {
+     "id": "e",
+     "p": "jugador",
+     "x": 540,
+     "y": 1530,
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#1E7A3C",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#121212",
+       "corto": true
+      },
+      "medias": "#1E7A3C",
+      "pelo": {
+       "c": "#121014",
+       "e": "corto"
+      },
+      "piel": "#6B4630"
+     },
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "salto": 90,
+       "dur": 0.35
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "9 DE 16",
+     "s": 0,
+     "at": 0.05,
+     "x": 540,
+     "y": 530,
+     "size": 110,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "rugido",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.5
+    },
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.05,
+     "g": 0.7
+    }
+   ],
+   "gap": 0.15
+  },
+  {
+   "say": "Ya se fueron Ayón, delantero… y Benny Díaz, portero.",
+   "voz": "maru",
+   "fondo": "vestidor",
+   "vineta": 0.2,
+   "trans": "barrido",
+   "mus": "foso",
+   "resalta": [
+    "Ayón",
+    "delantero",
+    "Benny",
+    "Díaz",
+    "portero"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.15
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.3
+   },
+   "actores": [
+    {
+     "id": "a",
+     "p": "jugador",
+     "x": 420,
+     "y": 1530,
+     "v": 1,
+     "dir": -1,
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#1E7A3C",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#121212",
+       "corto": true
+      },
+      "medias": "#1E7A3C"
+     },
+     "pose": "pie",
+     "cara": "triste",
+     "acc": [
+      {
+       "r": 0.1,
+       "x": -260,
+       "dur": 2.6,
+       "lineal": true
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "p": "portero",
+     "x": 680,
+     "y": 1530,
+     "v": 0,
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#F2C14E",
+       "c2": "#121212"
+      }
+     },
+     "pose": "relajado",
+     "cara": "triste",
+     "mira": [
+      -0.6,
+      0
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "v": 1,
+       "dir": 1,
+       "x": 1360,
+       "dur": 2.4,
+       "lineal": true
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "EL CLUB YA ANUNCIÓ SUS BAJAS",
+     "s": 0,
+     "at": 0.05,
+     "x": 540,
+     "y": 1660,
+     "size": 38,
+     "lleno": true,
+     "col": "#FFFFFF"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.7
+    }
+   ],
+   "gap": 0.2
+  },
+  {
+   "fondo": "gradas",
+   "subFondo": true,
+   "vineta": 0.2,
+   "trans": "corte",
+   "fondoOpc": {
+    "salta": 0.15,
+    "colorAfi": "#2E9E54",
+    "apaga": 0.58
+   },
+   "say": "¿Y cuándo arranca? El ocho de enero. Contra el bicampeón.",
+   "voz": [
+    "lalo",
+    "maru",
+    "maru"
+   ],
+   "mus": "no",
+   "corte": true,
+   "resalta": [
+    "ocho",
+    "enero",
+    "bicampeón"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1050,
+    "z": 1.2
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.45
+   },
+   "props": [
+    {
+     "k": "marcador",
+     "x": 540,
+     "y": 840,
+     "local": "JUÁREZ",
+     "visita": "CRUZ AZUL",
+     "gl": "?",
+     "gv": "?",
+     "min": "8 ENE · EN CASA",
+     "cl": "#1E7A3C",
+     "cv": "#1B3F8F",
+     "capa": "frente",
+     "s": 1,
+     "at": 0.1
+    }
+   ],
+   "actores": [
+    {
+     "id": "l",
+     "p": "lalo",
+     "x": 330,
+     "y": 1530,
+     "pose": "encoger",
+     "cara": "feliz",
+     "mira": [
+      0.7,
+      0
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.4,
+       "pose": "manos_cabeza",
+       "cara": "asustado",
+       "mira": [
+        0,
+        0
+       ],
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "m",
+     "p": "maru",
+     "x": 750,
+     "y": 1530,
+     "pose": "relajado",
+     "cara": "preocupado",
+     "mira": [
+      -0.6,
+      0
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.2,
+       "mira": [
+        0,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 2,
+     "at": 0.1,
+     "g": 0.9
+    }
+   ],
+   "gap": 0.55
+  },
+  {
+   "fondo": "gradas",
+   "subFondo": true,
+   "vineta": 0.2,
+   "trans": "corte",
+   "fondoOpc": {
+    "salta": 0.15,
+    "colorAfi": "#2E9E54",
+    "apaga": 0.58
+   },
+   "say": "¿Y si pedimos los dos? ¡Uno, Lalo! ¡Escoge uno!",
+   "voz": [
+    "lalo",
+    "maru",
+    "maru"
+   ],
+   "mus": "mayor",
+   "resalta": [
+    "dos",
+    "uno"
+   ],
+   "cam": {
+    "x": 480,
+    "y": 1060,
+    "z": 1.3
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0,
+     "cam": {
+      "x": 600,
+      "y": 1060,
+      "z": 1.45
+     },
+     "dur": 0.2
+    }
+   ],
+   "actores": [
+    {
+     "id": "l",
+     "p": "lalo",
+     "x": 330,
+     "y": 1530,
+     "pose": "encoger",
+     "cara": "feliz",
+     "mira": [
+      0.7,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "cara": "sorpresa",
+       "pose": "relajado",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "m",
+     "p": "maru",
+     "x": 750,
+     "y": 1530,
+     "pose": "brazos_cruzados",
+     "cara": "neutral",
+     "mira": [
+      -0.7,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "pose": {
+        "ai": [
+         1.5,
+         0.05
+        ],
+        "ad": [
+         0.55,
+         -1.9
+        ]
+       },
+       "cara": "grito",
+       "dur": 0.15
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0,
+     "g": 0.6
+    }
+   ],
+   "gap": 0.15
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Tú qué traes: un nueve… o un portero?",
+   "voz": "lalo",
+   "q": [
+    "¿Qué necesita",
+    "Juárez?"
+   ],
+   "opts": [
+    "UN 9",
+    "UN PORTERO"
+   ],
+   "mus": "mayor"
+  }
+ ],
+ "sources": [
+  "https://www.vivoelfutbol.com.mx/posiciones.php?so=GC (tabla final: 16 GF, 37 GC, 12 pts; Atlante también 16 GF)",
+  "https://espndeportes.espn.com/futbol/equipo/_/id/17851/FC%20Juarez",
+  "https://elheraldoslp.com.mx/new/2026/11/20/bravos-se-despide-del-apertura-2026-y-termina-en-el-fondo-de-la-tabla/ (9.º gol de Estupiñán)",
+  "https://nayaritnoticias.com/2026/12/17/oscar-estupinan-a-cruz-azul-se-mueve-la-delantera-del-campeon-de-liga-mx/ (9 goles)",
+  "https://fcjuarez.com/fc-juarez-informa-bajas-rumbo-al-clausura-2027/",
+  "https://www.record.com.mx/historia/calendario-del-cruz-azul-clausura-2027-fechas-horarios-y-partidos-importantes-2026121501462988230",
+  "https://laopcion.com.mx/juarez/definen-bravos-sus-tres-partidos-amistosos-rumbo-al-clausura-2027-20261215-535444.html",
+  "verificado 2026-12-18 09:10 (Ciudad Juárez)"
+ ],
+ "post": "Juárez necesita un 9… ¿o un portero?\n\nEn el Apertura 2026 los Bravos metieron 16 goles en 17 partidos (nadie metió menos; Atlante quedó igual) y recibieron 37, más que nadie. De esos 16, nueve fueron de Óscar Estupiñán.\n\nEl club ya anunció la salida de un delantero, Ettson Ayón, y de un portero, Benny Díaz. El Clausura arranca el 8 de enero en el Benito Juárez contra Cruz Azul, el bicampeón.\n\nSi solo alcanza para uno, ¿a quién traes?",
+ "hashtags": [
+  "#FCJuárez",
+  "#Bravos",
+  "#LigaMX"
+ ],
+ "redes_textos": {
+  "facebook": "Juárez necesita un 9… ¿o un portero?\n\nEn el Apertura 2026 los Bravos metieron 16 goles en 17 partidos (nadie metió menos; Atlante quedó igual) y recibieron 37, más que nadie. De esos 16, nueve fueron de Óscar Estupiñán.\n\nEl club ya anunció la salida de un delantero, Ettson Ayón, y de un portero, Benny Díaz. El Clausura arranca el 8 de enero en el Benito Juárez contra Cruz Azul, el bicampeón.\n\nSi solo alcanza para uno, ¿a quién traes?\n\n#FCJuárez #Bravos #LigaMX",
+  "tiktok": "16 goles a favor y 37 en contra. ¿Juárez necesita un 9 o un portero? #fcjuarez #bravos #ligamx #ciudadjuarez"
+ }
+}

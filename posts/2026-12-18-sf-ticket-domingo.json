@@ -1,0 +1,58 @@
+{
+ "id": "2026-12-18-sf-ticket-domingo",
+ "pagina": "senorfutbol",
+ "estilo": "editorial",
+ "fondo": "lima",
+ "ilustracion": "ticket",
+ "kicker": "Deportivo La Cuota",
+ "texto": "Lo que cuesta <em>un domingo</em>",
+ "texto_y": 140,
+ "texto_alto": 190,
+ "texto_max": 168,
+ "ticket": {
+  "y": 325,
+  "rot": 1.4,
+  "cab": [
+   "LIGA DE LA COLONIA",
+   "Cancha 3 · Domingo · 8:00 a. m."
+  ],
+  "filas": [
+   [
+    "1 Arbitraje",
+    "$50"
+   ],
+   [
+    "1 Agua que se tomó otro",
+    "$15"
+   ],
+   [
+    "1 Barrida sin calentar",
+    "3 SEMANAS"
+   ],
+   [
+    "1 «Regreso a comer»",
+    "7:40 P. M."
+   ],
+   [
+    "1 Cuota de Brayan",
+    "PENDIENTE"
+   ],
+   [
+    "0 Goles",
+    "SIN CARGO"
+   ]
+  ],
+  "total": [
+   "TOTAL",
+   "Y el domingo, otra vez"
+  ],
+  "pie": "No hay cambios ni devoluciones de rodilla"
+ },
+ "pregunta": "¿Qué le falta a tu cuenta?",
+ "post": "Dijiste que jugar los domingos era barato.\n\nArbitraje, el agua que se tomó otro, la barrida sin calentar y un «regreso a comer» que se cobró a las 7:40 de la noche. La cuota de Brayan sigue pendiente.\n\n¿Qué renglón le falta a tu cuenta?",
+ "hashtags": [
+  "#FutbolAmateur",
+  "#FutbolLlanero",
+  "#Futbol7"
+ ]
+}

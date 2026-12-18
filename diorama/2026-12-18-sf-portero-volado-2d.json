@@ -1,0 +1,1351 @@
+{
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "acento": "#C4F52B",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.1,
+ "pausaFrase": 0.18,
+ "pausaEscena": 0.28,
+ "inicio": 0.15,
+ "cola": 1.8,
+ "id": "2026-12-18-sf-portero-volado-2d",
+ "titulo": "Perdió el volado… otra vez",
+ "serie": "Deportivo La Cuota",
+ "episodio": 4,
+ "elenco": "la-cuota",
+ "gancho": "Perdió el volado…\n<em>otra vez</em>",
+ "gancho_dur": 1.9,
+ "nota": "Piloto SF-4 del Mandato 3.0 (Kevin). Comedia original con personajes ficticios. El remate en su propia área se cambió por el gol de portería a portería para no repetir la chilena del ep. 1 ni el autogol del ep. 3.",
+ "sources": [],
+ "scenes": [
+  {
+   "fondo": "llano",
+   "vineta": 0.22,
+   "ambiente": "llano",
+   "trans": "corte",
+   "mus": "comedia",
+   "say": "¿Águila o sol? ¡Águila! ¡Águila!",
+   "voz": [
+    "chuy",
+    "kevin",
+    "kevin"
+   ],
+   "nivel": 1,
+   "subY": 1600,
+   "subFondo": true,
+   "fondoOpc": {
+    "luz": "dia",
+    "solX": 980
+   },
+   "resalta": [
+    "águila",
+    "sol"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1010,
+    "z": 1.28
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0,
+     "cam": {
+      "x": 470,
+      "y": 960,
+      "z": 1.5
+     },
+     "dur": 0.4
+    }
+   ],
+   "props": [
+    {
+     "k": "moneda",
+     "doble": true,
+     "x": 560,
+     "y": 1010,
+     "radio": 74,
+     "capa": "frente",
+     "cara": "sol",
+     "n": 14,
+     "dur": 2.6,
+     "vuelo": {
+      "r": 0
+     },
+     "mov": {
+      "r": 0,
+      "x": 560,
+      "y": 1010,
+      "dur": 2.5,
+      "arco": 330,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 860,
+     "y": 1530,
+     "z": -1,
+     "pose": "brazos_cruzados",
+     "cara": "feliz",
+     "mira": [
+      -0.6,
+      -0.6
+     ]
+    },
+    {
+     "id": "c",
+     "p": "chuy",
+     "x": 560,
+     "y": 1530,
+     "pose": "puno",
+     "cara": "concentrado",
+     "mira": [
+      0,
+      -1
+     ]
+    },
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 235,
+     "y": 1530,
+     "pose": "relajado",
+     "cara": "preocupado",
+     "mira": [
+      0.6,
+      -0.9
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "pose": "manos_cabeza",
+       "cara": "asustado",
+       "dur": 0.2
+      },
+      {
+       "s": 2,
+       "at": 0,
+       "salto": 40
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0,
+     "g": 0.9
+    },
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.6
+    },
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.5
+    }
+   ],
+   "gap": 0.05
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.22,
+   "ambiente": "llano",
+   "trans": "corte",
+   "mus": "no",
+   "say": "Sol.",
+   "voz": "chuy",
+   "corte": true,
+   "fondoOpc": {
+    "luz": "dia",
+    "solX": 980
+   },
+   "resalta": [
+    "sol"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1010,
+    "z": 1.5
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1010,
+    "z": 1.9
+   },
+   "props": [
+    {
+     "k": "moneda",
+     "doble": true,
+     "x": 540,
+     "y": 1010,
+     "radio": 250,
+     "capa": "frente",
+     "cara": "sol",
+     "n": 3,
+     "dur": 0.35,
+     "vuelo": {
+      "r": 0
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0,
+     "g": 0.9
+    }
+   ],
+   "gap": 0.25,
+   "actores": []
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.22,
+   "ambiente": "llano",
+   "trans": "corte",
+   "mus": "comedia",
+   "say": "¡A la portería, Muro!",
+   "voz": "brayan",
+   "fondoOpc": {
+    "luz": "dia",
+    "porteriaX": 250
+   },
+   "resalta": [
+    "portería"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1090,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 430,
+    "y": 1080,
+    "z": 1.5
+   },
+   "actores": [
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 745,
+     "y": 1530,
+     "pose": "celebrar",
+     "cara": "muyfeliz",
+     "mira": [
+      -0.6,
+      0
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.3,
+       "pose": {
+        "ai": [
+         1.5,
+         0.05
+        ],
+        "ad": [
+         0.4,
+         2.2
+        ]
+       },
+       "dur": 0.2
+      },
+      {
+       "s": 0,
+       "at": 0.7,
+       "salto": 40
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 330,
+     "y": 1530,
+     "pose": "relajado",
+     "cara": "triste",
+     "mira": [
+      0.3,
+      0.6
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "VOLADOS PERDIDOS: 14 DE 14",
+     "s": 0,
+     "at": 0.35,
+     "x": 540,
+     "y": 1655,
+     "size": 42,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.35,
+     "g": 0.7
+    },
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0,
+     "g": 0.3
+    }
+   ],
+   "gap": 0.1
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.22,
+   "ambiente": "llano",
+   "trans": "corte",
+   "mus": "no",
+   "say": "Yo… era delantero.",
+   "voz": "kevin",
+   "fondoOpc": {
+    "luz": "dia",
+    "porteriaX": 540
+   },
+   "resalta": [
+    "delantero"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1090,
+    "z": 1.15
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1060,
+    "z": 1.9
+   },
+   "actores": [
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 540,
+     "y": 1530,
+     "pose": "relajado",
+     "cara": "cansado",
+     "mira": [
+      0,
+      0.2
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.7,
+       "cara": "triste",
+       "mira": [
+        0,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "rodadora",
+     "x": -100,
+     "y": 1420,
+     "mov": {
+      "r": 0,
+      "x": 1250,
+      "dur": 3,
+      "lineal": true
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "k": "grillos",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.9
+    }
+   ],
+   "gap": 0.45
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.22,
+   "ambiente": "llano",
+   "trans": "corte",
+   "mus": "comedia",
+   "say": "¿Atajarla? ¡Hoy ataco yo!",
+   "voz": "kevin",
+   "fondoOpc": {
+    "luz": "dia",
+    "porteriaX": 200
+   },
+   "resalta": [
+    "atajarla",
+    "ataco"
+   ],
+   "cam": {
+    "x": 470,
+    "y": 1090,
+    "z": 1.25
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.45,
+     "cam": {
+      "x": 900,
+      "y": 1130,
+      "z": 1.25
+     },
+     "dur": 0.6
+    }
+   ],
+   "actores": [
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 330,
+     "y": 1530,
+     "v": 0,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "mira": [
+      0.8,
+      -0.2
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.45,
+       "pose": "encoger",
+       "cara": "feliz",
+       "dur": 0.2
+      },
+      {
+       "s": 1,
+       "at": 0,
+       "pose": "puno",
+       "cara": "determinado",
+       "dur": 0.15
+      },
+      {
+       "s": 1,
+       "at": 0.45,
+       "v": 1,
+       "dir": 1,
+       "x": 1350,
+       "corre": true,
+       "dur": 1.3
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "balon",
+     "x": 1150,
+     "y": 900,
+     "radio": 27,
+     "gira": 10,
+     "capa": "frente",
+     "mov": {
+      "r": 0,
+      "x": 400,
+      "y": 1535,
+      "dur": 0.85,
+      "arco": 90,
+      "lineal": true
+     },
+     "hasta": {
+      "s": 1,
+      "at": 0.45
+     }
+    },
+    {
+     "k": "balon",
+     "x": 420,
+     "y": 1535,
+     "radio": 27,
+     "gira": 14,
+     "capa": "frente",
+     "sinPop": true,
+     "s": 1,
+     "at": 0.45,
+     "mov": {
+      "s": 1,
+      "at": 0.45,
+      "x": 1440,
+      "y": 1535,
+      "dur": 1.3
+     }
+    },
+    {
+     "k": "polvo",
+     "x": 340,
+     "y": 1540,
+     "s": 1,
+     "at": 0.45,
+     "radio": 150
+    }
+   ],
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.55,
+     "g": 0.5
+    },
+    {
+     "k": "whoosh",
+     "s": 1,
+     "at": 0.45,
+     "g": 0.8
+    }
+   ],
+   "gap": 0.1
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.22,
+   "ambiente": "llano",
+   "trans": "corte",
+   "mus": "comedia",
+   "say": "¡Kevin! ¡La portería!",
+   "voz": [
+    "tacho",
+    "tacho"
+   ],
+   "fondoOpc": {
+    "luz": "dia",
+    "porteriaX": 170
+   },
+   "resalta": [
+    "portería"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1090,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 520,
+    "y": 1080,
+    "z": 1.55
+   },
+   "actores": [
+    {
+     "id": "t",
+     "p": "tacho",
+     "x": 420,
+     "y": 1530,
+     "pose": "reclamar",
+     "cara": "grito",
+     "mira": [
+      0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "pose": {
+        "ai": [
+         1.5,
+         0.05
+        ],
+        "ad": [
+         0.4,
+         0.5
+        ]
+       },
+       "mira": [
+        -0.8,
+        0
+       ],
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": -150,
+     "y": 1620,
+     "v": 1,
+     "dir": 1,
+     "z": 2,
+     "pose": "pie",
+     "cara": "muyfeliz",
+     "acc": [
+      {
+       "r": 0,
+       "x": 1300,
+       "corre": true,
+       "dur": 1.1
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "balon",
+     "x": -60,
+     "y": 1625,
+     "radio": 30,
+     "gira": 14,
+     "capa": "frente",
+     "mov": {
+      "r": 0,
+      "x": 1390,
+      "dur": 1.1
+     }
+    }
+   ],
+   "gap": 0.05
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.22,
+   "ambiente": "llano",
+   "trans": "corte",
+   "mus": "comedia",
+   "say": "¡Se quita a uno! ¡Se quita a dos!",
+   "voz": "kevin",
+   "fondoOpc": {
+    "luz": "dia"
+   },
+   "resalta": [
+    "uno",
+    "dos"
+   ],
+   "cam": {
+    "x": 260,
+    "y": 1120,
+    "z": 1.3
+   },
+   "camSteps": [
+    {
+     "r": 0,
+     "cam": {
+      "x": 1270,
+      "y": 1120,
+      "z": 1.3
+     },
+     "dur": 2.3
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "rival",
+     "x": 560,
+     "y": 1500,
+     "esc": 0.92,
+     "z": -1,
+     "v": 1,
+     "dir": -1,
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F4F4F0",
+       "c2": "#121212",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#F4F4F0",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      }
+     },
+     "pose": "apoyo_frente",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.35,
+       "pose": "sentado_piso",
+       "cara": "sorpresa",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "z",
+     "p": "rival",
+     "x": 1050,
+     "y": 1500,
+     "esc": 0.92,
+     "z": -1,
+     "v": 1,
+     "dir": -1,
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F4F4F0",
+       "c2": "#121212",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#F4F4F0",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      }
+     },
+     "pose": "apoyo_frente",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.35,
+       "pose": "sentado_piso",
+       "cara": "sorpresa",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 60,
+     "y": 1530,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "muyfeliz",
+     "acc": [
+      {
+       "r": 0,
+       "x": 1300,
+       "corre": true,
+       "dur": 2.2
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "balon",
+     "x": 150,
+     "y": 1540,
+     "radio": 27,
+     "gira": 14,
+     "capa": "frente",
+     "mov": {
+      "r": 0,
+      "x": 1400,
+      "dur": 2.2
+     }
+    },
+    {
+     "k": "polvo",
+     "x": 560,
+     "y": 1510,
+     "s": 0,
+     "at": 0.5,
+     "radio": 120
+    },
+    {
+     "k": "polvo",
+     "x": 1050,
+     "y": 1510,
+     "s": 1,
+     "at": 0.5,
+     "radio": 120
+    }
+   ],
+   "sfx": [
+    {
+     "k": "resbalon",
+     "s": 0,
+     "at": 0.45,
+     "g": 0.6
+    },
+    {
+     "k": "resbalon",
+     "s": 1,
+     "at": 0.45,
+     "g": 0.6
+    },
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0,
+     "g": 0.35
+    }
+   ],
+   "gap": 0
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.22,
+   "ambiente": "llano",
+   "trans": "corte",
+   "mus": "comedia",
+   "say": "¡Y tira!",
+   "voz": "kevin",
+   "fondoOpc": {
+    "luz": "dia",
+    "porteriaX": 900
+   },
+   "resalta": [
+    "tira"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1080,
+    "z": 1.15
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.7,
+     "cam": {
+      "x": 820,
+      "y": 1080,
+      "z": 1.5
+     },
+     "dur": 0.35
+    }
+   ],
+   "actores": [
+    {
+     "id": "p",
+     "p": "portero",
+     "x": 900,
+     "y": 1400,
+     "esc": 0.86,
+     "z": -1,
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#F2C14E",
+       "c2": "#121212"
+      }
+     },
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "mira": [
+      -0.7,
+      0
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 1.15,
+       "pose": "puno",
+       "cara": "feliz",
+       "dur": 0.12
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 300,
+     "y": 1530,
+     "v": 1,
+     "dir": 1,
+     "pose": "carrera_tiro",
+     "cara": "grito",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.45,
+       "pose": "patear",
+       "dur": 0.1
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "balon",
+     "x": 400,
+     "y": 1535,
+     "radio": 27,
+     "gira": 12,
+     "capa": "frente",
+     "mov": {
+      "s": 0,
+      "at": 0.5,
+      "x": 905,
+      "y": 1120,
+      "dur": 0.35,
+      "lineal": true
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.9
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 1.2,
+     "g": 0.7
+    }
+   ],
+   "gap": 0.75
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.22,
+   "ambiente": "llano",
+   "trans": "corte",
+   "mus": "comedia",
+   "say": "No. No, no, no, ¡no!",
+   "voz": "kevin",
+   "fondoOpc": {
+    "luz": "dia"
+   },
+   "subFondo": true,
+   "resalta": [
+    "no"
+   ],
+   "cam": {
+    "x": 900,
+    "y": 1090,
+    "z": 1.15
+   },
+   "camSteps": [
+    {
+     "r": 0.15,
+     "cam": {
+      "x": 250,
+      "y": 1060,
+      "z": 1.15
+     },
+     "dur": 1.7
+    }
+   ],
+   "actores": [
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 1000,
+     "y": 1530,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "asustado",
+     "mira": [
+      0.4,
+      -1
+     ],
+     "acc": [
+      {
+       "r": 0.1,
+       "x": -50,
+       "corre": true,
+       "dur": 2.1,
+       "cara": "grito"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "balon",
+     "x": 1500,
+     "y": 1000,
+     "radio": 30,
+     "gira": -9,
+     "capa": "frente",
+     "mov": {
+      "r": 0,
+      "x": -500,
+      "y": 1000,
+      "dur": 2.0,
+      "arco": 260,
+      "lineal": true
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0,
+     "g": 0.9
+    }
+   ],
+   "gap": 0
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.22,
+   "ambiente": "llano",
+   "trans": "corte",
+   "mus": "no",
+   "say": "Solita…",
+   "voz": "tacho",
+   "corte": true,
+   "fondoOpc": {
+    "luz": "dia",
+    "porteriaX": 430
+   },
+   "resalta": [
+    "solita"
+   ],
+   "cam": {
+    "x": 600,
+    "y": 1120,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 450,
+    "y": 1130,
+    "z": 1.6
+   },
+   "lento": {
+    "r": 0.1,
+    "hasta": {
+     "r": 1.6
+    }
+   },
+   "props": [
+    {
+     "k": "balon",
+     "x": 1120,
+     "y": 1500,
+     "radio": 24,
+     "gira": -5,
+     "mov": {
+      "r": 0,
+      "x": 430,
+      "y": 1270,
+      "dur": 1.7,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [],
+   "chips": [
+    {
+     "t": "0-1",
+     "s": 0,
+     "at": 0.9,
+     "x": 540,
+     "y": 1655,
+     "size": 70,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.4
+    },
+    {
+     "k": "grillos",
+     "s": 0,
+     "at": 0.9,
+     "g": 0.9
+    }
+   ],
+   "gap": 1.25
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.22,
+   "ambiente": "llano",
+   "trans": "corte",
+   "mus": "comedia",
+   "say": "¿Ya me toca adelante? Anotado.",
+   "voz": [
+    "kevin",
+    "chuy"
+   ],
+   "fondoOpc": {
+    "luz": "tarde",
+    "solX": 220
+   },
+   "resalta": [
+    "adelante",
+    "anotado"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1080,
+    "z": 1.4
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0,
+     "cam": {
+      "x": 740,
+      "y": 1070,
+      "z": 1.8
+     },
+     "dur": 0.3
+    }
+   ],
+   "actores": [
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 340,
+     "y": 1530,
+     "pose": "encoger",
+     "cara": "feliz",
+     "mira": [
+      0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "relajado",
+       "cara": "cansado",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "p": "chuy",
+     "x": 750,
+     "y": 1530,
+     "pose": "anotar",
+     "obj": "libreta",
+     "cara": "concentrado",
+     "mira": [
+      0,
+      0.9
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0,
+     "g": 0.8
+    }
+   ],
+   "gap": 0.2
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.22,
+   "ambiente": "llano",
+   "trans": "corte",
+   "mus": "comedia",
+   "say": "Oigan… ¡esta moneda tiene dos soles! ¡Me habla mi mamá!",
+   "voz": [
+    "kevin",
+    "kevin",
+    "brayan"
+   ],
+   "fondoOpc": {
+    "luz": "tarde",
+    "solX": 220
+   },
+   "resalta": [
+    "dos",
+    "soles",
+    "mamá"
+   ],
+   "cam": {
+    "x": 430,
+    "y": 1010,
+    "z": 1.9
+   },
+   "camSteps": [
+    {
+     "s": 2,
+     "at": 0,
+     "cam": {
+      "x": 600,
+      "y": 1090,
+      "z": 1.25
+     },
+     "dur": 0.25
+    }
+   ],
+   "actores": [
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 800,
+     "y": 1530,
+     "pose": "jarras",
+     "cara": "feliz",
+     "mira": [
+      0.6,
+      -0.5
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.5,
+       "cara": "asustado",
+       "mira": [
+        -0.8,
+        0
+       ]
+      },
+      {
+       "s": 2,
+       "at": 0,
+       "v": 1,
+       "dir": 1,
+       "x": 1500,
+       "corre": true,
+       "dur": 1.3
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 360,
+     "y": 1530,
+     "pose": {
+      "ad": [
+       0.95,
+       1.35
+      ],
+      "ai": [
+       0.12,
+       0.08
+      ],
+      "hd": 0.05
+     },
+     "cara": "concentrado",
+     "mira": [
+      0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "cara": "sorpresa"
+      },
+      {
+       "s": 2,
+       "at": 0.1,
+       "pose": "reclamar",
+       "cara": "enojado",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "moneda",
+     "doble": true,
+     "x": 575,
+     "y": 1030,
+     "radio": 105,
+     "capa": "frente",
+     "cara": "sol",
+     "n": 4,
+     "dur": 1.5,
+     "vuelo": {
+      "s": 0,
+      "at": 0.3
+     },
+     "hasta": {
+      "s": 2,
+      "at": 0.05
+     }
+    },
+    {
+     "k": "polvo",
+     "x": 850,
+     "y": 1540,
+     "s": 2,
+     "at": 0.05,
+     "radio": 170
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.7
+    },
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.7
+    },
+    {
+     "k": "resbalon",
+     "s": 2,
+     "at": 0,
+     "g": 0.7
+    }
+   ],
+   "gap": 0.45
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Cómo eligen al portero en tu equipo?",
+   "voz": "beto",
+   "q": [
+    "¿Cómo eligen al",
+    "portero en tu equipo?"
+   ],
+   "mus": "comedia",
+   "vineta": 0.22
+  }
+ ],
+ "post": "Catorce volados. Catorce veces a la portería.\n\nKevin era delantero… hasta que llegó al Deportivo La Cuota. Hoy se cansó de atajar, salió jugando desde su área y dejó la portería sola. La moneda, por cierto, tenía dos soles.\n\n¿Cómo eligen al portero en tu equipo: volado, turnos o el que llega al último?",
+ "hashtags": [
+  "#FutbolAmateur",
+  "#FutbolLlanero",
+  "#Futbol7",
+  "#DeportivoLaCuota"
+ ],
+ "redes_textos": {
+  "facebook": "Catorce volados. Catorce veces a la portería.\n\nKevin era delantero… hasta que llegó al Deportivo La Cuota. Hoy se cansó de atajar, salió jugando desde su área y dejó la portería sola. La moneda, por cierto, tenía dos soles.\n\n¿Cómo eligen al portero en tu equipo: volado, turnos o el que llega al último?\n\n#FutbolAmateur #FutbolLlanero #Futbol7 #DeportivoLaCuota",
+  "tiktok": "14 volados perdidos… y la moneda tenía dos soles 🪙 ¿Cómo eligen al portero en tu equipo? #futbolamateur #portero #futbolllanero #humorfutbolero"
+ }
+}

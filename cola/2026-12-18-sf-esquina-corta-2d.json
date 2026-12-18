@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-18-sf-esquina-corta-2d",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-18-sf-esquina-corta-2d.json",
+ "hora": "2026-12-18 16:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Pizarra 2D",
+ "serie": "Plan anterior",
+ "franquicia": "Plan anterior",
+ "personaje": "Profe Tacho, Brayan y Kevin",
+ "tema": "Tiro de esquina corto en fútbol 7: 3 pasos y ejercicio",
+ "objetivo": "guardados y comentarios",
+ "puntaje_tema": 86,
+ "calidad": {
+  "total": 86,
+  "gancho": 17,
+  "retencion": 17,
+  "originalidad": 14,
+  "comico_emocional_o_informativo": 13,
+  "interaccion": 8,
+  "audiovisual": 9,
+  "monetizable": 8
+ },
+ "costo": "$0",
+ "experimento": "táctica contada por los personajes de La Cuota con pizarrón animado"
+}

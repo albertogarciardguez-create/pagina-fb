@@ -1,0 +1,596 @@
+{
+ "id": "2026-12-18-sf-mascota-europa",
+ "titulo": "Al Real Madrid le tocó el barrio",
+ "serie": "El Señor Fútbol",
+ "plantilla": "mascota",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+10Hz",
+ "voice": "em_alex",
+ "voces": {
+  "grito": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+26Hz",
+   "vel": 1.12
+  },
+  "alegre": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+16Hz",
+   "vel": 1.16
+  },
+  "misterio": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+2Hz",
+   "vel": 1.0
+  },
+  "rapido": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+12Hz",
+   "vel": 1.24
+  },
+  "susto": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+22Hz",
+   "vel": 1.02
+  }
+ },
+ "speed": 1.12,
+ "pausaFrase": 0.12,
+ "pausaEscena": 0.2,
+ "inicio": 0.75,
+ "cola": 1.9,
+ "bpm": 122,
+ "musica_vol": 2.3,
+ "gancho": "",
+ "zapato": "#3BA9FF",
+ "post": "¿El Real Madrid… en pasto sintético? 🎩⚽\n\nEl sorteo de octavos de la Copa del Rey le puso enfrente al Europa, un equipo del barrio de Gràcia, en Barcelona: tercera categoría, lugar 14 de su grupo y una cancha para 4,000 personas. En su liga no lo dejan jugar ahí porque el pasto es artificial, pero en la Copa sí se vale. Y en esa cancha ya cayeron el Rayo Vallecano, en penales, y el Málaga, 1-0.\n\nEs a un solo partido, entre el 5 y el 7 de enero.\n\n¿Pasa el Madrid o hay sorpresa en el barrio?",
+ "hashtags": [
+  "#RealMadrid",
+  "#CopaDelRey",
+  "#CEEuropa"
+ ],
+ "redes_textos": {
+  "facebook": "¿El Real Madrid… en pasto sintético? 🎩⚽\n\nEl sorteo de octavos de la Copa del Rey le puso enfrente al Europa, un equipo del barrio de Gràcia, en Barcelona: tercera categoría, lugar 14 de su grupo y una cancha para 4,000 personas. En su liga no lo dejan jugar ahí porque el pasto es artificial, pero en la Copa sí se vale. Y en esa cancha ya cayeron el Rayo Vallecano, en penales, y el Málaga, 1-0.\n\nEs a un solo partido, entre el 5 y el 7 de enero.\n\n¿Pasa el Madrid o hay sorpresa en el barrio?\n\n#RealMadrid #CopaDelRey #CEEuropa",
+  "tiktok": "Al Real Madrid le tocó jugar en pasto sintético, como nosotros 😅 ¿Sorpresa en el barrio? #realmadrid #copadelrey #futbol #ceeuropa"
+ },
+ "sources": [
+  "https://www.realmadrid.com/es-ES/noticias/futbol/primer-equipo/actualidad/sorteo-octavos-de-final-de-la-copa-del-rey-18-12-2026",
+  "https://www.infobae.com/espana/deportes/2026/12/18/que-es-el-cd-europa-el-rival-del-real-madrid-en-la-copa-del-rey-un-fundador-de-la-liga-que-juega-de-prestado-fuera-de-su-barrio/",
+  "https://www.eltiempo.com/deportes/futbol-internacional/copa-del-rey-real-madrid-y-barcelona-tendran-exigentes-visitas-en-los-octavos-de-final-tras-el-sorteo-de-este-18-de-diciembre-3610329",
+  "https://www.flashscore.com.mx/noticias/futbol-copa-del-rey-fiesta-antifascista-tumbo-rayo-barrio-gracia/pverKXF7/",
+  "verificado 2026-12-18 (Ciudad Juárez)"
+ ],
+ "scenes": [
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "say": "¿El Real Madrid… en pasto sintético?",
+   "voz": "grito",
+   "fondo": "noche",
+   "pose": "senala",
+   "cara": "sorpresa",
+   "y": 1230,
+   "s_": 0.84,
+   "resalta": [
+    "madrid",
+    "pasto",
+    "sintético"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.35,
+     "pose": "encoger",
+     "cara": "duda",
+     "mira": [
+      0,
+      -1
+     ]
+    },
+    {
+     "s": 0,
+     "at": 0.62,
+     "pose": "arriba",
+     "cara": "feliz",
+     "salto": 70
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.6
+    }
+   ],
+   "graf": [
+    {
+     "k": "grande",
+     "t": "¿EL MADRID",
+     "y": 455,
+     "z": 185,
+     "c": "#FFFFFF",
+     "ya": true,
+     "r": 0
+    },
+    {
+     "k": "grande",
+     "t": "EN SINTÉTICO?",
+     "y": 630,
+     "z": 178,
+     "c": "#FFD23B",
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "sfx": [
+    {
+     "k": "resbalon",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.6
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.9
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "say": "¡Sorteo de Copa del Rey! ¡Le tocó el Europa… un equipo de barrio!",
+   "voz": [
+    "rapido",
+    "alegre"
+   ],
+   "fondo": "morado",
+   "pose": "baile",
+   "cara": "feliz",
+   "y": 1240,
+   "s_": 0.84,
+   "resalta": [
+    "copa",
+    "europa",
+    "barrio"
+   ],
+   "acc": [
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "senala_izq",
+     "cara": "picaro",
+     "mira": [
+      -0.3,
+      -1
+     ]
+    },
+    {
+     "s": 1,
+     "at": 0.65,
+     "pose": "arriba",
+     "salto": 110
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0.1
+    }
+   ],
+   "graf": [
+    {
+     "k": "trofeo",
+     "s": 0,
+     "at": 0.05,
+     "y": 560,
+     "hasta": {
+      "s": 1,
+      "at": 0
+     }
+    },
+    {
+     "k": "grande",
+     "t": "EL EUROPA",
+     "y": 490,
+     "z": 255,
+     "c": "#C4F52B",
+     "s": 1,
+     "at": 0.08,
+     "sub": "TERCERA CATEGORÍA · LUGAR 14"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.05,
+     "g": 0.7
+    },
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "say": "¡Cancha para cuatro mil! ¡Huele a tercer tiempo, compadre!",
+   "voz": [
+    "grito",
+    "alegre"
+   ],
+   "fondo": "lima",
+   "pose": "jarras",
+   "cara": "picaro",
+   "y": 1240,
+   "s_": 0.84,
+   "resalta": [
+    "cuatro",
+    "mil",
+    "tercer",
+    "tiempo"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.4,
+     "pose": "arriba",
+     "cara": "feliz",
+     "salto": 110
+    },
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "sombrero",
+     "cara": "picaro"
+    },
+    {
+     "s": 1,
+     "at": 0.6,
+     "pose": "baile",
+     "cara": "feliz"
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.6
+    }
+   ],
+   "graf": [
+    {
+     "k": "cuenta",
+     "de": 0,
+     "a": 4000,
+     "z": 330,
+     "y": 480,
+     "c": "#FFFFFF",
+     "dur": 0.7,
+     "s": 0,
+     "at": 0,
+     "sub": "LUGARES EN EL NOU SARDENYA"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.7
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.7
+    },
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.65,
+     "g": 0.7
+    },
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "say": "Y en su liga… ¡no los dejan jugar ahí! ¡Por el pasto!",
+   "voz": [
+    "misterio",
+    "grito",
+    "alegre"
+   ],
+   "fondo": "blaugrana",
+   "pose": "camara",
+   "cara": "duda",
+   "y": 1240,
+   "s_": 0.84,
+   "resalta": [
+    "liga",
+    "no",
+    "pasto"
+   ],
+   "acc": [
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "encoger",
+     "cara": "sorpresa",
+     "salto": 100,
+     "suda": true
+    },
+    {
+     "s": 2,
+     "at": 0,
+     "pose": "jarras",
+     "cara": "bravo"
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0
+    }
+   ],
+   "graf": [
+    {
+     "k": "grande",
+     "t": "¿Y EN SU LIGA?",
+     "y": 500,
+     "z": 200,
+     "c": "#FFFFFF",
+     "s": 0,
+     "at": 0.05,
+     "hasta": {
+      "s": 1,
+      "at": 0
+     }
+    },
+    {
+     "k": "tarjeta",
+     "y": 520,
+     "s": 1,
+     "at": 0,
+     "c": "#E3262E",
+     "t": "NO"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 1,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0.05,
+     "g": 0.8
+    },
+    {
+     "k": "resbalon",
+     "s": 2,
+     "at": 0,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "say": "Pero ojo: ¡ahí ya cayeron dos de Primera! ¡El Rayo y el Málaga!",
+   "voz": [
+    "alegre",
+    "grito"
+   ],
+   "fondo": "fiesta",
+   "pose": "jarras",
+   "cara": "picaro",
+   "y": 1240,
+   "s_": 0.84,
+   "resalta": [
+    "dos",
+    "primera",
+    "rayo",
+    "málaga"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.35,
+     "pose": "senala",
+     "cara": "feliz",
+     "mira": [
+      0.3,
+      -1
+     ]
+    },
+    {
+     "s": 1,
+     "at": 0.05,
+     "pose": "arriba",
+     "cara": "feliz",
+     "salto": 90
+    },
+    {
+     "s": 1,
+     "at": 0.6,
+     "pose": "baile"
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.35
+    },
+    {
+     "s": 1,
+     "at": 0.5
+    }
+   ],
+   "graf": [
+    {
+     "k": "grande",
+     "t": "¡CAYERON 2!",
+     "y": 430,
+     "z": 200,
+     "c": "#FFFFFF",
+     "s": 0,
+     "at": 0.3
+    },
+    {
+     "k": "globo",
+     "t": "RAYO · EN PENALES",
+     "y": 600,
+     "z": 96,
+     "c": "#FFD23B",
+     "s": 1,
+     "at": 0,
+     "rot": -0.04
+    },
+    {
+     "k": "globo",
+     "t": "MÁLAGA · 1-0",
+     "y": 750,
+     "z": 96,
+     "c": "#C4F52B",
+     "s": 1,
+     "at": 0.45,
+     "rot": 0.03
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.7
+    },
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0.45,
+     "g": 0.7
+    },
+    {
+     "k": "ovacion",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "say": "Entonces… ¿gana el Madrid, o hay sorpresa en el barrio?",
+   "voz": [
+    "misterio",
+    "grito"
+   ],
+   "fondo": "lima",
+   "pose": "camara",
+   "cara": "picaro",
+   "confeti": 70,
+   "y": 1240,
+   "s_": 0.82,
+   "resalta": [
+    "madrid",
+    "sorpresa",
+    "barrio"
+   ],
+   "acc": [
+    {
+     "s": 1,
+     "at": 0.05,
+     "pose": "senala_izq",
+     "cara": "duda"
+    },
+    {
+     "s": 1,
+     "at": 0.5,
+     "pose": "senala",
+     "cara": "picaro"
+    },
+    {
+     "s": 1,
+     "at": 0.8,
+     "pose": "baile",
+     "cara": "feliz",
+     "salto": 50
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0.5
+    }
+   ],
+   "graf": [
+    {
+     "k": "globo",
+     "t": "A) EL MADRID",
+     "y": 450,
+     "z": 130,
+     "c": "#FFFFFF",
+     "s": 1,
+     "at": 0.05,
+     "rot": -0.04
+    },
+    {
+     "k": "globo",
+     "t": "B) EL BARRIO",
+     "y": 655,
+     "z": 130,
+     "c": "#FFD23B",
+     "s": 1,
+     "at": 0.5,
+     "rot": 0.04
+    }
+   ],
+   "firma": {
+    "s": 1,
+    "at": 0.75
+   },
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.05,
+     "g": 0.7
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.7
+    },
+    {
+     "k": "ovacion",
+     "s": 1,
+     "at": 0.7,
+     "g": 0.6
+    }
+   ]
+  }
+ ]
+}

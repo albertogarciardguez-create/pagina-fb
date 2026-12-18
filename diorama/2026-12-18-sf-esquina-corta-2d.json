@@ -1,0 +1,1149 @@
+{
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "acento": "#C4F52B",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.1,
+ "pausaFrase": 0.18,
+ "pausaEscena": 0.28,
+ "inicio": 0.15,
+ "cola": 1.8,
+ "id": "2026-12-18-sf-esquina-corta-2d",
+ "titulo": "Tiro de esquina corto en fútbol 7",
+ "kind": "pizarra",
+ "serie": "El pizarrón del Profe Tacho",
+ "elenco": "la-cuota",
+ "gancho": "Tu tiro de esquina\n<em>nunca es gol</em>",
+ "gancho_dur": 1.9,
+ "sources": [
+  "Contenido táctico propio; sin datos que verificar"
+ ],
+ "scenes": [
+  {
+   "fondo": "llano",
+   "vineta": 0.22,
+   "ambiente": "llano",
+   "trans": "corte",
+   "mus": "comedia",
+   "say": "¡Todos arriba! ¡Ahí les va!",
+   "voz": "brayan",
+   "nivel": 1,
+   "subY": 1600,
+   "subFondo": true,
+   "fondoOpc": {
+    "luz": "dia",
+    "porteriaX": 1050
+   },
+   "resalta": [
+    "arriba",
+    "va"
+   ],
+   "cam": {
+    "x": 470,
+    "y": 1060,
+    "z": 1.25
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.6,
+     "cam": {
+      "x": 760,
+      "y": 860,
+      "z": 1.0
+     },
+     "dur": 0.4
+    }
+   ],
+   "actores": [
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 900,
+     "y": 1420,
+     "esc": 0.75,
+     "z": -2,
+     "pose": "saludar",
+     "cara": "preocupado",
+     "mira": [
+      -0.6,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.8,
+       "pose": "manos_cabeza",
+       "cara": "asustado",
+       "mira": [
+        0.2,
+        -1
+       ],
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 330,
+     "y": 1530,
+     "v": 0,
+     "pose": {
+      "ai": [
+       0.12,
+       0.08
+      ],
+      "ad": [
+       2.75,
+       0.2
+      ]
+     },
+     "cara": "grito",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.8,
+       "v": 1,
+       "dir": 1,
+       "pose": "carrera_tiro",
+       "dur": 0.15
+      },
+      {
+       "s": 1,
+       "at": 0.5,
+       "pose": "patear",
+       "dur": 0.1
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "balon",
+     "x": 450,
+     "y": 1530,
+     "radio": 28,
+     "capa": "frente",
+     "gira": 10,
+     "mov": {
+      "s": 1,
+      "at": 0.55,
+      "x": 1500,
+      "y": 40,
+      "dur": 0.8,
+      "lineal": true
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 0,
+     "at": 0,
+     "g": 0.5
+    },
+    {
+     "k": "patada",
+     "s": 1,
+     "at": 0.55,
+     "g": 0.9
+    },
+    {
+     "k": "whoosh",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.22,
+   "ambiente": "llano",
+   "trans": "corte",
+   "mus": "no",
+   "say": "Otra vez… a la calle.",
+   "voz": "kevin",
+   "corte": true,
+   "fondoOpc": {
+    "luz": "dia"
+   },
+   "resalta": [
+    "calle"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.6
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1060,
+    "z": 1.9
+   },
+   "actores": [
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 540,
+     "y": 1530,
+     "pose": "relajado",
+     "cara": "cansado",
+     "mira": [
+      0.5,
+      -0.9
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "mira": [
+        0,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "grillos",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.8
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.22,
+   "ambiente": "llano",
+   "trans": "corte",
+   "mus": "comedia",
+   "say": "Hazlo corto, muchacho.",
+   "voz": "tacho",
+   "fondoOpc": {
+    "luz": "dia",
+    "solX": 980
+   },
+   "resalta": [
+    "corto"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 440,
+    "y": 1080,
+    "z": 1.6
+   },
+   "actores": [
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 760,
+     "y": 1530,
+     "pose": "encoger",
+     "cara": "sorpresa",
+     "mira": [
+      -0.7,
+      0
+     ]
+    },
+    {
+     "id": "t",
+     "p": "tacho",
+     "x": 380,
+     "y": 1530,
+     "pose": "brazos_cruzados",
+     "cara": "neutral",
+     "mira": [
+      0.7,
+      0
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.4,
+       "pose": "senalar",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.7
+    }
+   ],
+   "gap": 0.1
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.22,
+   "ambiente": "llano",
+   "trans": "barrido",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "dia",
+    "solX": 980
+   },
+   "cam": {
+    "x": 540,
+    "y": 960,
+    "z": 1.0
+   },
+   "camFija": true,
+   "say": "Uno: un compañero se acerca… y jala a un defensa.",
+   "voz": "tacho",
+   "resalta": [
+    "uno",
+    "acerca",
+    "jala"
+   ],
+   "props": [
+    {
+     "k": "pizarron",
+     "x": 540,
+     "y": 850,
+     "w": 860,
+     "h": 720,
+     "jug": [
+      {
+       "id": "C",
+       "x": 96,
+       "y": 4,
+       "c": "#C8202B",
+       "t": "1"
+      },
+      {
+       "id": "A",
+       "x": 66,
+       "y": 34,
+       "c": "#C8202B",
+       "t": "2"
+      },
+      {
+       "id": "T",
+       "x": 40,
+       "y": 70,
+       "c": "#C8202B",
+       "t": "3"
+      },
+      {
+       "id": "X",
+       "x": 58,
+       "y": 20,
+       "c": "#C8202B",
+       "t": ""
+      },
+      {
+       "id": "D",
+       "x": 30,
+       "y": 36,
+       "c": "#C8202B",
+       "t": ""
+      },
+      {
+       "id": "P",
+       "x": 50,
+       "y": 6,
+       "c": "#F4F4F0"
+      },
+      {
+       "id": "a",
+       "x": 60,
+       "y": 28,
+       "c": "#F4F4F0"
+      },
+      {
+       "id": "b",
+       "x": 52,
+       "y": 15,
+       "c": "#F4F4F0"
+      },
+      {
+       "id": "c",
+       "x": 36,
+       "y": 24,
+       "c": "#F4F4F0"
+      }
+     ],
+     "balon": [
+      94,
+      7
+     ],
+     "pasos": [
+      {
+       "s": 0,
+       "at": 0.35,
+       "dur": 1.0,
+       "pos": {
+        "A": [
+         80,
+         20
+        ],
+        "a": [
+         71,
+         24
+        ]
+       },
+       "flecha": [
+        [
+         66,
+         34
+        ],
+        [
+         78,
+         22
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "actores": [
+    {
+     "id": "t",
+     "p": "tacho",
+     "x": 250,
+     "y": 1800,
+     "esc": 0.95,
+     "z": 1,
+     "pose": "saludar",
+     "cara": "concentrado",
+     "mira": [
+      0.4,
+      -0.9
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "1 · ACÉRCATE",
+     "s": 0,
+     "at": 0,
+     "x": 650,
+     "y": 1420,
+     "size": 52,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.35,
+     "g": 0.7
+    }
+   ],
+   "gap": 0.1
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.22,
+   "ambiente": "llano",
+   "trans": "corte",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "dia",
+    "solX": 980
+   },
+   "cam": {
+    "x": 540,
+    "y": 960,
+    "z": 1.0
+   },
+   "camFija": true,
+   "say": "Dos: se la tocas… y te la regresa.",
+   "voz": "tacho",
+   "resalta": [
+    "dos",
+    "tocas",
+    "regresa"
+   ],
+   "props": [
+    {
+     "k": "pizarron",
+     "x": 540,
+     "y": 850,
+     "w": 860,
+     "h": 720,
+     "jug": [
+      {
+       "id": "C",
+       "x": 96,
+       "y": 4,
+       "c": "#C8202B",
+       "t": "1"
+      },
+      {
+       "id": "A",
+       "x": 80,
+       "y": 20,
+       "c": "#C8202B",
+       "t": "2"
+      },
+      {
+       "id": "T",
+       "x": 40,
+       "y": 70,
+       "c": "#C8202B",
+       "t": "3"
+      },
+      {
+       "id": "X",
+       "x": 58,
+       "y": 20,
+       "c": "#C8202B",
+       "t": ""
+      },
+      {
+       "id": "D",
+       "x": 30,
+       "y": 36,
+       "c": "#C8202B",
+       "t": ""
+      },
+      {
+       "id": "P",
+       "x": 50,
+       "y": 6,
+       "c": "#F4F4F0"
+      },
+      {
+       "id": "a",
+       "x": 71,
+       "y": 24,
+       "c": "#F4F4F0"
+      },
+      {
+       "id": "b",
+       "x": 52,
+       "y": 15,
+       "c": "#F4F4F0"
+      },
+      {
+       "id": "c",
+       "x": 36,
+       "y": 24,
+       "c": "#F4F4F0"
+      }
+     ],
+     "balon": [
+      94,
+      7
+     ],
+     "pasos": [
+      {
+       "s": 0,
+       "at": 0.2,
+       "dur": 0.45,
+       "balon": [
+        82,
+        18
+       ],
+       "flecha": [
+        [
+         94,
+         7
+        ],
+        [
+         84,
+         17
+        ]
+       ],
+       "pase": true
+      },
+      {
+       "s": 0,
+       "at": 0.35,
+       "dur": 0.8,
+       "pos": {
+        "C": [
+         80,
+         5
+        ]
+       }
+      },
+      {
+       "s": 0,
+       "at": 0.65,
+       "dur": 0.45,
+       "balon": [
+        78,
+        8
+       ],
+       "flecha": [
+        [
+         81,
+         17
+        ],
+        [
+         79,
+         10
+        ]
+       ],
+       "pase": true
+      },
+      {
+       "s": 0,
+       "at": 0.6,
+       "dur": 0.8,
+       "pos": {
+        "T": [
+         46,
+         56
+        ],
+        "b": [
+         60,
+         11
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "actores": [
+    {
+     "id": "t",
+     "p": "tacho",
+     "x": 250,
+     "y": 1800,
+     "esc": 0.95,
+     "z": 1,
+     "pose": {
+      "ad": [
+       2.5,
+       0.5
+      ],
+      "ai": [
+       0.1,
+       0.1
+      ]
+     },
+     "cara": "concentrado",
+     "mira": [
+      0.4,
+      -0.9
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "2 · TOCA Y SIGUE",
+     "s": 0,
+     "at": 0,
+     "x": 650,
+     "y": 1420,
+     "size": 52,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.5
+    },
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.65,
+     "g": 0.5
+    }
+   ],
+   "gap": 0.1
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.22,
+   "ambiente": "llano",
+   "trans": "corte",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "dia",
+    "solX": 980
+   },
+   "cam": {
+    "x": 540,
+    "y": 960,
+    "z": 1.0
+   },
+   "camFija": true,
+   "say": "Tres: pase atrás, raso. El que viene de frente… la empuja.",
+   "voz": "tacho",
+   "resalta": [
+    "tres",
+    "atrás",
+    "raso",
+    "frente"
+   ],
+   "props": [
+    {
+     "k": "pizarron",
+     "x": 540,
+     "y": 850,
+     "w": 860,
+     "h": 720,
+     "jug": [
+      {
+       "id": "C",
+       "x": 80,
+       "y": 5,
+       "c": "#C8202B",
+       "t": "1"
+      },
+      {
+       "id": "A",
+       "x": 80,
+       "y": 20,
+       "c": "#C8202B",
+       "t": "2"
+      },
+      {
+       "id": "T",
+       "x": 46,
+       "y": 56,
+       "c": "#C8202B",
+       "t": "3"
+      },
+      {
+       "id": "X",
+       "x": 58,
+       "y": 20,
+       "c": "#C8202B",
+       "t": ""
+      },
+      {
+       "id": "D",
+       "x": 30,
+       "y": 36,
+       "c": "#C8202B",
+       "t": ""
+      },
+      {
+       "id": "P",
+       "x": 50,
+       "y": 6,
+       "c": "#F4F4F0"
+      },
+      {
+       "id": "a",
+       "x": 71,
+       "y": 24,
+       "c": "#F4F4F0"
+      },
+      {
+       "id": "b",
+       "x": 60,
+       "y": 11,
+       "c": "#F4F4F0"
+      },
+      {
+       "id": "c",
+       "x": 36,
+       "y": 24,
+       "c": "#F4F4F0"
+      }
+     ],
+     "balon": [
+      78,
+      8
+     ],
+     "pasos": [
+      {
+       "s": 0,
+       "at": 0.45,
+       "dur": 0.7,
+       "balon": [
+        50,
+        30
+       ],
+       "flecha": [
+        [
+         77,
+         9
+        ],
+        [
+         53,
+         28
+        ]
+       ],
+       "pase": true
+      },
+      {
+       "s": 1,
+       "at": 0.0,
+       "dur": 0.8,
+       "pos": {
+        "T": [
+         49,
+         35
+        ]
+       },
+       "flecha": [
+        [
+         46,
+         56
+        ],
+        [
+         48,
+         41
+        ]
+       ],
+       "col": "#FFFFFF"
+      },
+      {
+       "s": 1,
+       "at": 0.75,
+       "dur": 0.3,
+       "balon": [
+        43,
+        -1
+       ],
+       "pos": {
+        "P": [
+         54,
+         6
+        ]
+       }
+      }
+     ]
+    }
+   ],
+   "actores": [
+    {
+     "id": "t",
+     "p": "tacho",
+     "x": 250,
+     "y": 1800,
+     "esc": 0.95,
+     "z": 1,
+     "pose": "saludar",
+     "cara": "feliz",
+     "mira": [
+      0.4,
+      -0.9
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "3 · ATRÁS Y RASO",
+     "s": 0,
+     "at": 0,
+     "x": 650,
+     "y": 1420,
+     "size": 52,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.45,
+     "g": 0.5
+    },
+    {
+     "k": "patada",
+     "s": 1,
+     "at": 0.75,
+     "g": 0.8
+    },
+    {
+     "k": "ovacion",
+     "s": 1,
+     "at": 0.9,
+     "g": 0.4
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.22,
+   "ambiente": "llano",
+   "trans": "corte",
+   "mus": "comedia",
+   "say": "¡Va, Profe! Ni corrí.",
+   "voz": [
+    "brayan",
+    "tacho"
+   ],
+   "fondoOpc": {
+    "luz": "tarde",
+    "porteriaX": 830
+   },
+   "resalta": [
+    "corrí"
+   ],
+   "cam": {
+    "x": 600,
+    "y": 1090,
+    "z": 1.12
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0,
+     "cam": {
+      "x": 520,
+      "y": 1070,
+      "z": 1.7
+     },
+     "dur": 0.35
+    }
+   ],
+   "actores": [
+    {
+     "id": "p",
+     "p": "portero",
+     "x": 850,
+     "y": 1400,
+     "esc": 0.8,
+     "z": -2,
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#F2C14E",
+       "c2": "#121212"
+      }
+     },
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "mira": [
+      -0.6,
+      0
+     ],
+     "acc": [
+      {
+       "r": 0.95,
+       "pose": "lanzarse_der",
+       "dur": 0.25
+      },
+      {
+       "s": 1,
+       "at": 0,
+       "pose": "sentado_piso",
+       "dur": 0.3,
+       "cara": "triste"
+      }
+     ]
+    },
+    {
+     "id": "t",
+     "p": "tacho",
+     "x": 520,
+     "y": 1530,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "neutral",
+     "acc": [
+      {
+       "r": 0.6,
+       "pose": "patear",
+       "dur": 0.12
+      },
+      {
+       "r": 1.0,
+       "pose": "pie",
+       "dur": 0.2
+      },
+      {
+       "s": 1,
+       "at": -0.1,
+       "v": 0,
+       "pose": "brazos_cruzados",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "k": "balon",
+     "x": 60,
+     "y": 1560,
+     "radio": 27,
+     "gira": 12,
+     "capa": "frente",
+     "mov": {
+      "r": 0,
+      "x": 620,
+      "y": 1540,
+      "dur": 0.65,
+      "lineal": true
+     },
+     "hasta": {
+      "r": 0.66
+     }
+    },
+    {
+     "k": "balon",
+     "x": 620,
+     "y": 1540,
+     "radio": 27,
+     "gira": 12,
+     "capa": "frente",
+     "sinPop": true,
+     "r": 0.66,
+     "mov": {
+      "r": 0.66,
+      "x": 690,
+      "y": 1180,
+      "dur": 0.35,
+      "lineal": true
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "k": "patada",
+     "d": 0.0,
+     "g": 0.5
+    },
+    {
+     "k": "patada",
+     "d": 0.64,
+     "g": 0.9
+    },
+    {
+     "k": "ovacion",
+     "d": 0.95,
+     "g": 0.6
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.22,
+   "ambiente": "llano",
+   "trans": "corte",
+   "mus": "comedia",
+   "say": "Para el domingo: tres contra dos, desde la esquina. Diez intentos.",
+   "voz": "tacho",
+   "fondoOpc": {
+    "luz": "tarde",
+    "solX": 220
+   },
+   "resalta": [
+    "tres",
+    "dos",
+    "diez"
+   ],
+   "cam": {
+    "x": 470,
+    "y": 1060,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 500,
+    "y": 1070,
+    "z": 1.5
+   },
+   "actores": [
+    {
+     "id": "t",
+     "p": "tacho",
+     "x": 470,
+     "y": 1530,
+     "pose": "senalar",
+     "cara": "concentrado",
+     "mira": [
+      0.4,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "pose": "jarras",
+       "mira": [
+        0,
+        0
+       ],
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "EJERCICIO: 3 CONTRA 2 · 10 INTENTOS",
+     "s": 0,
+     "at": 0.1,
+     "x": 540,
+     "y": 1655,
+     "size": 38,
+     "lleno": true
+    },
+    {
+     "t": "SOLO VALE EL GOL RASO",
+     "s": 1,
+     "at": 0.1,
+     "x": 540,
+     "y": 1560,
+     "size": 38,
+     "lleno": true,
+     "col": "#FFFFFF"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 0,
+     "at": 0,
+     "g": 0.4
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.7
+    }
+   ],
+   "gap": 0.15
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Tu equipo lo tira corto?",
+   "voz": "beto",
+   "q": [
+    "¿Tu equipo tira",
+    "el córner corto?"
+   ],
+   "opts": [
+    "SÍ",
+    "NO"
+   ],
+   "mus": "comedia",
+   "vineta": 0.22
+  }
+ ],
+ "post": "Tu tiro de esquina nunca termina en gol. Hazlo corto.\n\n1. Un compañero se acerca a la esquina y jala a un defensa.\n2. Se la tocas y sigues tu carrera: te la regresa.\n3. Pase atrás y raso, para el que viene de frente.\n\nEjercicio del Profe Tacho: tres contra dos desde la esquina, diez intentos y solo vale el gol raso.\n\n¿Tu equipo lo tira corto o todo va a la olla?",
+ "hashtags": [
+  "#Futbol7",
+  "#Táctica",
+  "#FutbolAmateur"
+ ],
+ "redes_textos": {
+  "facebook": "Tu tiro de esquina nunca termina en gol. Hazlo corto.\n\n1. Un compañero se acerca a la esquina y jala a un defensa.\n2. Se la tocas y sigues tu carrera: te la regresa.\n3. Pase atrás y raso, para el que viene de frente.\n\nEjercicio del Profe Tacho: tres contra dos desde la esquina, diez intentos y solo vale el gol raso.\n\n¿Tu equipo lo tira corto o todo va a la olla?\n\n#Futbol7 #Táctica #FutbolAmateur",
+  "tiktok": "Tu tiro de esquina nunca es gol. Hazlo corto: 3 pasos ⚽ ¿Tu equipo lo tira corto? #futbol7 #tactica #tirodeesquina #entrenador"
+ }
+}

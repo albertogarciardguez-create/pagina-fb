@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-18-sf-mascota-europa",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-18-sf-mascota-europa.json",
+ "hora": "2026-12-18 18:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Mascota",
+ "serie": "El Señor Fútbol",
+ "franquicia": "El Señor Fútbol",
+ "personaje": "El Señor Fútbol",
+ "tema": "Copa del Rey: al Real Madrid le tocó el Europa, equipo de barrio con pasto sintético",
+ "objetivo": "descubrimiento",
+ "puntaje_tema": 91,
+ "calidad": {
+  "total": 91,
+  "gancho": 19,
+  "retencion": 18,
+  "originalidad": 14,
+  "comico_emocional_o_informativo": 14,
+  "interaccion": 9,
+  "audiovisual": 8,
+  "monetizable": 9
+ },
+ "costo": "$0",
+ "experimento": "22 s en lugar de 31, sin la entrada rodando y con el ángulo de barrio"
+}

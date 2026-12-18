@@ -1,0 +1,7 @@
+{
+ "_nota": "La Tribuna: dos aficionados originales que discuten la polémica del día (desde el 18 dic 2026). No cambies apariencia ni voces. Playera verde lisa, sin escudos ni marcas.",
+ "personajes": {
+  "lalo": {"nombre": "Lalo, el de la tribuna", "corto": "LALO", "color": "#C4F52B", "piel": "#C98E64", "ancho": 1.08, "barriga": 0.4, "barba": 0.6, "pelo": {"c": "#1A1210", "e": "rizado"}, "ropa": {"t": "jersey", "c": "#1E7A3C", "c2": "#FFFFFF", "num": ""}, "pantalon": {"c": "#33405A"}, "zapatos": "#E8E4DC", "voz": {"voz": "es-MX-JorgeNeural", "tono": "+8Hz", "vel": 1.12}},
+  "maru": {"nombre": "Maru, la de la tribuna", "corto": "MARU", "color": "#FFFFFF", "piel": "#E2B08A", "pelo": {"c": "#3A2018", "e": "coleta"}, "gorra": {"t": "gorra", "c": "#C8202B", "c2": "#8E141D"}, "ropa": {"t": "sudadera", "c": "#1E7A3C", "c2": "#FFFFFF"}, "pantalon": {"c": "#23262E"}, "zapatos": "#F4F1EA", "voz": {"voz": "es-MX-DaliaNeural", "tono": "+0Hz", "vel": 1.12}}
+ }
+}
