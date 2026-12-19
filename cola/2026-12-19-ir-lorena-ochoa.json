@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-19-ir-lorena-ochoa",
+ "pagina": "impulsoreal",
+ "motor": "plastilina",
+ "historia": "plastilina/2026-12-19-ir-lorena-ochoa.json",
+ "hora": "2026-12-19 19:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel plastilina 3D",
+ "serie": "Historias que parecen inventadas",
+ "modelo": "A minidocumental",
+ "tema": "Lorena Ochoa: número uno del mundo en golf, retirada a los 28",
+ "titulo": "Lorena Ochoa: por qué se retiró a los 28 siendo la número uno del mundo #Shorts",
+ "texto": "Era la número uno del mundo… y se retiró a los 28.\n\nLorena Ochoa, de Guadalajara, llegó a la cima del golf femenil el 23 de abril de 2007 y ahí se quedó 158 semanas seguidas. Ganó 27 torneos de la LPGA, dos de ellos «majors». En abril de 2010 llamó a la prensa y anunció su retiro: quería irse como la número uno, despedirse en México y darle a su familia el tiempo que no le había podido dar en ocho años.\n\nJugó su despedida en Morelia. De la escuela que fundó en Guadalajara ya se graduaron más de 4,000 alumnos.\n\n¿Tú lo dejarías todo estando en la cima?\n\nRecreación en animación de plastilina 3D.\n\n#LorenaOchoa #Historias #Golf",
+ "redes_textos": {
+  "tiktok": "Era la número uno del mundo en golf… y se retiró a los 28. ¿Tú lo dejarías todo estando en la cima? #LorenaOchoa #Historias #Golf",
+  "youtube": {
+   "titulo": "Lorena Ochoa: por qué se retiró a los 28 siendo la número uno del mundo #Shorts",
+   "descripcion": "La niña de Guadalajara que llegó a la cima del golf mundial, se quedó ahí 158 semanas seguidas y decidió irse cuando nadie la podía bajar.\n\nRecreación en animación de plastilina 3D, con voz generada con IA. Fuentes: LPGA, Golf Digest, Guinness World Records, El Universo y Expansión.\n\n#LorenaOchoa #Golf #Mexico"
+  }
+ },
+ "gancho": "Era la número uno del mundo… y se retiró a los veintiocho.",
+ "duracion_s": 54,
+ "estilo": "plastilina 3D documental",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 17,
+  "retencion": 17,
+  "originalidad": 14,
+  "valor": 13,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 88,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "plastilina, deportista mexicana con decisión inesperada",
+ "solo_render": true
+}

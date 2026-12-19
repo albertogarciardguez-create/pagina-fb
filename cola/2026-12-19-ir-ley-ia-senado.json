@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-19-ir-ley-ia-senado",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-19-ir-ley-ia-senado.json",
+ "hora": "2026-12-19 16:00",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic, noticia explicada",
+ "serie": "Actualidad explicada",
+ "modelo": "C conocimiento práctico",
+ "tema": "Iniciativa de ley de inteligencia artificial en el Senado (10 dic): qué pediría, qué prohibiría y qué no haría",
+ "titulo": "México quiere vigilar la inteligencia artificial: qué cambiaría para ti #Shorts",
+ "texto": "México quiere vigilar la inteligencia artificial. ¿Y a ti en qué te toca?\n\nEl 10 de diciembre, senadores de Morena, PAN, PRI, PVEM y MC presentaron una iniciativa de ley general. Todavía no es ley.\n\nLo que propone:\n• Que sepas si una IA influyó en una decisión que te afecta, y que esa decisión se pueda explicar y revisar.\n• Que los chatbots avisen que no son personas cuando se puedan confundir con una.\n• Prohibir ocho usos, entre ellos la calificación social que excluya a la gente y la identificación masiva de rostros en la calle sin orden judicial.\n\nLo que no haría: la autoridad no podría decidir si un contenido es verdadero o falso.\n\nLo que falta: que la discutan y la voten. Se perfila para el periodo que abre en febrero de 2027, y la industria advierte que antes habría que reformar la Constitución.\n\n¿Dejarías que una IA decida si te dan trabajo?\n\nIlustración animada con voz generada con IA.\n\n#InteligenciaArtificial #Mexico #Tecnologia",
+ "redes_textos": {
+  "tiktok": "Proponen una ley para vigilar la IA en México. Todavía no es ley: esto cambiaría para ti. ¿Que una IA decida si te contratan? #InteligenciaArtificial #Mexico",
+  "youtube": {
+   "titulo": "México quiere vigilar la inteligencia artificial: qué cambiaría para ti #Shorts",
+   "descripcion": "La iniciativa presentada en el Senado el 10 de diciembre de 2026: qué pediría, qué prohibiría y qué no haría. Todavía no es ley.\n\nFuentes: Gaceta del Senado, El Economista, Club IA Legal, EstadoRed y El Nacional Diario. Voz generada con IA.\n\n#InteligenciaArtificial #Mexico #Tecnologia"
+  }
+ },
+ "gancho": "México quiere vigilar la inteligencia artificial. ¿Y a ti en qué te toca?",
+ "duracion_s": 42,
+ "estilo": "cómic, presentador con situación de ejemplo",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 17,
+  "retencion": 17,
+  "originalidad": 13,
+  "valor": 14,
+  "interaccion": 10,
+  "audiovisual": 9,
+  "monetizable": 8,
+  "total": 88,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "noticia institucional contada con una situación personal (empleo o crédito) en el segundo 5",
+ "solo_render": true
+}

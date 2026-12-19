@@ -1,0 +1,972 @@
+{
+ "id": "2026-12-19-ir-ley-ia-senado",
+ "titulo": "México quiere vigilar la inteligencia artificial",
+ "categoria": "Actualidad explicada",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+16%",
+ "edge_tono": "-1Hz",
+ "cola": 1.0,
+ "scenes": [
+  {
+   "say": "México quiere vigilar la inteligencia artificial. ¿Y a ti en qué te toca?",
+   "fondo": [
+    "#F4EAD5",
+    "#D8392B"
+   ],
+   "rayos": true,
+   "x": 275,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "t": "MÉXICO QUIERE\nVIGILAR A LA IA",
+     "x": 540,
+     "y": -1385,
+     "tam": 118,
+     "r": -0.4,
+     "rot": -0.03,
+     "c": "#F8C53A"
+    },
+    {
+     "k": "vigila",
+     "x": 900,
+     "y": -960,
+     "esc": 1.0,
+     "espejo": true,
+     "haz": 560,
+     "r": -0.2
+    },
+    {
+     "k": "robot",
+     "id": "rob",
+     "x": 775,
+     "y": -420,
+     "r": -0.4
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "abre_der",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "dur": 0.3
+    },
+    {
+     "p": "ti",
+     "d": -0.15,
+     "g": "camara",
+     "cara": "picaro",
+     "yaw": 0,
+     "lean": 0.4
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 520,
+     "y": 925,
+     "z": 1.05,
+     "p": "ti",
+     "d": -0.2,
+     "dur": 0.35
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "r": 0.05,
+     "g": 0.8
+    },
+    {
+     "k": "pop",
+     "p": "artificial",
+     "d": 0
+    },
+    {
+     "k": "whoosh",
+     "p": "ti",
+     "d": -0.2
+    }
+   ]
+  },
+  {
+   "say": "Imagina que pides un trabajo o un crédito… y el que dice que no es un programa.",
+   "fondo": [
+    "#F4EAD5",
+    "#A9B8E8"
+   ],
+   "x": 235,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "solicitud",
+     "id": "so",
+     "x": 575,
+     "y": -1010,
+     "esc": 1.05,
+     "t": "EMPLEO",
+     "r": 0.05,
+     "sello": {
+      "p": "no",
+      "d": -0.05,
+      "t": "RECHAZADO",
+      "tam": 74
+     }
+    },
+    {
+     "k": "solicitud",
+     "x": 890,
+     "y": -690,
+     "esc": 0.82,
+     "rot": 0.08,
+     "t": "CRÉDITO",
+     "p": "crédito",
+     "d": -0.2,
+     "sello": {
+      "p": "no",
+      "d": 0.15,
+      "t": "NO",
+      "tam": 120
+     }
+    },
+    {
+     "k": "robot",
+     "x": 790,
+     "y": -330,
+     "p": "programa",
+     "d": -0.75
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.3,
+     "dur": 0.3
+    },
+    {
+     "p": "trabajo",
+     "d": 0,
+     "g": "abre_der",
+     "cara": "feliz",
+     "yaw": 0.8
+    },
+    {
+     "p": "no",
+     "d": 0,
+     "g": "encoge",
+     "cara": "sorpresa",
+     "yaw": 0.5
+    },
+    {
+     "p": "programa",
+     "d": -0.1,
+     "g": "abre_der",
+     "cara": "preocupado",
+     "yaw": 0.85
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 590,
+     "y": 930,
+     "z": 1.08,
+     "p": "no",
+     "d": -0.1,
+     "dur": 0.3
+    }
+   ],
+   "fuente": "Situación de ejemplo",
+   "sfx": [
+    {
+     "k": "papel",
+     "r": 0.1
+    },
+    {
+     "k": "papel",
+     "p": "crédito",
+     "d": 0
+    },
+    {
+     "k": "sello",
+     "p": "no",
+     "d": 0
+    },
+    {
+     "k": "sello",
+     "p": "no",
+     "d": 0.2,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "El diez de diciembre, senadores de cinco partidos propusieron una ley: si una inteligencia artificial influye en algo que te afecta, tendrías que saberlo… y se tendría que poder explicar y revisar.",
+   "fondo": [
+    "#F4EAD5",
+    "#F8C53A"
+   ],
+   "x": 245,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "banco",
+     "x": 765,
+     "esc": 1.0,
+     "t": "SENADO",
+     "simb": "★",
+     "r": 0.05
+    },
+    {
+     "k": "dia",
+     "x": 560,
+     "y": -1200,
+     "esc": 0.8,
+     "de": "10",
+     "r": 0.1,
+     "hasta": {
+      "p": "si",
+      "d": -0.1
+     }
+    },
+    {
+     "k": "ley",
+     "x": 890,
+     "y": -1060,
+     "esc": 0.85,
+     "t": "INICIATIVA",
+     "tam": 66,
+     "l": "10 DIC 2026",
+     "tl": 34,
+     "p": "propusieron",
+     "d": -0.1,
+     "hasta": {
+      "p": "si",
+      "d": -0.1
+     }
+    },
+    {
+     "k": "cartel",
+     "t": "SABERLO",
+     "x": 540,
+     "y": -1360,
+     "w": 520,
+     "h": 150,
+     "tam": 96,
+     "c": "#1F7A7C",
+     "p": "saberlo",
+     "d": -0.15
+    },
+    {
+     "k": "cartel",
+     "t": "EXPLICARLO",
+     "x": 740,
+     "y": -1150,
+     "w": 520,
+     "h": 150,
+     "tam": 92,
+     "c": "#FF6B00",
+     "p": "explicar",
+     "d": -0.1
+    },
+    {
+     "k": "cartel",
+     "t": "REVISARLO",
+     "x": 740,
+     "y": -940,
+     "w": 520,
+     "h": 150,
+     "tam": 92,
+     "c": "#D8392B",
+     "p": "revisar",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "abre_der",
+     "cara": "neutral",
+     "yaw": 0.7,
+     "dur": 0.3
+    },
+    {
+     "p": "cinco",
+     "d": 0,
+     "g": "para",
+     "cara": "enfasis",
+     "yaw": 0.2
+    },
+    {
+     "p": "afecta",
+     "d": 0,
+     "g": "pecho",
+     "cara": "serio",
+     "yaw": 0.1
+    },
+    {
+     "p": "saberlo",
+     "d": 0,
+     "g": "senala_arriba",
+     "cara": "feliz",
+     "yaw": 0.4
+    },
+    {
+     "p": "revisar",
+     "d": 0,
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.85
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 430,
+     "y": 830,
+     "z": 1.35,
+     "p": "si",
+     "d": -0.05,
+     "dur": 0.4
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "saberlo",
+     "d": -0.3,
+     "dur": 0.35
+    }
+   ],
+   "fuente": "Iniciativa del 10 dic 2026, arts. 18 y 174 (resumen de Club IA Legal)",
+   "sfx": [
+    {
+     "k": "papel",
+     "p": "propusieron",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "saberlo",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "explicar",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "revisar",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Los chatbots tendrían que avisarte que no son personas.",
+   "fondo": [
+    "#F4EAD5",
+    "#7FC7BF"
+   ],
+   "x": 250,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "telefono",
+     "x": 765,
+     "y": -790,
+     "esc": 1.35,
+     "cab": "AYUDA",
+     "r": 0,
+     "msj": [
+      {
+       "t": "Hola, soy Ana",
+       "r": 0.25
+      },
+      {
+       "t": "¿Eres real?",
+       "yo": true,
+       "p": "avisarte",
+       "d": -0.2
+      },
+      {
+       "t": "Soy una IA,\nno una persona",
+       "p": "no",
+       "d": 0,
+       "c": "#F8C53A",
+       "tam": 31
+      }
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "abre_der",
+     "cara": "picaro",
+     "yaw": 0.8,
+     "dur": 0.3
+    },
+    {
+     "p": "no",
+     "d": 0,
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.85
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 560,
+     "y": 930,
+     "z": 1.04,
+     "p": "avisarte",
+     "d": 0,
+     "dur": 0.5
+    }
+   ],
+   "fuente": "Cuando se puedan confundir con una persona (art. 183)",
+   "sfx": [
+    {
+     "k": "pop",
+     "r": 0.25
+    },
+    {
+     "k": "pop",
+     "p": "avisarte",
+     "d": 0
+    },
+    {
+     "k": "campana",
+     "p": "no",
+     "d": 0,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Y prohibiría ponerte una calificación social que te deje fuera, o reconocer rostros en masa en la calle sin orden de un juez.",
+   "fondo": [
+    "#F4EAD5",
+    "#F08A7C"
+   ],
+   "x": 215,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "t": "PROHIBIDO",
+     "x": 540,
+     "y": -1345,
+     "tam": 130,
+     "r": 0.05,
+     "c": "#F8C53A"
+    },
+    {
+     "k": "gente",
+     "x": 785,
+     "y": -200,
+     "cuantos": 3,
+     "sep": 185,
+     "esc": 1.2,
+     "p": "calificación",
+     "d": -0.2,
+     "nota": [
+      "9.1",
+      "2.3",
+      "7.8"
+     ],
+     "hasta": {
+      "p": "reconocer",
+      "d": -0.15
+     }
+    },
+    {
+     "k": "gente",
+     "x": 785,
+     "y": -200,
+     "cuantos": 3,
+     "sep": 185,
+     "esc": 1.2,
+     "p": "reconocer",
+     "d": -0.15,
+     "marcos": {
+      "p": "rostros",
+      "d": -0.05
+     }
+    },
+    {
+     "k": "vigila",
+     "x": 900,
+     "y": -1060,
+     "esc": 0.9,
+     "espejo": true,
+     "haz": 640,
+     "p": "reconocer",
+     "d": -0.1
+    },
+    {
+     "k": "marcax",
+     "tipo": "no",
+     "x": 735,
+     "y": -880,
+     "esc": 1.5,
+     "capa": "frente",
+     "p": "fuera",
+     "d": -0.1,
+     "hasta": {
+      "p": "reconocer",
+      "d": -0.15
+     }
+    },
+    {
+     "k": "marcax",
+     "tipo": "no",
+     "x": 560,
+     "y": -1020,
+     "esc": 1.4,
+     "capa": "frente",
+     "p": "calle",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "para",
+     "cara": "serio",
+     "yaw": 0.2,
+     "dur": 0.3
+    },
+    {
+     "p": "calificación",
+     "d": 0,
+     "g": "abre_der",
+     "cara": "preocupado",
+     "yaw": 0.8
+    },
+    {
+     "p": "rostros",
+     "d": 0,
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.85
+    },
+    {
+     "p": "juez",
+     "d": -0.2,
+     "g": "para",
+     "cara": "enfasis",
+     "yaw": 0.3
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 555,
+     "y": 940,
+     "z": 1.03,
+     "p": "rostros",
+     "d": -0.1,
+     "dur": 0.4
+    }
+   ],
+   "fuente": "Iniciativa, art. 161 (ocho usos prohibidos)",
+   "sfx": [
+    {
+     "k": "golpe",
+     "r": 0.1,
+     "g": 0.6
+    },
+    {
+     "k": "tick",
+     "p": "calificación",
+     "d": 0
+    },
+    {
+     "k": "sello",
+     "p": "fuera",
+     "d": 0
+    },
+    {
+     "k": "whoosh",
+     "p": "reconocer",
+     "d": 0
+    },
+    {
+     "k": "sello",
+     "p": "calle",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "¿Y qué no haría? La autoridad no podría decidir si algo es verdad o mentira.",
+   "fondo": [
+    "#F4EAD5",
+    "#8FD0A8"
+   ],
+   "x": 540,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "t": "LO QUE NO HARÍA",
+     "x": 540,
+     "y": -1345,
+     "tam": 104,
+     "r": 0.05
+    },
+    {
+     "k": "cartel",
+     "t": "VERDAD",
+     "x": 230,
+     "y": -1080,
+     "w": 310,
+     "h": 160,
+     "tam": 84,
+     "c": "#2E9E5F",
+     "p": "verdad",
+     "d": -0.15
+    },
+    {
+     "k": "cartel",
+     "t": "MENTIRA",
+     "x": 850,
+     "y": -1080,
+     "w": 310,
+     "h": 160,
+     "tam": 84,
+     "c": "#D8392B",
+     "rot": 0.05,
+     "p": "mentira",
+     "d": -0.15
+    },
+    {
+     "k": "marcax",
+     "tipo": "no",
+     "x": 230,
+     "y": -900,
+     "esc": 0.9,
+     "capa": "frente",
+     "p": "mentira",
+     "d": 0.3
+    },
+    {
+     "k": "marcax",
+     "tipo": "no",
+     "x": 850,
+     "y": -900,
+     "esc": 0.9,
+     "capa": "frente",
+     "p": "mentira",
+     "d": 0.42
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "encoge",
+     "cara": "duda",
+     "yaw": 0,
+     "dur": 0.3
+    },
+    {
+     "p": "verdad",
+     "d": -0.1,
+     "g": "abre_izq",
+     "cara": "neutral",
+     "yaw": -0.6
+    },
+    {
+     "p": "mentira",
+     "d": -0.1,
+     "g": "abre_der",
+     "cara": "neutral",
+     "yaw": 0.6
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 930,
+     "z": 1.08
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "autoridad",
+     "d": -0.1,
+     "dur": 0.4
+    }
+   ],
+   "fuente": "Iniciativa, arts. 121 a 127 · resumen de Club IA Legal",
+   "sfx": [
+    {
+     "k": "pop",
+     "r": 0.1
+    },
+    {
+     "k": "pop",
+     "p": "verdad",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "mentira",
+     "d": 0
+    },
+    {
+     "k": "tick",
+     "p": "mentira",
+     "d": 0.35
+    }
+   ]
+  },
+  {
+   "say": "Ojo: todavía no es ley. Falta que la discutan y la voten.",
+   "fondo": [
+    "#F4EAD5",
+    "#8C6BB1"
+   ],
+   "rayos": true,
+   "x": 255,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "banco",
+     "x": 765,
+     "esc": 1.05,
+     "r": 0,
+     "t": "SENADO",
+     "simb": "★"
+    },
+    {
+     "k": "ley",
+     "x": 765,
+     "y": -960,
+     "esc": 1.0,
+     "r": 0.05,
+     "t": "INICIATIVA",
+     "tam": 66,
+     "l": "EN DISCUSIÓN",
+     "tl": 34
+    },
+    {
+     "k": "sello",
+     "t": "TODAVÍA\nNO ES LEY",
+     "x": 540,
+     "y": -1285,
+     "tam": 108,
+     "capa": "frente",
+     "p": "no",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "para",
+     "cara": "enfasis",
+     "yaw": 0.1,
+     "dur": 0.3
+    },
+    {
+     "p": "Falta",
+     "d": 0,
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0.5
+    },
+    {
+     "p": "voten",
+     "d": -0.1,
+     "g": "abre_der",
+     "cara": "neutral",
+     "yaw": 0.8
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "fuente": "Se perfila para el periodo que abre en febrero de 2027",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0.05
+    },
+    {
+     "k": "sello",
+     "p": "no",
+     "d": 0
+    },
+    {
+     "k": "papel",
+     "p": "discutan",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "¿Tú dejarías que una inteligencia artificial decida si te dan trabajo?",
+   "fondo": [
+    "#FFE3B8",
+    "#FF6B00"
+   ],
+   "rayos": true,
+   "x": 540,
+   "mus": "mayor",
+   "tinta": "#17141A",
+   "marca": true,
+   "graficos": [
+    {
+     "k": "titulo",
+     "t": "¿QUE LA IA DECIDA\nSI TE DAN TRABAJO?",
+     "x": 540,
+     "y": -1370,
+     "tam": 100,
+     "r": 0,
+     "c": "#F8C53A"
+    },
+    {
+     "k": "cartel",
+     "t": "SÍ",
+     "x": 200,
+     "y": -880,
+     "w": 260,
+     "h": 150,
+     "tam": 92,
+     "c": "#2E9E5F",
+     "capa": "frente",
+     "p": "decida",
+     "d": 0
+    },
+    {
+     "k": "cartel",
+     "t": "NO",
+     "x": 880,
+     "y": -880,
+     "w": 260,
+     "h": 150,
+     "tam": 92,
+     "c": "#D8392B",
+     "capa": "frente",
+     "p": "trabajo",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "camara",
+     "cara": "picaro",
+     "yaw": 0,
+     "dur": 0.3
+    },
+    {
+     "p": "decida",
+     "d": -0.1,
+     "g": "abre_izq",
+     "cara": "feliz",
+     "yaw": -0.5
+    },
+    {
+     "p": "trabajo",
+     "d": -0.1,
+     "g": "abre_der",
+     "cara": "duda",
+     "yaw": 0.5
+    },
+    {
+     "p": "trabajo",
+     "d": 0.6,
+     "g": "cadera",
+     "cara": "picaro",
+     "yaw": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 925,
+     "z": 1.06
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "inteligencia",
+     "d": -0.1,
+     "dur": 0.45
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "decida",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "trabajo",
+     "d": 0
+    },
+    {
+     "k": "campana",
+     "p": "trabajo",
+     "d": 0.4,
+     "g": 0.5
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#InteligenciaArtificial",
+  "#Mexico",
+  "#Tecnologia"
+ ],
+ "sources": [
+  "https://infosen.senado.gob.mx/sgsp/gaceta/66/3/2026-12-10-1/assets/documentos/Inic_GP_Conjuntas_Inteligencia_Artificial.pdf",
+  "https://es-us.noticias.yahoo.com/iniciativa-senado-propone-certificar-ia-003136714.html",
+  "https://clubialegal.org/ley/",
+  "https://estadored.mx/2026/12/mexico-plantea-una-ley-general-de-inteligencia-artificial-que-regula-modelos-fundacionales-reconoce-neuroderechos-y-establece-ocho-aplicaciones-prohibidas/",
+  "https://www.elnacionaldiario.com/camara-de-senadores/transparencia-gobierno-use-ia-iniciativa-senado-ciudadano/"
+ ],
+ "post": "México quiere vigilar la inteligencia artificial. ¿Y a ti en qué te toca?\n\nEl 10 de diciembre, senadores de Morena, PAN, PRI, PVEM y MC presentaron una iniciativa de ley general. Todavía no es ley.\n\nLo que propone:\n• Que sepas si una IA influyó en una decisión que te afecta, y que esa decisión se pueda explicar y revisar.\n• Que los chatbots avisen que no son personas cuando se puedan confundir con una.\n• Prohibir ocho usos, entre ellos la calificación social que excluya a la gente y la identificación masiva de rostros en la calle sin orden judicial.\n\nLo que no haría: la autoridad no podría decidir si un contenido es verdadero o falso.\n\nLo que falta: que la discutan y la voten. Se perfila para el periodo que abre en febrero de 2027, y la industria advierte que antes habría que reformar la Constitución.\n\n¿Dejarías que una IA decida si te dan trabajo?\n\nIlustración animada con voz generada con IA.",
+ "redes_textos": {
+  "tiktok": "Proponen una ley para vigilar la IA en México. Todavía no es ley: esto cambiaría para ti. ¿Que una IA decida si te contratan? #InteligenciaArtificial #Mexico",
+  "youtube": {
+   "titulo": "México quiere vigilar la inteligencia artificial: qué cambiaría para ti #Shorts",
+   "descripcion": "La iniciativa presentada en el Senado el 10 de diciembre de 2026: qué pediría, qué prohibiría y qué no haría. Todavía no es ley.\n\nFuentes: Gaceta del Senado, El Economista, Club IA Legal, EstadoRed y El Nacional Diario. Voz generada con IA.\n\n#InteligenciaArtificial #Mexico #Tecnologia"
+  }
+ }
+}

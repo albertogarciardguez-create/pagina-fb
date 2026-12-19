@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-19-ir-aguinaldo-no-es-regalo",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-19-ir-aguinaldo-no-es-regalo.json",
+ "hora": "2026-12-19 12:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Cosas que nadie te explicó",
+ "modelo": "C conocimiento práctico",
+ "tema": "El aguinaldo: de dónde viene la palabra, cuándo se volvió obligatorio y qué hacer si no llega",
+ "titulo": "Tu aguinaldo no es un regalo: de dónde viene y qué dice la ley #Shorts",
+ "texto": "Tu aguinaldo tiene que llegar antes del 20 de diciembre. Y no es un regalo.\n\nLa palabra sí nació así: en 1495, el diccionario de Nebrija la traduce como los regalos de año nuevo de los romanos. De dónde salió no está claro; una hipótesis es el latín «hoc in anno», en este año (RAE).\n\nEn México muchos patrones lo daban por voluntad, hasta que la Ley Federal del Trabajo de 1970 lo volvió obligatorio. Hoy el artículo 87 dice:\n• Mínimo 15 días de salario.\n• Antes del 20 de diciembre.\n• Si no trabajaste todo el año o ya saliste de la empresa, te toca la parte proporcional.\n\nSi no llega o llega incompleto, tienes un año para reclamarlo. La Profedet orienta gratis: 800 911 7877. Aplica a quien trabaja para un patrón; los honorarios sin subordinación no lo generan.\n\n¿Ya te llegó el aguinaldo?\n\nInformación general, no es asesoría legal. Ilustración animada con voz generada con IA.\n\n#Aguinaldo #DerechosLaborales #TuDinero",
+ "redes_textos": {
+  "tiktok": "Tu aguinaldo llega antes del 20 y no es un regalo: de dónde viene la palabra y qué dice la ley. ¿Ya te llegó? #Aguinaldo #DerechosLaborales #TuDinero",
+  "youtube": {
+   "titulo": "Tu aguinaldo no es un regalo: de dónde viene y qué dice la ley #Shorts",
+   "descripcion": "De los regalos de año nuevo de los romanos al artículo 87 de la Ley Federal del Trabajo: mínimo 15 días de salario, antes del 20 de diciembre, y qué hacer si no llega.\n\nFuentes: Diccionario histórico de la RAE, Profedet y Expansión. Información general, no es asesoría legal. Voz generada con IA.\n\n#Aguinaldo #DerechosLaborales #Mexico"
+  }
+ },
+ "gancho": "Tu aguinaldo tiene que llegar antes del 20… y no es un regalo.",
+ "duracion_s": 44,
+ "estilo": "cómic, presentadora con objetos",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 16,
+  "originalidad": 12,
+  "valor": 15,
+  "interaccion": 10,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 89,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "conocimiento práctico con fecha límite al día siguiente",
+ "solo_render": true
+}

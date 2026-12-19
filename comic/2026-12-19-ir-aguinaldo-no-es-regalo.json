@@ -1,0 +1,835 @@
+{
+ "id": "2026-12-19-ir-aguinaldo-no-es-regalo",
+ "persona": "ella",
+ "titulo": "Tu aguinaldo no es un regalo",
+ "categoria": "Cosas que nadie te explicó",
+ "edge_voz": "es-MX-DaliaNeural",
+ "rate": "+12%",
+ "edge_tono": "+0Hz",
+ "cola": 1.0,
+ "scenes": [
+  {
+   "say": "Tu aguinaldo tiene que llegar antes del veinte… y no es un regalo.",
+   "fondo": [
+    "#F4EAD5",
+    "#FF6B00"
+   ],
+   "rayos": true,
+   "x": 275,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "t": "ANTES DEL 20.\nY NO ES REGALO.",
+     "x": 540,
+     "y": -1385,
+     "tam": 116,
+     "r": -0.4,
+     "rot": -0.03,
+     "c": "#F8C53A"
+    },
+    {
+     "k": "dia",
+     "x": 790,
+     "y": -950,
+     "esc": 1.12,
+     "r": -0.3,
+     "de": "19",
+     "a": "20",
+     "cambia": {
+      "p": "veinte",
+      "d": -0.15
+     }
+    },
+    {
+     "k": "sobre",
+     "id": "s",
+     "x": 775,
+     "y": -420,
+     "esc": 1.1,
+     "t": "AGUINALDO",
+     "r": -0.3,
+     "sale": {
+      "p": "regalo",
+      "d": -0.9
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "abre_der",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "dur": 0.3
+    },
+    {
+     "p": "veinte",
+     "d": -0.1,
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.85
+    },
+    {
+     "p": "no",
+     "d": -0.05,
+     "g": "para",
+     "cara": "serio",
+     "yaw": 0.2
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 570,
+     "y": 930,
+     "z": 1.05,
+     "p": "no",
+     "d": -0.1,
+     "dur": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "r": 0.05,
+     "g": 0.8
+    },
+    {
+     "k": "papel",
+     "p": "veinte",
+     "d": 0
+    },
+    {
+     "k": "sello",
+     "p": "regalo",
+     "d": 0,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Aunque la palabra sí nació así. En mil cuatrocientos noventa y cinco, el diccionario de Nebrija la traduce como los regalos de año nuevo de los romanos.",
+   "fondo": [
+    "#F4EAD5",
+    "#F8C53A"
+   ],
+   "x": 250,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "numero",
+     "v": 1495,
+     "dur": 0.5,
+     "x": 430,
+     "y": -1345,
+     "tam": 140,
+     "l": "DICCIONARIO DE NEBRIJA",
+     "p": "mil",
+     "d": -0.1
+    },
+    {
+     "k": "ley",
+     "id": "l",
+     "x": 760,
+     "y": -850,
+     "esc": 1.15,
+     "t": "NEBRIJA",
+     "tam": 84,
+     "l": "LATÍN · ESPAÑOL",
+     "tl": 32,
+     "c": "#7A4A2B",
+     "p": "mil",
+     "d": -0.15,
+     "hasta": {
+      "p": "regalos",
+      "d": -0.25
+     }
+    },
+    {
+     "k": "romano",
+     "x": 775,
+     "esc": 1.75,
+     "p": "regalos",
+     "d": -0.25
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "pecho",
+     "cara": "picaro",
+     "yaw": 0.1,
+     "dur": 0.3
+    },
+    {
+     "p": "mil",
+     "d": 0,
+     "g": "abre_der",
+     "cara": "neutral",
+     "yaw": 0.8
+    },
+    {
+     "p": "regalos",
+     "d": -0.05,
+     "g": "senala_der",
+     "cara": "feliz",
+     "yaw": 0.85
+    }
+   ],
+   "cam": [
+    {
+     "x": 400,
+     "y": 800,
+     "z": 1.35
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "mil",
+     "d": -0.2,
+     "dur": 0.4
+    }
+   ],
+   "fuente": "Diccionario histórico de la RAE: «aguinaldo»",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "p": "mil",
+     "d": 0
+    },
+    {
+     "k": "papel",
+     "p": "diccionario",
+     "d": 0
+    },
+    {
+     "k": "campana",
+     "p": "regalos",
+     "d": 0,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "¿De dónde salió? No hay certeza. Una hipótesis dice que del latín: «en este año».",
+   "fondo": [
+    "#F4EAD5",
+    "#8C6BB1"
+   ],
+   "x": 540,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "t": "¿DE DÓNDE\nSALIÓ?",
+     "x": 540,
+     "y": -1345,
+     "tam": 118,
+     "r": 0.05,
+     "c": "#F8C53A",
+     "hasta": {
+      "p": "latín",
+      "d": -0.2
+     }
+    },
+    {
+     "k": "cartel",
+     "t": "HOC IN ANNO",
+     "l": "«EN ESTE AÑO», EN LATÍN",
+     "tl": 38,
+     "x": 540,
+     "y": -1330,
+     "w": 760,
+     "h": 260,
+     "tam": 140,
+     "c": "#8C6BB1",
+     "p": "latín",
+     "d": -0.2
+    },
+    {
+     "k": "sello",
+     "t": "HIPÓTESIS",
+     "x": 835,
+     "y": -1060,
+     "tam": 86,
+     "c": "#8C6BB1",
+     "capa": "frente",
+     "p": "hipótesis",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "encoge",
+     "cara": "duda",
+     "yaw": 0,
+     "dur": 0.3
+    },
+    {
+     "p": "hipótesis",
+     "d": 0,
+     "g": "explica",
+     "cara": "picaro",
+     "yaw": 0.3
+    },
+    {
+     "p": "latín",
+     "d": 0,
+     "g": "senala_arriba",
+     "cara": "sorpresa",
+     "yaw": 0.2
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 930,
+     "z": 1.08
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "hipótesis",
+     "d": -0.2,
+     "dur": 0.4
+    }
+   ],
+   "fuente": "RAE, con referencia a Corominas",
+   "sfx": [
+    {
+     "k": "pop",
+     "r": 0.1
+    },
+    {
+     "k": "sello",
+     "p": "hipótesis",
+     "d": 0
+    },
+    {
+     "k": "papel",
+     "p": "latín",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "En México, muchos años fue voluntario. Hasta mil novecientos setenta: la ley lo volvió obligatorio.",
+   "fondo": [
+    "#F4EAD5",
+    "#1F7A7C"
+   ],
+   "rayos": true,
+   "x": 260,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "VOLUNTARIO",
+     "x": 745,
+     "y": -1330,
+     "w": 520,
+     "h": 160,
+     "tam": 92,
+     "c": "#F8C53A",
+     "p": "voluntario",
+     "d": -0.2,
+     "hasta": {
+      "p": "mil",
+      "d": -0.15
+     }
+    },
+    {
+     "k": "numero",
+     "v": 1970,
+     "dur": 0.5,
+     "x": 745,
+     "y": -1330,
+     "tam": 190,
+     "p": "mil",
+     "d": -0.1
+    },
+    {
+     "k": "sobre",
+     "x": 760,
+     "y": -560,
+     "esc": 1.1,
+     "t": "AGUINALDO",
+     "r": 0.1,
+     "hasta": {
+      "p": "ley",
+      "d": -0.2
+     }
+    },
+    {
+     "k": "ley",
+     "id": "l",
+     "x": 760,
+     "y": -780,
+     "esc": 1.3,
+     "t": "LEY",
+     "l": "FEDERAL DEL TRABAJO",
+     "tl": 28,
+     "c": "#1F7A7C",
+     "p": "ley",
+     "d": -0.2
+    },
+    {
+     "k": "sello",
+     "t": "OBLIGATORIO",
+     "x": 700,
+     "y": -330,
+     "tam": 100,
+     "capa": "frente",
+     "p": "obligatorio",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "abre_der",
+     "cara": "neutral",
+     "yaw": 0.7,
+     "dur": 0.3
+    },
+    {
+     "p": "mil",
+     "d": 0,
+     "g": "senala_arriba",
+     "cara": "enfasis",
+     "yaw": 0.5
+    },
+    {
+     "p": "obligatorio",
+     "d": -0.1,
+     "g": "senala_der",
+     "cara": "feliz",
+     "yaw": 0.85
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 585,
+     "y": 935,
+     "z": 1.04,
+     "p": "ley",
+     "d": -0.1,
+     "dur": 0.4
+    }
+   ],
+   "fuente": "Profedet, citada por Expansión",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0.05
+    },
+    {
+     "k": "golpe",
+     "p": "mil",
+     "d": 0,
+     "g": 0.6
+    },
+    {
+     "k": "sello",
+     "p": "obligatorio",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Artículo ochenta y siete: mínimo quince días de salario. ¿No trabajaste todo el año? Te toca la parte proporcional.",
+   "fondo": [
+    "#F4EAD5",
+    "#FFB066"
+   ],
+   "x": 250,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "t": "ARTÍCULO 87",
+     "x": 540,
+     "y": -1345,
+     "tam": 110,
+     "r": 0.05
+    },
+    {
+     "k": "cartel",
+     "t": "15 DÍAS",
+     "l": "DE SALARIO, MÍNIMO",
+     "tl": 36,
+     "x": 725,
+     "y": -1080,
+     "w": 560,
+     "h": 270,
+     "tam": 160,
+     "c": "#FF6B00",
+     "p": "quince",
+     "d": -0.15
+    },
+    {
+     "k": "sobre",
+     "x": 585,
+     "y": -440,
+     "esc": 0.66,
+     "t": "12 MESES",
+     "p": "año",
+     "d": -0.4
+    },
+    {
+     "k": "sobre",
+     "x": 895,
+     "y": -440,
+     "esc": 0.46,
+     "t": "6 MESES",
+     "p": "proporcional",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "senala_arriba",
+     "cara": "serio",
+     "yaw": 0.2,
+     "dur": 0.3
+    },
+    {
+     "p": "quince",
+     "d": -0.05,
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.85
+    },
+    {
+     "p": "No",
+     "d": 0,
+     "g": "encoge",
+     "cara": "duda",
+     "yaw": 0.2
+    },
+    {
+     "p": "proporcional",
+     "d": -0.2,
+     "g": "abre_der",
+     "cara": "feliz",
+     "yaw": 0.8
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "fuente": "Ley Federal del Trabajo, art. 87",
+   "sfx": [
+    {
+     "k": "pop",
+     "r": 0.1
+    },
+    {
+     "k": "golpe",
+     "p": "quince",
+     "d": 0,
+     "g": 0.7
+    },
+    {
+     "k": "tick",
+     "p": "año",
+     "d": 0
+    },
+    {
+     "k": "tick",
+     "p": "proporcional",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "¿Y si no llega? Tienes un año para reclamarlo, y en la Profedet te orientan gratis.",
+   "fondo": [
+    "#F4EAD5",
+    "#7FC7BF"
+   ],
+   "x": 250,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "1 AÑO",
+     "l": "PARA RECLAMARLO",
+     "tl": 36,
+     "x": 540,
+     "y": -1315,
+     "w": 560,
+     "h": 230,
+     "tam": 140,
+     "c": "#D8392B",
+     "p": "Tienes",
+     "d": -0.05
+    },
+    {
+     "k": "telefono",
+     "id": "t",
+     "x": 775,
+     "y": -660,
+     "esc": 1.2,
+     "r": 0.1,
+     "cab": "PROFEDET",
+     "msj": [
+      {
+       "t": "No me pagaron",
+       "yo": true,
+       "p": "llega",
+       "d": -0.2,
+       "tam": 34
+      },
+      {
+       "t": "Te orientamos\nGRATIS",
+       "p": "orientan",
+       "d": -0.1
+      },
+      {
+       "t": "800 911 7877",
+       "p": "gratis",
+       "d": 0,
+       "tam": 38,
+       "c": "#F8C53A"
+      }
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "encoge",
+     "cara": "preocupado",
+     "yaw": 0.3,
+     "dur": 0.3
+    },
+    {
+     "p": "Tienes",
+     "d": 0,
+     "g": "para",
+     "cara": "enfasis",
+     "yaw": 0.2
+    },
+    {
+     "p": "Profedet",
+     "d": 0,
+     "g": "senala_der",
+     "cara": "feliz",
+     "yaw": 0.85
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 560,
+     "y": 945,
+     "z": 1.03,
+     "p": "Profedet",
+     "d": -0.1,
+     "dur": 0.4
+    }
+   ],
+   "fuente": "Profedet, preguntas frecuentes",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0.05
+    },
+    {
+     "k": "pop",
+     "p": "llega",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "orientan",
+     "d": 0
+    },
+    {
+     "k": "campana",
+     "p": "gratis",
+     "d": 0,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "No es un favor: es tu trabajo. Entonces… ¿ya te llegó el aguinaldo?",
+   "fondo": [
+    "#FFE3B8",
+    "#FF6B00"
+   ],
+   "rayos": true,
+   "x": 540,
+   "mus": "mayor",
+   "tinta": "#17141A",
+   "marca": true,
+   "graficos": [
+    {
+     "k": "titulo",
+     "t": "¿YA TE LLEGÓ\nEL AGUINALDO?",
+     "x": 540,
+     "y": -1370,
+     "tam": 118,
+     "p": "ya",
+     "d": -0.15,
+     "c": "#F8C53A"
+    },
+    {
+     "k": "sobre",
+     "x": 205,
+     "y": -560,
+     "esc": 0.66,
+     "t": "AGUINALDO",
+     "p": "ya",
+     "d": 0
+    },
+    {
+     "k": "sobre",
+     "x": 880,
+     "y": -560,
+     "esc": 0.66,
+     "t": "VACÍO",
+     "sale": {
+      "r": 99
+     },
+     "rot": 0.08,
+     "p": "ya",
+     "d": 0.35,
+     "vacio": true
+    },
+    {
+     "k": "cartel",
+     "t": "SÍ",
+     "x": 205,
+     "y": -900,
+     "w": 260,
+     "h": 150,
+     "tam": 92,
+     "c": "#2E9E5F",
+     "capa": "frente",
+     "p": "ya",
+     "d": 0.1
+    },
+    {
+     "k": "cartel",
+     "t": "NO",
+     "x": 880,
+     "y": -900,
+     "w": 260,
+     "h": 150,
+     "tam": 92,
+     "c": "#D8392B",
+     "capa": "frente",
+     "p": "ya",
+     "d": 0.45
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "para",
+     "cara": "serio",
+     "yaw": 0,
+     "dur": 0.3
+    },
+    {
+     "p": "tu",
+     "d": 0,
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0
+    },
+    {
+     "p": "ya",
+     "d": 0,
+     "g": "abre",
+     "cara": "duda",
+     "yaw": 0
+    },
+    {
+     "p": "aguinaldo",
+     "d": 0.4,
+     "g": "cadera",
+     "cara": "picaro",
+     "yaw": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 780,
+     "z": 1.45
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "Entonces",
+     "d": -0.1,
+     "dur": 0.45
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "ya",
+     "d": 0.1
+    },
+    {
+     "k": "pop",
+     "p": "ya",
+     "d": 0.45
+    },
+    {
+     "k": "campana",
+     "p": "aguinaldo",
+     "d": 0.3,
+     "g": 0.5
+    }
+   ]
+  }
+ ],
+ "post": "Tu aguinaldo tiene que llegar antes del 20 de diciembre. Y no es un regalo.\n\nLa palabra sí nació así: en 1495, el diccionario de Nebrija la traduce como los regalos de año nuevo de los romanos. De dónde salió no está claro; una hipótesis es el latín «hoc in anno», en este año (RAE).\n\nEn México muchos patrones lo daban por voluntad, hasta que la Ley Federal del Trabajo de 1970 lo volvió obligatorio. Hoy el artículo 87 dice:\n• Mínimo 15 días de salario.\n• Antes del 20 de diciembre.\n• Si no trabajaste todo el año o ya saliste de la empresa, te toca la parte proporcional.\n\nSi no llega o llega incompleto, tienes un año para reclamarlo. La Profedet orienta gratis: 800 911 7877. Aplica a quien trabaja para un patrón; los honorarios sin subordinación no lo generan.\n\n¿Ya te llegó el aguinaldo?\n\nInformación general, no es asesoría legal. Ilustración animada con voz generada con IA.",
+ "hashtags": [
+  "#Aguinaldo",
+  "#DerechosLaborales",
+  "#TuDinero"
+ ],
+ "sources": [
+  "https://www.rae.es/tdhle/aguinaldo",
+  "https://www.gob.mx/cms/uploads/attachment/file/874276/PROFEDET_Preguntas_Frecuentes_Aguinaldo_2023.pdf",
+  "https://expansion.mx/finanzas-personales/2026/11/30/la-multa-exacta-en-umas-para-empresas-que-no-pagan-el-aguinaldo-o-lo-dan-incompleto-en-diciembre-2026",
+  "https://expansion.mx/finanzas-personales/2025/11/03/cuando-se-empezo-a-pagar-el-aguinaldo-en-mexico"
+ ],
+ "redes_textos": {
+  "tiktok": "Tu aguinaldo llega antes del 20 y no es un regalo: de dónde viene la palabra y qué dice la ley. ¿Ya te llegó? #Aguinaldo #DerechosLaborales #TuDinero",
+  "youtube": {
+   "titulo": "Tu aguinaldo no es un regalo: de dónde viene y qué dice la ley #Shorts",
+   "descripcion": "De los regalos de año nuevo de los romanos al artículo 87 de la Ley Federal del Trabajo: mínimo 15 días de salario, antes del 20 de diciembre, y qué hacer si no llega.\n\nFuentes: Diccionario histórico de la RAE, Profedet y Expansión. Información general, no es asesoría legal. Voz generada con IA.\n\n#Aguinaldo #DerechosLaborales #Mexico"
+  }
+ }
+}
