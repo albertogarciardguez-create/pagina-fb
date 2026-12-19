@@ -1,0 +1,1703 @@
+{
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "acento": "#C4F52B",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.12,
+ "pausaFrase": 0.18,
+ "pausaEscena": 0.22,
+ "inicio": 0.1,
+ "cola": 1.8,
+ "id": "2026-12-19-sf-trayectoria-guardado-2d",
+ "titulo": "¿Quién es? Atlas, Deportivo, Valencia…",
+ "elenco": "la-tribuna",
+ "gancho": "¿Lo adivinas con\n<em>3 camisetas</em>?",
+ "gancho_dur": 1.9,
+ "nota": "La Trayectoria #2 (fila de Alberto) contada por Lalo y Maru con un tendedero de camisetas en lugar de la escena trayecto: prueba para subir los 1.9–3.6 s de los juegos. El doble o nada es Carlos Vela (Salamanca 2006-07, Osasuna 2007-08).",
+ "scenes": [
+  {
+   "fondo": "llano",
+   "fondoOpc": {
+    "luz": "tarde",
+    "solX": 1500
+   },
+   "vineta": 0.2,
+   "trans": "corte",
+   "mus": "comedia",
+   "ambiente": "llano",
+   "subY": 1640,
+   "subFondo": true,
+   "say": "¡Tres camisetas! Si le atinas, yo pago los tacos. ¡Va!",
+   "voz": [
+    "maru",
+    "maru",
+    "lalo"
+   ],
+   "resalta": [
+    "tres",
+    "tacos",
+    "va"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1010,
+    "z": 1.12
+   },
+   "camSteps": [
+    {
+     "s": 2,
+     "at": 0,
+     "cam": {
+      "x": 640,
+      "y": 1060,
+      "z": 1.35
+     },
+     "dur": 0.3
+    }
+   ],
+   "props": [
+    {
+     "k": "tendedero",
+     "x": 250,
+     "y": 560,
+     "items": [
+      {
+       "t": "ATLAS",
+       "anio": "2005",
+       "c": "#C8102E",
+       "c2": "#111111",
+       "rayas": true,
+       "r": 999
+      },
+      {
+       "t": "DEPORTIVO",
+       "anio": "2007",
+       "c": "#2F6FD0",
+       "c2": "#FFFFFF",
+       "rayas": true,
+       "r": 999
+      },
+      {
+       "t": "VALENCIA",
+       "anio": "2012",
+       "c": "#FFFFFF",
+       "c2": "#111111",
+       "rayas": false,
+       "r": 999
+      },
+      {
+       "t": "LEVERKUSEN",
+       "anio": "2014",
+       "c": "#D6001C",
+       "c2": "#111111",
+       "rayas": false,
+       "r": 999
+      },
+      {
+       "t": "PSV",
+       "anio": "2014",
+       "c": "#ED1C24",
+       "c2": "#FFFFFF",
+       "rayas": true,
+       "r": 999
+      },
+      {
+       "t": "BETIS",
+       "anio": "2017",
+       "c": "#0B9A4A",
+       "c2": "#FFFFFF",
+       "rayas": true,
+       "r": 999
+      },
+      {
+       "t": "LEÓN",
+       "anio": "2024",
+       "c": "#00704A",
+       "c2": "#FFFFFF",
+       "rayas": false,
+       "r": 999
+      }
+     ],
+     "paso": 290
+    }
+   ],
+   "actores": [
+    {
+     "id": "m",
+     "p": "maru",
+     "x": 330,
+     "y": 1530,
+     "v": 0,
+     "pose": "celebrar",
+     "cara": "feliz",
+     "mira": [
+      0.4,
+      -0.5
+     ],
+     "acc": [
+      {
+       "r": 0.35,
+       "salto": 40
+      },
+      {
+       "s": 1,
+       "at": 0,
+       "pose": "senalar",
+       "cara": "feliz",
+       "mira": [
+        0.8,
+        0
+       ],
+       "dur": 0.2
+      },
+      {
+       "s": 1,
+       "at": 0.7,
+       "pose": "jarras",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "l",
+     "p": "lalo",
+     "x": 780,
+     "y": 1530,
+     "v": 0,
+     "pose": "pensar",
+     "cara": "sorpresa",
+     "mira": [
+      -0.2,
+      -1
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.5,
+       "cara": "feliz",
+       "pose": "relajado",
+       "mira": [
+        -0.8,
+        0
+       ],
+       "dur": 0.2
+      },
+      {
+       "s": 2,
+       "at": 0,
+       "pose": "puno",
+       "cara": "determinado",
+       "salto": 60,
+       "dur": 0.15
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0,
+     "g": 0.8
+    },
+    {
+     "k": "golpe",
+     "s": 2,
+     "at": 0,
+     "g": 0.6
+    }
+   ],
+   "gap": 0.05
+  },
+  {
+   "fondo": "llano",
+   "fondoOpc": {
+    "luz": "tarde",
+    "solX": 1500
+   },
+   "vineta": 0.2,
+   "trans": "corte",
+   "mus": "comedia",
+   "ambiente": "llano",
+   "subY": 1640,
+   "subFondo": true,
+   "say": "Atlas. Deportivo. Valencia.",
+   "voz": "maru",
+   "resalta": [
+    "atlas",
+    "deportivo",
+    "valencia"
+   ],
+   "cam": {
+    "x": 400,
+    "y": 960,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 700,
+    "y": 960,
+    "z": 1.35
+   },
+   "props": [
+    {
+     "k": "tendedero",
+     "x": 250,
+     "y": 560,
+     "items": [
+      {
+       "t": "ATLAS",
+       "anio": "2005",
+       "c": "#C8102E",
+       "c2": "#111111",
+       "rayas": true,
+       "s": 0,
+       "at": 0
+      },
+      {
+       "t": "DEPORTIVO",
+       "anio": "2007",
+       "c": "#2F6FD0",
+       "c2": "#FFFFFF",
+       "rayas": true,
+       "s": 1,
+       "at": 0
+      },
+      {
+       "t": "VALENCIA",
+       "anio": "2012",
+       "c": "#FFFFFF",
+       "c2": "#111111",
+       "rayas": false,
+       "s": 2,
+       "at": 0
+      },
+      {
+       "t": "LEVERKUSEN",
+       "anio": "2014",
+       "c": "#D6001C",
+       "c2": "#111111",
+       "rayas": false,
+       "r": 999
+      },
+      {
+       "t": "PSV",
+       "anio": "2014",
+       "c": "#ED1C24",
+       "c2": "#FFFFFF",
+       "rayas": true,
+       "r": 999
+      },
+      {
+       "t": "BETIS",
+       "anio": "2017",
+       "c": "#0B9A4A",
+       "c2": "#FFFFFF",
+       "rayas": true,
+       "r": 999
+      },
+      {
+       "t": "LEÓN",
+       "anio": "2024",
+       "c": "#00704A",
+       "c2": "#FFFFFF",
+       "rayas": false,
+       "r": 999
+      }
+     ],
+     "paso": 290
+    }
+   ],
+   "actores": [
+    {
+     "id": "m",
+     "p": "maru",
+     "x": 300,
+     "y": 1530,
+     "v": 0,
+     "pose": "senalar",
+     "cara": "feliz",
+     "mira": [
+      -0.2,
+      -1
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": -0.4,
+       "x": 470,
+       "dur": 0.5
+      },
+      {
+       "s": 2,
+       "at": -0.4,
+       "x": 640,
+       "dur": 0.5
+      }
+     ]
+    },
+    {
+     "id": "l",
+     "p": "lalo",
+     "x": 930,
+     "y": 1530,
+     "v": 0,
+     "pose": "pensar",
+     "cara": "concentrado",
+     "mira": [
+      -0.5,
+      -1
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.5,
+       "cara": "sorpresa",
+       "pose": "puno",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0,
+     "g": 0.9
+    },
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0,
+     "g": 0.9
+    },
+    {
+     "k": "papel",
+     "s": 2,
+     "at": 0,
+     "g": 0.9
+    }
+   ],
+   "gap": 0.15
+  },
+  {
+   "fondo": "llano",
+   "fondoOpc": {
+    "luz": "tarde",
+    "solX": 1500
+   },
+   "vineta": 0.2,
+   "trans": "corte",
+   "mus": "comedia",
+   "ambiente": "llano",
+   "subY": 1640,
+   "subFondo": true,
+   "say": "¡Rafa Márquez! Ese fue el sábado pasado.",
+   "voz": [
+    "lalo",
+    "maru"
+   ],
+   "resalta": [
+    "rafa",
+    "márquez",
+    "pasado"
+   ],
+   "cam": {
+    "x": 820,
+    "y": 1130,
+    "z": 1.75
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0,
+     "cam": {
+      "x": 640,
+      "y": 1110,
+      "z": 1.4
+     },
+     "dur": 0.3
+    }
+   ],
+   "props": [
+    {
+     "k": "tendedero",
+     "x": 250,
+     "y": 560,
+     "items": [
+      {
+       "t": "ATLAS",
+       "anio": "2005",
+       "c": "#C8102E",
+       "c2": "#111111",
+       "rayas": true,
+       "ya": true
+      },
+      {
+       "t": "DEPORTIVO",
+       "anio": "2007",
+       "c": "#2F6FD0",
+       "c2": "#FFFFFF",
+       "rayas": true,
+       "ya": true
+      },
+      {
+       "t": "VALENCIA",
+       "anio": "2012",
+       "c": "#FFFFFF",
+       "c2": "#111111",
+       "rayas": false,
+       "ya": true
+      },
+      {
+       "t": "LEVERKUSEN",
+       "anio": "2014",
+       "c": "#D6001C",
+       "c2": "#111111",
+       "rayas": false,
+       "r": 999
+      },
+      {
+       "t": "PSV",
+       "anio": "2014",
+       "c": "#ED1C24",
+       "c2": "#FFFFFF",
+       "rayas": true,
+       "r": 999
+      },
+      {
+       "t": "BETIS",
+       "anio": "2017",
+       "c": "#0B9A4A",
+       "c2": "#FFFFFF",
+       "rayas": true,
+       "r": 999
+      },
+      {
+       "t": "LEÓN",
+       "anio": "2024",
+       "c": "#00704A",
+       "c2": "#FFFFFF",
+       "rayas": false,
+       "r": 999
+      }
+     ],
+     "paso": 290
+    }
+   ],
+   "actores": [
+    {
+     "id": "m",
+     "p": "maru",
+     "x": 440,
+     "y": 1530,
+     "v": 0,
+     "pose": "relajado",
+     "cara": "neutral",
+     "mira": [
+      0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "pose": "encoger",
+       "cara": "feliz",
+       "dur": 0.15
+      }
+     ]
+    },
+    {
+     "id": "l",
+     "p": "lalo",
+     "x": 850,
+     "y": 1530,
+     "v": 0,
+     "pose": "celebrar",
+     "cara": "grito",
+     "acc": [
+      {
+       "r": 0.1,
+       "salto": 70
+      },
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "manos_cabeza",
+       "cara": "frustrado",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0,
+     "g": 0.4
+    },
+    {
+     "k": "resbalon",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.6
+    }
+   ],
+   "gap": 0.1
+  },
+  {
+   "fondo": "llano",
+   "fondoOpc": {
+    "luz": "tarde",
+    "solX": 1500
+   },
+   "vineta": 0.2,
+   "trans": "corte",
+   "mus": "comedia",
+   "ambiente": "llano",
+   "subY": 1640,
+   "subFondo": true,
+   "say": "Va otra ayuda: Leverkusen. PSV. Y Betis.",
+   "voz": "maru",
+   "resalta": [
+    "leverkusen",
+    "psv",
+    "betis"
+   ],
+   "cam": {
+    "x": 1000,
+    "y": 960,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 1560,
+    "y": 960,
+    "z": 1.3
+   },
+   "props": [
+    {
+     "k": "tendedero",
+     "x": 250,
+     "y": 560,
+     "items": [
+      {
+       "t": "ATLAS",
+       "anio": "2005",
+       "c": "#C8102E",
+       "c2": "#111111",
+       "rayas": true,
+       "ya": true
+      },
+      {
+       "t": "DEPORTIVO",
+       "anio": "2007",
+       "c": "#2F6FD0",
+       "c2": "#FFFFFF",
+       "rayas": true,
+       "ya": true
+      },
+      {
+       "t": "VALENCIA",
+       "anio": "2012",
+       "c": "#FFFFFF",
+       "c2": "#111111",
+       "rayas": false,
+       "ya": true
+      },
+      {
+       "t": "LEVERKUSEN",
+       "anio": "2014",
+       "c": "#D6001C",
+       "c2": "#111111",
+       "rayas": false,
+       "s": 0,
+       "at": 0.5
+      },
+      {
+       "t": "PSV",
+       "anio": "2014",
+       "c": "#ED1C24",
+       "c2": "#FFFFFF",
+       "rayas": true,
+       "s": 1,
+       "at": 0
+      },
+      {
+       "t": "BETIS",
+       "anio": "2017",
+       "c": "#0B9A4A",
+       "c2": "#FFFFFF",
+       "rayas": true,
+       "s": 2,
+       "at": 0
+      },
+      {
+       "t": "LEÓN",
+       "anio": "2024",
+       "c": "#00704A",
+       "c2": "#FFFFFF",
+       "rayas": false,
+       "r": 999
+      }
+     ],
+     "paso": 290
+    }
+   ],
+   "actores": [
+    {
+     "id": "m",
+     "p": "maru",
+     "x": 900,
+     "y": 1530,
+     "v": 0,
+     "pose": "senalar",
+     "cara": "feliz",
+     "mira": [
+      0.3,
+      -1
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": -0.3,
+       "x": 1180,
+       "dur": 0.6
+      },
+      {
+       "s": 2,
+       "at": -0.2,
+       "x": 1430,
+       "dur": 0.6
+      }
+     ]
+    },
+    {
+     "id": "l",
+     "p": "lalo",
+     "x": 1280,
+     "y": 1530,
+     "v": 0,
+     "pose": "pensar",
+     "cara": "concentrado",
+     "mira": [
+      0,
+      -1
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": -0.3,
+       "x": 1520,
+       "dur": 0.7
+      },
+      {
+       "s": 2,
+       "at": -0.2,
+       "x": 1780,
+       "dur": 0.7
+      },
+      {
+       "s": 2,
+       "at": 0.8,
+       "pose": "pensar",
+       "cara": "preocupado"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.9
+    },
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0,
+     "g": 0.9
+    },
+    {
+     "k": "papel",
+     "s": 2,
+     "at": 0,
+     "g": 0.9
+    }
+   ],
+   "gap": 0.1
+  },
+  {
+   "fondo": "llano",
+   "fondoOpc": {
+    "luz": "tarde",
+    "solX": 1500
+   },
+   "vineta": 0.2,
+   "trans": "corte",
+   "mus": "comedia",
+   "ambiente": "llano",
+   "subY": 1640,
+   "subFondo": true,
+   "say": "Zurdo… ¿verdad? Zurdo. Y con cinco Mundiales.",
+   "voz": [
+    "lalo",
+    "lalo",
+    "maru",
+    "maru"
+   ],
+   "resalta": [
+    "zurdo",
+    "cinco",
+    "mundiales"
+   ],
+   "cam": {
+    "x": 1640,
+    "y": 1130,
+    "z": 1.8
+   },
+   "camSteps": [
+    {
+     "s": 2,
+     "at": 0,
+     "cam": {
+      "x": 1420,
+      "y": 1120,
+      "z": 1.6
+     },
+     "dur": 0.3
+    }
+   ],
+   "props": [
+    {
+     "k": "tendedero",
+     "x": 250,
+     "y": 560,
+     "items": [
+      {
+       "t": "ATLAS",
+       "anio": "2005",
+       "c": "#C8102E",
+       "c2": "#111111",
+       "rayas": true,
+       "ya": true
+      },
+      {
+       "t": "DEPORTIVO",
+       "anio": "2007",
+       "c": "#2F6FD0",
+       "c2": "#FFFFFF",
+       "rayas": true,
+       "ya": true
+      },
+      {
+       "t": "VALENCIA",
+       "anio": "2012",
+       "c": "#FFFFFF",
+       "c2": "#111111",
+       "rayas": false,
+       "ya": true
+      },
+      {
+       "t": "LEVERKUSEN",
+       "anio": "2014",
+       "c": "#D6001C",
+       "c2": "#111111",
+       "rayas": false,
+       "ya": true
+      },
+      {
+       "t": "PSV",
+       "anio": "2014",
+       "c": "#ED1C24",
+       "c2": "#FFFFFF",
+       "rayas": true,
+       "ya": true
+      },
+      {
+       "t": "BETIS",
+       "anio": "2017",
+       "c": "#0B9A4A",
+       "c2": "#FFFFFF",
+       "rayas": true,
+       "ya": true
+      },
+      {
+       "t": "LEÓN",
+       "anio": "2024",
+       "c": "#00704A",
+       "c2": "#FFFFFF",
+       "rayas": false,
+       "r": 999
+      }
+     ],
+     "paso": 290
+    }
+   ],
+   "actores": [
+    {
+     "id": "m",
+     "p": "maru",
+     "x": 1390,
+     "y": 1530,
+     "v": 0,
+     "pose": "brazos_cruzados",
+     "cara": "feliz",
+     "mira": [
+      0.7,
+      0
+     ],
+     "acc": [
+      {
+       "s": 3,
+       "at": 0,
+       "pose": "celebrar",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "l",
+     "p": "lalo",
+     "x": 1690,
+     "y": 1530,
+     "v": 0,
+     "pose": "pensar",
+     "cara": "concentrado",
+     "mira": [
+      -0.6,
+      0
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0,
+       "cara": "sorpresa",
+       "pose": "puno",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "5 MUNDIALES",
+     "s": 3,
+     "at": 0.1,
+     "y": 1440,
+     "size": 70,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 3,
+     "at": 0.1,
+     "g": 0.7
+    }
+   ],
+   "gap": 0.1
+  },
+  {
+   "fondo": "llano",
+   "fondoOpc": {
+    "luz": "tarde",
+    "solX": 1500
+   },
+   "vineta": 0.2,
+   "trans": "corte",
+   "mus": "foso",
+   "ambiente": "llano",
+   "subY": 1640,
+   "subFondo": true,
+   "say": "Cerró en León. Tres… Dos… Uno…",
+   "voz": "maru",
+   "resalta": [
+    "león",
+    "tres",
+    "dos",
+    "uno"
+   ],
+   "cam": {
+    "x": 1830,
+    "y": 960,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 1420,
+    "y": 960,
+    "z": 0.86
+   },
+   "props": [
+    {
+     "k": "tendedero",
+     "x": 250,
+     "y": 560,
+     "items": [
+      {
+       "t": "ATLAS",
+       "anio": "2005",
+       "c": "#C8102E",
+       "c2": "#111111",
+       "rayas": true,
+       "ya": true
+      },
+      {
+       "t": "DEPORTIVO",
+       "anio": "2007",
+       "c": "#2F6FD0",
+       "c2": "#FFFFFF",
+       "rayas": true,
+       "ya": true
+      },
+      {
+       "t": "VALENCIA",
+       "anio": "2012",
+       "c": "#FFFFFF",
+       "c2": "#111111",
+       "rayas": false,
+       "ya": true
+      },
+      {
+       "t": "LEVERKUSEN",
+       "anio": "2014",
+       "c": "#D6001C",
+       "c2": "#111111",
+       "rayas": false,
+       "ya": true
+      },
+      {
+       "t": "PSV",
+       "anio": "2014",
+       "c": "#ED1C24",
+       "c2": "#FFFFFF",
+       "rayas": true,
+       "ya": true
+      },
+      {
+       "t": "BETIS",
+       "anio": "2017",
+       "c": "#0B9A4A",
+       "c2": "#FFFFFF",
+       "rayas": true,
+       "ya": true
+      },
+      {
+       "t": "LEÓN",
+       "anio": "2024",
+       "c": "#00704A",
+       "c2": "#FFFFFF",
+       "rayas": false,
+       "s": 0,
+       "at": 0.5
+      }
+     ],
+     "paso": 290
+    }
+   ],
+   "actores": [
+    {
+     "id": "m",
+     "p": "maru",
+     "x": 1900,
+     "y": 1530,
+     "v": 0,
+     "pose": "senalar",
+     "cara": "feliz",
+     "mira": [
+      0.3,
+      -1
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "pose": "reclamar",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "l",
+     "p": "lalo",
+     "x": 1620,
+     "y": 1530,
+     "v": 0,
+     "pose": "manos_cabeza",
+     "cara": "asustado",
+     "mira": [
+      -0.3,
+      -1
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "3",
+     "s": 1,
+     "at": 0,
+     "hasta": {
+      "s": 2,
+      "at": 0
+     },
+     "y": 420,
+     "size": 150,
+     "lleno": true
+    },
+    {
+     "t": "2",
+     "s": 2,
+     "at": 0,
+     "hasta": {
+      "s": 3,
+      "at": 0
+     },
+     "y": 420,
+     "size": 150,
+     "lleno": true
+    },
+    {
+     "t": "1",
+     "s": 3,
+     "at": 0,
+     "hasta": {
+      "fin": 0.05
+     },
+     "y": 420,
+     "size": 150,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.9
+    },
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "tambor",
+     "s": 2,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "tambor",
+     "s": 3,
+     "at": 0,
+     "g": 0.7
+    }
+   ],
+   "gap": 0.1
+  },
+  {
+   "fondo": "llano",
+   "fondoOpc": {
+    "luz": "tarde",
+    "solX": 1500
+   },
+   "vineta": 0.2,
+   "trans": "corte",
+   "mus": "comedia",
+   "ambiente": "llano",
+   "subY": 1640,
+   "subFondo": true,
+   "say": "¡Andrés Guardado! Sí… ¡con siete! ¿Y mis tacos?",
+   "voz": [
+    "lalo",
+    "maru",
+    "maru",
+    "lalo"
+   ],
+   "resalta": [
+    "andrés",
+    "guardado",
+    "siete",
+    "tacos"
+   ],
+   "cam": {
+    "x": 1120,
+    "y": 960,
+    "z": 0.78
+   },
+   "camSteps": [
+    {
+     "r": 0.05,
+     "cam": {
+      "x": 1120,
+      "y": 1060,
+      "z": 1.25
+     },
+     "dur": 0.35
+    },
+    {
+     "s": 3,
+     "at": 0,
+     "cam": {
+      "x": 1230,
+      "y": 1130,
+      "z": 1.7
+     },
+     "dur": 0.3
+    }
+   ],
+   "props": [
+    {
+     "k": "tendedero",
+     "x": 250,
+     "y": 560,
+     "items": [
+      {
+       "t": "ATLAS",
+       "anio": "2005",
+       "c": "#C8102E",
+       "c2": "#111111",
+       "rayas": true,
+       "ya": true
+      },
+      {
+       "t": "DEPORTIVO",
+       "anio": "2007",
+       "c": "#2F6FD0",
+       "c2": "#FFFFFF",
+       "rayas": true,
+       "ya": true
+      },
+      {
+       "t": "VALENCIA",
+       "anio": "2012",
+       "c": "#FFFFFF",
+       "c2": "#111111",
+       "rayas": false,
+       "ya": true
+      },
+      {
+       "t": "LEVERKUSEN",
+       "anio": "2014",
+       "c": "#D6001C",
+       "c2": "#111111",
+       "rayas": false,
+       "ya": true
+      },
+      {
+       "t": "PSV",
+       "anio": "2014",
+       "c": "#ED1C24",
+       "c2": "#FFFFFF",
+       "rayas": true,
+       "ya": true
+      },
+      {
+       "t": "BETIS",
+       "anio": "2017",
+       "c": "#0B9A4A",
+       "c2": "#FFFFFF",
+       "rayas": true,
+       "ya": true
+      },
+      {
+       "t": "LEÓN",
+       "anio": "2024",
+       "c": "#00704A",
+       "c2": "#FFFFFF",
+       "rayas": false,
+       "ya": true
+      }
+     ],
+     "paso": 290
+    }
+   ],
+   "actores": [
+    {
+     "id": "l",
+     "p": "lalo",
+     "x": 1250,
+     "y": 1530,
+     "v": 0,
+     "pose": "celebrar",
+     "cara": "grito",
+     "acc": [
+      {
+       "r": 0,
+       "salto": 90
+      },
+      {
+       "s": 3,
+       "at": 0,
+       "pose": "reclamar",
+       "cara": "preocupado",
+       "mira": [
+        -0.8,
+        0
+       ],
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "m",
+     "p": "maru",
+     "x": 940,
+     "y": 1530,
+     "v": 0,
+     "pose": "relajado",
+     "cara": "feliz",
+     "mira": [
+      0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0,
+       "pose": "senalar",
+       "cara": "muyfeliz",
+       "dur": 0.2
+      },
+      {
+       "s": 3,
+       "at": 0.4,
+       "pose": "encoger",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "ANDRÉS GUARDADO",
+     "s": 0,
+     "at": 0.1,
+     "hasta": {
+      "s": 3,
+      "at": 0
+     },
+     "y": 330,
+     "size": 70,
+     "lleno": true
+    }
+   ],
+   "flash": {
+    "s": 0,
+    "at": 0
+   },
+   "sfx": [
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "resbalon",
+     "s": 3,
+     "at": 0,
+     "g": 0.4
+    }
+   ],
+   "gap": 0.15
+  },
+  {
+   "fondo": "llano",
+   "fondoOpc": {
+    "luz": "tarde",
+    "solX": 1500
+   },
+   "vineta": 0.2,
+   "trans": "corte",
+   "mus": "comedia",
+   "ambiente": "llano",
+   "subY": 1640,
+   "subFondo": true,
+   "say": "Doble o nada, para ti. Salamanca. Osasuna.",
+   "voz": "maru",
+   "resalta": [
+    "doble",
+    "nada",
+    "salamanca",
+    "osasuna"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 960,
+    "z": 1.15
+   },
+   "cam2": {
+    "x": 500,
+    "y": 960,
+    "z": 1.3
+   },
+   "props": [
+    {
+     "k": "tendedero",
+     "x": 190,
+     "y": 560,
+     "items": [
+      {
+       "t": "SALAMANCA",
+       "anio": "2006",
+       "c": "#FFFFFF",
+       "c2": "#111111",
+       "rayas": false,
+       "s": 1,
+       "at": 0
+      },
+      {
+       "t": "OSASUNA",
+       "anio": "2007",
+       "c": "#C8102E",
+       "c2": "#14284B",
+       "rayas": false,
+       "s": 2,
+       "at": 0
+      },
+      {
+       "t": "?",
+       "r": 999
+      },
+      {
+       "t": "?",
+       "r": 999
+      }
+     ],
+     "paso": 290
+    }
+   ],
+   "actores": [
+    {
+     "id": "m",
+     "p": "maru",
+     "x": 380,
+     "y": 1530,
+     "v": 0,
+     "pose": "jarras",
+     "cara": "feliz",
+     "mira": [
+      0,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "mira": [
+        -0.3,
+        -1
+       ],
+       "pose": {
+        "ai": [
+         2.3,
+         0.1
+        ],
+        "ad": [
+         0.1,
+         0.2
+        ]
+       },
+       "dur": 0.2
+      },
+      {
+       "s": 2,
+       "at": 0,
+       "mira": [
+        0.2,
+        -1
+       ],
+       "pose": {
+        "ad": [
+         2.5,
+         0.1
+        ],
+        "ai": [
+         0.1,
+         0.2
+        ]
+       },
+       "dur": 0.2
+      },
+      {
+       "s": 2,
+       "at": 0.9,
+       "mira": [
+        0,
+        0
+       ],
+       "pose": "encoger",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "l",
+     "p": "lalo",
+     "x": 760,
+     "y": 1530,
+     "v": 0,
+     "pose": "manos_cabeza",
+     "cara": "asustado",
+     "mira": [
+      -0.3,
+      -1
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.2,
+       "pose": "encoger",
+       "cara": "preocupado",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0,
+     "g": 0.9
+    },
+    {
+     "k": "papel",
+     "s": 2,
+     "at": 0,
+     "g": 0.9
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Con cuántas le atinaste tú?",
+   "voz": "lalo",
+   "q": [
+    "¿Con cuántas camisetas",
+    "le atinaste?"
+   ],
+   "mus": "comedia"
+  }
+ ],
+ "juego": {
+  "tipo": "trayectoria",
+  "n": 2,
+  "titulo": "La Trayectoria #2",
+  "rondas": [
+   {
+    "n": "Andrés Guardado",
+    "alias": [
+     "Guardado",
+     "El Principito"
+    ],
+    "pista_final": "Zurdo y con cinco Mundiales",
+    "nivel": "FÁCIL",
+    "clubes": [
+     {
+      "club": "ATLAS",
+      "anio": 2005,
+      "c": "#C8102E",
+      "c2": "#000000",
+      "rayas": true
+     },
+     {
+      "club": "DEPORTIVO",
+      "anio": 2007,
+      "c": "#2F6FD0",
+      "c2": "#FFFFFF",
+      "rayas": true
+     },
+     {
+      "club": "VALENCIA",
+      "anio": 2012,
+      "c": "#FFFFFF",
+      "c2": "#111111"
+     },
+     {
+      "club": "LEVERKUSEN",
+      "anio": 2014,
+      "c": "#D6001C",
+      "c2": "#111111",
+      "prestamo": true
+     },
+     {
+      "club": "PSV",
+      "anio": 2014,
+      "c": "#ED1C24",
+      "c2": "#FFFFFF",
+      "rayas": true
+     },
+     {
+      "club": "BETIS",
+      "anio": 2017,
+      "c": "#0B9A4A",
+      "c2": "#FFFFFF",
+      "rayas": true
+     },
+     {
+      "club": "LEÓN",
+      "anio": 2024,
+      "c": "#00704A",
+      "c2": "#FFFFFF"
+     }
+    ]
+   },
+   {
+    "n": "Héctor Herrera",
+    "alias": [
+     "HH",
+     "Hector Herrera"
+    ],
+    "pista_final": "Tres Mundiales seguidos: 2014, 2018 y 2022",
+    "nivel": "MEDIO",
+    "clubes": [
+     {
+      "club": "PACHUCA",
+      "anio": 2011,
+      "c": "#003DA5",
+      "c2": "#FFFFFF",
+      "rayas": true
+     },
+     {
+      "club": "PORTO",
+      "anio": 2013,
+      "c": "#0A4FA3",
+      "c2": "#FFFFFF",
+      "rayas": true
+     },
+     {
+      "club": "ATLÉTICO",
+      "anio": 2019,
+      "c": "#CB3524",
+      "c2": "#FFFFFF",
+      "rayas": true
+     },
+     {
+      "club": "HOUSTON",
+      "anio": 2022,
+      "c": "#F4911E",
+      "c2": "#111111"
+     },
+     {
+      "club": "TOLUCA",
+      "anio": 2025,
+      "c": "#C8102E",
+      "c2": "#FFFFFF"
+     },
+     {
+      "club": "HOUSTON",
+      "anio": 2026,
+      "c": "#F4911E",
+      "c2": "#111111"
+     }
+    ]
+   },
+   {
+    "n": "Carlos Vela",
+    "alias": [
+     "Vela"
+    ],
+    "pista_final": "Campeón del mundo Sub-17 en 2005 y goleador de ese torneo",
+    "nivel": "DIFÍCIL",
+    "clubes": [
+     {
+      "club": "SALAMANCA",
+      "anio": 2006,
+      "c": "#FFFFFF",
+      "c2": "#111111",
+      "prestamo": true
+     },
+     {
+      "club": "OSASUNA",
+      "anio": 2007,
+      "c": "#C8102E",
+      "c2": "#14284B",
+      "prestamo": true
+     },
+     {
+      "club": "ARSENAL",
+      "anio": 2008,
+      "c": "#E20613",
+      "c2": "#FFFFFF"
+     },
+     {
+      "club": "WEST BROM",
+      "anio": 2011,
+      "c": "#14284B",
+      "c2": "#FFFFFF",
+      "rayas": true,
+      "prestamo": true
+     },
+     {
+      "club": "REAL SOCIEDAD",
+      "anio": 2011,
+      "c": "#1559B7",
+      "c2": "#FFFFFF",
+      "rayas": true
+     },
+     {
+      "club": "LAFC",
+      "anio": 2018,
+      "c": "#111111",
+      "c2": "#C39E6D"
+     }
+    ]
+   }
+  ],
+  "nombres": [
+   "Rafael Márquez",
+   "Hirving Lozano",
+   "Guillermo Ochoa",
+   "Javier Hernández",
+   "Raúl Jiménez",
+   "Edson Álvarez",
+   "Santiago Giménez",
+   "Jorge Campos",
+   "Cuauhtémoc Blanco",
+   "Hugo Sánchez",
+   "Jesús Corona",
+   "Pável Pardo",
+   "Jared Borgetti",
+   "Omar Bravo",
+   "Giovani dos Santos",
+   "Jonathan dos Santos",
+   "Miguel Layún",
+   "Carlos Salcido",
+   "Héctor Moreno",
+   "Diego Reyes",
+   "Salvador Carmona",
+   "Gerardo Torrado"
+  ]
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Andr%C3%A9s_Guardado",
+  "https://espndeportes.espn.com/futbol/mexico/nota/_/id/14415223/andres-guardado-retiro-futbol-seleccion-mexicana-equipos",
+  "https://www.goal.com/es/listados/donde-jugo-andres-guardado-palmares-equipos-historica-carrera/blt71ece618db8c50c3",
+  "https://en.wikipedia.org/wiki/Carlos_Vela",
+  "https://it.soccerway.com/giocatore/vela-carlos/hQHgHJ2l/trasferimenti",
+  "https://espndeportes.espn.com/futbol/mexico/nota/_/id/15240744/carlos-vela-retiro-promesa-chivas",
+  "https://gh.soccerway.com/player/herrera-hector/QssIzJ9S/transfers",
+  "https://www.wikiwand.com/en/articles/Hector_Herrera",
+  "https://www.record.com.mx/historia/hector-herrera-regresa-al-houston-dynamo-confirma-el-club-2026011919071182625"
+ ],
+ "post": "¿Lo adivinas con tres camisetas?\n\nAtlas, Deportivo de La Coruña, Valencia… Lalo dijo Rafa Márquez y se quedó sin tacos. Luego vienen Leverkusen, PSV, Betis y León.\n\nY para los que saben de verdad: otro mexicano que pasó por Salamanca en 2006 y por Osasuna en 2007. ¿Quién es?",
+ "hashtags": [
+  "#FútbolMexicano",
+  "#Trivia",
+  "#SelecciónMexicana"
+ ],
+ "redes_textos": {
+  "facebook": "¿Lo adivinas con tres camisetas?\n\nAtlas, Deportivo de La Coruña, Valencia… Lalo dijo Rafa Márquez y se quedó sin tacos. Luego vienen Leverkusen, PSV, Betis y León.\n\nY para los que saben de verdad: otro mexicano que pasó por Salamanca en 2006 y por Osasuna en 2007. ¿Quién es?\n\n#FútbolMexicano #Trivia #SelecciónMexicana",
+  "tiktok": "Atlas, Deportivo, Valencia… ¿quién es? Y la difícil: Salamanca y Osasuna 👕 #futbolmexicano #trivia #seleccionmexicana #adivinaeljugador"
+ }
+}

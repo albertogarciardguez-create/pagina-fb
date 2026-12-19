@@ -1,0 +1,1072 @@
+{
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "acento": "#C4F52B",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.1,
+ "pausaFrase": 0.2,
+ "pausaEscena": 0.26,
+ "inicio": 0.15,
+ "cola": 1.8,
+ "id": "2026-12-19-sf-conferencia-siete-cero-2d",
+ "titulo": "0-7… y conferencia de prensa",
+ "serie": "Deportivo La Cuota",
+ "episodio": 5,
+ "elenco": "la-cuota",
+ "gancho": "Perdieron 7-0… y dieron\n<em>conferencia de prensa</em>",
+ "gancho_dur": 1.9,
+ "nota": "Piloto SF-5 del Mandato 3.0 (Brayan y el Profe Tacho). Comedia original; patrocinadores de la lona inventados. Se cambió la entrevista junto a la malla (ep. 1) por una conferencia con mesa y lona.",
+ "sources": [],
+ "scenes": [
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "say": "Fue un partido… muy parejo.",
+   "voz": "brayan",
+   "subY": 1455,
+   "subFondo": true,
+   "resalta": [
+    "muy",
+    "parejo"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1090,
+    "z": 1.7
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.8,
+     "cam": {
+      "x": 1330,
+      "y": 1230,
+      "z": 1.7
+     },
+     "dur": 0.35
+    }
+   ],
+   "props": [
+    {
+     "k": "lona",
+     "x": 540,
+     "y": 1500,
+     "w": 1000,
+     "h": 640,
+     "t": [
+      "TLAPALERÍA MÉNDEZ",
+      "TACOS MEMO",
+      "LLANTERA EL 10",
+      "AGUA DON CHUY"
+     ]
+    },
+    {
+     "k": "gis",
+     "x": 1330,
+     "y": 1560,
+     "a": [
+      "CUOTA",
+      "0"
+     ],
+     "b": [
+      "VISITA",
+      "7"
+     ]
+    },
+    {
+     "k": "mesa_prensa",
+     "x": 540,
+     "y": 1585,
+     "w": 640,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 540,
+     "y": 1500,
+     "pose": "encoger",
+     "cara": "feliz",
+     "mira": [
+      0,
+      0
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.45,
+       "pose": "reclamar",
+       "cara": "determinado",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0,
+     "g": 0.5
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.95,
+     "g": 0.8
+    },
+    {
+     "k": "grillos",
+     "s": 0,
+     "at": 1.1,
+     "g": 0.9
+    }
+   ],
+   "gap": 1.0
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "say": "Quedaron siete a cero. Si le quitas los goles… ¡empatamos!",
+   "voz": [
+    "beto",
+    "brayan"
+   ],
+   "resalta": [
+    "siete",
+    "cero",
+    "quitas",
+    "empatamos"
+   ],
+   "cam": {
+    "x": 330,
+    "y": 1170,
+    "z": 1.55
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0,
+     "cam": {
+      "x": 540,
+      "y": 1100,
+      "z": 1.75
+     },
+     "dur": 0.3
+    }
+   ],
+   "props": [
+    {
+     "k": "lona",
+     "x": 540,
+     "y": 1500,
+     "w": 1000,
+     "h": 640,
+     "t": [
+      "TLAPALERÍA MÉNDEZ",
+      "TACOS MEMO",
+      "LLANTERA EL 10",
+      "AGUA DON CHUY"
+     ]
+    },
+    {
+     "k": "gis",
+     "x": 1330,
+     "y": 1560,
+     "a": [
+      "CUOTA",
+      "0"
+     ],
+     "b": [
+      "VISITA",
+      "7"
+     ]
+    },
+    {
+     "k": "mesa_prensa",
+     "x": 540,
+     "y": 1585,
+     "w": 640,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "be",
+     "p": "beto",
+     "x": 105,
+     "y": 1600,
+     "z": 3,
+     "v": 1,
+     "dir": 1,
+     "pose": "microfono",
+     "obj": "telefono",
+     "cara": "preocupado",
+     "mira": [
+      0.8,
+      -0.4
+     ]
+    },
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 540,
+     "y": 1500,
+     "pose": "relajado",
+     "cara": "feliz",
+     "mira": [
+      -0.8,
+      0.2
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "pose": "pensar",
+       "cara": "concentrado",
+       "mira": [
+        0,
+        -0.6
+       ],
+       "dur": 0.2
+      },
+      {
+       "s": 1,
+       "at": 0.65,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "mira": [
+        0,
+        0
+       ],
+       "salto": 40,
+       "dur": 0.15
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.65,
+     "g": 0.7
+    }
+   ],
+   "gap": 0.1
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "say": "¿Qué les faltó? Cerrar los espacios.",
+   "voz": [
+    "beto",
+    "brayan"
+   ],
+   "resalta": [
+    "faltó",
+    "cerrar",
+    "espacios"
+   ],
+   "cam": {
+    "x": 430,
+    "y": 1130,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 500,
+    "y": 1110,
+    "z": 1.5
+   },
+   "props": [
+    {
+     "k": "lona",
+     "x": 540,
+     "y": 1500,
+     "w": 1000,
+     "h": 640,
+     "t": [
+      "TLAPALERÍA MÉNDEZ",
+      "TACOS MEMO",
+      "LLANTERA EL 10",
+      "AGUA DON CHUY"
+     ]
+    },
+    {
+     "k": "gis",
+     "x": 1330,
+     "y": 1560,
+     "a": [
+      "CUOTA",
+      "0"
+     ],
+     "b": [
+      "VISITA",
+      "7"
+     ]
+    },
+    {
+     "k": "mesa_prensa",
+     "x": 540,
+     "y": 1585,
+     "w": 640,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "be",
+     "p": "beto",
+     "x": 105,
+     "y": 1600,
+     "z": 3,
+     "v": 1,
+     "dir": 1,
+     "pose": "microfono",
+     "obj": "telefono",
+     "cara": "concentrado",
+     "mira": [
+      0.8,
+      -0.4
+     ]
+    },
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 540,
+     "y": 1500,
+     "pose": "jarras",
+     "cara": "feliz",
+     "mira": [
+      -0.8,
+      0.2
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "pose": "brazos_cruzados",
+       "cara": "determinado",
+       "mira": [
+        0,
+        0
+       ],
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [],
+   "gap": 0.05
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "no",
+   "corte": true,
+   "say": "Yo cerré… los ojos.",
+   "voz": "kevin",
+   "fondoOpc": {
+    "porteriaX": 540
+   },
+   "resalta": [
+    "cerré",
+    "ojos"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1120,
+    "z": 1.5
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1060,
+    "z": 1.95
+   },
+   "props": [
+    {
+     "k": "balon",
+     "x": 380,
+     "y": 1330,
+     "radio": 27,
+     "capa": "fondo"
+    },
+    {
+     "k": "balon",
+     "x": 455,
+     "y": 1300,
+     "radio": 27,
+     "capa": "fondo"
+    },
+    {
+     "k": "balon",
+     "x": 640,
+     "y": 1310,
+     "radio": 27,
+     "capa": "fondo"
+    },
+    {
+     "k": "balon",
+     "x": 705,
+     "y": 1340,
+     "radio": 27,
+     "capa": "fondo"
+    },
+    {
+     "k": "balon",
+     "x": 400,
+     "y": 1560,
+     "radio": 27,
+     "capa": "frente"
+    },
+    {
+     "k": "balon",
+     "x": 690,
+     "y": 1575,
+     "radio": 27,
+     "capa": "frente"
+    },
+    {
+     "k": "balon",
+     "x": 1200,
+     "y": 900,
+     "radio": 27,
+     "gira": 12,
+     "capa": "frente",
+     "sinPop": true,
+     "mov": {
+      "s": 0,
+      "at": 0.75,
+      "x": 592,
+      "y": 1010,
+      "dur": 0.4,
+      "lineal": true
+     },
+     "hasta": {
+      "s": 0,
+      "at": 1.12
+     }
+    },
+    {
+     "k": "balon",
+     "x": 592,
+     "y": 1010,
+     "radio": 27,
+     "gira": 6,
+     "capa": "frente",
+     "sinPop": true,
+     "s": 0,
+     "at": 1.12,
+     "mov": {
+      "s": 0,
+      "at": 1.12,
+      "x": 800,
+      "y": 1560,
+      "dur": 0.6,
+      "arco": 120
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 540,
+     "y": 1530,
+     "pose": "relajado",
+     "cara": "cansado",
+     "mira": [
+      0,
+      0.2
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.45,
+       "cara": "dormido",
+       "dur": 0.1
+      },
+      {
+       "s": 0,
+       "at": 1.12,
+       "cara": "sorpresa",
+       "pose": {
+        "ai": [
+         0.6,
+         -0.4
+        ],
+        "ad": [
+         0.4,
+         0.6
+        ],
+        "hd": -0.25,
+        "lean": -0.08
+       },
+       "dur": 0.08
+      },
+      {
+       "s": 0,
+       "at": 1.5,
+       "cara": "triste",
+       "pose": "relajado",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "grillos",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.7
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 1.12,
+     "g": 1
+    }
+   ],
+   "gap": 0.8
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "say": "En mis tiempos… perdíamos siete a cero con dignidad.",
+   "voz": "tacho",
+   "resalta": [
+    "tiempos",
+    "siete",
+    "dignidad"
+   ],
+   "cam": {
+    "x": 620,
+    "y": 1110,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 780,
+    "y": 1080,
+    "z": 1.6
+   },
+   "props": [
+    {
+     "k": "lona",
+     "x": 540,
+     "y": 1500,
+     "w": 1000,
+     "h": 640,
+     "t": [
+      "TLAPALERÍA MÉNDEZ",
+      "TACOS MEMO",
+      "LLANTERA EL 10",
+      "AGUA DON CHUY"
+     ]
+    },
+    {
+     "k": "gis",
+     "x": 1330,
+     "y": 1560,
+     "a": [
+      "CUOTA",
+      "0"
+     ],
+     "b": [
+      "VISITA",
+      "7"
+     ]
+    },
+    {
+     "k": "mesa_prensa",
+     "x": 540,
+     "y": 1585,
+     "w": 640,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 470,
+     "y": 1500,
+     "pose": "relajado",
+     "cara": "sorpresa",
+     "mira": [
+      0.8,
+      0
+     ]
+    },
+    {
+     "id": "t",
+     "p": "tacho",
+     "x": 1280,
+     "y": 1600,
+     "z": 3,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "enojado",
+     "mira": [
+      -0.6,
+      0
+     ],
+     "acc": [
+      {
+       "r": 0,
+       "x": 960,
+       "dur": 1.1
+      },
+      {
+       "s": 0,
+       "at": 0.5,
+       "v": 0,
+       "pose": "brazos_cruzados",
+       "cara": "determinado",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "resbalon",
+     "s": 0,
+     "at": 0,
+     "g": 0.3
+    }
+   ],
+   "gap": 0.1
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "say": "¿Y cómo es eso, Profe? Callados.",
+   "voz": [
+    "brayan",
+    "tacho"
+   ],
+   "corte": true,
+   "resalta": [
+    "cómo",
+    "callados"
+   ],
+   "cam": {
+    "x": 700,
+    "y": 1090,
+    "z": 1.4
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": -0.1,
+     "cam": {
+      "x": 940,
+      "y": 1080,
+      "z": 2.1
+     },
+     "dur": 0.2
+    }
+   ],
+   "props": [
+    {
+     "k": "lona",
+     "x": 540,
+     "y": 1500,
+     "w": 1000,
+     "h": 640,
+     "t": [
+      "TLAPALERÍA MÉNDEZ",
+      "TACOS MEMO",
+      "LLANTERA EL 10",
+      "AGUA DON CHUY"
+     ]
+    },
+    {
+     "k": "gis",
+     "x": 1330,
+     "y": 1560,
+     "a": [
+      "CUOTA",
+      "0"
+     ],
+     "b": [
+      "VISITA",
+      "7"
+     ]
+    },
+    {
+     "k": "mesa_prensa",
+     "x": 540,
+     "y": 1585,
+     "w": 640,
+     "capa": "frente"
+    },
+    {
+     "k": "rodadora",
+     "x": -150,
+     "y": 1640,
+     "capa": "frente",
+     "s": 1,
+     "at": 0.6,
+     "mov": {
+      "s": 1,
+      "at": 0.6,
+      "x": 1400,
+      "dur": 2.6,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 470,
+     "y": 1500,
+     "pose": "encoger",
+     "cara": "feliz",
+     "mira": [
+      0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.4,
+       "pose": "relajado",
+       "cara": "triste",
+       "mira": [
+        0,
+        0.6
+       ],
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "t",
+     "p": "tacho",
+     "x": 960,
+     "y": 1600,
+     "z": 3,
+     "pose": "brazos_cruzados",
+     "cara": "determinado",
+     "mira": [
+      -0.6,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "mira": [
+        0,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "grillos",
+     "s": 1,
+     "at": 0.8,
+     "g": 1
+    }
+   ],
+   "gap": 1.2
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "say": "¿Y qué sigue? ¡Ya pedimos la revancha! ¿Pedimos?",
+   "voz": [
+    "beto",
+    "brayan",
+    "kevin"
+   ],
+   "resalta": [
+    "sigue",
+    "revancha",
+    "pedimos"
+   ],
+   "cam": {
+    "x": 430,
+    "y": 1130,
+    "z": 1.35
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0,
+     "cam": {
+      "x": 620,
+      "y": 1100,
+      "z": 1.6
+     },
+     "dur": 0.25
+    },
+    {
+     "s": 2,
+     "at": -0.1,
+     "cam": {
+      "x": 930,
+      "y": 1120,
+      "z": 1.6
+     },
+     "dur": 0.25
+    },
+    {
+     "s": 2,
+     "at": 0.95,
+     "cam": {
+      "x": 760,
+      "y": 1120,
+      "z": 1.0
+     },
+     "dur": 0.35
+    }
+   ],
+   "props": [
+    {
+     "k": "lona",
+     "x": 540,
+     "y": 1500,
+     "w": 1000,
+     "h": 640,
+     "t": [
+      "TLAPALERÍA MÉNDEZ",
+      "TACOS MEMO",
+      "LLANTERA EL 10",
+      "AGUA DON CHUY"
+     ]
+    },
+    {
+     "k": "gis",
+     "x": 1330,
+     "y": 1560,
+     "a": [
+      "CUOTA",
+      "0"
+     ],
+     "b": [
+      "VISITA",
+      "7"
+     ]
+    },
+    {
+     "k": "mesa_prensa",
+     "x": 540,
+     "y": 1585,
+     "w": 640,
+     "capa": "frente"
+    },
+    {
+     "k": "polvo",
+     "x": 1000,
+     "y": 1600,
+     "s": 2,
+     "at": 1.0,
+     "radio": 190,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "be",
+     "p": "beto",
+     "x": 105,
+     "y": 1600,
+     "z": 3,
+     "v": 1,
+     "dir": 1,
+     "pose": "microfono",
+     "obj": "telefono",
+     "cara": "feliz",
+     "mira": [
+      0.8,
+      -0.4
+     ]
+    },
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 470,
+     "y": 1500,
+     "pose": "relajado",
+     "cara": "feliz",
+     "mira": [
+      -0.8,
+      0.2
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "pose": "puno",
+       "cara": "grito",
+       "mira": [
+        0,
+        0
+       ],
+       "salto": 50,
+       "dur": 0.15
+      },
+      {
+       "s": 2,
+       "at": 1.1,
+       "cara": "sorpresa",
+       "mira": [
+        0.9,
+        0
+       ],
+       "pose": "relajado",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 960,
+     "y": 1590,
+     "z": 3,
+     "pose": "relajado",
+     "cara": "cansado",
+     "mira": [
+      -0.4,
+      0.2
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.6,
+       "cara": "asustado",
+       "mira": [
+        -0.8,
+        0
+       ]
+      },
+      {
+       "s": 2,
+       "at": 0,
+       "pose": "manos_cabeza",
+       "cara": "asustado",
+       "mira": [
+        0,
+        0
+       ],
+       "dur": 0.1
+      },
+      {
+       "s": 2,
+       "at": 1.0,
+       "v": 1,
+       "dir": 1,
+       "x": 1900,
+       "corre": true,
+       "dur": 1.4
+      }
+     ]
+    },
+    {
+     "id": "t",
+     "p": "tacho",
+     "x": 1150,
+     "y": 1570,
+     "z": 2,
+     "v": 0,
+     "pose": "brazos_cruzados",
+     "cara": "enojado",
+     "mira": [
+      -0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 1.05,
+       "v": 1,
+       "dir": 1,
+       "x": 2000,
+       "corre": true,
+       "dur": 1.7,
+       "cara": "asustado"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "ovacion",
+     "s": 1,
+     "at": 0,
+     "g": 0.3
+    },
+    {
+     "k": "resbalon",
+     "s": 2,
+     "at": 0.95,
+     "g": 0.8
+    }
+   ],
+   "gap": 1.0
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Cuál fue la peor goleada de tu equipo?",
+   "voz": "beto",
+   "q": [
+    "¿Cuál fue la peor",
+    "goleada de tu equipo?"
+   ],
+   "mus": "comedia",
+   "vineta": 0.2
+  }
+ ],
+ "post": "Perdieron 7-0. Y dieron conferencia de prensa.\n\nSegún Brayan «El Fenómeno», fue un partido muy parejo: si le quitas los goles, empataron. Kevin cerró los ojos. Y el Profe Tacho explicó cómo se perdía antes, con dignidad.\n\n¿Cuál ha sido la peor goleada de tu equipo, y qué excusa dieron?",
+ "hashtags": [
+  "#FutbolAmateur",
+  "#FutbolLlanero",
+  "#Futbol7",
+  "#DeportivoLaCuota"
+ ],
+ "redes_textos": {
+  "facebook": "Perdieron 7-0. Y dieron conferencia de prensa.\n\nSegún Brayan «El Fenómeno», fue un partido muy parejo: si le quitas los goles, empataron. Kevin cerró los ojos. Y el Profe Tacho explicó cómo se perdía antes, con dignidad.\n\n¿Cuál ha sido la peor goleada de tu equipo, y qué excusa dieron?\n\n#FutbolAmateur #FutbolLlanero #Futbol7 #DeportivoLaCuota",
+  "tiktok": "0-7 y dio conferencia de prensa: «si le quitas los goles, empatamos» 🎤 ¿La peor goleada de tu equipo? #futbolamateur #futbolllanero #humorfutbolero"
+ }
+}

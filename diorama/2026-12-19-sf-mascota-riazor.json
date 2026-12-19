@@ -1,0 +1,686 @@
+{
+ "id": "2026-12-19-sf-mascota-riazor",
+ "titulo": "La cancha maldita del Real Madrid",
+ "serie": "El Señor Fútbol",
+ "plantilla": "mascota",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+10Hz",
+ "voice": "em_alex",
+ "voces": {
+  "grito": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+26Hz",
+   "vel": 1.12
+  },
+  "alegre": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+16Hz",
+   "vel": 1.16
+  },
+  "misterio": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+2Hz",
+   "vel": 1.0
+  },
+  "rapido": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+12Hz",
+   "vel": 1.24
+  },
+  "susto": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+22Hz",
+   "vel": 1.02
+  }
+ },
+ "speed": 1.12,
+ "pausaFrase": 0.12,
+ "pausaEscena": 0.2,
+ "inicio": 0.75,
+ "cola": 1.9,
+ "bpm": 112,
+ "musica_vol": 2.3,
+ "gancho": "",
+ "zapato": "#FF8A1F",
+ "post": "El Real Madrid tenía una cancha maldita. 🎩⚽\n\nSe llama Riazor, la casa del Deportivo de La Coruña. Desde 1991 fue y fue… y no volvió a ganar ahí hasta el 30 de enero de 2010: 1-3, con aquel taconazo de Guti para el gol de Benzema.\n\nEste domingo regresa, por primera vez desde 2017. Es a la 1 de la tarde, hora de Juárez.\n\n¿Gana el Madrid o vuelve la maldición?",
+ "hashtags": [
+  "#RealMadrid",
+  "#Deportivo",
+  "#LaLiga"
+ ],
+ "redes_textos": {
+  "facebook": "El Real Madrid tenía una cancha maldita. 🎩⚽\n\nSe llama Riazor, la casa del Deportivo de La Coruña. Desde 1991 fue y fue… y no volvió a ganar ahí hasta el 30 de enero de 2010: 1-3, con aquel taconazo de Guti para el gol de Benzema.\n\nEste domingo regresa, por primera vez desde 2017. Es a la 1 de la tarde, hora de Juárez.\n\n¿Gana el Madrid o vuelve la maldición?\n\n#RealMadrid #Deportivo #LaLiga",
+  "tiktok": "18 años sin ganar en Riazor… hasta un taconazo de Guti 👠⚽ ¿Vuelve la maldición? #realmadrid #deportivo #laliga #guti"
+ },
+ "sources": [
+  "https://www.madrid-barcelona.com/articulo/liga-real-madrid/como-va-real-madrid-deportivo-historial-completo-riazor/20261219113824038880.html",
+  "https://trivela.com.br/espanha/real-vence-no-riazor-apos-18-anos/",
+  "https://www.publico.es/actualidad/madrid-rompe-mala-racha-riazor-sigue-5-barca.html",
+  "https://www.sport.ro/spania/live-deportivo-real-madrid.html",
+  "https://www.infobae.com/espana/agencias/2026/12/19/deportivo-y-real-madrid-ponen-el-broche-a-2026-con-distinto-nivel-de-urgencia/",
+  "verificado 2026-12-19 (Ciudad Juárez)"
+ ],
+ "scenes": [
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1240,
+   "s_": 0.84,
+   "say": "¡El Real Madrid tenía una cancha maldita!",
+   "voz": "susto",
+   "fondo": "noche",
+   "pose": "camara",
+   "cara": "sorpresa",
+   "suda": true,
+   "resalta": [
+    "madrid",
+    "cancha",
+    "maldita"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.3,
+     "pose": "encoger",
+     "cara": "duda",
+     "mira": [
+      0,
+      -1
+     ]
+    },
+    {
+     "s": 0,
+     "at": 0.68,
+     "pose": "sombrero",
+     "cara": "sorpresa",
+     "salto": 90
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.02
+    },
+    {
+     "s": 0,
+     "at": 0.68
+    }
+   ],
+   "graf": [
+    {
+     "k": "grande",
+     "t": "LA CANCHA",
+     "y": 425,
+     "z": 180,
+     "c": "#FFFFFF",
+     "ya": true,
+     "r": 0
+    },
+    {
+     "k": "grande",
+     "t": "MALDITA",
+     "y": 590,
+     "z": 225,
+     "c": "#FF4B4B",
+     "ya": true,
+     "r": 0,
+     "sub": "DEL REAL MADRID"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "trueno",
+     "s": 0,
+     "at": 0,
+     "g": 0.8
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.68,
+     "g": 0.9
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1240,
+   "s_": 0.84,
+   "say": "¡Riazor! ¡La casa del Deportivo! ¡Dieciocho años sin ganar ahí!",
+   "voz": [
+    "grito",
+    "alegre",
+    "grito"
+   ],
+   "fondo": "blanco",
+   "pose": "arriba",
+   "cara": "feliz",
+   "resalta": [
+    "riazor",
+    "deportivo",
+    "dieciocho",
+    "años"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.1,
+     "salto": 120
+    },
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "senala",
+     "cara": "picaro",
+     "mira": [
+      0.3,
+      -1
+     ]
+    },
+    {
+     "s": 2,
+     "at": 0,
+     "pose": "encoger",
+     "cara": "sorpresa"
+    },
+    {
+     "s": 2,
+     "at": 0.55,
+     "pose": "baile",
+     "cara": "feliz"
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0
+    },
+    {
+     "s": 2,
+     "at": 0.3
+    }
+   ],
+   "graf": [
+    {
+     "k": "grande",
+     "t": "¡RIAZOR!",
+     "y": 520,
+     "z": 300,
+     "c": "#FFFFFF",
+     "s": 0,
+     "at": 0,
+     "sub": "LA CORUÑA",
+     "hasta": {
+      "s": 2,
+      "at": 0
+     }
+    },
+    {
+     "k": "cuenta",
+     "de": 0,
+     "a": 18,
+     "z": 340,
+     "y": 540,
+     "c": "#FFD23B",
+     "dur": 0.8,
+     "s": 2,
+     "at": 0,
+     "sub": "AÑOS SIN GANAR AHÍ"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "tick",
+     "s": 2,
+     "at": 0.1,
+     "g": 0.7
+    },
+    {
+     "k": "tick",
+     "s": 2,
+     "at": 0.3,
+     "g": 0.7
+    },
+    {
+     "k": "golpe",
+     "s": 2,
+     "at": 0.55,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1240,
+   "s_": 0.84,
+   "say": "Pasaron los noventa… ¡Pasaron los galácticos! Y nada, vecino… ¡nada!",
+   "voz": [
+    "misterio",
+    "alegre",
+    "susto",
+    "grito"
+   ],
+   "fondo": "morado",
+   "pose": "jarras",
+   "cara": "duda",
+   "resalta": [
+    "noventa",
+    "galácticos",
+    "nada"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.5,
+     "pose": "senala_izq",
+     "cara": "picaro",
+     "mira": [
+      -0.3,
+      -1
+     ]
+    },
+    {
+     "s": 1,
+     "at": 0.1,
+     "pose": "lentes",
+     "cara": "feliz",
+     "salto": 60
+    },
+    {
+     "s": 2,
+     "at": 0,
+     "pose": "encoger",
+     "cara": "sorpresa",
+     "suda": true
+    },
+    {
+     "s": 3,
+     "at": 0,
+     "pose": "sombrero",
+     "salto": 60
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0.1
+    },
+    {
+     "s": 3,
+     "at": 0
+    }
+   ],
+   "graf": [
+    {
+     "k": "globo",
+     "t": "1991",
+     "y": 430,
+     "z": 150,
+     "c": "#FFFFFF",
+     "x": 330,
+     "s": 0,
+     "at": 0,
+     "rot": -0.05,
+     "hasta": {
+      "s": 2,
+      "at": 0.3
+     }
+    },
+    {
+     "k": "globo",
+     "t": "GALÁCTICOS",
+     "y": 620,
+     "z": 140,
+     "c": "#FFD23B",
+     "s": 1,
+     "at": 0.1,
+     "rot": 0.03,
+     "hasta": {
+      "s": 2,
+      "at": 0.3
+     }
+    },
+    {
+     "k": "tarjeta",
+     "y": 560,
+     "s": 2,
+     "at": 0.3,
+     "c": "#E3262E",
+     "t": "NO"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.7
+    },
+    {
+     "k": "resbalon",
+     "s": 2,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "silbato",
+     "s": 3,
+     "at": 0,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1240,
+   "s_": 0.84,
+   "say": "¿Y quién rompió el hechizo? ¡Guti! ¡De taconazo!",
+   "voz": [
+    "misterio",
+    "grito",
+    "grito"
+   ],
+   "fondo": "lima",
+   "pose": "camara",
+   "cara": "picaro",
+   "resalta": [
+    "hechizo",
+    "guti",
+    "taconazo"
+   ],
+   "acc": [
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "arriba",
+     "cara": "feliz",
+     "salto": 120
+    },
+    {
+     "s": 2,
+     "at": 0.1,
+     "pose": "baile",
+     "cara": "bravo",
+     "gira": 1
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0
+    },
+    {
+     "s": 2,
+     "at": 0.3
+    }
+   ],
+   "graf": [
+    {
+     "k": "grande",
+     "t": "¿QUIÉN?",
+     "y": 520,
+     "z": 260,
+     "c": "#FFFFFF",
+     "s": 0,
+     "at": 0.1,
+     "hasta": {
+      "s": 1,
+      "at": 0
+     }
+    },
+    {
+     "k": "tacon",
+     "y": 590,
+     "s": 1,
+     "at": 0
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.6
+    },
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0,
+     "g": 0.8
+    },
+    {
+     "k": "patada",
+     "s": 2,
+     "at": 0.1,
+     "g": 0.9
+    },
+    {
+     "k": "ovacion",
+     "s": 2,
+     "at": 0.3,
+     "g": 0.5
+    }
+   ],
+   "gap": 0.45
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1240,
+   "s_": 0.84,
+   "say": "¡Golazo de Benzema! ¡Tres a uno… y se acabó la sal!",
+   "voz": [
+    "grito",
+    "alegre"
+   ],
+   "fondo": "fiesta",
+   "pose": "baile",
+   "cara": "feliz",
+   "confeti": 60,
+   "resalta": [
+    "benzema",
+    "tres",
+    "uno",
+    "sal"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.1,
+     "pose": "arriba",
+     "salto": 130
+    },
+    {
+     "s": 1,
+     "at": 0.1,
+     "pose": "senala",
+     "cara": "picaro"
+    },
+    {
+     "s": 1,
+     "at": 0.55,
+     "pose": "baile",
+     "cara": "feliz"
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0
+    },
+    {
+     "s": 1,
+     "at": 0.1
+    }
+   ],
+   "graf": [
+    {
+     "k": "grande",
+     "t": "1 - 3",
+     "y": 520,
+     "z": 400,
+     "c": "#FFFFFF",
+     "s": 0,
+     "at": 0.05,
+     "sub": "30 DE ENERO DE 2010"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "corneta",
+     "s": 0,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.6
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1240,
+   "s_": 0.82,
+   "say": "Y este domingo… ¡el Madrid regresa! ¿Gana… o vuelve la maldición?",
+   "voz": [
+    "misterio",
+    "grito",
+    "alegre"
+   ],
+   "fondo": "noche",
+   "pose": "camara",
+   "cara": "picaro",
+   "resalta": [
+    "domingo",
+    "regresa",
+    "gana",
+    "maldición"
+   ],
+   "acc": [
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "arriba",
+     "cara": "sorpresa",
+     "salto": 80
+    },
+    {
+     "s": 2,
+     "at": 0,
+     "pose": "senala_izq",
+     "cara": "duda"
+    },
+    {
+     "s": 2,
+     "at": 0.45,
+     "pose": "senala",
+     "cara": "picaro"
+    },
+    {
+     "s": 2,
+     "at": 0.85,
+     "pose": "baile",
+     "cara": "feliz"
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0
+    },
+    {
+     "s": 2,
+     "at": 0.45
+    }
+   ],
+   "graf": [
+    {
+     "k": "grande",
+     "t": "¡REGRESA!",
+     "y": 520,
+     "z": 250,
+     "c": "#C4F52B",
+     "s": 0,
+     "at": 0.6,
+     "sub": "DEPORTIVO VS. REAL MADRID",
+     "hasta": {
+      "s": 2,
+      "at": 0
+     }
+    },
+    {
+     "k": "globo",
+     "t": "A) GANA EL MADRID",
+     "y": 440,
+     "z": 118,
+     "c": "#FFFFFF",
+     "s": 2,
+     "at": 0,
+     "rot": -0.03
+    },
+    {
+     "k": "globo",
+     "t": "B) LA MALDICIÓN",
+     "y": 640,
+     "z": 118,
+     "c": "#FF4B4B",
+     "s": 2,
+     "at": 0.45,
+     "rot": 0.03
+    }
+   ],
+   "firma": {
+    "s": 2,
+    "at": 0.75
+   },
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "pop",
+     "s": 2,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "trueno",
+     "s": 2,
+     "at": 0.45,
+     "g": 0.6
+    }
+   ]
+  }
+ ],
+ "nota": "Años sin ganar: Trivela y Sport.ro dicen 18; Público y FourFourTwo, 19 (según cómo se cuente). Se usa 18, que también da madrid-barcelona.com (1991 a enero de 2010)."
+}

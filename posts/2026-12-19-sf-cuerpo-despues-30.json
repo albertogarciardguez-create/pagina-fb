@@ -1,0 +1,81 @@
+{
+ "id": "2026-12-19-sf-cuerpo-despues-30",
+ "pagina": "senorfutbol",
+ "estilo": "editorial",
+ "fondo": "claro",
+ "ilustracion": "cuerpo",
+ "kicker": "Parte médico del domingo",
+ "texto": "El cuerpo después <em>de los 30</em>",
+ "texto_y": 128,
+ "texto_alto": 180,
+ "texto_max": 150,
+ "partes": [
+  [
+   "i",
+   400,
+   [
+    470,
+    400
+   ],
+   "CABEZA",
+   "Todavía cree que tiene 19"
+  ],
+  [
+   "d",
+   470,
+   [
+    618,
+    590
+   ],
+   "PULMONES",
+   "Rinden doce minutos"
+  ],
+  [
+   "i",
+   640,
+   [
+    424,
+    650
+   ],
+   "ESPALDA",
+   "Se dobló por un garrafón"
+  ],
+  [
+   "d",
+   740,
+   [
+    640,
+    770
+   ],
+   "PANZA",
+   "Lista para el tercer tiempo"
+  ],
+  [
+   "d",
+   960,
+   [
+    636,
+    984
+   ],
+   "RODILLA",
+   "Avisa cuando va a llover"
+  ],
+  [
+   "i",
+   960,
+   [
+    450,
+    1112
+   ],
+   "TOBILLO",
+   "Vendado desde 2014"
+  ]
+ ],
+ "pregunta": "¿Qué te truena a ti?",
+ "post": "Parte médico de mañana: la cabeza dice que sí, la rodilla dice que ya veremos.\n\nDespués de los 30 nadie calienta: negocia. Y aun así, a las ocho de la mañana ahí estamos todos, con la venda puesta y la excusa lista.\n\n¿Qué parte del cuerpo te avisa primero que ya no tienes 19?",
+ "hashtags": [
+  "#FutbolAmateur",
+  "#FutbolLlanero",
+  "#Futbol7"
+ ]
+}

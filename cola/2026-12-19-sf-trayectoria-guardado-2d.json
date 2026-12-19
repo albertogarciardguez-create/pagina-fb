@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-19-sf-trayectoria-guardado-2d",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-19-sf-trayectoria-guardado-2d.json",
+ "hora": "2026-12-19 14:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · La Trayectoria",
+ "serie": "Plan anterior",
+ "franquicia": "Plan anterior",
+ "personaje": "Lalo y Maru (La Tribuna)",
+ "tema": "La Trayectoria #2: Andrés Guardado (doble o nada: Carlos Vela)",
+ "objetivo": "comentarios",
+ "puntaje_tema": 88,
+ "calidad": {
+  "total": 88,
+  "gancho": 17,
+  "retencion": 17,
+  "originalidad": 14,
+  "comico_emocional_o_informativo": 13,
+  "interaccion": 10,
+  "audiovisual": 9,
+  "monetizable": 8
+ },
+ "costo": "$0",
+ "experimento": "el juego se cuenta con dos personajes, una apuesta de tacos y un tendedero, no con la escena trayecto"
+}

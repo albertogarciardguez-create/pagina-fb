@@ -1,0 +1,1996 @@
+{
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-2Hz",
+ "voice": "em_alex",
+ "speed": 1.17,
+ "pausaFrase": 0.18,
+ "pausaEscena": 0.2,
+ "inicio": 0.15,
+ "cola": 1.3,
+ "gancho_dur": 2.0,
+ "id": "2026-12-19-sf-borgetti-italia-2d",
+ "titulo": "De espaldas al arco: el gol de Borgetti a Italia",
+ "kind": "leyenda",
+ "gancho": "De espaldas al arco…\n<em>y fue gol</em>",
+ "scenes": [
+  {
+   "say": "De espaldas al arco… y le metió gol a Italia.",
+   "fondo": "porteria_frente",
+   "fondoOpc": {
+    "salta": 0.4
+   },
+   "resalta": [
+    "espaldas",
+    "gol",
+    "italia"
+   ],
+   "cam": {
+    "x": 500,
+    "y": 790,
+    "z": 1.16
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.45,
+     "cam": {
+      "x": 660,
+      "y": 800,
+      "z": 1.06
+     },
+     "dur": 0.4
+    },
+    {
+     "s": 0,
+     "at": 0.8,
+     "cam": {
+      "x": 520,
+      "y": 1060,
+      "z": 1.6
+     },
+     "dur": 0.35
+    }
+   ],
+   "mus": "foso",
+   "props": [
+    {
+     "k": "balon",
+     "x": -260,
+     "y": 820,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "gira": 10,
+     "hasta": {
+      "s": 0,
+      "at": 0.42
+     },
+     "mov": {
+      "r": 0,
+      "x": 455,
+      "y": 800,
+      "dur": 1.15,
+      "arco": 170,
+      "lineal": true
+     }
+    },
+    {
+     "k": "balon",
+     "x": 455,
+     "y": 790,
+     "radio": 27,
+     "capa": "fondo",
+     "sinPop": true,
+     "gira": 12,
+     "s": 0,
+     "at": 0.42,
+     "mov": {
+      "s": 0,
+      "at": 0.42,
+      "x": 1190,
+      "y": 800,
+      "dur": 0.85,
+      "arco": 130,
+      "s_": 0.75,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "g",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#F2C14E",
+       "c2": "#2A2A2E",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#F2C14E",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "peinado"
+      },
+      "piel": "#E9BE97"
+     },
+     "x": 760,
+     "y": 1430,
+     "esc": 0.86,
+     "z": -2,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "mira": [
+      -0.8,
+      -0.5
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "cara": "sorpresa",
+       "mira": [
+        0.8,
+        -0.9
+       ],
+       "dur": 0.1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": 9
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#C98E64",
+      "ancho": 1.02
+     },
+     "x": 520,
+     "y": 1530,
+     "pose": "relajado",
+     "cara": "determinado",
+     "mira": [
+      -1,
+      -0.8
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.27,
+       "salto": 250,
+       "pose": {
+        "ai": [
+         1.5,
+         0.5
+        ],
+        "ad": [
+         1.5,
+         0.5
+        ],
+        "pi": [
+         0.25,
+         -0.7
+        ],
+        "pd": [
+         0.5,
+         -1.1
+        ],
+        "hd": -0.35,
+        "lean": -0.1
+       },
+       "dur": 0.9
+      },
+      {
+       "s": 0,
+       "at": 0.4,
+       "pose": {
+        "ai": [
+         1.9,
+         0.3
+        ],
+        "ad": [
+         1.2,
+         0.6
+        ],
+        "pi": [
+         0.35,
+         -0.9
+        ],
+        "pd": [
+         0.6,
+         -1.2
+        ],
+        "hd": 0.55,
+        "lean": 0.16
+       },
+       "dur": 0.12
+      },
+      {
+       "s": 0,
+       "at": 0.75,
+       "pose": "celebrar",
+       "cara": "grito",
+       "mira": [
+        0,
+        0
+       ],
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "m",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#2E62C9",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#2E62C9",
+      "piel": "#E9BE97",
+      "pelo": {
+       "c": "#3A2418",
+       "e": "largo"
+      }
+     },
+     "x": 700,
+     "y": 1515,
+     "z": -1,
+     "pose": "relajado",
+     "cara": "preocupado",
+     "mira": [
+      -0.8,
+      -0.8
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.3,
+       "salto": 130,
+       "dur": 0.75
+      },
+      {
+       "s": 0,
+       "at": 0.7,
+       "pose": "manos_cabeza",
+       "cara": "frustrado",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.42,
+     "g": 0.9
+    },
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0.65,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Mundial de dos mil dos. Enfrente: Maldini… Y en la portería, Buffon.",
+   "fondo": "tunel",
+   "trans": "corte",
+   "subY": 300,
+   "resalta": [
+    "dos",
+    "maldini",
+    "buffon"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1060,
+    "z": 1.2
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.2,
+     "cam": {
+      "x": 360,
+      "y": 1060,
+      "z": 1.75
+     },
+     "dur": 0.4
+    },
+    {
+     "s": 2,
+     "at": 0.3,
+     "cam": {
+      "x": 740,
+      "y": 1060,
+      "z": 1.75
+     },
+     "dur": 0.4
+    }
+   ],
+   "mus": "foso",
+   "actores": [
+    {
+     "id": "m",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#2E62C9",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#2E62C9",
+      "piel": "#E9BE97",
+      "pelo": {
+       "c": "#3A2418",
+       "e": "largo"
+      }
+     },
+     "x": 360,
+     "y": 1500,
+     "pose": "brazos_cruzados",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "salto": 18
+      }
+     ]
+    },
+    {
+     "id": "g",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#F2C14E",
+       "c2": "#2A2A2E",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#F2C14E",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "peinado"
+      },
+      "piel": "#E9BE97"
+     },
+     "x": 740,
+     "y": 1500,
+     "pose": "jarras",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.4,
+       "pose": "puno",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "ITALIA · TRES VECES CAMPEONA",
+     "s": 1,
+     "at": 0,
+     "x": 540,
+     "y": 1640,
+     "size": 40
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.8
+    },
+    {
+     "k": "tambor",
+     "s": 2,
+     "at": 0.3,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "say": "En México apenas amanecía.",
+   "fondo": "sala",
+   "fondoOpc": {
+    "luz": "amanecer"
+   },
+   "trans": "corte",
+   "resalta": [
+    "méxico",
+    "amanecía"
+   ],
+   "cam": {
+    "x": 570,
+    "y": 1120,
+    "z": 1.15
+   },
+   "cam2": {
+    "x": 570,
+    "y": 1110,
+    "z": 1.3
+   },
+   "mus": "mayor",
+   "actores": [
+    {
+     "id": "p",
+     "p": "ernesto",
+     "cambia": {
+      "ropa": {
+       "t": "playera",
+       "c": "#0B7A3B"
+      }
+     },
+     "x": 330,
+     "y": 1520,
+     "pose": "relajado",
+     "obj": "taza",
+     "cara": "concentrado",
+     "mira": [
+      0,
+      0.2
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.55,
+       "cara": "preocupado"
+      }
+     ]
+    },
+    {
+     "id": "n",
+     "p": "nino",
+     "x": 600,
+     "y": 1530,
+     "pose": "puno",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "salto": 40
+      },
+      {
+       "s": 0,
+       "at": 0.6,
+       "salto": 60,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "l",
+     "p": "lucia",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#8A5AA8"
+      }
+     },
+     "x": 830,
+     "y": 1520,
+     "pose": "manos_cabeza",
+     "cara": "asustado"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.05,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "El balón va de pie en pie… hasta Cuauhtémoc Blanco.",
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "luz": "noche",
+    "puntoX": 3000
+   },
+   "trans": "corte",
+   "resalta": [
+    "pie",
+    "cuauhtémoc",
+    "blanco"
+   ],
+   "cam": {
+    "x": 260,
+    "y": 1130,
+    "z": 1.15
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.12,
+     "cam": {
+      "x": 900,
+      "y": 1130,
+      "z": 1.15
+     },
+     "dur": 1.3
+    },
+    {
+     "s": 0,
+     "at": 0.68,
+     "cam": {
+      "x": 1180,
+      "y": 1120,
+      "z": 1.6
+     },
+     "dur": 0.4
+    }
+   ],
+   "mus": "foso",
+   "props": [
+    {
+     "k": "balon",
+     "x": 130,
+     "y": 1500,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "gira": 14,
+     "hasta": {
+      "s": 0,
+      "at": 0.28
+     },
+     "mov": {
+      "r": 0.1,
+      "x": 640,
+      "y": 1500,
+      "dur": 0.5
+     }
+    },
+    {
+     "k": "balon",
+     "x": 640,
+     "y": 1500,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "gira": 14,
+     "s": 0,
+     "at": 0.28,
+     "hasta": {
+      "s": 0,
+      "at": 0.5
+     },
+     "mov": {
+      "s": 0,
+      "at": 0.28,
+      "x": 900,
+      "y": 1560,
+      "dur": 0.45
+     }
+    },
+    {
+     "k": "balon",
+     "x": 900,
+     "y": 1560,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "gira": 14,
+     "s": 0,
+     "at": 0.5,
+     "mov": {
+      "s": 0,
+      "at": 0.5,
+      "x": 1240,
+      "y": 1500,
+      "dur": 0.5
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "x",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#17100D",
+       "e": "rizado"
+      },
+      "piel": "#B97E58"
+     },
+     "x": 70,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "apoyo_frente",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "r": 0.05,
+       "pose": "patear",
+       "dur": 0.12
+      }
+     ]
+    },
+    {
+     "id": "y",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#2B1D16",
+       "e": "peinado"
+      },
+      "piel": "#D9A07A"
+     },
+     "x": 600,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "apoyo_frente",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.27,
+       "pose": "patear",
+       "dur": 0.12
+      }
+     ]
+    },
+    {
+     "id": "z",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#17100D",
+       "e": "rapado"
+      },
+      "piel": "#B97E58"
+     },
+     "x": 850,
+     "y": 1560,
+     "v": 1,
+     "dir": 1,
+     "z": 1,
+     "pose": "apoyo_frente",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.49,
+       "pose": "patear",
+       "dur": 0.12
+      }
+     ]
+    },
+    {
+     "id": "i",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#2E62C9",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#2E62C9",
+      "piel": "#E9BE97",
+      "pelo": {
+       "c": "#17100D",
+       "e": "corto"
+      }
+     },
+     "x": 420,
+     "y": 1460,
+     "z": -1,
+     "esc": 0.94,
+     "v": 1,
+     "dir": 1,
+     "pose": "portero_listo",
+     "cara": "frustrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.25,
+       "x": 760,
+       "corre": true,
+       "dur": 0.9
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": 10
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#B97E58",
+      "barriga": 0.28,
+      "ancho": 1.08
+     },
+     "x": 1180,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": {
+      "ai": [
+       0.15,
+       0.3
+      ],
+      "ad": [
+       0.15,
+       0.3
+      ],
+      "lean": 0.2,
+      "hd": 0.1
+     },
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.8,
+       "pose": "carrera_tiro",
+       "cara": "determinado",
+       "dur": 0.15
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "patada",
+     "r": 0.1,
+     "s": 0,
+     "at": 0.02,
+     "g": 0.5
+    },
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.28,
+     "g": 0.5
+    },
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Centro al área. Maldini lo trae pegado.",
+   "fondo": "porteria_frente",
+   "fondoOpc": {
+    "salta": 0.2
+   },
+   "trans": "corte",
+   "resalta": [
+    "centro",
+    "maldini",
+    "pegado"
+   ],
+   "cam": {
+    "x": 620,
+    "y": 1040,
+    "z": 1.0
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0,
+     "cam": {
+      "x": 720,
+      "y": 1130,
+      "z": 1.55
+     },
+     "dur": 0.4
+    }
+   ],
+   "mus": "foso",
+   "corte": true,
+   "props": [
+    {
+     "k": "balon",
+     "x": -420,
+     "y": 1300,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "gira": 8,
+     "mov": {
+      "r": 0,
+      "x": 120,
+      "y": 760,
+      "dur": 2.6,
+      "arco": 60,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "g",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#F2C14E",
+       "c2": "#2A2A2E",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#F2C14E",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "peinado"
+      },
+      "piel": "#E9BE97"
+     },
+     "x": 1050,
+     "y": 1430,
+     "esc": 0.86,
+     "z": -2,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "mira": [
+      -1,
+      -0.5
+     ]
+    },
+    {
+     "id": "b",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": 9
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#C98E64",
+      "ancho": 1.02
+     },
+     "x": 900,
+     "y": 1540,
+     "pose": "relajado",
+     "cara": "determinado",
+     "mira": [
+      -1,
+      -0.6
+     ],
+     "acc": [
+      {
+       "r": 0,
+       "v": 1,
+       "dir": -1,
+       "x": 640,
+       "corre": true,
+       "dur": 1.5
+      }
+     ]
+    },
+    {
+     "id": "m",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#2E62C9",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#2E62C9",
+      "piel": "#E9BE97",
+      "pelo": {
+       "c": "#3A2418",
+       "e": "largo"
+      }
+     },
+     "x": 1080,
+     "y": 1515,
+     "z": -1,
+     "pose": "relajado",
+     "cara": "determinado",
+     "mira": [
+      -1,
+      -0.2
+     ],
+     "acc": [
+      {
+       "r": 0,
+       "v": 1,
+       "dir": -1,
+       "x": 790,
+       "corre": true,
+       "dur": 1.5
+      }
+     ]
+    }
+   ],
+   "circulos": [
+    {
+     "x": 720,
+     "y": 1290,
+     "r": 230,
+     "ry": 300,
+     "s": 1,
+     "at": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "latido",
+     "s": 1,
+     "at": 0,
+     "g": 0.9
+    }
+   ]
+  },
+  {
+   "say": "Le gana el salto… no mira la portería… y tuerce el cuello.",
+   "gap": 1.0,
+   "fondo": "porteria_frente",
+   "fondoOpc": {
+    "salta": 0.2
+   },
+   "trans": "corte",
+   "resalta": [
+    "salto",
+    "mira",
+    "cuello"
+   ],
+   "cam": {
+    "x": 470,
+    "y": 1000,
+    "z": 1.55
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.55,
+     "cam": {
+      "x": 470,
+      "y": 860,
+      "z": 2.3
+     },
+     "dur": 0.5
+    },
+    {
+     "s": 0,
+     "at": 0.88,
+     "cam": {
+      "x": 700,
+      "y": 940,
+      "z": 1.15
+     },
+     "dur": 0.35
+    }
+   ],
+   "mus": "foso",
+   "lento": {
+    "s": 0,
+    "at": 0.3,
+    "hasta": {
+     "s": 0,
+     "at": 0.98
+    }
+   },
+   "flash": {
+    "s": 0,
+    "at": 0.86
+   },
+   "props": [
+    {
+     "k": "balon",
+     "x": -160,
+     "y": 620,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "gira": 5,
+     "hasta": {
+      "s": 0,
+      "at": 0.86
+     },
+     "mov": {
+      "s": 0,
+      "at": 0.1,
+      "x": 430,
+      "y": 800,
+      "dur": 2.35,
+      "arco": 60,
+      "lineal": true
+     }
+    },
+    {
+     "k": "balon",
+     "x": 430,
+     "y": 790,
+     "radio": 27,
+     "capa": "fondo",
+     "sinPop": true,
+     "gira": 12,
+     "s": 0,
+     "at": 0.86,
+     "mov": {
+      "s": 0,
+      "at": 0.86,
+      "x": 1200,
+      "y": 800,
+      "dur": 1.0,
+      "arco": 140,
+      "s_": 0.75,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "g",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#F2C14E",
+       "c2": "#2A2A2E",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#F2C14E",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "peinado"
+      },
+      "piel": "#E9BE97"
+     },
+     "x": 820,
+     "y": 1430,
+     "esc": 0.86,
+     "z": -2,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "mira": [
+      -0.8,
+      -0.6
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.92,
+       "cara": "sorpresa",
+       "mira": [
+        0.7,
+        -0.9
+       ],
+       "dur": 0.1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": 9
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#C98E64",
+      "ancho": 1.02
+     },
+     "x": 500,
+     "y": 1530,
+     "pose": "relajado",
+     "cara": "concentrado",
+     "mira": [
+      -1,
+      -0.9
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.12,
+       "y": 1280,
+       "dur": 0.6,
+       "pose": {
+        "ai": [
+         1.5,
+         0.5
+        ],
+        "ad": [
+         1.5,
+         0.5
+        ],
+        "pi": [
+         0.25,
+         -0.7
+        ],
+        "pd": [
+         0.5,
+         -1.1
+        ],
+        "hd": -0.35,
+        "lean": -0.1
+       }
+      },
+      {
+       "s": 0,
+       "at": 0.78,
+       "pose": {
+        "ai": [
+         1.9,
+         0.3
+        ],
+        "ad": [
+         1.2,
+         0.6
+        ],
+        "pi": [
+         0.35,
+         -0.9
+        ],
+        "pd": [
+         0.6,
+         -1.2
+        ],
+        "hd": 0.55,
+        "lean": 0.16
+       },
+       "cara": "determinado",
+       "dur": 0.2
+      },
+      {
+       "s": 0,
+       "at": 0.98,
+       "y": 1530,
+       "dur": 0.4
+      },
+      {
+       "s": 0,
+       "at": 1.1,
+       "pose": "celebrar",
+       "cara": "grito",
+       "mira": [
+        0,
+        0
+       ],
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "m",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#2E62C9",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#2E62C9",
+      "piel": "#E9BE97",
+      "pelo": {
+       "c": "#3A2418",
+       "e": "largo"
+      }
+     },
+     "x": 720,
+     "y": 1515,
+     "z": -1,
+     "pose": "relajado",
+     "cara": "preocupado",
+     "mira": [
+      -0.8,
+      -0.8
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.15,
+       "y": 1440,
+       "dur": 0.5,
+       "pose": "encoger"
+      },
+      {
+       "s": 0,
+       "at": 0.9,
+       "y": 1515,
+       "dur": 0.3,
+       "cara": "frustrado"
+      },
+      {
+       "s": 0,
+       "at": 1.05,
+       "pose": "manos_cabeza",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "latido",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.8
+    },
+    {
+     "k": "latido",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.9
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.86,
+     "g": 1
+    },
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 1.05,
+     "g": 0.9
+    }
+   ]
+  },
+  {
+   "say": "¡Gol! Y Buffon… ni se movió.",
+   "fondo": "porteria_frente",
+   "fondoOpc": {
+    "salta": 1
+   },
+   "trans": "corte",
+   "resalta": [
+    "gol",
+    "buffon",
+    "movió"
+   ],
+   "cam": {
+    "x": 380,
+    "y": 1080,
+    "z": 1.3
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0,
+     "cam": {
+      "x": 860,
+      "y": 1080,
+      "z": 1.9
+     },
+     "dur": 0.35
+    }
+   ],
+   "mus": "mayor",
+   "subY": 1600,
+   "props": [
+    {
+     "k": "balon",
+     "x": 1180,
+     "y": 1440,
+     "radio": 27,
+     "capa": "fondo",
+     "sinPop": true
+    },
+    {
+     "k": "marcador",
+     "x": 385,
+     "y": 800,
+     "local": "MÉXICO",
+     "visita": "ITALIA",
+     "gl": 1,
+     "gv": 0,
+     "min": "13 · JUN · 2002 · OITA",
+     "cl": "#0B7A3B",
+     "cv": "#2E62C9",
+     "capa": "frente",
+     "hasta": {
+      "s": 1,
+      "at": 0.2
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "g",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#F2C14E",
+       "c2": "#2A2A2E",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#F2C14E",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "peinado"
+      },
+      "piel": "#E9BE97"
+     },
+     "x": 860,
+     "y": 1430,
+     "esc": 0.95,
+     "z": -2,
+     "pose": "relajado",
+     "cara": "sorpresa",
+     "mira": [
+      0.8,
+      0.3
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.5,
+       "mira": [
+        0,
+        0
+       ],
+       "cara": "triste"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": 9
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#C98E64",
+      "ancho": 1.02
+     },
+     "x": 250,
+     "y": 1540,
+     "pose": "celebrar",
+     "cara": "grito",
+     "acc": [
+      {
+       "r": 0,
+       "salto": 110
+      },
+      {
+       "r": 0.6,
+       "salto": 80
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": 10
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#B97E58",
+      "barriga": 0.28,
+      "ancho": 1.08
+     },
+     "x": 480,
+     "y": 1540,
+     "pose": "celebrar",
+     "cara": "muyfeliz",
+     "acc": [
+      {
+       "r": 0.2,
+       "salto": 90
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0,
+     "g": 0.8
+    },
+    {
+     "k": "grillos",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.7
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Aquí le pusieron «el gol del exorcista». Por el cuello.",
+   "fondo": "gradas",
+   "fondoOpc": {
+    "apaga": 0.45,
+    "salta": 0.5
+   },
+   "trans": "corte",
+   "subFondo": true,
+   "resalta": [
+    "exorcista",
+    "cuello"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.35
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0,
+     "cam": {
+      "x": 540,
+      "y": 1010,
+      "z": 2.0
+     },
+     "dur": 0.3
+    }
+   ],
+   "mus": "mayor",
+   "chips": [
+    {
+     "t": "EL GOL DEL EXORCISTA",
+     "s": 0,
+     "at": 0.4,
+     "x": 540,
+     "y": 1640,
+     "size": 54,
+     "lleno": true
+    }
+   ],
+   "actores": [
+    {
+     "id": "p",
+     "p": "aficionado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "piel": "#D9A07A",
+      "pelo": {
+       "c": "#3A2A1E",
+       "e": "rizado"
+      }
+     },
+     "x": 270,
+     "y": 1500,
+     "v": 0,
+     "pose": "celebrar",
+     "cara": "muyfeliz",
+     "z": -1,
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "manos_cabeza",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "r",
+     "p": "aficionado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pelo": {
+       "c": "#17100D",
+       "e": "peinado"
+      }
+     },
+     "x": 810,
+     "y": 1500,
+     "v": 0,
+     "pose": "relajado",
+     "cara": "feliz",
+     "z": -1,
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "dur": 0.2,
+       "salto": 50
+      }
+     ]
+    },
+    {
+     "id": "q",
+     "p": "aficionado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "barba": 0.6
+     },
+     "x": 540,
+     "y": 1500,
+     "v": 0,
+     "pose": "relajado",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": {
+        "ai": [
+         1.5,
+         0.5
+        ],
+        "ad": [
+         1.5,
+         0.5
+        ],
+        "hd": 0.6,
+        "lean": 0.12
+       },
+       "cara": "sorpresa",
+       "dur": 0.25
+      },
+      {
+       "s": 1,
+       "at": 1.0,
+       "pose": "manos_cabeza",
+       "cara": "muyfeliz",
+       "dur": 0.25
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.8
+    },
+    {
+     "k": "resbalon",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.6
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Años después, Buffon lo dijo: «Fue uno de los goles más bonitos que me marcaron».",
+   "fondo": "prensa",
+   "trans": "corte",
+   "resalta": [
+    "buffon",
+    "bonitos"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1060,
+    "z": 1.7
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1010,
+    "z": 2.2
+   },
+   "mus": "mayor",
+   "chips": [
+    {
+     "t": "GIANLUIGI BUFFON",
+     "s": 0,
+     "at": 0.3,
+     "x": 540,
+     "y": 1600,
+     "size": 50,
+     "lleno": true
+    }
+   ],
+   "actores": [
+    {
+     "id": "g",
+     "p": "marco",
+     "cambia": {
+      "ropa": {
+       "t": "saco",
+       "c": "#3F6CB0",
+       "c2": "#F4F1EA"
+      },
+      "pelo": {
+       "c": "#3A2E28",
+       "e": "peinado"
+      },
+      "piel": "#E9BE97",
+      "barba": 0.4
+     },
+     "x": 540,
+     "y": 1500,
+     "pose": "relajado",
+     "cara": "neutral",
+     "habla": false,
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "pose": "encoger",
+       "cara": "feliz",
+       "habla": 3.2,
+       "dur": 0.25
+      },
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "encoger",
+       "cara": "feliz",
+       "habla": 3.2,
+       "dur": 0.25
+      }
+     ]
+    }
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Italia lo empató al final… y los dos pasaron.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.6
+   },
+   "trans": "corte",
+   "resalta": [
+    "empató",
+    "dos",
+    "pasaron"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1050,
+    "z": 1.45
+   },
+   "mus": "mayor",
+   "props": [
+    {
+     "k": "marcador",
+     "x": 540,
+     "y": 930,
+     "local": "MÉXICO",
+     "visita": "ITALIA",
+     "gl": 1,
+     "gv": 0,
+     "cl": "#0B7A3B",
+     "cv": "#2E62C9",
+     "capa": "frente",
+     "hasta": {
+      "s": 0,
+      "at": 0.3
+     }
+    },
+    {
+     "k": "marcador",
+     "x": 540,
+     "y": 930,
+     "local": "MÉXICO",
+     "visita": "ITALIA",
+     "gl": 1,
+     "gv": 1,
+     "min": "FINAL",
+     "cl": "#0B7A3B",
+     "cv": "#2E62C9",
+     "capa": "frente",
+     "s": 0,
+     "at": 0.3
+    }
+   ],
+   "actores": [
+    {
+     "id": "b",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": 9
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#C98E64",
+      "ancho": 1.02
+     },
+     "x": 370,
+     "y": 1500,
+     "pose": "relajado",
+     "cara": "preocupado",
+     "mira": [
+      0.6,
+      -0.4
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "salto": 60,
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "i",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#2E62C9",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#2E62C9",
+      "piel": "#E9BE97",
+      "pelo": {
+       "c": "#17100D",
+       "e": "corto"
+      }
+     },
+     "x": 710,
+     "y": 1500,
+     "pose": "puno",
+     "cara": "feliz",
+     "mira": [
+      -0.6,
+      0
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.65,
+       "pose": "celebrar",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.6
+    },
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "say": "Jared Borgetti: ¿el mejor gol de cabeza del Tri?",
+   "q": [
+    "¿El mejor gol",
+    "de cabeza del Tri?"
+   ],
+   "opts": [
+    "SÍ",
+    "NO"
+   ],
+   "mus": "mayor"
+  }
+ ],
+ "post": "Estaba de espaldas a la portería. Y le metió gol a Italia en un Mundial.\n\n13 de junio de 2002, Oita, Japón. Cuauhtémoc Blanco manda el centro, Jared Borgetti le gana a Maldini, gira el cuello y la pone al otro palo. Buffon se quedó parado. En México apenas amanecía.\n\nItalia empató al final con Del Piero (1-1) y los dos pasaron a octavos. Años después, Buffon lo recordó así: «Fue uno de los goles más bonitos que me marcaron».\n\n¿Es el mejor gol de cabeza en la historia del Tri?",
+ "hashtags": [
+  "#Borgetti",
+  "#SelecciónMexicana",
+  "#Mundial2002"
+ ],
+ "nota": "Minuto: Récord y Excélsior dicen 33; FIFA lo registra al 34, por eso no se menciona. Los 17 pases solo salen en Excélsior: no se usan.",
+ "sources": [
+  "https://www.record.com.mx/historia/a-7-dias-el-gol-del-exorcista-de-borgetti-que-desmanano-a-los-mexicanos-2026060321283971003",
+  "https://www.excelsior.com.mx/adrenalina/dia-que-jared-borgetti-le-anoto-a-gianluigi-buffon-en-un-mundial/1601165",
+  "https://www.record.com.mx/historia/buffon-compara-el-gol-de-borgetti-en-2002-con-el-de-2025101620042249662",
+  "https://www.foxsports.com.mx/2024/09/27/fue-uno-de-los-goles-mas-bonitos-que-me-marcaron-gianluigi-buffon-sobre-el-gol-que-le-hizo-jared-borgetti-en-mundial-2002-video/",
+  "https://www.clarosports.com/futbol/mundial-2026/jared-borgetti-y-el-golazo-a-italia-con-el-que-dejo-parado-a-buffon-asi-visualice-ese-gol/",
+  "https://www.sportskeeda.com/football/40-greatest-goals-in-world-cup-history-23-jared-borgetti-mexico-vs-italy-02"
+ ],
+ "redes_textos": {
+  "facebook": "Estaba de espaldas a la portería. Y le metió gol a Italia en un Mundial.\n\n13 de junio de 2002, Oita, Japón. Cuauhtémoc Blanco manda el centro, Jared Borgetti le gana a Maldini, gira el cuello y la pone al otro palo. Buffon se quedó parado. En México apenas amanecía.\n\nItalia empató al final con Del Piero (1-1) y los dos pasaron a octavos. Años después, Buffon lo recordó así: «Fue uno de los goles más bonitos que me marcaron».\n\n¿Es el mejor gol de cabeza en la historia del Tri?\n\n#Borgetti #SelecciónMexicana #Mundial2002",
+  "tiktok": "De espaldas al arco y le metió gol a Buffon en un Mundial. ¿El mejor gol de cabeza del Tri? #borgetti #seleccionmexicana #mundial2002 #futbolmexicano"
+ }
+}

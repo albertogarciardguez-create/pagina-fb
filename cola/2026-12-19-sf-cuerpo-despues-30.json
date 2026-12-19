@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-19-sf-cuerpo-despues-30",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-19-sf-cuerpo-despues-30.json",
+ "hora": "2026-12-19 12:30",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Gráfica 3.0",
+ "serie": "Deportivo La Cuota",
+ "franquicia": "Deportivo La Cuota",
+ "personaje": "jugador genérico",
+ "tema": "Parte médico del domingo: el cuerpo después de los 30",
+ "objetivo": "comentarios",
+ "puntaje_tema": 88,
+ "calidad": {
+  "total": 88,
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 14,
+  "comico_emocional_o_informativo": 14,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 7
+ },
+ "costo": "$0",
+ "experimento": "figura completa con rótulos en lugar de lista o tabla"
+}

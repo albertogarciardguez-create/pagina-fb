@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-19-sf-mascota-riazor",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-19-sf-mascota-riazor.json",
+ "hora": "2026-12-19 18:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Mascota",
+ "serie": "El Señor Fútbol",
+ "franquicia": "El Señor Fútbol",
+ "personaje": "El Señor Fútbol",
+ "tema": "Riazor, la cancha maldita del Real Madrid: 18 años sin ganar y el taconazo de Guti",
+ "objetivo": "descubrimiento",
+ "puntaje_tema": 91,
+ "calidad": {
+  "total": 91,
+  "gancho": 19,
+  "retencion": 18,
+  "originalidad": 14,
+  "comico_emocional_o_informativo": 14,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 8
+ },
+ "costo": "$0",
+ "experimento": "historia con misterio antes del partido, en lugar de resultado o tabla"
+}

@@ -21,6 +21,7 @@ Esquema (posts/<id>.json):
         # "ilustracion": "porteria_calle" + "marco" [x0, x1, y0, y1] + "texto_x": el titular va dentro de una portería de ladrillos (16 dic)
         # "ilustracion": "dos_canchas" + "canchas" [{titulo, jug [[x, y, color]], balon, flechas [[[x,y],[x,y]]], notas [[x, y, texto]]} × 2] (% de la cancha; 17 dic)
         # "ilustracion": "ticket" + "ticket" {cab [líneas], filas [[concepto, precio]], total [concepto, precio], pie, y, rot} y "fondo": "lima": nota de compra sobre verde lima, banda negra (18 dic)
+        # "ilustracion": "cuerpo" + "partes" [[lado "i"|"d", y del rótulo, [x, y] del punto en la figura, TÍTULO, texto]]: jugador de frente con rótulos (19 dic)
         # IR 3.0 (15 dic 2026): infografía editorial minimalista (#111111, #FF6D19, #F2F1EB); "texto" = titular, máx. 4 filas
    "post": "texto del post con pregunta 👇", "hashtags": ["#..."], "sources": ["https://..."]}
 Formato 1080×1350 (4:5, el que más ocupa en el feed). Sin fotos, escudos ni logos de terceros.
@@ -173,6 +174,33 @@ def editorial(h):
                 for k in range(10):
                     q = math.radians(k * 36); px, py = x + math.cos(q) * 116 * S, y + 8 * S + math.sin(q) * 112 * S
                     d.arc([px - 20 * S, py - 20 * S, px + 20 * S, py + 20 * S], k * 36 - 90, k * 36 + 90, fill="#D9B98A", width=5 * S)
+    if h.get("ilustracion") == "cuerpo":  # parte médico: jugador de domingo de frente, con rótulos a los lados (19 dic)
+        P = lambda *a: [v * S for v in a]
+        L = lambda pts, w, c: (d.line([(x * S, y * S) for x, y in pts], fill=c, width=w * S, joint="curve"), [d.ellipse(P(x - w / 2, y - w / 2, x + w / 2, y + w / 2), fill=c) for x, y in pts])
+        piel, rojo, neg = "#C98E64", "#C8202B", "#111111"
+        d.ellipse(P(330, 1140, 750, 1184), fill="#DAD7CC")  # sombra
+        for m in (-1, 1):
+            X = lambda q: 540 + m * q
+            L([(X(52), 850), (X(64), 985), (X(62), 1120)], 62, piel)                      # pierna
+            L([(X(63), 1035), (X(62), 1120)], 60, "#FFFFFF"); d.rectangle(P(min(X(33), X(93)), 1034, max(X(33), X(93)), 1056), fill=rojo)  # media
+            L([(X(64), 1146), (X(104), 1152)], 46, neg)                                   # zapato
+            L([(X(118), 560), (X(196), 668), (X(120), 752)], 52, piel)                    # brazo en jarra
+            L([(X(112), 548), (X(160), 616)], 74, rojo)                                   # manga
+        L([(602, 968), (602, 1000)], 72, "#E9E3D8"); L([(566, 984), (640, 984)], 8, "#B9B3A6")   # rodillera
+        for q in (1098, 1112, 1126):
+            L([(446, q), (510, q + 6)], 8, "#D9C9A8")                                      # venda del tobillo
+        d.polygon(P(424, 800, 656, 800, 672, 910, 552, 916, 540, 862, 528, 916, 408, 910), fill="#7C1119")  # short
+        d.rounded_rectangle(P(418, 520, 662, 812), 60 * S, fill=rojo); d.ellipse(P(404, 628, 676, 834), fill=rojo)  # playera y panza
+        d.rectangle(P(500, 470, 580, 540), fill=piel); d.pieslice(P(490, 486, 590, 566), 0, 180, fill=piel)  # cuello
+        d.text((540 * S, 690 * S), "8", font=font("bb", 190 * S), fill="#FFFFFF", anchor="mm")
+        d.ellipse(P(454, 320, 626, 506), fill=piel); d.ellipse(P(438, 396, 470, 440), fill=piel); d.ellipse(P(610, 396, 642, 440), fill=piel)
+        d.pieslice(P(450, 306, 630, 478), 190, 350, fill="#2A1C14"); d.polygon(P(452, 384, 628, 384, 600, 362, 480, 362), fill="#2A1C14")
+        d.rectangle(P(454, 374, 626, 394), fill="#FFFFFF")                                # cinta
+        for x in (506, 574):
+            d.ellipse(P(x - 11, 412, x + 11, 434), fill="#FFFFFF"); d.ellipse(P(x - 5, 417, x + 7, 431), fill=neg)
+        d.arc(P(504, 428, 576, 478), 20, 160, fill=neg, width=7 * S)
+        g0 = [(676, 356), (694, 388), (676, 400), (658, 388)]                              # gota de sudor
+        d.polygon([(x * S, y * S) for x, y in g0], fill="#3BA9FF"); d.ellipse(P(658, 372, 694, 406), fill="#3BA9FF")
     im = im.resize((W, H), Image.LANCZOS)
     if h.get("ilustracion") == "ticket":  # nota de compra con el papel dentado, un poco girada
         tk = h["ticket"]; tw, lh = 820, 66; n = len(tk["filas"])
@@ -214,6 +242,14 @@ def editorial(h):
             fn = font("sb", 25); w = d.textlength(t, font=fn); px, py = X + A * x / 100, Y + 560 * y / 100
             px = min(max(px, X + w / 2 + 22), X + A - w / 2 - 22)
             d.rounded_rectangle([px - w / 2 - 14, py - 21, px + w / 2 + 14, py + 21], 12, fill="#F2F1EB"); d.text((px, py), t, font=fn, fill="#111111", anchor="mm")
+    for lado, yy, (px, py), tt, tx in h.get("partes", []):
+        izq = lado == "i"; xx = 60 if izq else W - 60
+        ls, _ = envolver(d, [(w, False) for w in tx.split()], font("sb", 30), 262)
+        xe = (xx + 268) if izq else (xx - 268)
+        d.line([(xx, yy + 36), (xe, yy + 36), (px, py)], fill="#111111", width=4, joint="curve"); d.ellipse([px - 11, py - 11, px + 11, py + 11], fill="#111111"); d.ellipse([px - 6, py - 6, px + 6, py + 6], fill=acc)
+        d.text((xx, yy), tt, font=font("bb", 62), fill="#111111", anchor="lm" if izq else "rm")
+        for k, ln in enumerate(ls):
+            d.text((xx, yy + 66 + k * 38), " ".join(w for w, _, _ in ln), font=font("sb", 30), fill="#444444", anchor="lm" if izq else "rm")
     if h.get("kicker"):
         d.text((x0, 96), h["kicker"].upper(), font=font("sb", 30), fill=tinta, anchor="lm")
     y = h.get("texto_y", 150)

@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-19-sf-borgetti-italia-2d",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-19-sf-borgetti-italia-2d.json",
+ "hora": "2026-12-19 16:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Leyenda 2D",
+ "serie": "Plan anterior",
+ "franquicia": "Plan anterior",
+ "personaje": "Jared Borgetti (genérico)",
+ "tema": "El gol de cabeza de Borgetti a Italia en el Mundial 2002",
+ "objetivo": "retención y compartidos",
+ "puntaje_tema": 89,
+ "calidad": {
+  "total": 89,
+  "gancho": 18,
+  "retencion": 18,
+  "originalidad": 12,
+  "comico_emocional_o_informativo": 14,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9
+ },
+ "costo": "$0",
+ "experimento": "repite la receta de la cuauhtemiña: la jugada en el segundo 0 y otra vez en cámara lenta"
+}
