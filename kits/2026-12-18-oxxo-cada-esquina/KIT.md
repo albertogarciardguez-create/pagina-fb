@@ -106,6 +106,6 @@ Cada uno termina con «Documental completo en Impulso Real».
 | CTR de impresiones | ≥ 5 % | < 3 %: CORREGIR miniatura (probar B) |
 | Retención a 30 s | ≥ 65 % | < 50 %: CORREGIR gancho en el siguiente |
 | Duración media | ≥ 3:30 (≈ 38 %) | ≥ 45 %: ESCALAR la serie «grandes negocios de México» |
-| Caída en cap. 1 (0:37) | < 8 % | si cae más, empezar antecedentes más tarde |
+| Caída en cap. 1 (0:36) | < 8 % | si cae más, empezar antecedentes más tarde |
 | Suscriptores por 1,000 vistas | ≥ 4 | < 2: reforzar invitación a la serie |
 | Comparar solo con | «Suscripciones» y «Temu/Shein» (mismo canal y formato) | No mezclar con Señor Fútbol |
