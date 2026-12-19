@@ -584,6 +584,80 @@ def p_escuela(v, o):
         caja(.58, .05, .5, mat("#9FD8EE", "luz", fuerza=.9), v, (x, -.45, .48), bisel=.02); caja(.05, .07, .5, mat("blanco"), v, (x, -.465, .48), bisel=.01); caja(.58, .07, .05, mat("blanco"), v, (x, -.465, .70), bisel=.01)
 
 
+def _color(m, c):
+    """Cambia en vivo el color de un material de arcilla (para que algo se marchite)."""
+    for n in m.node_tree.nodes:
+        if n.type == "HUE_SAT":
+            n.inputs["Color"].default_value = (*c, 1)
+        elif n.type == "BSDF_PRINCIPLED":
+            n.inputs["Base Color"].default_value = (*c, 1)
+
+
+def p_rosal(v, o):
+    """Rosa en maceta que vive o se marchita. vida = número 0–1 o [[segundos desde que aparece, valor], …]; caidos = pétalos que se sueltan;
+    brote = segundos en que sale un retoño verde al pie; maceta = color; humeda = segundos en que la tierra se moja."""
+    K = o.get("vida", 1.0); K = [[0, K]] if isinstance(K, (int, float)) else K; u = random.Random(str(o.get("sem", 1)) + str(o.get("x")) + str(o.get("k"))).random(); rnd = random.Random(o.get("sem", 1))
+    cilindro(.15, .22, mat(o.get("maceta", "#B5562E")), v, r2=.19); cilindro(.205, .05, mat(o.get("maceta", "#B5562E")), v, (0, 0, .20)); T = mat("#6B4A34", id=u); cilindro(.165, .03, T, v, (0, 0, .225))
+    MT, MH, MP, MQ = mat("verde", id=u), mat("#3F8A4C", id=u), mat("#D3203C", id=u), mat("#A81531", id=u)
+    tallo = tubo([(0, 0, .22), (0, 0, .5), (0, 0, .8), (0, 0, .95)], [.022, .02, .018, .018], MT, v, res=4); H = []
+    for k in range(6):
+        g = vacio((0, 0, 0), v); a = k * 2.2 + .4; bola(.085, MH, g, (.10, 0, 0), (1.15, .62, .16), 18); tubo([(0, 0, 0), (.04, 0, .004), (.08, 0, 0)], [.009, .009, .006], MT, g, res=2); H.append((g, a, .34 + k * .085))
+    F = vacio((0, 0, .95), v); bola(.06, MT, F, (0, 0, -.015), (1, 1, .8), 16); bola(.062, MQ, F, (0, 0, .085), (.9, .9, 1.25), 18); P = []
+    for anillo, (n, r0, al, tm) in enumerate([(3, .045, .10, .075), (5, .085, .085, .092), (7, .125, .06, .105)]):
+        for j in range(n):
+            g = vacio((0, 0, 0), F, (0, 0, j * 2 * PI / n + anillo * .5)); h = vacio((r0 * .35, 0, .01), g); bola(tm, MP if (j + anillo) % 3 else MQ, h, (r0 * .55, 0, al * .62), (.30, .92, 1.0), 18); P.append((h, anillo, j))
+    S = []
+    for k in range(o.get("caidos", 0)):
+        a = rnd.uniform(-2.6, -.5) if k % 3 else rnd.random() * 6.28; R = rnd.uniform(.26, .5); g = bola(.07, MP if k % 2 else MQ, v, (0, 0, -9), (1, .8, .2), 14, semilla=k); S.append((g, a, R, rnd.random() * 3, (k + 1) / (o["caidos"] + 1)))
+    B = vacio((.075, -.06, .235), v); tubo([(0, 0, 0), (.015, -.01, .07), (.005, -.015, .14)], [.013, .012, .010], mat("#6CC04A"), B, res=3); bola(.042, mat("#7FD457"), B, (.04, -.015, .13), (1.25, .6, .3), 16, rot=(0, -.5, 0)); bola(.042, mat("#7FD457"), B, (-.035, -.015, .15), (1.25, .6, .3), 16, rot=(0, .5, 0))
+    col = lambda a, b, p: tuple(x + (y - x) * p for x, y in zip(rgb(a), rgb(b)))
+
+    def vida(r):
+        for (a, x), (b, y) in zip(K, K[1:]):
+            if r < b:
+                return x + (y - x) * ease((r - a) / max(.01, b - a))
+        return K[-1][1]
+    # cuándo cae cada pétalo: se calcula de antemano porque GitHub renderiza el video en 18 partes sueltas
+    CAE = [next((n / 20 if n else -9 for n in range(int(K[-1][0] * 20) + 2) if 1 - vida(n / 20) >= q[4] * .8), 1e9) for q in S]
+
+    def anim(t, r):
+        q = vida(max(0, r)); m = 1 - q; b = math.sin(t * 1.7) * .012 * q; d = m ** 1.2; X = .34 * d; Z = .95 - .40 * d
+        mover_tubo(tallo, [(0, 0, .22), (.015 * m, 0, .52), (X * .55 + b, 0, .84 - .06 * d), (X + b, 0, Z)]); F.location = (X + b, 0, Z); F.rotation_euler = (0, 2.3 * d + b, 0)
+        for h, an, j in P:
+            h.rotation_euler = (0, (.16 + an * .30) * (.55 + .45 * q) + m * (.5 - an * .22), 0); e = 1 - .34 * m; h.scale = (e, e, e)
+            if S and an == 2 and m > .25 + j * .09:
+                h.scale = (.001,) * 3
+        for k, (g, a, z) in enumerate(H):
+            zz = z - .05 * m; xx = X * .55 * max(0, (zz - .5) / .34); g.location = (xx, 0, zz); g.rotation_euler = (0, -.35 + 1.25 * m + math.sin(t * 1.3 + k) * .03, a); g.scale = (1, 1 - .35 * m, 1)
+        _color(MT, col("verde", "#7A6234", m)); _color(MH, col("#3F8A4C", "#8A6B34", m)); _color(MP, col("#D3203C", "#6E3A2C", m * .92)); _color(MQ, col("#A81531", "#53291F", m * .92)); w = ease((r - o["humeda"]) / 1.2) if o.get("humeda") is not None else q; _color(T, col("#8A6A4C", "#3A2418", w))
+        for k, (g, a, R, gi, um) in enumerate(S):
+            if r >= CAE[k]:
+                f = min(1, (r - CAE[k]) / 1.1); g.location = (X + (math.cos(a) * R - X) * f + math.sin(f * 6.28) * .05, math.sin(a) * R * f, (Z) * (1 - f ** 1.6) + .012); g.rotation_euler = (math.sin(f * 7) * .9 * (1 - f), math.cos(f * 5) * .9 * (1 - f), gi)
+        p = ease((r - o["brote"]) / 1.3) if o.get("brote") is not None else 0; B.scale = (max(.001, p * 1.5),) * 3
+    return anim
+
+
+def p_regadera(v, o):
+    """Regadera de metal que mira a +X; se inclina con mov ry (≈40). agua = [desde, hasta] en segundos."""
+    M = mat(o.get("c", "teal")); cilindro(.17, .30, M, v, r2=.14); tubo([(.13, 0, .08), (.28, 0, .20), (.42, 0, .36)], [.035, .028, .024], M, v, res=4); bola(.06, M, v, (.45, 0, .385), (.6, 1.15, 1.15), 18, rot=(0, .75, 0)); tubo([(-.13, 0, .25), (-.27, 0, .26), (-.27, 0, .10), (-.15, 0, .06)], .022, M, v, res=4); tubo([(-.10, 0, .30), (0, 0, .42), (.10, 0, .30)], .02, M, v, res=4)
+    G = [bola(.022, mat("#7CC4F0", "liso", rug=.15), None, (0, 0, -9), (.8, .8, 1.7), 10, abollar=0) for _ in range(26)]; a = o.get("agua")
+
+    def anim(t, r):
+        for k, g in enumerate(G):
+            f = (t * 1.9 + k / len(G)) % 1; on = a and a[0] + f * .5 < r < a[1] + f * .5
+            if not on:
+                g.location = (0, 0, -9); continue
+            p = Vector(v.location) + v.rotation_euler.to_matrix() @ (Vector((.48, (k % 5 - 2) * .02, .39)) * v.scale[0]); g.location = (p.x + f * .12 + (k % 4) * .012, p.y, p.z - .62 * f * f - .05 * f)
+    return anim
+
+
+def p_celular(v, o):
+    """Celular parado o acostado (rx). t = texto corto en la pantalla."""
+    caja(.24, .035, .46, mat("#17181B", "liso"), v, bisel=.03, abollar=0); caja(.20, .01, .40, mat(o.get("c", "#BFE3FF"), "luz", fuerza=o.get("f", 2.2)), v, (0, -.02, .03), bisel=.02, abollar=0)
+    if o.get("t"):
+        letras(o["t"], o.get("tam", .06), mat("#14213A", "liso"), v, (0, -.03, .22), grosor=.02)
+
+
 PROPS = {k[2:]: f for k, f in list(globals().items()) if k.startswith("p_")}
 
 
