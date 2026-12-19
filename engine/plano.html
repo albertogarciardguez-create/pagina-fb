@@ -348,6 +348,25 @@ SC.gente=(sc,i)=>{const it=sc.items||[];it.forEach(o=>HITS.push({t:sAt(i,o.s??0)
       if(o.sub){const lay=layout(o.sub,{size:36,weight:700,font:SANS,lh:1.2},560);words(lay,cx,840,{size:36,weight:700,font:SANS,lh:1.2},oa+.3,t,{align:'center'})}});
     if(sc.foot){const fa=sAt(i,sc.footS??0);const lay=layout(sc.foot,ST.mid,1600);words(lay,W/2,sc.footY??200,ST.mid,fa,t,{align:'center',color:C.acc})}}};
 
+// Campo de puntos (tiendas, sucursales…) que se llena con contador; `rojos` marca cierres.
+SC.puntos=(sc,i)=>{const n=sc.n||600;let sd=sc.seed||7;const rnd=()=>{sd=(sd*16807)%2147483647;return sd/2147483647};
+  const cen=sc.centros||[[.55,.45,.18],[.35,.6,.12],[.7,.3,.1],[.2,.35,.1],[.5,.75,.1]];const P=[];
+  for(let q=0;q<n;q++){const c=cen[Math.floor(rnd()*cen.length)];const r=Math.sqrt(-2*Math.log(rnd()+1e-9))*c[2]*.6,an=rnd()*6.283;
+    P.push([lerp(sc.x0??180,sc.x1??1120,clamp(c[0]+Math.cos(an)*r)),lerp(250,860,clamp(c[1]+Math.sin(an)*r*1.2)),rnd()])}
+  const a0=sAt(i,sc.s??0)+(sc.d||0),dur=sc.dur||6,ra=sc.rojosS!=null?sAt(i,sc.rojosS)+(sc.rojosD||0):1e9,nr=Math.round(n*(sc.rojos||0));
+  HITS.push({t:a0,k:'tick'});if(sc.rojosS!=null)HITS.push({t:ra,k:'boom'});
+  return(t,a)=>{const k=t-a;if(sc.title)pill(sc.title,W/2,130,{size:24,alpha:eo(k/.4)});
+    const pr=eio(prog(t,a0,dur));const vis=Math.floor(pr*n),rp=eo((t-ra)/.8);
+    for(let q=0;q<vis;q++){const [px,py,rr]=P[q];const red=q<nr&&rp>0;const fa=eo((pr*n-q)/25);
+      x.save();x.globalAlpha*=fa*(red?lerp(1,.25,rp):1);x.fillStyle=red?C.acc:(rr<.08?YEL:C.line);if(red||rr<.08){x.shadowColor=red?C.acc:YEL;x.shadowBlur=10}
+      x.beginPath();x.arc(px,py,red?5:3.4,0,7);x.fill();x.restore()}
+    const RX=sc.rx??1490;mono(sc.label||'TIENDAS',RX,350,{size:24,color:C.line,spacing:6,alpha:eo(k/.4)});
+    txt(Math.round((sc.desde||0)+((sc.total||n)-(sc.desde||0))*pr).toLocaleString('en-US'),RX,465,{size:130,font:MONO,weight:700,alpha:eo(k/.4)});
+    poly([[RX-220,535],[RX+220,535]],eo(k/.6),{color:C.acc,w:4,glow:12});
+    if(sc.sub)mono(sc.sub,RX,580,{size:22,alpha:eo((t-a0-1)/.4)});
+    if(sc.rojosS!=null&&rp>0){txt(sc.rojosT||'',RX,680,{size:64,font:MONO,weight:700,color:C.acc,alpha:rp});if(sc.rojosL)mono(sc.rojosL,RX,735,{size:22,color:C.acc,alpha:rp})}
+    if(sc.foot){const fa=sAt(i,sc.footS??0);const lay=layout(sc.foot,ST.mid,800);words(lay,RX,820,ST.mid,fa,t,{align:'center',color:C.acc})}}};
+
 const DRAW=S.scenes.map((sc,i)=>(SC[sc.type]||SC.ink)(sc,i));
 S.scenes.forEach((sc,i)=>{if(i>0&&sc.type!=='chapter')HITS.push({t:L[i].start-.35,k:'whoosh'})});
 const CHAPS=[];S.scenes.forEach((sc,i)=>{if(sc.type==='chapter')CHAPS.push({t:L[i].start-.3,label:`CAP. ${String(sc.n).padStart(2,'0')} · ${String(sc.title).toUpperCase()}`})});

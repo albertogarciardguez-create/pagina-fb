@@ -18,7 +18,7 @@ ENGINE = os.path.join(ROOT, "engine")
 sys.path.insert(0, ENGINE)
 FPS = 30
 SR = 44100
-TYPES = {"chapter", "ink", "quote", "stats", "timeline", "split", "step", "list", "duo", "end", "route", "phone", "cal", "bars", "eq", "gente"}
+TYPES = {"chapter", "ink", "quote", "stats", "timeline", "split", "step", "list", "duo", "end", "route", "phone", "cal", "bars", "eq", "gente", "puntos"}
 import base64
 
 

@@ -1,0 +1,703 @@
+{
+ "id": "2026-12-18-oxxo-cada-esquina",
+ "canal": "Impulso Real",
+ "plantilla": "plano",
+ "musica": "pulso",
+ "bpm": 88,
+ "voice": "es-MX-DaliaNeural",
+ "tts": "edge",
+ "edge_voz": "es-MX-DaliaNeural",
+ "speed": 1.02,
+ "pausaFrase": 0.2,
+ "pausaEscena": 0.6,
+ "fuente": "Montserrat, sans-serif",
+ "paleta": {
+  "bg": "#172338",
+  "line": "#F6F3EB",
+  "acc": "#F47A38",
+  "accSoft": "rgba(244,122,56,0.14)",
+  "dim": "#8C95A6",
+  "faint": "#252B34",
+  "ghost": "#3A4456",
+  "grid": "rgba(246,243,235,0.05)",
+  "yel": "#F5C84B",
+  "card": "rgba(246,243,235,0.08)"
+ },
+ "scenes": [
+  {
+   "type": "puntos",
+   "bg": "25,000",
+   "title": "OXXO EN MÉXICO",
+   "n": 720,
+   "total": 25000,
+   "desde": 0,
+   "s": 0,
+   "dur": 6.5,
+   "label": "TIENDA NÚMERO",
+   "sub": "APODACA, NUEVO LEÓN · DIC 2026",
+   "rojos": 0.06,
+   "rojosS": 1,
+   "rojosT": "−272",
+   "rojosL": "CERRADAS ENTRE ENERO Y SEPTIEMBRE",
+   "say": "En diciembre de dos mil veintiséis, en Apodaca, Nuevo León, OXXO abrió su tienda número veinticinco mil. Pero entre enero y septiembre de ese mismo año, cerró doscientas setenta y dos. ¿Por qué una cadena que ya está en cada esquina cierra tiendas… y sigue abriendo más?",
+   "fuente": "FUENTES: XATAKA MÉXICO Y EL CEO, CON DATOS DEL REPORTE DE FEMSA 3T 2026"
+  },
+  {
+   "type": "ink",
+   "icon": "tag",
+   "bg": "?",
+   "kicker": "LA PREGUNTA DE HOY",
+   "plano": "INVESTIGACIÓN · GRANDES NEGOCIOS",
+   "say": "La respuesta no está en los refrescos. Para entender por qué hay un OXXO en cada esquina hay que seguir tres pistas: una cervecería, una caja registradora y tu dinero. Hoy vamos a investigar cómo una tienda que nació para vender cerveza se convirtió en la red de tiendas de proximidad más grande del país.",
+   "lines": [
+    {
+     "t": "¿Por qué hay un OXXO <em>en cada esquina</em>?",
+     "style": "big",
+     "s": 0
+    },
+    {
+     "t": "3 PISTAS: CERVEZA · CAJA · TU DINERO",
+     "style": "label",
+     "s": 1
+    },
+    {
+     "t": "De cervecería a gigante de la esquina",
+     "style": "mid",
+     "s": 2
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "n": 1,
+   "title": "Una tienda para vender cerveza",
+   "say": "Capítulo uno. Una tienda para vender cerveza."
+  },
+  {
+   "type": "timeline",
+   "bg": "1978",
+   "title": "DE LA CERVECERÍA A LA ESQUINA",
+   "say": "La historia empieza en Monterrey, en mil ochocientos noventa, con la Cervecería Cuauhtémoc. Casi noventa años después, en mil novecientos setenta y ocho, la empresa abrió la primera tienda OXXO, también en Monterrey. Su objetivo no era competir con nadie: era impulsar las marcas de la cervecería. Vendía básicamente cerveza, botanas y cigarros. Y en dos mil diez llegó un giro inesperado: Heineken compró el negocio cervecero de FEMSA, que a cambio se quedó con alrededor del veinte por ciento de Heineken. La tienda que nació para vender cerveza siguió creciendo sin su cervecería.",
+   "points": [
+    {
+     "y": "1890",
+     "t": "CERVECERÍA CUAUHTÉMOC",
+     "s": 0
+    },
+    {
+     "y": "1978",
+     "t": "PRIMER OXXO EN MONTERREY",
+     "s": 1
+    },
+    {
+     "y": "2010",
+     "t": "FEMSA VENDE SU CERVEZA A HEINEKEN",
+     "s": 4
+    },
+    {
+     "y": "HOY",
+     "t": "LA TIENDA SIGUE CRECIENDO",
+     "s": 5
+    }
+   ],
+   "fuente": "FUENTES: EXPANSIÓN (10/04/2026) · EL CEO · WIKIPEDIA, FEMSA (CON REFERENCIAS)"
+  },
+  {
+   "type": "split",
+   "bg": "ANTES",
+   "say": "Compara aquel primer OXXO con el de hoy. En mil novecientos setenta y ocho, los clientes recorrían los pasillos con carritos, como en un supermercado, y la tienda giraba alrededor de la cerveza. Hoy vende café y comida preparada, cobra recibos de servicios, recibe depósitos y entrega efectivo. Cambió tanto que la pregunta ya no es qué vende OXXO, sino para qué vamos a OXXO.",
+   "left": {
+    "title": "1978",
+    "s": 1,
+    "items": [
+     {
+      "t": "Cerveza, botanas y cigarros",
+      "s": 1
+     },
+     {
+      "t": "Carritos de súper",
+      "s": 1,
+      "d": 2.5
+     }
+    ]
+   },
+   "right": {
+    "title": "HOY",
+    "s": 2,
+    "items": [
+     {
+      "t": "Café y comida preparada",
+      "s": 2
+     },
+     {
+      "t": "Pago de servicios",
+      "s": 2,
+      "d": 1.5
+     },
+     {
+      "t": "Depósitos y retiros",
+      "s": 2,
+      "d": 2.8
+     }
+    ]
+   },
+   "foot": "¿Qué vende OXXO? → <em>¿Para qué vamos?</em>",
+   "footS": 3,
+   "fuente": "FUENTES: EXPANSIÓN (21/01/2026) · EXPANSIÓN (21/02/2023)"
+  },
+  {
+   "type": "route",
+   "bg": "NORTE",
+   "title": "LA PRIMERA EXPANSIÓN · DESDE MONTERREY",
+   "say": "Y su primera expansión fue hacia el norte. Desde Monterrey, poco a poco, llegó a ciudades de Chihuahua, Sonora y Tamaulipas, donde fue ganando fama. Hoy está en todo el país, y en Nuevo León, su estado natal, abrió precisamente la tienda veinticinco mil.",
+   "points": [
+    {
+     "x": 62,
+     "y": 55,
+     "label": "MONTERREY",
+     "sub": "1978 · PRIMERA TIENDA",
+     "s": 0
+    },
+    {
+     "x": 30,
+     "y": 30,
+     "label": "CHIHUAHUA",
+     "sub": "PRIMERA EXPANSIÓN",
+     "s": 1,
+     "up": true
+    },
+    {
+     "x": 10,
+     "y": 22,
+     "label": "SONORA",
+     "sub": "PRIMERA EXPANSIÓN",
+     "s": 1,
+     "up": true
+    },
+    {
+     "x": 80,
+     "y": 38,
+     "label": "TAMAULIPAS",
+     "sub": "PRIMERA EXPANSIÓN",
+     "s": 1,
+     "up": true
+    }
+   ],
+   "fuente": "FUENTES: EL CEO («¿QUÉ SIGNIFICA LA PALABRA OXXO?») · XATAKA MÉXICO"
+  },
+  {
+   "type": "chapter",
+   "n": 2,
+   "title": "La máquina de abrir tiendas",
+   "say": "Capítulo dos. La máquina de abrir tiendas."
+  },
+  {
+   "type": "puntos",
+   "bg": "24,759",
+   "title": "TIENDAS OXXO EN MÉXICO · REPORTES DE FEMSA",
+   "n": 700,
+   "total": 24759,
+   "desde": 23567,
+   "s": 1,
+   "dur": 7,
+   "label": "TIENDAS EN OPERACIÓN",
+   "sub": "AL 30 DE SEPTIEMBRE DE 2026",
+   "seed": 11,
+   "say": "Para entender la velocidad, mira los números de la propia FEMSA. A finales de marzo de dos mil veinticinco había veintitrés mil quinientas sesenta y siete tiendas. Al treinta de septiembre de dos mil veintiséis ya eran veinticuatro mil setecientas cincuenta y nueve. En doce meses sumó setecientas dos tiendas netas: casi dos por día.",
+   "foot": "≈ <em>2 tiendas</em> netas por día",
+   "footS": 3,
+   "fuente": "FUENTES: EL CEO (03/05/2026) · EXPANSIÓN (28/10/2026), CON DATOS DE FEMSA"
+  },
+  {
+   "type": "ink",
+   "icon": "key",
+   "bg": "LÍDER",
+   "kicker": "CÓMO SE OPERA UNA TIENDA",
+   "plano": "NO ES FRANQUICIA",
+   "say": "¿Cómo se abren tantas? Una pieza del modelo es quién las opera. OXXO explica que sus tiendas no se venden como franquicia: las administra un líder de tienda, un comisionista que no tiene que invertir dinero para empezar, pero sí cumplir requisitos. A cambio recibe una comisión. Según una investigación de Forbes, el comisionista también responde por los faltantes y las multas de la tienda. Es un modelo que permite crecer rápido con operadores locales, aunque también ha recibido críticas.",
+   "lines": [
+    {
+     "t": "NO ES FRANQUICIA",
+     "style": "label",
+     "s": 1
+    },
+    {
+     "t": "<em>Líder de tienda</em>",
+     "style": "big",
+     "s": 1,
+     "d": 1.5
+    },
+    {
+     "t": "Sin inversión inicial · cobra comisión",
+     "style": "mid",
+     "s": 2
+    },
+    {
+     "t": "responde por faltantes y multas (Forbes)",
+     "style": "small",
+     "s": 3
+    }
+   ],
+   "fuente": "FUENTES: EXPANSIÓN (28/08/2026) · FORBES MÉXICO"
+  },
+  {
+   "type": "eq",
+   "bg": "462",
+   "title": "OXXO MÉXICO · ENERO A SEPTIEMBRE DE 2026",
+   "say": "Pero dos mil veintiséis trajo un cambio. Entre enero y septiembre, OXXO abrió setecientas treinta y cuatro tiendas y cerró doscientas setenta y dos, la mayoría antiguas y de bajo desempeño. Resultado: cuatrocientas sesenta y dos tiendas netas, frente a ochocientas cincuenta y una del mismo periodo de dos mil veinticinco. La propia empresa reconoció que posiblemente no alcanzaría su meta de mil tiendas netas en el año. Además, la inversión en activo fijo de OXXO México cayó quince por ciento en los primeros nueve meses del año. Ya no se trata de abrir a cualquier costo, sino de que cada tienda venda más.",
+   "rows": [
+    {
+     "y": 330,
+     "items": [
+      {
+       "t": "734",
+       "l": "ABIERTAS",
+       "s": 1,
+       "c": "yel"
+      },
+      {
+       "op": "−"
+      },
+      {
+       "t": "272",
+       "l": "CERRADAS",
+       "s": 1,
+       "d": 2.2
+      },
+      {
+       "op": "="
+      },
+      {
+       "t": "462",
+       "l": "NETAS",
+       "s": 2,
+       "res": true
+      }
+     ]
+    },
+    {
+     "y": 600,
+     "size": 80,
+     "items": [
+      {
+       "t": "851",
+       "l": "ENE–SEP 2025",
+       "s": 2,
+       "d": 2.5
+      },
+      {
+       "op": "→"
+      },
+      {
+       "t": "462",
+       "l": "ENE–SEP 2026",
+       "s": 2,
+       "d": 3.5,
+       "res": true
+      }
+     ]
+    }
+   ],
+   "foot": "De abrir rápido a <em>vender más por tienda</em>",
+   "footS": 4,
+   "footY": 820,
+   "fuente": "FUENTES: EL CEO · XATAKA MÉXICO, CON DATOS DE FEMSA 3T 2026"
+  },
+  {
+   "type": "chapter",
+   "n": 3,
+   "title": "El verdadero negocio: tu visita",
+   "say": "Capítulo tres. El verdadero negocio: tu visita."
+  },
+  {
+   "type": "list",
+   "bg": "CAJA",
+   "title": "LO QUE HACEMOS EN UN OXXO",
+   "center": "LA CAJA",
+   "say": "La segunda pista es la caja registradora. Hace alrededor de una década, según Expansión, OXXO empezó a abrir sus cajas al pago de servicios para diferenciarse de la competencia. Hoy ahí se paga la luz, se recargan celulares, se deposita y se retira efectivo, y se pagan compras hechas en internet. Cada trámite es una visita. Y cada visita es una oportunidad de que salgas con un café o una botana. Por eso todas las tiendas tienen café, y un analista de Signum Research citado por Forbes lo dijo sin rodeos: la comida rápida es un gran generador de tráfico. Hasta las gasolineras OXXO Gas, que son un negocio aparte, llevan la marca y atraen visitas a las tiendas.",
+   "items": [
+    {
+     "t": "PAGAR SERVICIOS",
+     "s": 2
+    },
+    {
+     "t": "DEPOSITAR Y RETIRAR",
+     "s": 2,
+     "d": 1.5
+    },
+    {
+     "t": "PAGAR COMPRAS EN LÍNEA",
+     "s": 2,
+     "d": 3
+    },
+    {
+     "t": "Y SALIR CON UN CAFÉ",
+     "s": 4
+    }
+   ],
+   "foot": "Cada trámite <em>es una visita</em>",
+   "footS": 3,
+   "fuente": "FUENTES: EXPANSIÓN (21/02/2023 Y 13/07/2023) · THE FOOD TECH"
+  },
+  {
+   "type": "eq",
+   "bg": "3.9%",
+   "title": "OXXO PAY · COMISIÓN PUBLICADA POR LA EMPRESA",
+   "say": "Ese sistema también cobra del otro lado del mostrador. Con OXXO Pay, una tienda en línea puede recibir pagos en efectivo de clientes sin tarjeta. La empresa publica una comisión de tres punto nueve por ciento más IVA por cada venta. Hagamos una simulación: en una compra de mil pesos, son treinta y nueve pesos más IVA para la plataforma de pagos.",
+   "rows": [
+    {
+     "y": 360,
+     "items": [
+      {
+       "t": "$1,000",
+       "l": "COMPRA EN LÍNEA",
+       "s": 3
+      },
+      {
+       "op": "×"
+      },
+      {
+       "t": "3.9%",
+       "l": "+ IVA",
+       "s": 3,
+       "d": 1.2,
+       "c": "yel"
+      },
+      {
+       "op": "="
+      },
+      {
+       "t": "$39",
+       "l": "+ IVA · SIMULACIÓN",
+       "s": 3,
+       "d": 2.4,
+       "res": true
+      }
+     ]
+    }
+   ],
+   "foot": "El efectivo <em>también es negocio</em>",
+   "footS": 3,
+   "footY": 700,
+   "fuente": "FUENTE: SPIN NEGOCIOS / OXXO PAY (TARIFA PUBLICADA)"
+  },
+  {
+   "type": "stats",
+   "bg": "3T 2026",
+   "say": "Fíjate en este contraste. En el primer trimestre de dos mil veintiséis, el tráfico de clientes cayó cero punto cinco por ciento, pero las ventas en tiendas comparables crecieron seis por ciento, porque cada cliente gastó más. Y los resultados muestran que la estrategia de las visitas funciona. En el tercer trimestre de dos mil veintiséis, los ingresos de OXXO México crecieron diez punto tres por ciento, hasta ochenta y seis mil seiscientos cincuenta y dos millones de pesos, y el tráfico de clientes en tiendas subió tres punto cinco por ciento. En solo tres meses.",
+   "items": [
+    {
+     "n": "-0.5%",
+     "label": "TRÁFICO · 1T 2026",
+     "s": 0,
+     "d": 2
+    },
+    {
+     "n": "+10.3%",
+     "label": "INGRESOS · 3T 2026",
+     "s": 2
+    },
+    {
+     "n": "+3.5%",
+     "label": "TRÁFICO · 3T 2026",
+     "s": 2,
+     "d": 5
+    }
+   ],
+   "foot": "<em>$86,652 millones</em> de pesos en 3 meses",
+   "footS": 3,
+   "fuente": "FUENTES: EL CRONISTA (1T 2026) · XATAKA MÉXICO · EL CEO, CON DATOS DE FEMSA"
+  },
+  {
+   "type": "ink",
+   "icon": "phone",
+   "bg": "SPIN",
+   "kicker": "LA TERCERA PISTA: TU DINERO",
+   "plano": "SPIN BY OXXO",
+   "say": "La tercera pista es tu dinero. En marzo de dos mil veintiuno, FEMSA lanzó Spin by OXXO, una cuenta digital con tarjeta. Obtuvo autorización de la Comisión Nacional Bancaria y de Valores como institución de fondos de pago electrónico. Dos años después de su lanzamiento ya reportaba más de seis millones de clientes, más de la mitad mujeres. Su director general, Rodrigo García, dijo en entrevista con El País que el objetivo es conocer al mexicano mejor que nadie, para ofrecer crédito y otros servicios. Ahí compite con empresas como Nu, pero con una ventaja que ellas no tienen: miles de tiendas donde se deposita y se retira efectivo.",
+   "lines": [
+    {
+     "t": "SPIN BY OXXO · MARZO 2021",
+     "style": "label",
+     "s": 0
+    },
+    {
+     "t": "«Conocer al mexicano <em>mejor que nadie</em>»",
+     "style": "mid",
+     "s": 2
+    },
+    {
+     "t": "Su ventaja: tiendas con efectivo",
+     "style": "big",
+     "s": 3,
+     "d": 3
+    },
+    {
+     "t": "compite con Nu y otras fintech",
+     "style": "small",
+     "s": 3
+    }
+   ],
+   "fuente": "FUENTES: FORBES MÉXICO · XATAKA MÉXICO / EL PAÍS · EXPANSIÓN (04/11/2026)"
+  },
+  {
+   "type": "duo",
+   "bg": "¿BANCO?",
+   "say": "Entonces, ¿OXXO quiere ser banco? Cuando FEMSA presentó Spin, uno de sus objetivos era pedir una licencia bancaria. Hoy, según su director, convertirse en banco ya no es el objetivo inmediato: ese paso llegaría solo si antes logran entender mejor los hábitos de sus clientes. Por ahora, la apuesta es que el cliente que entra a pagar también se quede con la tarjeta y la aplicación.",
+   "left": {
+    "role": "PRIMER PLAN",
+    "name": "Licencia bancaria",
+    "s": 1
+   },
+   "right": {
+    "role": "HOY",
+    "name": "Datos y crédito",
+    "s": 2
+   },
+   "arrowS": 2,
+   "foot": "Del mostrador <em>a la app</em>",
+   "footS": 3,
+   "fuente": "FUENTES: XATAKA MÉXICO, CON ENTREVISTA DE EL PAÍS (2026)"
+  },
+  {
+   "type": "chapter",
+   "n": 4,
+   "title": "La otra cara de la esquina",
+   "say": "Capítulo cuatro. La otra cara de la esquina."
+  },
+  {
+   "type": "gente",
+   "bg": "BARRIO",
+   "say": "Ahora, la otra cara. Según Euromonitor, citado por Forbes, por cada tienda de conveniencia que abre desaparecen entre ocho y diez tienditas de barrio. Y la Asociación Nacional de Pequeños Comerciantes calcula que desde el año dos mil han cerrado más de cien mil tiendas de barrio. Son estimaciones de esas organizaciones, no conteos oficiales, pero muestran una tensión real: la comodidad de una cadena frente a negocios familiares.",
+   "items": [
+    {
+     "t": "TIENDITA DE BARRIO",
+     "sub": "Pierde clientes",
+     "cara": "preocupado",
+     "col": "acc",
+     "s": 1
+    },
+    {
+     "t": "CADENA",
+     "sub": "Cerca y con servicios",
+     "cara": "feliz",
+     "col": "yel",
+     "s": 2,
+     "cel": true
+    }
+   ],
+   "foot": "Estimaciones, <em>no conteos oficiales</em>",
+   "footS": 3,
+   "footY": 190,
+   "fuente": "FUENTES: FORBES MÉXICO, CITANDO A EUROMONITOR Y ANPEC"
+  },
+  {
+   "type": "bars",
+   "bg": "44.8%",
+   "title": "OXXO MÉXICO · MARGEN BRUTO",
+   "x0": 560,
+   "x1": 1360,
+   "dec": 1,
+   "suf": "%",
+   "max": 50,
+   "say": "Y crecer tampoco es gratis. En el tercer trimestre de dos mil veintiséis, el margen bruto de OXXO bajó de cuarenta y seis a cuarenta y cuatro punto ocho por ciento. Su utilidad de operación creció cinco punto ocho por ciento, menos que sus ingresos, por el costo de cerrar tiendas, mayores gastos laborales y un margen más bajo. El director general de OXXO, Carlos Arroyo, lo resumió así: el cuarenta y cinco por ciento de los hogares en México vive al día. Por eso FEMSA también acelera Bara, su formato de descuento, para competir con cadenas como Tres B.",
+   "items": [
+    {
+     "l": "3T 2025",
+     "v": 46,
+     "s": 0
+    },
+    {
+     "l": "3T 2026",
+     "v": 44.8,
+     "s": 0,
+     "d": 3,
+     "hl": true
+    }
+   ],
+   "foot": "«El <em>45%</em> de los hogares vive al día»",
+   "footS": 2,
+   "fuente": "FUENTES: EXPANSIÓN (28/10/2026) · XATAKA MÉXICO · MERCA2.0",
+   "base": 740,
+   "hmax": 420,
+   "footY": 850
+  },
+  {
+   "type": "chapter",
+   "n": 5,
+   "title": "¿Qué sigue para la esquina?",
+   "say": "Capítulo cinco. ¿Qué sigue para la esquina?"
+  },
+  {
+   "type": "list",
+   "bg": "50 AÑOS",
+   "title": "LO QUE ESTÁ EN JUEGO",
+   "center": "OXXO",
+   "say": "¿Qué significa todo esto? Primero, que la expansión cambió de ritmo: menos aperturas, más ventas por tienda. Segundo, que la tienda se está volviendo una puerta a servicios financieros. Tercero, que la competencia ya no es solo otra tienda de conveniencia, sino cadenas de descuento y bancos digitales. Y cuarto, el propio director general de FEMSA, José Antonio Fernández Garza-Lagüera, dijo que hay que imaginar cómo serán las tiendas de los próximos cincuenta años, y adelantó proyectos para nuevas geografías, sin dar detalles. Son señales, no predicciones.",
+   "items": [
+    {
+     "t": "MENOS APERTURAS, MÁS VENTA",
+     "s": 1
+    },
+    {
+     "t": "TIENDA = SERVICIOS FINANCIEROS",
+     "s": 2
+    },
+    {
+     "t": "DESCUENTO Y FINTECH",
+     "s": 3
+    },
+    {
+     "t": "«LOS PRÓXIMOS 50 AÑOS»",
+     "s": 4
+    }
+   ],
+   "foot": "Señales, <em>no predicciones</em>",
+   "footS": 5,
+   "fuente": "FUENTES: EXPANSIÓN (09/12/2026) · XATAKA MÉXICO"
+  },
+  {
+   "type": "ink",
+   "icon": "compass",
+   "bg": "RESPUESTA",
+   "kicker": "CONCLUSIÓN",
+   "plano": "LAS TRES PISTAS",
+   "say": "Entonces, ¿por qué hay un OXXO en cada esquina? Porque nació con el respaldo de una de las grandes empresas de Monterrey. Porque encontró una forma de abrir tiendas a gran velocidad con operadores locales. Y porque entendió que su negocio no era solo vender refrescos, sino ser el lugar al que vamos a resolver algo: pagar, depositar, comprar con prisa. La esquina no está llena por casualidad. Está diseñada para que pases por ahí. La próxima vez que entres, pregúntate qué fuiste a hacer… y con qué saliste.",
+   "lines": [
+    {
+     "t": "CERVECERÍA · OPERADORES · TU VISITA",
+     "style": "label",
+     "s": 1
+    },
+    {
+     "t": "La esquina está <em>diseñada</em>",
+     "style": "big",
+     "s": 5
+    },
+    {
+     "t": "para que pases por ahí",
+     "style": "mid",
+     "s": 5,
+     "d": 1.5
+    },
+    {
+     "t": "¿qué fuiste a hacer y con qué saliste?",
+     "style": "small",
+     "s": 6
+    }
+   ]
+  },
+  {
+   "type": "end",
+   "q": "¿Qué es lo que <em>más haces</em> en un OXXO?",
+   "subS": 1,
+   "foot": "grandes negocios · economía · historias reales",
+   "footS": 2,
+   "say": "¿Qué es lo que más haces tú en un OXXO? Cuéntamelo en los comentarios. Y si te gustó esta investigación, en el canal tienes otra que te va a encantar: por qué ahora pagamos por todo, el negocio de las suscripciones. Suscríbete a Impulso Real."
+  }
+ ],
+ "cc": {
+  "ochenta y seis mil seiscientos cincuenta y dos millones de pesos": "$86,652 millones de pesos",
+  "veinticuatro mil setecientas cincuenta y nueve": "24,759",
+  "veintitrés mil quinientas sesenta y siete": "23,567",
+  "cuarenta y cuatro punto ocho por ciento": "44.8%",
+  "mil novecientos setenta y ocho": "1978",
+  "setecientas treinta y cuatro": "734",
+  "cuatrocientas sesenta y dos": "462",
+  "ochocientas cincuenta y una": "851",
+  "tres punto nueve por ciento": "3.9%",
+  "tres punto cinco por ciento": "3.5%",
+  "cinco punto ocho por ciento": "5.8%",
+  "cuarenta y cinco por ciento": "45%",
+  "cero punto cinco por ciento": "0.5%",
+  "diez punto tres por ciento": "10.3%",
+  "doscientas setenta y dos": "272",
+  "mil ochocientos noventa": "1890",
+  "treinta y nueve pesos": "$39",
+  "treinta de septiembre": "30 de septiembre",
+  "dos mil veinticinco": "2025",
+  "dos mil veintiséis": "2026",
+  "veinte por ciento": "20%",
+  "mil tiendas netas": "1,000 tiendas netas",
+  "entre ocho y diez": "entre 8 y 10",
+  "dos mil veintiuno": "2021",
+  "quince por ciento": "15%",
+  "veinticinco mil": "25,000",
+  "setecientas dos": "702",
+  "cuarenta y seis": "46%",
+  "Capítulo cuatro": "Capítulo 4",
+  "seis por ciento": "6%",
+  "cincuenta años": "50 años",
+  "Capítulo cinco": "Capítulo 5",
+  "Capítulo tres": "Capítulo 3",
+  "seis millones": "6 millones",
+  "dos mil diez": "2010",
+  "noventa años": "90 años",
+  "Capítulo uno": "Capítulo 1",
+  "Capítulo dos": "Capítulo 2",
+  "año dos mil": "año 2000",
+  "dos por día": "2 por día",
+  "tres pistas": "3 pistas",
+  "nueve meses": "9 meses",
+  "doce meses": "12 meses",
+  "tres meses": "3 meses",
+  "mil pesos": "$1,000",
+  "cien mil": "100,000",
+  "Tres B": "3B"
+ },
+ "sources": [
+  "https://www.xataka.com.mx/empresas-y-economia/oxxo-inaugura-su-tienda-25-000-mexico-no-busca-crecer-a-cualquier-costo-ahora-apuesta-vender",
+  "https://elceo.com/negocios/oxxo-femsa-tiendas-en-mexico/",
+  "https://expansion.mx/empresas/2026/12/09/oxxo-abre-sucursal-25000-pero-cierra-tiendas",
+  "https://expansion.mx/empresas/2026/04/10/como-nacio-femsa-del-hielo-y-cerveza-al-imperio-oxxo",
+  "https://elceo.com/negocios/asi-fue-como-se-creo-oxxo-el-minisuper-mas-popular-de-mexico",
+  "https://wikipedia.com/wiki/FEMSA",
+  "https://expansion.mx/empresas/2026/01/21/oxxo-usaba-carritos-de-supermercado-dentro-de-sus-tiendas",
+  "https://elceo.com/negocios/oxxo-avanza-en-su-expansion-esta-es-la-cantidad-de-tiendas-que-operan-en-2026/",
+  "https://expansion.mx/empresas/2026/10/28/oxxo-vende-impulsado-ieps-a-cigarros-y-refrescos",
+  "https://expansion.mx/empresas/2026/08/28/quieres-poner-oxxo-necesitas-administrar-tienda-franquicia",
+  "https://forbes.com.mx/femsa-comercio-sigue-sin-poder-reproducir-el-exito-de-oxxo/",
+  "https://expansion.mx/empresas/2023/02/21/que-servicios-ofrece-oxxo-tiendas",
+  "https://spinnegocios.com/oxxopay/home-en",
+  "https://www.xataka.com.mx/empresas-y-economia/carlos-arroyo-ceo-oxxo-45-hogares-mexico-vive-al-dia",
+  "https://forbes.com.mx/?p=1034424",
+  "https://forbes.com.mx/?p=1091827",
+  "https://www.xataka.com.mx/banca-digital/siguiente-gran-negocio-oxxo-no-tiendas-conocer-mejor-que-nadie-a-mexicanos",
+  "https://expansion.mx/empresas/2026/11/04/oxxo-clientes-usuarios-tajeta-spin-desafiar-nu",
+  "https://www.merca20.com/?p=12614560",
+  "https://thefoodtech.com/soluciones-y-tecnologia-alimentaria/oxxo-en-mexico-el-impacto-del-gigante-minorista-en-el-pais/",
+  "https://elceo.com/negocios/que-significa-la-palabra-oxxo-asi-surgio-el-nombre-del-minisuper/",
+  "https://www.cronista.com/mexico/actualidad-mx/adios-oxxo-la-cadena-de-tiendas-mas-popular-del-pais-anuncia-un-frenazo-historico-en-la-apertura-de-nuevas-sucursales/"
+ ],
+ "thumb": {
+  "icon": "tag",
+  "accIdx": 0,
+  "kicker": "INVESTIGACIÓN",
+  "title": "<em>25,000</em> tiendas",
+  "sub": "Y NO ES POR LOS REFRESCOS"
+ },
+ "youtube": {
+  "titulo": "¿Por qué hay un OXXO en cada esquina?",
+  "intro": "La pregunta",
+  "descripcion": "En diciembre de 2026 OXXO abrió su tienda 25,000… y ese mismo año cerró 272. ¿Por qué hay un OXXO en cada esquina? En este documental de Impulso Real seguimos tres pistas: la cervecería de Monterrey que lo creó en 1978, el modelo que le permitió abrir casi dos tiendas netas por día, y su verdadero negocio: que vayas a pagar, depositar o recoger algo… y salgas con un café. También la otra cara: las tienditas de barrio, los márgenes y lo que sigue.\n\nDatos de los reportes de FEMSA (3T 2026) publicados por Expansión, El CEO y Xataka México; estimaciones de Euromonitor y ANPEC citadas por Forbes. La comisión de OXXO Pay es la publicada por la empresa; el ejemplo de $1,000 es una simulación. Video informativo, sin patrocinio.",
+  "hashtags": [
+   "#OXXO",
+   "#Negocios",
+   "#FEMSA",
+   "#Economia",
+   "#ImpulsoReal"
+  ],
+  "etiquetas": [
+   "OXXO",
+   "por qué hay un OXXO en cada esquina",
+   "negocio de OXXO",
+   "FEMSA",
+   "historia de OXXO",
+   "Spin by OXXO",
+   "tienditas de barrio",
+   "OXXO 25000 tiendas",
+   "Impulso Real",
+   "documental negocios México"
+  ]
+ }
+}
