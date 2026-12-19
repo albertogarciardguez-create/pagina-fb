@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1546099614234046",
+   "url": "https://www.facebook.com/1546099614234046",
+   "programado": true,
+   "via": "windsor",
+   "fecha": "2026-12-19 09:20"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-19-sf-cuerpo-despues-30.jpg",
- "actualizado": "2026-12-19 09:13"
+ "actualizado": "2026-12-19 09:13",
+ "estado": "completo"
 }

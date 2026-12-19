@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "3722427144581233",
+   "url": "https://www.facebook.com/reel/3722427144581233",
+   "programado": true,
+   "via": "windsor",
+   "fecha": "2026-12-19 09:20"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-19-sf-conferencia-siete-cero-2d.mp4",
- "actualizado": "2026-12-19 09:13"
+ "actualizado": "2026-12-19 09:13",
+ "estado": "completo"
 }
