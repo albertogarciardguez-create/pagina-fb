@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1649612896964927",
+   "url": "https://www.facebook.com/reel/1649612896964927",
+   "programado": true,
+   "via": "windsor",
+   "fecha": "2026-12-20 09:16"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-20-sf-tercer-tiempo-2d.mp4",
- "actualizado": "2026-12-20 09:12"
+ "actualizado": "2026-12-20 09:12",
+ "estado": "completo"
 }

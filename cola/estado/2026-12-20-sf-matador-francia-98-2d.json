@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1520831163274980",
+   "url": "https://www.facebook.com/reel/1520831163274980",
+   "programado": true,
+   "via": "windsor",
+   "fecha": "2026-12-20 09:16"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-20-sf-matador-francia-98-2d.mp4",
- "actualizado": "2026-12-20 09:10"
+ "actualizado": "2026-12-20 09:10",
+ "estado": "completo"
 }
