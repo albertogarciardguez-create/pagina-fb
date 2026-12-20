@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-20-sf-tercer-tiempo-2d",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-20-sf-tercer-tiempo-2d.json",
+ "hora": "2026-12-20 20:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Comedia 2D",
+ "serie": "Deportivo La Cuota",
+ "franquicia": "Deportivo La Cuota",
+ "personaje": "Memo, Chuy, Kevin, Toño y Tacho",
+ "tema": "Piloto SF-6: el que solo va por el tercer tiempo",
+ "objetivo": "compartidos",
+ "puntaje_tema": 92,
+ "calidad": {
+  "total": 92,
+  "gancho": 19,
+  "retencion": 18,
+  "originalidad": 14,
+  "comico_emocional_o_informativo": 15,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 8
+ },
+ "costo": "$0",
+ "experimento": "abre con acción física (la atajada para salvar la carne)"
+}

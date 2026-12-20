@@ -1,0 +1,1130 @@
+{
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "acento": "#C4F52B",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.1,
+ "pausaFrase": 0.18,
+ "pausaEscena": 0.26,
+ "inicio": 0.15,
+ "cola": 1.8,
+ "id": "2026-12-20-sf-tercer-tiempo-2d",
+ "titulo": "El que solo va por el tercer tiempo",
+ "serie": "Deportivo La Cuota",
+ "episodio": 6,
+ "elenco": "la-cuota",
+ "gancho": "Solo viene\n<em>por la carne</em>",
+ "gancho_dur": 1.9,
+ "nota": "Piloto SF-6 del Mandato 3.0 (Memo). Comedia original; se abre con acción física y las tortillas terminan en servilletas para no repetir el remate del ep. 1.",
+ "sources": [],
+ "scenes": [
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "dia",
+    "porteriaX": 1350
+   },
+   "say": "¡La carne no! ¿Y por qué él sí las ataja?",
+   "voz": [
+    "memo",
+    "kevin"
+   ],
+   "subY": 1600,
+   "subFondo": true,
+   "resalta": [
+    "carne",
+    "ataja"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1120,
+    "z": 1.15
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": -0.1,
+     "cam": {
+      "x": 930,
+      "y": 1120,
+      "z": 1.75
+     },
+     "dur": 0.2
+    }
+   ],
+   "props": [
+    {
+     "k": "asador",
+     "x": 640,
+     "y": 1590,
+     "capa": "frente"
+    },
+    {
+     "k": "hielera",
+     "x": 250,
+     "y": 1600,
+     "capa": "fondo"
+    },
+    {
+     "k": "balon",
+     "x": -220,
+     "y": 700,
+     "radio": 27,
+     "sinPop": true,
+     "capa": "frente",
+     "gira": 12,
+     "hasta": {
+      "r": 0.62
+     },
+     "mov": {
+      "r": 0,
+      "x": 585,
+      "y": 1010,
+      "dur": 0.62,
+      "lineal": true
+     }
+    },
+    {
+     "k": "balon",
+     "x": 585,
+     "y": 1010,
+     "radio": 27,
+     "sinPop": true,
+     "capa": "frente",
+     "gira": 14,
+     "r": 0.62,
+     "mov": {
+      "r": 0.62,
+      "x": 1500,
+      "y": 560,
+      "dur": 0.9,
+      "arco": 120,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "m",
+     "p": "memo",
+     "x": 520,
+     "y": 1540,
+     "pose": "asar",
+     "obj": "pinzas",
+     "cara": "grito",
+     "mira": [
+      -0.8,
+      -0.8
+     ],
+     "acc": [
+      {
+       "r": 0.2,
+       "pose": {
+        "ai": [
+         2.5,
+         0.2
+        ],
+        "ad": [
+         2.2,
+         0.3
+        ],
+        "rot": 0.28,
+        "pi": [
+         0.3,
+         -0.6
+        ],
+        "pd": [
+         0.5,
+         -0.4
+        ]
+       },
+       "salto": 130,
+       "dur": 0.22
+      },
+      {
+       "r": 1.15,
+       "pose": "asar",
+       "cara": "muyfeliz",
+       "mira": [
+        0.2,
+        0.6
+       ],
+       "dur": 0.25
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 930,
+     "y": 1500,
+     "z": -1,
+     "pose": "relajado",
+     "cara": "sorpresa",
+     "mira": [
+      -0.7,
+      -0.3
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "pose": "encoger",
+       "cara": "frustrado",
+       "mira": [
+        0,
+        0
+       ],
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.55,
+     "g": 1
+    },
+    {
+     "k": "asado",
+     "s": 0,
+     "at": 0,
+     "g": 0.8
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "dia"
+   },
+   "say": "Memo, ¿no vas a calentar? Ya calenté… el carbón.",
+   "voz": [
+    "chuy",
+    "memo"
+   ],
+   "resalta": [
+    "calentar",
+    "calenté",
+    "carbón"
+   ],
+   "cam": {
+    "x": 400,
+    "y": 1110,
+    "z": 1.4
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0,
+     "cam": {
+      "x": 640,
+      "y": 1130,
+      "z": 1.55
+     },
+     "dur": 0.25
+    }
+   ],
+   "props": [
+    {
+     "k": "asador",
+     "x": 740,
+     "y": 1590,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "c",
+     "p": "chuy",
+     "x": 270,
+     "y": 1540,
+     "pose": "anotar",
+     "obj": "libreta",
+     "cara": "enojado",
+     "mira": [
+      0.8,
+      0
+     ]
+    },
+    {
+     "id": "m",
+     "p": "memo",
+     "x": 620,
+     "y": 1540,
+     "pose": "asar",
+     "obj": "pinzas",
+     "cara": "feliz",
+     "mira": [
+      -0.6,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.4,
+       "cara": "muyfeliz",
+       "mira": [
+        0.4,
+        0.7
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "asado",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.9
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "tarde"
+   },
+   "say": "¡Memo, entras! Ahorita no. Está de un lado.",
+   "voz": [
+    "chuy",
+    "memo"
+   ],
+   "resalta": [
+    "entras",
+    "lado"
+   ],
+   "cam": {
+    "x": 470,
+    "y": 1110,
+    "z": 1.3
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": -0.1,
+     "cam": {
+      "x": 640,
+      "y": 1190,
+      "z": 1.6
+     },
+     "dur": 0.25
+    }
+   ],
+   "chips": [
+    {
+     "t": "MINUTO 80",
+     "s": 0,
+     "at": 0,
+     "x": 540,
+     "y": 560,
+     "size": 80,
+     "lleno": true
+    }
+   ],
+   "props": [
+    {
+     "k": "asador",
+     "x": 740,
+     "y": 1590,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "c",
+     "p": "chuy",
+     "x": 270,
+     "y": 1540,
+     "pose": "reclamar",
+     "cara": "grito",
+     "mira": [
+      0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.4,
+       "pose": "manos_cabeza",
+       "cara": "frustrado",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "m",
+     "p": "memo",
+     "x": 620,
+     "y": 1540,
+     "pose": "asar",
+     "obj": "pinzas",
+     "cara": "concentrado",
+     "mira": [
+      0.3,
+      0.8
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "pose": {
+        "ai": [
+         0.1,
+         0.15
+        ],
+        "ad": [
+         1.5,
+         0.3
+        ]
+       },
+       "dur": 0.12
+      },
+      {
+       "s": 1,
+       "at": 0.35,
+       "pose": "asar",
+       "dur": 0.12
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 1250,
+     "y": 1380,
+     "esc": 0.72,
+     "z": -4,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "cansado",
+     "acc": [
+      {
+       "r": 0,
+       "x": -300,
+       "corre": true,
+       "dur": 3.6
+      }
+     ]
+    },
+    {
+     "id": "t",
+     "p": "tacho",
+     "x": 1500,
+     "y": 1390,
+     "esc": 0.72,
+     "z": -4,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "enojado",
+     "acc": [
+      {
+       "r": 0.2,
+       "x": 100,
+       "dur": 5
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 0,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "asado",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.9
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "atardecer"
+   },
+   "tono": "rgba(255,150,70,.25)",
+   "say": "¡Final! ¿Y quién ganó? ¡Quién sabe! ¿Ya está?",
+   "voz": [
+    "arbi",
+    "memo",
+    "brayan"
+   ],
+   "resalta": [
+    "final",
+    "ganó",
+    "sabe"
+   ],
+   "cam": {
+    "x": 700,
+    "y": 1090,
+    "z": 1.12
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0,
+     "cam": {
+      "x": 430,
+      "y": 1130,
+      "z": 1.5
+     },
+     "dur": 0.25
+    },
+    {
+     "s": 2,
+     "at": -0.1,
+     "cam": {
+      "x": 520,
+      "y": 1110,
+      "z": 1.05
+     },
+     "dur": 0.3
+    }
+   ],
+   "props": [
+    {
+     "k": "asador",
+     "x": 540,
+     "y": 1590,
+     "capa": "frente"
+    },
+    {
+     "k": "polvo",
+     "x": 820,
+     "y": 1620,
+     "s": 2,
+     "at": 0.25,
+     "radio": 230,
+     "capa": "frente"
+    },
+    {
+     "k": "polvo",
+     "x": 250,
+     "y": 1620,
+     "s": 2,
+     "at": 0.45,
+     "radio": 180,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "arbi",
+     "x": 860,
+     "y": 1500,
+     "z": -2,
+     "pose": "reclamar",
+     "cara": "grito",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "v": 1,
+       "dir": 1,
+       "x": 1500,
+       "dur": 1.6
+      }
+     ]
+    },
+    {
+     "id": "m",
+     "p": "memo",
+     "x": 420,
+     "y": 1540,
+     "pose": "asar",
+     "obj": "pinzas",
+     "cara": "feliz",
+     "mira": [
+      0.7,
+      0
+     ]
+    },
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 1500,
+     "y": 1560,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "muyfeliz",
+     "acc": [
+      {
+       "s": 2,
+       "at": -0.35,
+       "x": 740,
+       "corre": true,
+       "dur": 0.75
+      },
+      {
+       "s": 2,
+       "at": 0.25,
+       "v": 0.3,
+       "pose": "celebrar",
+       "dur": 0.15
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 1750,
+     "y": 1500,
+     "z": -1,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "muyfeliz",
+     "acc": [
+      {
+       "s": 2,
+       "at": -0.2,
+       "x": 920,
+       "corre": true,
+       "dur": 0.95
+      },
+      {
+       "s": 2,
+       "at": 0.6,
+       "v": 0.3,
+       "pose": "puno",
+       "dur": 0.15
+      }
+     ]
+    },
+    {
+     "id": "t",
+     "p": "tacho",
+     "x": -450,
+     "y": 1500,
+     "z": -1,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 2,
+       "at": -0.2,
+       "x": 190,
+       "corre": true,
+       "dur": 1.0
+      },
+      {
+       "s": 2,
+       "at": 0.7,
+       "v": 0.3,
+       "pose": "relajado",
+       "dur": 0.15
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 0,
+     "at": 0,
+     "g": 0.8
+    },
+    {
+     "k": "resbalon",
+     "s": 2,
+     "at": 0.1,
+     "g": 0.5
+    },
+    {
+     "k": "asado",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.7
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "atardecer"
+   },
+   "tono": "rgba(255,150,70,.25)",
+   "say": "¡Ya está! ¿Quién trae las tortillas?",
+   "voz": "memo",
+   "resalta": [
+    "está",
+    "tortillas"
+   ],
+   "cam": {
+    "x": 460,
+    "y": 1140,
+    "z": 1.4
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.6,
+     "cam": {
+      "x": 520,
+      "y": 1120,
+      "z": 1.05
+     },
+     "dur": 0.4
+    }
+   ],
+   "props": [
+    {
+     "k": "asador",
+     "x": 470,
+     "y": 1590,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "t",
+     "p": "tacho",
+     "x": 130,
+     "y": 1450,
+     "esc": 0.88,
+     "z": -3,
+     "pose": "relajado",
+     "cara": "feliz",
+     "mira": [
+      0.5,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.85,
+       "mira": [
+        1,
+        0
+       ],
+       "cara": "enojado",
+       "dur": 0.12
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "p": "chuy",
+     "x": 330,
+     "y": 1440,
+     "esc": 0.88,
+     "z": -4,
+     "pose": "anotar",
+     "obj": "libreta",
+     "cara": "feliz",
+     "mira": [
+      0.5,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.85,
+       "mira": [
+        1,
+        0
+       ],
+       "cara": "enojado",
+       "dur": 0.12
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 830,
+     "y": 1450,
+     "esc": 0.88,
+     "z": -3,
+     "pose": "relajado",
+     "cara": "feliz",
+     "mira": [
+      -0.4,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.85,
+       "mira": [
+        1,
+        0
+       ],
+       "cara": "enojado",
+       "dur": 0.12
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 740,
+     "y": 1560,
+     "z": 1,
+     "pose": "relajado",
+     "cara": "muyfeliz",
+     "mira": [
+      -0.5,
+      0.2
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.85,
+       "mira": [
+        1,
+        0
+       ],
+       "cara": "enojado",
+       "dur": 0.12
+      }
+     ]
+    },
+    {
+     "id": "m",
+     "p": "memo",
+     "x": 470,
+     "y": 1540,
+     "pose": "asar",
+     "obj": "pinzas",
+     "cara": "muyfeliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "pose": "celebrar",
+       "dur": 0.2
+      },
+      {
+       "s": 1,
+       "at": 0,
+       "pose": "asar",
+       "dur": 0.2
+      },
+      {
+       "s": 1,
+       "at": 0.85,
+       "mira": [
+        1,
+        0
+       ],
+       "cara": "neutral",
+       "dur": 0.12
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "asado",
+     "s": 0,
+     "at": 0,
+     "g": 1
+    },
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.9,
+     "g": 0.6
+    }
+   ],
+   "gap": 0.55
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "atardecer"
+   },
+   "tono": "rgba(255,150,70,.25)",
+   "say": "¡Ya llegué! Traje… servilletas.",
+   "voz": "tono",
+   "corte": true,
+   "resalta": [
+    "llegué",
+    "servilletas"
+   ],
+   "cam": {
+    "x": 640,
+    "y": 1110,
+    "z": 1.2
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.2,
+     "cam": {
+      "x": 760,
+      "y": 1080,
+      "z": 1.75
+     },
+     "dur": 0.35
+    }
+   ],
+   "props": [
+    {
+     "k": "asador",
+     "x": 400,
+     "y": 1590,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "o",
+     "p": "tono",
+     "obj": "servilletas",
+     "x": 1500,
+     "y": 1560,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "muyfeliz",
+     "acc": [
+      {
+       "r": 0,
+       "x": 760,
+       "corre": true,
+       "dur": 0.9
+      },
+      {
+       "s": 1,
+       "at": -0.2,
+       "v": 0.2,
+       "pose": {
+        "ai": [
+         0.2,
+         0.1
+        ],
+        "ad": [
+         2.3,
+         0.2
+        ]
+       },
+       "dur": 0.15
+      },
+      {
+       "s": 1,
+       "at": 1.1,
+       "cara": "preocupado",
+       "mira": [
+        -0.9,
+        0
+       ],
+       "pose": "encoger",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "id": "m",
+     "p": "memo",
+     "x": 420,
+     "y": 1540,
+     "pose": "relajado",
+     "obj": "pinzas",
+     "cara": "neutral",
+     "mira": [
+      0.9,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.8,
+       "cara": "triste"
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 170,
+     "y": 1470,
+     "esc": 0.9,
+     "z": -3,
+     "pose": "brazos_cruzados",
+     "cara": "enojado",
+     "mira": [
+      0.9,
+      0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "resbalon",
+     "s": 0,
+     "at": 0,
+     "g": 0.4
+    },
+    {
+     "k": "grillos",
+     "s": 1,
+     "at": 0.9,
+     "g": 1
+    }
+   ],
+   "gap": 1.0
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "atardecer"
+   },
+   "tono": "rgba(255,150,70,.25)",
+   "say": "En mis tiempos… la servilleta era la tortilla.",
+   "voz": "tacho",
+   "resalta": [
+    "tiempos",
+    "servilleta",
+    "tortilla"
+   ],
+   "cam": {
+    "x": 500,
+    "y": 1090,
+    "z": 1.5
+   },
+   "cam2": {
+    "x": 500,
+    "y": 1070,
+    "z": 1.85
+   },
+   "props": [
+    {
+     "k": "asador",
+     "x": 820,
+     "y": 1590,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "t",
+     "p": "tacho",
+     "x": 500,
+     "y": 1540,
+     "pose": "brazos_cruzados",
+     "cara": "determinado",
+     "mira": [
+      0.5,
+      0
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "mira": [
+        0,
+        0
+       ],
+       "pose": "jarras",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "m",
+     "p": "memo",
+     "x": 810,
+     "y": 1500,
+     "z": -1,
+     "pose": "asar",
+     "obj": "pinzas",
+     "cara": "feliz",
+     "mira": [
+      -0.6,
+      0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.95,
+     "g": 0.6
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Qué es mejor: el partido… o lo de después?",
+   "voz": "beto",
+   "q": [
+    "¿Qué es mejor?"
+   ],
+   "opts": [
+    "EL PARTIDO",
+    "LA CARNE"
+   ],
+   "mus": "comedia",
+   "vineta": 0.2
+  }
+ ],
+ "post": "Todo equipo tiene uno que nunca calienta, nunca entra y nunca falta.\n\nMemo «El Asador» llegó con hielera y delantal. Al minuto 80 le tocaba entrar, pero la carne estaba de un lado. ¿Quién ganó? Quién sabe.\n\n¿Qué es mejor, el partido o lo de después?",
+ "hashtags": [
+  "#TercerTiempo",
+  "#FutbolAmateur",
+  "#CarneAsada",
+  "#DeportivoLaCuota"
+ ],
+ "redes_textos": {
+  "facebook": "Todo equipo tiene uno que nunca calienta, nunca entra y nunca falta.\n\nMemo «El Asador» llegó con hielera y delantal. Al minuto 80 le tocaba entrar, pero la carne estaba de un lado. ¿Quién ganó? Quién sabe.\n\n¿Qué es mejor, el partido o lo de después?\n\n#TercerTiempo #FutbolAmateur #CarneAsada #DeportivoLaCuota",
+  "tiktok": "Lo metían al 80… pero la carne estaba de un lado 🥩⚽ ¿El partido o el tercer tiempo? #tercertiempo #futbolamateur #carneasada #humorfutbolero"
+ }
+}

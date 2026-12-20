@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-20-sf-once-ideal-apertura-2d",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-20-sf-once-ideal-apertura-2d.json",
+ "hora": "2026-12-20 14:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Noticia 2D",
+ "serie": "Plan anterior",
+ "franquicia": "Plan anterior",
+ "personaje": "Lalo y Maru",
+ "tema": "El once ideal del Apertura 2026 (SofaScore): cero de Cruz Azul, el campeón",
+ "objetivo": "comentarios",
+ "puntaje_tema": 88,
+ "calidad": {
+  "total": 88,
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 13,
+  "comico_emocional_o_informativo": 14,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 8
+ },
+ "costo": "$0",
+ "experimento": "la lista entra camiseta por camiseta y la cuentan dos personajes"
+}

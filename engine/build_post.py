@@ -22,6 +22,7 @@ Esquema (posts/<id>.json):
         # "ilustracion": "dos_canchas" + "canchas" [{titulo, jug [[x, y, color]], balon, flechas [[[x,y],[x,y]]], notas [[x, y, texto]]} × 2] (% de la cancha; 17 dic)
         # "ilustracion": "ticket" + "ticket" {cab [líneas], filas [[concepto, precio]], total [concepto, precio], pie, y, rot} y "fondo": "lima": nota de compra sobre verde lima, banda negra (18 dic)
         # "ilustracion": "cuerpo" + "partes" [[lado "i"|"d", y del rótulo, [x, y] del punto en la figura, TÍTULO, texto]]: jugador de frente con rótulos (19 dic)
+        # "ilustracion": "carta" + "carta" {para, filas [texto], pd [líneas], firma, y, rot}: carta en hoja rayada con palomitas de balón (20 dic)
         # IR 3.0 (15 dic 2026): infografía editorial minimalista (#111111, #FF6D19, #F2F1EB); "texto" = titular, máx. 4 filas
    "post": "texto del post con pregunta 👇", "hashtags": ["#..."], "sources": ["https://..."]}
 Formato 1080×1350 (4:5, el que más ocupa en el feed). Sin fotos, escudos ni logos de terceros.
@@ -233,6 +234,30 @@ def editorial(h):
         px, py = (W - pap.width) // 2, tk.get("y", 400)
         som = Image.new("RGBA", pap.size, (17, 17, 17, 0)); som.putalpha(pap.getchannel("A").point(lambda v: v * 90 // 255))
         im.paste(som, (px + 12, py + 16), som); im.paste(pap, (px, py), pap)
+    if h.get("ilustracion") == "carta":  # carta a Santa: hoja rayada, margen rojo, cinta y lista con casillas (20 dic)
+        ca = h["carta"]; tw, lh = 880, ca.get("alto", 84)
+        th = 120 + 96 + lh * len(ca["filas"]) + 30 + 54 * len(ca.get("pd", [])) + 110
+        pap = Image.new("RGBA", (tw * 2, th * 2), "#FFFFFF"); p = ImageDraw.Draw(pap)
+        for q in range(150, th - 10, 42):
+            p.line([(0, q * 2), (tw * 2, q * 2)], fill="#DCE6EE", width=3)
+        p.line([(92 * 2, 0), (92 * 2, th * 2)], fill="#E9A3A0", width=4)
+        for q in range(60, th, 150):
+            p.ellipse([(34 - 13) * 2, (q - 13) * 2, (34 + 13) * 2, (q + 13) * 2], fill=bg)
+        esc = lambda z: font("lora", z * 2)
+        p.text((124 * 2, 96 * 2), ca["para"], font=esc(64), fill="#C8202B", anchor="lm"); yy = 206
+        for k, tx in enumerate(ca["filas"]):
+            p.ellipse([124 * 2, (yy - 17) * 2, 158 * 2, (yy + 17) * 2], outline="#111111", width=6); pe = [(141 + 8 * math.cos(math.radians(a - 90)), yy + 8 * math.sin(math.radians(a - 90))) for a in range(0, 360, 72)]
+            p.polygon([(a * 2, b * 2) for a, b in pe], fill="#111111")
+            p.text((182 * 2, yy * 2), tx, font=esc(42), fill="#1B2A44", anchor="lm"); yy += lh
+        yy += 18
+        for k, tx in enumerate(ca.get("pd", [])):
+            p.text((124 * 2, yy * 2), tx, font=esc(37), fill="#C8202B" if k == 0 else "#1B2A44", anchor="lm"); yy += 54
+        yy += 22; p.text(((tw - 60) * 2, yy * 2), ca["firma"], font=esc(46), fill="#1B2A44", anchor="rm")
+        pap = pap.rotate(ca.get("rot", -1.6), expand=True, resample=Image.BICUBIC); pap = pap.resize((pap.width // 2, pap.height // 2), Image.LANCZOS)
+        px, py = (W - pap.width) // 2, ca.get("y", 400)
+        som = Image.new("RGBA", pap.size, (17, 17, 17, 0)); som.putalpha(pap.getchannel("A").point(lambda v: v * 90 // 255))
+        im.paste(som, (px + 12, py + 16), som); im.paste(pap, (px, py), pap)
+        ci = Image.new("RGBA", (230, 58), (196, 245, 43, 225)).rotate(-5, expand=True, resample=Image.BICUBIC); im.paste(ci, (W // 2 - ci.width // 2, py - 26), ci)
     d = ImageDraw.Draw(im)
     x0 = 80
     for n, c in enumerate(h.get("canchas", [])):

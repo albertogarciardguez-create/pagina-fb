@@ -1,0 +1,36 @@
+{
+ "id": "2026-12-20-sf-carta-portero-santa",
+ "pagina": "senorfutbol",
+ "estilo": "editorial",
+ "fondo": "negro",
+ "ilustracion": "carta",
+ "kicker": "Deportivo La Cuota",
+ "texto": "La carta del <em>portero</em>",
+ "texto_y": 140,
+ "texto_alto": 190,
+ "texto_max": 168,
+ "carta": {
+  "y": 335,
+  "rot": -1.4,
+  "para": "Querido Santa:",
+  "filas": [
+   "Un defensa que baje. Uno.",
+   "Guantes sin hoyos.",
+   "No oír más «¡era tuya!».",
+   "Ganar un volado.",
+   "Jugar adelante. Cinco minutos."
+  ],
+  "pd": [
+   "P. D. Me porté bien todo el año.",
+   "Los que no bajaron fueron ellos."
+  ],
+  "firma": "Kevin, el 1 a la fuerza"
+ },
+ "pregunta": "¿Qué pediría el portero de tu equipo?",
+ "post": "Kevin «El Muro» ya mandó su carta a Santa.\n\nUn defensa que baje. Guantes sin hoyos. No volver a oír «¡era tuya!». Ganar un volado, aunque sea uno. Y jugar adelante cinco minutos.\n\n¿Qué pediría el portero de tu equipo?",
+ "hashtags": ["#FutbolAmateur", "#Portero", "#FutbolLlanero", "#Navidad"],
+ "redes_textos": {
+  "facebook": "Kevin «El Muro» ya mandó su carta a Santa.\n\nUn defensa que baje. Guantes sin hoyos. No volver a oír «¡era tuya!». Ganar un volado, aunque sea uno. Y jugar adelante cinco minutos.\n\n¿Qué pediría el portero de tu equipo?\n\n#FutbolAmateur #Portero #FutbolLlanero #Navidad"
+ },
+ "sources": []
+}

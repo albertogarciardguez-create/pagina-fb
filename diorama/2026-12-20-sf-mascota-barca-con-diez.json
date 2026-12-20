@@ -1,0 +1,693 @@
+{
+ "id": "2026-12-20-sf-mascota-barca-con-diez",
+ "titulo": "El Barça se queda con diez… y mete otro",
+ "serie": "El Señor Fútbol",
+ "plantilla": "mascota",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+10Hz",
+ "voice": "em_alex",
+ "voces": {
+  "grito": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+26Hz",
+   "vel": 1.12
+  },
+  "alegre": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+16Hz",
+   "vel": 1.16
+  },
+  "misterio": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+2Hz",
+   "vel": 1.0
+  },
+  "rapido": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+12Hz",
+   "vel": 1.24
+  },
+  "susto": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+22Hz",
+   "vel": 1.02
+  }
+ },
+ "speed": 1.12,
+ "pausaFrase": 0.12,
+ "pausaEscena": 0.2,
+ "inicio": 0.75,
+ "cola": 1.9,
+ "bpm": 108,
+ "musica_vol": 2.3,
+ "gancho": "",
+ "zapato": "#2E62C9",
+ "post": "El Barça se quedó con diez… y metió otro. 🎩⚽\n\nSábado, 3-0 a la Real Sociedad: Raphinha al minuto 1 y al 5, de tiro libre. Al 38 expulsan a Gerard Martín. ¿Y quién entra en el medio tiempo? Cancelo, el de los lentes, y la clava desde fuera del área.\n\nSon 12 victorias seguidas entre todas las competencias. La número 13 la buscan el 2 de enero, en casa del Espanyol.\n\n¿Llegan a 13 o se les acaba la pila?",
+ "hashtags": [
+  "#Barcelona",
+  "#Raphinha",
+  "#LaLiga"
+ ],
+ "redes_textos": {
+  "facebook": "El Barça se quedó con diez… y metió otro. 🎩⚽\n\nSábado, 3-0 a la Real Sociedad: Raphinha al minuto 1 y al 5, de tiro libre. Al 38 expulsan a Gerard Martín. ¿Y quién entra en el medio tiempo? Cancelo, el de los lentes, y la clava desde fuera del área.\n\nSon 12 victorias seguidas entre todas las competencias. La número 13 la buscan el 2 de enero, en casa del Espanyol.\n\n¿Llegan a 13 o se les acaba la pila?\n\n#Barcelona #Raphinha #LaLiga",
+  "tiktok": "Con 10 jugadores y metieron otro 😳 12 victorias al hilo del Barça. ¿Llegan a 13? #barcelona #raphinha #cancelo #laliga"
+ },
+ "sources": [
+  "https://www.infobae.com/america/agencias/2026/12/19/cronica-del-fc-barcelona-real-sociedad-3-0/",
+  "https://www.laprensani.com/2026/12/19/deportes/3825733-barcelona-golea-real-sociedad-lider",
+  "https://24-horas.mx/dxt/barcelona-cierra-el-2026-como-lider-de-laliga-tras-golear-3-0-a-la-real-sociedad/",
+  "https://tribuna.com.mx/deportes/2026/12/19/barcelona-vence-a-la-real-sociedad-con-diez-jugadores-y-cierra-el-2026-como-lider-de-laliga_738111/",
+  "https://www.beinsports.com/es-us/football/la-liga/articles/todos-los-goles-barcelona-vs-real-sociedad-laliga-2026-12-19",
+  "verificado 2026-12-20 (Ciudad Juárez)"
+ ],
+ "scenes": [
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1240,
+   "s_": 0.84,
+   "say": "¡Se quedaron con diez… y metieron otro!",
+   "voz": "grito",
+   "fondo": "blaugrana",
+   "pose": "arriba",
+   "cara": "sorpresa",
+   "resalta": [
+    "diez",
+    "otro"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.25,
+     "pose": "encoger",
+     "cara": "duda",
+     "mira": [
+      0,
+      -1
+     ]
+    },
+    {
+     "s": 0,
+     "at": 0.6,
+     "pose": "baile",
+     "cara": "feliz",
+     "salto": 130,
+     "gira": 1
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.02
+    },
+    {
+     "s": 0,
+     "at": 0.6
+    }
+   ],
+   "graf": [
+    {
+     "k": "grande",
+     "t": "CON DIEZ…",
+     "y": 425,
+     "z": 205,
+     "c": "#FFFFFF",
+     "ya": true,
+     "r": 0
+    },
+    {
+     "k": "grande",
+     "t": "¡Y GOLEAN!",
+     "y": 600,
+     "z": 215,
+     "c": "#FFD23B",
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 0,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.9
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1240,
+   "s_": 0.84,
+   "say": "¡Barcelona, tres! ¡Real Sociedad… cero!",
+   "voz": [
+    "alegre",
+    "rapido"
+   ],
+   "fondo": "lima",
+   "pose": "senala",
+   "cara": "feliz",
+   "confeti": 40,
+   "resalta": [
+    "tres",
+    "cero",
+    "barcelona"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.1,
+     "salto": 35
+    },
+    {
+     "s": 1,
+     "at": 0.1,
+     "pose": "jarras",
+     "cara": "picaro"
+    },
+    {
+     "s": 1,
+     "at": 0.6,
+     "pose": "baile",
+     "cara": "feliz"
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.5
+    }
+   ],
+   "graf": [
+    {
+     "k": "grande",
+     "t": "3 - 0",
+     "z": 400,
+     "y": 520,
+     "c": "#FFFFFF",
+     "s": 0,
+     "at": 0.1,
+     "sub": "19 DE DICIEMBRE · LALIGA"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "corneta",
+     "s": 0,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1240,
+   "s_": 0.84,
+   "say": "Raphinha no dejó ni sentarse: ¡gol al minuto uno! ¡Y al cinco… otro, de tiro libre!",
+   "voz": [
+    "rapido",
+    "grito"
+   ],
+   "fondo": "fiesta",
+   "pose": "camara",
+   "cara": "picaro",
+   "resalta": [
+    "raphinha",
+    "uno",
+    "cinco",
+    "tiro",
+    "libre"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.35,
+     "pose": "sombrero",
+     "cara": "sorpresa"
+    },
+    {
+     "s": 0,
+     "at": 0.65,
+     "pose": "arriba",
+     "cara": "feliz",
+     "salto": 120
+    },
+    {
+     "s": 1,
+     "at": 0.15,
+     "pose": "senala_izq",
+     "cara": "bravo"
+    },
+    {
+     "s": 1,
+     "at": 0.5,
+     "pose": "baile",
+     "cara": "feliz",
+     "salto": 70
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.65
+    },
+    {
+     "s": 1,
+     "at": 0.2
+    }
+   ],
+   "graf": [
+    {
+     "k": "globo",
+     "t": "RAPHINHA",
+     "y": 430,
+     "z": 150,
+     "c": "#FFFFFF",
+     "s": 0,
+     "at": 0,
+     "rot": -0.04,
+     "hasta": {
+      "s": 0,
+      "at": 0.6
+     }
+    },
+    {
+     "k": "grande",
+     "t": "1'",
+     "z": 380,
+     "y": 520,
+     "c": "#C4F52B",
+     "s": 0,
+     "at": 0.6,
+     "sub": "¡GOOOL!",
+     "hasta": {
+      "s": 1,
+      "at": 0.12
+     }
+    },
+    {
+     "k": "grande",
+     "t": "5'",
+     "z": 380,
+     "y": 520,
+     "c": "#FFD23B",
+     "s": 1,
+     "at": 0.12,
+     "sub": "¡OTRO! DE TIRO LIBRE"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.9
+    },
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0.68,
+     "g": 0.5
+    },
+    {
+     "k": "patada",
+     "s": 1,
+     "at": 0.12,
+     "g": 0.9
+    },
+    {
+     "k": "ovacion",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1240,
+   "s_": 0.84,
+   "say": "Minuto treinta y ocho… ¡roja a Gerard Martín! Uy, uy, uy…",
+   "voz": [
+    "misterio",
+    "susto",
+    "misterio"
+   ],
+   "fondo": "noche",
+   "pose": "jarras",
+   "cara": "duda",
+   "resalta": [
+    "treinta",
+    "ocho",
+    "roja"
+   ],
+   "suda": true,
+   "acc": [
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "sombrero",
+     "cara": "sorpresa",
+     "salto": 60
+    },
+    {
+     "s": 2,
+     "at": 0,
+     "pose": "encoger",
+     "cara": "duda",
+     "mira": [
+      0,
+      -1
+     ],
+     "suda": true
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0
+    }
+   ],
+   "graf": [
+    {
+     "k": "cuenta",
+     "de": 5,
+     "a": 38,
+     "suf": "'",
+     "z": 330,
+     "y": 520,
+     "c": "#FFFFFF",
+     "dur": 0.8,
+     "s": 0,
+     "at": 0,
+     "hasta": {
+      "s": 1,
+      "at": 0
+     }
+    },
+    {
+     "k": "tarjeta",
+     "y": 540,
+     "s": 1,
+     "at": 0
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.7
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.7
+    },
+    {
+     "k": "silbato",
+     "s": 1,
+     "at": 0,
+     "g": 0.9
+    },
+    {
+     "k": "resbalon",
+     "s": 2,
+     "at": 0,
+     "g": 0.6
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1240,
+   "s_": 0.84,
+   "say": "¿Y quién sale de la banca? ¡Cancelo! ¡El de los lentes! ¡Y la clava desde afuera!",
+   "voz": [
+    "misterio",
+    "grito",
+    "alegre",
+    "grito"
+   ],
+   "fondo": "morado",
+   "pose": "camara",
+   "cara": "picaro",
+   "resalta": [
+    "banca",
+    "cancelo",
+    "lentes",
+    "clava"
+   ],
+   "acc": [
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "arriba",
+     "cara": "feliz",
+     "salto": 120
+    },
+    {
+     "s": 2,
+     "at": 0,
+     "pose": "lentes",
+     "cara": "picaro"
+    },
+    {
+     "s": 3,
+     "at": 0.1,
+     "pose": "baile",
+     "cara": "feliz",
+     "gira": 1,
+     "salto": 80
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0
+    },
+    {
+     "s": 3,
+     "at": 0.2
+    }
+   ],
+   "confeti": 40,
+   "graf": [
+    {
+     "k": "grande",
+     "t": "¿QUIÉN?",
+     "y": 520,
+     "z": 260,
+     "c": "#FFFFFF",
+     "s": 0,
+     "at": 0.1,
+     "hasta": {
+      "s": 1,
+      "at": 0
+     }
+    },
+    {
+     "k": "grande",
+     "t": "CANCELO",
+     "y": 500,
+     "z": 270,
+     "c": "#C4F52B",
+     "s": 1,
+     "at": 0,
+     "sub": "ENTRÓ AL MEDIO TIEMPO",
+     "hasta": {
+      "s": 3,
+      "at": 0
+     }
+    },
+    {
+     "k": "balones",
+     "n": 3,
+     "y": 540,
+     "s": 3,
+     "at": 0
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.6
+    },
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0,
+     "g": 0.8
+    },
+    {
+     "k": "pop",
+     "s": 2,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "patada",
+     "s": 3,
+     "at": 0.1,
+     "g": 1
+    },
+    {
+     "k": "ovacion",
+     "s": 3,
+     "at": 0.35,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1240,
+   "s_": 0.82,
+   "say": "¡Ya van doce al hilo! ¿Llegan a trece… o se les acaba la pila?",
+   "voz": [
+    "grito",
+    "alegre"
+   ],
+   "fondo": "blaugrana",
+   "pose": "baile",
+   "cara": "feliz",
+   "resalta": [
+    "doce",
+    "trece",
+    "pila"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.2,
+     "salto": 40
+    },
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "senala_izq",
+     "cara": "picaro"
+    },
+    {
+     "s": 1,
+     "at": 0.5,
+     "pose": "senala",
+     "cara": "duda"
+    },
+    {
+     "s": 1,
+     "at": 0.88,
+     "pose": "baile",
+     "cara": "feliz"
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.3
+    },
+    {
+     "s": 1,
+     "at": 0.5
+    }
+   ],
+   "graf": [
+    {
+     "k": "cuenta",
+     "de": 0,
+     "a": 12,
+     "z": 360,
+     "y": 530,
+     "c": "#FFD23B",
+     "dur": 0.6,
+     "s": 0,
+     "at": 0,
+     "sub": "VICTORIAS SEGUIDAS",
+     "hasta": {
+      "s": 1,
+      "at": 0
+     }
+    },
+    {
+     "k": "globo",
+     "t": "A) LLEGAN A 13",
+     "y": 440,
+     "z": 125,
+     "c": "#FFFFFF",
+     "s": 1,
+     "at": 0,
+     "rot": -0.03
+    },
+    {
+     "k": "globo",
+     "t": "B) SIN PILA",
+     "y": 640,
+     "z": 125,
+     "c": "#FFD23B",
+     "s": 1,
+     "at": 0.5,
+     "rot": 0.03
+    }
+   ],
+   "firma": {
+    "s": 1,
+    "at": 0.8
+   },
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.7
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.8
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.7
+    }
+   ]
+  }
+ ],
+ "nota": "12 victorias seguidas en todas las competiciones (8 en LaLiga). La roja sale al 38 en cuatro fuentes y al 39 en una ficha; Cancelo, 50 o 51: no se dice el minuto. No se menciona la ventaja sobre el Madrid porque juega hoy a la 1 pm."
+}

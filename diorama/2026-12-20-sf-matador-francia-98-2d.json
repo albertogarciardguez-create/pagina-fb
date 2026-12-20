@@ -1,0 +1,1786 @@
+{
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-2Hz",
+ "voice": "em_alex",
+ "speed": 1.17,
+ "pausaFrase": 0.18,
+ "pausaEscena": 0.2,
+ "inicio": 0.15,
+ "cola": 1.3,
+ "id": "2026-12-20-sf-matador-francia-98-2d",
+ "titulo": "El Matador y sus cuatro goles en Francia 98",
+ "kind": "leyenda",
+ "gancho": "Pelo largo, cinta…\n<em>y cuatro goles</em>",
+ "gancho_dur": 2.0,
+ "scenes": [
+  {
+   "say": "Pelo largo, cinta en la cabeza… y cuatro goles en un Mundial.",
+   "fondo": "porteria_frente",
+   "fondoOpc": {
+    "salta": 0.4
+   },
+   "resalta": [
+    "pelo",
+    "cinta",
+    "cuatro",
+    "goles",
+    "mundial"
+   ],
+   "cam": {
+    "x": 430,
+    "y": 1120,
+    "z": 1.2
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.3,
+     "cam": {
+      "x": 560,
+      "y": 1000,
+      "z": 1.02
+     },
+     "dur": 0.4
+    },
+    {
+     "s": 0,
+     "at": 0.68,
+     "cam": {
+      "x": 420,
+      "y": 1200,
+      "z": 1.75
+     },
+     "dur": 0.35
+    }
+   ],
+   "mus": "foso",
+   "props": [
+    {
+     "k": "balon",
+     "x": 250,
+     "y": 1340,
+     "radio": 27,
+     "sinPop": true,
+     "capa": "frente",
+     "gira": 8,
+     "hasta": {
+      "r": 0.75
+     },
+     "mov": {
+      "r": 0,
+      "x": 470,
+      "y": 1500,
+      "dur": 0.75,
+      "arco": 40,
+      "lineal": true
+     }
+    },
+    {
+     "k": "balon",
+     "x": 470,
+     "y": 1500,
+     "radio": 27,
+     "sinPop": true,
+     "capa": "frente",
+     "gira": 12,
+     "r": 0.75,
+     "mov": {
+      "r": 0.75,
+      "x": 930,
+      "y": 1010,
+      "dur": 0.95,
+      "arco": 260,
+      "s_": 0.75,
+      "lineal": true
+     }
+    },
+    {
+     "k": "polvo",
+     "x": 380,
+     "y": 1560,
+     "r": 0.6,
+     "radio": 120,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#3E8FD0",
+       "c2": "#1A1A1E",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#3E8FD0",
+      "pelo": {
+       "c": "#5A4632",
+       "e": "corto"
+      },
+      "piel": "#F0C3A0"
+     },
+     "id": "g",
+     "x": 690,
+     "y": 1430,
+     "esc": 0.86,
+     "z": -2,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "mira": [
+      -0.8,
+      0
+     ],
+     "acc": [
+      {
+       "r": 0.7,
+       "pose": {
+        "ai": [
+         2.7,
+         0.1
+        ],
+        "ad": [
+         2.6,
+         0.1
+        ],
+        "pi": [
+         0.3,
+         -0.3
+        ],
+        "pd": [
+         0.3,
+         -0.3
+        ],
+        "hy": -20
+       },
+       "cara": "asustado",
+       "mira": [
+        0,
+        -1
+       ],
+       "dur": 0.2
+      },
+      {
+       "r": 1.5,
+       "pose": "manos_cabeza",
+       "cara": "frustrado",
+       "mira": [
+        0.8,
+        -0.4
+       ],
+       "dur": 0.25
+      }
+     ]
+    },
+    {
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#D9A441",
+       "e": "melena"
+      },
+      "cinta": "#15151A",
+      "piel": "#D9A07A"
+     },
+     "id": "b",
+     "x": -60,
+     "y": 1560,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "r": 0,
+       "x": 330,
+       "corre": true,
+       "dur": 0.55
+      },
+      {
+       "r": 0.5,
+       "pose": {
+        "rot": -0.95,
+        "hy": -150,
+        "ai": [
+         -0.9,
+         -0.4
+        ],
+        "ad": [
+         1.2,
+         0.5
+        ],
+        "pi": [
+         0.35,
+         -1.5
+        ],
+        "pd": [
+         1.35,
+         0.05
+        ],
+        "hd": 0.35
+       },
+       "dur": 0.14
+      },
+      {
+       "r": 1.9,
+       "v": 0,
+       "pose": "celebrar",
+       "cara": "grito",
+       "dur": 0.35,
+       "salto": 60
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "patada",
+     "r": 0.75,
+     "s": 0,
+     "at": 0.22,
+     "g": 0.9
+    },
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.6
+    }
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Francia noventa y ocho. A Corea le metió dos… en diez minutos.",
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "porteriaX": 1150,
+    "puntoX": 3000
+   },
+   "trans": "corte",
+   "resalta": [
+    "francia",
+    "dos",
+    "diez"
+   ],
+   "cam": {
+    "x": 520,
+    "y": 1090,
+    "z": 1.2
+   },
+   "cam2": {
+    "x": 640,
+    "y": 1090,
+    "z": 1.25
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "marcador",
+     "x": 620,
+     "y": 800,
+     "local": "MÉXICO",
+     "visita": "COREA",
+     "gl": 1,
+     "gv": 1,
+     "min": "13 JUN 1998",
+     "cl": "#0B7A3B",
+     "cv": "#C8202B",
+     "capa": "frente",
+     "hasta": {
+      "s": 1,
+      "at": 0.3
+     }
+    },
+    {
+     "k": "marcador",
+     "x": 620,
+     "y": 800,
+     "local": "MÉXICO",
+     "visita": "COREA",
+     "gl": 2,
+     "gv": 1,
+     "min": "MINUTO 74",
+     "cl": "#0B7A3B",
+     "cv": "#C8202B",
+     "capa": "frente",
+     "s": 1,
+     "at": 0.3,
+     "hasta": {
+      "s": 1,
+      "at": 0.68
+     }
+    },
+    {
+     "k": "marcador",
+     "x": 620,
+     "y": 800,
+     "local": "MÉXICO",
+     "visita": "COREA",
+     "gl": 3,
+     "gv": 1,
+     "min": "MINUTO 84",
+     "cl": "#0B7A3B",
+     "cv": "#C8202B",
+     "capa": "frente",
+     "s": 1,
+     "at": 0.68
+    },
+    {
+     "k": "balon",
+     "x": 570,
+     "y": 1510,
+     "radio": 27,
+     "sinPop": true,
+     "capa": "frente",
+     "gira": 10,
+     "hasta": {
+      "s": 1,
+      "at": 0.5
+     },
+     "mov": {
+      "s": 1,
+      "at": 0.22,
+      "x": 1200,
+      "y": 1260,
+      "dur": 0.4,
+      "lineal": true
+     }
+    },
+    {
+     "k": "balon",
+     "x": 570,
+     "y": 1510,
+     "radio": 27,
+     "sinPop": true,
+     "capa": "frente",
+     "gira": 10,
+     "s": 1,
+     "at": 0.55,
+     "mov": {
+      "s": 1,
+      "at": 0.62,
+      "x": 1190,
+      "y": 1340,
+      "dur": 0.4,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#D9A441",
+       "e": "melena"
+      },
+      "cinta": "#15151A",
+      "piel": "#D9A07A"
+     },
+     "id": "b",
+     "x": 60,
+     "y": 1530,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0,
+       "x": 480,
+       "corre": true,
+       "dur": 1.5
+      },
+      {
+       "s": 1,
+       "at": 0,
+       "pose": "carrera_tiro",
+       "dur": 0.15
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "patear",
+       "dur": 0.1
+      },
+      {
+       "s": 1,
+       "at": 0.42,
+       "pose": "carrera_tiro",
+       "dur": 0.15
+      },
+      {
+       "s": 1,
+       "at": 0.6,
+       "pose": "patear",
+       "dur": 0.1
+      },
+      {
+       "s": 1,
+       "at": 0.85,
+       "v": 0,
+       "pose": "celebrar",
+       "cara": "grito",
+       "salto": 90,
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#C8202B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1B3F8F",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#15110F",
+       "e": "peinado"
+      },
+      "piel": "#E9C09A"
+     },
+     "id": "c",
+     "x": 860,
+     "y": 1470,
+     "z": -1,
+     "esc": 0.93,
+     "v": 0,
+     "pose": "relajado",
+     "cara": "preocupado",
+     "mira": [
+      -0.7,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "manos_cabeza",
+       "cara": "frustrado",
+       "dur": 0.15
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 1,
+     "at": 0.22,
+     "g": 0.9
+    },
+    {
+     "k": "ovacion",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.5
+    },
+    {
+     "k": "patada",
+     "s": 1,
+     "at": 0.62,
+     "g": 0.9
+    },
+    {
+     "k": "ovacion",
+     "s": 1,
+     "at": 0.7,
+     "g": 0.6
+    }
+   ],
+   "gap": 0.15
+  },
+  {
+   "say": "Luego, Holanda. Minuto dieciocho… y ya íbamos perdiendo dos a cero.",
+   "fondo": "sala",
+   "fondoOpc": {
+    "luz": "dia"
+   },
+   "trans": "corte",
+   "resalta": [
+    "holanda",
+    "dieciocho",
+    "dos",
+    "cero"
+   ],
+   "cam": {
+    "x": 570,
+    "y": 1120,
+    "z": 1.15
+   },
+   "cam2": {
+    "x": 570,
+    "y": 1100,
+    "z": 1.35
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "marcador",
+     "x": 570,
+     "y": 880,
+     "local": "MÉXICO",
+     "visita": "HOLANDA",
+     "gl": 0,
+     "gv": 2,
+     "min": "25 JUN 1998",
+     "cl": "#0B7A3B",
+     "cv": "#F07A1F",
+     "capa": "frente",
+     "s": 1,
+     "at": 0.1
+    }
+   ],
+   "actores": [
+    {
+     "id": "p",
+     "p": "ernesto",
+     "cambia": {
+      "ropa": {
+       "t": "playera",
+       "c": "#0B7A3B"
+      }
+     },
+     "x": 330,
+     "y": 1520,
+     "pose": "pie",
+     "cara": "preocupado",
+     "mira": [
+      0,
+      0.1
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "manos_cabeza",
+       "cara": "frustrado",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "n",
+     "p": "nino",
+     "x": 590,
+     "y": 1530,
+     "pose": "relajado",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.4,
+       "cara": "triste",
+       "pose": "encoger",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "l",
+     "p": "lucia",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#8A5AA8"
+      }
+     },
+     "x": 830,
+     "y": 1520,
+     "pose": "brazos_cruzados",
+     "cara": "preocupado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.5,
+       "cara": "asustado",
+       "pose": "manos_cabeza",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.8
+    }
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Peláez descuenta. Minuto noventa y cuatro… último pelotazo.",
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "luz": "noche",
+    "puntoX": 3000,
+    "porteriaX": 3000
+   },
+   "trans": "corte",
+   "resalta": [
+    "peláez",
+    "noventa",
+    "cuatro",
+    "último"
+   ],
+   "cam": {
+    "x": 420,
+    "y": 1100,
+    "z": 1.15
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.2,
+     "cam": {
+      "x": 760,
+      "y": 1120,
+      "z": 1.3
+     },
+     "dur": 0.9
+    }
+   ],
+   "mus": "foso",
+   "chips": [
+    {
+     "t": "94'",
+     "s": 1,
+     "at": 0.05,
+     "x": 540,
+     "y": 520,
+     "size": 150,
+     "lleno": true
+    }
+   ],
+   "props": [
+    {
+     "k": "marcador",
+     "x": 420,
+     "y": 840,
+     "local": "MÉXICO",
+     "visita": "HOLANDA",
+     "gl": 0,
+     "gv": 2,
+     "min": "SEGUNDO TIEMPO",
+     "cl": "#0B7A3B",
+     "cv": "#F07A1F",
+     "capa": "frente",
+     "hasta": {
+      "s": 0,
+      "at": 0.4
+     }
+    },
+    {
+     "k": "marcador",
+     "x": 420,
+     "y": 840,
+     "local": "MÉXICO",
+     "visita": "HOLANDA",
+     "gl": 1,
+     "gv": 2,
+     "min": "SEGUNDO TIEMPO",
+     "cl": "#0B7A3B",
+     "cv": "#F07A1F",
+     "capa": "frente",
+     "s": 0,
+     "at": 0.4,
+     "hasta": {
+      "s": 1,
+      "at": 0
+     }
+    },
+    {
+     "k": "balon",
+     "x": -160,
+     "y": 1120,
+     "radio": 27,
+     "sinPop": true,
+     "capa": "frente",
+     "gira": 9,
+     "mov": {
+      "s": 1,
+      "at": 0.1,
+      "x": 1120,
+      "y": 1330,
+      "dur": 1.9,
+      "arco": 330,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F07A1F",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#F07A1F",
+      "pelo": {
+       "c": "#B98A5A",
+       "e": "rapado"
+      },
+      "piel": "#F0C3A0",
+      "ancho": 1.1
+     },
+     "id": "h",
+     "x": 560,
+     "y": 1490,
+     "z": -1,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "preocupado",
+     "mira": [
+      -0.2,
+      -0.8
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "x": 1000,
+       "corre": true,
+       "dur": 1.7
+      }
+     ]
+    },
+    {
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#D9A441",
+       "e": "melena"
+      },
+      "cinta": "#15151A",
+      "piel": "#D9A07A"
+     },
+     "id": "b",
+     "x": 260,
+     "y": 1540,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "mira": [
+      0.6,
+      -0.5
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "x": 840,
+       "corre": true,
+       "dur": 1.7
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.7
+    },
+    {
+     "k": "latido",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.9
+    },
+    {
+     "k": "latido",
+     "s": 1,
+     "at": 0.75,
+     "g": 0.9
+    }
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "El defensa falla… él se barre… ¡y se la pica al portero!",
+   "gap": 0.45,
+   "fondo": "porteria_frente",
+   "fondoOpc": {
+    "salta": 0.2
+   },
+   "trans": "corte",
+   "resalta": [
+    "falla",
+    "barre",
+    "pica"
+   ],
+   "cam": {
+    "x": 480,
+    "y": 1120,
+    "z": 1.35
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.42,
+     "cam": {
+      "x": 420,
+      "y": 1320,
+      "z": 1.9
+     },
+     "dur": 0.5
+    },
+    {
+     "s": 1,
+     "at": 0.1,
+     "cam": {
+      "x": 560,
+      "y": 1060,
+      "z": 1.05
+     },
+     "dur": 0.3
+    }
+   ],
+   "mus": "foso",
+   "lento": {
+    "s": 0,
+    "at": 0.3,
+    "hasta": {
+     "s": 1,
+     "at": 0.2
+    }
+   },
+   "flash": {
+    "s": 1,
+    "at": 0.2
+   },
+   "props": [
+    {
+     "k": "balon",
+     "x": 120,
+     "y": 1180,
+     "radio": 27,
+     "sinPop": true,
+     "capa": "frente",
+     "gira": 6,
+     "hasta": {
+      "s": 1,
+      "at": 0.2
+     },
+     "mov": {
+      "s": 0,
+      "at": 0.05,
+      "x": 470,
+      "y": 1500,
+      "dur": 2.1,
+      "arco": 60,
+      "lineal": true
+     }
+    },
+    {
+     "k": "balon",
+     "x": 470,
+     "y": 1500,
+     "radio": 27,
+     "sinPop": true,
+     "capa": "frente",
+     "gira": 12,
+     "s": 1,
+     "at": 0.2,
+     "mov": {
+      "s": 1,
+      "at": 0.2,
+      "x": 930,
+      "y": 1010,
+      "dur": 1.2,
+      "arco": 300,
+      "s_": 0.75,
+      "lineal": true
+     }
+    },
+    {
+     "k": "polvo",
+     "x": 390,
+     "y": 1570,
+     "s": 0,
+     "at": 0.8,
+     "radio": 130,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#3E8FD0",
+       "c2": "#1A1A1E",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#3E8FD0",
+      "pelo": {
+       "c": "#5A4632",
+       "e": "corto"
+      },
+      "piel": "#F0C3A0"
+     },
+     "id": "g",
+     "x": 690,
+     "y": 1430,
+     "esc": 0.86,
+     "z": -2,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "mira": [
+      -0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.3,
+       "x": 640,
+       "dur": 0.8
+      },
+      {
+       "s": 1,
+       "at": 0.25,
+       "pose": {
+        "ai": [
+         2.7,
+         0.1
+        ],
+        "ad": [
+         2.6,
+         0.1
+        ],
+        "pi": [
+         0.3,
+         -0.3
+        ],
+        "pd": [
+         0.3,
+         -0.3
+        ],
+        "hy": -20
+       },
+       "cara": "asustado",
+       "mira": [
+        0,
+        -1
+       ],
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F07A1F",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#F07A1F",
+      "pelo": {
+       "c": "#B98A5A",
+       "e": "rapado"
+      },
+      "piel": "#F0C3A0",
+      "ancho": 1.1
+     },
+     "id": "h",
+     "x": 230,
+     "y": 1480,
+     "z": -1,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "preocupado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.08,
+       "pose": {
+        "ai": [
+         1.6,
+         0.3
+        ],
+        "ad": [
+         1.2,
+         0.4
+        ],
+        "pi": [
+         -0.4,
+         -0.3
+        ],
+        "pd": [
+         1.3,
+         0.2
+        ],
+        "lean": -0.2
+       },
+       "dur": 0.2,
+       "cara": "asustado"
+      },
+      {
+       "s": 0,
+       "at": 0.3,
+       "v": 0,
+       "pose": "manos_cabeza",
+       "cara": "frustrado",
+       "dur": 0.3
+      }
+     ]
+    },
+    {
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#D9A441",
+       "e": "melena"
+      },
+      "cinta": "#15151A",
+      "piel": "#D9A07A"
+     },
+     "id": "b",
+     "x": -40,
+     "y": 1560,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "x": 330,
+       "corre": true,
+       "dur": 1.3
+      },
+      {
+       "s": 0,
+       "at": 0.72,
+       "pose": {
+        "rot": -0.95,
+        "hy": -150,
+        "ai": [
+         -0.9,
+         -0.4
+        ],
+        "ad": [
+         1.2,
+         0.5
+        ],
+        "pi": [
+         0.35,
+         -1.5
+        ],
+        "pd": [
+         1.35,
+         0.05
+        ],
+        "hd": 0.35
+       },
+       "dur": 0.3
+      },
+      {
+       "s": 1,
+       "at": 1.0,
+       "v": 0,
+       "pose": "celebrar",
+       "cara": "grito",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "latido",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.8
+    },
+    {
+     "k": "latido",
+     "s": 0,
+     "at": 0.45,
+     "g": 0.9
+    },
+    {
+     "k": "patada",
+     "s": 1,
+     "at": 0.2,
+     "g": 1
+    },
+    {
+     "k": "ovacion",
+     "s": 1,
+     "at": 0.8,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "say": "¡Gol! ¡Dos a dos… y México, a octavos!",
+   "fondo": "porteria_frente",
+   "fondoOpc": {
+    "salta": 1
+   },
+   "trans": "corte",
+   "subY": 1600,
+   "resalta": [
+    "gol",
+    "dos",
+    "octavos"
+   ],
+   "cam": {
+    "x": 430,
+    "y": 1100,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 430,
+    "y": 1060,
+    "z": 1.45
+   },
+   "mus": "mayor",
+   "props": [
+    {
+     "k": "marcador",
+     "x": 430,
+     "y": 820,
+     "local": "MÉXICO",
+     "visita": "HOLANDA",
+     "gl": 2,
+     "gv": 2,
+     "min": "MINUTO 94",
+     "cl": "#0B7A3B",
+     "cv": "#F07A1F",
+     "capa": "frente"
+    },
+    {
+     "k": "balon",
+     "x": 930,
+     "y": 1440,
+     "radio": 27,
+     "sinPop": true,
+     "capa": "fondo"
+    }
+   ],
+   "actores": [
+    {
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#3E8FD0",
+       "c2": "#1A1A1E",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#3E8FD0",
+      "pelo": {
+       "c": "#5A4632",
+       "e": "corto"
+      },
+      "piel": "#F0C3A0"
+     },
+     "id": "g",
+     "x": 860,
+     "y": 1430,
+     "esc": 0.86,
+     "z": -2,
+     "pose": "sentado_piso",
+     "v": 1,
+     "dir": -1,
+     "cara": "triste"
+    },
+    {
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#D9A441",
+       "e": "melena"
+      },
+      "cinta": "#15151A",
+      "piel": "#D9A07A"
+     },
+     "id": "b",
+     "x": 330,
+     "y": 1550,
+     "pose": "celebrar",
+     "cara": "grito",
+     "acc": [
+      {
+       "r": 0,
+       "salto": 110
+      },
+      {
+       "r": 0.6,
+       "salto": 90
+      },
+      {
+       "r": 1.2,
+       "salto": 70
+      }
+     ]
+    },
+    {
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#C98E64"
+     },
+     "id": "c",
+     "x": 570,
+     "y": 1540,
+     "pose": "celebrar",
+     "cara": "muyfeliz",
+     "acc": [
+      {
+       "r": 0.2,
+       "salto": 80
+      },
+      {
+       "r": 0.9,
+       "salto": 60
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0,
+     "g": 0.9
+    }
+   ],
+   "gap": 0.2
+  },
+  {
+   "say": "Octavos: le mete otro a Alemania. Y en el último cuarto de hora… nos dieron la vuelta.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.5
+   },
+   "trans": "corte",
+   "resalta": [
+    "alemania",
+    "otro",
+    "último",
+    "vuelta"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.2
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1060,
+    "z": 1.45
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "marcador",
+     "x": 540,
+     "y": 900,
+     "local": "MÉXICO",
+     "visita": "ALEMANIA",
+     "gl": 1,
+     "gv": 0,
+     "min": "29 JUN 1998",
+     "cl": "#0B7A3B",
+     "cv": "#2A2A2E",
+     "capa": "frente",
+     "s": 0,
+     "at": 0.3,
+     "hasta": {
+      "s": 1,
+      "at": 0.45
+     }
+    },
+    {
+     "k": "marcador",
+     "x": 540,
+     "y": 900,
+     "local": "MÉXICO",
+     "visita": "ALEMANIA",
+     "gl": 1,
+     "gv": 1,
+     "min": "29 JUN 1998",
+     "cl": "#0B7A3B",
+     "cv": "#2A2A2E",
+     "capa": "frente",
+     "s": 1,
+     "at": 0.45,
+     "hasta": {
+      "s": 1,
+      "at": 0.75
+     }
+    },
+    {
+     "k": "marcador",
+     "x": 540,
+     "y": 900,
+     "local": "MÉXICO",
+     "visita": "ALEMANIA",
+     "gl": 1,
+     "gv": 2,
+     "min": "FINAL",
+     "cl": "#0B7A3B",
+     "cv": "#2A2A2E",
+     "capa": "frente",
+     "s": 1,
+     "at": 0.75
+    }
+   ],
+   "actores": [
+    {
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#D9A441",
+       "e": "melena"
+      },
+      "cinta": "#15151A",
+      "piel": "#D9A07A"
+     },
+     "id": "b",
+     "x": 370,
+     "y": 1510,
+     "pose": "celebrar",
+     "cara": "grito",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.3,
+       "salto": 90
+      },
+      {
+       "s": 1,
+       "at": 0.35,
+       "pose": "relajado",
+       "cara": "preocupado",
+       "mira": [
+        0.4,
+        -0.6
+       ],
+       "dur": 0.25
+      },
+      {
+       "s": 1,
+       "at": 0.75,
+       "pose": "manos_cabeza",
+       "cara": "triste",
+       "mira": [
+        0,
+        0.2
+       ],
+       "dur": 0.25
+      }
+     ]
+    },
+    {
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F4F4F0",
+       "c2": "#1A1A1E",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#F4F4F0",
+      "pelo": {
+       "c": "#D8B36A",
+       "e": "corto"
+      },
+      "piel": "#F0C3A0"
+     },
+     "id": "a",
+     "x": 730,
+     "y": 1510,
+     "pose": "relajado",
+     "cara": "frustrado",
+     "mira": [
+      -0.6,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.45,
+       "pose": "puno",
+       "cara": "feliz",
+       "dur": 0.2
+      },
+      {
+       "s": 1,
+       "at": 0.75,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "salto": 60,
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.5
+    },
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0.45,
+     "g": 0.7
+    },
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0.75,
+     "g": 0.9
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "say": "Cuatro goles en un Mundial. Pasaron veintiocho años… para que otro mexicano lo igualara: Julián Quiñones.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.3
+   },
+   "trans": "corte",
+   "subY": 300,
+   "resalta": [
+    "cuatro",
+    "veintiocho",
+    "igualara",
+    "quiñones"
+   ],
+   "cam": {
+    "x": 380,
+    "y": 1060,
+    "z": 1.7
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.1,
+     "cam": {
+      "x": 540,
+      "y": 1060,
+      "z": 1.2
+     },
+     "dur": 0.6
+    },
+    {
+     "s": 1,
+     "at": 0.72,
+     "cam": {
+      "x": 720,
+      "y": 1060,
+      "z": 1.7
+     },
+     "dur": 0.35
+    }
+   ],
+   "mus": "mayor",
+   "chips": [
+    {
+     "t": "FRANCIA 98 · 4 GOLES",
+     "s": 0,
+     "at": 0.1,
+     "x": 540,
+     "y": 1640,
+     "size": 48,
+     "lleno": true,
+     "hasta": {
+      "s": 1,
+      "at": 0.65
+     }
+    },
+    {
+     "t": "MUNDIAL 2026 · 4 GOLES",
+     "s": 1,
+     "at": 0.7,
+     "x": 540,
+     "y": 1640,
+     "size": 48,
+     "lleno": true,
+     "col": "#FFFFFF"
+    }
+   ],
+   "actores": [
+    {
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#D9A441",
+       "e": "melena"
+      },
+      "cinta": "#15151A",
+      "piel": "#D9A07A"
+     },
+     "id": "b",
+     "x": 360,
+     "y": 1500,
+     "pose": "brazos_cruzados",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.75,
+       "mira": [
+        0.8,
+        0
+       ],
+       "cara": "feliz"
+      }
+     ]
+    },
+    {
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#121014",
+       "e": "corto"
+      },
+      "piel": "#5E3D2A",
+      "ancho": 1.06
+     },
+     "id": "q",
+     "x": 1300,
+     "y": 1500,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.35,
+       "x": 720,
+       "dur": 1.3
+      },
+      {
+       "s": 1,
+       "at": 0.82,
+       "v": 0,
+       "pose": "puno",
+       "cara": "feliz",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.7
+    },
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.7,
+     "g": 0.8
+    }
+   ],
+   "gap": 0.15
+  },
+  {
+   "tipo": "cierre",
+   "say": "Luis Hernández: ¿el mejor delantero mexicano en un Mundial?",
+   "q": [
+    "¿El mejor delantero",
+    "mundialista del Tri?"
+   ],
+   "opts": [
+    "SÍ",
+    "NO"
+   ],
+   "mus": "mayor"
+  }
+ ],
+ "sources": [
+  "https://www.clarosports.com/futbol/seleccion-mexicana/la-fifa-recuerda-la-actuacion-del-matador-en-francia-98/",
+  "https://www.jornada.com.mx/1998/06/26/angustiosa.html",
+  "https://www.futboltotal.com.mx/copa-mundial-de-futbol-2018/seleccion-mexicana/el-gol-del-matador-hernandez-a-holanda-en-1998/",
+  "https://www.elfinanciero.com.mx/brasil/mexico-hizo-tambalear-a-holanda-hace-16-anos/",
+  "https://espndeportes.espn.com/futbol/partido/_/juegoId/198144",
+  "https://www.record.com.mx/historia/mexico-en-las-copas-del-mundo-francia-1998-tan-cerca-de-hacer-historia-2026060401200628366",
+  "https://abcnoticias.mx/deportes/2026/7/5/julian-quinones-primer-mexicano-con-goles-en-un-mundial-desde-francia-98-283444.html",
+  "https://www.milenio.com/futbol-internacional/mundial/julian-quinones-iguala-record-de-mexicanos-con-mas-goles-en-mundiales",
+  "https://www.goal.com/it/liste/luis-hernandez-messico-mondiali-che-fine-ha-fatto-tiktok-maradona/blt93dbc3a8f10e2f83 (melena y cinta)",
+  "verificado 2026-12-20 (Ciudad Juárez)"
+ ],
+ "nota": "Récord (jun 2026) dice «el único con cuatro»: quedó viejo, Quiñones lo igualó el 5 jul 2026. No se dice que México estaba eliminado antes del 94: con 4 puntos seguía arriba de Bélgica (3). Minutos del gol a Alemania (47/48) y de la remontada (74-76 y 86-87) varían: no se dicen.",
+ "post": "Pelo largo, cinta en la cabeza… y cuatro goles en un Mundial.\n\nFrancia 98. Luis «El Matador» Hernández le metió dos a Corea, le empató a Holanda al minuto 94 barriéndose, y puso a ganar a México contra Alemania en octavos. Nos dieron la vuelta en el último cuarto de hora.\n\nPasaron 28 años para que otro mexicano hiciera cuatro en un mismo Mundial: Julián Quiñones, en 2026.\n\n¿Es el Matador el mejor delantero mexicano en un Mundial, o ya hay otro?",
+ "hashtags": [
+  "#MatadorHernández",
+  "#SelecciónMexicana",
+  "#Francia98"
+ ],
+ "redes_textos": {
+  "facebook": "Pelo largo, cinta en la cabeza… y cuatro goles en un Mundial.\n\nFrancia 98. Luis «El Matador» Hernández le metió dos a Corea, le empató a Holanda al minuto 94 barriéndose, y puso a ganar a México contra Alemania en octavos. Nos dieron la vuelta en el último cuarto de hora.\n\nPasaron 28 años para que otro mexicano hiciera cuatro en un mismo Mundial: Julián Quiñones, en 2026.\n\n¿Es el Matador el mejor delantero mexicano en un Mundial, o ya hay otro?\n\n#MatadorHernández #SelecciónMexicana #Francia98",
+  "tiktok": "Cuatro goles en un Mundial, uno al 94 barriéndose 🇲🇽 ¿El Matador es el mejor delantero mexicano en un Mundial? #matadorhernandez #seleccionmexicana #francia98"
+ }
+}

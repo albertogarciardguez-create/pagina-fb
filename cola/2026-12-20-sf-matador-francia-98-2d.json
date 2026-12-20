@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-20-sf-matador-francia-98-2d",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-20-sf-matador-francia-98-2d.json",
+ "hora": "2026-12-20 16:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Leyenda 2D",
+ "serie": "Plan anterior",
+ "franquicia": "Plan anterior",
+ "personaje": "Matador (genérico)",
+ "tema": "Luis Hernández: cuatro goles en Francia 98",
+ "objetivo": "retención",
+ "puntaje_tema": 90,
+ "calidad": {
+  "total": 90,
+  "gancho": 18,
+  "retencion": 18,
+  "originalidad": 13,
+  "comico_emocional_o_informativo": 14,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9
+ },
+ "costo": "$0",
+ "experimento": "tercera leyenda con la misma receta: jugada en el segundo 0 y cámara lenta"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-20-sf-mascota-barca-con-diez",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-20-sf-mascota-barca-con-diez.json",
+ "hora": "2026-12-20 18:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Mascota",
+ "serie": "El Señor Fútbol",
+ "franquicia": "El Señor Fútbol",
+ "personaje": "El Señor Fútbol",
+ "tema": "El Barça gana 3-0 con diez y llega a 12 victorias seguidas",
+ "objetivo": "descubrimiento",
+ "puntaje_tema": 88,
+ "calidad": {
+  "total": 88,
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 13,
+  "comico_emocional_o_informativo": 14,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 8
+ },
+ "costo": "$0",
+ "experimento": "resultado contado en orden, como historia, con guiño al video de Cancelo"
+}

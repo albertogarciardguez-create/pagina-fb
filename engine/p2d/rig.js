@@ -176,6 +176,7 @@ function torso(g, sp, v, esp, dir) { const an = sp.ancho || 1, sw = M.sw * an * 
 function pelo(g, sp, r, fx, v, dir, capa, esp) { const c = sp.pelo.c, e = sp.pelo.e, rx = r * (0.93 - 0.08 * v);
   g.fillStyle = c;
   if (capa === 'atras') {
+    if (e === 'melena') { for (const m of [-1, 1]) { g.beginPath(); g.moveTo(m * rx * 0.55, -r * 0.5); g.quadraticCurveTo(m * (rx + 26), -r * 0.1, m * (rx + 20) - dir * v * 14, r * 1.2); g.quadraticCurveTo(m * (rx + 2) - dir * v * 18, r * 1.62, m * rx * 0.5 - dir * v * 22, r * 1.34); g.quadraticCurveTo(m * rx * 0.86, r * 0.9, m * rx * 0.72, r * 0.2); g.closePath(); g.fill(); } }
     if (e === 'largo') { g.beginPath(); g.moveTo(-rx - 8, -r * 0.2); g.quadraticCurveTo(-rx - 20, r * 1.3, -rx * 0.2 - dir * v * 30, r * 1.45); g.lineTo(rx * 0.2 - dir * v * 30, r * 1.45); g.quadraticCurveTo(rx + 20, r * 1.3, rx + 8, -r * 0.2); g.fill(); }
     if (e === 'coleta') { const bx = -dir * (v > 0.3 ? 1 : 0) * rx * 0.95; ell(g, bx, r * 0.15, 16, 40, c, -dir * 0.3); }
     if (e === 'rizado') { for (let k = 0; k < 9; k++) { const a = Math.PI * (0.9 + k * 0.15); circ(g, Math.cos(a) * rx * 1.02, Math.sin(a) * r * 1.0 - r * 0.05, r * 0.3, c); } }
@@ -188,7 +189,7 @@ function pelo(g, sp, r, fx, v, dir, capa, esp) { const c = sp.pelo.c, e = sp.pel
   g.beginPath(); g.moveTo(-rx - 2 + off, -r * 0.05);
   g.bezierCurveTo(-rx - 4 + off, -r * 1.25 * top - r * 0.1, rx + 4 + off, -r * 1.25 * top - r * 0.1, rx + 2 + off, -r * 0.05);
   if (e === 'peinado') { g.quadraticCurveTo(rx * 0.2 + fx, -r * 0.55, -rx * 0.2 + fx, -r * 0.62); g.quadraticCurveTo(-rx * 0.6 + fx, -r * 0.35, -rx - 2 + off, -r * 0.05); }
-  else if (e === 'largo' || e === 'coleta') { g.quadraticCurveTo(rx * 0.3 + fx, -r * 0.75, fx - rx * 0.1, -r * 0.55); g.quadraticCurveTo(-rx * 0.5 + fx, -r * 0.7, -rx - 2 + off, -r * 0.05); }
+  else if (e === 'largo' || e === 'melena' || e === 'coleta') { g.quadraticCurveTo(rx * 0.3 + fx, -r * 0.75, fx - rx * 0.1, -r * 0.55); g.quadraticCurveTo(-rx * 0.5 + fx, -r * 0.7, -rx - 2 + off, -r * 0.05); }
   else if (e === 'rizado') { g.quadraticCurveTo(fx, -r * 0.5, -rx - 2 + off, -r * 0.05); }
   else { g.quadraticCurveTo(fx, -r * 0.72, -rx - 2 + off, -r * 0.05); }
   g.fill();
@@ -306,6 +307,7 @@ P2.objetoMano = function (g, k, t, dir) {
   else if (k === 'libreta') { g.save(); g.rotate(-0.12 * dir); rect2(g, -34, -52, 68, 84, '#2E5E4E'); g.fillStyle = '#FBF7EA'; g.fillRect(-27, -45, 54, 70); for (let j = 0; j < 5; j++) seg(g, -20, -34 + j * 12, 18 - (j % 2) * 10, -34 + j * 12, 3, '#7A8490'); g.restore(); }  // Don Chuy
   else if (k === 'pinzas') { seg(g, 0, 0, 26 * dir, -78, 7, '#C9CED6'); seg(g, 0, 0, 10 * dir, -84, 7, '#9AA1AD'); }  // Memo
   else if (k === 'taco') { g.save(); g.translate(2 * dir, 10); g.rotate(0.5 * dir); g.scale(dir * 1.25, 1.25); zapatoF(g, '#3BA9FF'); g.restore(); }  // el otro taco de Toño, en la mano
+  else if (k === 'servilletas') { g.save(); g.translate(0, 8); g.rotate(0.12 * dir); rect2(g, -46, -14, 92, 78, '#C4F52B'); rect2(g, -40, -26, 80, 46, '#FFFFFF'); for (let q = 0; q < 3; q++) rect2(g, -40, -16 + q * 11, 80, 3, '#D8D3C6'); g.fillStyle = '#111111'; g.font = '800 14px MB'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.save(); g.scale(dir < 0 ? 1 : 1, 1); g.fillText('SERVILLETAS', 0, 44); g.restore(); g.restore(); }  // paquete de servilletas (20 dic)
   else if (k === 'zapato_dorado') { g.save(); g.translate(2 * dir, -30); g.rotate(-1.5 * dir); g.scale(dir * 1.1, -1.1); zapatoF(g, '#F2B92E'); g.restore(); }  // Brayan: el taco como teléfono (16 dic)
   else if (k === 'tacos_colgados') { g.save(); const m = Math.sin(t * 4) * 0.12; for (const [s1, dy] of [[-1, 96], [1, 122]]) { g.save(); g.rotate(m * s1 + s1 * 0.16); seg(g, 0, 0, 0, dy - 34, 4, '#F4F1EA'); g.translate(-8, dy); g.rotate(0.5 * s1); g.scale(1.25, 1.25); zapatoF(g, '#F2B92E'); g.restore(); } g.restore(); }  // prenda de Don Chuy (16 dic)
   else if (k === 'taza') { g.fillStyle = '#F4F1EA'; g.beginPath(); g.roundRect(-14, -30, 28, 34, 5); g.fill(); }
