@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-20-ir-rosa-que-nadie-regaba",
+ "pagina": "impulsoreal",
+ "motor": "plastilina",
+ "historia": "plastilina/2026-12-20-ir-rosa-que-nadie-regaba.json",
+ "hora": "2026-12-20 19:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel plastilina 3D",
+ "serie": "Historias que nos hacen reflexionar",
+ "modelo": "B cortometraje",
+ "tema": "La rosa que nadie regaba: lo que dejas de cuidar se va sin hacer ruido (historia original)",
+ "titulo": "La rosa que nadie regaba: así se va la gente sin hacer ruido #Shorts",
+ "texto": "Nadie la arrancó… solo dejaron de regarla.\n\nCuando llegó a la casa, todos cuidaban la rosa. Un lunes hubo prisa: «mañana la riego». Mañana se volvió una semana, y luego un mes. Nadie peleó, nadie le hizo daño. Por eso nadie se dio cuenta.\n\nCon la gente pasa igual. Casi nunca es un portazo: es un «luego te marco» que se fue quedando.\n\nEn la historia, los pétalos no vuelven. Pero al pie del tallo sale un brote.\n\n¿A quién dejaste de regar: a tu familia o a tus amigos?\n\nHistoria original en animación de plastilina 3D, con voz generada con IA.\n\n#Reflexion #Familia #Historias",
+ "redes_textos": {
+  "tiktok": "Nadie la arrancó… solo dejaron de regarla. Así se va también la gente. ¿A quién dejaste de regar? #Reflexion #Familia #Historias",
+  "youtube": {
+   "titulo": "La rosa que nadie regaba: así se va la gente sin hacer ruido #Shorts",
+   "descripcion": "Nadie la arrancó. Solo dejaron de regarla. Una historia original sobre lo que se pierde por un «mañana» y un «luego te marco».\n\nAnimación de plastilina 3D con voz generada con IA.\n\n#Reflexion #Familia #Historias"
+  }
+ },
+ "gancho": "Nadie la arrancó… solo dejaron de regarla.",
+ "duracion_s": 48,
+ "estilo": "plastilina 3D, cuento original",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 13,
+  "valor": 13,
+  "interaccion": 10,
+  "audiovisual": 9,
+  "monetizable": 8,
+  "total": 88,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "plastilina, objeto como protagonista",
+ "solo_render": true
+}

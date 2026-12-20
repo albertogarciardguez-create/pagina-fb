@@ -1,0 +1,824 @@
+{
+ "id": "2026-12-20-ir-viaje-que-no-existe",
+ "persona": "ella",
+ "titulo": "Pagaste un viaje que no existe",
+ "categoria": "Actualidad explicada",
+ "edge_voz": "es-MX-DaliaNeural",
+ "rate": "+14%",
+ "edge_tono": "+0Hz",
+ "cola": 1.1,
+ "scenes": [
+  {
+   "say": "Pagaste tus vacaciones… y en el hotel no saben quién eres.",
+   "fondo": [
+    "#CFEAF2",
+    "#1F8FA8"
+   ],
+   "rayos": true,
+   "x": 215,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.4,
+     "t": "PAGASTE TU VIAJE…\nY NO EXISTE",
+     "x": 540,
+     "y": -1350,
+     "tam": 112,
+     "rot": -0.03,
+     "c": "#F8C53A"
+    },
+    {
+     "k": "hotel",
+     "r": -0.2,
+     "x": 760,
+     "y": 0,
+     "esc": 1.35,
+     "t": "HOTEL",
+     "l": "SIN RESERVA",
+     "lAt": {
+      "p": "no",
+      "d": -0.1
+     },
+     "tl": 60
+    },
+    {
+     "k": "maleta",
+     "r": -0.1,
+     "x": 480,
+     "y": -10,
+     "esc": 0.95
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "abre_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "dur": 0.3
+    },
+    {
+     "p": "no",
+     "d": -0.05,
+     "g": "encoge",
+     "cara": "sorpresa",
+     "yaw": 0.5
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 565,
+     "y": 930,
+     "z": 1.05,
+     "p": "no",
+     "d": -0.1,
+     "dur": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "r": 0.05,
+     "g": 1
+    },
+    {
+     "k": "sello",
+     "p": "no",
+     "d": 0,
+     "g": 1
+    }
+   ]
+  },
+  {
+   "say": "La Profeco lo volvió a advertir ayer: cada temporada aparecen supuestas agencias con paquetes baratísimos en internet.",
+   "fondo": [
+    "#F4EAD5",
+    "#F8C53A"
+   ],
+   "x": 205,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "dia",
+     "r": 0.05,
+     "x": 620,
+     "y": -1190,
+     "esc": 0.8,
+     "de": "19",
+     "hasta": {
+      "p": "paquetes",
+      "d": -0.2
+     }
+    },
+    {
+     "k": "cartel",
+     "p": "Profeco",
+     "d": -0.1,
+     "t": "PROFECO",
+     "l": "AVISO DEL 19 DE DICIEMBRE",
+     "x": 745,
+     "y": -860,
+     "w": 540,
+     "h": 200,
+     "tam": 104,
+     "tl": 28,
+     "hasta": {
+      "p": "paquetes",
+      "d": -0.2
+     }
+    },
+    {
+     "k": "playa",
+     "p": "paquetes",
+     "d": -0.2,
+     "x": 715,
+     "y": -1060,
+     "esc": 1.0,
+     "precio": "-70 %"
+    },
+    {
+     "k": "playa",
+     "p": "baratísimos",
+     "d": 0,
+     "x": 720,
+     "y": -560,
+     "esc": 0.86,
+     "rot": 0.06,
+     "precio": "¡HOY!"
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "abre_der",
+     "cara": "serio",
+     "yaw": 0.8,
+     "dur": 0.3
+    },
+    {
+     "p": "cada",
+     "d": 0,
+     "g": "para",
+     "cara": "enfasis",
+     "yaw": 0.3
+    },
+    {
+     "p": "paquetes",
+     "d": 0,
+     "g": "senala_der",
+     "cara": "picaro",
+     "yaw": 0.85
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 565,
+     "y": 930,
+     "z": 1.04,
+     "p": "paquetes",
+     "d": -0.1,
+     "dur": 0.4
+    }
+   ],
+   "fuente": "Aviso de Profeco, 19 dic 2026 · imágenes de ejemplo",
+   "sfx": [
+    {
+     "k": "papel",
+     "r": 0.1,
+     "g": 1
+    },
+    {
+     "k": "pop",
+     "p": "Profeco",
+     "d": 0,
+     "g": 1
+    },
+    {
+     "k": "papel",
+     "p": "paquetes",
+     "d": -0.1,
+     "g": 1
+    },
+    {
+     "k": "papel",
+     "p": "baratísimos",
+     "d": 0,
+     "g": 1
+    }
+   ]
+  },
+  {
+   "say": "Tres señales: un precio increíble, prisa para que deposites… y una cuenta a nombre de una persona, no de una empresa.",
+   "fondo": [
+    "#F4EAD5",
+    "#F08A7C"
+   ],
+   "x": 205,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "telefono",
+     "r": 0.05,
+     "x": 750,
+     "y": -760,
+     "esc": 1.45,
+     "cab": "VIAJES",
+     "msj": [
+      {
+       "t": "Playa por $1,999",
+       "p": "precio",
+       "d": -0.1,
+       "tam": 32
+      },
+      {
+       "t": "Deposita YA,\nes el último",
+       "p": "prisa",
+       "d": -0.1,
+       "tam": 36,
+       "c": "#F8C53A"
+      },
+      {
+       "t": "¿Y la empresa?",
+       "yo": true,
+       "p": "cuenta",
+       "d": -0.1,
+       "tam": 34
+      },
+      {
+       "t": "A nombre de\nJuan P.",
+       "p": "persona",
+       "d": -0.2,
+       "tam": 36,
+       "c": "#F08A7C"
+      }
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "para",
+     "cara": "serio",
+     "yaw": 0.2,
+     "dur": 0.3
+    },
+    {
+     "p": "precio",
+     "d": 0,
+     "g": "abre_der",
+     "cara": "feliz",
+     "yaw": 0.8
+    },
+    {
+     "p": "prisa",
+     "d": 0,
+     "g": "senala_der",
+     "cara": "preocupado",
+     "yaw": 0.85
+    },
+    {
+     "p": "persona",
+     "d": -0.1,
+     "g": "encoge",
+     "cara": "duda",
+     "yaw": 0.4
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 570,
+     "y": 920,
+     "z": 1.06,
+     "p": "cuenta",
+     "d": -0.1,
+     "dur": 0.4
+    }
+   ],
+   "fuente": "Situación de ejemplo · señales: Profeco y MVS Noticias",
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "precio",
+     "d": 0,
+     "g": 1
+    },
+    {
+     "k": "pop",
+     "p": "prisa",
+     "d": 0,
+     "g": 1
+    },
+    {
+     "k": "pop",
+     "p": "cuenta",
+     "d": 0,
+     "g": 1
+    },
+    {
+     "k": "golpe",
+     "p": "persona",
+     "d": 0,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Y ojo: salir primero en el buscador no significa que sea confiable. Ese lugar también se compra.",
+   "fondo": [
+    "#F4EAD5",
+    "#A9B8E8"
+   ],
+   "x": 205,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "buscador",
+     "r": 0.05,
+     "x": 748,
+     "y": -780,
+     "esc": 1.02,
+     "q": "viaje a la playa",
+     "res": [
+      {
+       "t": "Viajes Increíbles",
+       "l": "Últimos lugares, aparta hoy",
+       "r": 0.25,
+       "anuncio": {
+        "p": "compra",
+        "d": -0.35
+       }
+      },
+      {
+       "t": "Agencia del Centro",
+       "l": "Sucursal, teléfono y contrato",
+       "r": 0.4
+      },
+      {
+       "t": "Hotel, sitio oficial",
+       "l": "Reserva directa",
+       "r": 0.55
+      }
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "cadera",
+     "cara": "enfasis",
+     "yaw": 0.6,
+     "dur": 0.3
+    },
+    {
+     "p": "confiable",
+     "d": 0,
+     "g": "cadera",
+     "cara": "serio",
+     "yaw": 0.3
+    },
+    {
+     "p": "compra",
+     "d": -0.2,
+     "g": "cadera",
+     "cara": "picaro",
+     "yaw": 0.85
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 570,
+     "y": 915,
+     "z": 1.07,
+     "p": "compra",
+     "d": -0.35,
+     "dur": 0.3
+    }
+   ],
+   "fuente": "Titular de Profeco en MVS Noticias · nombres ficticios",
+   "sfx": [
+    {
+     "k": "papel",
+     "r": 0.1,
+     "g": 1
+    },
+    {
+     "k": "tick",
+     "p": "primero",
+     "d": 0,
+     "g": 1
+    },
+    {
+     "k": "sello",
+     "p": "compra",
+     "d": -0.2,
+     "g": 1
+    }
+   ]
+  },
+  {
+   "say": "Antes de pagar: uno, busca la agencia en el Registro Nacional de Turismo. Dos, revisa sus quejas en el Buró Comercial. Y tres, llama tú al hotel y pregunta por tu reserva.",
+   "fondo": [
+    "#F4EAD5",
+    "#8FD0A8"
+   ],
+   "x": 180,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0.05,
+     "t": "ANTES DE PAGAR",
+     "x": 540,
+     "y": -1330,
+     "tam": 120,
+     "linea": 0,
+     "c": "#F8C53A"
+    },
+    {
+     "k": "pasos",
+     "r": 0,
+     "x": 718,
+     "y": -1060,
+     "w": 630,
+     "items": [
+      {
+       "t": "Registro de\nTurismo",
+       "l": "rnt.sectur.gob.mx",
+       "p": "uno",
+       "d": -0.1,
+       "tam": 50
+      },
+      {
+       "t": "Buró Comercial",
+       "l": "burocomercial.profeco.gob.mx",
+       "p": "Dos",
+       "d": -0.1,
+       "tam": 58,
+       "tl": 25
+      },
+      {
+       "t": "Llama al hotel",
+       "l": "con el número oficial",
+       "p": "tres",
+       "d": -0.1,
+       "tam": 60
+      }
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "para",
+     "cara": "feliz",
+     "yaw": 0.3,
+     "dur": 0.3
+    },
+    {
+     "p": "uno",
+     "d": 0,
+     "g": "cadera",
+     "cara": "enfasis",
+     "yaw": 0.7
+    },
+    {
+     "p": "Dos",
+     "d": 0,
+     "g": "cadera",
+     "cara": "neutral",
+     "yaw": 0.8
+    },
+    {
+     "p": "tres",
+     "d": 0,
+     "g": "cadera",
+     "cara": "feliz",
+     "yaw": 0.7
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "fuente": "Recomendaciones de Profeco",
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "uno",
+     "d": 0,
+     "g": 1
+    },
+    {
+     "k": "pop",
+     "p": "Dos",
+     "d": 0,
+     "g": 1
+    },
+    {
+     "k": "pop",
+     "p": "tres",
+     "d": 0,
+     "g": 1
+    },
+    {
+     "k": "campana",
+     "p": "reserva",
+     "d": 0,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Si ya te pasó, guarda capturas y comprobantes, y marca a Profeco. Si la agencia no existe, denuncia ante el Ministerio Público.",
+   "fondo": [
+    "#F4EAD5",
+    "#FFB066"
+   ],
+   "x": 205,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0.05,
+     "t": "SI YA TE PASÓ",
+     "x": 540,
+     "y": -1330,
+     "tam": 120,
+     "linea": 0,
+     "c": "#F8C53A"
+    },
+    {
+     "k": "solicitud",
+     "p": "capturas",
+     "d": -0.2,
+     "x": 720,
+     "y": -800,
+     "esc": 1.2,
+     "t": "COMPROBANTE",
+     "tam": 48,
+     "hasta": {
+      "p": "marca",
+      "d": -0.1
+     }
+    },
+    {
+     "k": "cartel",
+     "p": "marca",
+     "d": -0.1,
+     "t": "800 468 8722",
+     "l": "TELÉFONO DEL CONSUMIDOR",
+     "x": 738,
+     "y": -960,
+     "w": 580,
+     "h": 210,
+     "tam": 94,
+     "tl": 30,
+     "c": "#2E9E5F"
+    },
+    {
+     "k": "cartel",
+     "p": "denuncia",
+     "d": -0.15,
+     "t": "DENUNCIA",
+     "l": "MINISTERIO PÚBLICO",
+     "x": 735,
+     "y": -640,
+     "w": 560,
+     "h": 210,
+     "tam": 104,
+     "tl": 34,
+     "c": "#D8392B"
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "junta",
+     "cara": "preocupado",
+     "yaw": 0.4,
+     "dur": 0.3
+    },
+    {
+     "p": "capturas",
+     "d": 0,
+     "g": "abre_der",
+     "cara": "serio",
+     "yaw": 0.8
+    },
+    {
+     "p": "marca",
+     "d": 0,
+     "g": "cadera",
+     "cara": "enfasis",
+     "yaw": 0.6
+    },
+    {
+     "p": "denuncia",
+     "d": 0,
+     "g": "cadera",
+     "cara": "serio",
+     "yaw": 0.8
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.03,
+     "p": "marca",
+     "d": -0.1,
+     "dur": 0.4
+    }
+   ],
+   "fuente": "El aviso no dice cuántos casos van este año",
+   "sfx": [
+    {
+     "k": "papel",
+     "p": "capturas",
+     "d": 0,
+     "g": 1
+    },
+    {
+     "k": "pop",
+     "p": "marca",
+     "d": 0,
+     "g": 1
+    },
+    {
+     "k": "sello",
+     "p": "denuncia",
+     "d": 0,
+     "g": 1
+    }
+   ]
+  },
+  {
+   "say": "Y a ti, ¿alguna vez te vendieron algo que no existía?",
+   "fondo": [
+    "#FFE3B8",
+    "#FF6B00"
+   ],
+   "rayos": true,
+   "x": 540,
+   "mus": "mayor",
+   "marca": true,
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0,
+     "t": "¿TE VENDIERON ALGO\nQUE NO EXISTÍA?",
+     "x": 540,
+     "y": -1345,
+     "tam": 104,
+     "c": "#F8C53A"
+    },
+    {
+     "k": "maleta",
+     "r": 0.05,
+     "x": 880,
+     "y": -10,
+     "esc": 1.0
+    },
+    {
+     "k": "cartel",
+     "p": "vendieron",
+     "d": 0,
+     "t": "SÍ",
+     "x": 190,
+     "y": -960,
+     "w": 250,
+     "h": 150,
+     "tam": 92,
+     "c": "#2E9E5F",
+     "capa": "frente"
+    },
+    {
+     "k": "cartel",
+     "p": "existía",
+     "d": -0.1,
+     "t": "NO",
+     "x": 890,
+     "y": -960,
+     "w": 250,
+     "h": 150,
+     "tam": 92,
+     "c": "#D8392B",
+     "capa": "frente"
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "camara",
+     "cara": "picaro",
+     "yaw": 0,
+     "dur": 0.3
+    },
+    {
+     "p": "vendieron",
+     "d": 0,
+     "g": "abre_izq",
+     "cara": "feliz",
+     "yaw": -0.5
+    },
+    {
+     "p": "existía",
+     "d": -0.1,
+     "g": "abre",
+     "cara": "duda",
+     "yaw": 0.2
+    },
+    {
+     "p": "existía",
+     "d": 0.7,
+     "g": "cadera",
+     "cara": "picaro",
+     "yaw": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 925,
+     "z": 1.06
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "vendieron",
+     "d": -0.2,
+     "dur": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "vendieron",
+     "d": 0,
+     "g": 1
+    },
+    {
+     "k": "pop",
+     "p": "existía",
+     "d": 0,
+     "g": 1
+    },
+    {
+     "k": "campana",
+     "p": "existía",
+     "d": 0.4,
+     "g": 0.5
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#Profeco",
+  "#Vacaciones",
+  "#TuDinero"
+ ],
+ "sources": [
+  "https://www.cronica.com.mx/nacional/2026/12/19/planeas-viajar-en-navidad-profeco-alerta-por-paquetes-turisticos-demasiado-baratos/",
+  "https://lineadirectaportal.com/mexico/viajaras-en-navidad-profeco-alerta-por-agencias-falsas-y-paquetes-baratos-2026-12-19__1753722",
+  "https://superchannel12.com/nacional/profeco-alerta-sobre-fraudes-en-paquetes-turisticos-en-vacaciones-decembrinas-713604",
+  "https://mvsnoticias.com/entrevistas/2026/12/9/montaviajes-en-mexico-que-son-y-como-evitar-fraudes-estas-vacaciones-756309.html"
+ ],
+ "post": "Pagaste tus vacaciones… y en el hotel no saben quién eres.\n\nProfeco lo advirtió ayer, 19 de diciembre: cada temporada aparecen supuestas agencias que ofrecen paquetes muy baratos en internet y redes sociales.\n\nTres señales para desconfiar:\n• Un precio muy por debajo del mercado.\n• Prisa para que deposites «porque se acaba».\n• Una cuenta a nombre de una persona y no de una empresa.\n\nSalir primero en el buscador no es garantía: ese lugar también se paga.\n\nAntes de pagar:\n1. Busca la agencia en el Registro Nacional de Turismo (rnt.sectur.gob.mx).\n2. Revisa sus quejas en el Buró Comercial de Profeco (burocomercial.profeco.gob.mx).\n3. Llama tú al hotel, con su número oficial, y pregunta por tu reserva.\n\nSi ya te pasó: guarda capturas, contrato y comprobantes, y marca al Teléfono del Consumidor, 800 468 8722. Si la agencia no existe, eso se denuncia ante el Ministerio Público.\n\nLo que no se sabe: el aviso no dice cuántos casos van este año.\n\n¿Alguna vez te vendieron algo que no existía?\n\nInformación general, no es asesoría legal. Ilustración animada con situaciones de ejemplo y voz generada con IA.",
+ "redes_textos": {
+  "tiktok": "Pagaste tus vacaciones y en el hotel no saben quién eres. Tres señales para detectar un viaje falso. ¿Te ha pasado? #Profeco #Vacaciones #TuDinero",
+  "youtube": {
+   "titulo": "Cómo saber si una agencia de viajes es falsa antes de pagar #Shorts",
+   "descripcion": "Profeco volvió a advertir el 19 de diciembre de 2026 sobre supuestas agencias con paquetes muy baratos. Tres señales para desconfiar, tres pasos antes de pagar y qué hacer si ya te pasó.\n\nFuentes: Profeco, Crónica, Línea Directa, Super Channel 12 y MVS Noticias. Voz generada con IA.\n\n#Profeco #Vacaciones #TuDinero"
+  }
+ }
+}

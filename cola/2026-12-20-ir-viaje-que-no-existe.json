@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-20-ir-viaje-que-no-existe",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-20-ir-viaje-que-no-existe.json",
+ "hora": "2026-12-20 16:00",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic, noticia explicada",
+ "serie": "Actualidad explicada",
+ "modelo": "C conocimiento práctico",
+ "tema": "Aviso de Profeco (19 dic) sobre agencias de viajes falsas: señales, pasos antes de pagar y qué hacer",
+ "titulo": "Cómo saber si una agencia de viajes es falsa antes de pagar #Shorts",
+ "texto": "Pagaste tus vacaciones… y en el hotel no saben quién eres.\n\nProfeco lo advirtió ayer, 19 de diciembre: cada temporada aparecen supuestas agencias que ofrecen paquetes muy baratos en internet y redes sociales.\n\nTres señales para desconfiar:\n• Un precio muy por debajo del mercado.\n• Prisa para que deposites «porque se acaba».\n• Una cuenta a nombre de una persona y no de una empresa.\n\nSalir primero en el buscador no es garantía: ese lugar también se paga.\n\nAntes de pagar:\n1. Busca la agencia en el Registro Nacional de Turismo (rnt.sectur.gob.mx).\n2. Revisa sus quejas en el Buró Comercial de Profeco (burocomercial.profeco.gob.mx).\n3. Llama tú al hotel, con su número oficial, y pregunta por tu reserva.\n\nSi ya te pasó: guarda capturas, contrato y comprobantes, y marca al Teléfono del Consumidor, 800 468 8722. Si la agencia no existe, eso se denuncia ante el Ministerio Público.\n\nLo que no se sabe: el aviso no dice cuántos casos van este año.\n\n¿Alguna vez te vendieron algo que no existía?\n\nInformación general, no es asesoría legal. Ilustración animada con situaciones de ejemplo y voz generada con IA.\n\n#Profeco #Vacaciones #TuDinero",
+ "redes_textos": {
+  "tiktok": "Pagaste tus vacaciones y en el hotel no saben quién eres. Tres señales para detectar un viaje falso. ¿Te ha pasado? #Profeco #Vacaciones #TuDinero",
+  "youtube": {
+   "titulo": "Cómo saber si una agencia de viajes es falsa antes de pagar #Shorts",
+   "descripcion": "Profeco volvió a advertir el 19 de diciembre de 2026 sobre supuestas agencias con paquetes muy baratos. Tres señales para desconfiar, tres pasos antes de pagar y qué hacer si ya te pasó.\n\nFuentes: Profeco, Crónica, Línea Directa, Super Channel 12 y MVS Noticias. Voz generada con IA.\n\n#Profeco #Vacaciones #TuDinero"
+  }
+ },
+ "gancho": "Pagaste tus vacaciones… y en el hotel no saben quién eres.",
+ "duracion_s": 45,
+ "estilo": "cómic, presentadora",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 12,
+  "valor": 15,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 89,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "noticia práctica que abre con la víctima y no con la institución",
+ "solo_render": true
+}

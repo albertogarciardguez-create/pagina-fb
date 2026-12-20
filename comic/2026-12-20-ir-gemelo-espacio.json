@@ -1,0 +1,1110 @@
+{
+ "id": "2026-12-20-ir-gemelo-espacio",
+ "titulo": "El gemelo que se fue un año al espacio",
+ "categoria": "Historias que parecen inventadas",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+18%",
+ "edge_tono": "+0Hz",
+ "cola": 1.2,
+ "scenes": [
+  {
+   "say": "Se fue un año al espacio… y regresó distinto a su gemelo.",
+   "fondo": [
+    "#CFE0F0",
+    "#1E2450"
+   ],
+   "rayos": true,
+   "x": 215,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.4,
+     "t": "UN AÑO EN\nEL ESPACIO",
+     "x": 540,
+     "y": -1350,
+     "tam": 128,
+     "rot": -0.03,
+     "c": "#F8C53A"
+    },
+    {
+     "k": "astronauta",
+     "r": -0.3,
+     "id": "sc",
+     "x": 690,
+     "y": -300,
+     "esc": 1.0,
+     "flota": true,
+     "saluda": true,
+     "hasta": {
+      "p": "regresó",
+      "d": -0.1
+     }
+    },
+    {
+     "k": "astronauta",
+     "p": "regresó",
+     "d": -0.1,
+     "x": 575,
+     "y": 0,
+     "esc": 1.2,
+     "alto": {
+      "p": "distinto",
+      "d": 0,
+      "a": 1.12
+     }
+    },
+    {
+     "k": "astronauta",
+     "p": "gemelo",
+     "d": -0.75,
+     "x": 870,
+     "y": 0,
+     "esc": 1.2,
+     "traje": "tierra",
+     "fase": 0.5
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "explica",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "dur": 0.3
+    },
+    {
+     "p": "regresó",
+     "d": -0.1,
+     "g": "cadera",
+     "cara": "picaro",
+     "yaw": 0.85
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 560,
+     "y": 930,
+     "z": 1.04,
+     "p": "regresó",
+     "d": -0.15,
+     "dur": 0.35
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "r": 0.05,
+     "g": 0.8
+    },
+    {
+     "k": "whoosh",
+     "p": "regresó",
+     "d": -0.1,
+     "g": 1
+    },
+    {
+     "k": "pop",
+     "p": "gemelo",
+     "d": -0.6,
+     "g": 1
+    }
+   ]
+  },
+  {
+   "say": "Scott y Mark Kelly son gemelos idénticos, y los dos fueron astronautas. Scott pasó trescientos cuarenta días en la estación espacial. Mark se quedó en la Tierra, y la NASA los comparó.",
+   "fondo": [
+    "#F4EAD5",
+    "#A9B8E8"
+   ],
+   "x": 200,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "astronauta",
+     "r": 0.05,
+     "x": 590,
+     "y": 0,
+     "esc": 1.15,
+     "traje": "tierra",
+     "c": "#D8912B",
+     "hasta": {
+      "p": "pasó",
+      "d": -0.1
+     }
+    },
+    {
+     "k": "astronauta",
+     "p": "Mark",
+     "d": -0.1,
+     "x": 870,
+     "y": 0,
+     "esc": 1.15,
+     "traje": "tierra",
+     "fase": 0.5,
+     "c": "#3C6FD1"
+    },
+    {
+     "k": "cartel",
+     "p": "idénticos",
+     "d": -0.1,
+     "t": "IDÉNTICOS",
+     "x": 700,
+     "y": -1010,
+     "w": 470,
+     "h": 140,
+     "tam": 88,
+     "hasta": {
+      "p": "pasó",
+      "d": -0.1
+     }
+    },
+    {
+     "k": "estacion",
+     "p": "pasó",
+     "d": -0.1,
+     "x": 690,
+     "y": -1150,
+     "esc": 0.9,
+     "cruza": true
+    },
+    {
+     "k": "numero",
+     "p": "trescientos",
+     "d": 0,
+     "v": 340,
+     "suf": " DÍAS",
+     "x": 730,
+     "y": -830,
+     "tam": 150,
+     "dur": 0.8,
+     "hasta": {
+      "p": "comparó",
+      "d": -0.5
+     }
+    },
+    {
+     "k": "astronauta",
+     "p": "pasó",
+     "d": -0.05,
+     "x": 585,
+     "y": -20,
+     "esc": 0.98,
+     "flota": true
+    },
+    {
+     "k": "cartel",
+     "p": "comparó",
+     "d": -0.3,
+     "t": "¿QUÉ CAMBIÓ?",
+     "x": 700,
+     "y": -800,
+     "w": 560,
+     "h": 150,
+     "tam": 92,
+     "c": "#1F7A7C"
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "explica",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "dur": 0.3
+    },
+    {
+     "p": "pasó",
+     "d": 0,
+     "g": "cadera",
+     "cara": "enfasis",
+     "yaw": 0.6
+    },
+    {
+     "p": "Mark",
+     "d": 0,
+     "n": 2,
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.85
+    },
+    {
+     "p": "comparó",
+     "d": -0.2,
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.3
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 565,
+     "y": 930,
+     "z": 1.04,
+     "p": "pasó",
+     "d": -0.1,
+     "dur": 0.4
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "Mark",
+     "d": -0.1,
+     "n": 2,
+     "dur": 0.4
+    }
+   ],
+   "fuente": "NASA, Estudio de los gemelos · misión 2015–2016",
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "idénticos",
+     "d": 0,
+     "g": 1
+    },
+    {
+     "k": "whoosh",
+     "p": "pasó",
+     "d": -0.1,
+     "g": 1
+    },
+    {
+     "k": "tick",
+     "p": "trescientos",
+     "d": 0.1,
+     "g": 1
+    },
+    {
+     "k": "pop",
+     "p": "comparó",
+     "d": -0.2,
+     "g": 1
+    }
+   ]
+  },
+  {
+   "say": "Volvió unos cinco centímetros más alto. Sin gravedad, la columna se estira.",
+   "fondo": [
+    "#F4EAD5",
+    "#F8C53A"
+   ],
+   "x": 205,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "astronauta",
+     "r": 0.05,
+     "x": 585,
+     "y": 0,
+     "esc": 1.2,
+     "traje": "tierra",
+     "c": "#D8912B",
+     "alto": {
+      "p": "más",
+      "d": -0.1,
+      "a": 1.14
+     }
+    },
+    {
+     "k": "astronauta",
+     "r": 0.15,
+     "x": 875,
+     "y": 0,
+     "esc": 1.2,
+     "traje": "tierra",
+     "fase": 0.5,
+     "c": "#3C6FD1"
+    },
+    {
+     "k": "titulo",
+     "p": "cinco",
+     "d": -0.1,
+     "t": "+5 CM",
+     "x": 600,
+     "y": -1330,
+     "tam": 180,
+     "linea": 0
+    },
+    {
+     "k": "cartel",
+     "p": "gravedad",
+     "d": -0.1,
+     "t": "SIN GRAVEDAD",
+     "l": "LA COLUMNA SE ESTIRA",
+     "x": 735,
+     "y": -1075,
+     "w": 540,
+     "h": 180,
+     "tam": 84,
+     "c": "#1F7A7C"
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "cadera",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "dur": 0.3
+    },
+    {
+     "p": "alto",
+     "d": -0.1,
+     "g": "explica",
+     "cara": "feliz",
+     "yaw": 0.7
+    },
+    {
+     "p": "columna",
+     "d": 0,
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.5
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 560,
+     "y": 930,
+     "z": 1.04,
+     "p": "más",
+     "d": -0.1,
+     "dur": 0.4
+    }
+   ],
+   "fuente": "NBC News, 2 mar 2016 (unas 2 pulgadas)",
+   "sfx": [
+    {
+     "k": "pop",
+     "r": 0.1,
+     "g": 1
+    },
+    {
+     "k": "whoosh",
+     "p": "más",
+     "d": -0.05,
+     "g": 1
+    },
+    {
+     "k": "campana",
+     "p": "cinco",
+     "d": 0,
+     "g": 0.5
+    },
+    {
+     "k": "papel",
+     "p": "gravedad",
+     "d": 0,
+     "g": 1
+    }
+   ]
+  },
+  {
+   "say": "Sus telómeros, las puntas que protegen los cromosomas, se alargaron allá arriba. Al volver, la mayoría se acortó en dos días.",
+   "fondo": [
+    "#F4EAD5",
+    "#7FC7BF"
+   ],
+   "x": 205,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "cromosoma",
+     "r": 0.05,
+     "x": 720,
+     "y": -760,
+     "esc": 1.35,
+     "largo": {
+      "p": "alargaron",
+      "d": -0.2
+     },
+     "corto": {
+      "p": "acortó",
+      "d": -0.2
+     }
+    },
+    {
+     "k": "titulo",
+     "p": "telómeros",
+     "d": -0.1,
+     "t": "TELÓMEROS",
+     "x": 600,
+     "y": -1340,
+     "tam": 120,
+     "linea": 0,
+     "c": "#F8C53A"
+    },
+    {
+     "k": "cartel",
+     "p": "alargaron",
+     "d": 0,
+     "t": "MÁS LARGOS",
+     "x": 730,
+     "y": -300,
+     "w": 470,
+     "h": 140,
+     "tam": 84,
+     "hasta": {
+      "p": "acortó",
+      "d": -0.2
+     }
+    },
+    {
+     "k": "cartel",
+     "p": "acortó",
+     "d": -0.1,
+     "t": "2 DÍAS",
+     "l": "Y DE REGRESO",
+     "x": 730,
+     "y": -300,
+     "w": 430,
+     "h": 190,
+     "tam": 96,
+     "c": "#D8392B"
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "senala_der",
+     "cara": "duda",
+     "yaw": 0.85,
+     "dur": 0.3
+    },
+    {
+     "p": "alargaron",
+     "d": 0,
+     "g": "ancho",
+     "cara": "sorpresa",
+     "yaw": 0.4
+    },
+    {
+     "p": "acortó",
+     "d": 0,
+     "g": "junta",
+     "cara": "enfasis",
+     "yaw": 0.5
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 565,
+     "y": 920,
+     "z": 1.05,
+     "p": "puntas",
+     "d": -0.1,
+     "dur": 0.4
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "p": "volver",
+     "d": -0.2,
+     "dur": 0.4
+    }
+   ],
+   "fuente": "NASA, 31 ene 2018 y 11 abr 2019",
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "telómeros",
+     "d": 0,
+     "g": 1
+    },
+    {
+     "k": "whoosh",
+     "p": "alargaron",
+     "d": -0.1,
+     "g": 1
+    },
+    {
+     "k": "tick",
+     "p": "acortó",
+     "d": -0.1,
+     "g": 1
+    },
+    {
+     "k": "tick",
+     "p": "días",
+     "d": 0,
+     "g": 1
+    }
+   ]
+  },
+  {
+   "say": "También cambió cómo trabajaban sus genes. Seis meses después, más del noventa por ciento de esos cambios se había borrado.",
+   "fondo": [
+    "#F4EAD5",
+    "#8FD0A8"
+   ],
+   "x": 195,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "puntos",
+     "r": 0.05,
+     "x": 735,
+     "y": -790,
+     "sep": 57,
+     "si": 91,
+     "cambia": {
+      "p": "noventa",
+      "d": -0.1
+     }
+    },
+    {
+     "k": "titulo",
+     "p": "noventa",
+     "d": 0,
+     "t": "91 DE CADA 100",
+     "x": 560,
+     "y": -1330,
+     "tam": 112,
+     "linea": 0,
+     "c": "#8FE0A8"
+    },
+    {
+     "k": "cartel",
+     "p": "Seis",
+     "d": 0,
+     "t": "6 MESES DESPUÉS",
+     "x": 735,
+     "y": -300,
+     "w": 560,
+     "h": 140,
+     "tam": 76,
+     "c": "#2E9E5F"
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "dur": 0.3
+    },
+    {
+     "p": "noventa",
+     "d": 0,
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.85
+    },
+    {
+     "p": "borrado",
+     "d": -0.1,
+     "g": "abre_der",
+     "cara": "feliz",
+     "yaw": 0.7
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 565,
+     "y": 930,
+     "z": 1.04,
+     "p": "noventa",
+     "d": -0.1,
+     "dur": 0.4
+    }
+   ],
+   "fuente": "NASA: 91.3 % de los cambios en la expresión volvió a su nivel",
+   "sfx": [
+    {
+     "k": "papel",
+     "r": 0.1,
+     "g": 1
+    },
+    {
+     "k": "pop",
+     "p": "Seis",
+     "d": 0,
+     "g": 1
+    },
+    {
+     "k": "tick",
+     "p": "noventa",
+     "d": 0,
+     "g": 1
+    },
+    {
+     "k": "tick",
+     "p": "noventa",
+     "d": 0.35,
+     "g": 1
+    },
+    {
+     "k": "campana",
+     "p": "borrado",
+     "d": 0,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "¿Y eso de que le cambió el siete por ciento del ADN? Falso. La NASA lo aclaró: siguen siendo gemelos idénticos.",
+   "fondo": [
+    "#F4EAD5",
+    "#D8392B"
+   ],
+   "rayos": true,
+   "x": 215,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "adn",
+     "r": 0,
+     "x": 720,
+     "y": -690,
+     "h": 760,
+     "esc": 1.1
+    },
+    {
+     "k": "titulo",
+     "p": "siete",
+     "d": -0.1,
+     "t": "¿7 % DEL ADN?",
+     "x": 550,
+     "y": -1330,
+     "tam": 128,
+     "linea": 0
+    },
+    {
+     "k": "sello",
+     "p": "Falso",
+     "d": -0.08,
+     "t": "FALSO",
+     "x": 720,
+     "y": -720,
+     "tam": 190,
+     "capa": "frente"
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "encoge",
+     "cara": "duda",
+     "yaw": 0.3,
+     "dur": 0.3
+    },
+    {
+     "p": "Falso",
+     "d": -0.05,
+     "g": "para",
+     "cara": "enfasis",
+     "yaw": 0.1
+    },
+    {
+     "p": "siguen",
+     "d": 0,
+     "g": "abre_der",
+     "cara": "feliz",
+     "yaw": 0.7
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 570,
+     "y": 920,
+     "z": 1.06,
+     "p": "Falso",
+     "d": -0.08,
+     "dur": 0.18
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "siguen",
+     "d": -0.1,
+     "dur": 0.4
+    }
+   ],
+   "fuente": "NASA, nota aclaratoria del 15 mar 2018",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0.05,
+     "g": 1
+    },
+    {
+     "k": "sello",
+     "p": "Falso",
+     "d": 0,
+     "g": 1
+    },
+    {
+     "k": "pop",
+     "p": "siguen",
+     "d": 0,
+     "g": 1
+    }
+   ]
+  },
+  {
+   "say": "Pero no todo volvió igual: a los seis meses seguía más gruesa la pared de una arteria, y era más lento en pruebas mentales. Ojo: es un solo caso.",
+   "fondo": [
+    "#F4EAD5",
+    "#F08A7C"
+   ],
+   "x": 200,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0.05,
+     "t": "LO QUE NO\nVOLVIÓ IGUAL",
+     "x": 560,
+     "y": -1345,
+     "tam": 108
+    },
+    {
+     "k": "arteria",
+     "r": 0.45,
+     "x": 735,
+     "y": -800,
+     "esc": 1.25,
+     "engrosa": {
+      "p": "pared",
+      "d": -0.1
+     },
+     "hasta": {
+      "p": "lento",
+      "d": -0.25
+     }
+    },
+    {
+     "k": "dia",
+     "p": "lento",
+     "d": -0.25,
+     "x": 735,
+     "y": -800,
+     "esc": 1.15,
+     "mes": "MESES",
+     "de": "6",
+     "c": "#1F7A7C",
+     "hasta": {
+      "p": "solo",
+      "d": -0.2
+     }
+    },
+    {
+     "k": "cartel",
+     "p": "gruesa",
+     "d": 0,
+     "t": "PARED MÁS GRUESA",
+     "x": 735,
+     "y": -420,
+     "w": 560,
+     "h": 140,
+     "tam": 72,
+     "c": "#D8392B",
+     "hasta": {
+      "p": "lento",
+      "d": -0.25
+     }
+    },
+    {
+     "k": "cartel",
+     "p": "lento",
+     "d": -0.1,
+     "t": "MÁS LENTO",
+     "x": 735,
+     "y": -420,
+     "w": 470,
+     "h": 140,
+     "tam": 88,
+     "hasta": {
+      "p": "solo",
+      "d": -0.2
+     }
+    },
+    {
+     "k": "sello",
+     "p": "solo",
+     "d": -0.1,
+     "t": "ES UN SOLO\nCASO",
+     "x": 720,
+     "y": -720,
+     "tam": 110,
+     "capa": "frente"
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "para",
+     "cara": "serio",
+     "yaw": 0.2,
+     "dur": 0.3
+    },
+    {
+     "p": "gruesa",
+     "d": 0,
+     "g": "senala_der",
+     "cara": "preocupado",
+     "yaw": 0.85
+    },
+    {
+     "p": "lento",
+     "d": 0,
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.3
+    },
+    {
+     "p": "Ojo",
+     "d": 0,
+     "g": "senala_arriba",
+     "cara": "enfasis",
+     "yaw": 0.1
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 565,
+     "y": 930,
+     "z": 1.04,
+     "p": "gruesa",
+     "d": -0.2,
+     "dur": 0.4
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "Ojo",
+     "d": -0.1,
+     "dur": 0.4
+    }
+   ],
+   "fuente": "NASA / revista Science, 2019",
+   "sfx": [
+    {
+     "k": "golpe",
+     "r": 0.1,
+     "g": 0.5
+    },
+    {
+     "k": "pop",
+     "p": "gruesa",
+     "d": 0,
+     "g": 1
+    },
+    {
+     "k": "tick",
+     "p": "lento",
+     "d": 0,
+     "g": 1
+    },
+    {
+     "k": "sello",
+     "p": "solo",
+     "d": 0,
+     "g": 1
+    }
+   ]
+  },
+  {
+   "say": "Tu cuerpo se adapta al lugar donde lo pones. ¿Tú te irías un año al espacio?",
+   "fondo": [
+    "#FFE3B8",
+    "#FF6B00"
+   ],
+   "rayos": true,
+   "x": 540,
+   "mus": "mayor",
+   "marca": true,
+   "graficos": [
+    {
+     "k": "titulo",
+     "p": "irías",
+     "d": -0.3,
+     "t": "¿TE IRÍAS UN AÑO\nAL ESPACIO?",
+     "x": 540,
+     "y": -1345,
+     "tam": 112,
+     "c": "#F8C53A"
+    },
+    {
+     "k": "estacion",
+     "r": 0.1,
+     "x": 540,
+     "y": -1200,
+     "esc": 0.8,
+     "cruza": true,
+     "hasta": {
+      "p": "irías",
+      "d": -0.35
+     }
+    },
+    {
+     "k": "astronauta",
+     "r": 0.05,
+     "x": 880,
+     "y": -40,
+     "esc": 0.85,
+     "flota": true,
+     "saluda": true
+    },
+    {
+     "k": "cartel",
+     "p": "año",
+     "d": 0,
+     "t": "SÍ",
+     "x": 190,
+     "y": -960,
+     "w": 250,
+     "h": 150,
+     "tam": 92,
+     "c": "#2E9E5F",
+     "capa": "frente"
+    },
+    {
+     "k": "cartel",
+     "p": "espacio",
+     "d": 0,
+     "t": "NO",
+     "x": 890,
+     "y": -960,
+     "w": 250,
+     "h": 150,
+     "tam": 92,
+     "c": "#D8392B",
+     "capa": "frente"
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0,
+     "dur": 0.3
+    },
+    {
+     "p": "irías",
+     "d": -0.2,
+     "g": "camara",
+     "cara": "picaro",
+     "yaw": 0
+    },
+    {
+     "p": "año",
+     "d": 0,
+     "g": "abre_izq",
+     "cara": "feliz",
+     "yaw": -0.5
+    },
+    {
+     "p": "espacio",
+     "d": 0,
+     "g": "abre",
+     "cara": "duda",
+     "yaw": 0.2
+    },
+    {
+     "p": "espacio",
+     "d": 0.8,
+     "g": "cadera",
+     "cara": "picaro",
+     "yaw": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 925,
+     "z": 1.06
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "p": "irías",
+     "d": -0.3,
+     "dur": 0.4
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "año",
+     "d": 0,
+     "g": 1
+    },
+    {
+     "k": "pop",
+     "p": "espacio",
+     "d": 0,
+     "g": 1
+    },
+    {
+     "k": "campana",
+     "p": "espacio",
+     "d": 0.4,
+     "g": 0.5
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#NASA",
+  "#Espacio",
+  "#Historias"
+ ],
+ "sources": [
+  "https://www.nasa.gov/news-release/nasas-landmark-twins-study-reveals-resilience-of-human-body-in-space/",
+  "https://www.nasa.gov/humans-in-space/nasas-twins-study-results-published-in-science-journal/",
+  "https://www.nasa.gov/humans-in-space/nasa-twins-study-confirms-preliminary-findings/",
+  "https://www.nbcnews.com/health/health-news/nasa-s-scott-kelly-grew-2-inches-body-after-year-n530456",
+  "https://www.livescience.com/62000-scott-kelly-dna-twin-study.html"
+ ],
+ "post": "Se fue un año al espacio… y regresó distinto a su gemelo.\n\nScott y Mark Kelly son gemelos idénticos y los dos fueron astronautas. Scott pasó 340 días en la Estación Espacial Internacional y Mark se quedó en la Tierra. La NASA los comparó.\n\nLo que cambió:\n• Volvió unos 5 centímetros más alto: sin gravedad, la columna se estira.\n• Sus telómeros, las puntas que protegen los cromosomas, se alargaron arriba y casi todos se acortaron a los dos días de volver.\n• Cambió la forma en que trabajaban sus genes. A los seis meses, el 91.3 % de esos cambios ya había vuelto a su nivel.\n\nLo que seguía distinto a los seis meses: una parte pequeña de esos genes, la pared de una arteria más gruesa y menos velocidad en pruebas mentales.\n\nY no, no le cambió el 7 % del ADN. La NASA lo aclaró: siguen siendo gemelos idénticos. Además es un solo caso, así que no sirve para concluir qué le pasaría a cualquiera.\n\n¿Tú te irías un año al espacio?\n\nRecreación ilustrada con personajes genéricos y voz generada con IA.",
+ "redes_textos": {
+  "tiktok": "Un gemelo se fue un año al espacio y el otro se quedó en la Tierra. Esto cambió… y esto es mito. ¿Tú te irías? #NASA #Espacio #Historias",
+  "youtube": {
+   "titulo": "Scott Kelly: qué le pasó a su cuerpo tras un año en el espacio #Shorts",
+   "descripcion": "Scott Kelly pasó 340 días en la Estación Espacial y su gemelo idéntico, Mark, se quedó en la Tierra. Qué cambió, qué volvió a la normalidad y por qué es falso lo del 7 % del ADN.\n\nFuentes: NASA, revista Science, NBC News y Live Science. Recreación ilustrada con voz generada con IA.\n\n#NASA #Espacio #ScottKelly"
+  }
+ }
+}
