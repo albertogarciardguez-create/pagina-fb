@@ -658,6 +658,81 @@ def p_celular(v, o):
         letras(o["t"], o.get("tam", .06), mat("#14213A", "liso"), v, (0, -.03, .22), grosor=.02)
 
 
+def p_elefante(v, o):
+    """Elefante genérico que mira a +X (frente a la cámara con rot −60). cria: true = cabezón y orejón. mirada = cabeceo (− baja).
+    estaca = [x, y] del mundo: cuerda amarrada a la pata delantera y estaca de madera; jala = [[desde, hasta], …] en segundos (se inclina y tensa la cuerda);
+    camina = [[desde, hasta], …] (mueve las patas; el avance va con mov); sale = segundos en que la estaca se zafa; triste = [[s, 0–1], …]."""
+    G, G2, N, W = mat(o.get("c", "#8C93A0")), mat("#C98E92"), mat("#17181B", "ojo"), mat("blanco"); cr = o.get("cria"); H = 1.0
+    tor = vacio((0, 0, 0), v); bola(.46, G, tor, (-.08, 0, .86), (1.28, .98, 1.0), 30, abollar=.03); bola(.36, G, tor, (.30, 0, .92), (.95, .95, 1.0), 26)
+    pat = []
+    for i, (x, y) in enumerate([(.34, -.24), (.34, .24), (-.44, -.24), (-.44, .24)]):
+        p = vacio((x, y, .72), v); cilindro(.150, .72, G, p, (0, 0, -.72), r2=.165, abollar=.012); bola(.155, G, p, (0, 0, -.02), (1, 1, 1), 18)
+        for k in (-1, 0, 1):
+            bola(.038, mat("#E9DFC8"), p, (.135, k * .075, -.685), (.6, 1, .8), 10, semilla=k)
+        pat.append(p)
+    cola = tubo([(-.64, 0, 1.0), (-.76, 0, .82), (-.74, 0, .60)], [.035, .022, .018], G, tor, res=4); bola(.04, mat("carbon"), tor, (-.74, 0, .56), (.8, .8, 1.5), 12)
+    e = 1.16 if cr else 1.0; c = vacio((.60, 0, 1.22), v); c.scale = (e, e, e); bola(.34, G, c, (.04, 0, .04), (1.0, .98, 1.04), 30, abollar=.02); bola(.13, G, c, (-.02, -.09, .31), (1, 1, .8), 16); bola(.13, G, c, (-.02, .09, .31), (1, 1, .8), 16)
+    OR = []
+    for q in (-1, 1):
+        h = vacio((-.10, q * .26, .08), c); t = 1.15 if cr else 1.0; bola(.27 * t, G, h, (-.10, q * .20, -.03), (.34, 1.0, 1.12), 26, abollar=.02); bola(.20 * t, G2, h, (-.045, q * .21, -.04), (.28, .95, 1.1), 22, abollar=.01); OR.append((h, q))
+        bola(.060, mat("blanco", "liso"), c, (.285, q * .155, .10), (.7, 1, 1.12), 16, abollar=0); bola(.037, N, c, (.322, q * .160, .098), (.7, 1, 1.1), 14, abollar=0); bola(.010, mat("#FFFFFF", "luz", fuerza=3), c, (.350, q * .150, .118), seg=8, abollar=0)
+    PAR = []
+    for q in (-1, 1):
+        h = vacio((.285, q * .155, .10), c); bola(.072, G, h, (0, 0, .045), (.75, 1.05, .55), 16, abollar=0); PAR.append(h); tubo([(.295, q * .085, .250), (.30, q * .155, .232), (.27, q * .225, .185)], [.012, .018, .010], mat("#5F6673"), c, res=3)
+        if not cr:
+            tubo([(.27, q * .14, -.12), (.40, q * .17, -.22), (.52, q * .165, -.19)], [.036, .030, .010], mat("hueso"), c, res=4)
+    tr = tubo([(.30, 0, -.02), (.46, 0, -.12), (.52, 0, -.34), (.50, 0, -.56), (.56, 0, -.68)], [.125, .105, .085, .068, .060], G, c, res=6); cu = es = None; am = None
+    if o.get("estaca"):
+        cu = tubo([(0, 0, 0)] * 4, .020, mat("#D9B26A"), None, res=4); es = vacio((*o["estaca"], 0)); M = mat("madera"); cilindro(.052, .40, M, es, (0, 0, -.12), r2=.060, seg=14); cilindro(.068, .035, mat("#C49A63"), es, (0, 0, .27), seg=14); nudo = objeto("nudo", torno([(.07, .13), (.095, .155), (.07, .18)], 18, abollar=.004), mat("#D9B26A"), es); am = objeto("aro", torno([(.16, -.60), (.195, -.565), (.16, -.53)], 24, abollar=.005), mat("#D9B26A"), pat[0])
+    en = lambda L, r, s=.3: max([ease((r - a) / s) * (1 - ease((r - b) / s)) for a, b in (L or [])] or [0])
+
+    def tri(r):
+        K = o.get("triste", 0)
+        if isinstance(K, (int, float)):
+            return K
+        for (a, x), (b, y) in zip(K, K[1:]):
+            if r < b:
+                return x + (y - x) * ease((r - a) / max(.01, b - a))
+        return K[-1][1]
+
+    def anim(t, r):
+        j = en(o.get("jala"), r); w = en(o.get("camina"), r, .25); d = tri(r); jj = j * (.8 + .2 * math.sin(t * 9)); tor.location = (.07 * jj, 0, .012 * math.sin(t * 2) + .02 * abs(math.sin(t * 5)) * w); tor.rotation_euler = (0, .07 * jj, 0)
+        for i, p in enumerate(pat):
+            f = math.sin(t * 5 + (0 if i in (0, 3) else math.pi)) * .34 * w; p.rotation_euler = (0, -f + (-.20 if i > 1 else (.30 if i == 0 else -.12)) * jj, 0)
+        c.location = (.60 + .10 * jj, 0, 1.22 - .12 * d + .012 * math.sin(t * 2 + .5)); c.rotation_euler = (math.sin(t * 1.1) * .03 + math.sin(t * 11) * .03 * j, .34 * d - .10 * jj + o.get("cabeza", 0), math.sin(t * .8) * .06 * (1 - j) + math.radians(o.get("gira", 0)))
+        for h, q in OR:
+            h.rotation_euler = (0, .10 * d, q * (.30 + .22 * math.sin(t * 2.3 + q * .3) * (1 - .6 * d) - .25 * d))
+        pa = 1 if (t * .33) % 1 < .04 else .30 * d + .35 * j
+        for h in PAR:
+            h.location = (.285 + .012, h.location.y, .10 + .045 * (1 - pa) - .02); h.scale = (1, 1, .5 + .9 * pa)
+        s = math.sin(t * 1.6); a = o.get("trompa", 0); up = en([a], r, .5) if a else 0; mover_tubo(tr, [(.30, 0, -.02), (.46 + .03 * up, 0, -.12 + .06 * up), (.52 + .16 * up - .06 * d, .03 * s, -.34 + .36 * up), (.50 + .26 * up - .04 * d, .06 * s, -.56 + .78 * up), (.56 + .14 * up + .05 * s, .07 * s, -.68 + 1.08 * up)])
+        mover_tubo(cola, [(-.64, 0, 1.0), (-.76, .05 * math.sin(t * 2.6), .82), (-.74, .11 * math.sin(t * 2.6), .60)])
+        if cu:
+            R = v.rotation_euler.to_matrix(); sc = v.scale[0]; vis = v.location.y > -50 and sc > .01; P = Vector(v.location) + R @ ((Vector((.34, -.24, .72)) + pat[0].rotation_euler.to_matrix() @ Vector((-.17, 0, -.565))) * sc)
+            z = o.get("sale"); u = max(0, r - z) if z is not None else 0; B = Vector((*o["estaca"], 0)); es.scale = (o.get("eesc", 1),) * 3 if vis else (.001,) * 3
+            if u > 0:  # la estaca salta, cae y se queda arrastrada detrás de la pata
+                f = min(1, u / .75); D = (B - P); D.z = 0; D = D.normalized() * .75 if D.length > .01 else Vector((-1, 0, 0)); q = P + D; es.location = (B.x + (q.x - B.x) * f, B.y + (q.y - B.y) * f, .55 * math.sin(f * math.pi) + .06); es.rotation_euler = (0, f * 1.45 + math.sin(min(1, f) * 9) * .3 * (1 - f), math.atan2(D.y, D.x)); A = Vector(es.location) + Vector((0, 0, .02))
+            else:
+                es.location = (B.x, B.y, 0); es.rotation_euler = (math.sin(t * 30) * .015 * j, .10 * jj, math.atan2(P.y - B.y, P.x - B.x)); A = B + Vector((0, 0, .155 * o.get("eesc", 1)))
+            caid = (1 - j) * .9; m1, m2 = A.lerp(P, .33), A.lerp(P, .67); m1.z = max(.05, m1.z * (1 - caid)); m2.z = max(.05, m2.z * (1 - caid)); lat = Vector((-(P - A).y, (P - A).x, 0)) * .16 * caid; mover_tubo(cu, [A, m1 + lat, m2 - lat, P] if vis else [(0, 0, -9)] * 4)
+    return anim
+
+
+def p_arbol(v, o):
+    """Árbol de copa redonda. h = alto del tronco; cae: se tira con mov (ry)."""
+    h = o.get("h", 1.5); cilindro(.13, h, mat("madera"), v, r2=.09, seg=16); rnd = random.Random(o.get("sem", 3))
+    for k in range(6):
+        bola(rnd.uniform(.34, .48), mat(["#2F7D3A", "#3E8F3F", "#27693A"][k % 3]), v, (math.cos(k * 1.1) * .34, math.sin(k * 1.1) * .30, h + .12 + (k % 3) * .22), seg=18, semilla=k)
+
+
+def p_carpa(v, o):
+    """Carpa de circo genérica a rayas."""
+    for k in range(16):
+        a0, a1 = k * PI / 8, (k + 1) * PI / 8; M = mat("rojo" if k % 2 else "crema"); R, h1, h2 = 1.9, 1.5, 2.9; q = lambda a, r, z: (math.cos(a) * r, math.sin(a) * r, z)
+        objeto("gajo", malla([q(a0, R, 0), q(a1, R, 0), q(a1, R, h1), q(a0, R, h1), q(a1, R * 1.1, h1), q(a0, R * 1.1, h1), q(a1, .05, h2), q(a0, .05, h2)], [(0, 1, 2, 3), (5, 4, 6, 7)], .02), M, v)
+    cilindro(.03, .7, mat("madera2"), v, (0, 0, 2.85)); caja(.5, .03, .26, mat("amarillo"), v, (.26, 0, 3.25), bisel=.01); caja(.8, .1, 1.15, mat("#3A2114"), v, (0, -1.88, 0), bisel=.04)
+
+
 PROPS = {k[2:]: f for k, f in list(globals().items()) if k.startswith("p_")}
 
 

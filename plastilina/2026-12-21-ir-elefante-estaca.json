@@ -1,0 +1,1167 @@
+{
+ "plantilla": "plastilina",
+ "marca": "impulso",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "voice": "em_alex",
+ "speed": 1.02,
+ "ancho": 900,
+ "muestras": 24,
+ "pausaFrase": 0.26,
+ "pausaEscena": 0.34,
+ "inicio": 0.08,
+ "cola": 1.6,
+ "id": "2026-12-21-ir-elefante-estaca",
+ "titulo": "El elefante y la estaca",
+ "gancho": "Lo ataron de pequeño\n<em>Y ya no lo intentó</em>",
+ "categoria": "Psicología de todos los días",
+ "scenes": [
+  {
+   "say": "Lo ataron de pequeño… y de grande ya no lo intentó.",
+   "set": "desierto",
+   "setOpc": {
+    "hora": "atardecer"
+   },
+   "mus": "foso",
+   "resalta": [
+    "pequeño",
+    "intentó"
+   ],
+   "subY": 1430,
+   "props": [
+    {
+     "k": "elefante",
+     "x": -0.1,
+     "y": 0.3,
+     "esc": 1.3,
+     "rot": -52,
+     "estaca": [
+      -0.98,
+      -0.95
+     ],
+     "eesc": 0.95,
+     "triste": [
+      [
+       0,
+       0.1
+      ],
+      [
+       2.6,
+       0.75
+      ]
+     ]
+    }
+   ],
+   "actores": [],
+   "textos": [],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.4,
+      -6.6,
+      1.35
+     ],
+     "mira": [
+      0,
+      0,
+      1.1
+     ],
+     "lente": 42
+    },
+    {
+     "de": 0.5,
+     "pos": [
+      -0.1,
+      -5.9,
+      1.2
+     ],
+     "mira": [
+      -0.05,
+      0,
+      1.05
+     ],
+     "lente": 42
+    },
+    {
+     "de": 1,
+     "pos": [
+      -1.0,
+      -4.2,
+      0.7
+     ],
+     "mira": [
+      -0.55,
+      -0.6,
+      0.5
+     ],
+     "lente": 42
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "r": 0.05
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.35
+    }
+   ]
+  },
+  {
+   "say": "Era una cría cuando le amarraron la pata a una estaca. Jaló un día entero. Jaló otro. Y la estaca no se movió.",
+   "set": "golf",
+   "setOpc": {
+    "hora": "dia"
+   },
+   "trans": "plastilina",
+   "mus": "menor",
+   "resalta": [
+    "cría",
+    "estaca",
+    "Jaló",
+    "movió"
+   ],
+   "props": [
+    {
+     "k": "elefante",
+     "x": -0.08,
+     "y": 0,
+     "esc": 0.76,
+     "rot": -48,
+     "cria": true,
+     "estaca": [
+      -0.82,
+      -0.62
+     ],
+     "eesc": 1.1,
+     "jala": [
+      [
+       3.45,
+       4.8
+      ],
+      [
+       5.0,
+       6.0
+      ],
+      [
+       6.3,
+       7.2
+      ]
+     ],
+     "triste": [
+      [
+       0,
+       0
+      ],
+      [
+       6.0,
+       0.2
+      ],
+      [
+       7.6,
+       0.7
+      ]
+     ]
+    }
+   ],
+   "actores": [],
+   "textos": [
+    {
+     "t": "DÍA 1",
+     "tipo": "golpe",
+     "y": 280,
+     "tam": 130,
+     "s": 1,
+     "at": 0,
+     "hasta": {
+      "s": 2,
+      "at": 0
+     }
+    },
+    {
+     "t": "DÍA 2",
+     "tipo": "golpe",
+     "y": 280,
+     "tam": 130,
+     "s": 2,
+     "at": 0.05,
+     "hasta": {
+      "s": 3,
+      "at": 0
+     }
+    },
+    {
+     "t": "NADA",
+     "tipo": "golpe",
+     "y": 280,
+     "tam": 130,
+     "caja": "naranja",
+     "col": "#101010",
+     "s": 3,
+     "at": 0.4
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.5,
+      -4.7,
+      1.15
+     ],
+     "mira": [
+      0,
+      0,
+      0.66
+     ],
+     "lente": 42
+    },
+    {
+     "de": 0.42,
+     "pos": [
+      -0.3,
+      -4.2,
+      0.9
+     ],
+     "mira": [
+      -0.05,
+      0,
+      0.6
+     ],
+     "lente": 42
+    },
+    {
+     "de": 0.78,
+     "pos": [
+      -0.75,
+      -2.5,
+      0.5
+     ],
+     "mira": [
+      -0.42,
+      -0.4,
+      0.25
+     ],
+     "lente": 42,
+     "corte": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "r": 0.15
+    },
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "golpe",
+     "s": 2,
+     "at": 0.05,
+     "g": 0.6
+    },
+    {
+     "k": "sello",
+     "s": 3,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Una noche dejó de jalar. No se rindió el cuerpo… se rindió la cabeza.",
+   "set": "desierto",
+   "setOpc": {
+    "hora": "noche"
+   },
+   "trans": "fundido",
+   "mus": "foso",
+   "resalta": [
+    "dejó",
+    "cuerpo",
+    "cabeza"
+   ],
+   "props": [
+    {
+     "k": "elefante",
+     "x": -0.12,
+     "y": 0,
+     "esc": 0.88,
+     "rot": -50,
+     "cria": true,
+     "estaca": [
+      -0.8,
+      -0.7
+     ],
+     "eesc": 1.0,
+     "jala": [
+      [
+       0.2,
+       1.0
+      ]
+     ],
+     "triste": [
+      [
+       0,
+       0.4
+      ],
+      [
+       1.6,
+       1
+      ]
+     ]
+    }
+   ],
+   "actores": [],
+   "textos": [],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      -0.6,
+      -4.6,
+      1.2
+     ],
+     "mira": [
+      0,
+      0,
+      0.75
+     ],
+     "lente": 42
+    },
+    {
+     "de": 0.5,
+     "pos": [
+      0.1,
+      -3.8,
+      1.05
+     ],
+     "mira": [
+      0.1,
+      0,
+      0.8
+     ],
+     "lente": 42
+    },
+    {
+     "de": 0.72,
+     "pos": [
+      0.75,
+      -3.0,
+      1.05
+     ],
+     "mira": [
+      0.28,
+      -0.4,
+      0.85
+     ],
+     "lente": 44,
+     "corte": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.4
+    },
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Luego creció. Hoy puede tirar un árbol de un empujón. Y ahí sigue… con la misma cuerda y la misma estaca.",
+   "set": "golf",
+   "setOpc": {
+    "hora": "atardecer"
+   },
+   "trans": "zoom",
+   "mus": "menor",
+   "resalta": [
+    "creció",
+    "árbol",
+    "misma",
+    "estaca"
+   ],
+   "props": [
+    {
+     "k": "elefante",
+     "x": -1.05,
+     "y": 0.3,
+     "esc": 1.2,
+     "rot": -14,
+     "camina": [
+      [
+       0.1,
+       2.1
+      ]
+     ],
+     "jala": [
+      [
+       2.0,
+       2.8
+      ]
+     ],
+     "trompa": [
+      1.5,
+      3.4
+     ],
+     "mov": [
+      {
+       "r": 0.1,
+       "x": -0.5,
+       "dur": 2.0
+      }
+     ],
+     "hasta": {
+      "s": 2,
+      "at": -0.02
+     }
+    },
+    {
+     "k": "arbol",
+     "x": 1.15,
+     "y": 0.2,
+     "h": 1.5,
+     "mov": [
+      {
+       "r": 2.3,
+       "ry": 84,
+       "dur": 0.75,
+       "acelera": true
+      }
+     ],
+     "hasta": {
+      "s": 2,
+      "at": -0.02
+     }
+    },
+    {
+     "k": "elefante",
+     "x": -0.1,
+     "y": 0.35,
+     "esc": 1.35,
+     "rot": -52,
+     "estaca": [
+      -1.0,
+      -0.95
+     ],
+     "eesc": 0.95,
+     "triste": 0.7,
+     "s": 2,
+     "at": -0.02,
+     "sinPop": true
+    }
+   ],
+   "actores": [],
+   "textos": [
+    {
+     "t": "AÑOS DESPUÉS",
+     "tipo": "golpe",
+     "y": 280,
+     "tam": 104,
+     "r": 0.2,
+     "hasta": {
+      "s": 1,
+      "at": 0.9
+     }
+    },
+    {
+     "t": "LA MISMA ESTACA",
+     "tipo": "golpe",
+     "y": 280,
+     "tam": 92,
+     "caja": "naranja",
+     "col": "#101010",
+     "s": 2,
+     "at": 0.5
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      -0.2,
+      -7.4,
+      1.7
+     ],
+     "mira": [
+      0,
+      0,
+      1.2
+     ],
+     "lente": 42
+    },
+    {
+     "de": 0.48,
+     "pos": [
+      0.3,
+      -6.9,
+      1.5
+     ],
+     "mira": [
+      0.3,
+      0,
+      1.1
+     ],
+     "lente": 42
+    },
+    {
+     "de": 0.495,
+     "pos": [
+      0.6,
+      -6.4,
+      1.4
+     ],
+     "mira": [
+      0,
+      0,
+      1.15
+     ],
+     "lente": 42,
+     "corte": true
+    },
+    {
+     "de": 0.8,
+     "pos": [
+      -1.25,
+      -3.5,
+      0.65
+     ],
+     "mira": [
+      -0.62,
+      -0.75,
+      0.38
+     ],
+     "lente": 42,
+     "corte": true
+    }
+   ],
+   "tiembla": {
+    "r": 3.0,
+    "dur": 0.6,
+    "g": 0.04
+   },
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0.1
+    },
+    {
+     "k": "golpe",
+     "r": 3.0
+    },
+    {
+     "k": "tick",
+     "s": 2,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "say": "La estaca nunca creció. Creció él… y nadie le avisó.",
+   "set": "mesa",
+   "setOpc": {
+    "c": "#24344E",
+    "rim": "#7FB0FF"
+   },
+   "trans": "latigo",
+   "mus": "foso",
+   "resalta": [
+    "nunca",
+    "Creció",
+    "avisó"
+   ],
+   "props": [
+    {
+     "k": "elefante",
+     "x": 0.1,
+     "y": 0.3,
+     "esc": 0.6,
+     "rot": -42,
+     "cria": true,
+     "estaca": [
+      -0.85,
+      -0.6
+     ],
+     "eesc": 1.0,
+     "hasta": {
+      "s": 1,
+      "at": -0.05
+     }
+    },
+    {
+     "k": "elefante",
+     "x": -0.05,
+     "y": 0.5,
+     "esc": 1.4,
+     "rot": -52,
+     "estaca": [
+      -0.85,
+      -0.6
+     ],
+     "eesc": 1.0,
+     "triste": 0.5,
+     "s": 1,
+     "at": -0.05
+    }
+   ],
+   "actores": [],
+   "textos": [
+    {
+     "t": "MISMA ESTACA",
+     "tipo": "golpe",
+     "y": 280,
+     "tam": 100,
+     "s": 0,
+     "at": 0.2,
+     "hasta": {
+      "s": 1,
+      "at": -0.05
+     }
+    },
+    {
+     "t": "OTRO TAMAÑO",
+     "tipo": "golpe",
+     "y": 280,
+     "tam": 108,
+     "caja": "naranja",
+     "col": "#101010",
+     "s": 1,
+     "at": 0
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      -0.3,
+      -6.0,
+      1.3
+     ],
+     "mira": [
+      0,
+      0,
+      1.05
+     ],
+     "lente": 42
+    },
+    {
+     "de": 1,
+     "pos": [
+      0.5,
+      -5.9,
+      1.4
+     ],
+     "mira": [
+      0,
+      0,
+      1.15
+     ],
+     "lente": 42
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.2
+    },
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": "A ti también te amarraron con una frase. «Eso no es para ti». «Tú no puedes». Y dejaste de jalar.",
+   "set": "oficina90",
+   "trans": "plastilina",
+   "mus": "menor",
+   "resalta": [
+    "frase",
+    "no",
+    "ti",
+    "puedes",
+    "jalar"
+   ],
+   "props": [
+    {
+     "k": "letras",
+     "t": "NO PUEDES",
+     "x": 0,
+     "y": 0.9,
+     "z": 1.9,
+     "tam": 0.25,
+     "c": "rojo",
+     "s": 2,
+     "at": 0
+    }
+   ],
+   "actores": [
+    {
+     "p": "trabajador",
+     "esc": 0.66,
+     "cambia": {
+      "ropa": "camisa",
+      "c": "#57B59A",
+      "c2": "blanco",
+      "pant": "#8E2F3C",
+      "piel": "#CF9068",
+      "pelo": "corto",
+      "pelocol": "#2E1A12"
+     },
+     "x": 0,
+     "y": 0.1,
+     "rot": 8,
+     "pose": "reposo",
+     "cara": "curioso",
+     "mira": [
+      0,
+      0.3
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "cara": "preocupado",
+       "mira": [
+        0.4,
+        0.4
+       ]
+      },
+      {
+       "s": 2,
+       "at": 0.1,
+       "cara": "triste",
+       "mira": [
+        0,
+        -0.5
+       ],
+       "pose": "pecho"
+      },
+      {
+       "s": 3,
+       "at": 0,
+       "pose": "reposo"
+      }
+     ]
+    },
+    {
+     "p": "detective",
+     "cambia": {
+      "ropa": "camisa",
+      "c": "#6B4E71",
+      "c2": "#3A2A3E",
+      "pant": "#2B2730"
+     },
+     "x": 0.95,
+     "y": 0.55,
+     "rot": -40,
+     "pose": "cadera",
+     "cara": "enojado",
+     "mira": [
+      -0.4,
+      -0.5
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "pose": "senalar",
+       "cara": "habla",
+       "habla": true
+      },
+      {
+       "s": 2,
+       "at": 1,
+       "habla": false,
+       "pose": "cadera",
+       "cara": "neutral"
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "t": "«ESO NO ES PARA TI»",
+     "tipo": "golpe",
+     "y": 280,
+     "tam": 84,
+     "caja": "negro",
+     "s": 1,
+     "at": 0.05,
+     "hasta": {
+      "s": 2,
+      "at": 0
+     }
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.5,
+      -5.0,
+      1.4
+     ],
+     "mira": [
+      0.3,
+      0,
+      1.05
+     ],
+     "lente": 44
+    },
+    {
+     "de": 0.6,
+     "pos": [
+      0.1,
+      -4.2,
+      1.2
+     ],
+     "mira": [
+      0.3,
+      0,
+      1.05
+     ],
+     "lente": 44
+    },
+    {
+     "de": 0.82,
+     "pos": [
+      0,
+      -3.4,
+      1.1
+     ],
+     "mira": [
+      0.05,
+      0.1,
+      1.1
+     ],
+     "lente": 46,
+     "corte": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0.05,
+     "g": 0.6
+    },
+    {
+     "k": "sello",
+     "s": 2,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "say": "Vuelve a jalar. Hoy pesas más que tu estaca.",
+   "set": "desierto",
+   "setOpc": {
+    "hora": "atardecer"
+   },
+   "trans": "zoom",
+   "mus": "mayor",
+   "resalta": [
+    "jalar",
+    "más",
+    "estaca"
+   ],
+   "props": [
+    {
+     "k": "elefante",
+     "x": -0.4,
+     "y": 0.4,
+     "esc": 1.2,
+     "rot": -50,
+     "estaca": [
+      -1.1,
+      -0.75
+     ],
+     "eesc": 1.0,
+     "jala": [
+      [
+       0.15,
+       1.15
+      ]
+     ],
+     "sale": 1.1,
+     "camina": [
+      [
+       1.15,
+       4.5
+      ]
+     ],
+     "trompa": [
+      1.5,
+      9
+     ],
+     "mov": [
+      {
+       "r": 1.15,
+       "x": 0.0,
+       "y": -0.3,
+       "dur": 2.4,
+       "lineal": true
+      }
+     ],
+     "triste": [
+      [
+       0,
+       0.3
+      ],
+      [
+       1.1,
+       0
+      ]
+     ]
+    }
+   ],
+   "actores": [],
+   "textos": [
+    {
+     "t": "SE SOLTÓ",
+     "tipo": "golpe",
+     "y": 280,
+     "tam": 130,
+     "caja": "naranja",
+     "col": "#101010",
+     "r": 1.35
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      -0.9,
+      -4.6,
+      0.9
+     ],
+     "mira": [
+      -0.45,
+      -0.2,
+      0.75
+     ],
+     "lente": 42
+    },
+    {
+     "de": 0.28,
+     "pos": [
+      -0.6,
+      -5.8,
+      1.1
+     ],
+     "mira": [
+      -0.15,
+      0,
+      1.05
+     ],
+     "lente": 42
+    },
+    {
+     "de": 1,
+     "pos": [
+      0.4,
+      -6.9,
+      1.4
+     ],
+     "mira": [
+      0.15,
+      0,
+      1.2
+     ],
+     "lente": 42
+    }
+   ],
+   "tiembla": {
+    "r": 1.1,
+    "dur": 0.5,
+    "g": 0.03
+   },
+   "sfx": [
+    {
+     "k": "golpe",
+     "r": 1.1
+    },
+    {
+     "k": "campana",
+     "r": 1.4,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "say": "Porque lo ataron de pequeño… ¿Y a ti? ¿Cuál es tu estaca: el miedo, o el qué dirán?",
+   "set": "mesa",
+   "setOpc": {
+    "c": "#34363F",
+    "rim": "#FF8A3C"
+   },
+   "trans": "plastilina",
+   "mus": "mayor",
+   "resalta": [
+    "pequeño",
+    "estaca",
+    "miedo",
+    "dirán"
+   ],
+   "subY": 1500,
+   "props": [
+    {
+     "k": "elefante",
+     "x": 0.5,
+     "y": 0.5,
+     "esc": 0.68,
+     "rot": -70,
+     "cria": true,
+     "trompa": [
+      1.5,
+      20
+     ]
+    },
+    {
+     "k": "letras",
+     "t": "IMPULSO REAL",
+     "x": 0,
+     "y": -0.95,
+     "z": 0.02,
+     "tam": 0.21,
+     "c": "naranja",
+     "s": 2,
+     "at": 0.45
+    }
+   ],
+   "actores": [
+    {
+     "p": "carnero",
+     "x": -0.62,
+     "y": 0.1,
+     "esc": 0.95,
+     "rot": 16,
+     "pose": "reposo",
+     "cara": "feliz",
+     "mira": [
+      0.5,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "rot": 6,
+       "mira": [
+        0,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "t": "¿Cuál es tu estaca?",
+     "tipo": "sube",
+     "y": 205,
+     "tam": 72,
+     "s": 2,
+     "at": 0
+    },
+    {
+     "t": "A · EL MIEDO",
+     "tipo": "golpe",
+     "y": 320,
+     "tam": 72,
+     "caja": "naranja",
+     "col": "#101010",
+     "s": 2,
+     "at": 0.45
+    },
+    {
+     "t": "B · EL QUÉ DIRÁN",
+     "tipo": "golpe",
+     "y": 430,
+     "tam": 72,
+     "caja": "negro",
+     "s": 2,
+     "at": 0.75
+    }
+   ],
+   "cam": [
+    {
+     "de": 0,
+     "pos": [
+      0.9,
+      -5.7,
+      1.6
+     ],
+     "mira": [
+      0,
+      0,
+      1.15
+     ],
+     "lente": 46
+    },
+    {
+     "de": 1,
+     "pos": [
+      -0.2,
+      -5.2,
+      1.5
+     ],
+     "mira": [
+      0,
+      0,
+      1.12
+     ],
+     "lente": 46
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0,
+     "g": 0.5
+    },
+    {
+     "k": "pop",
+     "s": 2,
+     "at": 0.45
+    },
+    {
+     "k": "pop",
+     "s": 2,
+     "at": 0.75
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#Reflexion",
+  "#Psicologia",
+  "#Historias"
+ ],
+ "sources": [],
+ "post": "Lo ataron de pequeño… y de grande ya no lo intentó.\n\nCuentan que a una cría de elefante le amarraron la pata a una estaca. Jaló un día entero, jaló otro, y la estaca no se movió. Una noche dejó de jalar.\n\nLuego creció. Ya podía tirar un árbol, pero seguía ahí, con la misma cuerda y la misma estaca. La estaca nunca creció. Creció él, y nadie le avisó.\n\nA muchos nos amarraron con una frase: «eso no es para ti», «tú no puedes». La pregunta no es si pudiste a los ocho años. Es si ya lo volviste a intentar.\n\n¿Cuál es tu estaca: el miedo o el qué dirán?\n\nVersión propia de un cuento popular, en animación de plastilina 3D con voz generada con IA.",
+ "redes_textos": {
+  "tiktok": "Lo ataron de pequeño… y de grande ya no lo intentó. ¿Cuál es tu estaca: el miedo o el qué dirán? #Reflexion #Psicologia #Historias",
+  "youtube": {
+   "titulo": "El elefante y la estaca: por qué dejaste de intentarlo #Shorts",
+   "descripcion": "Una cría de elefante jala la cuerda dos días y la estaca no se mueve. Años después puede tirar un árbol… y ya no lo intenta. Una versión propia del cuento popular sobre lo que aprendimos de niños.\n\nAnimación de plastilina 3D con voz generada con IA.\n\n#Reflexion #Psicologia #Historias"
+  }
+ }
+}
