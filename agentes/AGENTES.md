@@ -24,6 +24,16 @@ Columnas: A Fecha (AAAA-MM-DD) · B Hora (HH:MM, Ciudad Juárez) · C Página (`
 - Nunca pongas tokens ni llaves en el repositorio, en la hoja ni en mensajes. Los secretos viven solo en GitHub.
 - Clona con `git clone --depth 30 https://github.com/albertogarciardguez-create/pagina-fb ~/pagina-fb` (tiempo de espera generoso) y corre `bash setup.sh` antes de generar.
 
+## 🟠 ACTUALIZACIÓN AUDIOVISUAL · IR · retro del Panel (21 dic 2026, pedido de Alberto: «tómalo en cuenta y toma acción inmediata»)
+Panel de Facebook de Impulso Real, últimos 30 días (21 nov – 20 dic): 12,658 visualizaciones (−19 %), 4,864 reproducciones de 3 s (+8 %), **52 reproducciones de 1 minuto (−89 %)**, 1 d 6 h de reproducción (+1 %). Reels = 99.6 % de las visualizaciones; **no seguidores = 99.5 %**.
+Lectura: el 3 s sube, pero casi nadie llega al minuto, porque desde el 16 dic todos los videos duran 44–58 s: **no pueden sumar reproducciones de 1 minuto**. Y casi todo el alcance es de gente que no nos sigue: conseguimos vistas, no seguidores.
+
+Reglas desde el 22 dic (prueba de una sola variable esta semana: la duración):
+1. **Toda pieza de modelo A (minidocumental) dura 62–75 s**: plastilina de Grinberg ya está hecha y no se toca; aplica a los cómics de modelo A y, si Alberto lo aprueba, a Paper Cut (su rango actual es 45–60 s). Los modelos B (30–60 s) y C (25–45 s) no cambian sin autorización.
+2. Para que lleguen al minuto: gancho en 0–2 s, **re-gancho a los 25–30 s** («pero lo que nadie sabe es…») y **una revelación guardada para los 50–55 s**; la pregunta final va después del segundo 60. Sin relleno: si no hay historia para 62 s, se hace modelo B o C corto.
+3. En el control diario, por pieza: duración, % visto y, cuando Windsor lo dé, vistas de 1 minuto. Se compara la mediana de las piezas de ≥62 s contra la de 44–58 s (misma vía, Windsor) el domingo 27 dic. Si el % visto cae más de un tercio y no suben las de 1 minuto, se regresa a 45–58 s.
+4. Seguidores (siguiente variable, no esta semana): proponer a Alberto probar el cierre «Sígueme: cada noche una historia que no te contaron» en lugar de la pregunta A/B en una pieza al día.
+
 ## 🎬 FORMATO DE VIDEO DE IMPULSO REAL (desde el 16 dic 2026, aprobado por Alberto el 15 dic)
 Los videos diarios de Impulso Real son dos: **cómic** a las 12:30 (`"motor": "comic"`) y **plastilina 3D** a las 19:30 (`"motor": "plastilina"`). Reemplazan a la plantilla 2D «personas» solo en Impulso Real; Señor Fútbol no cambia. **Los temas no cambian**: mandan las filas autorizadas de la hoja Temario. A las 16:00 va una **noticia explicada** en cómic (pedido de Alberto, 15 dic): un hecho de las últimas 72 h con 2 fuentes y qué significa para la gente; si ese día no hay noticia verificable, va la gráfica. Máximo 3 piezas al día. Guía: `engine/plastilina/LEEME.md`.
 
