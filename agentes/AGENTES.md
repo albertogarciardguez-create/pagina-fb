@@ -179,6 +179,7 @@ Fechas que se aprovechan (el planeador las pone sí o sí): Liguilla (semifinale
 5. **Final en bucle:** la última frase conecta con la primera para que se repita.
 6. **Un solo llamado** al final y con motivo: seguir (“sígueme: cada noche una historia que no te contaron”) o comentar A/B. No apiles “guarda, comparte, comenta y sígueme”.
 7. Duración según la tabla; si pasa, se recorta contexto, nunca el gancho.
+8. **Señor Fútbol: todos los reels entre 30 y 45 s** (panel de Facebook del 21 dic: «mejor duración 30–45 s, +34 %»). Solo 3.9 % de las vistas vienen de seguidores: el cierre de las series con continuidad (leyendas del Tri) dice por qué seguir («aquí vamos contando los goles del Tri, uno por uno»).
 
 ### Texto del post (todas las redes)
 - Primera línea = el gancho (no el título). Una pregunta fácil de contestar. **3 hashtags**: 1 amplio (#LigaMX, #Fe, #Historias) + 2 del tema. Sin ligas en reels (bajan el alcance) y sin emojis de relleno.

@@ -2,14 +2,15 @@
  "redes": {
   "facebook": {
    "ok": true,
-   "id": "1844503386756450",
-   "url": "https://www.facebook.com/reel/1844503386756450",
+   "id": "2116354925679383",
+   "url": "https://www.facebook.com/reel/2116354925679383",
    "programado": true,
    "via": "windsor",
-   "fecha": "2026-12-21 09:15"
+   "fecha": "2026-12-21 15:52",
+   "nota": "v2 tras el panel de Facebook; la v1 se borró de la programación"
   }
  },
- "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-21-sf-negrete-tijera-2d.mp4",
+ "video": "https://raw.githubusercontent.com/albertogarciardguez-create/pagina-fb/videos/2026-12-21-sf-negrete-tijera-2d-v2.mp4",
  "actualizado": "2026-12-21 09:04",
  "estado": "completo"
 }

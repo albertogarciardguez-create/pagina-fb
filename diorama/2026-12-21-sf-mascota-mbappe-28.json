@@ -62,7 +62,7 @@
   "https://okdiario.com/diariomadridista/real-madrid/mbappe-cumple-madrid-celebra-21439311",
   "verificado 2026-12-21 (Ciudad Juárez)"
  ],
- "nota": "El minuto del gol de Bellingham varía (75 a 78): no se dice. Sus goles en la liga también (16 o 17): no se dicen.",
+ "nota": "El minuto del gol de Bellingham varía (75 a 78): no se dice. Sus goles en la liga también (16 o 17): no se dicen. 21 dic 15:45: se alarga a ~32 s porque el panel de Facebook marca 30–45 s como la mejor duración (+34 %). El 2.º gol tras el error de Soriano en la salida: El Periódico de Ceuta y Diario Extra.",
  "scenes": [
   {
    "mus": "cumbia",
@@ -242,6 +242,92 @@
     }
    ],
    "gap": 0.4
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "¡Que le muerda! ¡Que le muerda! ¡Mordida, Kylian!",
+   "voz": [
+    "grito",
+    "grito",
+    "alegre"
+   ],
+   "fondo": "fiesta",
+   "pose": "baile",
+   "cara": "feliz",
+   "confeti": 50,
+   "resalta": [
+    "muerda",
+    "mordida"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.1,
+     "pose": "arriba",
+     "salto": 90
+    },
+    {
+     "s": 1,
+     "at": 0.1,
+     "pose": "senala",
+     "cara": "picaro",
+     "salto": 60
+    },
+    {
+     "s": 2,
+     "at": 0.2,
+     "pose": "baile",
+     "cara": "feliz",
+     "gira": 1
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.05
+    },
+    {
+     "s": 1,
+     "at": 0.1
+    }
+   ],
+   "graf": [
+    {
+     "k": "pastel",
+     "n": 7,
+     "t": "MBAPPÉ 28",
+     "y": 620,
+     "z": 1.12,
+     "s": 0,
+     "at": 0,
+     "sopla": {
+      "r": 0
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "k": "corneta",
+     "s": 0,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.7
+    },
+    {
+     "k": "ovacion",
+     "s": 2,
+     "at": 0.2,
+     "g": 0.4
+    }
+   ]
   },
   {
    "mus": "cumbia",
@@ -434,6 +520,112 @@
      "k": "ovacion",
      "s": 3,
      "at": 0.2,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "¿Y quién le envolvió ese regalo? ¡El mismo Dépor! Falló en la salida… ¡gracias, vecino!",
+   "voz": [
+    "misterio",
+    "grito",
+    "rapido",
+    "alegre"
+   ],
+   "fondo": "morado",
+   "pose": "jarras",
+   "cara": "duda",
+   "resalta": [
+    "envolvió",
+    "dépor",
+    "salida",
+    "gracias"
+   ],
+   "acc": [
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "sombrero",
+     "cara": "sorpresa",
+     "salto": 80
+    },
+    {
+     "s": 2,
+     "at": 0,
+     "pose": "encoger",
+     "cara": "duda",
+     "suda": true
+    },
+    {
+     "s": 3,
+     "at": 0,
+     "pose": "baile",
+     "cara": "picaro",
+     "suda": false
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0
+    },
+    {
+     "s": 3,
+     "at": 0
+    }
+   ],
+   "graf": [
+    {
+     "k": "grande",
+     "t": "¿QUIÉN?",
+     "y": 520,
+     "z": 260,
+     "c": "#FFFFFF",
+     "s": 0,
+     "at": 0.1,
+     "hasta": {
+      "s": 1,
+      "at": 0
+     }
+    },
+    {
+     "k": "globo",
+     "t": "GRACIAS, DÉPOR",
+     "y": 520,
+     "z": 140,
+     "c": "#FFD23B",
+     "s": 1,
+     "at": 0,
+     "rot": -0.04
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.5
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0,
+     "g": 0.8
+    },
+    {
+     "k": "resbalon",
+     "s": 2,
+     "at": 0.1,
+     "g": 0.6
+    },
+    {
+     "k": "corneta",
+     "s": 3,
+     "at": 0,
      "g": 0.5
     }
    ]
