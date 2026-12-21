@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-21-sf-intercambio-equipo",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-21-sf-intercambio-equipo.json",
+ "hora": "2026-12-21 12:30",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Gráfica 3.0",
+ "serie": "Deportivo La Cuota",
+ "franquicia": "Deportivo La Cuota",
+ "personaje": "Brayan, Kevin, Chuy y Toño",
+ "tema": "El intercambio de regalos del equipo",
+ "objetivo": "comentarios",
+ "puntaje_tema": 87,
+ "calidad": {
+  "total": 87,
+  "gancho": 18,
+  "retencion": 16,
+  "originalidad": 13,
+  "comico_emocional_o_informativo": 14,
+  "interaccion": 10,
+  "audiovisual": 9,
+  "monetizable": 7
+ },
+ "costo": "$0",
+ "experimento": "expectativa contra realidad, tema de temporada"
+}

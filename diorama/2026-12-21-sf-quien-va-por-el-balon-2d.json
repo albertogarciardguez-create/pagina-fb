@@ -1,0 +1,975 @@
+{
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "acento": "#C4F52B",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.1,
+ "pausaFrase": 0.18,
+ "pausaEscena": 0.26,
+ "inicio": 0.15,
+ "cola": 1.8,
+ "id": "2026-12-21-sf-quien-va-por-el-balon-2d",
+ "titulo": "¿Quién va por el balón?",
+ "serie": "Deportivo La Cuota",
+ "episodio": 7,
+ "elenco": "la-cuota",
+ "gancho": "La voló…\n<em>otra vez</em>",
+ "gancho_dur": 1.9,
+ "nota": "Episodio 7, primero después de los pilotos. Comedia original; abre con acción física y termina con la misma acción (bucle).",
+ "sources": [],
+ "scenes": [
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "dia",
+    "porteriaX": 1180
+   },
+   "say": "¡Golazo! ¡Con efecto! Con efecto… se fue a la avenida.",
+   "voz": [
+    "brayan",
+    "brayan",
+    "kevin"
+   ],
+   "subY": 1600,
+   "subFondo": true,
+   "resalta": [
+    "efecto",
+    "avenida"
+   ],
+   "cam": {
+    "x": 470,
+    "y": 1130,
+    "z": 1.25
+   },
+   "camSteps": [
+    {
+     "r": 0.4,
+     "cam": {
+      "x": 640,
+      "y": 900,
+      "z": 1.02
+     },
+     "dur": 0.4
+    },
+    {
+     "s": 2,
+     "at": -0.1,
+     "cam": {
+      "x": 850,
+      "y": 1120,
+      "z": 1.7
+     },
+     "dur": 0.25
+    }
+   ],
+   "props": [
+    {
+     "k": "balon",
+     "x": 520,
+     "y": 1510,
+     "radio": 27,
+     "sinPop": true,
+     "capa": "frente",
+     "gira": 12,
+     "r": 0.28,
+     "mov": {
+      "r": 0.28,
+      "x": 1250,
+      "y": 330,
+      "dur": 1.0,
+      "arco": 160,
+      "lineal": true,
+      "s_": 0.35
+     }
+    },
+    {
+     "k": "balon",
+     "x": 520,
+     "y": 1510,
+     "radio": 27,
+     "sinPop": true,
+     "capa": "frente",
+     "hasta": {
+      "r": 0.28
+     }
+    },
+    {
+     "k": "polvo",
+     "x": 470,
+     "y": 1590,
+     "r": 0.3,
+     "radio": 170,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 400,
+     "y": 1540,
+     "v": 1,
+     "dir": 1,
+     "pose": "carrera_tiro",
+     "cara": "determinado",
+     "acc": [
+      {
+       "r": 0.16,
+       "pose": "patear",
+       "dur": 0.12
+      },
+      {
+       "r": 0.9,
+       "v": 0.2,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "dur": 0.2,
+       "salto": 50
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 850,
+     "y": 1500,
+     "z": -1,
+     "pose": "relajado",
+     "cara": "neutral",
+     "mira": [
+      -0.6,
+      0
+     ],
+     "acc": [
+      {
+       "r": 0.4,
+       "mira": [
+        0.6,
+        -1
+       ],
+       "cara": "sorpresa",
+       "dur": 0.2
+      },
+      {
+       "s": 2,
+       "at": 0.1,
+       "pose": "encoger",
+       "cara": "frustrado",
+       "mira": [
+        0,
+        0
+       ],
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "patada",
+     "d": 0.28,
+     "g": 1.1
+    },
+    {
+     "k": "whoosh",
+     "d": 0.35,
+     "g": 0.8
+    },
+    {
+     "k": "grillos",
+     "s": 2,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ],
+   "gap": 0.2
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "dia"
+   },
+   "say": "El que la vuela, va por ella. Yo no fui… fue el viento.",
+   "voz": [
+    "chuy",
+    "brayan"
+   ],
+   "resalta": [
+    "vuela",
+    "ella",
+    "viento"
+   ],
+   "cam": {
+    "x": 420,
+    "y": 1110,
+    "z": 1.4
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": -0.05,
+     "cam": {
+      "x": 690,
+      "y": 1100,
+      "z": 1.65
+     },
+     "dur": 0.25
+    }
+   ],
+   "actores": [
+    {
+     "id": "c",
+     "p": "chuy",
+     "x": 290,
+     "y": 1540,
+     "pose": "reclamar",
+     "cara": "enojado",
+     "mira": [
+      0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.5,
+       "pose": "jarras",
+       "cara": "neutral",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 700,
+     "y": 1540,
+     "pose": "encoger",
+     "cara": "sorpresa",
+     "mira": [
+      -0.6,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "cara": "feliz",
+       "mira": [
+        0.5,
+        -0.6
+       ],
+       "pose": "senalar",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.75,
+     "g": 0.6
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "dia"
+   },
+   "say": "¿Y el de repuesto? Ese… era el de repuesto.",
+   "voz": [
+    "brayan",
+    "chuy"
+   ],
+   "resalta": [
+    "repuesto"
+   ],
+   "corte": true,
+   "cam": {
+    "x": 660,
+    "y": 1110,
+    "z": 1.55
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": -0.05,
+     "cam": {
+      "x": 310,
+      "y": 1090,
+      "z": 1.75
+     },
+     "dur": 0.25
+    }
+   ],
+   "actores": [
+    {
+     "id": "c",
+     "p": "chuy",
+     "x": 290,
+     "y": 1540,
+     "pose": "anotar",
+     "obj": "libreta",
+     "cara": "enojado",
+     "mira": [
+      0,
+      0.7
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.05,
+       "mira": [
+        0,
+        0
+       ],
+       "cara": "triste",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 700,
+     "y": 1540,
+     "pose": "manos_cadera",
+     "cara": "feliz",
+     "mira": [
+      -0.7,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.7,
+       "cara": "asustado",
+       "pose": "manos_cabeza",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.9,
+     "g": 0.6
+    }
+   ],
+   "gap": 0.45
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "dia"
+   },
+   "say": "¿Quién va? Me truena la rodilla. Yo cuido… la portería.",
+   "voz": [
+    "chuy",
+    "tacho",
+    "kevin"
+   ],
+   "resalta": [
+    "quién",
+    "rodilla",
+    "portería"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.05
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": -0.05,
+     "cam": {
+      "x": 330,
+      "y": 1130,
+      "z": 1.6
+     },
+     "dur": 0.25
+    },
+    {
+     "s": 2,
+     "at": -0.05,
+     "cam": {
+      "x": 770,
+      "y": 1110,
+      "z": 1.6
+     },
+     "dur": 0.25
+    }
+   ],
+   "actores": [
+    {
+     "id": "c",
+     "p": "chuy",
+     "x": 545,
+     "y": 1460,
+     "z": -2,
+     "esc": 0.92,
+     "pose": "reclamar",
+     "cara": "grito",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.4,
+       "pose": "brazos_cruzados",
+       "cara": "enojado",
+       "mira": [
+        -0.8,
+        0
+       ],
+       "dur": 0.2
+      },
+      {
+       "s": 2,
+       "at": 0.4,
+       "mira": [
+        0.8,
+        0
+       ],
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "t",
+     "p": "tacho",
+     "x": 280,
+     "y": 1540,
+     "pose": "relajado",
+     "cara": "feliz",
+     "mira": [
+      -0.8,
+      -0.5
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "pose": {
+        "ai": [
+         0.2,
+         0.7
+        ],
+        "ad": [
+         0.3,
+         0.9
+        ],
+        "pi": [
+         0.05,
+         0
+        ],
+        "pd": [
+         0.75,
+         -1.1
+        ],
+        "lean": 0.1
+       },
+       "cara": "asustado",
+       "mira": [
+        0,
+        0.5
+       ],
+       "dur": 0.25
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 820,
+     "y": 1540,
+     "pose": "relajado",
+     "cara": "neutral",
+     "mira": [
+      0.8,
+      -0.6
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0,
+       "pose": "portero_listo",
+       "cara": "asustado",
+       "mira": [
+        -0.4,
+        0
+       ],
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "grillos",
+     "s": 0,
+     "at": 0.8,
+     "g": 0.7
+    },
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.5
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "tarde"
+   },
+   "say": "¡Ya llegué! Miren… ¡me encontré un balón!",
+   "voz": "tono",
+   "resalta": [
+    "llegué",
+    "encontré",
+    "balón"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1100,
+    "z": 1.12
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": -0.05,
+     "cam": {
+      "x": 690,
+      "y": 1080,
+      "z": 1.6
+     },
+     "dur": 0.3
+    }
+   ],
+   "props": [
+    {
+     "k": "polvo",
+     "x": 740,
+     "y": 1620,
+     "r": 0.8,
+     "radio": 180,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "o",
+     "p": "tono",
+     "x": 1500,
+     "y": 1560,
+     "obj": "balon",
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "muyfeliz",
+     "acc": [
+      {
+       "r": 0,
+       "x": 720,
+       "corre": true,
+       "dur": 0.85
+      },
+      {
+       "s": 1,
+       "at": -0.1,
+       "v": 0,
+       "pose": {
+        "ai": [
+         0.3,
+         0.1
+        ],
+        "ad": [
+         2.4,
+         0.2
+        ]
+       },
+       "dur": 0.18
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 330,
+     "y": 1540,
+     "pose": "manos_cabeza",
+     "cara": "triste",
+     "mira": [
+      0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.5,
+       "pose": "celebrar",
+       "cara": "grito",
+       "salto": 90,
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "p": "chuy",
+     "x": 130,
+     "y": 1460,
+     "z": -2,
+     "esc": 0.9,
+     "pose": "brazos_cruzados",
+     "cara": "enojado",
+     "mira": [
+      0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.6,
+       "cara": "sorpresa",
+       "pose": "celebrar",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "resbalon",
+     "s": 0,
+     "at": 0,
+     "g": 0.4
+    },
+    {
+     "k": "ovacion",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.4
+    }
+   ],
+   "gap": 0.25
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "tarde",
+    "porteriaX": 1180
+   },
+   "say": "¡Dámela! ¡Yo resuelvo! ¡No, Brayan!",
+   "voz": [
+    "brayan",
+    "brayan",
+    "chuy"
+   ],
+   "subY": 1600,
+   "subFondo": true,
+   "resalta": [
+    "resuelvo",
+    "no",
+    "brayan"
+   ],
+   "cam": {
+    "x": 470,
+    "y": 1130,
+    "z": 1.35
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.75,
+     "cam": {
+      "x": 640,
+      "y": 880,
+      "z": 1.0
+     },
+     "dur": 0.4
+    }
+   ],
+   "props": [
+    {
+     "k": "balon",
+     "x": 520,
+     "y": 1510,
+     "radio": 27,
+     "sinPop": true,
+     "capa": "frente",
+     "hasta": {
+      "s": 1,
+      "at": 0.7
+     }
+    },
+    {
+     "k": "balon",
+     "x": 520,
+     "y": 1510,
+     "radio": 27,
+     "sinPop": true,
+     "capa": "frente",
+     "gira": 12,
+     "s": 1,
+     "at": 0.7,
+     "mov": {
+      "s": 1,
+      "at": 0.7,
+      "x": 1250,
+      "y": 310,
+      "dur": 1.1,
+      "arco": 160,
+      "lineal": true,
+      "s_": 0.35
+     }
+    },
+    {
+     "k": "polvo",
+     "x": 470,
+     "y": 1590,
+     "s": 1,
+     "at": 0.72,
+     "radio": 170,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 400,
+     "y": 1540,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "muyfeliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "carrera_tiro",
+       "cara": "determinado",
+       "dur": 0.2
+      },
+      {
+       "s": 1,
+       "at": 0.6,
+       "pose": "patear",
+       "dur": 0.12
+      },
+      {
+       "s": 2,
+       "at": 0.5,
+       "v": 0,
+       "pose": "encoger",
+       "cara": "preocupado",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "p": "chuy",
+     "x": 830,
+     "y": 1480,
+     "z": -1,
+     "esc": 0.95,
+     "pose": "brazos_cruzados",
+     "cara": "neutral",
+     "mira": [
+      -0.7,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "cara": "asustado",
+       "pose": "reclamar",
+       "dur": 0.2
+      },
+      {
+       "s": 2,
+       "at": 0,
+       "pose": "manos_cabeza",
+       "cara": "grito",
+       "mira": [
+        0.6,
+        -1
+       ],
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 1,
+     "at": 0.7,
+     "g": 1.1
+    },
+    {
+     "k": "whoosh",
+     "s": 1,
+     "at": 0.78,
+     "g": 0.8
+    }
+   ],
+   "gap": 0.75
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "tarde"
+   },
+   "say": "En mis tiempos… el balón era de piedra. Y volvía solo.",
+   "voz": "tacho",
+   "corte": true,
+   "resalta": [
+    "tiempos",
+    "piedra",
+    "volvía",
+    "solo"
+   ],
+   "cam": {
+    "x": 500,
+    "y": 1090,
+    "z": 1.5
+   },
+   "cam2": {
+    "x": 500,
+    "y": 1070,
+    "z": 1.85
+   },
+   "actores": [
+    {
+     "id": "t",
+     "p": "tacho",
+     "x": 500,
+     "y": 1540,
+     "pose": "brazos_cruzados",
+     "cara": "determinado",
+     "mira": [
+      0.6,
+      -0.4
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "mira": [
+        0,
+        0
+       ],
+       "pose": "jarras",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 840,
+     "y": 1480,
+     "z": -2,
+     "esc": 0.9,
+     "pose": "relajado",
+     "cara": "cansado",
+     "mira": [
+      -0.6,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.4,
+       "cara": "sorpresa",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.95,
+     "g": 0.6
+    }
+   ],
+   "gap": 0.45
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Quién va por el balón en tu equipo?",
+   "voz": "beto",
+   "q": [
+    "¿Quién va",
+    "por el balón?"
+   ],
+   "opts": [
+    "EL QUE LA VOLÓ",
+    "EL NUEVO"
+   ],
+   "mus": "comedia",
+   "vineta": 0.2
+  }
+ ],
+ "post": "Penal, tiro libre o despeje: siempre hay uno que la manda a la avenida.\n\nBrayan «El Fenómeno» dice que fue el viento. Al Profe Tacho le truena la rodilla, Kevin cuida la portería y Don Chuy ya sacó el balón de repuesto… que era ese.\n\nEn tu equipo, cuando se vuela el balón, ¿quién va por él?",
+ "hashtags": [
+  "#FutbolAmateur",
+  "#FutbolLlanero",
+  "#Futbol7",
+  "#DeportivoLaCuota"
+ ],
+ "redes_textos": {
+  "facebook": "Penal, tiro libre o despeje: siempre hay uno que la manda a la avenida.\n\nBrayan «El Fenómeno» dice que fue el viento. Al Profe Tacho le truena la rodilla, Kevin cuida la portería y Don Chuy ya sacó el balón de repuesto… que era ese.\n\nEn tu equipo, cuando se vuela el balón, ¿quién va por él?\n\n#FutbolAmateur #FutbolLlanero #Futbol7 #DeportivoLaCuota",
+  "tiktok": "«Fue el viento», dijo el que la mandó a la avenida 💨⚽ ¿Quién va por el balón en tu equipo? #futbolamateur #futbolllanero #humorfutbolero"
+ }
+}

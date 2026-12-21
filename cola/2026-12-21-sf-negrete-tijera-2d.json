@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-21-sf-negrete-tijera-2d",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-21-sf-negrete-tijera-2d.json",
+ "hora": "2026-12-21 20:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Leyenda 2D",
+ "serie": "Leyendas del Tri",
+ "franquicia": "Leyendas del Tri",
+ "personaje": "Negrete y Aguirre",
+ "tema": "La tijera de Negrete en México 86, el gol más votado de los Mundiales",
+ "objetivo": "alcance",
+ "puntaje_tema": 91,
+ "calidad": {
+  "total": 91,
+  "gancho": 19,
+  "retencion": 18,
+  "originalidad": 13,
+  "comico_emocional_o_informativo": 14,
+  "interaccion": 10,
+  "audiovisual": 9,
+  "monetizable": 8
+ },
+ "costo": "$0",
+ "experimento": "leyenda a las 20:00 para separar hora y serie; pregunta polémica Maradona"
+}

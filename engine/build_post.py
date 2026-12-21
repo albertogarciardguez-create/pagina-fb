@@ -23,6 +23,7 @@ Esquema (posts/<id>.json):
         # "ilustracion": "ticket" + "ticket" {cab [líneas], filas [[concepto, precio]], total [concepto, precio], pie, y, rot} y "fondo": "lima": nota de compra sobre verde lima, banda negra (18 dic)
         # "ilustracion": "cuerpo" + "partes" [[lado "i"|"d", y del rótulo, [x, y] del punto en la figura, TÍTULO, texto]]: jugador de frente con rótulos (19 dic)
         # "ilustracion": "carta" + "carta" {para, filas [texto], pd [líneas], firma, y, rot}: carta en hoja rayada con palomitas de balón (20 dic)
+        # "ilustracion": "regalos" + "regalos" [{quien, pidio, toco, c, c2, rot, dx}]: intercambio, caja abierta con lo que pidió (tachado) y lo que le tocó; "fondo": "claro" (21 dic)
         # IR 3.0 (15 dic 2026): infografía editorial minimalista (#111111, #FF6D19, #F2F1EB); "texto" = titular, máx. 4 filas
    "post": "texto del post con pregunta 👇", "hashtags": ["#..."], "sources": ["https://..."]}
 Formato 1080×1350 (4:5, el que más ocupa en el feed). Sin fotos, escudos ni logos de terceros.
@@ -258,6 +259,19 @@ def editorial(h):
         som = Image.new("RGBA", pap.size, (17, 17, 17, 0)); som.putalpha(pap.getchannel("A").point(lambda v: v * 90 // 255))
         im.paste(som, (px + 12, py + 16), som); im.paste(pap, (px, py), pap)
         ci = Image.new("RGBA", (230, 58), (196, 245, 43, 225)).rotate(-5, expand=True, resample=Image.BICUBIC); im.paste(ci, (W // 2 - ci.width // 2, py - 26), ci)
+    if h.get("ilustracion") == "regalos":  # intercambio: una caja abierta por persona, lo que pidió (tachado) y lo que le tocó (21 dic)
+        d = ImageDraw.Draw(im); y0, alto = h.get("regalos_y", 400), h.get("regalos_alto", 196); z = lambda *v: [a * 4 for a in v]
+        for k, rg in enumerate(h["regalos"]):
+            yy = y0 + k * alto; c, m = rg["c"], rg.get("c2", "#111111")
+            if k:
+                d.line([(80, yy - 20), (1000, yy - 20)], fill="#CFCCC2", width=3)
+            caja = Image.new("RGBA", (190 * 4, 180 * 4), (0, 0, 0, 0)); q = ImageDraw.Draw(caja)
+            q.rounded_rectangle(z(29, 76, 161, 168), 32, fill="#111111"); q.rounded_rectangle(z(36, 83, 154, 161), 14, fill=c); q.rectangle(z(84, 83, 106, 161), fill=m)
+            tapa = Image.new("RGBA", (190 * 4, 74 * 4), (0, 0, 0, 0)); q = ImageDraw.Draw(tapa)
+            q.ellipse(z(48, 2, 96, 38), fill="#111111"); q.ellipse(z(94, 2, 142, 38), fill="#111111"); q.ellipse(z(56, 10, 88, 30), fill=m); q.ellipse(z(102, 10, 134, 30), fill=m)
+            q.rounded_rectangle(z(18, 34, 172, 70), 32, fill="#111111"); q.rounded_rectangle(z(25, 41, 165, 63), 14, fill=c); q.rectangle(z(84, 41, 106, 63), fill=m)
+            tapa = tapa.rotate(rg.get("rot", 14), expand=True, resample=Image.BICUBIC); caja.alpha_composite(tapa, (max(0, int((95 + rg.get("dx", 0)) * 4 - tapa.width / 2)), max(0, int(44 * 4 - tapa.height / 2)))) if tapa.width <= caja.width else caja.alpha_composite(tapa.crop(((tapa.width - caja.width) // 2, 0, (tapa.width + caja.width) // 2, tapa.height)), (0, max(0, int(44 * 4 - tapa.height / 2))))
+            caja = caja.resize((190, 180), Image.LANCZOS); im.paste(caja, (62, yy - 12), caja)
     d = ImageDraw.Draw(im)
     x0 = 80
     for n, c in enumerate(h.get("canchas", [])):
@@ -275,6 +289,15 @@ def editorial(h):
         d.text((xx, yy), tt, font=font("bb", 62), fill="#111111", anchor="lm" if izq else "rm")
         for k, ln in enumerate(ls):
             d.text((xx, yy + 66 + k * 38), " ".join(w for w, _, _ in ln), font=font("sb", 30), fill="#444444", anchor="lm" if izq else "rm")
+    for k, rg in enumerate(h.get("regalos", [])):
+        yy = h.get("regalos_y", 400) + k * h.get("regalos_alto", 196); xx = 272
+        d.text((xx, yy + 26), rg["quien"].upper(), font=font("bb", 40), fill="#111111", anchor="lm"); wq = d.textlength(rg["quien"].upper(), font=font("bb", 40))
+        fp = font("sb", 32); tp = "pidió " + rg["pidio"]; d.text((xx + wq + 16, yy + 26), tp, font=fp, fill="#6F6A62", anchor="lm")
+        w0 = d.textlength("pidió ", font=fp); d.line([(xx + wq + 14 + w0, yy + 28), (xx + wq + 20 + d.textlength(tp, font=fp), yy + 24)], fill="#C8202B", width=5)
+        fz = 76
+        while d.textlength(rg["toco"].upper(), font=font("bb", fz)) > W - 80 - xx:
+            fz -= 2
+        d.text((xx, yy + 104), rg["toco"].upper(), font=font("bb", fz), fill="#111111", anchor="lm")
     if h.get("kicker"):
         d.text((x0, 96), h["kicker"].upper(), font=font("sb", 30), fill=tinta, anchor="lm")
     y = h.get("texto_y", 150)

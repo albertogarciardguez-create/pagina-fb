@@ -1,0 +1,64 @@
+{
+ "id": "2026-12-21-sf-intercambio-equipo",
+ "pagina": "senorfutbol",
+ "estilo": "editorial",
+ "fondo": "claro",
+ "ilustracion": "regalos",
+ "kicker": "Deportivo La Cuota",
+ "texto": "El intercambio <em>del equipo</em>",
+ "texto_y": 140,
+ "texto_alto": 200,
+ "texto_max": 170,
+ "regalos_y": 350,
+ "regalos_alto": 212,
+ "regalos": [
+  {
+   "quien": "Brayan",
+   "pidio": "el Balón de Oro",
+   "toco": "Uno de chocolate",
+   "c": "#F2B92E",
+   "c2": "#C8202B",
+   "rot": 13,
+   "dx": 8
+  },
+  {
+   "quien": "Kevin",
+   "pidio": "jugar adelante",
+   "toco": "Otros guantes",
+   "c": "#8FE82A",
+   "c2": "#111111",
+   "rot": -12,
+   "dx": -8
+  },
+  {
+   "quien": "Don Chuy",
+   "pidio": "que le paguen",
+   "toco": "Un «luego te paso»",
+   "c": "#2F8F4E",
+   "c2": "#F2F1EB",
+   "rot": 9,
+   "dx": 4
+  },
+  {
+   "quien": "Toño",
+   "pidio": "un reloj",
+   "toco": "Llegó y ya habían barrido",
+   "c": "#3BA9FF",
+   "c2": "#F2F1EB",
+   "rot": -15,
+   "dx": -6
+  }
+ ],
+ "pregunta": "¿Qué es lo peor que te ha tocado?",
+ "post": "El intercambio del Deportivo La Cuota terminó en reclamos.\n\nBrayan pidió el Balón de Oro y le tocó uno de chocolate. Kevin pidió jugar adelante y le tocaron guantes. Don Chuy pidió que le pagaran y le tocó un «luego te paso». Toño… llegó cuando ya habían barrido.\n\n¿Qué es lo peor que te ha tocado en un intercambio?",
+ "hashtags": [
+  "#Intercambio",
+  "#FutbolAmateur",
+  "#DeportivoLaCuota",
+  "#Navidad"
+ ],
+ "redes_textos": {
+  "facebook": "El intercambio del Deportivo La Cuota terminó en reclamos.\n\nBrayan pidió el Balón de Oro y le tocó uno de chocolate. Kevin pidió jugar adelante y le tocaron guantes. Don Chuy pidió que le pagaran y le tocó un «luego te paso». Toño… llegó cuando ya habían barrido.\n\n¿Qué es lo peor que te ha tocado en un intercambio?\n\n#Intercambio #FutbolAmateur #DeportivoLaCuota #Navidad"
+ },
+ "sources": []
+}

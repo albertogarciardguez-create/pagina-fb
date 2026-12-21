@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-21-sf-quien-va-por-el-balon-2d",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-21-sf-quien-va-por-el-balon-2d.json",
+ "hora": "2026-12-21 16:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Comedia 2D",
+ "serie": "Deportivo La Cuota",
+ "franquicia": "Deportivo La Cuota",
+ "personaje": "Brayan, Chuy, Kevin, Tacho y Toño",
+ "tema": "Ep. 7: ¿quién va por el balón que se voló?",
+ "objetivo": "comentarios",
+ "puntaje_tema": 91,
+ "calidad": {
+  "total": 91,
+  "gancho": 18,
+  "retencion": 18,
+  "originalidad": 14,
+  "comico_emocional_o_informativo": 14,
+  "interaccion": 10,
+  "audiovisual": 9,
+  "monetizable": 8
+ },
+ "costo": "$0",
+ "experimento": "La Cuota a las 16:00 para separar hora y serie; abre con acción"
+}

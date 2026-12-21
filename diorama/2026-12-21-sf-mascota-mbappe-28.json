@@ -1,0 +1,671 @@
+{
+ "id": "2026-12-21-sf-mascota-mbappe-28",
+ "titulo": "Mbappé cumple 28 y se regala dos goles",
+ "serie": "El Señor Fútbol",
+ "plantilla": "mascota",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+10Hz",
+ "voice": "em_alex",
+ "voces": {
+  "grito": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+26Hz",
+   "vel": 1.12
+  },
+  "alegre": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+16Hz",
+   "vel": 1.16
+  },
+  "misterio": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+2Hz",
+   "vel": 1.0
+  },
+  "rapido": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+12Hz",
+   "vel": 1.24
+  },
+  "susto": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+22Hz",
+   "vel": 1.02
+  }
+ },
+ "speed": 1.12,
+ "pausaFrase": 0.12,
+ "pausaEscena": 0.2,
+ "inicio": 0.75,
+ "cola": 1.9,
+ "bpm": 116,
+ "musica_vol": 2.3,
+ "gancho": "",
+ "zapato": "#FF4B8B",
+ "post": "Cumplió 28 años… y se regaló dos goles. 🎂⚽\n\nKylian Mbappé festejó ayer en Riazor: penal al minuto 20 y otro al 65, tras un error del Dépor en la salida. Bellingham puso el 0-3.\n\nEl Real Madrid cierra el año a ocho puntos del Barcelona.\n\n¿Lo alcanza en la segunda vuelta o ya se le fue?",
+ "hashtags": [
+  "#RealMadrid",
+  "#Mbappé",
+  "#LaLiga"
+ ],
+ "redes_textos": {
+  "facebook": "Cumplió 28 años… y se regaló dos goles. 🎂⚽\n\nKylian Mbappé festejó ayer en Riazor: penal al minuto 20 y otro al 65, tras un error del Dépor en la salida. Bellingham puso el 0-3.\n\nEl Real Madrid cierra el año a ocho puntos del Barcelona.\n\n¿Lo alcanza en la segunda vuelta o ya se le fue?\n\n#RealMadrid #Mbappé #LaLiga",
+  "tiktok": "28 velitas y dos goles de regalo 🎂⚽ ¿Alcanza el Madrid al Barça? #mbappe #realmadrid #barcelona #laliga"
+ },
+ "sources": [
+  "https://www.elperiodicodeceuta.es/el-real-madrid-golea-al-depor-en-riazor-con-un-doblete-de-mbappe-y-cierra-el-ano-a-ocho-puntos-del-barca-en-liga/",
+  "https://sports.yahoo.com/soccer/articles/birthday-boy-mbapp-grabs-brace-221821377.html",
+  "https://elgoldigital.com/futbol/real-madrid-cf/deportivo-real-madrid-resultado-cronica-mbappe-bellingham-jornada-17",
+  "https://www.diarioextra.com/noticia/real-madrid-despide-el-2026-con-goleada-ante-el-depor/",
+  "https://okdiario.com/diariomadridista/real-madrid/mbappe-cumple-madrid-celebra-21439311",
+  "verificado 2026-12-21 (Ciudad Juárez)"
+ ],
+ "nota": "El minuto del gol de Bellingham varía (75 a 78): no se dice. Sus goles en la liga también (16 o 17): no se dicen.",
+ "scenes": [
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "¡Cumplió años… y se regaló dos goles!",
+   "voz": "grito",
+   "fondo": "fiesta",
+   "pose": "arriba",
+   "cara": "feliz",
+   "confeti": 70,
+   "resalta": [
+    "años",
+    "dos",
+    "goles"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.35,
+     "pose": "senala",
+     "cara": "picaro",
+     "mira": [
+      0,
+      -1
+     ]
+    },
+    {
+     "s": 0,
+     "at": 0.65,
+     "pose": "baile",
+     "cara": "feliz",
+     "salto": 130,
+     "gira": 1
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.02
+    },
+    {
+     "s": 0,
+     "at": 0.65
+    }
+   ],
+   "graf": [
+    {
+     "k": "grande",
+     "t": "¡CUMPLE 28!",
+     "y": 455,
+     "z": 185,
+     "c": "#FFFFFF",
+     "ya": true,
+     "r": 0
+    },
+    {
+     "k": "grande",
+     "t": "Y SE REGALA 2",
+     "y": 612,
+     "z": 172,
+     "c": "#C4F52B",
+     "ya": true,
+     "r": 0,
+     "sub": "MBAPPÉ EN RIAZOR"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "corneta",
+     "s": 0,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "¡Kylian Mbappé! ¡Veintiocho velitas! A ver, vecino… ¡sóplale!",
+   "voz": [
+    "alegre",
+    "grito",
+    "rapido"
+   ],
+   "fondo": "morado",
+   "pose": "senala_izq",
+   "cara": "feliz",
+   "resalta": [
+    "mbappé",
+    "veintiocho",
+    "sóplale"
+   ],
+   "acc": [
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "baile",
+     "cara": "feliz"
+    },
+    {
+     "s": 2,
+     "at": 0.45,
+     "pose": "arriba",
+     "cara": "sorpresa",
+     "mira": [
+      0,
+      -1
+     ],
+     "salto": 70
+    },
+    {
+     "s": 2,
+     "at": 0.95,
+     "pose": "jarras",
+     "cara": "picaro"
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0
+    },
+    {
+     "s": 2,
+     "at": 0.55
+    }
+   ],
+   "graf": [
+    {
+     "k": "pastel",
+     "n": 7,
+     "t": "MBAPPÉ 28",
+     "y": 620,
+     "z": 1.12,
+     "s": 0,
+     "at": 0,
+     "sopla": {
+      "s": 2,
+      "at": 0.6
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0,
+     "g": 0.8
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.6
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.6
+    },
+    {
+     "k": "whoosh",
+     "s": 2,
+     "at": 0.55,
+     "g": 1
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "Primer regalo… ¡penal al minuto veinte! ¡Arriba, y a cobrar!",
+   "voz": [
+    "misterio",
+    "grito",
+    "alegre"
+   ],
+   "fondo": "noche",
+   "pose": "camara",
+   "cara": "picaro",
+   "resalta": [
+    "regalo",
+    "penal",
+    "veinte"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.7,
+     "pose": "encoger",
+     "cara": "duda",
+     "mira": [
+      0,
+      -1
+     ]
+    },
+    {
+     "s": 1,
+     "at": 0.05,
+     "pose": "arriba",
+     "cara": "feliz",
+     "salto": 130
+    },
+    {
+     "s": 2,
+     "at": 0,
+     "pose": "senala",
+     "cara": "bravo"
+    },
+    {
+     "s": 2,
+     "at": 0.5,
+     "pose": "baile",
+     "cara": "feliz"
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0.05
+    }
+   ],
+   "graf": [
+    {
+     "k": "regalo",
+     "t": "20'",
+     "sub": "DE PENAL",
+     "c": "#3BA9FF",
+     "y": 745,
+     "s": 0,
+     "at": 0,
+     "abre": {
+      "s": 1,
+      "at": 0.05
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.6
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.05,
+     "g": 0.9
+    },
+    {
+     "k": "patada",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.9
+    },
+    {
+     "k": "ovacion",
+     "s": 1,
+     "at": 0.45,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "¿Y el segundo? ¡Al sesenta y cinco! Le regalan el balón… ¡y él lo abre!",
+   "voz": [
+    "rapido",
+    "grito",
+    "misterio",
+    "alegre"
+   ],
+   "fondo": "blanco",
+   "pose": "jarras",
+   "cara": "duda",
+   "resalta": [
+    "segundo",
+    "sesenta",
+    "cinco",
+    "regalan"
+   ],
+   "acc": [
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "arriba",
+     "cara": "sorpresa",
+     "salto": 90
+    },
+    {
+     "s": 2,
+     "at": 0.1,
+     "pose": "encoger",
+     "cara": "picaro"
+    },
+    {
+     "s": 3,
+     "at": 0,
+     "pose": "baile",
+     "cara": "feliz",
+     "gira": 1
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0
+    },
+    {
+     "s": 3,
+     "at": 0
+    }
+   ],
+   "graf": [
+    {
+     "k": "regalo",
+     "t": "65'",
+     "sub": "¡OTRO!",
+     "c": "#FF4B8B",
+     "c2": "#FFD23B",
+     "ct": "#C4F52B",
+     "y": 745,
+     "s": 0,
+     "at": 0,
+     "abre": {
+      "s": 1,
+      "at": 0
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.5
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0,
+     "g": 0.9
+    },
+    {
+     "k": "patada",
+     "s": 3,
+     "at": 0,
+     "g": 0.9
+    },
+    {
+     "k": "ovacion",
+     "s": 3,
+     "at": 0.2,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "¡Bellingham le puso la cereza! ¡Tres a cero! ¿Cuál cancha maldita?",
+   "voz": [
+    "alegre",
+    "grito",
+    "rapido"
+   ],
+   "fondo": "lima",
+   "pose": "baile",
+   "cara": "feliz",
+   "confeti": 40,
+   "resalta": [
+    "bellingham",
+    "cereza",
+    "tres",
+    "cero"
+   ],
+   "acc": [
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "arriba",
+     "cara": "feliz",
+     "salto": 120
+    },
+    {
+     "s": 2,
+     "at": 0.1,
+     "pose": "encoger",
+     "cara": "picaro"
+    },
+    {
+     "s": 2,
+     "at": 0.6,
+     "pose": "lentes",
+     "cara": "feliz"
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0
+    }
+   ],
+   "graf": [
+    {
+     "k": "globo",
+     "t": "BELLINGHAM",
+     "y": 480,
+     "z": 160,
+     "c": "#FFFFFF",
+     "s": 0,
+     "at": 0,
+     "rot": -0.04,
+     "hasta": {
+      "s": 1,
+      "at": 0
+     }
+    },
+    {
+     "k": "grande",
+     "t": "0 - 3",
+     "z": 400,
+     "y": 520,
+     "c": "#FFFFFF",
+     "s": 1,
+     "at": 0,
+     "sub": "DEPORTIVO · REAL MADRID"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "corneta",
+     "s": 1,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "ovacion",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.5
+    },
+    {
+     "k": "resbalon",
+     "s": 2,
+     "at": 0.1,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "Pero le falta un regalo… ¡el Barça le lleva ocho puntos! ¿Lo alcanza… o no?",
+   "voz": [
+    "misterio",
+    "susto",
+    "alegre"
+   ],
+   "fondo": "blaugrana",
+   "pose": "camara",
+   "cara": "duda",
+   "resalta": [
+    "falta",
+    "barça",
+    "ocho",
+    "alcanza"
+   ],
+   "acc": [
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "encoger",
+     "cara": "sorpresa",
+     "salto": 60,
+     "suda": true
+    },
+    {
+     "s": 2,
+     "at": 0,
+     "pose": "senala_izq",
+     "cara": "duda",
+     "suda": false
+    },
+    {
+     "s": 2,
+     "at": 0.5,
+     "pose": "senala",
+     "cara": "picaro"
+    },
+    {
+     "s": 2,
+     "at": 0.9,
+     "pose": "baile",
+     "cara": "feliz"
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0.1
+    },
+    {
+     "s": 2,
+     "at": 0.5
+    }
+   ],
+   "graf": [
+    {
+     "k": "cuenta",
+     "de": 0,
+     "a": 8,
+     "z": 380,
+     "y": 510,
+     "c": "#FFD23B",
+     "dur": 0.6,
+     "s": 1,
+     "at": 0.05,
+     "sub": "PUNTOS ARRIBA · EL BARÇA",
+     "hasta": {
+      "s": 2,
+      "at": 0
+     }
+    },
+    {
+     "k": "globo",
+     "t": "A) LO ALCANZA",
+     "y": 440,
+     "z": 124,
+     "c": "#FFFFFF",
+     "s": 2,
+     "at": 0,
+     "rot": -0.03
+    },
+    {
+     "k": "globo",
+     "t": "B) NI DE CHISTE",
+     "y": 640,
+     "z": 124,
+     "c": "#FFD23B",
+     "s": 2,
+     "at": 0.5,
+     "rot": 0.03
+    }
+   ],
+   "firma": {
+    "s": 2,
+    "at": 0.75
+   },
+   "sfx": [
+    {
+     "k": "latido",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.8
+    },
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.9
+    },
+    {
+     "k": "pop",
+     "s": 2,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "pop",
+     "s": 2,
+     "at": 0.5,
+     "g": 0.7
+    }
+   ]
+  }
+ ]
+}

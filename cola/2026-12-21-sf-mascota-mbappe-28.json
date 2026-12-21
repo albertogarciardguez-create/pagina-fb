@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-21-sf-mascota-mbappe-28",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-21-sf-mascota-mbappe-28.json",
+ "hora": "2026-12-21 18:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Mascota",
+ "serie": "El Señor Fútbol",
+ "franquicia": "El Señor Fútbol",
+ "personaje": "Mascota",
+ "tema": "Mbappé cumple 28 y se regala dos goles en Riazor",
+ "objetivo": "alcance",
+ "puntaje_tema": 91,
+ "calidad": {
+  "total": 91,
+  "gancho": 18,
+  "retencion": 18,
+  "originalidad": 14,
+  "comico_emocional_o_informativo": 14,
+  "interaccion": 9,
+  "audiovisual": 10,
+  "monetizable": 8
+ },
+ "costo": "$0",
+ "experimento": "una sola historia (cumpleaños) con pastel y regalos animados"
+}
