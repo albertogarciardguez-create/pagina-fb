@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-21-ir-dos-de-la-manana",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-21-ir-dos-de-la-manana.json",
+ "hora": "2026-12-21 12:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Psicología de todos los días",
+ "modelo": "B cortometraje",
+ "tema": "Piloto IR-3: por qué la mente repasa de noche algo de hace diez años (rumiación) y dos preguntas para una libreta",
+ "titulo": "¿Por qué tu cerebro repasa cosas de hace 10 años de noche? #Shorts",
+ "texto": "Son las 2 de la mañana… y tu cerebro repasa algo que dijiste en 2016.\n\nSe llama rumiar: la mente está hecha para resolver problemas, y a lo que siente sin cerrar le sigue dando vueltas. Se siente como pensar, pero no llega a ningún lado.\n\nPrueba esto la próxima vez:\n1. Pregúntate: ¿esto todavía depende de mí?\n2. Si es que sí, escribe un solo paso para mañana.\n3. Si es que no, escríbelo igual, cierra la libreta y déjalo ahí.\n\n¿Sirve? En un estudio de la Universidad de Baylor (2018), quienes escribieron sus pendientes antes de dormir se durmieron unos nueve minutos antes que quienes anotaron lo que ya habían hecho. Ojo: fueron 57 jóvenes sanos y una sola noche; no es una receta para todos.\n\nSi te quita el sueño seguido, vale la pena hablarlo con un profesional.\n\n¿A ti qué te visita de noche: algo que dijiste o algo que te callaste?\n\nFuentes: Cleveland Clinic; Scullin y colaboradores, 2018. Situación de ejemplo, ilustración animada y voz generada con IA.\n\n#Psicologia #Mente #Dormir",
+ "redes_textos": {
+  "tiktok": "2 am y tu cerebro repasa algo que dijiste en 2016. ¿Qué te visita: lo que dijiste o lo que callaste? #Psicologia #Mente #Dormir",
+  "youtube": {
+   "titulo": "¿Por qué tu cerebro repasa cosas de hace 10 años de noche? #Shorts",
+   "descripcion": "Se llama rumiar: la mente le da vueltas a lo que siente sin cerrar. Dos preguntas para una libreta y lo que encontró un estudio de sueño de la Universidad de Baylor (57 jóvenes, una noche).\n\nFuentes: Cleveland Clinic y Scullin et al., 2018. Información general. Voz generada con IA.\n\n#Psicologia #Mente #Dormir"
+  }
+ },
+ "gancho": "Son las dos de la mañana… y tu cerebro repasa algo que dijiste en 2016.",
+ "duracion_s": 48,
+ "estilo": "cómic, presentadora con personaje en la cama y cerebro animado",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 13,
+  "valor": 14,
+  "interaccion": 10,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 90,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "psicología con situación cotidiana y humor ligero; cierre A/B",
+ "solo_render": true
+}

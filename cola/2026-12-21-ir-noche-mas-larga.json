@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-21-ir-noche-mas-larga",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-21-ir-noche-mas-larga.json",
+ "hora": "2026-12-21 16:00",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Noticia explicada (cómic)",
+ "serie": "Actualidad explicada",
+ "modelo": "C conocimiento práctico",
+ "tema": "Solsticio de invierno, 21 dic 2026: la noche más larga y por qué el Sol ya se mete más tarde",
+ "titulo": "Solsticio de invierno: por qué el Sol ya se mete más tarde #Shorts",
+ "texto": "Hoy es la noche más larga del año… y aun así el Sol ya se está metiendo más tarde.\n\nEl solsticio de invierno fue hoy, 21 de diciembre, a las 20:50 UTC: poco antes de las 3 de la tarde en el centro de México. En la Ciudad de México esta noche dura unas 13 horas; en Ciudad Juárez, 13 horas con 53 minutos.\n\n¿Por qué? La Tierra gira inclinada y hoy nuestra mitad del planeta es la que más le da la espalda al Sol. No es por distancia: el 2 de enero pasamos por el punto más cercano al Sol.\n\nLo raro (Ciudad de México):\n• El atardecer más temprano ya pasó: 25 de noviembre, 5:57 p. m. Hoy es a las 6:04.\n• El amanecer más tardío todavía no llega: 18 de enero, 7:12 a. m. Por eso tus mañanas seguirán oscuras unas semanas.\n• Mañana ganamos menos de un segundo de luz. Para el 21 de enero ya serán unos 11 minutos.\n\nLas horas cambian según tu ciudad.\n\n¿Tú qué prefieres: que amanezca temprano o que anochezca tarde?\n\nFuentes: Forbes, INAOE vía N+ y ADN40, Observatorio Naval de EE. UU. y timeanddate; horas por ciudad, cálculo propio con efemérides. Ilustración sin escala y voz generada con IA.\n\n#Solsticio #Ciencia #Mexico",
+ "redes_textos": {
+  "tiktok": "Hoy es la noche más larga del año… pero el Sol ya se mete más tarde. ¿Amanecer temprano o anochecer tarde? #Solsticio #Ciencia #Mexico",
+  "youtube": {
+   "titulo": "Solsticio de invierno: por qué el Sol ya se mete más tarde #Shorts",
+   "descripcion": "El 21 de diciembre de 2026 es la noche más larga del año, pero el atardecer más temprano ya pasó y el amanecer más tardío llega hasta enero. Te explico por qué y cuánta luz ganas desde mañana.\n\nFuentes: Forbes, INAOE, Observatorio Naval de EE. UU. y timeanddate. Horas de la Ciudad de México calculadas con efemérides. Voz generada con IA.\n\n#Solsticio #Ciencia #Mexico"
+  }
+ },
+ "gancho": "Hoy es la noche más larga del año… y el Sol ya se está metiendo más tarde.",
+ "duracion_s": 44,
+ "estilo": "cómic, presentador con Tierra, reloj de 24 horas y horizontes",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 17,
+  "retencion": 17,
+  "originalidad": 13,
+  "valor": 14,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 88,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "ciencia del día con giro contraintuitivo, en lugar de instituciones",
+ "solo_render": true
+}

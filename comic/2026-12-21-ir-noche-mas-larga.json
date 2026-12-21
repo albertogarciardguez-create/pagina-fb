@@ -1,0 +1,924 @@
+{
+ "id": "2026-12-21-ir-noche-mas-larga",
+ "titulo": "Hoy es la noche más larga… y el Sol ya se mete más tarde",
+ "categoria": "Actualidad explicada",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+17%",
+ "edge_tono": "+0Hz",
+ "cola": 1.2,
+ "scenes": [
+  {
+   "say": "Hoy es la noche más larga del año… y el Sol ya se está metiendo más tarde.",
+   "fondo": [
+    "#2B3570",
+    "#12173A"
+   ],
+   "rayos": true,
+   "x": 205,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.4,
+     "t": "HOY: LA NOCHE\nMÁS LARGA",
+     "x": 540,
+     "y": -1370,
+     "tam": 128,
+     "rot": -0.03,
+     "c": "#F8C53A"
+    },
+    {
+     "k": "reloj24",
+     "r": -0.3,
+     "x": 715,
+     "y": -700,
+     "rad": 270,
+     "noche": 13,
+     "t": "HOY",
+     "tam": 150,
+     "dur": 0.8,
+     "hasta": {
+      "p": "Sol",
+      "d": -0.2
+     }
+    },
+    {
+     "k": "horizonte",
+     "x": 720,
+     "y": -700,
+     "w": 600,
+     "h": 560,
+     "modo": "baja",
+     "mueve": {
+      "p": "metiendo",
+      "d": -0.3,
+      "dur": 1.0
+     },
+     "t": "¿MÁS TARDE?",
+     "tam": 84,
+     "p": "Sol",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.85,
+     "dur": 0.3
+    },
+    {
+     "p": "Sol",
+     "d": 0,
+     "g": "encoge",
+     "cara": "duda",
+     "yaw": 0.5
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 575,
+     "y": 925,
+     "z": 1.06,
+     "dur": 0.3,
+     "p": "Sol",
+     "d": -0.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "r": 0.05,
+     "g": 0.8
+    },
+    {
+     "k": "whoosh",
+     "g": 1,
+     "p": "Sol",
+     "d": -0.15
+    },
+    {
+     "k": "pop",
+     "g": 1,
+     "p": "tarde",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "El solsticio fue hoy, poco antes de las tres de la tarde, hora del centro. En la capital, esta noche dura trece horas.",
+   "fondo": [
+    "#F4EAD5",
+    "#7FA6E0"
+   ],
+   "x": 205,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "dia",
+     "r": 0.05,
+     "x": 620,
+     "y": -1080,
+     "esc": 0.95,
+     "de": "21",
+     "hasta": {
+      "p": "capital",
+      "d": -0.3
+     }
+    },
+    {
+     "k": "cartel",
+     "t": "CASI 3 PM",
+     "l": "HORA DEL CENTRO DE MÉXICO",
+     "x": 735,
+     "y": -660,
+     "w": 540,
+     "h": 210,
+     "tam": 112,
+     "tl": 30,
+     "hasta": {
+      "p": "capital",
+      "d": -0.3
+     },
+     "p": "tres",
+     "d": -0.3
+    },
+    {
+     "k": "reloj24",
+     "x": 715,
+     "y": -960,
+     "rad": 250,
+     "noche": 13,
+     "t": "13 H",
+     "l": "DE NOCHE",
+     "dur": 1.1,
+     "p": "capital",
+     "d": -0.3
+    },
+    {
+     "k": "cartel",
+     "t": "CIUDAD JUÁREZ: 13 H 53 MIN",
+     "x": 715,
+     "y": -480,
+     "w": 620,
+     "h": 120,
+     "tam": 56,
+     "rot": 0.03,
+     "c": "#2B3570",
+     "p": "horas",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "abre_der",
+     "cara": "serio",
+     "yaw": 0.8,
+     "dur": 0.3
+    },
+    {
+     "p": "tres",
+     "d": 0,
+     "g": "cadera",
+     "cara": "enfasis",
+     "yaw": 0.8
+    },
+    {
+     "p": "capital",
+     "d": 0,
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.85
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 570,
+     "y": 915,
+     "z": 1.05,
+     "dur": 0.4,
+     "p": "capital",
+     "d": -0.3
+    }
+   ],
+   "fuente": "Solsticio: 20:50 UTC · duración: cálculo con efemérides",
+   "sfx": [
+    {
+     "k": "papel",
+     "r": 0.1,
+     "g": 1
+    },
+    {
+     "k": "pop",
+     "g": 1,
+     "p": "tres",
+     "d": 0
+    },
+    {
+     "k": "whoosh",
+     "g": 1,
+     "p": "capital",
+     "d": -0.2
+    },
+    {
+     "k": "pop",
+     "g": 1,
+     "p": "horas",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "¿Por qué? Porque la Tierra gira inclinada, y hoy nuestra mitad es la que más le da la espalda al Sol.",
+   "fondo": [
+    "#33407A",
+    "#1B2350"
+   ],
+   "x": 190,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "globot",
+     "r": 0,
+     "x": 800,
+     "y": -840,
+     "rad": 215,
+     "sol": [
+      455,
+      -1235,
+      72
+     ],
+     "rayos": false,
+     "incl": {
+      "p": "inclinada",
+      "d": -0.15
+     },
+     "marca": "",
+     "hasta": {
+      "p": "hoy",
+      "d": -0.2
+     }
+    },
+    {
+     "k": "cartel",
+     "t": "INCLINADA",
+     "l": "23.4 GRADOS",
+     "x": 745,
+     "y": -430,
+     "w": 470,
+     "h": 170,
+     "tam": 96,
+     "c": "#D8392B",
+     "hasta": {
+      "p": "hoy",
+      "d": -0.2
+     },
+     "p": "inclinada",
+     "d": -0.1
+    },
+    {
+     "k": "globot",
+     "x": 800,
+     "y": -820,
+     "rad": 240,
+     "sol": [
+      455,
+      -1235,
+      80
+     ],
+     "rayos": false,
+     "marca": "TÚ",
+     "mx": -10,
+     "p": "hoy",
+     "d": -0.2
+    },
+    {
+     "k": "cartel",
+     "t": "DE ESPALDAS AL SOL",
+     "x": 720,
+     "y": -400,
+     "w": 580,
+     "h": 130,
+     "tam": 72,
+     "rot": 0.03,
+     "c": "#F8C53A",
+     "p": "espalda",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "encoge",
+     "cara": "duda",
+     "yaw": 0.4,
+     "dur": 0.3
+    },
+    {
+     "p": "inclinada",
+     "d": 0,
+     "g": "abre_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "lean": 0.5
+    },
+    {
+     "p": "espalda",
+     "d": 0,
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.85,
+     "lean": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 590,
+     "y": 880,
+     "z": 1.09,
+     "dur": 0.4,
+     "p": "hoy",
+     "d": -0.2
+    }
+   ],
+   "fuente": "Ilustración sin escala",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "g": 1,
+     "p": "inclinada",
+     "d": -0.1
+    },
+    {
+     "k": "pop",
+     "g": 1,
+     "p": "hoy",
+     "d": -0.1
+    },
+    {
+     "k": "golpe",
+     "g": 0.6,
+     "p": "espalda",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Ahora lo raro: el atardecer más temprano ya pasó. En la capital fue a finales de noviembre.",
+   "fondo": [
+    "#F4EAD5",
+    "#E58A6E"
+   ],
+   "x": 190,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0,
+     "t": "AHORA LO RARO",
+     "x": 540,
+     "y": -1335,
+     "tam": 128,
+     "linea": 0,
+     "c": "#F8C53A"
+    },
+    {
+     "k": "horizonte",
+     "x": 730,
+     "y": -940,
+     "w": 580,
+     "h": 420,
+     "modo": "baja",
+     "mueve": {
+      "p": "atardecer",
+      "d": 0,
+      "dur": 1.3
+     },
+     "t": "25 NOV · 5:57 PM",
+     "l": "EL ATARDECER MÁS TEMPRANO",
+     "tam": 60,
+     "p": "atardecer",
+     "d": -0.3,
+     "tl": 28
+    },
+    {
+     "k": "horizonte",
+     "x": 745,
+     "y": -430,
+     "w": 540,
+     "h": 360,
+     "modo": "baja",
+     "rot": 0.025,
+     "mueve": {
+      "p": "noviembre",
+      "d": -0.2,
+      "dur": 1.2
+     },
+     "t": "HOY · 6:04 PM",
+     "tam": 66,
+     "c": "#1F7A7C",
+     "sx": -0.1,
+     "p": "finales",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "junta",
+     "cara": "picaro",
+     "yaw": 0.3,
+     "dur": 0.3
+    },
+    {
+     "p": "atardecer",
+     "d": 0,
+     "g": "cadera",
+     "cara": "sorpresa",
+     "yaw": 0.85
+    },
+    {
+     "p": "finales",
+     "d": 0,
+     "g": "cadera",
+     "cara": "enfasis",
+     "yaw": 0.75
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 570,
+     "y": 935,
+     "z": 1.04,
+     "dur": 0.4,
+     "p": "finales",
+     "d": -0.2
+    }
+   ],
+   "fuente": "Ciudad de México · cálculo con efemérides",
+   "sfx": [
+    {
+     "k": "tambor",
+     "r": 0.05,
+     "g": 0.7
+    },
+    {
+     "k": "papel",
+     "g": 1,
+     "p": "atardecer",
+     "d": -0.2
+    },
+    {
+     "k": "papel",
+     "g": 1,
+     "p": "finales",
+     "d": -0.1
+    }
+   ]
+  },
+  {
+   "say": "Pero el amanecer más tardío será a mediados de enero. Por eso tus mañanas seguirán oscuras, aunque los días ya crezcan.",
+   "fondo": [
+    "#2B3570",
+    "#6A4C93"
+   ],
+   "x": 190,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "horizonte",
+     "x": 730,
+     "y": -980,
+     "w": 580,
+     "h": 420,
+     "modo": "sube",
+     "mueve": {
+      "p": "mediados",
+      "d": 0,
+      "dur": 1.6
+     },
+     "t": "18 ENE · 7:12 AM",
+     "l": "EL AMANECER MÁS TARDÍO",
+     "tam": 60,
+     "p": "amanecer",
+     "d": -0.3
+    },
+    {
+     "k": "despertador",
+     "x": 735,
+     "y": -520,
+     "esc": 1.15,
+     "t": "6:30",
+     "ap": "AM",
+     "p": "mañanas",
+     "d": -0.2
+    },
+    {
+     "k": "cartel",
+     "t": "SIGUE OSCURO",
+     "x": 735,
+     "y": -300,
+     "w": 470,
+     "h": 120,
+     "tam": 72,
+     "rot": 0.03,
+     "c": "#6A4C93",
+     "p": "oscuras",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "para",
+     "cara": "enfasis",
+     "yaw": 0.4,
+     "dur": 0.3
+    },
+    {
+     "p": "amanecer",
+     "d": 0,
+     "g": "cadera",
+     "cara": "serio",
+     "yaw": 0.8
+    },
+    {
+     "p": "mañanas",
+     "d": 0,
+     "g": "encoge",
+     "cara": "preocupado",
+     "yaw": 0.5
+    },
+    {
+     "p": "días",
+     "d": 0,
+     "g": "cadera",
+     "cara": "feliz",
+     "yaw": 0.6
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 575,
+     "y": 925,
+     "z": 1.06,
+     "dur": 0.4,
+     "p": "mañanas",
+     "d": -0.2
+    }
+   ],
+   "fuente": "Explicación: Observatorio Naval de EE. UU.",
+   "sfx": [
+    {
+     "k": "papel",
+     "g": 1,
+     "p": "amanecer",
+     "d": -0.2
+    },
+    {
+     "k": "tick",
+     "g": 1,
+     "p": "mañanas",
+     "d": -0.1
+    },
+    {
+     "k": "alarma",
+     "g": 0.35,
+     "p": "mañanas",
+     "d": 0.1
+    },
+    {
+     "k": "pop",
+     "g": 1,
+     "p": "oscuras",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "¿Y cuánta luz ganas mañana? Menos de un segundo. En un mes… ya serán once minutos.",
+   "fondo": [
+    "#F4EAD5",
+    "#F8C53A"
+   ],
+   "x": 205,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0.05,
+     "t": "¿CUÁNTA LUZ GANAS?",
+     "x": 540,
+     "y": -1335,
+     "tam": 112,
+     "linea": 0,
+     "c": "#F8C53A"
+    },
+    {
+     "k": "cartel",
+     "t": "< 1 SEG",
+     "l": "MAÑANA",
+     "x": 715,
+     "y": -1000,
+     "w": 500,
+     "h": 220,
+     "tam": 128,
+     "tl": 40,
+     "c": "#1F7A7C",
+     "p": "Menos",
+     "d": -0.1
+    },
+    {
+     "k": "cartel",
+     "t": "11 MIN",
+     "l": "AL 21 DE ENERO",
+     "x": 715,
+     "y": -620,
+     "w": 560,
+     "h": 300,
+     "tam": 190,
+     "tl": 44,
+     "rot": 0.04,
+     "p": "mes",
+     "d": -0.1
+    },
+    {
+     "k": "reloj24",
+     "r": 0,
+     "x": 715,
+     "y": -800,
+     "rad": 230,
+     "noche": 13,
+     "t": "?",
+     "tam": 170,
+     "hasta": {
+      "p": "Menos",
+      "d": -0.15
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "explica",
+     "cara": "duda",
+     "yaw": 0.5,
+     "dur": 0.3
+    },
+    {
+     "p": "Menos",
+     "d": 0,
+     "g": "junta",
+     "cara": "picaro",
+     "yaw": 0.7
+    },
+    {
+     "p": "mes",
+     "d": 0,
+     "g": "cadera",
+     "cara": "feliz",
+     "yaw": 0.85
+    },
+    {
+     "p": "once",
+     "d": 0,
+     "g": "cadera",
+     "cara": "sorpresa",
+     "yaw": 0.4
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 570,
+     "y": 925,
+     "z": 1.06,
+     "dur": 0.4,
+     "p": "mes",
+     "d": -0.2
+    }
+   ],
+   "fuente": "Ciudad de México · cálculo con efemérides",
+   "sfx": [
+    {
+     "k": "tick",
+     "g": 1,
+     "p": "segundo",
+     "d": 0
+    },
+    {
+     "k": "golpe",
+     "g": 0.8,
+     "p": "mes",
+     "d": 0
+    },
+    {
+     "k": "campana",
+     "g": 0.5,
+     "p": "once",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "La noche más larga… y la luz ya viene de regreso. ¿Tú qué prefieres: que amanezca temprano, o que anochezca tarde?",
+   "fondo": [
+    "#FFE3B8",
+    "#FF6B00"
+   ],
+   "rayos": true,
+   "x": 540,
+   "mus": "mayor",
+   "marca": true,
+   "graficos": [
+    {
+     "k": "titulo",
+     "t": "¿QUÉ PREFIERES?",
+     "x": 540,
+     "y": -1340,
+     "tam": 136,
+     "linea": 0,
+     "c": "#F8C53A",
+     "p": "prefieres",
+     "d": -0.3
+    },
+    {
+     "k": "reloj24",
+     "r": 0,
+     "x": 540,
+     "y": -1180,
+     "rad": 150,
+     "noche": 13,
+     "t": "HOY",
+     "tam": 90,
+     "hasta": {
+      "p": "prefieres",
+      "d": -0.3
+     }
+    },
+    {
+     "k": "horizonte",
+     "x": 235,
+     "y": -960,
+     "w": 350,
+     "h": 330,
+     "modo": "sube",
+     "mueve": {
+      "p": "amanezca",
+      "d": 0,
+      "dur": 1.2
+     },
+     "t": "AMANECER",
+     "l": "TEMPRANO",
+     "tam": 56,
+     "capa": "frente",
+     "p": "amanezca",
+     "d": -0.2
+    },
+    {
+     "k": "horizonte",
+     "x": 845,
+     "y": -960,
+     "w": 350,
+     "h": 330,
+     "modo": "baja",
+     "mueve": {
+      "p": "anochezca",
+      "d": 0.1,
+      "dur": 1.2
+     },
+     "t": "ANOCHECER",
+     "l": "TARDE",
+     "tam": 56,
+     "rot": 0.025,
+     "capa": "frente",
+     "p": "anochezca",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0,
+     "dur": 0.3
+    },
+    {
+     "p": "prefieres",
+     "d": -0.2,
+     "g": "camara",
+     "cara": "picaro",
+     "yaw": 0
+    },
+    {
+     "p": "amanezca",
+     "d": 0,
+     "g": "cadera",
+     "cara": "feliz",
+     "yaw": -0.6
+    },
+    {
+     "p": "anochezca",
+     "d": 0,
+     "g": "cadera",
+     "cara": "duda",
+     "yaw": 0.6
+    },
+    {
+     "p": "tarde",
+     "d": 0.7,
+     "g": "cadera",
+     "cara": "picaro",
+     "yaw": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 925,
+     "z": 1.06
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "dur": 0.4,
+     "p": "prefieres",
+     "d": -0.3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "g": 1,
+     "p": "amanezca",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "g": 1,
+     "p": "anochezca",
+     "d": 0
+    },
+    {
+     "k": "campana",
+     "g": 0.5,
+     "p": "tarde",
+     "d": 0.3
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#Solsticio",
+  "#Ciencia",
+  "#Mexico"
+ ],
+ "sources": [
+  "https://www.adn40.mx/ciencia-y-salud/2026-12-09/solsticio-de-invierno-2026-el-lunes-21-de-diciembre-llega-la-noche-mas-larga-del-ano-en-mexico/",
+  "https://www.forbes.com/sites/jamiecartereurope/2026/12/21/winter-solstice-2026-is-today---heres-the-exact-moment-winter-begins/",
+  "https://aa.usno.navy.mil/faq/rs_solstices",
+  "https://www.timeanddate.com/astronomy/earliest-sunset.html",
+  "https://www.nmas.com.mx/sociedad/solsticio-invierno-2026-cuando-sera-noche-mas-larga-ano-mexico-y-por-que-ocurre-fenomeno/"
+ ],
+ "post": "Hoy es la noche más larga del año… y aun así el Sol ya se está metiendo más tarde.\n\nEl solsticio de invierno fue hoy, 21 de diciembre, a las 20:50 UTC: poco antes de las 3 de la tarde en el centro de México. En la Ciudad de México esta noche dura unas 13 horas; en Ciudad Juárez, 13 horas con 53 minutos.\n\n¿Por qué? La Tierra gira inclinada y hoy nuestra mitad del planeta es la que más le da la espalda al Sol. No es por distancia: el 2 de enero pasamos por el punto más cercano al Sol.\n\nLo raro (Ciudad de México):\n• El atardecer más temprano ya pasó: 25 de noviembre, 5:57 p. m. Hoy es a las 6:04.\n• El amanecer más tardío todavía no llega: 18 de enero, 7:12 a. m. Por eso tus mañanas seguirán oscuras unas semanas.\n• Mañana ganamos menos de un segundo de luz. Para el 21 de enero ya serán unos 11 minutos.\n\nLas horas cambian según tu ciudad.\n\n¿Tú qué prefieres: que amanezca temprano o que anochezca tarde?\n\nFuentes: Forbes, INAOE vía N+ y ADN40, Observatorio Naval de EE. UU. y timeanddate; horas por ciudad, cálculo propio con efemérides. Ilustración sin escala y voz generada con IA.",
+ "redes_textos": {
+  "tiktok": "Hoy es la noche más larga del año… pero el Sol ya se mete más tarde. ¿Amanecer temprano o anochecer tarde? #Solsticio #Ciencia #Mexico",
+  "youtube": {
+   "titulo": "Solsticio de invierno: por qué el Sol ya se mete más tarde #Shorts",
+   "descripcion": "El 21 de diciembre de 2026 es la noche más larga del año, pero el atardecer más temprano ya pasó y el amanecer más tardío llega hasta enero. Te explico por qué y cuánta luz ganas desde mañana.\n\nFuentes: Forbes, INAOE, Observatorio Naval de EE. UU. y timeanddate. Horas de la Ciudad de México calculadas con efemérides. Voz generada con IA.\n\n#Solsticio #Ciencia #Mexico"
+  }
+ }
+}

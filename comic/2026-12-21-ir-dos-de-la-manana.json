@@ -1,0 +1,1032 @@
+{
+ "id": "2026-12-21-ir-dos-de-la-manana",
+ "persona": "ella",
+ "titulo": "¿Por qué tu cerebro repasa cosas de hace diez años?",
+ "categoria": "Psicología de todos los días",
+ "edge_voz": "es-MX-DaliaNeural",
+ "rate": "+16%",
+ "edge_tono": "-2Hz",
+ "cola": 1.3,
+ "scenes": [
+  {
+   "say": "Son las dos de la mañana… y tu cerebro repasa algo que dijiste en dos mil dieciséis.",
+   "fondo": [
+    "#33407A",
+    "#1B2350"
+   ],
+   "rayos": true,
+   "x": 190,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.4,
+     "t": "2:00 AM Y TU MENTE\nSIGUE EN 2016",
+     "x": 540,
+     "y": -1375,
+     "tam": 104,
+     "rot": -0.03,
+     "c": "#F8C53A"
+    },
+    {
+     "k": "cama",
+     "r": -0.3,
+     "id": "ca",
+     "x": 700,
+     "y": 0,
+     "esc": 1.02
+    },
+    {
+     "k": "despertador",
+     "r": -0.2,
+     "x": 800,
+     "y": -1060,
+     "esc": 0.95,
+     "t": "2:00",
+     "hasta": {
+      "p": "repasa",
+      "d": -0.25
+     }
+    },
+    {
+     "k": "nube",
+     "x": 715,
+     "y": -860,
+     "w": 590,
+     "h": 400,
+     "a": "¡Provecho!",
+     "b": "¡Igual!",
+     "bAt": {
+      "p": "dijiste",
+      "d": 0
+     },
+     "l": "2016",
+     "cola": [
+      560,
+      -430
+     ],
+     "colaX": -60,
+     "p": "repasa",
+     "d": -0.25
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "dur": 0.3
+    },
+    {
+     "p": "repasa",
+     "d": -0.1,
+     "g": "cadera",
+     "cara": "picaro",
+     "yaw": 0.6
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 565,
+     "y": 930,
+     "z": 1.05,
+     "dur": 0.35,
+     "p": "repasa",
+     "d": -0.25
+    }
+   ],
+   "fuente": "Situación de ejemplo",
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.05,
+     "g": 1
+    },
+    {
+     "k": "tick",
+     "r": 0.7,
+     "g": 0.8
+    },
+    {
+     "k": "pop",
+     "p": "repasa",
+     "d": -0.2
+    },
+    {
+     "k": "resbalon",
+     "g": 0.6,
+     "p": "dijiste",
+     "d": 0.1
+    }
+   ]
+  },
+  {
+   "say": "Quizá nadie más se acuerda. ¿Entonces por qué tu mente insiste?",
+   "fondo": [
+    "#F4EAD5",
+    "#F08FA6"
+   ],
+   "x": 205,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "nube",
+     "r": 0,
+     "x": 725,
+     "y": -1080,
+     "w": 560,
+     "h": 390,
+     "a": "¡Provecho!",
+     "b": "¡Igual!",
+     "l": "2016",
+     "repite": 1.5,
+     "hasta": {
+      "p": "Entonces",
+      "d": -0.15
+     }
+    },
+    {
+     "k": "cerebro",
+     "x": 700,
+     "y": 0,
+     "esc": 1.35,
+     "corre": true,
+     "p": "Entonces",
+     "d": -0.15
+    },
+    {
+     "k": "cartel",
+     "t": "¿Y SI…?",
+     "x": 520,
+     "y": -1010,
+     "w": 360,
+     "h": 150,
+     "tam": 88,
+     "c": "#C75B78",
+     "p": "mente",
+     "d": -0.1
+    },
+    {
+     "k": "cartel",
+     "t": "¿Y SI…?",
+     "x": 850,
+     "y": -800,
+     "w": 360,
+     "h": 150,
+     "tam": 88,
+     "rot": 0.07,
+     "c": "#C75B78",
+     "p": "insiste",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "cadera",
+     "cara": "duda",
+     "yaw": 0.8,
+     "dur": 0.3
+    },
+    {
+     "p": "Entonces",
+     "d": 0,
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.5
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 575,
+     "y": 915,
+     "z": 1.07,
+     "dur": 0.3,
+     "p": "Entonces",
+     "d": -0.15
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "r": 0.1,
+     "g": 1
+    },
+    {
+     "k": "pop",
+     "g": 1,
+     "p": "Entonces",
+     "d": -0.1
+    },
+    {
+     "k": "pop",
+     "g": 0.8,
+     "p": "mente",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "g": 0.8,
+     "p": "insiste",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Porque el cerebro está hecho para resolver problemas. Y a lo que siente sin cerrar… le sigue dando vueltas.",
+   "fondo": [
+    "#F4EAD5",
+    "#F8C53A"
+   ],
+   "x": 205,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "RESOLVER",
+     "l": "PARA ESO ESTÁ HECHO",
+     "x": 715,
+     "y": -1120,
+     "w": 500,
+     "h": 190,
+     "tam": 110,
+     "c": "#2E9E5F",
+     "hasta": {
+      "p": "lo",
+      "d": -0.15
+     },
+     "p": "resolver",
+     "d": -0.15
+    },
+    {
+     "k": "cerebro",
+     "r": 0,
+     "x": 715,
+     "y": 0,
+     "esc": 1.2,
+     "corre": true
+    },
+    {
+     "k": "bucle",
+     "x": 715,
+     "y": -940,
+     "rad": 235,
+     "t": "SIN\nCERRAR",
+     "tam": 100,
+     "p": "lo",
+     "d": -0.15
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "abre_der",
+     "cara": "feliz",
+     "yaw": 0.7,
+     "dur": 0.3
+    },
+    {
+     "p": "lo",
+     "d": 0,
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.85
+    },
+    {
+     "p": "vueltas",
+     "d": -0.1,
+     "g": "encoge",
+     "cara": "picaro",
+     "yaw": 0.4
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 575,
+     "y": 900,
+     "z": 1.07,
+     "dur": 0.4,
+     "p": "lo",
+     "d": -0.2
+    }
+   ],
+   "fuente": "Cleveland Clinic, sobre la rumiación",
+   "sfx": [
+    {
+     "k": "pop",
+     "g": 1,
+     "p": "resolver",
+     "d": 0
+    },
+    {
+     "k": "whoosh",
+     "g": 1,
+     "p": "lo",
+     "d": -0.1
+    },
+    {
+     "k": "tick",
+     "g": 1,
+     "p": "vueltas",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Eso se llama rumiar. Parece que estás pensando… pero es el mismo minuto, una y otra vez.",
+   "fondo": [
+    "#33407A",
+    "#5B3A78"
+   ],
+   "x": 205,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "t": "RUMIAR",
+     "x": 540,
+     "y": -1340,
+     "tam": 170,
+     "linea": 0,
+     "c": "#F8C53A",
+     "p": "rumiar",
+     "d": -0.1
+    },
+    {
+     "k": "cama",
+     "r": 0,
+     "x": 735,
+     "y": 0,
+     "esc": 0.95
+    },
+    {
+     "k": "nube",
+     "r": 0.15,
+     "x": 725,
+     "y": -800,
+     "w": 560,
+     "h": 390,
+     "a": "¡Provecho!",
+     "b": "¡Igual!",
+     "l": "2016",
+     "repite": 1.35,
+     "cola": [
+      600,
+      -400
+     ],
+     "colaX": -60
+    },
+    {
+     "k": "cartel",
+     "t": "OTRA VEZ",
+     "x": 745,
+     "y": -1130,
+     "w": 330,
+     "h": 120,
+     "tam": 76,
+     "rot": 0.04,
+     "c": "#D8392B",
+     "p": "vez",
+     "d": -0.35
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "cadera",
+     "cara": "serio",
+     "yaw": 0.7,
+     "dur": 0.3
+    },
+    {
+     "p": "pensando",
+     "d": 0,
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.5
+    },
+    {
+     "p": "mismo",
+     "d": 0,
+     "g": "encoge",
+     "cara": "enfasis",
+     "yaw": 0.85
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 575,
+     "y": 920,
+     "z": 1.06,
+     "dur": 0.4,
+     "p": "mismo",
+     "d": -0.35
+    }
+   ],
+   "fuente": "Situación de ejemplo",
+   "sfx": [
+    {
+     "k": "golpe",
+     "g": 0.7,
+     "p": "rumiar",
+     "d": 0
+    },
+    {
+     "k": "tick",
+     "g": 1,
+     "p": "una",
+     "d": 0
+    },
+    {
+     "k": "tick",
+     "g": 1,
+     "p": "vez",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Esta noche, pregúntate: ¿esto todavía depende de mí? Si es que sí… escribe un solo paso para mañana.",
+   "fondo": [
+    "#F4EAD5",
+    "#8FD0A8"
+   ],
+   "x": 205,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0.05,
+     "t": "¿DEPENDE DE MÍ?",
+     "x": 540,
+     "y": -1335,
+     "tam": 124,
+     "linea": 0,
+     "c": "#F8C53A"
+    },
+    {
+     "k": "cartel",
+     "t": "SÍ",
+     "x": 730,
+     "y": -1090,
+     "w": 260,
+     "h": 150,
+     "tam": 100,
+     "c": "#2E9E5F",
+     "p": "sí",
+     "d": -0.1
+    },
+    {
+     "k": "libreta",
+     "x": 725,
+     "y": -590,
+     "esc": 1.12,
+     "items": [
+      {
+       "t": "¿Esto todavía\ndepende de mí?",
+       "tam": 50,
+       "dur": 1.1,
+       "p": "esto",
+       "d": -0.1
+      },
+      {
+       "t": "Mañana:",
+       "tam": 56,
+       "c": "#D8392B",
+       "dur": 0.5,
+       "p": "escribe",
+       "d": -0.1
+      },
+      {
+       "t": "Llamarle a Ana\ny aclararlo",
+       "tam": 50,
+       "dur": 1.3,
+       "p": "solo",
+       "d": 0
+      }
+     ],
+     "p": "pregúntate",
+     "d": 0.1
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "para",
+     "cara": "feliz",
+     "yaw": 0.3,
+     "dur": 0.3
+    },
+    {
+     "p": "depende",
+     "d": 0,
+     "g": "pecho",
+     "cara": "duda",
+     "yaw": 0.3
+    },
+    {
+     "p": "sí",
+     "d": 0,
+     "g": "cadera",
+     "cara": "feliz",
+     "yaw": 0.8
+    },
+    {
+     "p": "escribe",
+     "d": 0.1,
+     "g": "cadera",
+     "cara": "enfasis",
+     "yaw": 0.8
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 575,
+     "y": 930,
+     "z": 1.05,
+     "dur": 0.4,
+     "p": "escribe",
+     "d": -0.2
+    }
+   ],
+   "fuente": "Ejemplo ilustrativo",
+   "sfx": [
+    {
+     "k": "papel",
+     "g": 1,
+     "p": "pregúntate",
+     "d": 0.1
+    },
+    {
+     "k": "pop",
+     "g": 1,
+     "p": "sí",
+     "d": 0
+    },
+    {
+     "k": "tick",
+     "g": 1,
+     "p": "escribe",
+     "d": 0
+    },
+    {
+     "k": "tick",
+     "g": 0.8,
+     "p": "paso",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Y si es que no… escríbelo igual. Cierra la libreta, y déjalo ahí.",
+   "fondo": [
+    "#F4EAD5",
+    "#A9B8E8"
+   ],
+   "x": 205,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "NO",
+     "x": 730,
+     "y": -1130,
+     "w": 260,
+     "h": 150,
+     "tam": 100,
+     "c": "#D8392B",
+     "p": "no",
+     "d": -0.1
+    },
+    {
+     "k": "libreta",
+     "r": 0,
+     "x": 725,
+     "y": -590,
+     "esc": 1.12,
+     "tapa": "YA QUEDÓ",
+     "tt": 104,
+     "cierra": {
+      "p": "Cierra",
+      "d": 0
+     },
+     "items": [
+      {
+       "t": "Dije «igual»\nen 2016.",
+       "tam": 56,
+       "dur": 1.0,
+       "p": "escríbelo",
+       "d": -0.1
+      },
+      {
+       "t": "Ya pasó.",
+       "tam": 62,
+       "c": "#2E9E5F",
+       "dur": 0.4,
+       "p": "igual",
+       "d": 0.25
+      }
+     ]
+    },
+    {
+     "k": "sello",
+     "t": "LISTO",
+     "x": 745,
+     "y": -330,
+     "tam": 86,
+     "c": "#2E9E5F",
+     "p": "ahí",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "cadera",
+     "cara": "serio",
+     "yaw": 0.7,
+     "dur": 0.3
+    },
+    {
+     "p": "escríbelo",
+     "d": 0,
+     "g": "cadera",
+     "cara": "enfasis",
+     "yaw": 0.85
+    },
+    {
+     "p": "Cierra",
+     "d": 0,
+     "g": "junta",
+     "cara": "feliz",
+     "yaw": 0.4
+    },
+    {
+     "p": "ahí",
+     "d": 0,
+     "g": "cadera",
+     "cara": "feliz",
+     "yaw": 0.6
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 575,
+     "y": 920,
+     "z": 1.06,
+     "dur": 0.3,
+     "p": "Cierra",
+     "d": -0.1
+    }
+   ],
+   "fuente": "Si te quita el sueño seguido, háblalo con un profesional",
+   "sfx": [
+    {
+     "k": "pop",
+     "g": 1,
+     "p": "no",
+     "d": 0
+    },
+    {
+     "k": "tick",
+     "g": 1,
+     "p": "escríbelo",
+     "d": 0
+    },
+    {
+     "k": "papel",
+     "g": 1.2,
+     "p": "Cierra",
+     "d": 0
+    },
+    {
+     "k": "sello",
+     "g": 1,
+     "p": "ahí",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "¿Sirve? En un laboratorio de sueño, quienes anotaron sus pendientes se durmieron unos nueve minutos antes que quienes anotaron lo que ya habían hecho.",
+   "fondo": [
+    "#F4EAD5",
+    "#6FB7C4"
+   ],
+   "x": 190,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0.05,
+     "t": "9 MINUTOS ANTES",
+     "x": 540,
+     "y": -1335,
+     "tam": 126,
+     "linea": 0,
+     "c": "#F8C53A"
+    },
+    {
+     "k": "barra",
+     "id": "b1",
+     "x": 600,
+     "h": 560,
+     "w": 210,
+     "v": 16,
+     "c": "#2E9E5F",
+     "uni": "MINUTOS",
+     "l": "PENDIENTES",
+     "tn": 130,
+     "p": "pendientes",
+     "d": -0.1
+    },
+    {
+     "k": "barra",
+     "id": "b2",
+     "x": 880,
+     "h": 880,
+     "w": 210,
+     "v": 25,
+     "c": "#D8392B",
+     "uni": "MINUTOS",
+     "l": "YA HECHO",
+     "tn": 130,
+     "p": "hecho",
+     "d": -1.5
+    },
+    {
+     "k": "cama",
+     "r": 0,
+     "x": 740,
+     "y": 0,
+     "esc": 0.95,
+     "duerme": {
+      "p": "sueño",
+      "d": 0
+     },
+     "hasta": {
+      "p": "pendientes",
+      "d": -0.15
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "encoge",
+     "cara": "picaro",
+     "yaw": 0.2,
+     "dur": 0.3
+    },
+    {
+     "p": "laboratorio",
+     "d": 0,
+     "g": "abre_der",
+     "cara": "serio",
+     "yaw": 0.7
+    },
+    {
+     "p": "nueve",
+     "d": 0,
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.85
+    },
+    {
+     "p": "hecho",
+     "d": -0.3,
+     "g": "cadera",
+     "cara": "enfasis",
+     "yaw": 0.6
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 570,
+     "y": 925,
+     "z": 1.05,
+     "dur": 0.5,
+     "p": "nueve",
+     "d": -0.2
+    }
+   ],
+   "fuente": "Baylor, 2018 · 57 jóvenes sanos, una noche",
+   "sfx": [
+    {
+     "k": "pop",
+     "g": 1,
+     "p": "pendientes",
+     "d": 0
+    },
+    {
+     "k": "golpe",
+     "g": 0.6,
+     "p": "nueve",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "g": 1,
+     "p": "hecho",
+     "d": -1.4
+    }
+   ]
+  },
+  {
+   "say": "No es debilidad: es un pendiente mal cerrado. ¿A ti qué te visita de noche: algo que dijiste… o algo que te callaste?",
+   "fondo": [
+    "#33407A",
+    "#FF6B00"
+   ],
+   "rayos": true,
+   "x": 540,
+   "mus": "mayor",
+   "marca": true,
+   "graficos": [
+    {
+     "k": "cama",
+     "r": 0,
+     "x": 560,
+     "y": -60,
+     "esc": 0.9,
+     "duerme": {
+      "p": "cerrado",
+      "d": -0.2
+     },
+     "hasta": {
+      "p": "ti",
+      "d": -0.35
+     },
+     "capa": "frente"
+    },
+    {
+     "k": "titulo",
+     "t": "¿QUÉ TE VISITA\nDE NOCHE?",
+     "x": 540,
+     "y": -1345,
+     "tam": 118,
+     "c": "#F8C53A",
+     "p": "visita",
+     "d": -0.35
+    },
+    {
+     "k": "cartel",
+     "t": "LO QUE DIJE",
+     "x": 225,
+     "y": -985,
+     "w": 320,
+     "h": 150,
+     "tam": 68,
+     "c": "#1F7A7C",
+     "capa": "frente",
+     "p": "dijiste",
+     "d": -0.1
+    },
+    {
+     "k": "cartel",
+     "t": "LO QUE CALLÉ",
+     "x": 850,
+     "y": -985,
+     "w": 330,
+     "h": 150,
+     "tam": 62,
+     "c": "#D8392B",
+     "capa": "frente",
+     "p": "callaste",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0,
+     "dur": 0.3
+    },
+    {
+     "p": "ti",
+     "d": 0,
+     "g": "camara",
+     "cara": "picaro",
+     "yaw": 0
+    },
+    {
+     "p": "dijiste",
+     "d": 0,
+     "g": "abre_izq",
+     "cara": "feliz",
+     "yaw": -0.5
+    },
+    {
+     "p": "callaste",
+     "d": 0,
+     "g": "abre",
+     "cara": "duda",
+     "yaw": 0.2
+    },
+    {
+     "p": "callaste",
+     "d": 0.8,
+     "g": "cadera",
+     "cara": "picaro",
+     "yaw": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 925,
+     "z": 1.06
+    },
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1,
+     "dur": 0.4,
+     "p": "ti",
+     "d": -0.3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "grillos",
+     "r": 0,
+     "g": 0.6
+    },
+    {
+     "k": "pop",
+     "g": 1,
+     "p": "dijiste",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "g": 1,
+     "p": "callaste",
+     "d": 0
+    },
+    {
+     "k": "campana",
+     "g": 0.5,
+     "p": "callaste",
+     "d": 0.4
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#Psicologia",
+  "#Mente",
+  "#Dormir"
+ ],
+ "sources": [
+  "https://health.clevelandclinic.org/rumination-and-the-cycle-of-negative-thinking",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5758411",
+  "https://news.web.baylor.edu/news/story/2018/can-writing-your-dos-help-you-doze-baylor-study-suggests-jotting-down-tasks-can"
+ ],
+ "post": "Son las 2 de la mañana… y tu cerebro repasa algo que dijiste en 2016.\n\nSe llama rumiar: la mente está hecha para resolver problemas, y a lo que siente sin cerrar le sigue dando vueltas. Se siente como pensar, pero no llega a ningún lado.\n\nPrueba esto la próxima vez:\n1. Pregúntate: ¿esto todavía depende de mí?\n2. Si es que sí, escribe un solo paso para mañana.\n3. Si es que no, escríbelo igual, cierra la libreta y déjalo ahí.\n\n¿Sirve? En un estudio de la Universidad de Baylor (2018), quienes escribieron sus pendientes antes de dormir se durmieron unos nueve minutos antes que quienes anotaron lo que ya habían hecho. Ojo: fueron 57 jóvenes sanos y una sola noche; no es una receta para todos.\n\nSi te quita el sueño seguido, vale la pena hablarlo con un profesional.\n\n¿A ti qué te visita de noche: algo que dijiste o algo que te callaste?\n\nFuentes: Cleveland Clinic; Scullin y colaboradores, 2018. Situación de ejemplo, ilustración animada y voz generada con IA.",
+ "redes_textos": {
+  "tiktok": "2 am y tu cerebro repasa algo que dijiste en 2016. ¿Qué te visita: lo que dijiste o lo que callaste? #Psicologia #Mente #Dormir",
+  "youtube": {
+   "titulo": "¿Por qué tu cerebro repasa cosas de hace 10 años de noche? #Shorts",
+   "descripcion": "Se llama rumiar: la mente le da vueltas a lo que siente sin cerrar. Dos preguntas para una libreta y lo que encontró un estudio de sueño de la Universidad de Baylor (57 jóvenes, una noche).\n\nFuentes: Cleveland Clinic y Scullin et al., 2018. Información general. Voz generada con IA.\n\n#Psicologia #Mente #Dormir"
+  }
+ }
+}

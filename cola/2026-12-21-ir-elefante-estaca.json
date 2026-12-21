@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-21-ir-elefante-estaca",
+ "pagina": "impulsoreal",
+ "motor": "plastilina",
+ "historia": "plastilina/2026-12-21-ir-elefante-estaca.json",
+ "hora": "2026-12-21 19:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel plastilina 3D",
+ "serie": "Psicología de todos los días",
+ "modelo": "B cortometraje",
+ "tema": "El elefante y la estaca: lo que aprendiste de niño te sigue amarrando",
+ "titulo": "El elefante y la estaca: por qué dejaste de intentarlo #Shorts",
+ "texto": "Lo ataron de pequeño… y de grande ya no lo intentó.\n\nCuentan que a una cría de elefante le amarraron la pata a una estaca. Jaló un día entero, jaló otro, y la estaca no se movió. Una noche dejó de jalar.\n\nLuego creció. Ya podía tirar un árbol, pero seguía ahí, con la misma cuerda y la misma estaca. La estaca nunca creció. Creció él, y nadie le avisó.\n\nA muchos nos amarraron con una frase: «eso no es para ti», «tú no puedes». La pregunta no es si pudiste a los ocho años. Es si ya lo volviste a intentar.\n\n¿Cuál es tu estaca: el miedo o el qué dirán?\n\nVersión propia de un cuento popular, en animación de plastilina 3D con voz generada con IA.\n\n#Reflexion #Psicologia #Historias",
+ "redes_textos": {
+  "tiktok": "Lo ataron de pequeño… y de grande ya no lo intentó. ¿Cuál es tu estaca: el miedo o el qué dirán? #Reflexion #Psicologia #Historias",
+  "youtube": {
+   "titulo": "El elefante y la estaca: por qué dejaste de intentarlo #Shorts",
+   "descripcion": "Una cría de elefante jala la cuerda dos días y la estaca no se mueve. Años después puede tirar un árbol… y ya no lo intenta. Una versión propia del cuento popular sobre lo que aprendimos de niños.\n\nAnimación de plastilina 3D con voz generada con IA.\n\n#Reflexion #Psicologia #Historias"
+  }
+ },
+ "gancho": "Lo ataron de pequeño… y de grande ya no lo intentó.",
+ "duracion_s": 46,
+ "estilo": "plastilina 3D",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 18,
+  "originalidad": 13,
+  "valor": 13,
+  "interaccion": 10,
+  "audiovisual": 9,
+  "monetizable": 8,
+  "total": 89,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "plastilina, metáfora animal con cierre A/B",
+ "solo_render": true
+}
