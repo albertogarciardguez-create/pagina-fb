@@ -571,6 +571,22 @@ def miniatura(pg, story, timing, out):
     Image.open(io.BytesIO(img)).convert("RGB").resize((1280, 720)).save(os.path.join(out, "miniatura.jpg"), quality=92)
 
 
+def armar_partes(story, out, raw, timing):
+    """Une los tramos renderizados por separado (--parte K/N) y les pone la mezcla de audio."""
+    ps = sorted(f for f in os.listdir(os.path.join(out, "partes")) if f.endswith(".mp4"))
+    lista = os.path.join(out, "partes", "lista.txt")
+    open(lista, "w").write("".join(f"file '{f}'\n" for f in ps))
+    audio = mezcla(story, out, raw, timing)
+    mp4 = os.path.join(out, f"{story['id']}.mp4")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lista, "-i", audio, "-map", "0:v", "-map", "1:a",
+                    "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", mp4], check=True)
+    if story.get("youtube"):
+        youtube(story, timing, out)
+    post = story.get("post", "") + "\n\n" + " ".join(story.get("hashtags", []))
+    open(os.path.join(out, "post.txt"), "w", encoding="utf-8").write(post.strip() + "\n")
+    log(f"listo ({len(ps)} partes):", os.path.relpath(mp4, ROOT))
+
+
 def main():
     path = os.path.abspath(sys.argv[1]); preview = "--preview" in sys.argv; solo_mini = "--miniatura" in sys.argv
     story = json.load(open(path, encoding="utf-8"))
@@ -579,8 +595,16 @@ def main():
         story["elencoDatos"] = el
         story["voces"] = {**{k: p["voz"] for k, p in el["personajes"].items() if p.get("voz")}, **story.get("voces", {})}
     out = os.path.join(ROOT, "salida", story["id"]); os.makedirs(out, exist_ok=True)
-    raw, timing = voz(story, path, out)
-    timing = eventos(story, timing)
+    parte = sys.argv[sys.argv.index("--parte") + 1] if "--parte" in sys.argv else None  # "K/N": solo ese tramo de cuadros (render repartido en GitHub)
+    armar = "--armar" in sys.argv  # une salida/<id>/partes/*.mp4 con el audio
+    previo = os.path.join(out, "timing.json"), os.path.join(out, "voz_raw.wav")
+    if (parte or armar) and all(os.path.exists(x) for x in previo):  # voz y tiempos ya hechos por --preview: mismos cortes en todas las partes
+        timing, raw = json.load(open(previo[0], encoding="utf-8")), previo[1]
+    else:
+        raw, timing = voz(story, path, out)
+        timing = eventos(story, timing)
+    if armar:
+        return armar_partes(story, out, raw, timing)
     if story.get("plantilla") == "mascota":  # volumen de la voz a 30 cuadros por segundo: mueve la boca
         a, sr = sf.read(raw); a = a if a.ndim == 1 else a.mean(1); n = int(timing["total"] * FPS) + 2; w = sr // FPS
         e = np.array([np.sqrt(np.mean(a[k * w:(k + 1) * w] ** 2)) if len(a[k * w:(k + 1) * w]) else 0 for k in range(n)])
@@ -594,6 +618,17 @@ def main():
         br, pg = abrir(pw, story, timing, imgs, clips(story, out))
         from gancho import Gancho
         g = Gancho(story, "senorfutbol" if story.get("marca") == "senorfutbol" else "impulso")
+        if parte:
+            k, n = map(int, parte.split("/")); nf = int(timing["total"] * FPS); f0, f1 = k * nf // n, (k + 1) * nf // n
+            os.makedirs(os.path.join(out, "partes"), exist_ok=True)
+            ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "mjpeg", "-i", "-",
+                                   "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv420p", "-r", str(FPS),
+                                   os.path.join(out, "partes", f"p{k:03d}.mp4")], stdin=subprocess.PIPE)
+            for f in range(f0, f1):
+                ff.stdin.write(g.aplicar(cuadro(pg, f / FPS), f / FPS))
+                if (f - f0) % 300 == 0:
+                    log(f"  parte {k}/{n}: cuadro {f - f0}/{f1 - f0}")
+            ff.stdin.close(); ff.wait(); br.close(); return
         if not solo_mini:
             revision(pg, story, timing, out)
             open(os.path.join(out, "cuadro0.jpg"), "wb").write(g.aplicar(cuadro(pg, 0.05), 0.05))

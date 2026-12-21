@@ -1,0 +1,699 @@
+{
+ "id": "prueba-gh-cine25d",
+ "formato": "horizontal",
+ "plantilla": "cine25d",
+ "marca": "impulso",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "speed": 1.0,
+ "pausaFrase": 0.35,
+ "pausaEscena": 0.5,
+ "paleta": {
+  "nar": "#FF7A25",
+  "azul": "#141D2B",
+  "vio": "#5844B5",
+  "amb": "#344BC4",
+  "ambar": "#FFC078",
+  "resalta": "#FFC078"
+ },
+ "clave": [
+  "oxxo",
+  "casualidad",
+  "visita",
+  "cerveza",
+  "carritos",
+  "cerró"
+ ],
+ "cc": {
+  "once de la noche": "11 de la noche",
+  "dos mil veintiséis": "2026",
+  "veinticinco mil": "25,000",
+  "mil novecientos setenta y ocho": "1978",
+  "setecientas treinta y cuatro": "734",
+  "doscientas setenta y dos": "272"
+ },
+ "scenes": [
+  {
+   "set": "calle",
+   "ambiente": "ciudad",
+   "mus": "foso",
+   "nivel": 0.6,
+   "say": "Son las once de la noche. En esta esquina hay una tienda abierta. Y si cruzas la calle… hay otra.",
+   "sfx": [
+    {
+     "k": "pasos",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.8
+    }
+   ],
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      -12,
+      -6.6
+     ],
+     "mira": 1,
+     "cara": "neutral",
+     "ruta": [
+      {
+       "s": 0,
+       "at": 0.0,
+       "a": [
+        -2.5,
+        -6.6
+       ],
+       "dur": 5.2
+      }
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.25,
+       "cara": "sorpresa",
+       "pose": "senala",
+       "mira": 1
+      }
+     ]
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -19,
+      0.9,
+      -3.2
+     ],
+     "mira": [
+      -8,
+      1.6,
+      -9
+     ],
+     "fov": 34
+    },
+    {
+     "at": 0.55,
+     "pos": [
+      -6,
+      1.5,
+      -1.5
+     ],
+     "mira": [
+      0,
+      2.6,
+      -12
+     ],
+     "fov": 36
+    },
+    {
+     "at": 0.75,
+     "pos": [
+      -7.5,
+      1.5,
+      -11.6
+     ],
+     "mira": [
+      1,
+      1.6,
+      8
+     ],
+     "fov": 40
+    },
+    {
+     "at": 1,
+     "pos": [
+      -7.0,
+      1.6,
+      -11.8
+     ],
+     "mira": [
+      1.5,
+      1.8,
+      8
+     ],
+     "fov": 37
+    }
+   ]
+  },
+  {
+   "set": "ciudad",
+   "mus": "foso",
+   "nivel": 0.8,
+   "say": "Esa escena se repite en todo el país. En diciembre de dos mil veintiséis, OXXO abrió su tienda número veinticinco mil.",
+   "ciudad": {
+    "s": 0,
+    "at": 0.2,
+    "dur": 7
+   },
+   "contador": {
+    "de": 0,
+    "a": 25000,
+    "s": 1,
+    "at": 0.3,
+    "dur": 3.2,
+    "l": "TIENDAS OXXO EN MÉXICO · DIC 2026"
+   },
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -70,
+      40,
+      95
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "fov": 40
+    },
+    {
+     "at": 1,
+     "pos": [
+      55,
+      62,
+      70
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "fov": 40
+    }
+   ]
+  },
+  {
+   "set": "tienda",
+   "ambiente": "interior",
+   "mus": "menor",
+   "nivel": 0.7,
+   "say": "Beto no entró a comprar nada. Entró a pagar la luz.",
+   "sfx": [
+    {
+     "k": "puerta",
+     "s": 0,
+     "at": 0.0,
+     "g": 0.7
+    },
+    {
+     "k": "pasos",
+     "s": 0,
+     "at": 0.15,
+     "g": 0.6
+    },
+    {
+     "k": "caja",
+     "s": 1,
+     "at": 0.7,
+     "g": 0.9
+    }
+   ],
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      -1.5,
+      4.6
+     ],
+     "mira": 1,
+     "cara": "neutral",
+     "ruta": [
+      {
+       "s": 0,
+       "at": 0.0,
+       "a": [
+        2.1,
+        2.3
+       ],
+       "dur": 2.6
+      }
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.15,
+       "pose": "paga",
+       "obj": "recibo",
+       "cara": "contento"
+      }
+     ]
+    },
+    {
+     "id": "lupita",
+     "p": [
+      3.6,
+      0.1
+     ],
+     "mira": -1,
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.7,
+       "habla": true
+      },
+      {
+       "s": 1,
+       "at": 0.4,
+       "habla": false,
+       "pose": "sostiene",
+       "obj": "recibo"
+      }
+     ]
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -0.2,
+      1.7,
+      7.0
+     ],
+     "mira": [
+      2.6,
+      1.2,
+      1.4
+     ],
+     "fov": 36
+    },
+    {
+     "at": 1,
+     "pos": [
+      0.9,
+      1.55,
+      5.0
+     ],
+     "mira": [
+      2.8,
+      1.2,
+      1.3
+     ],
+     "fov": 32
+    }
+   ]
+  },
+  {
+   "set": "tienda",
+   "ambiente": "interior",
+   "mus": "menor",
+   "nivel": 0.7,
+   "say": "Pero mientras le cobran, huele el café… y sale con un vaso en la mano. Eso no es casualidad: cada trámite es una visita.",
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      2.1,
+      2.3
+     ],
+     "mira": 1,
+     "cara": "curioso",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.62,
+       "pose": "sostiene",
+       "obj": "cafe",
+       "cara": "feliz"
+      },
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "bebe",
+       "cara": "contento"
+      }
+     ]
+    },
+    {
+     "id": "lupita",
+     "p": [
+      3.6,
+      0.1
+     ],
+     "mira": -1,
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "saluda"
+      }
+     ]
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      4.2,
+      1.85,
+      3.3
+     ],
+     "mira": [
+      5.2,
+      1.7,
+      0.9
+     ],
+     "fov": 32
+    },
+    {
+     "at": 0.42,
+     "pos": [
+      4.8,
+      1.75,
+      -1.3
+     ],
+     "mira": [
+      2.1,
+      1.2,
+      2.3
+     ],
+     "fov": 34
+    },
+    {
+     "at": 1,
+     "pos": [
+      1.2,
+      1.45,
+      4.6
+     ],
+     "mira": [
+      2.3,
+      1.15,
+      2.3
+     ],
+     "fov": 30
+    }
+   ]
+  },
+  {
+   "set": "1978",
+   "mus": "mayor",
+   "nivel": 0.7,
+   "say": "Todo empezó en Monterrey, en mil novecientos setenta y ocho. Una cervecería abrió la primera tienda para impulsar sus marcas: cerveza, botanas y cigarros. Y la gente recorría los pasillos… con carritos de supermercado.",
+   "rotulo": {
+    "t": "MONTERREY · 1978",
+    "sub": "La primera tienda",
+    "s": 0,
+    "at": 0.1,
+    "dur": 4
+   },
+   "sfx": [
+    {
+     "k": "caja",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.6
+    }
+   ],
+   "carrito": {
+    "de": "ana",
+    "dx": 0.95
+   },
+   "actores": [
+    {
+     "id": "rogelio",
+     "p": [
+      -2.0,
+      2.0
+     ],
+     "mira": 1,
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "pose": "saluda"
+      },
+      {
+       "s": 1,
+       "at": 0.6,
+       "pose": "brazos",
+       "habla": false
+      }
+     ]
+    },
+    {
+     "id": "ana",
+     "p": [
+      -8,
+      0.6
+     ],
+     "mira": 1,
+     "cara": "contento",
+     "ruta": [
+      {
+       "s": 2,
+       "at": 0.0,
+       "a": [
+        2.5,
+        0.6
+       ],
+       "dur": 6.5,
+       "pose": "empuja"
+      }
+     ]
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      9,
+      2.6,
+      6.5
+     ],
+     "mira": [
+      5,
+      2.4,
+      -5
+     ],
+     "fov": 36
+    },
+    {
+     "at": 0.32,
+     "pos": [
+      -1.5,
+      1.6,
+      7.5
+     ],
+     "mira": [
+      -2,
+      1.3,
+      2.2
+     ],
+     "fov": 34
+    },
+    {
+     "at": 0.62,
+     "pos": [
+      -7.5,
+      1.4,
+      5.8
+     ],
+     "mira": [
+      -7,
+      1.0,
+      0.6
+     ],
+     "fov": 36
+    },
+    {
+     "at": 1,
+     "pos": [
+      2.5,
+      1.4,
+      5.8
+     ],
+     "mira": [
+      2.8,
+      1.0,
+      0.6
+     ],
+     "fov": 36
+    }
+   ]
+  },
+  {
+   "set": "ciudad",
+   "mus": "foso",
+   "nivel": 0.9,
+   "say": "Hoy la estrategia cambió. Entre enero y septiembre de dos mil veintiséis, abrió setecientas treinta y cuatro tiendas… y cerró doscientas setenta y dos.",
+   "ciudad": {
+    "s": 0,
+    "at": 0.0,
+    "dur": 0.1,
+    "apagaS": 1,
+    "apagaAt": 0.7,
+    "apaga": 0.3
+   },
+   "contador": {
+    "de": 0,
+    "a": 272,
+    "pre": "−",
+    "s": 1,
+    "at": 0.72,
+    "dur": 1.6,
+    "l": "TIENDAS CERRADAS · ENE–SEP 2026",
+    "color": "#ff9a86"
+   },
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      80,
+      34,
+      -70
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "fov": 40
+    },
+    {
+     "at": 1,
+     "pos": [
+      18,
+      14,
+      -26
+     ],
+     "mira": [
+      0,
+      2,
+      0
+     ],
+     "fov": 42
+    }
+   ]
+  },
+  {
+   "set": "calle",
+   "ambiente": "ciudad",
+   "mus": "foso",
+   "nivel": 0.6,
+   "say": "¿Por qué cerrar tiendas si sigue abriendo más? Esa es la historia completa que vamos a contar.",
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      1.2,
+      -7.6
+     ],
+     "mira": -1,
+     "pose": "sostiene",
+     "obj": "cafe",
+     "cara": "curioso",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "pose": "piensa",
+       "cara": "reflexion",
+       "obj": null
+      }
+     ]
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -3.8,
+      1.35,
+      -4.0
+     ],
+     "mira": [
+      1.2,
+      1.2,
+      -7.6
+     ],
+     "fov": 30
+    },
+    {
+     "at": 1,
+     "pos": [
+      3.8,
+      1.45,
+      -3.6
+     ],
+     "mira": [
+      1.0,
+      1.3,
+      -7.8
+     ],
+     "fov": 28
+    }
+   ]
+  },
+  {
+   "set": "calle",
+   "tipo": "cierre",
+   "ambiente": "ciudad",
+   "mus": "mayor",
+   "nivel": 0.8,
+   "q": "¿A qué vas más a la tienda?\n¿A pagar o a comprar?",
+   "say": "Y tú, ¿a qué vas más a la tienda: a pagar o a comprar? Cuéntamelo en los comentarios.",
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      1.2,
+      -7.6
+     ],
+     "mira": 1,
+     "pose": "bebe",
+     "obj": "cafe",
+     "cara": "feliz"
+    }
+   ],
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      2.6,
+      1.6,
+      -2.4
+     ],
+     "mira": [
+      1.0,
+      1.6,
+      -9
+     ],
+     "fov": 30
+    },
+    {
+     "at": 1,
+     "pos": [
+      2.0,
+      3.2,
+      2.5
+     ],
+     "mira": [
+      0.6,
+      2.4,
+      -11
+     ],
+     "fov": 36
+    }
+   ]
+  }
+ ],
+ "post": "Piloto del formato CINEMATIC-2.5D-LONG para Impulso Real.",
+ "hashtags": [
+  "#ImpulsoReal",
+  "#OXXO",
+  "#Negocios"
+ ],
+ "sources": [
+  "https://www.xataka.com.mx/empresas-y-economia/oxxo-inaugura-su-tienda-25-000-mexico-no-busca-crecer-a-cualquier-costo-ahora-apuesta-vender",
+  "https://elceo.com/negocios/oxxo-femsa-tiendas-en-mexico/",
+  "https://expansion.mx/empresas/2026/04/10/como-nacio-femsa-del-hielo-y-cerveza-al-imperio-oxxo",
+  "https://expansion.mx/empresas/2026/01/21/oxxo-usaba-carritos-de-supermercado-dentro-de-sus-tiendas"
+ ]
+}
