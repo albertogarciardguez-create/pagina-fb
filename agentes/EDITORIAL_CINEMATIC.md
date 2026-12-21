@@ -1,4 +1,4 @@
-# Sistema editorial — CINEMATIC-2.5D-LONG (propuesta del 21 dic 2026, se activa cuando Alberto apruebe el piloto)
+# Sistema editorial — CINEMATIC-2.5D-LONG (ACTIVO desde el 21 dic 2026, aprobado por Alberto)
 
 ## Calendario (hora de Ciudad Juárez)
 | Día | Qué | Canal |
@@ -22,5 +22,5 @@ Vistas, CTR, retención a 30 s, duración media, % visto, suscriptores, comentar
 🟢 Escalar · 🟡 Optimizar · 🔴 Rediseñar/suspender · 🔵 Prueba experimental · ⚪ Esperar datos.
 Nunca inventar estadísticas; nada se publica sin pasar control de calidad y verificación.
 
-## Limitación técnica conocida
-Render en la nube ≈ 0.7 s/cuadro: un documental de 9 min ≈ 3 h en una sola corrida. Opciones: (a) renderizar en la Mac de Alberto con `python3 engine/build_diorama.py`, (b) producir en la nube por partes (actos de ~3 min) y unir con ffmpeg, (c) GitHub Actions como los reels de plastilina.
+## Render
+En GitHub Actions (`.github/workflows/documental.yml`, gratis): al subir `documentales/<id>.json` se reparte en 20 máquinas y queda en el release `cola`. Flujo completo en `agentes/PRODUCTORA.md`.

@@ -1,12 +1,12 @@
 # Formato CINEMATIC-2.5D-LONG — plantilla `cine25d`
 
-Documental horizontal premium para YouTube (Impulso Real y Señor Fútbol): personajes caricaturizados **2D** dentro de escenarios **3D** (Three.js) con iluminación cinematográfica, cámara de cine, narrador masculino mexicano y subtítulos blanco/negro. Sustituye progresivamente a la plantilla `plano` (textos, iconos y gráficas). Los reels verticales diarios siguen con sus formatos.
+Documental horizontal premium para YouTube (Impulso Real y Señor Fútbol): personajes caricaturizados **2D** dentro de escenarios **3D** (Three.js) con iluminación cinematográfica, cámara de cine, narrador masculino mexicano y subtítulos blanco/negro. Desde el 21 dic 2026 (piloto aprobado por Alberto) es el formato de TODOS los documentales horizontales; sustituye a la plantilla `plano` (textos, iconos y gráficas). Los reels verticales diarios siguen con sus formatos.
 
 ```bash
 python3 engine/build_diorama.py diorama/<id>.json --preview   # voz + hoja de revisión
 python3 engine/build_diorama.py diorama/<id>.json             # MP4 1920x1080 30 fps (+ youtube.txt, subtitulos.srt y miniatura.jpg si hay "youtube" y "miniatura")
 ```
-Render en la nube ≈ 0.7 s por cuadro (70 s ≈ 25 min; 9 min ≈ 3 h → para documentales completos usar la Mac o dividir en partes).
+Render en la nube ≈ 0.7 s por cuadro (70 s ≈ 25 min). Los documentales completos van en `documentales/<id>.json` y los renderiza GitHub Actions repartidos en 20 partes (`--parte K/N` y `--armar`). Ver `agentes/PRODUCTORA.md`.
 
 ## Historia
 `"formato": "horizontal"`, `"plantilla": "cine25d"`, `"marca": "impulso" | "senorfutbol"`, voz `"tts": "edge", "edge_voz": "es-MX-JorgeNeural"` (masculina, México), `paleta`, `clave` (palabras resaltadas en ámbar en subtítulos; las cifras se resaltan solas), `cc` (números en letra → dígitos en subtítulos), `aviso` (chip «RECREACIÓN ILUSTRATIVA»; `false` lo quita), `elenco` (personajes extra).

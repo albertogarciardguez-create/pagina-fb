@@ -103,7 +103,7 @@ jobs:
           python3 -m pip install --break-system-packages -q numpy scipy pillow soundfile
           test "$(ls salida/$H/partes/*.mp4 | wc -l)" -eq "$PARTES" || { echo "Faltan partes"; exit 1; }
           python3 engine/build_diorama.py "documentales/$H.json" --armar
-          D=salida/$H; cp $D/miniatura.jpg $D/$H-miniatura.jpg
-          for f in subtitulos.srt youtube.txt; do [ -f $D/$f ] && cp $D/$f $D/$H-$f; done
-          gh release upload cola $D/$H.mp4 $D/$H-miniatura.jpg $(ls $D/$H-subtitulos.srt $D/$H-youtube.txt 2>/dev/null) --clobber
+          D=salida/$H
+          for f in miniatura.jpg subtitulos.srt youtube.txt; do if [ -f $D/$f ]; then cp $D/$f $D/$H-$f; fi; done
+          gh release upload cola $D/$H.mp4 $(ls $D/$H-miniatura.jpg $D/$H-subtitulos.srt $D/$H-youtube.txt 2>/dev/null) --clobber
           ffprobe -v error -show_entries format=duration -of csv=p=0 $D/$H.mp4

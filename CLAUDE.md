@@ -126,6 +126,10 @@ Una flecha de carrera o presión debe terminar donde el jugador queda en ese pas
 
 ---
 
+# Documentales horizontales CINEMATIC-2.5D-LONG (desde el 21 dic 2026)
+
+Formato aprobado por Alberto para TODOS los documentales horizontales (Impulso Real miércoles 7 p. m., Señor Fútbol domingo 6 p. m.): personajes 2D caricaturizados en escenarios 3D con luz de cine, plantilla `cine25d` (`engine/cine25d.html`, guía `engine/cine25d.md`). Historias en `documentales/<id>.json`; el render lo hace GitHub Actions (`documental.yml`). Flujo: `agentes/PRODUCTORA.md`; sistema editorial: `agentes/EDITORIAL_CINEMATIC.md`. Lo que sigue (plantillas `plano` y largos) queda como referencia.
+
 # Videos largos para YouTube — Impulso Real
 
 Además de los reels, el repositorio genera **videos largos horizontales (1920×1080, 8–10 min)** para el canal de YouTube **Impulso Real** (historias de estoicismo, liderazgo y fortaleza interior). Sin rostro: tipografía cinemática dorado/negro, íconos de línea que se dibujan, voz en off, música ambiental generada y capítulos.
