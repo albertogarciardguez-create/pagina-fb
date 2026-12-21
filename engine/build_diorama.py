@@ -194,6 +194,24 @@ def sfx_sig(k, rng):
     if k == "latido":
         x = xs(1.0); b = np.sin(2 * np.pi * np.cumsum(45 + 30 * np.exp(-x / 0.03)) / SR) * np.exp(-x / 0.09)
         return b + np.roll(b, int(0.24 * SR)) * 0.7
+    if k == "pasos":  # cuatro pasos suaves sobre banqueta
+        x = xs(2.0); o = np.zeros(len(x))
+        for j in range(4):
+            y = x - j * 0.48; m = (y >= 0) & (y < 0.12)
+            o[m] += (np.sin(2 * np.pi * 85 * y[m]) * np.exp(-y[m] / 0.03) + rng.standard_normal(m.sum()) * np.exp(-y[m] / 0.015) * 0.5) * (0.9 if j % 2 else 0.7)
+        return o * 0.8
+    if k == "puerta":  # campanita de puerta de tienda: ding-dong
+        x = xs(1.6); a = np.sin(2 * np.pi * 1318.5 * x) * np.exp(-x / 0.45); y = np.maximum(0, x - 0.38)
+        return (a + np.sin(2 * np.pi * 1046.5 * y) * np.exp(-y / 0.5) * (x > 0.38)) * 0.35
+    if k == "caja":  # caja registradora: bip + cajón
+        x = xs(0.9); b = np.sin(2 * np.pi * 2400 * x) * (x < 0.09)
+        y = np.maximum(0, x - 0.25); cj = lp(rng.standard_normal(len(x)), 0.3) * np.exp(-y / 0.08) * (x > 0.25) * 1.5
+        return (b * 0.3 + cj * 0.5)
+    if k == "ciudad":  # calle de noche: rumor de tráfico lejano
+        x = xs(4.0); z = lp(rng.standard_normal(len(x)), 0.008) * 9
+        return z * (0.7 + 0.3 * np.sin(2 * np.pi * 0.2 * x + rng.random() * 6)) * np.sin(np.pi * x / 4.0) ** 0.5 * 0.6
+    if k == "interior":  # tienda: zumbido de refrigeradores
+        x = xs(4.0); return (np.sin(2 * np.pi * 120 * x) * 0.05 + lp(rng.standard_normal(len(x)), 0.05) * 0.3) * np.sin(np.pi * x / 4.0) ** 0.5
     if k == "manos":  # guantes contra el balón
         x = xs(0.25); return (rng.standard_normal(len(x)) * np.exp(-x / 0.012) + np.sin(2 * np.pi * 140 * x) * np.exp(-x / 0.04)) * 0.8
     # "tambor": golpe grave de apertura
@@ -326,12 +344,18 @@ def mezcla(story, out, raw, timing):
             add("whoosh", cuts[i] - 0.18, 0.9); add("pop", cuts[i] + 0.1, 0.9)
         elif i > 0 and story.get("plantilla") == "toon":
             add("whoosh", cuts[i] - 0.12, 0.35)
+        elif i > 0 and story.get("plantilla") == "cine25d":
+            add("whoosh", cuts[i] - 0.2, 0.45)
         elif i > 0 and story.get("plantilla") != "cine":
             add("papel", cuts[i] - 0.05, 0.8)
         if sc.get("ambiente") == "estadio" or (story.get("plantilla") == "cine" and sc.get("ambiente") != "no"):
             fin = cuts[i + 1] if i + 1 < len(cuts) else total
             for at in np.arange(cuts[i], fin, 3.0):
                 add("estadio", at, 0.55)
+        if sc.get("ambiente") in ("ciudad", "interior"):
+            fin = cuts[i + 1] if i + 1 < len(cuts) else total
+            for at in np.arange(cuts[i], fin, 3.6):
+                add(sc["ambiente"], at, 0.5)
         if sc.get("ambiente") == "llano":
             fin = cuts[i + 1] if i + 1 < len(cuts) else total
             for at in np.arange(cuts[i], fin, 3.0):
@@ -475,7 +499,7 @@ def clips(story, out):
 
 
 def abrir(pw, story, timing, imgs, cl=None):
-    br = pw.chromium.launch(args=(["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] if story.get("plantilla") == "cine" else ["--disable-gpu"]) + ["--allow-file-access-from-files"])
+    br = pw.chromium.launch(args=(["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] if story.get("plantilla") in ("cine", "cine25d") else ["--disable-gpu"]) + ["--allow-file-access-from-files"])
     hz = story.get("formato") == "horizontal"
     pg = br.new_page(viewport={"width": 1920 if hz else 1080, "height": 1080 if hz else 1920})
     errors = []
