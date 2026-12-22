@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-22-sf-marquez-argentina-2d",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-22-sf-marquez-argentina-2d.json",
+ "hora": "2026-12-22 14:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Leyenda 2D",
+ "serie": "Leyendas del Tri",
+ "franquicia": "Leyendas del Tri",
+ "personaje": "Rafa Márquez y Maxi Rodríguez",
+ "tema": "El gol de Rafa Márquez a Argentina en Alemania 2006 y la volea de Maxi en el tiempo extra",
+ "objetivo": "alcance",
+ "puntaje_tema": 90,
+ "calidad": {
+  "total": 90,
+  "gancho": 19,
+  "retencion": 18,
+  "originalidad": 13,
+  "comico_emocional_o_informativo": 14,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 8
+ },
+ "costo": "$0",
+ "experimento": "leyenda a las 14:00 (tercera hora distinta para la serie); 43.7 s"
+}

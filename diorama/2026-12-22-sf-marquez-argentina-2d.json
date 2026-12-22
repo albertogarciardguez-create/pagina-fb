@@ -1,0 +1,2172 @@
+{
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-2Hz",
+ "voice": "em_alex",
+ "speed": 1.17,
+ "pausaFrase": 0.18,
+ "pausaEscena": 0.2,
+ "inicio": 0.15,
+ "cola": 1.3,
+ "gancho_dur": 2.0,
+ "id": "2026-12-22-sf-marquez-argentina-2d",
+ "titulo": "Le íbamos ganando a Argentina: el gol de Rafa Márquez en 2006",
+ "kind": "leyenda",
+ "gancho": "Le íbamos ganando…\n<em>a Argentina</em>",
+ "scenes": [
+  {
+   "say": "Le íbamos ganando a Argentina… en un Mundial.",
+   "fondo": "porteria_frente",
+   "fondoOpc": {
+    "salta": 0.4
+   },
+   "resalta": [
+    "ganando",
+    "argentina",
+    "mundial"
+   ],
+   "cam": {
+    "x": 500,
+    "y": 790,
+    "z": 1.16
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.45,
+     "cam": {
+      "x": 660,
+      "y": 800,
+      "z": 1.06
+     },
+     "dur": 0.4
+    },
+    {
+     "s": 0,
+     "at": 0.8,
+     "cam": {
+      "x": 520,
+      "y": 1060,
+      "z": 1.6
+     },
+     "dur": 0.35
+    }
+   ],
+   "mus": "foso",
+   "props": [
+    {
+     "k": "balon",
+     "x": -260,
+     "y": 820,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "gira": 10,
+     "hasta": {
+      "s": 0,
+      "at": 0.42
+     },
+     "mov": {
+      "r": 0,
+      "x": 455,
+      "y": 800,
+      "dur": 1.15,
+      "arco": 170,
+      "lineal": true
+     }
+    },
+    {
+     "k": "balon",
+     "x": 455,
+     "y": 790,
+     "radio": 27,
+     "capa": "fondo",
+     "sinPop": true,
+     "gira": 12,
+     "s": 0,
+     "at": 0.42,
+     "mov": {
+      "s": 0,
+      "at": 0.42,
+      "x": 1190,
+      "y": 800,
+      "dur": 0.85,
+      "arco": 130,
+      "s_": 0.75,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "g",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#F2C14E",
+       "c2": "#2A2A2E",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#F2C14E",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "peinado"
+      },
+      "piel": "#E9BE97"
+     },
+     "x": 760,
+     "y": 1430,
+     "esc": 0.86,
+     "z": -2,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "mira": [
+      -0.8,
+      -0.5
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "cara": "sorpresa",
+       "mira": [
+        0.8,
+        -0.9
+       ],
+       "dur": 0.1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#C98E64",
+      "ancho": 1.02
+     },
+     "x": 520,
+     "y": 1530,
+     "pose": "relajado",
+     "cara": "determinado",
+     "mira": [
+      -1,
+      -0.8
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.27,
+       "salto": 250,
+       "pose": {
+        "ai": [
+         1.5,
+         0.5
+        ],
+        "ad": [
+         1.5,
+         0.5
+        ],
+        "pi": [
+         0.25,
+         -0.7
+        ],
+        "pd": [
+         0.5,
+         -1.1
+        ],
+        "hd": -0.35,
+        "lean": -0.1
+       },
+       "dur": 0.9
+      },
+      {
+       "s": 0,
+       "at": 0.4,
+       "pose": {
+        "ai": [
+         1.9,
+         0.3
+        ],
+        "ad": [
+         1.2,
+         0.6
+        ],
+        "pi": [
+         0.35,
+         -0.9
+        ],
+        "pd": [
+         0.6,
+         -1.2
+        ],
+        "hd": 0.55,
+        "lean": 0.16
+       },
+       "dur": 0.12
+      },
+      {
+       "s": 0,
+       "at": 0.75,
+       "pose": "celebrar",
+       "cara": "grito",
+       "mira": [
+        0,
+        0
+       ],
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "m",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#7EB6E8",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#FFFFFF",
+      "piel": "#E9BE97",
+      "pelo": {
+       "c": "#3A2418",
+       "e": "largo"
+      }
+     },
+     "x": 700,
+     "y": 1515,
+     "z": -1,
+     "pose": "relajado",
+     "cara": "preocupado",
+     "mira": [
+      -0.8,
+      -0.8
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.3,
+       "salto": 130,
+       "dur": 0.75
+      },
+      {
+       "s": 0,
+       "at": 0.7,
+       "pose": "manos_cabeza",
+       "cara": "frustrado",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.42,
+     "g": 0.9
+    },
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0.65,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Alemania, dos mil seis. Octavos de final… contra Argentina.",
+   "fondo": "tunel",
+   "trans": "corte",
+   "subY": 300,
+   "resalta": [
+    "alemania",
+    "octavos",
+    "argentina"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1060,
+    "z": 1.2
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.2,
+     "cam": {
+      "x": 360,
+      "y": 1060,
+      "z": 1.75
+     },
+     "dur": 0.4
+    },
+    {
+     "s": 2,
+     "at": 0.3,
+     "cam": {
+      "x": 740,
+      "y": 1060,
+      "z": 1.75
+     },
+     "dur": 0.4
+    }
+   ],
+   "mus": "foso",
+   "actores": [
+    {
+     "id": "m",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#7EB6E8",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#FFFFFF",
+      "piel": "#E9BE97",
+      "pelo": {
+       "c": "#3A2418",
+       "e": "largo"
+      }
+     },
+     "x": 360,
+     "y": 1500,
+     "pose": "brazos_cruzados",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "salto": 18
+      }
+     ]
+    },
+    {
+     "id": "g",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#F2C14E",
+       "c2": "#2A2A2E",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#F2C14E",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "peinado"
+      },
+      "piel": "#E9BE97"
+     },
+     "x": 740,
+     "y": 1500,
+     "pose": "jarras",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.4,
+       "pose": "puno",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "ARGENTINA · DOS VECES CAMPEONA",
+     "s": 1,
+     "at": 0,
+     "x": 540,
+     "y": 1640,
+     "size": 40
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.8
+    },
+    {
+     "k": "tambor",
+     "s": 2,
+     "at": 0.3,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "say": "En México… todos pegados a la tele.",
+   "fondo": "sala",
+   "fondoOpc": {
+    "luz": "amanecer"
+   },
+   "trans": "corte",
+   "resalta": [
+    "méxico",
+    "tele"
+   ],
+   "cam": {
+    "x": 570,
+    "y": 1120,
+    "z": 1.15
+   },
+   "cam2": {
+    "x": 570,
+    "y": 1110,
+    "z": 1.3
+   },
+   "mus": "mayor",
+   "actores": [
+    {
+     "id": "p",
+     "p": "ernesto",
+     "cambia": {
+      "ropa": {
+       "t": "playera",
+       "c": "#0B7A3B"
+      }
+     },
+     "x": 330,
+     "y": 1520,
+     "pose": "relajado",
+     "obj": "taza",
+     "cara": "concentrado",
+     "mira": [
+      0,
+      0.2
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.55,
+       "cara": "preocupado"
+      }
+     ]
+    },
+    {
+     "id": "n",
+     "p": "nino",
+     "x": 600,
+     "y": 1530,
+     "pose": "puno",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "salto": 40
+      },
+      {
+       "s": 0,
+       "at": 0.6,
+       "salto": 60,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "l",
+     "p": "lucia",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#8A5AA8"
+      }
+     },
+     "x": 830,
+     "y": 1520,
+     "pose": "manos_cabeza",
+     "cara": "asustado"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.05,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Arranca el partido… y a los pocos minutos, tiro libre para México.",
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "luz": "noche",
+    "puntoX": 3000
+   },
+   "trans": "corte",
+   "resalta": [
+    "pocos",
+    "minutos",
+    "tiro",
+    "libre"
+   ],
+   "cam": {
+    "x": 260,
+    "y": 1130,
+    "z": 1.15
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.12,
+     "cam": {
+      "x": 900,
+      "y": 1130,
+      "z": 1.15
+     },
+     "dur": 1.3
+    },
+    {
+     "s": 0,
+     "at": 0.68,
+     "cam": {
+      "x": 1180,
+      "y": 1120,
+      "z": 1.6
+     },
+     "dur": 0.4
+    }
+   ],
+   "mus": "foso",
+   "props": [
+    {
+     "k": "balon",
+     "x": 130,
+     "y": 1500,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "gira": 14,
+     "hasta": {
+      "s": 0,
+      "at": 0.28
+     },
+     "mov": {
+      "r": 0.1,
+      "x": 640,
+      "y": 1500,
+      "dur": 0.5
+     }
+    },
+    {
+     "k": "balon",
+     "x": 640,
+     "y": 1500,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "gira": 14,
+     "s": 0,
+     "at": 0.28,
+     "hasta": {
+      "s": 0,
+      "at": 0.5
+     },
+     "mov": {
+      "s": 0,
+      "at": 0.28,
+      "x": 900,
+      "y": 1560,
+      "dur": 0.45
+     }
+    },
+    {
+     "k": "balon",
+     "x": 900,
+     "y": 1560,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "gira": 14,
+     "s": 0,
+     "at": 0.5,
+     "mov": {
+      "s": 0,
+      "at": 0.5,
+      "x": 1240,
+      "y": 1500,
+      "dur": 0.5
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "x",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#17100D",
+       "e": "rizado"
+      },
+      "piel": "#B97E58"
+     },
+     "x": 70,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "apoyo_frente",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "r": 0.05,
+       "pose": "patear",
+       "dur": 0.12
+      }
+     ]
+    },
+    {
+     "id": "y",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#2B1D16",
+       "e": "peinado"
+      },
+      "piel": "#D9A07A"
+     },
+     "x": 600,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": "apoyo_frente",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.27,
+       "pose": "patear",
+       "dur": 0.12
+      }
+     ]
+    },
+    {
+     "id": "z",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#17100D",
+       "e": "rapado"
+      },
+      "piel": "#B97E58"
+     },
+     "x": 850,
+     "y": 1560,
+     "v": 1,
+     "dir": 1,
+     "z": 1,
+     "pose": "apoyo_frente",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.49,
+       "pose": "patear",
+       "dur": 0.12
+      }
+     ]
+    },
+    {
+     "id": "i",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#7EB6E8",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#FFFFFF",
+      "piel": "#E9BE97",
+      "pelo": {
+       "c": "#17100D",
+       "e": "corto"
+      }
+     },
+     "x": 420,
+     "y": 1460,
+     "z": -1,
+     "esc": 0.94,
+     "v": 1,
+     "dir": 1,
+     "pose": "portero_listo",
+     "cara": "frustrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.25,
+       "x": 760,
+       "corre": true,
+       "dur": 0.9
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#B97E58",
+      "barriga": 0.28,
+      "ancho": 1.08
+     },
+     "x": 1180,
+     "y": 1500,
+     "v": 1,
+     "dir": 1,
+     "pose": {
+      "ai": [
+       0.15,
+       0.3
+      ],
+      "ad": [
+       0.15,
+       0.3
+      ],
+      "lean": 0.2,
+      "hd": 0.1
+     },
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.8,
+       "pose": "carrera_tiro",
+       "cara": "determinado",
+       "dur": 0.15
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "patada",
+     "r": 0.1,
+     "s": 0,
+     "at": 0.02,
+     "g": 0.5
+    },
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.28,
+     "g": 0.5
+    },
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Centro desde la derecha… la peinan en el área…",
+   "fondo": "porteria_frente",
+   "fondoOpc": {
+    "salta": 0.2
+   },
+   "trans": "corte",
+   "resalta": [
+    "centro",
+    "derecha",
+    "peinan"
+   ],
+   "cam": {
+    "x": 620,
+    "y": 1040,
+    "z": 1.0
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0,
+     "cam": {
+      "x": 720,
+      "y": 1130,
+      "z": 1.55
+     },
+     "dur": 0.4
+    }
+   ],
+   "mus": "foso",
+   "corte": true,
+   "props": [
+    {
+     "k": "balon",
+     "x": -420,
+     "y": 1300,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "gira": 8,
+     "mov": {
+      "r": 0,
+      "x": 120,
+      "y": 760,
+      "dur": 2.6,
+      "arco": 60,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "g",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#F2C14E",
+       "c2": "#2A2A2E",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#F2C14E",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "peinado"
+      },
+      "piel": "#E9BE97"
+     },
+     "x": 1050,
+     "y": 1430,
+     "esc": 0.86,
+     "z": -2,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "mira": [
+      -1,
+      -0.5
+     ]
+    },
+    {
+     "id": "b",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#C98E64",
+      "ancho": 1.02
+     },
+     "x": 900,
+     "y": 1540,
+     "pose": "relajado",
+     "cara": "determinado",
+     "mira": [
+      -1,
+      -0.6
+     ],
+     "acc": [
+      {
+       "r": 0,
+       "v": 1,
+       "dir": -1,
+       "x": 640,
+       "corre": true,
+       "dur": 1.5
+      }
+     ]
+    },
+    {
+     "id": "m",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#7EB6E8",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#FFFFFF",
+      "piel": "#E9BE97",
+      "pelo": {
+       "c": "#3A2418",
+       "e": "largo"
+      }
+     },
+     "x": 1080,
+     "y": 1515,
+     "z": -1,
+     "pose": "relajado",
+     "cara": "determinado",
+     "mira": [
+      -1,
+      -0.2
+     ],
+     "acc": [
+      {
+       "r": 0,
+       "v": 1,
+       "dir": -1,
+       "x": 790,
+       "corre": true,
+       "dur": 1.5
+      }
+     ]
+    }
+   ],
+   "circulos": [
+    {
+     "x": 720,
+     "y": 1290,
+     "r": 230,
+     "ry": 300,
+     "s": 1,
+     "at": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "latido",
+     "s": 1,
+     "at": 0,
+     "g": 0.9
+    }
+   ]
+  },
+  {
+   "say": "¡Y Rafa Márquez llega al segundo palo… y la empuja!",
+   "gap": 1.0,
+   "fondo": "porteria_frente",
+   "fondoOpc": {
+    "salta": 0.2
+   },
+   "trans": "corte",
+   "resalta": [
+    "rafa",
+    "márquez",
+    "segundo",
+    "palo",
+    "empuja"
+   ],
+   "cam": {
+    "x": 470,
+    "y": 1000,
+    "z": 1.55
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.55,
+     "cam": {
+      "x": 470,
+      "y": 860,
+      "z": 2.3
+     },
+     "dur": 0.5
+    },
+    {
+     "s": 0,
+     "at": 0.88,
+     "cam": {
+      "x": 700,
+      "y": 940,
+      "z": 1.15
+     },
+     "dur": 0.35
+    }
+   ],
+   "mus": "foso",
+   "lento": {
+    "s": 0,
+    "at": 0.3,
+    "hasta": {
+     "s": 0,
+     "at": 0.98
+    }
+   },
+   "flash": {
+    "s": 0,
+    "at": 0.86
+   },
+   "props": [
+    {
+     "k": "balon",
+     "x": -160,
+     "y": 620,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "gira": 5,
+     "hasta": {
+      "s": 0,
+      "at": 0.86
+     },
+     "mov": {
+      "s": 0,
+      "at": 0.1,
+      "x": 430,
+      "y": 800,
+      "dur": 2.35,
+      "arco": 60,
+      "lineal": true
+     }
+    },
+    {
+     "k": "balon",
+     "x": 430,
+     "y": 790,
+     "radio": 27,
+     "capa": "fondo",
+     "sinPop": true,
+     "gira": 12,
+     "s": 0,
+     "at": 0.86,
+     "mov": {
+      "s": 0,
+      "at": 0.86,
+      "x": 1200,
+      "y": 800,
+      "dur": 1.0,
+      "arco": 140,
+      "s_": 0.75,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "g",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#F2C14E",
+       "c2": "#2A2A2E",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#F2C14E",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "peinado"
+      },
+      "piel": "#E9BE97"
+     },
+     "x": 820,
+     "y": 1430,
+     "esc": 0.86,
+     "z": -2,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "mira": [
+      -0.8,
+      -0.6
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.92,
+       "cara": "sorpresa",
+       "mira": [
+        0.7,
+        -0.9
+       ],
+       "dur": 0.1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#C98E64",
+      "ancho": 1.02
+     },
+     "x": 500,
+     "y": 1530,
+     "pose": "relajado",
+     "cara": "concentrado",
+     "mira": [
+      -1,
+      -0.9
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.12,
+       "y": 1280,
+       "dur": 0.6,
+       "pose": {
+        "ai": [
+         1.5,
+         0.5
+        ],
+        "ad": [
+         1.5,
+         0.5
+        ],
+        "pi": [
+         0.25,
+         -0.7
+        ],
+        "pd": [
+         0.5,
+         -1.1
+        ],
+        "hd": -0.35,
+        "lean": -0.1
+       }
+      },
+      {
+       "s": 0,
+       "at": 0.78,
+       "pose": {
+        "ai": [
+         1.9,
+         0.3
+        ],
+        "ad": [
+         1.2,
+         0.6
+        ],
+        "pi": [
+         0.35,
+         -0.9
+        ],
+        "pd": [
+         0.6,
+         -1.2
+        ],
+        "hd": 0.55,
+        "lean": 0.16
+       },
+       "cara": "determinado",
+       "dur": 0.2
+      },
+      {
+       "s": 0,
+       "at": 0.98,
+       "y": 1530,
+       "dur": 0.4
+      },
+      {
+       "s": 0,
+       "at": 1.1,
+       "pose": "celebrar",
+       "cara": "grito",
+       "mira": [
+        0,
+        0
+       ],
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "m",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#7EB6E8",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#FFFFFF",
+      "piel": "#E9BE97",
+      "pelo": {
+       "c": "#3A2418",
+       "e": "largo"
+      }
+     },
+     "x": 720,
+     "y": 1515,
+     "z": -1,
+     "pose": "relajado",
+     "cara": "preocupado",
+     "mira": [
+      -0.8,
+      -0.8
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.15,
+       "y": 1440,
+       "dur": 0.5,
+       "pose": "encoger"
+      },
+      {
+       "s": 0,
+       "at": 0.9,
+       "y": 1515,
+       "dur": 0.3,
+       "cara": "frustrado"
+      },
+      {
+       "s": 0,
+       "at": 1.05,
+       "pose": "manos_cabeza",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "latido",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.8
+    },
+    {
+     "k": "latido",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.9
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.86,
+     "g": 1
+    },
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 1.05,
+     "g": 0.9
+    }
+   ]
+  },
+  {
+   "say": "¡Gol! ¡Uno a cero a Argentina!",
+   "fondo": "porteria_frente",
+   "fondoOpc": {
+    "salta": 1
+   },
+   "trans": "corte",
+   "resalta": [
+    "gol",
+    "uno",
+    "cero",
+    "argentina"
+   ],
+   "cam": {
+    "x": 380,
+    "y": 1080,
+    "z": 1.3
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0,
+     "cam": {
+      "x": 860,
+      "y": 1080,
+      "z": 1.9
+     },
+     "dur": 0.35
+    }
+   ],
+   "mus": "mayor",
+   "subY": 1600,
+   "props": [
+    {
+     "k": "balon",
+     "x": 1180,
+     "y": 1440,
+     "radio": 27,
+     "capa": "fondo",
+     "sinPop": true
+    },
+    {
+     "k": "marcador",
+     "x": 385,
+     "y": 800,
+     "local": "MÉXICO",
+     "visita": "ARGENTINA",
+     "gl": 1,
+     "gv": 0,
+     "min": "24 · JUN · 2006 · LEIPZIG",
+     "cl": "#0B7A3B",
+     "cv": "#7EB6E8",
+     "capa": "frente",
+     "hasta": {
+      "s": 1,
+      "at": 0.2
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "g",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#F2C14E",
+       "c2": "#2A2A2E",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#F2C14E",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "peinado"
+      },
+      "piel": "#E9BE97"
+     },
+     "x": 860,
+     "y": 1430,
+     "esc": 0.95,
+     "z": -2,
+     "pose": "relajado",
+     "cara": "sorpresa",
+     "mira": [
+      0.8,
+      0.3
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.5,
+       "mira": [
+        0,
+        0
+       ],
+       "cara": "triste"
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#C98E64",
+      "ancho": 1.02
+     },
+     "x": 250,
+     "y": 1540,
+     "pose": "celebrar",
+     "cara": "grito",
+     "acc": [
+      {
+       "r": 0,
+       "salto": 110
+      },
+      {
+       "r": 0.6,
+       "salto": 80
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#B97E58",
+      "barriga": 0.28,
+      "ancho": 1.08
+     },
+     "x": 480,
+     "y": 1540,
+     "pose": "celebrar",
+     "cara": "muyfeliz",
+     "acc": [
+      {
+       "r": 0.2,
+       "salto": 90
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0,
+     "g": 0.8
+    },
+    {
+     "k": "grillos",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.7
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Cuatro minutos después, Borgetti la quiere sacar… y se nos mete. Uno a uno.",
+   "fondo": "gradas",
+   "fondoOpc": {
+    "apaga": 0.45,
+    "salta": 0.5
+   },
+   "trans": "corte",
+   "subFondo": true,
+   "resalta": [
+    "cuatro",
+    "borgetti",
+    "sacar",
+    "mete",
+    "uno"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.35
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0,
+     "cam": {
+      "x": 540,
+      "y": 1010,
+      "z": 2.0
+     },
+     "dur": 0.3
+    }
+   ],
+   "mus": "mayor",
+   "chips": [
+    {
+     "t": "1 - 1",
+     "s": 1,
+     "at": 0.1,
+     "x": 540,
+     "y": 1640,
+     "size": 54,
+     "lleno": true
+    }
+   ],
+   "actores": [
+    {
+     "id": "p",
+     "p": "aficionado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "piel": "#D9A07A",
+      "pelo": {
+       "c": "#3A2A1E",
+       "e": "rizado"
+      }
+     },
+     "x": 270,
+     "y": 1500,
+     "v": 0,
+     "pose": "relajado",
+     "cara": "preocupado",
+     "z": -1,
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.75,
+       "pose": "manos_cabeza",
+       "cara": "triste",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "r",
+     "p": "aficionado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pelo": {
+       "c": "#17100D",
+       "e": "peinado"
+      }
+     },
+     "x": 810,
+     "y": 1500,
+     "v": 0,
+     "pose": "relajado",
+     "cara": "feliz",
+     "z": -1,
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.8,
+       "pose": "manos_cabeza",
+       "cara": "frustrado",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "q",
+     "p": "aficionado",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "barba": 0.6
+     },
+     "x": 540,
+     "y": 1500,
+     "v": 0,
+     "pose": "relajado",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.7,
+       "pose": {
+        "ai": [
+         1.5,
+         0.5
+        ],
+        "ad": [
+         1.5,
+         0.5
+        ],
+        "hd": 0.6,
+        "lean": 0.12
+       },
+       "cara": "sorpresa",
+       "dur": 0.25
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "manos_cabeza",
+       "cara": "triste",
+       "dur": 0.25
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.8
+    },
+    {
+     "k": "resbalon",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.6
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "say": "Tiempo extra. Sorín cambia de lado… Maxi Rodríguez la baja… ¡y de volea, de zurda!",
+   "fondo": "porteria_frente",
+   "fondoOpc": {
+    "salta": 0.4
+   },
+   "resalta": [
+    "tiempo",
+    "extra",
+    "maxi",
+    "rodríguez",
+    "volea",
+    "zurda"
+   ],
+   "cam": {
+    "x": 520,
+    "y": 1000,
+    "z": 1.3
+   },
+   "camSteps": [
+    {
+     "r": 0.55,
+     "cam": {
+      "x": 660,
+      "y": 800,
+      "z": 1.06
+     },
+     "dur": 0.35
+    },
+    {
+     "r": 0.9,
+     "cam": {
+      "x": 620,
+      "y": 1000,
+      "z": 1.45
+     },
+     "dur": 0.3
+    }
+   ],
+   "mus": "foso",
+   "props": [
+    {
+     "k": "balon",
+     "x": -260,
+     "y": 700,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "gira": 10,
+     "r": 0.25,
+     "mov": {
+      "r": 0.25,
+      "x": 540,
+      "y": 1300,
+      "dur": 1.1,
+      "arco": 220,
+      "lineal": true
+     },
+     "hasta": {
+      "r": 0.72
+     }
+    },
+    {
+     "k": "balon",
+     "x": 560,
+     "y": 1460,
+     "radio": 27,
+     "capa": "fondo",
+     "sinPop": true,
+     "gira": 14,
+     "r": 0.72,
+     "mov": {
+      "r": 0.72,
+      "x": 1160,
+      "y": 700,
+      "dur": 0.55,
+      "arco": 80,
+      "s_": 0.75,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "g",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#3A3F4A",
+       "c2": "#2A2A2E",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#3A3F4A",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "peinado"
+      },
+      "piel": "#E9BE97"
+     },
+     "x": 760,
+     "y": 1430,
+     "esc": 0.86,
+     "z": -2,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "mira": [
+      -0.8,
+      -0.5
+     ],
+     "acc": [
+      {
+       "r": 0.74,
+       "pose": "lanzarse_der",
+       "cara": "asustado",
+       "dur": 0.2
+      },
+      {
+       "r": 0.95,
+       "cara": "triste",
+       "dur": 0.1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#7EB6E8",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#FFFFFF",
+      "pelo": {
+       "c": "#2A1A12",
+       "e": "corto"
+      },
+      "piel": "#E9BE97",
+      "ancho": 1.02
+     },
+     "x": 520,
+     "y": 1530,
+     "pose": "relajado",
+     "cara": "determinado",
+     "mira": [
+      -1,
+      -0.8
+     ],
+     "acc": [
+      {
+       "r": 0.45,
+       "pose": "apoyo_frente",
+       "cara": "concentrado",
+       "dur": 0.2
+      },
+      {
+       "r": 0.68,
+       "pose": "patear",
+       "cara": "determinado",
+       "dur": 0.1
+      },
+      {
+       "r": 0.85,
+       "pose": "celebrar",
+       "cara": "grito",
+       "salto": 90,
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "m",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "piel": "#E9BE97",
+      "pelo": {
+       "c": "#3A2418",
+       "e": "largo"
+      }
+     },
+     "x": 700,
+     "y": 1515,
+     "z": -1,
+     "pose": "relajado",
+     "cara": "preocupado",
+     "mira": [
+      -0.8,
+      -0.8
+     ],
+     "acc": [
+      {
+       "r": 0.7,
+       "salto": 60,
+       "dur": 0.4
+      },
+      {
+       "r": 0.88,
+       "pose": "manos_cabeza",
+       "cara": "frustrado",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0.25,
+     "g": 0.6
+    },
+    {
+     "k": "patada",
+     "r": 0.72,
+     "g": 1
+    },
+    {
+     "k": "ovacion",
+     "r": 0.82,
+     "g": 0.6
+    }
+   ],
+   "trans": "corte"
+  },
+  {
+   "say": "Dos a uno. Y el quinto partido… se nos volvió a ir.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.6
+   },
+   "trans": "corte",
+   "resalta": [
+    "dos",
+    "uno",
+    "quinto",
+    "partido"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1050,
+    "z": 1.45
+   },
+   "mus": "mayor",
+   "props": [
+    {
+     "k": "marcador",
+     "x": 540,
+     "y": 930,
+     "local": "MÉXICO",
+     "visita": "ARGENTINA",
+     "gl": 1,
+     "gv": 1,
+     "cl": "#0B7A3B",
+     "cv": "#7EB6E8",
+     "capa": "frente",
+     "hasta": {
+      "s": 0,
+      "at": 0.3
+     }
+    },
+    {
+     "k": "marcador",
+     "x": 540,
+     "y": 930,
+     "local": "MÉXICO",
+     "visita": "ARGENTINA",
+     "gl": 1,
+     "gv": 2,
+     "min": "FINAL · TIEMPO EXTRA",
+     "cl": "#0B7A3B",
+     "cv": "#7EB6E8",
+     "capa": "frente",
+     "s": 0,
+     "at": 0.3
+    }
+   ],
+   "actores": [
+    {
+     "id": "b",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#C8202B",
+      "pelo": {
+       "c": "#1A1210",
+       "e": "corto"
+      },
+      "piel": "#C98E64",
+      "ancho": 1.02
+     },
+     "x": 370,
+     "y": 1500,
+     "pose": "relajado",
+     "cara": "preocupado",
+     "mira": [
+      0.6,
+      -0.4
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "manos_cabeza",
+       "cara": "triste",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "i",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#7EB6E8",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#FFFFFF",
+      "piel": "#E9BE97",
+      "pelo": {
+       "c": "#17100D",
+       "e": "corto"
+      }
+     },
+     "x": 710,
+     "y": 1500,
+     "pose": "puno",
+     "cara": "feliz",
+     "mira": [
+      -0.6,
+      0
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.65,
+       "pose": "celebrar",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.6
+    },
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "say": "Aquí vamos contando los goles del Tri, uno por uno. ¿El mejor partido del Tri en un Mundial?",
+   "q": [
+    "¿El mejor partido",
+    "del Tri en un Mundial?"
+   ],
+   "opts": [
+    "SÍ",
+    "NO"
+   ],
+   "mus": "mayor"
+  }
+ ],
+ "post": "Le íbamos ganando a Argentina… en octavos de un Mundial.\n\n24 de junio de 2006, Leipzig. Tiro libre por la derecha, la peinan en el área y Rafa Márquez llega al segundo palo: 1-0. Cuatro minutos después, en un córner de Riquelme, Borgetti la quiso sacar y se metió en nuestra portería: 1-1.\n\nEn el tiempo extra, Sorín cambió de lado, Maxi Rodríguez la bajó y la prendió de volea, de zurda: 2-1. Y el quinto partido se nos volvió a ir.\n\nAquí vamos contando los goles del Tri en los Mundiales, uno por uno. ¿Fue el mejor partido del Tri en un Mundial?",
+ "hashtags": [
+  "#SelecciónMexicana",
+  "#RafaMárquez",
+  "#Mundial2006"
+ ],
+ "nota": "El minuto del gol de Márquez varía (5 o 6) y quién la peinó también (Sky: Mario Méndez; TV Azteca: Borgetti): no se dicen. El 1-1 lo registran a Crespo, pero Sky y TV Azteca dicen que Borgetti la desvió: se cuenta así. Los 4 minutos entre goles coinciden en 11v11, El Gráfico y TV Azteca. Volea: Sky y El Gráfico; zurda: El Gráfico y TV Azteca. Lo de 'al ángulo' solo en TV Azteca: no se dice.",
+ "sources": [
+  "https://www.skysports.com/football/news/2381437/magic-maxi-stuns-valiant-mexico",
+  "https://tvazteca.com/aztecadeportes/notas/expediente-fut-azteca-argentina-vs-mexico-el-dia-que-todo-pudo-cambiar",
+  "https://www.elgrafico.com.ar/articulo/memoria-emotiva/41323/24-de-junio-de-2006-el-bombazo-de-maxi-a-mexico",
+  "https://www.11v11.com/matches/argentina-v-mexico-24-june-2006-274135/",
+  "verificado 2026-12-22 (Ciudad Juárez)"
+ ],
+ "redes_textos": {
+  "facebook": "Le íbamos ganando a Argentina… en octavos de un Mundial.\n\n24 de junio de 2006, Leipzig. Tiro libre por la derecha, la peinan en el área y Rafa Márquez llega al segundo palo: 1-0. Cuatro minutos después, en un córner de Riquelme, Borgetti la quiso sacar y se metió en nuestra portería: 1-1.\n\nEn el tiempo extra, Sorín cambió de lado, Maxi Rodríguez la bajó y la prendió de volea, de zurda: 2-1. Y el quinto partido se nos volvió a ir.\n\nAquí vamos contando los goles del Tri en los Mundiales, uno por uno. ¿Fue el mejor partido del Tri en un Mundial?\n\n#SelecciónMexicana #RafaMárquez #Mundial2006",
+  "tiktok": "Le íbamos ganando a Argentina en un Mundial… ¿el mejor partido del Tri? #rafamarquez #seleccionmexicana #mundial2006 #futbolmexicano"
+ }
+}
