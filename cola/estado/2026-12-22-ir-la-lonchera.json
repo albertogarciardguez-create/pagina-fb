@@ -1,5 +1,17 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "2037373513564880",
+   "url": "https://www.facebook.com/2037373513564880",
+   "programado": "2026-12-22 12:30",
+   "via": "windsor"
+  },
+  "youtube": {
+   "omitido": "faltan secretos: IR_YT_REFRESH"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-22-ir-la-lonchera.mp4",
- "actualizado": "2026-12-22 07:36"
+ "actualizado": "2026-12-22 07:36",
+ "estado": "completo"
 }
