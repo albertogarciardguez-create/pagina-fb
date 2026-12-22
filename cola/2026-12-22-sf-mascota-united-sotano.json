@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-22-sf-mascota-united-sotano",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-22-sf-mascota-united-sotano.json",
+ "hora": "2026-12-22 18:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Mascota",
+ "serie": "El Señor Fútbol",
+ "franquicia": "Mascota presentadora",
+ "personaje": "Señor Fútbol (mascota)",
+ "tema": "Arsenal 3-2 Manchester United: el United pasa la Navidad en el último lugar (2.ª parte de la mascota del 16 dic)",
+ "objetivo": "alcance",
+ "puntaje_tema": 88,
+ "calidad": {
+  "total": 88,
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 12,
+  "comico_emocional_o_informativo": 14,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9
+ },
+ "costo": "$0",
+ "experimento": "segunda parte de una mascota anterior (como Riazor → Mbappé); 33 s"
+}

@@ -1,0 +1,661 @@
+{
+ "id": "2026-12-22-sf-mascota-united-sotano",
+ "titulo": "El United pasa la Navidad en el último lugar",
+ "serie": "El Señor Fútbol",
+ "plantilla": "mascota",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+10Hz",
+ "voice": "em_alex",
+ "voces": {
+  "grito": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+26Hz",
+   "vel": 1.12
+  },
+  "alegre": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+16Hz",
+   "vel": 1.16
+  },
+  "misterio": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+2Hz",
+   "vel": 1.0
+  },
+  "rapido": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+12Hz",
+   "vel": 1.24
+  },
+  "susto": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+22Hz",
+   "vel": 1.02
+  }
+ },
+ "speed": 1.12,
+ "pausaFrase": 0.12,
+ "pausaEscena": 0.2,
+ "inicio": 0.75,
+ "cola": 1.9,
+ "bpm": 112,
+ "musica_vol": 2.3,
+ "gancho": "",
+ "zapato": "#3BA9FF",
+ "post": "¡Se los dije! El Manchester United pasa la Navidad en el último lugar. 🎩⚽\n\nFue a casa del líder y perdió 3-2: Tzolis al 7, Hincapié de cabeza y Havertz de volea para el Arsenal; Bruno Fernandes metió los dos del United.\n\nEl Arsenal suma 37 puntos. El United, 11 en 16 partidos: lugar 20 de 20. Y Bruno, muy seguro: «A otros equipos les pasó, a nosotros no».\n\n¿Sale del sótano o se queda a vivir ahí?",
+ "hashtags": [
+  "#ManchesterUnited",
+  "#PremierLeague",
+  "#Arsenal"
+ ],
+ "redes_textos": {
+  "facebook": "¡Se los dije! El Manchester United pasa la Navidad en el último lugar. 🎩⚽\n\nFue a casa del líder y perdió 3-2: Tzolis al 7, Hincapié de cabeza y Havertz de volea para el Arsenal; Bruno Fernandes metió los dos del United.\n\nEl Arsenal suma 37 puntos. El United, 11 en 16 partidos: lugar 20 de 20. Y Bruno, muy seguro: «A otros equipos les pasó, a nosotros no».\n\n¿Sale del sótano o se queda a vivir ahí?\n\n#ManchesterUnited #PremierLeague #Arsenal",
+  "tiktok": "El United pasa la Navidad en el sótano 🎄⚽ ¿Sale o se queda a vivir ahí? #manchesterunited #premierleague #arsenal"
+ },
+ "sources": [
+  "https://www.espn.com/soccer/match/_/gameId/401879204/manchester-united-arsenal",
+  "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal",
+  "verificado 2026-12-22 (Ciudad Juárez)"
+ ],
+ "nota": "Segunda parte de la mascota del 16 dic («¿Se salva o se nos va?»): ese día anunció el partido contra el Arsenal; hoy, el resultado. Goles y tabla: ESPN (Tzolis 7', Hincapié 32', Bruno 45+4' de penal, Havertz 49', Bruno 52'; Arsenal 37, United 11 en 16, lugar 20) y Al Jazeera (mismos goleadores, 11 puntos en 16, último). La frase de Bruno es de Al Jazeera (a Sky Sports), traducida. No se usa lo de Pochettino (una sola fuente).",
+ "scenes": [
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "¡Se los dije! ¡El United pasa la Navidad… en el sótano!",
+   "voz": [
+    "grito",
+    "alegre"
+   ],
+   "fondo": "noche",
+   "pose": "jarras",
+   "cara": "picaro",
+   "resalta": [
+    "dije",
+    "united",
+    "navidad",
+    "sótano"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.5,
+     "pose": "camara",
+     "cara": "picaro"
+    },
+    {
+     "s": 1,
+     "at": 0.55,
+     "pose": "encoger",
+     "cara": "sorpresa",
+     "salto": 90,
+     "suda": true
+    }
+   ],
+   "graf": [
+    {
+     "k": "grande",
+     "t": "¡ÚLTIMO",
+     "y": 455,
+     "z": 185,
+     "c": "#FFFFFF",
+     "ya": true,
+     "r": 0
+    },
+    {
+     "k": "grande",
+     "t": "EN NAVIDAD!",
+     "y": 612,
+     "z": 172,
+     "c": "#C4F52B",
+     "ya": true,
+     "r": 0,
+     "sub": "MANCHESTER UNITED"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 0,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "resbalon",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.02
+    },
+    {
+     "s": 1,
+     "at": 0.6
+    }
+   ],
+   "entra": "rodando"
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "¿Se acuerdan? Iba a casa del líder… ¡el Arsenal! ¡Ay, nanita!",
+   "voz": [
+    "alegre",
+    "misterio",
+    "grito"
+   ],
+   "fondo": "morado",
+   "pose": "camara",
+   "cara": "duda",
+   "resalta": [
+    "acuerdan",
+    "líder",
+    "arsenal",
+    "nanita"
+   ],
+   "acc": [
+    {
+     "s": 1,
+     "at": 0.2,
+     "pose": "senala_izq",
+     "cara": "picaro"
+    },
+    {
+     "s": 2,
+     "at": 0,
+     "pose": "sombrero",
+     "cara": "sorpresa",
+     "salto": 70
+    }
+   ],
+   "graf": [
+    {
+     "k": "globo",
+     "t": "VS. EL LÍDER",
+     "y": 520,
+     "z": 150,
+     "c": "#FFD23B",
+     "s": 1,
+     "at": 0.1,
+     "rot": -0.04
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.6
+    },
+    {
+     "k": "pop",
+     "s": 2,
+     "at": 0,
+     "g": 0.8
+    }
+   ],
+   "golpes": [
+    {
+     "s": 2,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "¡Minuto siete, golazo de Tzolis! ¡Cabezazo de Hincapié! ¡Dos a cero!",
+   "voz": [
+    "rapido",
+    "grito",
+    "grito"
+   ],
+   "fondo": "blanco",
+   "pose": "arriba",
+   "cara": "sorpresa",
+   "resalta": [
+    "siete",
+    "tzolis",
+    "hincapié",
+    "dos",
+    "cero"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.6,
+     "pose": "senala",
+     "cara": "sorpresa"
+    },
+    {
+     "s": 1,
+     "at": 0.2,
+     "pose": "encoger",
+     "cara": "duda",
+     "suda": true
+    },
+    {
+     "s": 2,
+     "at": 0,
+     "pose": "arriba",
+     "cara": "sorpresa",
+     "salto": 100
+    }
+   ],
+   "graf": [
+    {
+     "k": "balones",
+     "n": 2,
+     "y": 560,
+     "s": 0,
+     "at": 0.3
+    },
+    {
+     "k": "grande",
+     "t": "2 - 0",
+     "z": 360,
+     "y": 520,
+     "c": "#E8403A",
+     "s": 2,
+     "at": 0,
+     "sub": "ARSENAL · UNITED"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.9
+    },
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.8
+    },
+    {
+     "k": "ovacion",
+     "s": 2,
+     "at": 0.1,
+     "g": 0.5
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.5
+    },
+    {
+     "s": 2,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "Bruno Fernandes se echa dos… ¡pero Havertz ya había metido el tercero! ¡Tres a dos!",
+   "voz": [
+    "misterio",
+    "rapido",
+    "grito"
+   ],
+   "fondo": "lima",
+   "pose": "jarras",
+   "cara": "duda",
+   "resalta": [
+    "bruno",
+    "dos",
+    "havertz",
+    "tercero",
+    "tres"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.3,
+     "pose": "senala_izq",
+     "cara": "feliz"
+    },
+    {
+     "s": 1,
+     "at": 0.1,
+     "pose": "encoger",
+     "cara": "sorpresa",
+     "salto": 60
+    },
+    {
+     "s": 2,
+     "at": 0,
+     "pose": "baile",
+     "cara": "picaro",
+     "gira": 1
+    }
+   ],
+   "graf": [
+    {
+     "k": "camisetas",
+     "items": [
+      {
+       "t": "BRUNO",
+       "p": "2 GOLES",
+       "c": "#D7263D"
+      },
+      {
+       "t": "HAVERTZ",
+       "p": "EL 3.º",
+       "c": "#E8E8E8"
+      }
+     ],
+     "y": 560,
+     "s": 0,
+     "at": 0.1,
+     "hasta": {
+      "s": 2,
+      "at": 0
+     }
+    },
+    {
+     "k": "grande",
+     "t": "3 - 2",
+     "z": 380,
+     "y": 520,
+     "c": "#FFFFFF",
+     "s": 2,
+     "at": 0,
+     "sub": "FINAL · EMIRATES"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.5
+    },
+    {
+     "k": "patada",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.9
+    },
+    {
+     "k": "corneta",
+     "s": 2,
+     "at": 0,
+     "g": 0.6
+    }
+   ],
+   "golpes": [
+    {
+     "s": 2,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "¿Y el United? Once puntos… en dieciséis partidos. ¡Lugar veinte de veinte!",
+   "voz": [
+    "misterio",
+    "alegre",
+    "grito"
+   ],
+   "fondo": "fiesta",
+   "pose": "senala",
+   "cara": "feliz",
+   "resalta": [
+    "united",
+    "once",
+    "dieciséis",
+    "veinte"
+   ],
+   "acc": [
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "camara",
+     "cara": "duda"
+    },
+    {
+     "s": 1,
+     "at": 0.6,
+     "pose": "encoger",
+     "cara": "sorpresa",
+     "suda": true,
+     "salto": 60
+    },
+    {
+     "s": 2,
+     "at": 0.1,
+     "pose": "sombrero",
+     "cara": "sorpresa"
+    }
+   ],
+   "graf": [
+    {
+     "k": "cuenta",
+     "de": 0,
+     "a": 11,
+     "z": 380,
+     "y": 510,
+     "c": "#FFFFFF",
+     "dur": 0.6,
+     "s": 1,
+     "at": 0.05,
+     "sub": "PUNTOS EN 16 PARTIDOS",
+     "hasta": {
+      "s": 2,
+      "at": 0
+     }
+    },
+    {
+     "k": "grande",
+     "t": "20.º",
+     "z": 380,
+     "y": 520,
+     "c": "#FFD23B",
+     "s": 2,
+     "at": 0,
+     "sub": "DE 20 · EL SÓTANO"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.6
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.6
+    },
+    {
+     "k": "golpe",
+     "s": 2,
+     "at": 0.05,
+     "g": 0.9
+    }
+   ],
+   "golpes": [
+    {
+     "s": 2,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "Y Bruno, bien tranquilo: «A otros les pasó… a nosotros no». ¡Eso, compadre, ánimo!",
+   "voz": [
+    "misterio",
+    "alegre",
+    "grito"
+   ],
+   "fondo": "noche",
+   "pose": "lentes",
+   "cara": "picaro",
+   "resalta": [
+    "bruno",
+    "otros",
+    "nosotros",
+    "ánimo"
+   ],
+   "acc": [
+    {
+     "s": 1,
+     "at": 0,
+     "pose": "encoger",
+     "cara": "duda"
+    },
+    {
+     "s": 2,
+     "at": 0,
+     "pose": "arriba",
+     "cara": "feliz",
+     "salto": 80
+    }
+   ],
+   "graf": [
+    {
+     "k": "globo",
+     "t": "«A NOSOTROS NO»",
+     "y": 520,
+     "z": 130,
+     "c": "#FFFFFF",
+     "s": 0,
+     "at": 0.4,
+     "rot": 0.03
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.7
+    },
+    {
+     "k": "corneta",
+     "s": 2,
+     "at": 0,
+     "g": 0.5
+    }
+   ],
+   "golpes": [
+    {
+     "s": 2,
+     "at": 0
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "¿Tú qué dices, vecino? ¿Sale del sótano… o se queda a vivir ahí?",
+   "voz": [
+    "alegre",
+    "misterio"
+   ],
+   "fondo": "blaugrana",
+   "pose": "camara",
+   "cara": "picaro",
+   "resalta": [
+    "sótano",
+    "vivir"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.6,
+     "pose": "senala",
+     "cara": "feliz"
+    },
+    {
+     "s": 1,
+     "at": 0.3,
+     "pose": "encoger",
+     "cara": "duda"
+    },
+    {
+     "s": 1,
+     "at": 0.85,
+     "pose": "baile",
+     "cara": "feliz"
+    }
+   ],
+   "graf": [
+    {
+     "k": "globo",
+     "t": "A) SALE",
+     "y": 440,
+     "z": 124,
+     "c": "#FFFFFF",
+     "s": 1,
+     "at": 0,
+     "rot": -0.03
+    },
+    {
+     "k": "globo",
+     "t": "B) SE QUEDA",
+     "y": 640,
+     "z": 124,
+     "c": "#FFD23B",
+     "s": 1,
+     "at": 0.45,
+     "rot": 0.03
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.45,
+     "g": 0.7
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0.45
+    }
+   ],
+   "firma": {
+    "s": 1,
+    "at": 0.75
+   }
+  }
+ ]
+}
