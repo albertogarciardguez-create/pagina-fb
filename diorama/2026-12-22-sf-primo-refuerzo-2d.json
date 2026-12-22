@@ -1,0 +1,998 @@
+{
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "acento": "#C4F52B",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.1,
+ "pausaFrase": 0.18,
+ "pausaEscena": 0.26,
+ "inicio": 0.15,
+ "cola": 1.8,
+ "id": "2026-12-22-sf-primo-refuerzo-2d",
+ "titulo": "El primo que probó en Primera",
+ "serie": "Deportivo La Cuota",
+ "episodio": 8,
+ "elenco": "la-cuota",
+ "gancho": "Probó en Primera…\n<em>según Toño</em>",
+ "gancho_dur": 1.9,
+ "nota": "Episodio 8. Comedia original; abre con acción (el refuerzo se cae al patear en el segundo 0–1). El primo es invitado y no habla. Kevin retoma los 14 volados del ep. 4.",
+ "sources": [],
+ "scenes": [
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "dia",
+    "porteriaX": 1180
+   },
+   "say": "¡Les traje refuerzo! ¡Mi primo… probó en Primera!",
+   "voz": [
+    "tono",
+    "tono"
+   ],
+   "subY": 1600,
+   "subFondo": true,
+   "resalta": [
+    "refuerzo",
+    "primo",
+    "primera"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1150,
+    "z": 1.2
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": -0.05,
+     "cam": {
+      "x": 700,
+      "y": 1120,
+      "z": 1.45
+     },
+     "dur": 0.3
+    }
+   ],
+   "props": [
+    {
+     "k": "balon",
+     "x": 560,
+     "y": 1515,
+     "radio": 27,
+     "sinPop": true,
+     "capa": "frente",
+     "gira": 4,
+     "r": 0.2,
+     "mov": {
+      "r": 0.2,
+      "x": 660,
+      "y": 1515,
+      "dur": 0.9,
+      "arco": 0,
+      "lineal": true
+     }
+    },
+    {
+     "k": "polvo",
+     "x": 470,
+     "y": 1590,
+     "r": 0.21,
+     "radio": 170,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "p",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F2C14E",
+       "c2": "#1A1A1E",
+       "num": 10
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#F2C14E",
+      "pelo": {
+       "c": "#2A1A12",
+       "e": "copete"
+      },
+      "piel": "#D9A27A"
+     },
+     "x": 430,
+     "y": 1540,
+     "v": 1,
+     "dir": 1,
+     "pose": "carrera_tiro",
+     "cara": "determinado",
+     "acc": [
+      {
+       "r": 0.1,
+       "pose": "patear",
+       "dur": 0.1
+      },
+      {
+       "r": 0.2,
+       "pose": "tirado",
+       "cara": "asustado",
+       "dur": 0.18
+      }
+     ]
+    },
+    {
+     "id": "o",
+     "p": "tono",
+     "x": 740,
+     "y": 1540,
+     "pose": "senalar",
+     "cara": "muyfeliz",
+     "mira": [
+      -0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "salto": 40,
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0.1,
+     "g": 0.7
+    },
+    {
+     "k": "resbalon",
+     "r": 0.18,
+     "g": 0.9
+    },
+    {
+     "k": "golpe",
+     "r": 0.22,
+     "g": 0.8
+    }
+   ],
+   "gap": 0.2
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "dia"
+   },
+   "say": "¿Probó en Primera? Sí… probó los tacos afuera del estadio.",
+   "voz": [
+    "chuy",
+    "tono"
+   ],
+   "resalta": [
+    "probó",
+    "primera",
+    "tacos",
+    "estadio"
+   ],
+   "cam": {
+    "x": 520,
+    "y": 1100,
+    "z": 1.12
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": -0.05,
+     "cam": {
+      "x": 700,
+      "y": 1100,
+      "z": 1.5
+     },
+     "dur": 0.3
+    }
+   ],
+   "actores": [
+    {
+     "id": "c",
+     "p": "chuy",
+     "x": 300,
+     "y": 1540,
+     "pose": "brazos_cruzados",
+     "cara": "enojado",
+     "mira": [
+      0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.3,
+       "pose": "reclamar",
+       "cara": "grito",
+       "dur": 0.2
+      },
+      {
+       "s": 1,
+       "at": 0.8,
+       "pose": "manos_cabeza",
+       "cara": "frustrado",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "o",
+     "p": "tono",
+     "x": 720,
+     "y": 1540,
+     "pose": "encoger",
+     "cara": "feliz",
+     "mira": [
+      -0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "manos_cadera",
+       "cara": "muyfeliz",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "p",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F2C14E",
+       "c2": "#1A1A1E",
+       "num": 10
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#F2C14E",
+      "pelo": {
+       "c": "#2A1A12",
+       "e": "copete"
+      },
+      "piel": "#D9A27A"
+     },
+     "x": 860,
+     "y": 1470,
+     "z": -2,
+     "esc": 0.9,
+     "pose": "sentado_piso",
+     "cara": "cansado"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "grillos",
+     "s": 1,
+     "at": 0.9,
+     "g": 0.6
+    }
+   ],
+   "gap": 0.35
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "dia"
+   },
+   "say": "¿Y de qué juega? De lo que haga falta. Pues… hace falta portero.",
+   "voz": [
+    "tacho",
+    "tono",
+    "tacho"
+   ],
+   "resalta": [
+    "juega",
+    "falta",
+    "portero"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.1
+   },
+   "camSteps": [
+    {
+     "s": 2,
+     "at": 0.3,
+     "cam": {
+      "x": 900,
+      "y": 1100,
+      "z": 1.55
+     },
+     "dur": 0.3
+    }
+   ],
+   "actores": [
+    {
+     "id": "t",
+     "p": "tacho",
+     "x": 280,
+     "y": 1540,
+     "pose": "pensar",
+     "cara": "concentrado",
+     "mira": [
+      0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.2,
+       "pose": "senalar",
+       "cara": "feliz",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "o",
+     "p": "tono",
+     "x": 600,
+     "y": 1540,
+     "pose": "manos_cadera",
+     "cara": "muyfeliz",
+     "mira": [
+      -0.8,
+      0
+     ]
+    },
+    {
+     "id": "p",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F2C14E",
+       "c2": "#1A1A1E",
+       "num": 10
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#F2C14E",
+      "pelo": {
+       "c": "#2A1A12",
+       "e": "copete"
+      },
+      "piel": "#D9A27A"
+     },
+     "x": 900,
+     "y": 1540,
+     "pose": "relajado",
+     "cara": "feliz",
+     "mira": [
+      -0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.6,
+       "pose": "encoger",
+       "cara": "asustado",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "golpe",
+     "s": 2,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "tarde"
+   },
+   "say": "¡Por fin! ¡Catorce partidos esperándote!",
+   "voz": "kevin",
+   "resalta": [
+    "fin",
+    "catorce",
+    "esperándote"
+   ],
+   "cam": {
+    "x": 620,
+    "y": 1100,
+    "z": 1.15
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0,
+     "cam": {
+      "x": 620,
+      "y": 1100,
+      "z": 1.5
+     },
+     "dur": 0.3
+    }
+   ],
+   "props": [
+    {
+     "k": "polvo",
+     "x": 900,
+     "y": 1620,
+     "r": 0.4,
+     "radio": 160,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "p",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F2C14E",
+       "c2": "#1A1A1E",
+       "num": 10
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#F2C14E",
+      "pelo": {
+       "c": "#2A1A12",
+       "e": "copete"
+      },
+      "piel": "#D9A27A"
+     },
+     "x": 420,
+     "y": 1540,
+     "pose": "relajado",
+     "cara": "asustado",
+     "mira": [
+      0.8,
+      0
+     ]
+    },
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 1500,
+     "y": 1540,
+     "v": 1,
+     "dir": -1,
+     "pose": "pie",
+     "cara": "muyfeliz",
+     "acc": [
+      {
+       "r": 0,
+       "x": 720,
+       "corre": true,
+       "dur": 0.6
+      },
+      {
+       "s": 1,
+       "at": 0,
+       "v": 0,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "salto": 70,
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "ovacion",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.4
+    }
+   ],
+   "gap": 0.25
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "tarde",
+    "porteriaX": 1180
+   },
+   "say": "¡Ahí te va, primo! ¡Golazo!",
+   "voz": [
+    "brayan",
+    "brayan"
+   ],
+   "subY": 1600,
+   "subFondo": true,
+   "resalta": [
+    "primo",
+    "golazo"
+   ],
+   "cam": {
+    "x": 640,
+    "y": 1100,
+    "z": 1.05
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": -0.05,
+     "cam": {
+      "x": 980,
+      "y": 1120,
+      "z": 1.5
+     },
+     "dur": 0.25
+    }
+   ],
+   "props": [
+    {
+     "k": "balon",
+     "x": 520,
+     "y": 1510,
+     "radio": 27,
+     "sinPop": true,
+     "capa": "frente",
+     "gira": 12,
+     "r": 0.3,
+     "mov": {
+      "r": 0.3,
+      "x": 1215,
+      "y": 1330,
+      "dur": 0.45,
+      "arco": 40,
+      "lineal": true
+     }
+    },
+    {
+     "k": "balon",
+     "x": 520,
+     "y": 1510,
+     "radio": 27,
+     "sinPop": true,
+     "capa": "frente",
+     "hasta": {
+      "r": 0.3
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "b",
+     "p": "brayan",
+     "x": 400,
+     "y": 1540,
+     "v": 1,
+     "dir": 1,
+     "pose": "carrera_tiro",
+     "cara": "determinado",
+     "acc": [
+      {
+       "r": 0.22,
+       "pose": "patear",
+       "dur": 0.1
+      },
+      {
+       "s": 1,
+       "at": 0.1,
+       "v": 0.2,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "salto": 60,
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "p",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F2C14E",
+       "c2": "#1A1A1E",
+       "num": 10
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#F2C14E",
+      "pelo": {
+       "c": "#2A1A12",
+       "e": "copete"
+      },
+      "piel": "#D9A27A"
+     },
+     "x": 1080,
+     "y": 1500,
+     "z": -1,
+     "pose": "portero_listo",
+     "cara": "asustado",
+     "mira": [
+      -0.8,
+      0
+     ],
+     "acc": [
+      {
+       "r": 0.62,
+       "pose": "lanzarse_der",
+       "dur": 0.2
+      },
+      {
+       "s": 1,
+       "at": 0.6,
+       "pose": "tirado",
+       "cara": "cansado",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "patada",
+     "r": 0.3,
+     "g": 1.1
+    },
+    {
+     "k": "whoosh",
+     "r": 0.32,
+     "g": 0.7
+    },
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.7
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "tarde"
+   },
+   "say": "¿Y la cuota? Él no paga, es refuerzo. Aquí hasta el refuerzo paga… y por partida doble.",
+   "voz": [
+    "chuy",
+    "tono",
+    "chuy"
+   ],
+   "resalta": [
+    "cuota",
+    "refuerzo",
+    "paga",
+    "doble"
+   ],
+   "cam": {
+    "x": 520,
+    "y": 1100,
+    "z": 1.15
+   },
+   "camSteps": [
+    {
+     "s": 2,
+     "at": -0.05,
+     "cam": {
+      "x": 330,
+      "y": 1110,
+      "z": 1.6
+     },
+     "dur": 0.3
+    }
+   ],
+   "actores": [
+    {
+     "id": "c",
+     "p": "chuy",
+     "x": 300,
+     "y": 1540,
+     "obj": "libreta",
+     "pose": "anotar",
+     "cara": "enojado",
+     "mira": [
+      0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0,
+       "pose": "reclamar",
+       "cara": "grito",
+       "dur": 0.2
+      },
+      {
+       "s": 2,
+       "at": 0.6,
+       "pose": "anotar",
+       "cara": "feliz",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "o",
+     "p": "tono",
+     "x": 680,
+     "y": 1540,
+     "pose": "encoger",
+     "cara": "feliz",
+     "mira": [
+      -0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.3,
+       "pose": "manos_cabeza",
+       "cara": "sorpresa",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "p",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F2C14E",
+       "c2": "#1A1A1E",
+       "num": 10
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#F2C14E",
+      "pelo": {
+       "c": "#2A1A12",
+       "e": "copete"
+      },
+      "piel": "#D9A27A"
+     },
+     "x": 860,
+     "y": 1480,
+     "z": -2,
+     "esc": 0.9,
+     "pose": "sentado_piso",
+     "cara": "cansado",
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.7,
+       "cara": "asustado",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "golpe",
+     "s": 2,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "grillos",
+     "s": 2,
+     "at": 0.95,
+     "g": 0.5
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "tarde"
+   },
+   "say": "Tranquilos. El domingo les traigo a mi otro primo. ¡No!",
+   "voz": [
+    "tono",
+    "tono",
+    "chuy"
+   ],
+   "corte": true,
+   "resalta": [
+    "domingo",
+    "otro",
+    "primo",
+    "no"
+   ],
+   "cam": {
+    "x": 520,
+    "y": 1100,
+    "z": 1.2
+   },
+   "camSteps": [
+    {
+     "s": 2,
+     "at": -0.05,
+     "cam": {
+      "x": 540,
+      "y": 1060,
+      "z": 1.0
+     },
+     "dur": 0.2
+    }
+   ],
+   "actores": [
+    {
+     "id": "c",
+     "p": "chuy",
+     "x": 190,
+     "y": 1540,
+     "pose": "brazos_cruzados",
+     "cara": "enojado",
+     "mira": [
+      0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0,
+       "pose": "reclamar",
+       "cara": "grito",
+       "dur": 0.15
+      }
+     ]
+    },
+    {
+     "id": "t",
+     "p": "tacho",
+     "x": 360,
+     "y": 1470,
+     "z": -2,
+     "esc": 0.92,
+     "pose": "relajado",
+     "cara": "neutral",
+     "mira": [
+      0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0,
+       "pose": "manos_cabeza",
+       "cara": "grito",
+       "dur": 0.15
+      }
+     ]
+    },
+    {
+     "id": "o",
+     "p": "tono",
+     "x": 580,
+     "y": 1540,
+     "pose": "manos_cadera",
+     "cara": "muyfeliz",
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.1,
+       "pose": "encoger",
+       "cara": "sorpresa",
+       "dur": 0.15
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 800,
+     "y": 1540,
+     "pose": "relajado",
+     "cara": "neutral",
+     "mira": [
+      -0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0,
+       "pose": "reclamar",
+       "cara": "grito",
+       "dur": 0.15
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "golpe",
+     "s": 2,
+     "at": 0,
+     "g": 0.9
+    }
+   ],
+   "gap": 0.4
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Y en tu equipo… también hay un primo que «probó en Primera»?",
+   "voz": "beto",
+   "q": [
+    "¿Tu equipo tiene",
+    "un primo que «probó»?"
+   ],
+   "opts": [
+    "SÍ, Y NI JUEGA",
+    "NO"
+   ],
+   "mus": "comedia",
+   "vineta": 0.2
+  }
+ ],
+ "post": "Todo equipo tiene uno: el primo que «probó en Primera».\n\nToño lo trajo de refuerzo. Se cayó al patear, juega «de lo que haga falta» y lo que hacía falta era portero. Kevin, después de catorce volados perdidos, por fin tiene suplente.\n\n¿En tu equipo también hay un primo que «probó»?",
+ "hashtags": [
+  "#FutbolAmateur",
+  "#FutbolLlanero",
+  "#Futbol7",
+  "#DeportivoLaCuota"
+ ],
+ "redes_textos": {
+  "facebook": "Todo equipo tiene uno: el primo que «probó en Primera».\n\nToño lo trajo de refuerzo. Se cayó al patear, juega «de lo que haga falta» y lo que hacía falta era portero. Kevin, después de catorce volados perdidos, por fin tiene suplente.\n\n¿En tu equipo también hay un primo que «probó»?\n\n#FutbolAmateur #FutbolLlanero #Futbol7 #DeportivoLaCuota",
+  "tiktok": "«Mi primo probó en Primera»… probó los tacos afuera del estadio 🌮⚽ ¿Tu equipo tiene uno? #futbolamateur #futbolllanero #humorfutbolero"
+ }
+}

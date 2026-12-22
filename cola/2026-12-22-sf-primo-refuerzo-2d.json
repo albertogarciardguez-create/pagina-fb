@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-22-sf-primo-refuerzo-2d",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-22-sf-primo-refuerzo-2d.json",
+ "hora": "2026-12-22 20:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Comedia 2D",
+ "serie": "Deportivo La Cuota",
+ "franquicia": "Deportivo La Cuota",
+ "personaje": "Toño, su primo, Chuy, Tacho, Kevin y Brayan",
+ "tema": "Deportivo La Cuota, ep. 8: el primo de Toño que «probó en Primera»",
+ "objetivo": "alcance",
+ "puntaje_tema": 87,
+ "calidad": {
+  "total": 87,
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 14,
+  "comico_emocional_o_informativo": 13,
+  "interaccion": 9,
+  "audiovisual": 8,
+  "monetizable": 8
+ },
+ "costo": "$0",
+ "experimento": "abre con caída en el segundo 0–1; 31 s; 2.º episodio de la semana (meta: 3 por semana)"
+}
