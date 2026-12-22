@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1525397756144452",
+   "url": "https://www.facebook.com/reel/1525397756144452",
+   "programado": true,
+   "via": "windsor",
+   "fecha": "2026-12-22 09:10"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-22-sf-marquez-argentina-2d.mp4",
- "actualizado": "2026-12-22 09:00"
+ "actualizado": "2026-12-22 09:00",
+ "estado": "completo"
 }
