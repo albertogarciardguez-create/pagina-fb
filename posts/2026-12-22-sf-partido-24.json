@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-22-sf-partido-24",
+ "pagina": "senorfutbol",
+ "estilo": "editorial",
+ "fondo": "claro",
+ "kicker": "Deportivo La Cuota",
+ "texto": "El partido del 24 <em>en la mañana</em>",
+ "texto_y": 150,
+ "texto_alto": 300,
+ "texto_max": 150,
+ "filas_y": 560,
+ "n_ancho": 250,
+ "n_tam": 110,
+ "fila_tam": 40,
+ "filas": [
+  {"n": "14", "t": "dijeron «ahí estaré» en el grupo"},
+  {"n": "6", "t": "llegaron"},
+  {"n": "1", "t": "en pijama (Toño)"},
+  {"n": "0", "t": "trajeron balón"}
+ ],
+ "pregunta": "¿Tu equipo juega el 24?",
+ "post": "El partido del 24 en la mañana, en números.\n\nCatorce dijeron «ahí estaré» en el grupo. Llegaron seis. Toño llegó en pijama. Y nadie trajo balón.\n\n¿Tu equipo juega el 24 o ya se fueron de vacaciones?",
+ "hashtags": ["#FutbolAmateur", "#FutbolLlanero", "#DeportivoLaCuota", "#Navidad"],
+ "redes_textos": {
+  "facebook": "El partido del 24 en la mañana, en números.\n\nCatorce dijeron «ahí estaré» en el grupo. Llegaron seis. Toño llegó en pijama. Y nadie trajo balón.\n\n¿Tu equipo juega el 24 o ya se fueron de vacaciones?\n\n#FutbolAmateur #FutbolLlanero #DeportivoLaCuota #Navidad"
+ },
+ "sources": []
+}

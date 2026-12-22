@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-22-sf-partido-24",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-22-sf-partido-24.json",
+ "hora": "2026-12-22 12:30",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Gráfica 3.0",
+ "serie": "Deportivo La Cuota",
+ "franquicia": "Deportivo La Cuota",
+ "personaje": "Toño y el equipo",
+ "tema": "El partido del 24 en la mañana, en números",
+ "objetivo": "comentarios",
+ "puntaje_tema": 85,
+ "calidad": {
+  "total": 85,
+  "gancho": 17,
+  "retencion": 16,
+  "originalidad": 13,
+  "comico_emocional_o_informativo": 14,
+  "interaccion": 10,
+  "audiovisual": 8,
+  "monetizable": 7
+ },
+ "costo": "$0",
+ "experimento": "composición de solo cifras (sin ilustración); la gráfica sigue a prueba hasta que Alberto decida si se suspende"
+}
