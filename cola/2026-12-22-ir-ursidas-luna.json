@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-22-ir-ursidas-luna",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-22-ir-ursidas-luna.json",
+ "hora": "2026-12-22 16:00",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Actualidad explicada",
+ "modelo": "C conocimiento práctico",
+ "tema": "Úrsidas: máximo el 22 dic, ~10 por hora con cielo ideal, pero con la Luna casi llena; cómo intentar verlas",
+ "titulo": "Úrsidas: la última lluvia de estrellas del año (y el problema de la Luna) #Shorts",
+ "texto": "Esta madrugada cae la última lluvia de estrellas del año… pero la Luna se la quiere robar.\n\nSe llaman Úrsidas: polvo que dejó el cometa 8P/Tuttle, que tarda unos 13.6 años en darle la vuelta al Sol. Su punto máximo es este martes 22 de diciembre. Con un cielo perfecto se verían unas 10 por hora.\n\nEl problema: la Luna está casi llena (mañana, 23, es superluna) y su luz borra las más débiles. Se habla de un posible repunte, pero no está confirmado.\n\nSi quieres intentarlo:\n• Sal antes del amanecer del miércoles 23.\n• Busca un lugar lejos de las luces de la ciudad.\n• Ponte de espaldas a la Luna.\n• Dale 20 minutos a tus ojos para que se acostumbren.\n\nNo esperes un espectáculo: verás pocas.\n\n¿Tú sí te levantarías a buscarlas?\n\nFuentes: Star Walk (pronóstico de la Organización Internacional de Meteoros), Diario de Avisos y N+. Ilustración sin escala y voz generada con IA.\n\n#Ciencia #Astronomia #Mexico",
+ "redes_textos": {
+  "tiktok": "Hoy cae la última lluvia de estrellas del año… y la Luna casi llena se la quiere robar. ¿Te levantarías a verla? #Ciencia #Astronomia #Mexico",
+  "youtube": {
+   "titulo": "Úrsidas: la última lluvia de estrellas del año (y el problema de la Luna) #Shorts",
+   "descripcion": "Las Úrsidas tienen su máximo el 22 de diciembre de 2026: unas 10 por hora con cielo perfecto, pero con la Luna casi llena. Cuándo y cómo intentar verlas.\n\nFuentes: Star Walk (IMO), Diario de Avisos y N+. Voz generada con IA.\n\n#Ciencia #Astronomia #Mexico"
+  }
+ },
+ "gancho": "Esta madrugada cae la última lluvia de estrellas del año… pero la Luna se la quiere robar.",
+ "duracion_s": 39,
+ "estilo": "cómic, cielo nocturno con estrellas fugaces y Luna que las borra",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 17,
+  "retencion": 16,
+  "originalidad": 13,
+  "valor": 15,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 88,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "noticia de ciencia útil para esa misma noche",
+ "solo_render": true
+}

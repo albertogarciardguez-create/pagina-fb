@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-22-ir-la-lonchera",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-22-ir-la-lonchera.json",
+ "hora": "2026-12-22 12:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Historias que nos hacen reflexionar",
+ "modelo": "B cortometraje (con revelación)",
+ "tema": "Piloto IR-4: La lonchera — un papá deja notas en la lonchera; años después, la caja con todas y una que nunca entregó (ficción original)",
+ "titulo": "La lonchera: las notas que mi papá nunca dejó de escribir #Shorts",
+ "texto": "Durante doce años, mi papá me dejó una nota en la lonchera. Yo dejé de leerlas.\n\nVeinte años después, en una caja de zapatos que decía «NO TIRAR», estaban todas: las que leí, las que le regresé sin abrir… y las que siguió escribiendo cuando yo ya ni llevaba lonchera.\n\nHasta abajo había una que nunca me dio: «Perdón por no saber decirlo de otra forma».\n\nHay papás que no dicen «te quiero». Lo escriben, lo cocinan, lo arreglan, lo cargan. Nada más hay que saber leerlo.\n\n¿Qué te decía tu papá sin decírtelo?\n\nCortometraje original de ficción. Ilustración animada y voz generada con IA.\n\n#Historias #Papá #Reflexion",
+ "redes_textos": {
+  "tiktok": "Me dejó una nota en la lonchera durante 12 años. Yo dejé de leerlas. ¿Qué te decía tu papá sin decírtelo? #Historias #Papá #Reflexion",
+  "youtube": {
+   "titulo": "La lonchera: las notas que mi papá nunca dejó de escribir #Shorts",
+   "descripcion": "Un papá deja una nota en la lonchera de su hijo cada día. Años después, una caja de zapatos guarda todas… y una que nunca le dio.\n\nCortometraje original de ficción. Voz generada con IA.\n\n#Historias #Papá #Reflexion"
+  }
+ },
+ "gancho": "Durante doce años, mi papá me dejó una nota en la lonchera. Todos los días.",
+ "duracion_s": 68,
+ "estilo": "cómic, narrador en primera persona (el hijo adulto), notas y caja de zapatos animadas",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 17,
+  "retencion": 17,
+  "originalidad": 14,
+  "valor": 13,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 88,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "primer cómic de 68 s: re-gancho a los 27 s, revelación a los 44–55 s, silencio de 3.6 s en la escena clave y cierre «Sígueme»",
+ "solo_render": true
+}

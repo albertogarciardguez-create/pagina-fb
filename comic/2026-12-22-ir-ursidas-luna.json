@@ -1,0 +1,612 @@
+{
+ "id": "2026-12-22-ir-ursidas-luna",
+ "titulo": "Úrsidas: la última lluvia de estrellas del año contra la Luna",
+ "categoria": "Actualidad explicada",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+16%",
+ "edge_tono": "+0Hz",
+ "cola": 1.2,
+ "scenes": [
+  {
+   "say": "Esta madrugada cae la última lluvia de estrellas del año… pero la Luna se la quiere robar.",
+   "fondo": [
+    "#2B3570",
+    "#12173A"
+   ],
+   "rayos": true,
+   "x": 190,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.4,
+     "t": "Última lluvia de\nestrellas del año",
+     "x": 540,
+     "y": -1370,
+     "tam": 112,
+     "rot": -0.03,
+     "c": "#F8C53A"
+    },
+    {
+     "k": "fugaces",
+     "r": -0.3,
+     "x": 720,
+     "y": -800,
+     "w": 640,
+     "h": 760,
+     "rad": [
+      -150,
+      -250
+     ],
+     "l": "",
+     "cada": 0.35,
+     "luna": {
+      "p": "Luna",
+      "d": -0.2
+     },
+     "lunaPos": [
+      150,
+      -230
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.85,
+     "dur": 0.3
+    },
+    {
+     "p": "Luna",
+     "d": 0,
+     "g": "encoge",
+     "cara": "picaro",
+     "yaw": 0.6
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 580,
+     "y": 920,
+     "z": 1.06,
+     "dur": 0.4,
+     "p": "Luna",
+     "d": -0.2
+    }
+   ],
+   "fuente": "Ilustración sin escala",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "pop",
+     "p": "Luna",
+     "d": -0.1
+    }
+   ]
+  },
+  {
+   "say": "Se llaman Úrsidas: polvo del cometa Tuttle, que le da la vuelta al Sol cada trece años y medio.",
+   "fondo": [
+    "#F4EAD5",
+    "#7FA6E0"
+   ],
+   "x": 190,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cometa",
+     "r": 0,
+     "x": 480,
+     "y": -1050,
+     "esc": 1.1,
+     "cruza": 380,
+     "dur": 3.5,
+     "rot": 0.15
+    },
+    {
+     "k": "cartel",
+     "t": "ÚRSIDAS",
+     "l": "POLVO DEL COMETA 8P/TUTTLE",
+     "x": 730,
+     "y": -700,
+     "w": 560,
+     "h": 210,
+     "tam": 110,
+     "tl": 28,
+     "c": "#2B3570",
+     "p": "Úrsidas",
+     "d": -0.2
+    },
+    {
+     "k": "cartel",
+     "t": "13.6 AÑOS",
+     "l": "TARDA EN DAR LA VUELTA AL SOL",
+     "x": 740,
+     "y": -420,
+     "w": 560,
+     "h": 200,
+     "tam": 96,
+     "tl": 26,
+     "rot": 0.04,
+     "p": "trece",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "dur": 0.3
+    },
+    {
+     "p": "Tuttle",
+     "d": 0,
+     "g": "senala_arriba",
+     "cara": "enfasis",
+     "yaw": 0.5
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 930,
+     "z": 1.04
+    }
+   ],
+   "fuente": "Fuente: Star Walk (pronóstico de la IMO)",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0.1
+    },
+    {
+     "k": "pop",
+     "p": "Úrsidas",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "trece",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Su punto máximo es este martes veintidós. Con un cielo perfecto, verías unas diez por hora.",
+   "fondo": [
+    "#2B3570",
+    "#6A4C93"
+   ],
+   "x": 190,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "dia",
+     "r": 0,
+     "x": 720,
+     "y": -1080,
+     "esc": 0.95,
+     "mes": "DICIEMBRE",
+     "de": "22",
+     "hasta": {
+      "p": "cielo",
+      "d": -0.3
+     }
+    },
+    {
+     "k": "numero",
+     "x": 690,
+     "y": -1000,
+     "v": 10,
+     "tam": 260,
+     "l": "POR HORA, CIELO IDEAL",
+     "p": "diez",
+     "d": -0.4
+    },
+    {
+     "k": "fugaces",
+     "x": 730,
+     "y": -520,
+     "w": 560,
+     "h": 420,
+     "rad": [
+      -200,
+      -150
+     ],
+     "cada": 0.36,
+     "p": "cielo",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "abre_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "dur": 0.3
+    },
+    {
+     "p": "diez",
+     "d": 0,
+     "g": "cadera",
+     "cara": "enfasis",
+     "yaw": 0.5
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "fuente": "Fuentes: Star Walk (IMO) y N+",
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.1
+    },
+    {
+     "k": "tambor",
+     "p": "diez",
+     "d": -0.1
+    }
+   ]
+  },
+  {
+   "say": "El problema: la Luna está casi llena, y mañana ya es superluna. Su luz borra las más débiles.",
+   "fondo": [
+    "#33407A",
+    "#1B2350"
+   ],
+   "x": 190,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "fugaces",
+     "r": -0.3,
+     "x": 720,
+     "y": -820,
+     "w": 640,
+     "h": 760,
+     "rad": [
+      -180,
+      -280
+     ],
+     "cada": 0.25,
+     "luna": {
+      "p": "Luna",
+      "d": -0.1
+     },
+     "lunaPos": [
+      140,
+      -200
+     ],
+     "t": "LUNA CASI LLENA",
+     "tam": 48
+    },
+    {
+     "k": "marcax",
+     "x": 860,
+     "y": -400,
+     "tipo": "no",
+     "p": "borra",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "para",
+     "cara": "preocupado",
+     "yaw": 0.5,
+     "dur": 0.3
+    },
+    {
+     "p": "borra",
+     "d": 0,
+     "g": "encoge",
+     "cara": "serio",
+     "yaw": 0.6
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 930,
+     "z": 1.04
+    }
+   ],
+   "fuente": "Fuentes: Diario de Avisos y N+",
+   "sfx": [
+    {
+     "k": "campana",
+     "p": "Luna",
+     "d": 0
+    },
+    {
+     "k": "resbalon",
+     "g": 0.6,
+     "p": "borra",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Lo que falta confirmar: se habla de un posible repunte… pero nadie lo asegura.",
+   "fondo": [
+    "#F4EAD5",
+    "#E58A6E"
+   ],
+   "x": 190,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "¿REPUNTE?",
+     "l": "LO MENCIONA EL PRONÓSTICO",
+     "x": 720,
+     "y": -600,
+     "w": 560,
+     "h": 220,
+     "tam": 110,
+     "tl": 28,
+     "c": "#2B3570",
+     "p": "repunte",
+     "d": -0.3
+    },
+    {
+     "k": "sello",
+     "t": "SIN\nCONFIRMAR",
+     "x": 760,
+     "y": -1050,
+     "tam": 90,
+     "p": "asegura",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.6,
+     "dur": 0.3
+    },
+    {
+     "p": "asegura",
+     "d": 0,
+     "g": "para",
+     "cara": "serio",
+     "yaw": 0.4
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "fuente": "Fuente: Star Walk",
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.1
+    },
+    {
+     "k": "tambor",
+     "p": "asegura",
+     "d": -0.2
+    }
+   ]
+  },
+  {
+   "x": 150,
+   "say": "¿Quieres intentarlo? Sal antes del amanecer del miércoles, lejos de las luces, de espaldas a la Luna… y dale veinte minutos a tus ojos.",
+   "fondo": [
+    "#F4EAD5",
+    "#1F7A7C"
+   ],
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "pasos",
+     "r": 0,
+     "x": 690,
+     "y": -1250,
+     "esc": 1,
+     "w": 620,
+     "items": [
+      {
+       "t": "ANTES DEL AMANECER",
+       "tam": 44,
+       "l": "miércoles 23",
+       "p": "amanecer",
+       "d": -0.2
+      },
+      {
+       "t": "LEJOS DE LAS LUCES",
+       "tam": 44,
+       "l": "de la ciudad",
+       "p": "luces",
+       "d": -0.2
+      },
+      {
+       "t": "DE ESPALDAS A LA LUNA",
+       "tam": 44,
+       "l": "mira el resto del cielo",
+       "p": "espaldas",
+       "d": -0.1
+      },
+      {
+       "t": "20 MINUTOS",
+       "tam": 44,
+       "l": "para que tus ojos se adapten",
+       "p": "veinte",
+       "d": -0.2
+      }
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "explica",
+     "cara": "feliz",
+     "yaw": 0.6,
+     "dur": 0.3
+    },
+    {
+     "p": "espaldas",
+     "d": 0,
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8
+    },
+    {
+     "p": "ojos",
+     "d": -0.3,
+     "g": "junta",
+     "cara": "picaro",
+     "yaw": 0.5
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 930,
+     "z": 1.04
+    }
+   ],
+   "fuente": "Fuentes: Star Walk y Diario de Avisos",
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "amanecer",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "luces",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "espaldas",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "veinte",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Verás pocas… pero, ¿tú sí te levantarías a buscarlas?",
+   "fondo": [
+    "#FFE3B8",
+    "#FF6B00"
+   ],
+   "rayos": true,
+   "x": 200,
+   "mus": "mayor",
+   "marca": true,
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0,
+     "t": "¿Te levantarías\na buscarlas?",
+     "x": 540,
+     "y": -1360,
+     "tam": 118,
+     "rot": -0.03,
+     "c": "#F8C53A",
+     "linea": 1
+    },
+    {
+     "k": "fugaces",
+     "r": 0,
+     "x": 730,
+     "y": -760,
+     "w": 560,
+     "h": 620,
+     "rad": [
+      -170,
+      -200
+     ],
+     "cada": 0.9,
+     "luna": {
+      "r": 0
+     },
+     "lunaPos": [
+      130,
+      -170
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "r": 0,
+     "g": "camara",
+     "cara": "neutral",
+     "yaw": 0.1,
+     "dur": 0.3
+    },
+    {
+     "p": "levantarías",
+     "d": 0,
+     "g": "senala_der",
+     "cara": "picaro",
+     "yaw": 0.7
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "levantarías",
+     "d": 0
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#Ciencia",
+  "#Astronomia",
+  "#Mexico"
+ ],
+ "sources": [
+  "https://starwalk.space/es/news/B6DD3988-D899-109B-BDD3-0B6270C3A084",
+  "https://diariodeavisos.elespanol.com/2026/12/ursidas-lluvia-de-estrellas-navidad/",
+  "https://www.nmas.com.mx/ciencia-tecnologia/astronomia/proximos-eventos-astronomicos-veran-mexico-fin-ano-fechas-diciembre-2026/"
+ ],
+ "post": "Esta madrugada cae la última lluvia de estrellas del año… pero la Luna se la quiere robar.\n\nSe llaman Úrsidas: polvo que dejó el cometa 8P/Tuttle, que tarda unos 13.6 años en darle la vuelta al Sol. Su punto máximo es este martes 22 de diciembre. Con un cielo perfecto se verían unas 10 por hora.\n\nEl problema: la Luna está casi llena (mañana, 23, es superluna) y su luz borra las más débiles. Se habla de un posible repunte, pero no está confirmado.\n\nSi quieres intentarlo:\n• Sal antes del amanecer del miércoles 23.\n• Busca un lugar lejos de las luces de la ciudad.\n• Ponte de espaldas a la Luna.\n• Dale 20 minutos a tus ojos para que se acostumbren.\n\nNo esperes un espectáculo: verás pocas.\n\n¿Tú sí te levantarías a buscarlas?\n\nFuentes: Star Walk (pronóstico de la Organización Internacional de Meteoros), Diario de Avisos y N+. Ilustración sin escala y voz generada con IA.",
+ "redes_textos": {
+  "tiktok": "Hoy cae la última lluvia de estrellas del año… y la Luna casi llena se la quiere robar. ¿Te levantarías a verla? #Ciencia #Astronomia #Mexico",
+  "youtube": {
+   "titulo": "Úrsidas: la última lluvia de estrellas del año (y el problema de la Luna) #Shorts",
+   "descripcion": "Las Úrsidas tienen su máximo el 22 de diciembre de 2026: unas 10 por hora con cielo perfecto, pero con la Luna casi llena. Cuándo y cómo intentar verlas.\n\nFuentes: Star Walk (IMO), Diario de Avisos y N+. Voz generada con IA.\n\n#Ciencia #Astronomia #Mexico"
+  }
+ }
+}
