@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-23-if-v-1730-economia-noviembre",
+ "pagina": "impulsofronterizo",
+ "formato": "G",
+ "categoria": "NEGOCIOS",
+ "titulo": "INEGI estima que la economía creció <em>2.8 %</em> en noviembre",
+ "sub": "Indicador Oportuno de la Actividad Económica, publicado el 18 de diciembre.",
+ "imagen": {
+  "comic": {
+   "fondo": [
+    "#1F3B57",
+    "#0B1A2A"
+   ],
+   "x": -700,
+   "gestos": [],
+   "graficos": [
+    {
+     "k": "cartel",
+     "r": 0,
+     "x": 540,
+     "y": -1120,
+     "t": "2.8 %",
+     "l": "ESTIMACIÓN INEGI",
+     "w": 460,
+     "h": 230,
+     "c": "#FF6B00"
+    }
+   ]
+  },
+  "t": 2.6,
+  "tipo": "ilustracion",
+  "recorte": [
+   24,
+   40,
+   1056,
+   1500
+  ],
+  "foco": [
+   0.5,
+   0.0
+  ]
+ },
+ "datos": [
+  {
+   "n": "2.8 %",
+   "t": "crecimiento anual estimado de toda la economía"
+  },
+  {
+   "n": "3.5 %",
+   "t": "comercio y servicios, a tasa anual"
+  },
+  {
+   "n": "1.9 %",
+   "t": "industria, a tasa anual"
+  },
+  {
+   "n": "−0.1 %",
+   "t": "frente a octubre: casi sin cambio"
+  }
+ ],
+ "fuente": "Fuente: INEGI, IOAE (18 dic 2026)",
+ "post": "La economía mexicana habría crecido 2.8 % en noviembre frente al mismo mes de 2025.\n\nEs la estimación oportuna del INEGI, publicada el 18 de diciembre: un cálculo anticipado, con rango de error, que se confirma después con el dato oficial del IGAE.\n\nLo que empuja: comercio y servicios, con 3.5 % anual. La industria avanza menos, 1.9 %. Y contra octubre la economía quedó prácticamente igual (−0.1 %).\n\nPara Juárez, donde la industria pesa tanto, ese 1.9 % es el número a vigilar. La siguiente estimación sale el 20 de enero.\n\n¿Lo notas en tu bolsillo o en tu trabajo?\n\nFuentes: INEGI (Indicador Oportuno de la Actividad Económica); El Independiente.",
+ "hashtags": [
+  "#Economía",
+  "#INEGI",
+  "#México",
+  "#Negocios"
+ ],
+ "sources": [
+  "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/ioae/ioae2026_12.pdf",
+  "https://elindependiente.mx/economia/2026/12/22/mexico-cierra-2026-con-crecimiento-moderado-servicios-al-frente-industria-desigual-y-riesgos-a-la-baja/",
+  "verificado 2026-12-23 09:45 (Ciudad Juárez)"
+ ],
+ "puntaje_tema": 80,
+ "franja": "17:30 negocios"
+}

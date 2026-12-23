@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-23-if-v-2030-nochebuena",
+ "pagina": "impulsofronterizo",
+ "formato": "E",
+ "categoria": "CONVERSACIÓN",
+ "titulo": "¿Qué no puede faltar en tu <em>Nochebuena</em>?",
+ "sub": "Tamales, pozole, bacalao, romeritos o pavo: cada casa tiene su tradición.",
+ "imagen": {"comic": {"fondo": ["#2A1A3A", "#0B0F14"], "x": -700, "gestos": [],
+   "graficos": [{"k": "arbol", "r": 0, "x": 540, "y": -560, "deco": [{"k": "luces"}, {"k": "esferas"}]},
+                {"k": "regalos", "r": 0.2, "x": 540, "y": -560, "cajas": 8}]},
+   "t": 2.6, "tipo": "ilustracion", "recorte": [24, 40, 1056, 1500], "foco": [0.5, 0.0]},
+ "pregunta": "¿Cuál es el platillo de tu familia?",
+ "post": "Mañana es Nochebuena y en cada casa de la frontera hay un platillo que no se negocia.\n\nTamales, pozole, bacalao, romeritos, pavo, menudo… o algo que solo hace tu abuela.\n\n¿Cuál es el de tu familia?\n\nY si sales esta noche, mira al cielo: la superluna más grande del año sigue ahí arriba.",
+ "hashtags": ["#Nochebuena", "#Navidad", "#Juárez", "#ElPaso"],
+ "sources": ["sin datos que verificar (pregunta); superluna: https://starwalk.space/es/news/full-moon-december"],
+ "puntaje_tema": 80, "franja": "20:30 conversación"
+}

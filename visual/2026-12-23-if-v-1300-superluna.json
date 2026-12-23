@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-23-if-v-1300-superluna",
+ "pagina": "impulsofronterizo",
+ "formato": "B",
+ "categoria": "CIENCIA Y UNIVERSO",
+ "titulo": "Hoy sale la <em>superluna</em> más grande de 2026",
+ "sub": "Luna llena a las 6:28 p. m. en Juárez y El Paso (7:28 p. m. en el centro de México).",
+ "imagen": {
+  "comic": {
+   "fondo": [
+    "#16213A",
+    "#070B14"
+   ],
+   "x": -700,
+   "gestos": [],
+   "graficos": [
+    {
+     "k": "luna",
+     "r": 0,
+     "x": 540,
+     "y": -1150,
+     "R": 0
+    }
+   ]
+  },
+  "t": 2.4,
+  "tipo": "ilustracion",
+  "recorte": [
+   24,
+   40,
+   1056,
+   1500
+  ],
+  "foco": [
+   0.5,
+   0.0
+  ]
+ },
+ "datos": [
+  {
+   "n": "6:28 p. m.",
+   "t": "Luna llena hoy en Juárez y El Paso"
+  },
+  {
+   "n": "356,740 km",
+   "t": "de distancia a la Tierra en ese momento"
+  },
+  {
+   "n": "8 %",
+   "t": "más grande que una Luna llena promedio"
+  },
+  {
+   "n": "16 %",
+   "t": "más brillante; la más cercana desde 2018"
+  }
+ ],
+ "fuente": "Fuentes: Star Walk · N+, dic 2026",
+ "post": "Esta noche, mira hacia el oriente: sale la Luna llena más grande de 2026.\n\nEs la Luna Fría de diciembre y llega a su fase llena hoy a las 6:28 p. m. en Juárez y El Paso (7:28 p. m. en el centro de México). Es superluna porque coincide con el punto en que la Luna pasa más cerca de la Tierra: unos 356,740 kilómetros.\n\nSe verá cerca de 8 % más grande y 16 % más brillante que una Luna llena promedio. La diferencia es sutil a simple vista, pero luce mejor justo cuando sale por el horizonte.\n\nEl dato: no había una Luna llena tan cercana desde enero de 2018. Y como cae en vísperas de Nochebuena, también se podrá ver casi llena el 24 y el 25.\n\nFuentes: Star Walk; N+.",
+ "hashtags": [
+  "#Superluna",
+  "#LunaFría",
+  "#Astronomía",
+  "#Juárez"
+ ],
+ "sources": [
+  "https://starwalk.space/es/news/full-moon-december",
+  "https://www.nmas.com.mx/ciencia-tecnologia/astronomia/cuando-es-luna-llena-diciembre-2026-esta-noche-veras-ultima-superluna-fria-por-que-especial/",
+  "verificado 2026-12-23 09:45 (Ciudad Juárez)"
+ ],
+ "puntaje_tema": 88,
+ "franja": "13:00 ciencia"
+}
