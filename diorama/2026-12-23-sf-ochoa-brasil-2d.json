@@ -1,0 +1,1814 @@
+{
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-2Hz",
+ "voice": "em_alex",
+ "speed": 1.17,
+ "pausaFrase": 0.18,
+ "pausaEscena": 0.2,
+ "inicio": 0.15,
+ "cola": 1.3,
+ "gancho_dur": 2.0,
+ "id": "2026-12-23-sf-ochoa-brasil-2d",
+ "titulo": "Memo Ochoa contra Brasil en 2014: el portero sin equipo",
+ "kind": "leyenda",
+ "gancho": "Llegó sin equipo…\n<em>y paró a Brasil</em>",
+ "scenes": [
+  {
+   "say": "Neymar la cabecea… y aparece un portero sin equipo.",
+   "fondo": "porteria_frente",
+   "fondoOpc": {
+    "salta": 0.5
+   },
+   "resalta": [
+    "neymar",
+    "cabecea",
+    "portero",
+    "sin equipo"
+   ],
+   "cam": {
+    "x": 520,
+    "y": 900,
+    "z": 1.12
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.35000000000000003,
+     "cam": {
+      "x": 700,
+      "y": 950,
+      "z": 1.3
+     },
+     "dur": 0.35
+    },
+    {
+     "s": 0,
+     "at": 0.7,
+     "cam": {
+      "x": 620,
+      "y": 1150,
+      "z": 1.6
+     },
+     "dur": 0.35
+    }
+   ],
+   "mus": "foso",
+   "props": [
+    {
+     "k": "balon",
+     "x": -260,
+     "y": 820,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "gira": 10,
+     "hasta": {
+      "s": 0,
+      "at": 0.4
+     },
+     "mov": {
+      "s": 0,
+      "at": 0.02,
+      "x": 315,
+      "y": 800,
+      "dur": 0.9,
+      "arco": 170,
+      "lineal": true
+     }
+    },
+    {
+     "k": "balon",
+     "x": 315,
+     "y": 800,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "gira": 14,
+     "s": 0,
+     "at": 0.4,
+     "hasta": {
+      "s": 0,
+      "at": 0.52
+     },
+     "mov": {
+      "s": 0,
+      "at": 0.4,
+      "x": 1010,
+      "y": 900,
+      "dur": 0.3,
+      "lineal": true
+     }
+    },
+    {
+     "k": "balon",
+     "x": 1010,
+     "y": 900,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "gira": 18,
+     "s": 0,
+     "at": 0.52,
+     "mov": {
+      "s": 0,
+      "at": 0.52,
+      "x": 1380,
+      "y": 560,
+      "dur": 0.6,
+      "arco": 90,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "g",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#1F2430",
+       "c2": "#E8403A",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#1F2430",
+      "pelo": {
+       "c": "#2A1A12",
+       "e": "rizado"
+      },
+      "piel": "#D9A879",
+      "guantes": "#F4F4F0",
+      "barba": 0.15
+     },
+     "x": 780,
+     "y": 1430,
+     "esc": 0.9,
+     "z": -2,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "mira": [
+      -0.6,
+      -0.5
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.37,
+       "pose": "lanzarse_der",
+       "x": 950,
+       "y": 1300,
+       "cara": "determinado",
+       "dur": 0.22
+      },
+      {
+       "s": 0,
+       "at": 0.7,
+       "pose": "portero_listo",
+       "x": 620,
+       "y": 1430,
+       "dur": 0.4,
+       "cara": "grito"
+      }
+     ]
+    },
+    {
+     "id": "n",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F7D417",
+       "c2": "#1E8E3E",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1F4FA8",
+       "corto": true
+      },
+      "medias": "#FFFFFF",
+      "piel": "#B97E58",
+      "pelo": {
+       "c": "#17100D",
+       "e": "corto"
+      }
+     },
+     "x": 380,
+     "y": 1530,
+     "pose": "relajado",
+     "cara": "determinado",
+     "mira": [
+      -1,
+      -0.8
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.25,
+       "salto": 250,
+       "pose": {
+        "ai": [
+         1.5,
+         0.5
+        ],
+        "ad": [
+         1.5,
+         0.5
+        ],
+        "pi": [
+         0.25,
+         -0.7
+        ],
+        "pd": [
+         0.5,
+         -1.1
+        ],
+        "hd": -0.35,
+        "lean": -0.1
+       },
+       "dur": 0.9
+      },
+      {
+       "s": 0,
+       "at": 0.38,
+       "pose": {
+        "ai": [
+         1.9,
+         0.3
+        ],
+        "ad": [
+         1.2,
+         0.6
+        ],
+        "pi": [
+         0.35,
+         -0.9
+        ],
+        "pd": [
+         0.6,
+         -1.2
+        ],
+        "hd": 0.55,
+        "lean": 0.16
+       },
+       "dur": 0.12
+      },
+      {
+       "s": 0,
+       "at": 0.75,
+       "pose": "manos_cabeza",
+       "cara": "frustrado",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.02,
+     "g": 0.6
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.9
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.52,
+     "g": 0.7
+    },
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0.6000000000000001,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Brasil, dos mil catorce. El Mundial en su casa… y enfrente, México.",
+   "fondo": "tunel",
+   "trans": "corte",
+   "subY": 300,
+   "resalta": [
+    "brasil",
+    "mundial",
+    "casa",
+    "méxico"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1060,
+    "z": 1.2
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.2,
+     "cam": {
+      "x": 360,
+      "y": 1060,
+      "z": 1.75
+     },
+     "dur": 0.4
+    },
+    {
+     "s": 2,
+     "at": 0.3,
+     "cam": {
+      "x": 740,
+      "y": 1060,
+      "z": 1.75
+     },
+     "dur": 0.4
+    }
+   ],
+   "mus": "foso",
+   "actores": [
+    {
+     "id": "m",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F7D417",
+       "c2": "#1E8E3E",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1F4FA8",
+       "corto": true
+      },
+      "medias": "#FFFFFF",
+      "piel": "#8C5A3C",
+      "pelo": {
+       "c": "#17100D",
+       "e": "corto"
+      }
+     },
+     "x": 360,
+     "y": 1500,
+     "pose": "brazos_cruzados",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "salto": 18
+      }
+     ]
+    },
+    {
+     "id": "g",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#1F2430",
+       "c2": "#E8403A",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#1F2430",
+      "pelo": {
+       "c": "#2A1A12",
+       "e": "rizado"
+      },
+      "piel": "#D9A879",
+      "guantes": "#F4F4F0",
+      "barba": 0.15
+     },
+     "x": 740,
+     "y": 1500,
+     "pose": "manos_cadera",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.4,
+       "pose": "puno",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "17 DE JUNIO · FORTALEZA",
+     "s": 1,
+     "at": 0,
+     "x": 540,
+     "y": 1640,
+     "size": 44
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.8
+    },
+    {
+     "k": "tambor",
+     "s": 2,
+     "at": 0.3,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "say": "Memo Ochoa… había dejado al Ajaccio de Francia. No tenía club.",
+   "fondo": "vestidor",
+   "trans": "corte",
+   "resalta": [
+    "ochoa",
+    "ajaccio",
+    "club"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1150,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1080,
+    "z": 1.7
+   },
+   "mus": "foso",
+   "actores": [
+    {
+     "id": "g",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#1F2430",
+       "c2": "#E8403A",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#1F2430",
+      "pelo": {
+       "c": "#2A1A12",
+       "e": "rizado"
+      },
+      "piel": "#D9A879",
+      "guantes": "#F4F4F0",
+      "barba": 0.15
+     },
+     "x": 540,
+     "y": 1500,
+     "pose": "sentado_frente",
+     "cara": "concentrado",
+     "mira": [
+      0,
+      0.2
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "cara": "determinado",
+       "mira": [
+        0,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "chips": [
+    {
+     "t": "AGENTE LIBRE",
+     "s": 1,
+     "at": 0.1,
+     "x": 540,
+     "y": 1640,
+     "size": 56,
+     "lleno": true
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.5
+    },
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.7
+    }
+   ],
+   "subFondo": true
+  },
+  {
+   "say": "Minuto veintiséis: cabezazo de Neymar… ¡y la saca pegada al poste!",
+   "fondo": "porteria_frente",
+   "fondoOpc": {
+    "salta": 0.5
+   },
+   "trans": "corte",
+   "resalta": [
+    "veintiséis",
+    "neymar",
+    "poste"
+   ],
+   "cam": {
+    "x": 520,
+    "y": 900,
+    "z": 1.12
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.57,
+     "cam": {
+      "x": 700,
+      "y": 950,
+      "z": 1.3
+     },
+     "dur": 0.35
+    },
+    {
+     "s": 0,
+     "at": 0.9199999999999999,
+     "cam": {
+      "x": 620,
+      "y": 1150,
+      "z": 1.6
+     },
+     "dur": 0.35
+    }
+   ],
+   "mus": "foso",
+   "props": [
+    {
+     "k": "balon",
+     "x": -260,
+     "y": 820,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "gira": 10,
+     "hasta": {
+      "s": 0,
+      "at": 0.62
+     },
+     "mov": {
+      "s": 0,
+      "at": 0.02,
+      "x": 315,
+      "y": 800,
+      "dur": 0.9,
+      "arco": 170,
+      "lineal": true
+     }
+    },
+    {
+     "k": "balon",
+     "x": 315,
+     "y": 800,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "gira": 14,
+     "s": 0,
+     "at": 0.62,
+     "hasta": {
+      "s": 0,
+      "at": 0.74
+     },
+     "mov": {
+      "s": 0,
+      "at": 0.62,
+      "x": 1010,
+      "y": 900,
+      "dur": 0.3,
+      "lineal": true
+     }
+    },
+    {
+     "k": "balon",
+     "x": 1010,
+     "y": 900,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "gira": 18,
+     "s": 0,
+     "at": 0.74,
+     "mov": {
+      "s": 0,
+      "at": 0.74,
+      "x": 1380,
+      "y": 560,
+      "dur": 0.6,
+      "arco": 90,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "g",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#1F2430",
+       "c2": "#E8403A",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#1F2430",
+      "pelo": {
+       "c": "#2A1A12",
+       "e": "rizado"
+      },
+      "piel": "#D9A879",
+      "guantes": "#F4F4F0",
+      "barba": 0.15
+     },
+     "x": 780,
+     "y": 1430,
+     "esc": 0.9,
+     "z": -2,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "mira": [
+      -0.6,
+      -0.5
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.59,
+       "pose": "lanzarse_der",
+       "x": 950,
+       "y": 1300,
+       "cara": "determinado",
+       "dur": 0.22
+      },
+      {
+       "s": 0,
+       "at": 0.9199999999999999,
+       "pose": "portero_listo",
+       "x": 620,
+       "y": 1430,
+       "dur": 0.4,
+       "cara": "grito"
+      }
+     ]
+    },
+    {
+     "id": "n",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F7D417",
+       "c2": "#1E8E3E",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1F4FA8",
+       "corto": true
+      },
+      "medias": "#FFFFFF",
+      "piel": "#B97E58",
+      "pelo": {
+       "c": "#17100D",
+       "e": "corto"
+      }
+     },
+     "x": 380,
+     "y": 1530,
+     "pose": "relajado",
+     "cara": "determinado",
+     "mira": [
+      -1,
+      -0.8
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.47,
+       "salto": 250,
+       "pose": {
+        "ai": [
+         1.5,
+         0.5
+        ],
+        "ad": [
+         1.5,
+         0.5
+        ],
+        "pi": [
+         0.25,
+         -0.7
+        ],
+        "pd": [
+         0.5,
+         -1.1
+        ],
+        "hd": -0.35,
+        "lean": -0.1
+       },
+       "dur": 0.9
+      },
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": {
+        "ai": [
+         1.9,
+         0.3
+        ],
+        "ad": [
+         1.2,
+         0.6
+        ],
+        "pi": [
+         0.35,
+         -0.9
+        ],
+        "pd": [
+         0.6,
+         -1.2
+        ],
+        "hd": 0.55,
+        "lean": 0.16
+       },
+       "dur": 0.12
+      },
+      {
+       "s": 0,
+       "at": 0.97,
+       "pose": "manos_cabeza",
+       "cara": "frustrado",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.02,
+     "g": 0.6
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.62,
+     "g": 0.9
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.74,
+     "g": 0.7
+    },
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0.8200000000000001,
+     "g": 0.7
+    }
+   ],
+   "chips": [
+    {
+     "t": "26'",
+     "s": 0,
+     "at": 0,
+     "x": 150,
+     "y": 560,
+     "size": 60,
+     "lleno": true
+    }
+   ]
+  },
+  {
+   "say": "Minuto cuarenta y cuatro: Paulinho, de frente… ¡otra vez él!",
+   "fondo": "porteria_frente",
+   "fondoOpc": {
+    "salta": 0.5
+   },
+   "trans": "corte",
+   "resalta": [
+    "cuarenta",
+    "paulinho",
+    "otra",
+    "vez"
+   ],
+   "cam": {
+    "x": 600,
+    "y": 1050,
+    "z": 1.05
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.5,
+     "cam": {
+      "x": 380,
+      "y": 1000,
+      "z": 1.3
+     },
+     "dur": 0.3
+    },
+    {
+     "s": 0,
+     "at": 0.85,
+     "cam": {
+      "x": 540,
+      "y": 1150,
+      "z": 1.55
+     },
+     "dur": 0.35
+    }
+   ],
+   "mus": "foso",
+   "props": [
+    {
+     "k": "balon",
+     "x": 760,
+     "y": 1330,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "gira": 14,
+     "s": 0,
+     "at": 0.55,
+     "hasta": {
+      "s": 0,
+      "at": 0.67
+     },
+     "mov": {
+      "s": 0,
+      "at": 0.55,
+      "x": 90,
+      "y": 900,
+      "dur": 0.3,
+      "lineal": true
+     }
+    },
+    {
+     "k": "balon",
+     "x": 90,
+     "y": 900,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "gira": 18,
+     "s": 0,
+     "at": 0.67,
+     "mov": {
+      "s": 0,
+      "at": 0.67,
+      "x": -300,
+      "y": 560,
+      "dur": 0.6,
+      "arco": 90,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "g",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#1F2430",
+       "c2": "#E8403A",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#1F2430",
+      "pelo": {
+       "c": "#2A1A12",
+       "e": "rizado"
+      },
+      "piel": "#D9A879",
+      "guantes": "#F4F4F0",
+      "barba": 0.15
+     },
+     "x": 520,
+     "y": 1430,
+     "esc": 0.9,
+     "z": -2,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "mira": [
+      -0.6,
+      -0.5
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.52,
+       "pose": "lanzarse_izq",
+       "x": 150,
+       "y": 1300,
+       "cara": "determinado",
+       "dur": 0.22
+      },
+      {
+       "s": 0,
+       "at": 0.8500000000000001,
+       "pose": "portero_listo",
+       "x": 620,
+       "y": 1430,
+       "dur": 0.4,
+       "cara": "grito"
+      }
+     ]
+    },
+    {
+     "id": "n",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F7D417",
+       "c2": "#1E8E3E",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1F4FA8",
+       "corto": true
+      },
+      "medias": "#FFFFFF",
+      "piel": "#B97E58",
+      "pelo": {
+       "c": "#17100D",
+       "e": "corto"
+      }
+     },
+     "x": 830,
+     "y": 1560,
+     "esc": 1.1,
+     "pose": "carrera_tiro",
+     "cara": "determinado",
+     "mira": [
+      -0.3,
+      -0.6
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.49000000000000005,
+       "pose": "patear",
+       "dur": 0.12
+      },
+      {
+       "s": 0,
+       "at": 0.9,
+       "pose": "manos_cabeza",
+       "cara": "frustrado",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.02,
+     "g": 0.6
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.55,
+     "g": 0.9
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.67,
+     "g": 0.7
+    },
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0.75,
+     "g": 0.7
+    }
+   ],
+   "chips": [
+    {
+     "t": "44'",
+     "s": 0,
+     "at": 0,
+     "x": 930,
+     "y": 560,
+     "size": 60,
+     "lleno": true
+    }
+   ]
+  },
+  {
+   "say": "Segundo tiempo. Neymar le pega de zurda… ¡y nada!",
+   "fondo": "porteria_frente",
+   "fondoOpc": {
+    "salta": 0.5
+   },
+   "trans": "corte",
+   "resalta": [
+    "neymar",
+    "zurda",
+    "nada"
+   ],
+   "cam": {
+    "x": 520,
+    "y": 900,
+    "z": 1.12
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.5,
+     "cam": {
+      "x": 700,
+      "y": 950,
+      "z": 1.3
+     },
+     "dur": 0.35
+    },
+    {
+     "s": 0,
+     "at": 0.8500000000000001,
+     "cam": {
+      "x": 620,
+      "y": 1150,
+      "z": 1.6
+     },
+     "dur": 0.35
+    }
+   ],
+   "mus": "foso",
+   "props": [
+    {
+     "k": "balon",
+     "x": 360,
+     "y": 1330,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "gira": 14,
+     "s": 0,
+     "at": 0.55,
+     "hasta": {
+      "s": 0,
+      "at": 0.67
+     },
+     "mov": {
+      "s": 0,
+      "at": 0.55,
+      "x": 1010,
+      "y": 900,
+      "dur": 0.3,
+      "lineal": true
+     }
+    },
+    {
+     "k": "balon",
+     "x": 1010,
+     "y": 900,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "gira": 18,
+     "s": 0,
+     "at": 0.67,
+     "mov": {
+      "s": 0,
+      "at": 0.67,
+      "x": 1380,
+      "y": 560,
+      "dur": 0.6,
+      "arco": 90,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "g",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#1F2430",
+       "c2": "#E8403A",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#1F2430",
+      "pelo": {
+       "c": "#2A1A12",
+       "e": "rizado"
+      },
+      "piel": "#D9A879",
+      "guantes": "#F4F4F0",
+      "barba": 0.15
+     },
+     "x": 780,
+     "y": 1430,
+     "esc": 0.9,
+     "z": -2,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "mira": [
+      -0.6,
+      -0.5
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.52,
+       "pose": "lanzarse_der",
+       "x": 950,
+       "y": 1300,
+       "cara": "determinado",
+       "dur": 0.22
+      },
+      {
+       "s": 0,
+       "at": 0.8500000000000001,
+       "pose": "portero_listo",
+       "x": 620,
+       "y": 1430,
+       "dur": 0.4,
+       "cara": "grito"
+      }
+     ]
+    },
+    {
+     "id": "n",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F7D417",
+       "c2": "#1E8E3E",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1F4FA8",
+       "corto": true
+      },
+      "medias": "#FFFFFF",
+      "piel": "#B97E58",
+      "pelo": {
+       "c": "#17100D",
+       "e": "corto"
+      }
+     },
+     "x": 290,
+     "y": 1560,
+     "esc": 1.1,
+     "pose": "carrera_tiro",
+     "cara": "determinado",
+     "mira": [
+      0.3,
+      -0.6
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.49000000000000005,
+       "pose": "patear",
+       "dur": 0.12
+      },
+      {
+       "s": 0,
+       "at": 0.9,
+       "pose": "manos_cabeza",
+       "cara": "frustrado",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.02,
+     "g": 0.6
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.55,
+     "g": 0.9
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.67,
+     "g": 0.7
+    },
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0.75,
+     "g": 0.7
+    }
+   ],
+   "chips": [
+    {
+     "t": "2.º TIEMPO",
+     "s": 0,
+     "at": 0,
+     "x": 200,
+     "y": 560,
+     "size": 48,
+     "lleno": true
+    }
+   ]
+  },
+  {
+   "say": "Minuto ochenta y seis. Córner… cabezazo de Thiago Silva… ¡y la vuelve a sacar!",
+   "fondo": "porteria_frente",
+   "fondoOpc": {
+    "salta": 0.5
+   },
+   "trans": "corte",
+   "resalta": [
+    "ochenta",
+    "seis",
+    "thiago",
+    "silva",
+    "sacar"
+   ],
+   "cam": {
+    "x": 470,
+    "y": 1000,
+    "z": 1.5
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.45,
+     "cam": {
+      "x": 470,
+      "y": 860,
+      "z": 2.2
+     },
+     "dur": 0.5
+    },
+    {
+     "s": 0,
+     "at": 0.74,
+     "cam": {
+      "x": 820,
+      "y": 980,
+      "z": 1.6
+     },
+     "dur": 0.3
+    }
+   ],
+   "mus": "foso",
+   "props": [
+    {
+     "k": "balon",
+     "x": -260,
+     "y": 820,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "gira": 10,
+     "hasta": {
+      "s": 0,
+      "at": 0.72
+     },
+     "mov": {
+      "s": 0,
+      "at": 0.02,
+      "x": 315,
+      "y": 800,
+      "dur": 1.8,
+      "arco": 170,
+      "lineal": true
+     }
+    },
+    {
+     "k": "balon",
+     "x": 315,
+     "y": 800,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "gira": 14,
+     "s": 0,
+     "at": 0.72,
+     "hasta": {
+      "s": 0,
+      "at": 0.84
+     },
+     "mov": {
+      "s": 0,
+      "at": 0.72,
+      "x": 1010,
+      "y": 900,
+      "dur": 0.7,
+      "lineal": true
+     }
+    },
+    {
+     "k": "balon",
+     "x": 1010,
+     "y": 900,
+     "radio": 27,
+     "capa": "frente",
+     "sinPop": true,
+     "gira": 18,
+     "s": 0,
+     "at": 0.84,
+     "mov": {
+      "s": 0,
+      "at": 0.84,
+      "x": 1380,
+      "y": 560,
+      "dur": 0.6,
+      "arco": 90,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "g",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#1F2430",
+       "c2": "#E8403A",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#1F2430",
+      "pelo": {
+       "c": "#2A1A12",
+       "e": "rizado"
+      },
+      "piel": "#D9A879",
+      "guantes": "#F4F4F0",
+      "barba": 0.15
+     },
+     "x": 780,
+     "y": 1430,
+     "esc": 0.9,
+     "z": -2,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "mira": [
+      -0.6,
+      -0.5
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.69,
+       "pose": "lanzarse_der",
+       "x": 950,
+       "y": 1300,
+       "cara": "determinado",
+       "dur": 0.22
+      },
+      {
+       "s": 0,
+       "at": 1.02,
+       "pose": "portero_listo",
+       "x": 620,
+       "y": 1430,
+       "dur": 0.4,
+       "cara": "grito"
+      }
+     ]
+    },
+    {
+     "id": "n",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F7D417",
+       "c2": "#1E8E3E",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1F4FA8",
+       "corto": true
+      },
+      "medias": "#FFFFFF",
+      "piel": "#B97E58",
+      "pelo": {
+       "c": "#17100D",
+       "e": "corto"
+      }
+     },
+     "x": 380,
+     "y": 1530,
+     "pose": "relajado",
+     "cara": "determinado",
+     "mira": [
+      -1,
+      -0.8
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.57,
+       "salto": 250,
+       "pose": {
+        "ai": [
+         1.5,
+         0.5
+        ],
+        "ad": [
+         1.5,
+         0.5
+        ],
+        "pi": [
+         0.25,
+         -0.7
+        ],
+        "pd": [
+         0.5,
+         -1.1
+        ],
+        "hd": -0.35,
+        "lean": -0.1
+       },
+       "dur": 0.9
+      },
+      {
+       "s": 0,
+       "at": 0.7,
+       "pose": {
+        "ai": [
+         1.9,
+         0.3
+        ],
+        "ad": [
+         1.2,
+         0.6
+        ],
+        "pi": [
+         0.35,
+         -0.9
+        ],
+        "pd": [
+         0.6,
+         -1.2
+        ],
+        "hd": 0.55,
+        "lean": 0.16
+       },
+       "dur": 0.12
+      },
+      {
+       "s": 0,
+       "at": 1.0699999999999998,
+       "pose": "manos_cabeza",
+       "cara": "frustrado",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "latido",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.8
+    },
+    {
+     "k": "latido",
+     "s": 0,
+     "at": 0.45,
+     "g": 0.9
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.72,
+     "g": 1
+    },
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0.8,
+     "g": 0.9
+    }
+   ],
+   "lento": {
+    "s": 0,
+    "at": 0.3,
+    "hasta": {
+     "s": 0,
+     "at": 0.95
+    }
+   },
+   "flash": {
+    "s": 0,
+    "at": 0.72
+   },
+   "gap": 0.6,
+   "chips": [
+    {
+     "t": "86'",
+     "s": 0,
+     "at": 0,
+     "x": 150,
+     "y": 560,
+     "size": 60,
+     "lleno": true
+    }
+   ]
+  },
+  {
+   "say": "En la casa… cada atajada se gritó como gol.",
+   "fondo": "sala",
+   "fondoOpc": {
+    "luz": "amanecer"
+   },
+   "trans": "corte",
+   "resalta": [
+    "casa",
+    "atajada",
+    "gol"
+   ],
+   "cam": {
+    "x": 570,
+    "y": 1120,
+    "z": 1.15
+   },
+   "cam2": {
+    "x": 570,
+    "y": 1110,
+    "z": 1.3
+   },
+   "mus": "mayor",
+   "actores": [
+    {
+     "id": "p",
+     "p": "ernesto",
+     "cambia": {
+      "ropa": {
+       "t": "playera",
+       "c": "#0B7A3B"
+      }
+     },
+     "x": 330,
+     "y": 1520,
+     "pose": "relajado",
+     "obj": "taza",
+     "cara": "concentrado",
+     "mira": [
+      0,
+      0.2
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.55,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "salto": 50
+      }
+     ]
+    },
+    {
+     "id": "n",
+     "p": "nino",
+     "x": 600,
+     "y": 1530,
+     "pose": "puno",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "salto": 40
+      },
+      {
+       "s": 0,
+       "at": 0.6,
+       "salto": 60,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "l",
+     "p": "lucia",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#8A5AA8"
+      }
+     },
+     "x": 830,
+     "y": 1520,
+     "pose": "celebrar",
+     "cara": "grito"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Cero a cero. Y el mejor jugador del partido… fue el portero sin equipo.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.6
+   },
+   "trans": "corte",
+   "resalta": [
+    "cero",
+    "mejor",
+    "jugador",
+    "portero",
+    "sin equipo"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.25
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1050,
+    "z": 1.45
+   },
+   "mus": "mayor",
+   "props": [
+    {
+     "k": "marcador",
+     "x": 540,
+     "y": 900,
+     "local": "BRASIL",
+     "visita": "MÉXICO",
+     "gl": 0,
+     "gv": 0,
+     "min": "FINAL · FORTALEZA 2014",
+     "cl": "#F7D417",
+     "cv": "#0B7A3B",
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "g",
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#1F2430",
+       "c2": "#E8403A",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#1F2430",
+      "pelo": {
+       "c": "#2A1A12",
+       "e": "rizado"
+      },
+      "piel": "#D9A879",
+      "guantes": "#F4F4F0",
+      "barba": 0.15
+     },
+     "x": 540,
+     "y": 1500,
+     "pose": "relajado",
+     "cara": "cansado",
+     "mira": [
+      0,
+      -0.2
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.5,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "salto": 60,
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 0,
+     "at": 0.05,
+     "g": 0.7
+    },
+    {
+     "k": "ovacion",
+     "s": 1,
+     "at": 0.55,
+     "g": 0.8
+    }
+   ],
+   "chips": [
+    {
+     "t": "JUGADOR DEL PARTIDO",
+     "s": 1,
+     "at": 0.55,
+     "x": 540,
+     "y": 1640,
+     "size": 50,
+     "lleno": true
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "say": "Aquí vamos contando las noches del Tri en los Mundiales, una por una. ¿La mejor actuación de un portero mexicano?",
+   "q": [
+    "¿La mejor actuación",
+    "de un portero mexicano?"
+   ],
+   "opts": [
+    "SÍ",
+    "NO"
+   ],
+   "mus": "mayor"
+  }
+ ],
+ "post": "Neymar la cabeceó… y apareció un portero sin equipo.\n\n17 de junio de 2014, Fortaleza. Brasil, en su Mundial, contra México. Memo Ochoa había dejado al Ajaccio y era agente libre.\n\nMinuto 26: cabezazo de Neymar, la saca pegada al poste. Minuto 44: Paulinho de frente, otra vez él. En el segundo tiempo, Neymar de zurda… y nada. Minuto 86: cabezazo de Thiago Silva en un córner, y la vuelve a sacar.\n\n0-0 y jugador del partido. Él lo llamó «el partido de mi vida».\n\nAquí vamos contando las noches del Tri en los Mundiales, una por una. ¿Es la mejor actuación de un portero mexicano?",
+ "hashtags": [
+  "#SelecciónMexicana",
+  "#MemoOchoa",
+  "#Mundial2014"
+ ],
+ "redes_textos": {
+  "facebook": "Neymar la cabeceó… y apareció un portero sin equipo.\n\n17 de junio de 2014, Fortaleza. Brasil, en su Mundial, contra México. Memo Ochoa había dejado al Ajaccio y era agente libre.\n\nMinuto 26: cabezazo de Neymar, la saca pegada al poste. Minuto 44: Paulinho de frente, otra vez él. En el segundo tiempo, Neymar de zurda… y nada. Minuto 86: cabezazo de Thiago Silva en un córner, y la vuelve a sacar.\n\n0-0 y jugador del partido. Él lo llamó «el partido de mi vida».\n\nAquí vamos contando las noches del Tri en los Mundiales, una por una. ¿Es la mejor actuación de un portero mexicano?\n\n#SelecciónMexicana #MemoOchoa #Mundial2014",
+  "tiktok": "Llegó sin equipo… y le paró todo a Brasil 🧤 ¿La mejor actuación de un portero mexicano? #memoochoa #seleccionmexicana #mundial2014"
+ },
+ "sources": [
+  "https://www.mlssoccer.com/news/brazil-0-mexico-0-2014-fifa-world-cup-group-match-recap",
+  "https://dallasnews.com/sports/2014/06/18/goalkeeper-ochoa-is-mexico-s-savior-as-brazil-fails-to-find-the-net-in-0-0-draw",
+  "https://theweek.com/football/world-cup-2014/59022/brazil-denied-as-brilliant-ochoa-saves-the-day-for-mexico"
+ ],
+ "nota": "Fecha (17 jun 2014), Castelão de Fortaleza, 0-0 y jugador del partido: MLSsoccer. Atajadas 26' (cabezazo de Neymar), 44' (Paulinho) y 86' (cabezazo de Thiago Silva tras córner): MLSsoccer y Dallas News; la de Neymar en el segundo tiempo: MLSsoccer (69', zurda) y Dallas News (segundo tiempo, sin minuto), por eso no se dice el minuto en la voz. Agente libre tras dejar al Ajaccio: The Week (y MLSsoccer lo da a entender). «El partido de mi vida»: The Week. No se dice cuántas atajadas (MLS 6, Dallas 4 'difíciles')."
+}

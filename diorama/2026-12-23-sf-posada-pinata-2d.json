@@ -1,0 +1,796 @@
+{
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "acento": "#C4F52B",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.1,
+ "pausaFrase": 0.18,
+ "pausaEscena": 0.26,
+ "inicio": 0.15,
+ "cola": 1.8,
+ "elenco": "la-cuota",
+ "gancho_dur": 1.9,
+ "id": "2026-12-23-sf-posada-pinata-2d",
+ "titulo": "La posada del equipo: nadie le atina a la piñata",
+ "serie": "Deportivo La Cuota",
+ "episodio": 9,
+ "gancho": "La piñata del equipo…\n<em>nadie le atina</em>",
+ "nota": "Episodio 9. Comedia original de temporada (posada). Gancho visual: Brayan vendado le pega al aire en el segundo 0–1. Callback de Toño «Ya Voy». Remate: el que llega tarde llega «al segundo palo».",
+ "sources": [],
+ "hashtags": [
+  "#FutbolAmateur",
+  "#Posadas",
+  "#DeportivoLaCuota"
+ ],
+ "scenes": [
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "atardecer"
+   },
+   "say": "¡Posada del equipo! ¡Brayan: presión alta y al primer toque! ¡Le pegó al aire!",
+   "voz": [
+    "tacho",
+    "tacho",
+    "kevin"
+   ],
+   "resalta": [
+    "posada",
+    "presión",
+    "alta",
+    "aire"
+   ],
+   "subY": 1600,
+   "subFondo": true,
+   "cam": {
+    "x": 560,
+    "y": 1080,
+    "z": 1.25
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0,
+     "cam": {
+      "x": 470,
+      "y": 1150,
+      "z": 1.5
+     },
+     "dur": 0.4
+    },
+    {
+     "s": 2,
+     "at": 0,
+     "cam": {
+      "x": 620,
+      "y": 1100,
+      "z": 1.2
+     },
+     "dur": 0.3
+    }
+   ],
+   "props": [
+    {
+     "k": "foquitos",
+     "x": 540,
+     "y": 640,
+     "w": 1500,
+     "caida": 90
+    },
+    {
+     "k": "pinata",
+     "x": 600,
+     "y": 740,
+     "cuerda": 900,
+     "piso": 760,
+     "mece": 0.2,
+     "s_": 0.62
+    }
+   ],
+   "actores": [
+    {
+     "id": "b",
+     "p": "brayan",
+     "cambia": {
+      "lentes": "venda"
+     },
+     "x": 470,
+     "y": 1520,
+     "v": 1,
+     "dir": 1,
+     "pose": "celebrar",
+     "cara": "determinado",
+     "obj": "palo",
+     "acc": [
+      {
+       "r": 0.15,
+       "pose": "puno",
+       "dur": 0.15
+      },
+      {
+       "r": 0.35,
+       "pose": "celebrar",
+       "dur": 0.2
+      },
+      {
+       "s": 2,
+       "at": 0,
+       "pose": "puno",
+       "dur": 0.15
+      },
+      {
+       "s": 2,
+       "at": 0.3,
+       "pose": "encoger",
+       "cara": "sorpresa",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "t",
+     "p": "tacho",
+     "x": 180,
+     "y": 1540,
+     "pose": "senalar",
+     "cara": "muyfeliz",
+     "mira": [
+      0.8,
+      0
+     ],
+     "obj": "libreta"
+    },
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 900,
+     "y": 1540,
+     "pose": "brazos_cruzados",
+     "cara": "feliz",
+     "mira": [
+      -0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0,
+       "pose": "manos_cabeza",
+       "cara": "muyfeliz",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0.15,
+     "g": 0.8
+    },
+    {
+     "k": "whoosh",
+     "s": 2,
+     "at": 0,
+     "g": 0.8
+    }
+   ],
+   "gap": 0.2
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "atardecer"
+   },
+   "say": "¡Don Chuy, usted cuida la cuerda! Yo nomás vine por el ponche.",
+   "voz": [
+    "tacho",
+    "chuy"
+   ],
+   "resalta": [
+    "chuy",
+    "cuerda",
+    "ponche"
+   ],
+   "cam": {
+    "x": 500,
+    "y": 1100,
+    "z": 1.3
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": -0.05,
+     "cam": {
+      "x": 760,
+      "y": 1080,
+      "z": 1.55
+     },
+     "dur": 0.3
+    }
+   ],
+   "props": [
+    {
+     "k": "foquitos",
+     "x": 540,
+     "y": 640,
+     "w": 1500,
+     "caida": 90
+    },
+    {
+     "k": "pinata",
+     "x": 600,
+     "y": 740,
+     "cuerda": 900,
+     "piso": 760,
+     "mece": 0.12,
+     "s_": 0.62
+    },
+    {
+     "k": "taza",
+     "x": 790,
+     "y": 1330,
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "t",
+     "p": "tacho",
+     "x": 320,
+     "y": 1540,
+     "pose": "senalar",
+     "cara": "determinado",
+     "mira": [
+      0.8,
+      0
+     ],
+     "obj": "libreta"
+    },
+    {
+     "id": "c",
+     "p": "chuy",
+     "x": 700,
+     "y": 1540,
+     "pose": "brazos_cruzados",
+     "cara": "cansado",
+     "mira": [
+      -0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "encoger",
+       "cara": "feliz",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "grillos",
+     "s": 1,
+     "at": 0.9,
+     "g": 0.5
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "atardecer"
+   },
+   "say": "¡Más arriba! ¡Ahí, ahí! ¡Está más dura que el portero de enfrente!",
+   "voz": [
+    "tacho",
+    "tacho",
+    "brayan"
+   ],
+   "resalta": [
+    "arriba",
+    "ahí",
+    "dura",
+    "portero"
+   ],
+   "cam": {
+    "x": 560,
+    "y": 1050,
+    "z": 1.3
+   },
+   "camSteps": [
+    {
+     "s": 2,
+     "at": 0,
+     "cam": {
+      "x": 500,
+      "y": 1000,
+      "z": 1.7
+     },
+     "dur": 0.3
+    }
+   ],
+   "props": [
+    {
+     "k": "foquitos",
+     "x": 540,
+     "y": 640,
+     "w": 1500,
+     "caida": 90
+    },
+    {
+     "k": "pinata",
+     "x": 600,
+     "y": 740,
+     "cuerda": 900,
+     "piso": 760,
+     "mece": 0.12,
+     "s_": 0.62,
+     "golpes": [
+      {
+       "s": 1,
+       "at": 0.2
+      },
+      {
+       "s": 1,
+       "at": 0.7
+      }
+     ]
+    }
+   ],
+   "actores": [
+    {
+     "id": "b",
+     "p": "brayan",
+     "cambia": {
+      "lentes": "venda"
+     },
+     "x": 470,
+     "y": 1520,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "obj": "palo",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "pose": "celebrar",
+       "dur": 0.2
+      },
+      {
+       "s": 1,
+       "at": 0.12,
+       "pose": "puno",
+       "dur": 0.12
+      },
+      {
+       "s": 1,
+       "at": 0.4,
+       "pose": "celebrar",
+       "dur": 0.15
+      },
+      {
+       "s": 1,
+       "at": 0.62,
+       "pose": "puno",
+       "dur": 0.12
+      },
+      {
+       "s": 2,
+       "at": 0.2,
+       "pose": "manos_cabeza",
+       "cara": "frustrado",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.8
+    },
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0.7,
+     "g": 0.8
+    }
+   ],
+   "gap": 0.2
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "atardecer"
+   },
+   "say": "¡Ya voy llegando! ¿Ya la rompieron? Llevamos media hora.",
+   "voz": [
+    "tono",
+    "tono",
+    "kevin"
+   ],
+   "resalta": [
+    "llegando",
+    "rompieron",
+    "media",
+    "hora"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1100,
+    "z": 1.15
+   },
+   "camSteps": [
+    {
+     "s": 2,
+     "at": -0.05,
+     "cam": {
+      "x": 820,
+      "y": 1080,
+      "z": 1.6
+     },
+     "dur": 0.3
+    }
+   ],
+   "props": [
+    {
+     "k": "foquitos",
+     "x": 540,
+     "y": 640,
+     "w": 1500,
+     "caida": 90
+    },
+    {
+     "k": "pinata",
+     "x": 600,
+     "y": 740,
+     "cuerda": 900,
+     "piso": 760,
+     "mece": 0.12,
+     "s_": 0.62
+    }
+   ],
+   "actores": [
+    {
+     "id": "o",
+     "p": "tono",
+     "x": -150,
+     "y": 1540,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "muyfeliz",
+     "acc": [
+      {
+       "r": 0,
+       "x": 330,
+       "dur": 1.4,
+       "corre": true
+      },
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "senalar",
+       "cara": "feliz",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 830,
+     "y": 1540,
+     "pose": "jarras",
+     "cara": "cansado",
+     "mira": [
+      -0.8,
+      0
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0,
+     "g": 0.5
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "atardecer"
+   },
+   "say": "A ver, préstame. ¡Toño la rompió!",
+   "voz": [
+    "tono",
+    "kevin"
+   ],
+   "resalta": [
+    "préstame",
+    "toño",
+    "rompió"
+   ],
+   "corte": true,
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.4
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0,
+     "cam": {
+      "x": 560,
+      "y": 1100,
+      "z": 1.15
+     },
+     "dur": 0.3
+    }
+   ],
+   "props": [
+    {
+     "k": "foquitos",
+     "x": 540,
+     "y": 640,
+     "w": 1500,
+     "caida": 90
+    },
+    {
+     "k": "pinata",
+     "x": 600,
+     "y": 740,
+     "cuerda": 900,
+     "piso": 760,
+     "mece": 0.12,
+     "s_": 0.62,
+     "golpes": [
+      {
+       "s": 0,
+       "at": 0.85
+      }
+     ],
+     "rompe": {
+      "s": 0,
+      "at": 0.95
+     }
+    }
+   ],
+   "actores": [
+    {
+     "id": "o",
+     "p": "tono",
+     "x": 470,
+     "y": 1520,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "concentrado",
+     "obj": "palo",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "celebrar",
+       "dur": 0.2
+      },
+      {
+       "s": 0,
+       "at": 0.85,
+       "pose": "puno",
+       "dur": 0.1
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "celebrar",
+       "cara": "muyfeliz",
+       "salto": 60
+      }
+     ]
+    },
+    {
+     "id": "k",
+     "p": "kevin",
+     "x": 800,
+     "y": 1540,
+     "pose": "jarras",
+     "cara": "cansado",
+     "mira": [
+      -0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0,
+       "pose": "celebrar",
+       "cara": "sorpresa",
+       "salto": 40
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.85,
+     "g": 1
+    },
+    {
+     "k": "ovacion",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.7
+    }
+   ],
+   "gap": 0.2
+  },
+  {
+   "fondo": "llano",
+   "vineta": 0.2,
+   "trans": "corte",
+   "ambiente": "llano",
+   "mus": "comedia",
+   "fondoOpc": {
+    "luz": "atardecer"
+   },
+   "say": "¡Eso es lo que les digo! ¡Llegar al área en el momento justo! Primer gol de Toño en todo el año.",
+   "voz": [
+    "tacho",
+    "tacho",
+    "chuy"
+   ],
+   "resalta": [
+    "llegar",
+    "área",
+    "momento",
+    "justo",
+    "primer",
+    "gol"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1120,
+    "z": 1.1
+   },
+   "camSteps": [
+    {
+     "s": 2,
+     "at": -0.05,
+     "cam": {
+      "x": 780,
+      "y": 1080,
+      "z": 1.55
+     },
+     "dur": 0.3
+    }
+   ],
+   "props": [
+    {
+     "k": "foquitos",
+     "x": 540,
+     "y": 640,
+     "w": 1500,
+     "caida": 90
+    }
+   ],
+   "actores": [
+    {
+     "id": "t",
+     "p": "tacho",
+     "x": 260,
+     "y": 1540,
+     "pose": "celebrar",
+     "cara": "muyfeliz",
+     "obj": "libreta",
+     "acc": [
+      {
+       "r": 0,
+       "salto": 50
+      }
+     ]
+    },
+    {
+     "id": "o",
+     "p": "tono",
+     "x": 520,
+     "y": 1540,
+     "pose": "celebrar",
+     "cara": "muyfeliz",
+     "acc": [
+      {
+       "r": 0.3,
+       "salto": 60
+      }
+     ]
+    },
+    {
+     "id": "c",
+     "p": "chuy",
+     "x": 800,
+     "y": 1540,
+     "pose": "brazos_cruzados",
+     "cara": "feliz",
+     "mira": [
+      -0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.6,
+       "pose": "encoger",
+       "cara": "muyfeliz",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "grillos",
+     "s": 2,
+     "at": 0.95,
+     "g": 0.5
+    }
+   ],
+   "gap": 0.3
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿En tu equipo hay uno que llega tarde… pero justo a lo bueno?",
+   "voz": "beto",
+   "q": [
+    "¿En tu equipo hay",
+    "un «Ya Voy»?"
+   ],
+   "opts": [
+    "SÍ, SIEMPRE",
+    "SOY YO"
+   ],
+   "mus": "comedia",
+   "vineta": 0.2
+  }
+ ],
+ "post": "Media hora pegándole a la piñata… y llegó Toño.\n\nPosada del Deportivo La Cuota: el Profe Tacho la convirtió en ejercicio de presión alta, Don Chuy solo fue por el ponche y Brayan, con los ojos vendados, le pegó a todo menos a la piñata.\n\n¿En tu equipo hay uno que llega tarde… pero justo a lo bueno?",
+ "redes_textos": {
+  "facebook": "Media hora pegándole a la piñata… y llegó Toño.\n\nPosada del Deportivo La Cuota: el Profe Tacho la convirtió en ejercicio de presión alta, Don Chuy solo fue por el ponche y Brayan, con los ojos vendados, le pegó a todo menos a la piñata.\n\n¿En tu equipo hay uno que llega tarde… pero justo a lo bueno?\n\n#FutbolAmateur #Posadas #DeportivoLaCuota",
+  "tiktok": "La piñata del equipo: media hora y nadie le atina 🪅⚽ ¿En tu equipo hay un «Ya Voy»? #futbolamateur #posadas #futbolllanero"
+ }
+}

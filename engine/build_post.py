@@ -23,6 +23,7 @@ Esquema (posts/<id>.json):
         # "ilustracion": "ticket" + "ticket" {cab [líneas], filas [[concepto, precio]], total [concepto, precio], pie, y, rot} y "fondo": "lima": nota de compra sobre verde lima, banda negra (18 dic)
         # "ilustracion": "cuerpo" + "partes" [[lado "i"|"d", y del rótulo, [x, y] del punto en la figura, TÍTULO, texto]]: jugador de frente con rótulos (19 dic)
         # "ilustracion": "carta" + "carta" {para, filas [texto], pd [líneas], firma, y, rot}: carta en hoja rayada con palomitas de balón (20 dic)
+        # "ilustracion": "marcador" + "marcador" {local, visita (\n = 2 renglones), gl, gv, etiqueta, pie, y}: marcador de estadio; "filas" debajo = los minutos (n "3'") (23 dic)
         # "ilustracion": "regalos" + "regalos" [{quien, pidio, toco, c, c2, rot, dx}]: intercambio, caja abierta con lo que pidió (tachado) y lo que le tocó; "fondo": "claro" (21 dic)
         # IR 3.0 (15 dic 2026): infografía editorial minimalista (#111111, #FF6D19, #F2F1EB); "texto" = titular, máx. 4 filas
    "post": "texto del post con pregunta 👇", "hashtags": ["#..."], "sources": ["https://..."]}
@@ -298,6 +299,22 @@ def editorial(h):
         while d.textlength(rg["toco"].upper(), font=font("bb", fz)) > W - 80 - xx:
             fz -= 2
         d.text((xx, yy + 104), rg["toco"].upper(), font=font("bb", fz), fill="#111111", anchor="lm")
+    mc = h.get("marcador") if h.get("ilustracion") == "marcador" else None
+    if mc:  # marcador de estadio: dos «equipos», goles gigantes y etiqueta FINAL; las filas debajo son los minutos (23 dic)
+        my = mc.get("y", 400); mh = 230
+        d.rounded_rectangle([x0, my, W - x0, my + mh], 26, fill="#1C1C1C", outline=acc, width=6)
+        d.rounded_rectangle([W / 2 - 92, my - 24, W / 2 + 92, my + 24], 14, fill=acc)
+        d.text((W / 2, my), mc.get("etiqueta", "FINAL"), font=font("bb", 40), fill="#111111", anchor="mm")
+        for lado, nom in ((0, mc["local"]), (1, mc["visita"])):
+            cx = x0 + (W - 2 * x0) * (0.21 if lado == 0 else 0.79); fz = 54
+            while max(d.textlength(t, font=font("bb", fz)) for t in nom.split("\n")) > 300:
+                fz -= 2
+            ls = nom.split("\n"); lh = fz * 1.02
+            for k, t in enumerate(ls):
+                d.text((cx, my + mh / 2 + (k - (len(ls) - 1) / 2) * lh + 4), t, font=font("bb", fz), fill="#F2F1EB", anchor="mm")
+        d.text((W / 2, my + mh / 2 + 10), f'{mc["gl"]} - {mc["gv"]}', font=font("bb", 170), fill=acc, anchor="mm")
+        if mc.get("pie"):
+            d.text((W / 2, my + mh + 40), mc["pie"], font=font("sb", 28), fill=gris, anchor="mm")
     if h.get("kicker"):
         d.text((x0, 96), h["kicker"].upper(), font=font("sb", 30), fill=tinta, anchor="lm")
     y = h.get("texto_y", 150)

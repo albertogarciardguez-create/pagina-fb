@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-23-sf-mascota-boxing-day",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-23-sf-mascota-boxing-day.json",
+ "hora": "2026-12-23 18:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Mascota",
+ "serie": "El Señor Fútbol",
+ "franquicia": "El Señor Fútbol",
+ "personaje": "Señor Fútbol (mascota)",
+ "tema": "Regresa el Boxing Day: siete partidos de Premier el 26 (el año pasado, uno); Newcastle-City a la 1:00 p. m. de Juárez; Arsenal seis puntos arriba",
+ "objetivo": "alcance",
+ "puntaje_tema": 88,
+ "calidad": {
+  "total": 88,
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 13,
+  "comico_emocional_o_informativo": 14,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 8
+ },
+ "costo": "$0",
+ "experimento": "mascota de servicio (qué ver y a qué hora) en vez de resultado; 25.6 s"
+}

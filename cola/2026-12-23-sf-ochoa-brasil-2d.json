@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-23-sf-ochoa-brasil-2d",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-23-sf-ochoa-brasil-2d.json",
+ "hora": "2026-12-23 16:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Leyenda 2D",
+ "serie": "Leyendas del Tri",
+ "franquicia": "Leyendas del Tri",
+ "personaje": "Memo Ochoa",
+ "tema": "Memo Ochoa contra Brasil en 2014: el portero sin equipo que paró a Neymar y a Thiago Silva (0-0, jugador del partido)",
+ "objetivo": "alcance",
+ "puntaje_tema": 91,
+ "calidad": {
+  "total": 91,
+  "gancho": 19,
+  "retencion": 18,
+  "originalidad": 13,
+  "comico_emocional_o_informativo": 15,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 8
+ },
+ "costo": "$0",
+ "experimento": "leyenda de vuelta a las 16:00 (la hora de Matador, Borgetti y la cuauhtemiña); primera leyenda sin gol; 44.5 s"
+}

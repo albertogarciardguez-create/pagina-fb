@@ -1,0 +1,538 @@
+{
+ "id": "2026-12-23-sf-mascota-boxing-day",
+ "titulo": "Regresa el Boxing Day: siete partidos el 26",
+ "serie": "El Señor Fútbol",
+ "plantilla": "mascota",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+10Hz",
+ "voice": "em_alex",
+ "voces": {
+  "grito": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+26Hz",
+   "vel": 1.12
+  },
+  "alegre": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+16Hz",
+   "vel": 1.16
+  },
+  "misterio": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+2Hz",
+   "vel": 1.0
+  },
+  "rapido": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+12Hz",
+   "vel": 1.24
+  },
+  "susto": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+22Hz",
+   "vel": 1.02
+  }
+ },
+ "speed": 1.12,
+ "pausaFrase": 0.12,
+ "pausaEscena": 0.2,
+ "inicio": 0.75,
+ "cola": 1.9,
+ "bpm": 112,
+ "musica_vol": 2.3,
+ "gancho": "",
+ "zapato": "#FF8A3B",
+ "post": "¡Aguas con el recalentado! El 26 de diciembre en Inglaterra se juega fútbol. 🎩⚽\n\nEl año pasado el Boxing Day tuvo un solo partido de Premier League (United 1-0 Newcastle). Este año regresan siete.\n\nEl plato fuerte: Newcastle contra el Manchester City, a la 1:00 p. m. hora de Juárez. Y el líder, el Arsenal (37 puntos, seis más que el City), juega el 27 en casa del Crystal Palace.\n\n¿Tú ves fútbol el 26 o te gana el sueño del recalentado?",
+ "hashtags": [
+  "#PremierLeague",
+  "#BoxingDay",
+  "#ManchesterCity"
+ ],
+ "redes_textos": {
+  "facebook": "¡Aguas con el recalentado! El 26 de diciembre en Inglaterra se juega fútbol. 🎩⚽\n\nEl año pasado el Boxing Day tuvo un solo partido de Premier League (United 1-0 Newcastle). Este año regresan siete.\n\nEl plato fuerte: Newcastle contra el Manchester City, a la 1:00 p. m. hora de Juárez. Y el líder, el Arsenal (37 puntos, seis más que el City), juega el 27 en casa del Crystal Palace.\n\n¿Tú ves fútbol el 26 o te gana el sueño del recalentado?\n\n#PremierLeague #BoxingDay #ManchesterCity",
+  "tiktok": "Siete partidos el 26 de diciembre 🎄⚽ ¿Ves fútbol o te gana el recalentado? #premierleague #boxingday #mancity"
+ },
+ "sources": [
+  "https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released/",
+  "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule",
+  "https://aljazeera.com/sports/2026/12/21/manchester-united-relegation-christmas-arsenal-fernandes-pochettino",
+  "https://www.vavel.com/en/football/2026/12/22/arsenal/1284727-arsenal-beat-united-to-go-six-points-clear.html",
+  "verificado 2026-12-23 (Ciudad Juárez)"
+ ],
+ "nota": "Siete partidos el 26 dic y Newcastle-City a las 20:00 de Inglaterra (13:00 en Juárez): Premier League y SI. Solo un partido en el Boxing Day de 2025 (United 1-0 Newcastle): SI. Arsenal 37, City 31 (seis puntos): Al Jazeera y VAVEL. Palace-Arsenal el 27: Premier League.",
+ "scenes": [
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "¡Aguas con el recalentado! ¡El veintiséis en Inglaterra… se juega!",
+   "voz": [
+    "grito",
+    "alegre"
+   ],
+   "fondo": "noche",
+   "pose": "jarras",
+   "cara": "picaro",
+   "resalta": [
+    "recalentado",
+    "veintiséis",
+    "inglaterra",
+    "juega"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.55,
+     "pose": "camara",
+     "cara": "picaro"
+    },
+    {
+     "s": 1,
+     "at": 0.5,
+     "pose": "arriba",
+     "cara": "feliz",
+     "salto": 90
+    }
+   ],
+   "graf": [
+    {
+     "k": "grande",
+     "t": "26 DE DIC.",
+     "y": 455,
+     "z": 175,
+     "c": "#FFFFFF",
+     "ya": true,
+     "r": 0
+    },
+    {
+     "k": "grande",
+     "t": "¡SE JUEGA!",
+     "y": 612,
+     "z": 172,
+     "c": "#C4F52B",
+     "ya": true,
+     "r": 0,
+     "sub": "BOXING DAY · PREMIER"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 0,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "corneta",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.6
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.02
+    },
+    {
+     "s": 1,
+     "at": 0.5
+    }
+   ],
+   "entra": "rodando"
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "¿El año pasado? ¡Un solo partido! ¡Unito, mi gente!",
+   "voz": [
+    "misterio",
+    "grito",
+    "alegre"
+   ],
+   "fondo": "blanco",
+   "pose": "encoger",
+   "cara": "duda",
+   "resalta": [
+    "pasado",
+    "solo",
+    "unito"
+   ],
+   "acc": [
+    {
+     "s": 1,
+     "at": 0.1,
+     "pose": "senala",
+     "cara": "sorpresa",
+     "salto": 60
+    },
+    {
+     "s": 2,
+     "at": 0.1,
+     "pose": "lentes",
+     "cara": "picaro"
+    }
+   ],
+   "graf": [
+    {
+     "k": "grande",
+     "t": "1",
+     "z": 420,
+     "y": 520,
+     "c": "#E8403A",
+     "s": 1,
+     "at": 0.05,
+     "sub": "PARTIDO EN 2025"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.6
+    },
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0.05,
+     "g": 0.9
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "¡Pero este año regresan siete! ¡Órale, siete partidos!",
+   "voz": [
+    "alegre",
+    "grito"
+   ],
+   "fondo": "lima",
+   "pose": "senala_izq",
+   "cara": "feliz",
+   "resalta": [
+    "regresan",
+    "siete",
+    "partidos"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.6,
+     "pose": "baile",
+     "cara": "feliz",
+     "gira": 1
+    },
+    {
+     "s": 1,
+     "at": 0.2,
+     "pose": "arriba",
+     "cara": "sorpresa",
+     "salto": 100
+    }
+   ],
+   "graf": [
+    {
+     "k": "cuenta",
+     "de": 1,
+     "a": 7,
+     "z": 400,
+     "y": 510,
+     "c": "#111111",
+     "dur": 0.7,
+     "s": 0,
+     "at": 0.35,
+     "sub": "PARTIDOS EL 26"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.6
+    },
+    {
+     "k": "ovacion",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.5
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0.2
+    }
+   ],
+   "confeti": 24
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "El plato fuerte: Newcastle contra el City… ¡a la una de la tarde, hora de Juárez!",
+   "voz": [
+    "misterio",
+    "rapido",
+    "grito"
+   ],
+   "fondo": "morado",
+   "pose": "camara",
+   "cara": "picaro",
+   "resalta": [
+    "newcastle",
+    "city",
+    "una",
+    "juárez"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.5,
+     "pose": "senala",
+     "cara": "sorpresa"
+    },
+    {
+     "s": 1,
+     "at": 0.45,
+     "pose": "sombrero",
+     "cara": "feliz",
+     "salto": 70
+    }
+   ],
+   "graf": [
+    {
+     "k": "camisetas",
+     "items": [
+      {
+       "t": "NEWCASTLE",
+       "p": "VS.",
+       "c": "#1A1A1A"
+      },
+      {
+       "t": "MAN CITY",
+       "p": "26",
+       "c": "#6CABDD"
+      }
+     ],
+     "y": 560,
+     "s": 0,
+     "at": 0.2,
+     "hasta": {
+      "s": 1,
+      "at": 0.4
+     }
+    },
+    {
+     "k": "grande",
+     "t": "1:00 PM",
+     "z": 300,
+     "y": 520,
+     "c": "#FFD23B",
+     "s": 1,
+     "at": 0.4,
+     "sub": "HORA DE JUÁREZ · 26 DIC."
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.7
+    },
+    {
+     "k": "campana",
+     "s": 1,
+     "at": 0.4,
+     "g": 0.6
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "¿Y el líder? El Arsenal, seis puntos arriba… ¡y juega el veintisiete!",
+   "voz": [
+    "alegre",
+    "misterio",
+    "grito"
+   ],
+   "fondo": "fiesta",
+   "pose": "jarras",
+   "cara": "bravo",
+   "resalta": [
+    "líder",
+    "arsenal",
+    "seis",
+    "veintisiete"
+   ],
+   "acc": [
+    {
+     "s": 1,
+     "at": 0.1,
+     "pose": "senala_izq",
+     "cara": "picaro"
+    },
+    {
+     "s": 2,
+     "at": 0.1,
+     "pose": "arriba",
+     "cara": "feliz",
+     "salto": 80
+    }
+   ],
+   "graf": [
+    {
+     "k": "carrera",
+     "items": [
+      {
+       "t": "ARSENAL",
+       "v": 37,
+       "c": "#E8403A"
+      },
+      {
+       "t": "MAN CITY",
+       "v": 31,
+       "c": "#6CABDD"
+      }
+     ],
+     "base": 40,
+     "y": 560,
+     "s": 1,
+     "at": 0.0
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.0,
+     "g": 0.6
+    },
+    {
+     "k": "corneta",
+     "s": 2,
+     "at": 0.1,
+     "g": 0.6
+    }
+   ],
+   "golpes": [
+    {
+     "s": 2,
+     "at": 0.1
+    }
+   ],
+   "confeti": 30
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "¿Y tú qué? ¿Ves fútbol el veintiséis… o te gana el sueño?",
+   "voz": [
+    "alegre",
+    "misterio"
+   ],
+   "fondo": "blaugrana",
+   "pose": "camara",
+   "cara": "picaro",
+   "resalta": [
+    "fútbol",
+    "veintiséis",
+    "sueño"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.6,
+     "pose": "senala",
+     "cara": "feliz"
+    },
+    {
+     "s": 1,
+     "at": 0.3,
+     "pose": "encoger",
+     "cara": "duda"
+    },
+    {
+     "s": 1,
+     "at": 0.85,
+     "pose": "baile",
+     "cara": "feliz"
+    }
+   ],
+   "graf": [
+    {
+     "k": "globo",
+     "t": "A) VEO FÚTBOL",
+     "y": 440,
+     "z": 118,
+     "c": "#FFFFFF",
+     "s": 1,
+     "at": 0,
+     "rot": -0.03
+    },
+    {
+     "k": "globo",
+     "t": "B) ME DUERMO",
+     "y": 640,
+     "z": 118,
+     "c": "#FFD23B",
+     "s": 1,
+     "at": 0.45,
+     "rot": 0.03
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.45,
+     "g": 0.7
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0.45
+    }
+   ],
+   "firma": {
+    "s": 1,
+    "at": 0.75
+   }
+  }
+ ]
+}

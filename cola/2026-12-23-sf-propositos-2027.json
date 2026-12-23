@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-23-sf-propositos-2027",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-23-sf-propositos-2027.json",
+ "hora": "2026-12-23 12:30",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Gráfica 3.0",
+ "serie": "Deportivo La Cuota",
+ "franquicia": "Deportivo La Cuota",
+ "personaje": "Toño, Brayan y el equipo",
+ "tema": "Propósitos futboleros 2027: marcador final «Tus propósitos 0 – Enero 4»",
+ "objetivo": "comentarios",
+ "puntaje_tema": 86,
+ "calidad": {
+  "total": 86,
+  "gancho": 17,
+  "retencion": 16,
+  "originalidad": 14,
+  "comico_emocional_o_informativo": 14,
+  "interaccion": 10,
+  "audiovisual": 8,
+  "monetizable": 7
+ },
+ "costo": "$0",
+ "experimento": "composición nueva (marcador de estadio + minutos); la gráfica sigue a prueba hasta que Alberto decida si se suspende"
+}

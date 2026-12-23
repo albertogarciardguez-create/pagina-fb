@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-23-sf-propositos-2027",
+ "pagina": "senorfutbol",
+ "estilo": "editorial",
+ "fondo": "negro",
+ "ilustracion": "marcador",
+ "kicker": "Deportivo La Cuota · enero 2027",
+ "texto": "Propósitos futboleros <em>2027</em>",
+ "texto_y": 140,
+ "texto_alto": 200,
+ "texto_max": 120,
+ "marcador": {"local": "TUS\nPROPÓSITOS", "visita": "ENERO", "gl": 0, "gv": 4, "y": 380},
+ "filas_y": 690,
+ "n_ancho": 190,
+ "n_tam": 92,
+ "fila_tam": 36,
+ "filas": [
+  {"n": "3'", "t": "«Este año sí llego a tiempo». Toño, en camino desde el minuto 1"},
+  {"n": "15'", "t": "«Voy a calentar antes del partido». Calentó en el 80"},
+  {"n": "40'", "t": "«Pago la cuota en enero». Brayan: «en la quincena»"},
+  {"n": "90'", "t": "«Ya no le pego de lejos». Le pegó de media cancha"}
+ ],
+ "pregunta": "¿Cuál rompes primero?",
+ "post": "Propósitos futboleros 2027: marcador final.\n\nTus propósitos 0, enero 4. Toño sigue en camino, el calentamiento fue en el 80, la cuota quedó «para la quincena» y el tiro de media cancha volvió.\n\n¿Cuál propósito rompes primero?",
+ "hashtags": ["#FutbolAmateur", "#Propositos2027", "#DeportivoLaCuota"],
+ "redes_textos": {
+  "facebook": "Propósitos futboleros 2027: marcador final.\n\nTus propósitos 0, enero 4. Toño sigue en camino, el calentamiento fue en el 80, la cuota quedó «para la quincena» y el tiro de media cancha volvió.\n\n¿Cuál propósito rompes primero?\n\n#FutbolAmateur #Propositos2027 #DeportivoLaCuota"
+ },
+ "sources": []
+}

@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-23-sf-posada-pinata-2d",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-23-sf-posada-pinata-2d.json",
+ "hora": "2026-12-23 20:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Comedia 2D",
+ "serie": "Deportivo La Cuota",
+ "franquicia": "Deportivo La Cuota",
+ "personaje": "Brayan, Tacho, Chuy, Kevin y Toño",
+ "tema": "Deportivo La Cuota, ep. 9: la posada del equipo; nadie le atina a la piñata hasta que llega Toño",
+ "objetivo": "alcance",
+ "puntaje_tema": 86,
+ "calidad": {
+  "total": 86,
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 14,
+  "comico_emocional_o_informativo": 13,
+  "interaccion": 9,
+  "audiovisual": 8,
+  "monetizable": 7
+ },
+ "costo": "$0",
+ "experimento": "tema de temporada (posada) y remate futbolero («llegar al área en el momento justo»); 32.6 s; 3.er episodio de la semana"
+}
