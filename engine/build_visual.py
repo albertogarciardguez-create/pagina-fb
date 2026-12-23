@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Noticias visuales de Impulso Real (módulo de imágenes, 22 dic 2026). Una imagen 1080×1350 terminada por JSON; $0.
+"""Noticias visuales (módulo de imágenes, 22 dic 2026; página en config/visual.json). Una imagen 1080×1350 terminada por JSON; $0.
 
   python3 engine/build_visual.py visual/<id>.json          # salida/<id>/<id>.jpg (+ copia en docs/tarjetas/)
 
 JSON:
-  {"id": "AAAA-MM-DD-ir-v-<tema>", "pagina": "impulsoreal", "formato": "A".."G",
+  {"id": "AAAA-MM-DD-if-v-<HHMM>-<tema>", "pagina": "impulsofronterizo", "formato": "A".."G",
    "categoria": "IA Y TECNOLOGÍA",                    # chip de arriba (ver agentes/IR-VISUAL.md)
    "titulo": "El robot que ya <em>dobla ropa</em> solo", # 6–12 palabras; <em> = naranja
    "sub": "una línea de contexto",                     # opcional
@@ -18,7 +18,7 @@ JSON:
    "post": "texto del post", "hashtags": ["#..."], "sources": ["https://..."]}
 
 Formatos: A noticia de impacto · B infografía · C comparativa · D historia sorprendente (imagen a todo el cuadro)
-· E pregunta de interés · F reflexión Impulso Real · G noticia explicada (imagen + 2–4 datos).
+· E pregunta de interés · F reflexión · G noticia explicada (imagen + 2–4 datos).
 Imagen: "comic" dibuja una escena del motor de cómic (gráficos de engine/comic.html, sin voz) y toma el cuadro del
 segundo "t"; "archivo" usa una imagen propia, con licencia o generada (marca "tipo": "ia" → etiqueta visible).
 Nunca fotos de otros medios. Paleta oficial: #0B0F14, #171C24, #FF6B00, #FF9500, #FFFFFF, #CBD5E1.
@@ -144,12 +144,22 @@ def etiqueta_imagen(d, h, y):
         d.text((W - M - 12, y + 17), t, font=f, fill=GRI, anchor="rm")
 
 
+def marca(h):
+    cfg = json.load(open(os.path.join(ROOT, "config", "visual.json"), encoding="utf-8"))
+    return cfg["paginas"][h.get("pagina", cfg["default"])]
+
+
 def pie(im, d, h):
-    y = H - 92
+    y = H - 92; mk = marca(h)
     d.line([(M, y), (W - M, y)], fill="#2A313C", width=2)
-    logo = Image.open(os.path.join(ENGINE, "assets", "impulso_logo.png")).convert("RGBA").resize((52, 52))
-    f = F("xb", 22); txt = "IMPULSO REAL"; tw = d.textlength(txt, font=f)
-    im.paste(logo, (int(W - M - tw - 64), y + 20), logo); d.text((W - M, y + 46), txt, font=f, fill=BLA, anchor="rm")
+    f = F("xb", 22); txt = mk["nombre"]; tw = d.textlength(txt, font=f)
+    if mk.get("logo"):
+        logo = Image.open(os.path.join(ENGINE, "assets", mk["logo"])).convert("RGBA").resize((52, 52))
+        im.paste(logo, (int(W - M - tw - 64), y + 20), logo)
+    else:  # sin logo: punto de pulso naranja
+        cx, cy = W - M - tw - 30, y + 46
+        d.ellipse([cx - 11, cy - 11, cx + 11, cy + 11], fill=NAR)
+    d.text((W - M, y + 46), txt, font=f, fill=BLA, anchor="rm")
     if h.get("fuente"):
         parrafo(d, h["fuente"], M, y + 32, W - 2 * M - tw - 110, F("rg", 20), GRI, maxl=1)
 
