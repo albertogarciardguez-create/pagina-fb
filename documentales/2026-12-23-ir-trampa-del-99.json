@@ -1,0 +1,3364 @@
+{
+ "id": "2026-12-23-ir-trampa-del-99",
+ "formato": "horizontal",
+ "plantilla": "cine25d",
+ "marca": "impulso",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "speed": 1.0,
+ "pausaFrase": 0.35,
+ "pausaEscena": 0.5,
+ "paleta": {
+  "nar": "#FF7A25",
+  "azul": "#141D2B",
+  "vio": "#5844B5",
+  "amb": "#344BC4",
+  "ambar": "#FFC078",
+  "resalta": "#FFC078"
+ },
+ "clave": [
+  "nueve",
+  "redondo",
+  "cerebro",
+  "trampa",
+  "oferta",
+  "barato",
+  "dígito",
+  "izquierdo",
+  "redondea",
+  "sentimientos",
+  "emoción",
+  "razón",
+  "leyenda"
+ ],
+ "cc": {
+  "noventa y nueve pesos": "99 pesos",
+  "noventa y nueve centavos": "99 centavos",
+  "noventa y nueve": "99",
+  "contra cien": "contra 100",
+  "lee cien": "lee 100",
+  "cien dólares": "100 dólares",
+  "cien millas": "100 millas",
+  "cuatrocientos noventa y nueve": "499",
+  "quinientos": "500",
+  "un dólar con cuarenta y nueve": "$1.49",
+  "un dólar con noventa y nueve": "$1.99",
+  "mil ochocientos ochenta": "1880",
+  "mil novecientos cuarenta": "1940",
+  "mil novecientos ochenta": "1980",
+  "cuarenta y cuatro dólares": "44 dólares",
+  "cuarenta y cuatro": "44",
+  "cuarenta y nueve": "49",
+  "cincuenta y cuatro dólares": "54 dólares",
+  "cincuenta y cuatro": "54",
+  "cinco dólares": "5 dólares",
+  "dos mil cinco": "2005",
+  "dos mil quince": "2015",
+  "dos mil uno": "2001",
+  "veintidós millones": "22 millones",
+  "diez mil millas": "10,000 millas",
+  "ciento cincuenta y doscientos dólares": "150 y 200 dólares",
+  "setenta y nueve mil novecientas noventa y nueve": "79,999",
+  "setenta y nueve mil novecientas": "79,900",
+  "doscientos diez dólares": "210 dólares",
+  "ochenta mil": "80,000",
+  "diez dólares": "10 dólares",
+  "noventa y ocho dólares con setenta y seis": "$98.76",
+  "Dos noventa y nueve": "2.99",
+  "Tres pesos": "3 pesos",
+  "cinco estudios": "5 estudios",
+  "tres experimentos": "3 experimentos",
+  "En los tres": "En los 3",
+  "dos días": "2 días"
+ },
+ "aviso": "RECREACIÓN ILUSTRATIVA",
+ "thumb": [
+  "¿POR QUÉ TODO",
+  "CUESTA $99?"
+ ],
+ "thumbChip": "LA TRAMPA DEL 9",
+ "miniatura": 0,
+ "miniatura_t": 0.62,
+ "scenes": [
+  {
+   "set": "calle",
+   "say": "Faltan dos días para Navidad. Beto sale a buscar un regalo de última hora y, en la vitrina, ve un letrero: noventa y nueve pesos. En estos días, las tiendas están llenas de letreros así. Y su cerebro, sin pedirle permiso, ya decidió que es barato.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -16,
+      1.0,
+      -2.0
+     ],
+     "mira": [
+      -7,
+      1.6,
+      -8
+     ],
+     "fov": 34
+    },
+    {
+     "at": 0.5,
+     "pos": [
+      -5.5,
+      1.5,
+      -2.2
+     ],
+     "mira": [
+      -1,
+      2.2,
+      -10
+     ],
+     "fov": 36
+    },
+    {
+     "at": 1,
+     "pos": [
+      -2.6,
+      1.5,
+      -4.6
+     ],
+     "mira": [
+      0.5,
+      2.0,
+      -10.5
+     ],
+     "fov": 30
+    }
+   ],
+   "ambiente": "ciudad",
+   "mus": "foso",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      -11,
+      -7.0
+     ],
+     "mira": 1,
+     "cara": "neutral",
+     "ruta": [
+      {
+       "s": 0,
+       "at": 0.0,
+       "a": [
+        -1.6,
+        -7.2
+       ],
+       "dur": 6.0
+      }
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.7,
+       "pose": "senala",
+       "cara": "sorpresa"
+      },
+      {
+       "s": 2,
+       "at": 0.3,
+       "pose": "piensa",
+       "cara": "contento"
+      }
+     ]
+    }
+   ],
+   "precios": [
+    {
+     "t": "$99",
+     "x": 0.4,
+     "y": 2.3,
+     "z": -9.4,
+     "s": 1,
+     "at": 0.55,
+     "tam": 0.9,
+     "color": "nar"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pasos",
+     "s": 0,
+     "at": 0.05,
+     "g": 0.8
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.55,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "set": "tienda",
+   "say": "Pero piénsalo. ¿Noventa y nueve contra cien? Es un peso. Un solo peso. Y aun así, uno se siente como ganga… y el otro, como gasto.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      2.6,
+      1.7,
+      5.2
+     ],
+     "mira": [
+      -2.4,
+      1.6,
+      -0.5
+     ],
+     "fov": 34
+    },
+    {
+     "at": 1,
+     "pos": [
+      0.4,
+      1.55,
+      3.0
+     ],
+     "mira": [
+      -2.6,
+      1.7,
+      -0.6
+     ],
+     "fov": 30
+    }
+   ],
+   "ambiente": "interior",
+   "mus": "foso",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      -1.2,
+      1.4
+     ],
+     "mira": -1,
+     "cara": "curioso",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "senala"
+      },
+      {
+       "s": 3,
+       "at": 0.1,
+       "pose": "piensa",
+       "cara": "reflexion"
+      },
+      {
+       "s": 4,
+       "at": 0.5,
+       "pose": "brazos",
+       "cara": "preocupado"
+      }
+     ]
+    }
+   ],
+   "precios": [
+    {
+     "t": "$99",
+     "x": -2.6,
+     "y": 2.0,
+     "z": -0.2,
+     "s": 1,
+     "at": 0.3,
+     "color": "verde",
+     "tam": 0.6
+    },
+    {
+     "t": "$100",
+     "x": -2.6,
+     "y": 1.25,
+     "z": -1.6,
+     "s": 1,
+     "at": 0.6,
+     "color": "rojo",
+     "tam": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.6
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "set": "ciudad",
+   "say": "No es casualidad que casi todo termine en nueve. Lo ves en el súper, en las apps, en las rebajas de diciembre. Es una de las técnicas de venta más viejas que existen… y una de las que mejor funcionan.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -75,
+      42,
+      90
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "fov": 40
+    },
+    {
+     "at": 1,
+     "pos": [
+      50,
+      60,
+      75
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "mus": "foso",
+   "nivel": 0.8,
+   "ciudad": {
+    "s": 0,
+    "at": 0.1,
+    "dur": 9
+   }
+  },
+  {
+   "set": "aula",
+   "say": "Hoy vamos a ver de dónde salió, qué pasó cuando los científicos la pusieron a prueba con dinero de verdad, y por qué a veces el precio redondo es el que te convence. Al final vas a saber detectar la trampa antes de que funcione contigo.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -1.5,
+      2.3,
+      4.5
+     ],
+     "mira": [
+      0,
+      2.6,
+      -5.6
+     ],
+     "fov": 44
+    },
+    {
+     "at": 1,
+     "pos": [
+      0.6,
+      2.2,
+      2.6
+     ],
+     "mira": [
+      0,
+      2.6,
+      -5.6
+     ],
+     "fov": 42
+    }
+   ],
+   "mus": "menor",
+   "nivel": 0.7,
+   "actores": [
+    {
+     "id": "sofia",
+     "p": [
+      -3.9,
+      -4.5
+     ],
+     "mira": 1,
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.2,
+       "pose": "saluda",
+       "habla": true
+      },
+      {
+       "s": 1,
+       "at": 0.1,
+       "pose": "senala",
+       "habla": false
+      },
+      {
+       "s": 1,
+       "at": 0.7,
+       "pose": "brazos",
+       "cara": "contento"
+      }
+     ]
+    },
+    {
+     "id": "beto",
+     "p": [
+      2.8,
+      -2.0
+     ],
+     "mira": -1,
+     "cara": "curioso",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.4,
+       "pose": "piensa"
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "LA TRAMPA DEL 9",
+    "lineas": [
+     {
+      "t": "1. DE DÓNDE SALIÓ",
+      "s": 0,
+      "at": 0.3,
+      "tam": 50,
+      "alto": 80
+     },
+     {
+      "t": "2. LOS EXPERIMENTOS",
+      "s": 0,
+      "at": 0.55,
+      "tam": 50,
+      "alto": 80
+     },
+     {
+      "t": "3. CUANDO GANA EL REDONDO",
+      "s": 0,
+      "at": 0.85,
+      "tam": 50,
+      "alto": 80
+     },
+     {
+      "t": "4. CÓMO NO CAER",
+      "s": 1,
+      "at": 0.1,
+      "tam": 50,
+      "alto": 80,
+      "color": "ambar"
+     }
+    ]
+   }
+  },
+  {
+   "set": "1978",
+   "say": "Capítulo uno. Una leyenda de cajeros.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      8,
+      2.6,
+      7
+     ],
+     "mira": [
+      0,
+      1.6,
+      -3
+     ],
+     "fov": 38
+    },
+    {
+     "at": 1,
+     "pos": [
+      3,
+      1.8,
+      6
+     ],
+     "mira": [
+      -2,
+      1.4,
+      1.5
+     ],
+     "fov": 34
+    }
+   ],
+   "tipo": "capitulo",
+   "cap": 1,
+   "cap_titulo": "UNA LEYENDA\nDE CAJEROS",
+   "mus": "mayor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "rogelio",
+     "p": [
+      -2.2,
+      2.0
+     ],
+     "mira": 1,
+     "cara": "contento",
+     "pose": "brazos"
+    }
+   ]
+  },
+  {
+   "set": "1978",
+   "say": "Hay una historia que se cuenta mucho. Dicen que, hace más de un siglo, los dueños de las tiendas ponían precios como noventa y nueve centavos por una razón muy simple: obligar al empleado a abrir la caja registradora para dar cambio.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -3.5,
+      1.9,
+      8.0
+     ],
+     "mira": [
+      -1.0,
+      1.3,
+      2.4
+     ],
+     "fov": 34
+    },
+    {
+     "at": 0.6,
+     "pos": [
+      2.5,
+      1.7,
+      7.4
+     ],
+     "mira": [
+      -0.6,
+      1.3,
+      2.6
+     ],
+     "fov": 32
+    },
+    {
+     "at": 1,
+     "pos": [
+      4.0,
+      1.6,
+      6.6
+     ],
+     "mira": [
+      -0.4,
+      1.3,
+      2.8
+     ],
+     "fov": 30
+    }
+   ],
+   "mus": "mayor",
+   "nivel": 0.55,
+   "rotulo": {
+    "t": "UNA LEYENDA",
+    "sub": "Contada mil veces · sin pruebas",
+    "s": 0,
+    "at": 0.2,
+    "dur": 4
+   },
+   "actores": [
+    {
+     "id": "rogelio",
+     "p": [
+      -1.0,
+      2.0
+     ],
+     "mira": 1,
+     "cara": "neutral",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.4,
+       "pose": "paga",
+       "obj": "recibo",
+       "cara": "contento"
+      }
+     ]
+    },
+    {
+     "id": "ana",
+     "p": [
+      1.3,
+      3.7
+     ],
+     "mira": -1,
+     "cara": "feliz",
+     "pose": "paga",
+     "obj": "$0.99"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "caja",
+     "s": 1,
+     "at": 0.85,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "set": "1978",
+   "say": "Así, cada venta quedaba registrada y nadie se guardaba el billete en la bolsa. Suena lógico. Pero es eso: una historia que se repite, no un hecho comprobado.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      4,
+      2.0,
+      6.5
+     ],
+     "mira": [
+      -1.0,
+      1.4,
+      2.2
+     ],
+     "fov": 34
+    },
+    {
+     "at": 1,
+     "pos": [
+      -3.5,
+      1.8,
+      6.0
+     ],
+     "mira": [
+      -1.0,
+      1.4,
+      2.2
+     ],
+     "fov": 32
+    }
+   ],
+   "mus": "mayor",
+   "nivel": 0.5,
+   "actores": [
+    {
+     "id": "rogelio",
+     "p": [
+      -1.0,
+      2.0
+     ],
+     "mira": 1,
+     "cara": "contento",
+     "pose": "sostiene",
+     "obj": "recibo",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "pose": "piensa",
+       "cara": "reflexion",
+       "obj": null
+      },
+      {
+       "s": 2,
+       "at": 0.4,
+       "pose": "brazos",
+       "cara": "curioso"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "1978",
+   "say": "Lo que sí está documentado es más interesante. Investigadores encontraron un anuncio de la tienda Macy's, publicado en el New York Times en mil ochocientos ochenta. Vendía seda negra a noventa y nueve centavos, a un dólar con cuarenta y nueve, y a un dólar con noventa y nueve.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      7,
+      1.8,
+      5.5
+     ],
+     "mira": [
+      3,
+      1.6,
+      -3
+     ],
+     "fov": 38
+    },
+    {
+     "at": 0.5,
+     "pos": [
+      2,
+      1.7,
+      4.5
+     ],
+     "mira": [
+      -2,
+      1.9,
+      -2
+     ],
+     "fov": 40
+    },
+    {
+     "at": 1,
+     "pos": [
+      0.2,
+      1.6,
+      3.2
+     ],
+     "mira": [
+      -4.2,
+      1.9,
+      -3
+     ],
+     "fov": 38
+    }
+   ],
+   "mus": "mayor",
+   "nivel": 0.6,
+   "rotulo": {
+    "t": "NUEVA YORK · 1880",
+    "sub": "Anuncio en el periódico",
+    "s": 1,
+    "at": 0.4,
+    "dur": 4.5
+   },
+   "actores": [
+    {
+     "id": "ana",
+     "p": [
+      -1.0,
+      0.8
+     ],
+     "mira": -1,
+     "cara": "curioso",
+     "ruta": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "a": [
+        -3.0,
+        0.4
+       ],
+       "dur": 3.0
+      }
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.2,
+       "pose": "senala",
+       "cara": "sorpresa"
+      }
+     ]
+    }
+   ],
+   "precios": [
+    {
+     "t": "$0.99",
+     "x": -5.6,
+     "y": 2.3,
+     "z": -3.2,
+     "s": 2,
+     "at": 0.3,
+     "tam": 0.55
+    },
+    {
+     "t": "$1.49",
+     "x": -4.4,
+     "y": 2.9,
+     "z": -3.2,
+     "s": 2,
+     "at": 0.55,
+     "tam": 0.55
+    },
+    {
+     "t": "$1.99",
+     "x": -3.2,
+     "y": 2.3,
+     "z": -3.2,
+     "s": 2,
+     "at": 0.8,
+     "tam": 0.55
+    }
+   ],
+   "sfx": [
+    {
+     "k": "papel",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "set": "ciudad",
+   "say": "El investigador Robert Schindler, que lleva décadas estudiando los precios, explica que los comerciantes aprendieron de verdad el valor de quedarse justo debajo del número redondo entre mil novecientos cuarenta y mil novecientos ochenta.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      80,
+      34,
+      -70
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "fov": 40
+    },
+    {
+     "at": 1,
+     "pos": [
+      20,
+      16,
+      -30
+     ],
+     "mira": [
+      0,
+      2,
+      0
+     ],
+     "fov": 44
+    }
+   ],
+   "mus": "menor",
+   "nivel": 0.7,
+   "ciudad": {
+    "s": 0,
+    "at": 0.2,
+    "dur": 10
+   },
+   "contador": {
+    "de": 1940,
+    "a": 1980,
+    "s": 0,
+    "at": 0.65,
+    "dur": 4,
+    "l": "AÑOS EN QUE EL TRUCO SE VOLVIÓ REGLA",
+    "sinComa": true
+   }
+  },
+  {
+   "set": "calle",
+   "say": "Para entonces ya no era un truco de cajeros. Era una estrategia que se copió de tienda en tienda y de país en país. Hoy la ves en cada etiqueta que termina en noventa y nueve. Y la pregunta era obvia: ¿de verdad funciona, o solo nos gusta creer que funciona?",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      6,
+      3.5,
+      -1
+     ],
+     "mira": [
+      0,
+      2.5,
+      -10
+     ],
+     "fov": 40
+    },
+    {
+     "at": 1,
+     "pos": [
+      1.5,
+      1.5,
+      -4.8
+     ],
+     "mira": [
+      -0.5,
+      1.6,
+      -9
+     ],
+     "fov": 32
+    }
+   ],
+   "ambiente": "ciudad",
+   "mus": "foso",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      -0.4,
+      -7.4
+     ],
+     "mira": 1,
+     "cara": "curioso",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "piensa",
+       "cara": "reflexion"
+      },
+      {
+       "s": 2,
+       "at": 0.4,
+       "pose": "brazos",
+       "cara": "curioso"
+      }
+     ]
+    }
+   ],
+   "precios": [
+    {
+     "t": "$99",
+     "x": 0.6,
+     "y": 2.4,
+     "z": -9.6,
+     "s": 0,
+     "at": 0.0,
+     "tam": 0.8,
+     "color": "nar"
+    }
+   ]
+  },
+  {
+   "set": "aula",
+   "say": "Capítulo dos. El experimento del catálogo.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      5,
+      3,
+      5
+     ],
+     "mira": [
+      0,
+      2.4,
+      -5
+     ],
+     "fov": 44
+    },
+    {
+     "at": 1,
+     "pos": [
+      2,
+      2.2,
+      3
+     ],
+     "mira": [
+      -1,
+      2.6,
+      -5.6
+     ],
+     "fov": 40
+    }
+   ],
+   "tipo": "capitulo",
+   "cap": 2,
+   "cap_titulo": "EL EXPERIMENTO\nDEL CATÁLOGO",
+   "mus": "menor",
+   "nivel": 0.6,
+   "pizarra": {
+    "titulo": "EXPERIMENTO DE CAMPO"
+   },
+   "actores": [
+    {
+     "id": "sofia",
+     "p": [
+      -3.9,
+      -4.5
+     ],
+     "mira": 1,
+     "cara": "contento",
+     "pose": "brazos"
+    }
+   ]
+  },
+  {
+   "set": "aula",
+   "say": "Dos profesores, Eric Anderson y Duncan Simester, hicieron algo que casi nadie se atreve a hacer: experimentar con una tienda real, con clientes reales. Trabajaron con una empresa que vendía ropa de mujer por catálogo.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -6,
+      1.8,
+      3
+     ],
+     "mira": [
+      -3.9,
+      1.4,
+      -4.5
+     ],
+     "fov": 34
+    },
+    {
+     "at": 1,
+     "pos": [
+      0,
+      2.2,
+      3.2
+     ],
+     "mira": [
+      0,
+      2.6,
+      -5.7
+     ],
+     "fov": 42
+    }
+   ],
+   "mus": "menor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "sofia",
+     "p": [
+      -3.9,
+      -4.5
+     ],
+     "mira": 1,
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "habla": true
+      },
+      {
+       "s": 0,
+       "at": 0.5,
+       "pose": "senala"
+      },
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "sostiene",
+       "obj": "recibo",
+       "habla": false
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "EXPERIMENTO DE CAMPO",
+    "lineas": [
+     {
+      "t": "TIENDA REAL · CLIENTES REALES",
+      "s": 0,
+      "at": 0.6,
+      "tam": 52
+     },
+     {
+      "t": "ROPA POR CATÁLOGO",
+      "s": 1,
+      "at": 0.4,
+      "color": "ambar"
+     }
+    ]
+   }
+  },
+  {
+   "set": "aula",
+   "say": "Imprimieron versiones distintas del mismo catálogo. La misma prenda en todas. Lo único que cambiaba era el precio: cuarenta y cuatro dólares, cuarenta y nueve… o cincuenta y cuatro.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      0,
+      2.6,
+      4.5
+     ],
+     "mira": [
+      0,
+      2.7,
+      -5.7
+     ],
+     "fov": 46
+    },
+    {
+     "at": 1,
+     "pos": [
+      0.4,
+      2.4,
+      0.2
+     ],
+     "mira": [
+      0,
+      2.6,
+      -5.7
+     ],
+     "fov": 44
+    }
+   ],
+   "mus": "foso",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      3.0,
+      -2.2
+     ],
+     "mira": -1,
+     "cara": "curioso",
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.4,
+       "pose": "senala",
+       "cara": "sorpresa"
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "LA MISMA PRENDA, TRES PRECIOS"
+   },
+   "precios": [
+    {
+     "t": "$44",
+     "x": -3.2,
+     "y": 3.0,
+     "z": -5.2,
+     "s": 2,
+     "at": 0.4,
+     "tam": 0.8
+    },
+    {
+     "t": "$49",
+     "x": 0,
+     "y": 3.0,
+     "z": -5.2,
+     "s": 2,
+     "at": 0.65,
+     "tam": 0.8,
+     "color": "ambar"
+    },
+    {
+     "t": "$54",
+     "x": 3.2,
+     "y": 3.0,
+     "z": -5.2,
+     "s": 2,
+     "at": 0.9,
+     "tam": 0.8
+    }
+   ]
+  },
+  {
+   "set": "aula",
+   "say": "Si los clientes fueran calculadoras, el precio más bajo vendería más. No pasó eso. Con cuarenta y cuatro y con cincuenta y cuatro dólares, la demanda fue casi idéntica. Y con cuarenta y nueve… se vendió bastante más.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -2,
+      2.0,
+      2.5
+     ],
+     "mira": [
+      0,
+      2.6,
+      -5.7
+     ],
+     "fov": 42
+    },
+    {
+     "at": 0.5,
+     "pos": [
+      2.5,
+      2.2,
+      1.0
+     ],
+     "mira": [
+      0,
+      2.6,
+      -5.7
+     ],
+     "fov": 42
+    },
+    {
+     "at": 1,
+     "pos": [
+      0.8,
+      2.4,
+      -1.2
+     ],
+     "mira": [
+      0.3,
+      2.6,
+      -5.7
+     ],
+     "fov": 40
+    }
+   ],
+   "mus": "foso",
+   "nivel": 0.7,
+   "actores": [
+    {
+     "id": "sofia",
+     "p": [
+      -4.4,
+      -4.6
+     ],
+     "mira": 1,
+     "cara": "neutral",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "cara": "preocupado"
+      },
+      {
+       "s": 2,
+       "at": 0.2,
+       "pose": "senala",
+       "cara": "neutral"
+      },
+      {
+       "s": 3,
+       "at": 0.4,
+       "pose": "sorpresa",
+       "cara": "feliz"
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "¿CUÁNTO SE VENDIÓ?",
+    "nota": "ESQUEMA ILUSTRATIVO · NO A ESCALA",
+    "barras": [
+     {
+      "l": "$44",
+      "v": 1.0,
+      "s": 2,
+      "at": 0.3
+     },
+     {
+      "l": "$49",
+      "v": 1.4,
+      "hl": true,
+      "s": 3,
+      "at": 0.3,
+      "t": "MÁS VENTAS"
+     },
+     {
+      "l": "$54",
+      "v": 1.0,
+      "s": 2,
+      "at": 0.6
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 3,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "set": "tienda",
+   "say": "Piénsalo otra vez. Subir el precio cinco dólares, de cuarenta y cuatro a cuarenta y nueve, hizo que más gente comprara. El nueve no solo parecía más barato. Parecía una oferta.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      3.5,
+      1.6,
+      4.5
+     ],
+     "mira": [
+      -1.5,
+      1.3,
+      0.3
+     ],
+     "fov": 36
+    },
+    {
+     "at": 1,
+     "pos": [
+      0.6,
+      1.45,
+      2.6
+     ],
+     "mira": [
+      -1.6,
+      1.4,
+      0.2
+     ],
+     "fov": 28
+    }
+   ],
+   "ambiente": "interior",
+   "mus": "foso",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      -1.4,
+      0.6
+     ],
+     "mira": -1,
+     "cara": "curioso",
+     "pose": "sostiene",
+     "obj": "$49",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.4,
+       "pose": "sorpresa",
+       "cara": "sorpresa",
+       "obj": null
+      },
+      {
+       "s": 2,
+       "at": 0.2,
+       "pose": "piensa",
+       "cara": "reflexion"
+      },
+      {
+       "s": 3,
+       "at": 0.2,
+       "pose": "senala",
+       "cara": "contento"
+      }
+     ]
+    }
+   ],
+   "precios": [
+    {
+     "t": "$44",
+     "x": -2.6,
+     "y": 2.3,
+     "z": -0.8,
+     "s": 0,
+     "at": 0.6,
+     "tam": 0.5,
+     "tacha": {
+      "s": 1,
+      "at": 0.3
+     }
+    },
+    {
+     "t": "$49",
+     "x": -2.6,
+     "y": 1.6,
+     "z": -0.8,
+     "s": 1,
+     "at": 0.2,
+     "tam": 0.5,
+     "color": "ambar"
+    }
+   ]
+  },
+  {
+   "set": "aula",
+   "say": "Los autores repitieron la prueba en tres experimentos de campo. En los tres, el final en nueve aumentó las ventas. Y el efecto fue más fuerte en los productos nuevos: los que el cliente no conocía de antes.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      5.5,
+      2.2,
+      3.5
+     ],
+     "mira": [
+      0,
+      2.3,
+      -5
+     ],
+     "fov": 42
+    },
+    {
+     "at": 1,
+     "pos": [
+      0,
+      2.3,
+      2.8
+     ],
+     "mira": [
+      0,
+      2.6,
+      -5.7
+     ],
+     "fov": 42
+    }
+   ],
+   "mus": "menor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "sofia",
+     "p": [
+      -3.9,
+      -4.5
+     ],
+     "mira": 1,
+     "cara": "contento",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "senala"
+      },
+      {
+       "s": 2,
+       "at": 0.3,
+       "pose": "brazos",
+       "cara": "feliz"
+      }
+     ]
+    },
+    {
+     "id": "beto",
+     "p": [
+      2.8,
+      -2.0
+     ],
+     "mira": -1,
+     "cara": "curioso",
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.5,
+       "pose": "piensa"
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "3 EXPERIMENTOS DE CAMPO",
+    "lineas": [
+     {
+      "t": "EXPERIMENTO 1 ✓",
+      "s": 1,
+      "at": 0.15,
+      "tam": 54,
+      "alto": 76,
+      "color": "verde"
+     },
+     {
+      "t": "EXPERIMENTO 2 ✓",
+      "s": 1,
+      "at": 0.4,
+      "tam": 54,
+      "alto": 76,
+      "color": "verde"
+     },
+     {
+      "t": "EXPERIMENTO 3 ✓",
+      "s": 1,
+      "at": 0.65,
+      "tam": 54,
+      "alto": 76,
+      "color": "verde"
+     },
+     {
+      "t": "MÁS FUERTE EN PRODUCTOS NUEVOS",
+      "s": 2,
+      "at": 0.3,
+      "tam": 46,
+      "alto": 76,
+      "color": "ambar"
+     }
+    ]
+   }
+  },
+  {
+   "set": "tienda",
+   "say": "Y tiene sentido. Cuando no sabes cuánto debería costar algo, buscas pistas. Y el nueve es una pista que grita: esto está rebajado. Es como si alguien ya hubiera hecho las cuentas por ti.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -0.5,
+      1.7,
+      5.5
+     ],
+     "mira": [
+      -3.5,
+      1.6,
+      -1
+     ],
+     "fov": 36
+    },
+    {
+     "at": 1,
+     "pos": [
+      -1.2,
+      1.5,
+      2.6
+     ],
+     "mira": [
+      -3.6,
+      1.7,
+      -1.2
+     ],
+     "fov": 32
+    }
+   ],
+   "ambiente": "interior",
+   "mus": "menor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "ana",
+     "p": [
+      -1.6,
+      -2.4
+     ],
+     "mira": -1,
+     "cara": "curioso",
+     "ruta": [
+      {
+       "s": 0,
+       "at": 0.0,
+       "a": [
+        -1.8,
+        0.2
+       ],
+       "dur": 3.0
+      }
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "piensa",
+       "cara": "reflexion"
+      },
+      {
+       "s": 2,
+       "at": 0.3,
+       "pose": "senala",
+       "cara": "sorpresa"
+      }
+     ]
+    }
+   ],
+   "precios": [
+    {
+     "t": "$199",
+     "x": -2.8,
+     "y": 2.2,
+     "z": -1.4,
+     "s": 2,
+     "at": 0.35,
+     "tam": 0.6,
+     "color": "rojo"
+    },
+    {
+     "t": "REBAJA",
+     "x": -2.8,
+     "y": 1.5,
+     "z": -2.6,
+     "s": 2,
+     "at": 0.6,
+     "tam": 0.45,
+     "color": "ambar"
+    }
+   ]
+  },
+  {
+   "set": "tienda",
+   "say": "Y casi nunca sabemos cuánto cuesta algo. En estudios con compradores de supermercado, por lo general no más de la mitad podía recordar el precio de productos que acababa de comprar.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      6.5,
+      2.4,
+      4.5
+     ],
+     "mira": [
+      1.5,
+      1.2,
+      0.5
+     ],
+     "fov": 38
+    },
+    {
+     "at": 1,
+     "pos": [
+      4.2,
+      1.6,
+      3.6
+     ],
+     "mira": [
+      2.4,
+      1.3,
+      1.5
+     ],
+     "fov": 30
+    }
+   ],
+   "ambiente": "interior",
+   "mus": "menor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      1.4,
+      2.4
+     ],
+     "mira": 1,
+     "cara": "neutral",
+     "pose": "paga",
+     "obj": "recibo",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.4,
+       "pose": "piensa",
+       "cara": "preocupado",
+       "obj": null
+      }
+     ]
+    },
+    {
+     "id": "lupita",
+     "p": [
+      3.6,
+      0.1
+     ],
+     "mira": -1,
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.3,
+       "habla": true
+      },
+      {
+       "s": 1,
+       "at": 0.1,
+       "habla": false
+      }
+     ]
+    }
+   ],
+   "contador": {
+    "de": 0,
+    "a": 50,
+    "suf": "%",
+    "s": 1,
+    "at": 0.45,
+    "dur": 2.5,
+    "l": "COMO MÁXIMO RECORDABA EL PRECIO, POR LO GENERAL"
+   },
+   "sfx": [
+    {
+     "k": "caja",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "set": "tienda",
+   "say": "Capítulo tres. El dígito de la izquierda.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      7,
+      2.8,
+      5
+     ],
+     "mira": [
+      -2,
+      1.6,
+      -2
+     ],
+     "fov": 40
+    },
+    {
+     "at": 1,
+     "pos": [
+      3.5,
+      1.9,
+      3.5
+     ],
+     "mira": [
+      -2.5,
+      1.7,
+      -1
+     ],
+     "fov": 36
+    }
+   ],
+   "tipo": "capitulo",
+   "cap": 3,
+   "cap_titulo": "EL DÍGITO\nDE LA IZQUIERDA",
+   "ambiente": "interior",
+   "mus": "foso",
+   "nivel": 0.6,
+   "precios": [
+    {
+     "t": "$2.99",
+     "x": -2.7,
+     "y": 1.9,
+     "z": -0.8,
+     "s": 0,
+     "at": 0.3,
+     "tam": 0.5
+    }
+   ]
+  },
+  {
+   "set": "aula",
+   "say": "¿Por qué funciona? Los investigadores Manoj Thomas y Vicki Morwitz lo estudiaron en dos mil cinco y le dieron nombre: el efecto del dígito izquierdo.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -5.5,
+      1.7,
+      2.5
+     ],
+     "mira": [
+      -3.9,
+      1.5,
+      -4.5
+     ],
+     "fov": 32
+    },
+    {
+     "at": 1,
+     "pos": [
+      0,
+      2.3,
+      3.0
+     ],
+     "mira": [
+      0,
+      2.6,
+      -5.7
+     ],
+     "fov": 42
+    }
+   ],
+   "mus": "menor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "sofia",
+     "p": [
+      -3.9,
+      -4.5
+     ],
+     "mira": 1,
+     "cara": "curioso",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "habla": true,
+       "pose": "piensa"
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "habla": false,
+       "pose": "senala",
+       "cara": "feliz"
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "EL EFECTO DEL DÍGITO IZQUIERDO",
+    "tituloS": 1,
+    "tituloAt": 0.6,
+    "lineas": [
+     {
+      "t": "THOMAS Y MORWITZ · 2005",
+      "s": 1,
+      "at": 0.25,
+      "tam": 52,
+      "color": "ambar"
+     }
+    ]
+   }
+  },
+  {
+   "set": "aula",
+   "say": "Leemos los números de izquierda a derecha, y el primero pesa más de lo que debería. Dos noventa y nueve empieza con dos. Tres pesos empieza con tres. La diferencia es un centavo… pero se siente como un escalón completo.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      0,
+      2.4,
+      3.5
+     ],
+     "mira": [
+      0,
+      2.7,
+      -5.7
+     ],
+     "fov": 44
+    },
+    {
+     "at": 1,
+     "pos": [
+      0.2,
+      2.6,
+      -0.8
+     ],
+     "mira": [
+      0,
+      2.7,
+      -5.7
+     ],
+     "fov": 44
+    }
+   ],
+   "mus": "foso",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      3.4,
+      -2.6
+     ],
+     "mira": -1,
+     "cara": "curioso",
+     "acc": [
+      {
+       "s": 3,
+       "at": 0.2,
+       "pose": "sorpresa",
+       "cara": "sorpresa"
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "SE LEE DE IZQUIERDA A DERECHA",
+    "lineas": [
+     {
+      "t": "2.99",
+      "s": 1,
+      "at": 0.2,
+      "tam": 140,
+      "color": "verde"
+     },
+     {
+      "t": "3.00",
+      "s": 2,
+      "at": 0.2,
+      "tam": 140,
+      "color": "rojo"
+     }
+    ]
+   }
+  },
+  {
+   "set": "tienda",
+   "say": "Pero ojo: su estudio encontró que esto no pasa siempre. El efecto aparece sobre todo cuando quitar ese centavo cambia el primer dígito, y cuando el precio está cerca del que usamos para comparar. Si el primer número no cambia, el truco pierde casi toda su fuerza.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      1.2,
+      1.8,
+      4.5
+     ],
+     "mira": [
+      -2.4,
+      1.7,
+      -0.8
+     ],
+     "fov": 34
+    },
+    {
+     "at": 0.55,
+     "pos": [
+      -0.4,
+      1.6,
+      2.6
+     ],
+     "mira": [
+      -2.6,
+      1.7,
+      -0.9
+     ],
+     "fov": 30
+    },
+    {
+     "at": 1,
+     "pos": [
+      1.8,
+      1.5,
+      3.2
+     ],
+     "mira": [
+      -1.4,
+      1.3,
+      0.3
+     ],
+     "fov": 32
+    }
+   ],
+   "ambiente": "interior",
+   "mus": "menor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      -1.3,
+      0.7
+     ],
+     "mira": -1,
+     "cara": "curioso",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.2,
+       "pose": "senala"
+      },
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "piensa",
+       "cara": "reflexion"
+      },
+      {
+       "s": 2,
+       "at": 0.4,
+       "pose": "brazos",
+       "cara": "contento"
+      }
+     ]
+    }
+   ],
+   "precios": [
+    {
+     "t": "$3.00",
+     "x": -2.7,
+     "y": 2.4,
+     "z": -1.2,
+     "s": 1,
+     "at": 0.1,
+     "tam": 0.48,
+     "color": "rojo"
+    },
+    {
+     "t": "$2.99",
+     "x": -2.7,
+     "y": 1.75,
+     "z": -1.2,
+     "s": 1,
+     "at": 0.3,
+     "tam": 0.48,
+     "color": "verde"
+    },
+    {
+     "t": "$4.60",
+     "x": -2.7,
+     "y": 2.4,
+     "z": -2.7,
+     "s": 2,
+     "at": 0.1,
+     "tam": 0.48
+    },
+    {
+     "t": "$4.59",
+     "x": -2.7,
+     "y": 1.75,
+     "z": -2.7,
+     "s": 2,
+     "at": 0.3,
+     "tam": 0.48
+    }
+   ]
+  },
+  {
+   "set": "calle",
+   "say": "Y esto no solo pasa con cosas baratas. Pasa hasta con autos. Un estudio de Nicola Lacetera, Devin Pope y Justin Sydnor revisó más de veintidós millones de ventas de autos usados en subastas.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      30,
+      3.5,
+      6
+     ],
+     "mira": [
+      13,
+      1.0,
+      -3.4
+     ],
+     "fov": 36
+    },
+    {
+     "at": 1,
+     "pos": [
+      17.5,
+      1.6,
+      1.8
+     ],
+     "mira": [
+      13,
+      0.9,
+      -3.4
+     ],
+     "fov": 32
+    }
+   ],
+   "ambiente": "ciudad",
+   "mus": "foso",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "rogelio",
+     "p": [
+      9.4,
+      -5.4
+     ],
+     "mira": 1,
+     "cara": "contento",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.4,
+       "pose": "senala"
+      }
+     ]
+    }
+   ],
+   "contador": {
+    "de": 0,
+    "a": 22,
+    "pre": "+",
+    "suf": " MILLONES",
+    "s": 2,
+    "at": 0.4,
+    "dur": 2.5,
+    "l": "VENTAS DE AUTOS USADOS ANALIZADAS"
+   },
+   "sfx": [
+    {
+     "k": "pasos",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "set": "calle",
+   "say": "Encontraron que cada vez que el odómetro cruza un múltiplo de diez mil millas, el precio cae de golpe: entre ciento cincuenta y doscientos dólares, por cruzar una sola cifra redonda.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      8,
+      1.3,
+      0.5
+     ],
+     "mira": [
+      13,
+      1.0,
+      -3.4
+     ],
+     "fov": 34
+    },
+    {
+     "at": 1,
+     "pos": [
+      15.5,
+      2.6,
+      2.8
+     ],
+     "mira": [
+      13,
+      1.1,
+      -3.4
+     ],
+     "fov": 40
+    }
+   ],
+   "ambiente": "ciudad",
+   "mus": "foso",
+   "nivel": 0.7,
+   "precios": [
+    {
+     "t": "79,999 MI",
+     "x": 13,
+     "y": 2.3,
+     "z": -3.4,
+     "s": 0,
+     "at": 0.3,
+     "tam": 0.55,
+     "color": "verde",
+     "hasta": {
+      "s": 0,
+      "at": 0.85
+     }
+    },
+    {
+     "t": "80,000 MI",
+     "x": 13,
+     "y": 2.3,
+     "z": -3.4,
+     "s": 0,
+     "at": 0.9,
+     "tam": 0.55,
+     "color": "rojo"
+    }
+   ],
+   "contador": {
+    "de": 0,
+    "a": 200,
+    "pre": "−$",
+    "s": 0,
+    "at": 0.6,
+    "dur": 2.2,
+    "l": "CAÍDA EN CADA MÚLTIPLO DE 10,000 MILLAS (HASTA)",
+    "color": "#ff8a7a"
+   },
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.9,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "set": "calle",
+   "say": "Los autos con entre setenta y nueve mil novecientas y setenta y nueve mil novecientas noventa y nueve millas se vendieron, en promedio, unos doscientos diez dólares más caros que los que apenas pasaban de ochenta mil. Contra los que tenían cien millas menos, la diferencia fue de apenas diez dólares.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      6,
+      4.5,
+      4
+     ],
+     "mira": [
+      18,
+      0.8,
+      0
+     ],
+     "fov": 42
+    },
+    {
+     "at": 0.6,
+     "pos": [
+      18.5,
+      1.5,
+      -1.2
+     ],
+     "mira": [
+      13,
+      1.0,
+      -3.4
+     ],
+     "fov": 34
+    },
+    {
+     "at": 1,
+     "pos": [
+      20,
+      1.6,
+      0.5
+     ],
+     "mira": [
+      24,
+      1.0,
+      3.4
+     ],
+     "fov": 34
+    }
+   ],
+   "ambiente": "ciudad",
+   "mus": "foso",
+   "nivel": 0.6,
+   "precios": [
+    {
+     "t": "79,999 MI",
+     "x": 13,
+     "y": 2.4,
+     "z": -3.4,
+     "s": 0,
+     "at": 0.2,
+     "tam": 0.5,
+     "color": "verde"
+    },
+    {
+     "t": "80,000 MI",
+     "x": 24,
+     "y": 2.4,
+     "z": 3.4,
+     "s": 0,
+     "at": 0.6,
+     "tam": 0.5,
+     "color": "rojo"
+    },
+    {
+     "t": "+$210",
+     "x": 13,
+     "y": 3.2,
+     "z": -3.4,
+     "s": 0,
+     "at": 0.85,
+     "tam": 0.45,
+     "color": "ambar"
+    },
+    {
+     "t": "79,899 MI",
+     "x": 24,
+     "y": 3.2,
+     "z": 3.4,
+     "s": 1,
+     "at": 0.3,
+     "tam": 0.45
+    }
+   ]
+  },
+  {
+   "set": "calle",
+   "say": "Son compradores profesionales, en subastas, moviendo miles de dólares. Y aun así, el primer número les gana. Imagínate a nosotros, en una tienda, con prisa y en plena temporada de regalos.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      3,
+      1.5,
+      -3.6
+     ],
+     "mira": [
+      -1,
+      1.3,
+      -7.4
+     ],
+     "fov": 30
+    },
+    {
+     "at": 1,
+     "pos": [
+      -4,
+      2.5,
+      -1.2
+     ],
+     "mira": [
+      0,
+      1.8,
+      -9
+     ],
+     "fov": 38
+    }
+   ],
+   "ambiente": "ciudad",
+   "mus": "menor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      -0.6,
+      -7.3
+     ],
+     "mira": -1,
+     "cara": "reflexion",
+     "pose": "piensa",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.4,
+       "cara": "sorpresa",
+       "pose": "sorpresa"
+      },
+      {
+       "s": 2,
+       "at": 0.4,
+       "cara": "preocupado",
+       "pose": "brazos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "calle",
+   "say": "Capítulo cuatro. Cuando el precio redondo gana.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -14,
+      5,
+      2
+     ],
+     "mira": [
+      0,
+      2.5,
+      -10
+     ],
+     "fov": 42
+    },
+    {
+     "at": 1,
+     "pos": [
+      -6,
+      2.2,
+      -2
+     ],
+     "mira": [
+      0,
+      2.4,
+      -11
+     ],
+     "fov": 36
+    }
+   ],
+   "tipo": "capitulo",
+   "cap": 4,
+   "cap_titulo": "CUANDO EL PRECIO\nREDONDO GANA",
+   "ambiente": "ciudad",
+   "mus": "menor",
+   "nivel": 0.6,
+   "precios": [
+    {
+     "t": "$100",
+     "x": 0.4,
+     "y": 2.4,
+     "z": -9.5,
+     "s": 0,
+     "at": 0.3,
+     "tam": 0.8,
+     "color": "ambar"
+    }
+   ]
+  },
+  {
+   "set": "tienda",
+   "say": "Ahora viene la parte que casi nadie cuenta. Si el nueve fuera magia, todo terminaría en nueve. Y no es así. A veces, lo que vende es justo lo contrario: un número redondo y limpio.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -4.5,
+      2.6,
+      5.5
+     ],
+     "mira": [
+      0,
+      1.5,
+      0
+     ],
+     "fov": 40
+    },
+    {
+     "at": 1,
+     "pos": [
+      0.5,
+      1.6,
+      4.6
+     ],
+     "mira": [
+      -2.4,
+      1.5,
+      -0.8
+     ],
+     "fov": 32
+    }
+   ],
+   "ambiente": "interior",
+   "mus": "menor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "ana",
+     "p": [
+      -1.4,
+      0.8
+     ],
+     "mira": -1,
+     "cara": "curioso",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "piensa"
+      },
+      {
+       "s": 3,
+       "at": 0.3,
+       "pose": "senala",
+       "cara": "feliz"
+      }
+     ]
+    }
+   ],
+   "precios": [
+    {
+     "t": "$99",
+     "x": -2.7,
+     "y": 2.2,
+     "z": -0.9,
+     "s": 1,
+     "at": 0.3,
+     "tam": 0.5,
+     "tacha": {
+      "s": 2,
+      "at": 0.3
+     }
+    },
+    {
+     "t": "$100",
+     "x": -2.7,
+     "y": 1.5,
+     "z": -0.9,
+     "s": 3,
+     "at": 0.4,
+     "tam": 0.5,
+     "color": "ambar"
+    }
+   ]
+  },
+  {
+   "set": "aula",
+   "say": "En dos mil quince, Monica Wadhwa y Kuangjie Zhang publicaron cinco estudios sobre esto. Su conclusión: un precio redondo, como cien dólares, invita a decidir con los sentimientos.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -5,
+      2.0,
+      3.0
+     ],
+     "mira": [
+      -2,
+      2.3,
+      -5.4
+     ],
+     "fov": 38
+    },
+    {
+     "at": 1,
+     "pos": [
+      0,
+      2.3,
+      2.8
+     ],
+     "mira": [
+      0,
+      2.6,
+      -5.7
+     ],
+     "fov": 42
+    }
+   ],
+   "mus": "mayor",
+   "nivel": 0.5,
+   "actores": [
+    {
+     "id": "sofia",
+     "p": [
+      -3.9,
+      -4.5
+     ],
+     "mira": 1,
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.15,
+       "habla": true,
+       "pose": "senala"
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "habla": false,
+       "pose": "brazos",
+       "cara": "contento"
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "WADHWA Y ZHANG · 2015",
+    "lineas": [
+     {
+      "t": "5 ESTUDIOS",
+      "s": 0,
+      "at": 0.7,
+      "tam": 60,
+      "color": "ambar"
+     },
+     {
+      "t": "$100 → SENTIMIENTOS",
+      "s": 1,
+      "at": 0.4,
+      "tam": 66
+     }
+    ]
+   }
+  },
+  {
+   "set": "aula",
+   "say": "En sus pruebas, la misma cámara se elegía más con precio redondo cuando era para unas vacaciones en familia. Y con un precio de centavos raros, como noventa y ocho dólares con setenta y seis, cuando era para un proyecto escolar.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      0,
+      2.4,
+      3.6
+     ],
+     "mira": [
+      0,
+      2.7,
+      -5.7
+     ],
+     "fov": 44
+    },
+    {
+     "at": 1,
+     "pos": [
+      -0.3,
+      2.5,
+      -0.6
+     ],
+     "mira": [
+      0,
+      2.7,
+      -5.7
+     ],
+     "fov": 44
+    }
+   ],
+   "mus": "mayor",
+   "nivel": 0.5,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      3.3,
+      -2.4
+     ],
+     "mira": -1,
+     "cara": "curioso",
+     "pose": "sostiene",
+     "obj": "celular",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.4,
+       "pose": "senala",
+       "obj": null
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "LA MISMA CÁMARA",
+    "barras": [],
+    "lineas": [
+     {
+      "t": "VACACIONES  →  $100.00",
+      "s": 0,
+      "at": 0.55,
+      "tam": 64,
+      "alto": 130,
+      "color": "ambar"
+     },
+     {
+      "t": "TAREA ESCOLAR  →  $98.76",
+      "s": 1,
+      "at": 0.55,
+      "tam": 64,
+      "alto": 130,
+      "color": "verde"
+     }
+    ]
+   }
+  },
+  {
+   "set": "tienda",
+   "say": "Cuando compras por emoción, el redondo se siente correcto. Cuando compras por razón, un número exacto parece más calculado. Por eso los autores sugieren precios redondos para viajes, ropa o bolsas… y no redondos para cosas prácticas, como aparatos o pasta de dientes.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      6,
+      1.9,
+      4.5
+     ],
+     "mira": [
+      1,
+      1.4,
+      -2
+     ],
+     "fov": 38
+    },
+    {
+     "at": 0.5,
+     "pos": [
+      2.5,
+      1.6,
+      3.5
+     ],
+     "mira": [
+      -2,
+      1.6,
+      -1
+     ],
+     "fov": 34
+    },
+    {
+     "at": 1,
+     "pos": [
+      -0.5,
+      2.6,
+      4.8
+     ],
+     "mira": [
+      -4.8,
+      1.2,
+      -1.5
+     ],
+     "fov": 40
+    }
+   ],
+   "ambiente": "interior",
+   "mus": "mayor",
+   "nivel": 0.5,
+   "actores": [
+    {
+     "id": "ana",
+     "p": [
+      -1.2,
+      1.2
+     ],
+     "mira": -1,
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.3,
+       "pose": "sostiene",
+       "obj": "$500"
+      },
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "piensa",
+       "cara": "reflexion",
+       "obj": null
+      },
+      {
+       "s": 2,
+       "at": 0.5,
+       "pose": "senala",
+       "cara": "contento"
+      }
+     ]
+    }
+   ],
+   "precios": [
+    {
+     "t": "$500",
+     "x": -2.7,
+     "y": 2.3,
+     "z": -1.0,
+     "s": 2,
+     "at": 0.4,
+     "tam": 0.5,
+     "color": "ambar"
+    },
+    {
+     "t": "$37.90",
+     "x": -2.7,
+     "y": 1.6,
+     "z": -2.4,
+     "s": 2,
+     "at": 0.75,
+     "tam": 0.5,
+     "color": "verde"
+    }
+   ]
+  },
+  {
+   "set": "calle",
+   "say": "Y hay otro dato incómodo. Schindler encontró, en dos mil uno, que al comparar tiendas, un precio terminado en noventa y nueve tenía menos probabilidad que otros de estar entre los precios más bajos de ese producto. O sea: el nueve parece oferta… pero no garantiza que lo sea.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -12,
+      2.2,
+      -2.5
+     ],
+     "mira": [
+      -2,
+      1.6,
+      -9
+     ],
+     "fov": 36
+    },
+    {
+     "at": 0.6,
+     "pos": [
+      4,
+      1.7,
+      -3.5
+     ],
+     "mira": [
+      0,
+      2.0,
+      -9
+     ],
+     "fov": 32
+    },
+    {
+     "at": 1,
+     "pos": [
+      6,
+      2.0,
+      1.5
+     ],
+     "mira": [
+      2,
+      2.2,
+      10
+     ],
+     "fov": 36
+    }
+   ],
+   "ambiente": "ciudad",
+   "mus": "foso",
+   "nivel": 0.7,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      -6.5,
+      -7.0
+     ],
+     "mira": 1,
+     "cara": "curioso",
+     "ruta": [
+      {
+       "s": 0,
+       "at": 0.0,
+       "a": [
+        -1.2,
+        -7.1
+       ],
+       "dur": 5.0
+      }
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.6,
+       "pose": "piensa",
+       "cara": "reflexion"
+      },
+      {
+       "s": 2,
+       "at": 0.1,
+       "pose": "sorpresa",
+       "cara": "sorpresa"
+      },
+      {
+       "s": 2,
+       "at": 0.6,
+       "pose": "brazos",
+       "cara": "preocupado"
+      }
+     ]
+    }
+   ],
+   "precios": [
+    {
+     "t": "$99",
+     "x": 0.4,
+     "y": 2.4,
+     "z": -9.5,
+     "s": 1,
+     "at": 0.3,
+     "tam": 0.7,
+     "color": "nar"
+    },
+    {
+     "t": "$95",
+     "x": 2.2,
+     "y": 2.4,
+     "z": 9.6,
+     "s": 2,
+     "at": 0.4,
+     "tam": 0.7,
+     "color": "verde"
+    }
+   ]
+  },
+  {
+   "set": "tienda",
+   "say": "Capítulo cinco. Cómo ganarle a tu propio cerebro.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -2,
+      3.2,
+      5.5
+     ],
+     "mira": [
+      2.5,
+      1.3,
+      1
+     ],
+     "fov": 42
+    },
+    {
+     "at": 1,
+     "pos": [
+      1,
+      1.9,
+      4.6
+     ],
+     "mira": [
+      2.6,
+      1.3,
+      1.2
+     ],
+     "fov": 34
+    }
+   ],
+   "tipo": "capitulo",
+   "cap": 5,
+   "cap_titulo": "CÓMO GANARLE\nA TU CEREBRO",
+   "ambiente": "interior",
+   "mus": "mayor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "lupita",
+     "p": [
+      3.6,
+      0.1
+     ],
+     "mira": -1,
+     "cara": "feliz",
+     "pose": "saluda"
+    }
+   ]
+  },
+  {
+   "set": "tienda",
+   "say": "Entonces, ¿qué haces este diciembre? Primero: redondea hacia arriba. Si ves noventa y nueve, lee cien. Si ves cuatrocientos noventa y nueve, lee quinientos. Te toma un segundo y cambia cómo se siente la compra.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      1.5,
+      1.7,
+      4.8
+     ],
+     "mira": [
+      -1.8,
+      1.4,
+      0.4
+     ],
+     "fov": 34
+    },
+    {
+     "at": 1,
+     "pos": [
+      -0.2,
+      1.5,
+      3.0
+     ],
+     "mira": [
+      -2.2,
+      1.6,
+      -0.6
+     ],
+     "fov": 30
+    }
+   ],
+   "ambiente": "interior",
+   "mus": "mayor",
+   "nivel": 0.5,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      -1.3,
+      0.7
+     ],
+     "mira": -1,
+     "cara": "contento",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "senala"
+      },
+      {
+       "s": 2,
+       "at": 0.4,
+       "pose": "sostiene",
+       "obj": "$100"
+      },
+      {
+       "s": 3,
+       "at": 0.4,
+       "obj": "$500"
+      },
+      {
+       "s": 4,
+       "at": 0.3,
+       "pose": "brazos",
+       "cara": "feliz",
+       "obj": null
+      }
+     ]
+    }
+   ],
+   "precios": [
+    {
+     "t": "$99",
+     "x": -2.7,
+     "y": 2.2,
+     "z": -0.9,
+     "s": 2,
+     "at": 0.2,
+     "tam": 0.48,
+     "tacha": {
+      "s": 2,
+      "at": 0.55
+     }
+    },
+    {
+     "t": "$499",
+     "x": -2.7,
+     "y": 1.55,
+     "z": -0.9,
+     "s": 3,
+     "at": 0.2,
+     "tam": 0.48,
+     "tacha": {
+      "s": 3,
+      "at": 0.55
+     }
+    }
+   ]
+  },
+  {
+   "set": "tienda",
+   "say": "Segundo: compara precios completos, no el primer número. Y si es algo que no conoces, desconfía más, porque ahí es donde el nueve funciona mejor.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -4.85,
+      1.8,
+      6.2
+     ],
+     "mira": [
+      -4.85,
+      1.4,
+      -2
+     ],
+     "fov": 36
+    },
+    {
+     "at": 1,
+     "pos": [
+      -4.85,
+      1.6,
+      3.6
+     ],
+     "mira": [
+      -4.85,
+      1.6,
+      -2.5
+     ],
+     "fov": 34
+    }
+   ],
+   "ambiente": "interior",
+   "mus": "mayor",
+   "nivel": 0.5,
+   "actores": [
+    {
+     "id": "ana",
+     "p": [
+      -4.9,
+      2.4
+     ],
+     "mira": 1,
+     "cara": "curioso",
+     "ruta": [
+      {
+       "s": 0,
+       "at": 0.0,
+       "a": [
+        -4.9,
+        -0.4
+       ],
+       "dur": 3.2
+      }
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "piensa",
+       "cara": "reflexion"
+      },
+      {
+       "s": 1,
+       "at": 0.7,
+       "pose": "senala",
+       "cara": "contento"
+      }
+     ]
+    }
+   ],
+   "precios": [
+    {
+     "t": "$249",
+     "x": -5.4,
+     "y": 2.35,
+     "z": -2.6,
+     "s": 0,
+     "at": 0.5,
+     "tam": 0.42
+    },
+    {
+     "t": "$239.90",
+     "x": -4.3,
+     "y": 2.35,
+     "z": -2.6,
+     "s": 0,
+     "at": 0.7,
+     "tam": 0.42,
+     "color": "verde"
+    }
+   ]
+  },
+  {
+   "set": "calle",
+   "say": "Tercero: pregúntate si estás comprando con la cabeza o con el corazón. Si es con el corazón, el precio redondo también está jugando contigo.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -2.5,
+      1.5,
+      -4.2
+     ],
+     "mira": [
+      0,
+      1.4,
+      -7.4
+     ],
+     "fov": 30
+    },
+    {
+     "at": 1,
+     "pos": [
+      2.5,
+      1.7,
+      -3.8
+     ],
+     "mira": [
+      0,
+      1.6,
+      -7.4
+     ],
+     "fov": 30
+    }
+   ],
+   "ambiente": "ciudad",
+   "mus": "mayor",
+   "nivel": 0.5,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      0,
+      -7.4
+     ],
+     "mira": -1,
+     "cara": "reflexion",
+     "pose": "piensa",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "cara": "contento",
+       "pose": "brazos"
+      }
+     ]
+    }
+   ],
+   "precios": [
+    {
+     "t": "$1,000",
+     "x": 0.2,
+     "y": 2.5,
+     "z": -9.5,
+     "s": 1,
+     "at": 0.2,
+     "tam": 0.6,
+     "color": "ambar"
+    }
+   ]
+  },
+  {
+   "set": "ciudad",
+   "say": "Como explica Schindler, hay un sistema dentro de nosotros que no es tan listo, casi primitivo. Y el efecto sigue funcionando aunque conozcas el truco. Él lo compara con un juego: conseguir un descuento nos hace sentir orgullosos, como compradores listos. No se trata de no caer nunca. Se trata de darte cuenta.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      20,
+      16,
+      -30
+     ],
+     "mira": [
+      0,
+      2,
+      0
+     ],
+     "fov": 44
+    },
+    {
+     "at": 1,
+     "pos": [
+      -60,
+      45,
+      70
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "mus": "mayor",
+   "nivel": 0.6,
+   "ciudad": {
+    "s": 0,
+    "at": 0.0,
+    "dur": 0.1
+   }
+  },
+  {
+   "set": "tienda",
+   "say": "Beto volvió a ver el letrero. Noventa y nueve pesos. Leyó cien. Y aun así lo compró… pero esta vez, porque quiso.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      5,
+      1.8,
+      5
+     ],
+     "mira": [
+      2.5,
+      1.3,
+      1.6
+     ],
+     "fov": 34
+    },
+    {
+     "at": 1,
+     "pos": [
+      3.2,
+      1.5,
+      3.8
+     ],
+     "mira": [
+      2.2,
+      1.3,
+      2.0
+     ],
+     "fov": 28
+    }
+   ],
+   "ambiente": "interior",
+   "mus": "mayor",
+   "nivel": 0.7,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      -0.5,
+      3.6
+     ],
+     "mira": 1,
+     "cara": "neutral",
+     "ruta": [
+      {
+       "s": 0,
+       "at": 0.0,
+       "a": [
+        1.9,
+        2.3
+       ],
+       "dur": 2.4
+      }
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "sostiene",
+       "obj": "$99",
+       "cara": "curioso"
+      },
+      {
+       "s": 2,
+       "at": 0.4,
+       "pose": "piensa",
+       "cara": "reflexion",
+       "obj": null
+      },
+      {
+       "s": 3,
+       "at": 0.2,
+       "pose": "paga",
+       "obj": "recibo",
+       "cara": "feliz"
+      }
+     ]
+    },
+    {
+     "id": "lupita",
+     "p": [
+      3.6,
+      0.1
+     ],
+     "mira": -1,
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 3,
+       "at": 0.4,
+       "habla": true,
+       "pose": "sostiene",
+       "obj": "recibo"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "caja",
+     "s": 3,
+     "at": 0.55,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "set": "calle",
+   "say": "Y tú, ¿cuál fue la última compra que hiciste porque terminaba en nueve? Cuéntamelo en los comentarios. Y si quieres otra historia de cómo nos venden, mira nuestro video de por qué hay un OXXO en cada esquina.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      2.6,
+      1.6,
+      -2.4
+     ],
+     "mira": [
+      1.0,
+      1.6,
+      -9
+     ],
+     "fov": 30
+    },
+    {
+     "at": 1,
+     "pos": [
+      2.0,
+      3.2,
+      2.5
+     ],
+     "mira": [
+      0.6,
+      2.4,
+      -11
+     ],
+     "fov": 36
+    }
+   ],
+   "tipo": "cierre",
+   "q": "¿Qué compraste porque\nterminaba en 9?",
+   "ambiente": "ciudad",
+   "mus": "mayor",
+   "nivel": 0.8,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      1.2,
+      -7.6
+     ],
+     "mira": 1,
+     "cara": "feliz",
+     "pose": "saluda"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "titulo": "¿Por qué TODO cuesta $99? La trampa que tu cerebro no ve",
+  "intro": "Un peso de diferencia",
+  "descripcion": "¿$99 contra $100? Es un peso… y aun así uno se siente como ganga y el otro como gasto. En este documental de Impulso Real vemos de dónde salieron los precios que terminan en 9 (la leyenda de los cajeros y lo que sí está documentado), qué pasó cuando Anderson y Simester los pusieron a prueba con un catálogo real ($44, $49 y $54), por qué el «efecto del dígito izquierdo» mueve hasta el precio de los autos usados, y cuándo un precio redondo vende más. Al final: tres reglas para que no te gane el 9 esta Navidad.\n\nFuentes: Anderson y Simester (Quantitative Marketing and Economics, 2003; Chicago Booth Review), Thomas y Morwitz (Journal of Consumer Research, 2005), Lacetera, Pope y Sydnor (NBER, 2011), Wadhwa y Zhang (Journal of Consumer Research, 2015) y Robert Schindler (Fordham). Las barras del experimento del catálogo son un esquema ilustrativo, no las cifras publicadas. Escenas recreadas con animación. Video informativo, sin patrocinio.",
+  "hashtags": [
+   "#ImpulsoReal",
+   "#PsicologíaDelConsumidor",
+   "#Precios",
+   "#Dinero",
+   "#Documental"
+  ],
+  "etiquetas": [
+   "precios que terminan en 9",
+   "por qué los precios terminan en 99",
+   "precio psicológico",
+   "efecto dígito izquierdo",
+   "psicología del consumidor",
+   "trucos de venta",
+   "compras navideñas",
+   "neuromarketing",
+   "finanzas personales",
+   "documental en español",
+   "Impulso Real"
+  ]
+ },
+ "post": "¿$99 o $100? Es un peso… y tu cerebro los trata como dos mundos distintos. Hoy a las 7 p. m. estrenamos el documental: de dónde salió la trampa del 9, el experimento del catálogo y cuándo el precio redondo gana. ¿Cuál fue la última compra que hiciste porque terminaba en 9? 👇",
+ "hashtags": [
+  "#ImpulsoReal",
+  "#Precios",
+  "#PsicologíaDelConsumidor",
+  "#Dinero"
+ ],
+ "sources": [
+  "https://www.kellogg.northwestern.edu/academics-research/research/detail/2003/effects-of-9-price-endings-on-retail-sales-evidence/",
+  "https://www.chicagobooth.edu/review/yours-only-1999",
+  "https://ideas.repec.org/a/kap/qmktec/v1y2003i1p93-110.html",
+  "https://sciencedaily.com/releases/2005/06/050607030351.htm",
+  "https://ideas.repec.org/a/oup/jconrs/v32y2005i1p54-64.html",
+  "https://www.nber.org/digest/sep11/limited-attention-car-market",
+  "https://nber.org/papers/w17030",
+  "https://sciencedaily.com/releases/2015/01/150122084344.htm",
+  "https://now.fordham.edu/?p=14923"
+ ]
+}

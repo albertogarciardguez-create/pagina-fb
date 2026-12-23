@@ -561,7 +561,7 @@ def miniatura(pg, story, timing, out):
         return
     from PIL import Image
     t = max([timing["cuts"][m] + 0.9] + [x + 0.9 for x in timing["ev"][m]["titles"]])
-    papel = story.get("plantilla") == "papel" and story.get("thumb")
+    papel = story.get("plantilla") in ("papel", "cine25d") and story.get("thumb")
     if papel:  # en papel la miniatura lleva los carteles de "thumb" encima, a media escena (con todo ya armado)
         fin = timing["cuts"][m + 1] if m + 1 < len(timing["cuts"]) else timing["total"]
         t = timing["cuts"][m] + story.get("miniatura_t", 0.7) * (fin - timing["cuts"][m]); pg.evaluate("window.THUMB = true")
