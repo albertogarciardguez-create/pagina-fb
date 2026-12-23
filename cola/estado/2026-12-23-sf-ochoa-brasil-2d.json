@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1591219382752992",
+   "url": "https://www.facebook.com/reel/1591219382752992",
+   "programado": true,
+   "via": "windsor",
+   "fecha": "2026-12-23 09:15"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-23-sf-ochoa-brasil-2d.mp4",
- "actualizado": "2026-12-23 09:00"
+ "actualizado": "2026-12-23 09:15",
+ "estado": "completo"
 }
