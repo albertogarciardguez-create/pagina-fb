@@ -270,7 +270,7 @@ def srt(timing, path, cambios=None):
     for sc in timing["scenes"]:
         for s in sc["sents"]:
             txt = s["text"]
-            for a, b in (cambios or {}).items():  # números con letra → dígitos en los subtítulos
+            for a, b in sorted((cambios or {}).items(), key=lambda kv: -len(kv[0])):  # números con letra → dígitos (la frase más larga primero, como en pantalla)
                 txt = txt.replace(a, b)
             trozos = [txt]
             if len(txt) > 84:  # parte en comas para que no queden renglones larguísimos
