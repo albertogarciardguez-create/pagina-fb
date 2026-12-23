@@ -1,4 +1,13 @@
-{"default": "impulsofronterizo",
- "paginas": {"impulsofronterizo": {"nombre": "IMPULSO FRONTERIZO", "logo": null,
-   "facebook": "https://www.facebook.com/profile.php?id=61597730545673", "page_id": "61597730545673",
-   "windsor_cuenta": null, "nota": "Página separada de Impulso Real y Señor Fútbol (pedido de Alberto, 22 dic 2026). windsor_cuenta se llena cuando la página se conecte en Windsor."}}}
+{
+ "default": "impulsofronterizo",
+ "paginas": {
+  "impulsofronterizo": {
+   "nombre": "IMPULSO FRONTERIZO",
+   "logo": null,
+   "facebook": "https://www.facebook.com/profile.php?id=61597730545673",
+   "page_id": "61597730545673",
+   "windsor_cuenta": "1597061963481578",
+   "nota": "Página separada de Impulso Real y Señor Fútbol (pedido de Alberto, 22 dic 2026). windsor_cuenta se llena cuando la página se conecte en Windsor. 23 dic 2026: Alberto confirmó que es la página que en Facebook se llama «Pulso Fronterizo» (Windsor 1597061963481578; Meta: facebook.com/61597730545673)."
+  }
+ }
+}

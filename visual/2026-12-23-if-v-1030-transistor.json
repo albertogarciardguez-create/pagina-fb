@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-23-if-v-1030-transistor",
+ "pagina": "impulsofronterizo",
+ "formato": "G",
+ "categoria": "TECNOLOGÍA",
+ "titulo": "Hoy hace 79 años nació el <em>transistor</em>",
+ "sub": "El 23 de diciembre de 1947, en los Laboratorios Bell.",
+ "imagen": {
+  "comic": {
+   "fondo": [
+    "#1F3B57",
+    "#0B1A2A"
+   ],
+   "x": -700,
+   "gestos": [],
+   "graficos": [
+    {
+     "k": "numero",
+     "r": 0,
+     "x": 540,
+     "y": -1120,
+     "v": 1947,
+     "tam": 200,
+     "l": ""
+    }
+   ]
+  },
+  "t": 2.6,
+  "tipo": "ilustracion",
+  "recorte": [
+   24,
+   40,
+   1056,
+   1500
+  ],
+  "foco": [
+   0.5,
+   0.0
+  ]
+ },
+ "datos": [
+  {
+   "n": "×100",
+   "t": "amplificaba una señal hasta cien veces"
+  },
+  {
+   "n": "Germanio",
+   "t": "y dos contactos de oro: así era el primero"
+  },
+  {
+   "n": "1956",
+   "t": "Nobel de Física para Bardeen, Brattain y Shockley"
+  }
+ ],
+ "fuente": "Fuentes: Computer History Museum · Physics Today (AIP)",
+ "post": "Un 23 de diciembre como hoy, pero de 1947, nació la pieza que hace funcionar tu celular.\n\nEn los Laboratorios Bell, en Estados Unidos, John Bardeen y Walter Brattain les mostraron a sus jefes un aparato de apenas media pulgada: un trozo de germanio con dos contactos de oro que amplificaba una señal hasta cien veces. Era el primer transistor.\n\nEl dato curioso: William Shockley, su jefe de grupo, lo llamó «un magnífico regalo de Navidad». El mundo se enteró hasta el 30 de junio de 1948, y los tres compartieron el Nobel de Física de 1956.\n\nCasi todo lo electrónico que usas hoy desciende de ese invento.\n\nFuentes: Computer History Museum; Physics Today (AIP).",
+ "hashtags": [
+  "#Tecnología",
+  "#Historia",
+  "#Ciencia",
+  "#Transistor"
+ ],
+ "sources": [
+  "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/",
+  "https://physicstoday.aip.org/news/demonstration-of-the-transistor",
+  "verificado 2026-12-23 09:45 (Ciudad Juárez)"
+ ],
+ "puntaje_tema": 82,
+ "franja": "10:30 tecnología"
+}
