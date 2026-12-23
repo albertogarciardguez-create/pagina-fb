@@ -16,5 +16,15 @@
   "#CiudadJuárez",
   "#ElPaso"
  ],
- "sources": []
+ "sources": [],
+ "puntaje": {
+  "veracidad": 25,
+  "diseno": 15,
+  "originalidad": 12,
+  "relevancia": 14,
+  "titular": 9,
+  "interaccion": 9,
+  "marca": 5,
+  "total": 89
+ }
 }

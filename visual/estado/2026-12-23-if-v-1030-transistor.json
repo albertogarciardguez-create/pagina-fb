@@ -9,12 +9,13 @@
  "costo": 0,
  "via": "windsor facebook_organic 1597061963481578",
  "post_id": "1597061963481578_122102801559591018",
- "programado": true,
+ "programado": false,
  "verificado": true,
- "confirmado_en_lista": true,
+ "confirmado_en_lista": false,
  "fuentes": [
   "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/",
   "https://physicstoday.aip.org/news/demonstration-of-the-transistor"
  ],
- "error": null
+ "error": null,
+ "cancelado": "2026-12-23 10:10 (Juárez): borrada de la programación antes de publicarse; Alberto pidió rehacer con IF 2.0"
 }

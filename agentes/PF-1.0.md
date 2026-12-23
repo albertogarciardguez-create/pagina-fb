@@ -1,3 +1,5 @@
+> **RETIRADO el 23 dic 2026 (decisión de Alberto).** La página la opera ahora **Impulso Fronterizo 2.0** (`agentes/VISUAL-IMPULSO-FRONTERIZO.md`). No produzcas ni programes nada con esta guía; si te lanzó una tarea programada de Pulso Fronterizo, termina sin publicar y avisa que la tarea debe apagarse.
+
 # 🟦 PULSO FRONTERIZO 1.0 — guía del agente diario (desde el 15 dic 2026)
 
 **Medio:** Pulso Fronterizo · página de Facebook nueva · Cd. Juárez + El Paso.

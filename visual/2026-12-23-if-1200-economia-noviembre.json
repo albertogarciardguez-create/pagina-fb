@@ -37,5 +37,15 @@
  "sources": [
   "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/ioae/ioae2026_12.pdf",
   "https://elindependiente.mx/economia/2026/12/22/mexico-cierra-2026-con-crecimiento-moderado-servicios-al-frente-industria-desigual-y-riesgos-a-la-baja/"
- ]
+ ],
+ "puntaje": {
+  "veracidad": 25,
+  "diseno": 14,
+  "originalidad": 13,
+  "relevancia": 13,
+  "titular": 9,
+  "interaccion": 6,
+  "marca": 5,
+  "total": 85
+ }
 }

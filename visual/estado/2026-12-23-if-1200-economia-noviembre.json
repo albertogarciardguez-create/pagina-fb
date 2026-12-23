@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-23-if-1200-economia-noviembre",
+ "archivo": "docs/tarjetas/2026-12-23-if-1200-economia-noviembre.jpg",
+ "hora": "2026-12-23 12:00 (Ciudad Juárez)",
+ "utc": "2026-12-23T19:00:00Z",
+ "segmento": "Impulso Económico",
+ "plantilla": "economia",
+ "origen_imagen": "arte dibujado en código (barras)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122102827305591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 85,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/ioae/ioae2026_12.pdf",
+  "https://elindependiente.mx/economia/2026/12/22/mexico-cierra-2026-con-crecimiento-moderado-servicios-al-frente-industria-desigual-y-riesgos-a-la-baja/"
+ ],
+ "error": null
+}

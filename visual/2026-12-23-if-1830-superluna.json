@@ -21,5 +21,15 @@
  "sources": [
   "https://starwalk.space/es/news/full-moon-december",
   "https://www.nmas.com.mx/ciencia-tecnologia/astronomia/cuando-es-luna-llena-diciembre-2026-esta-noche-veras-ultima-superluna-fria-por-que-especial/"
- ]
+ ],
+ "puntaje": {
+  "veracidad": 25,
+  "diseno": 15,
+  "originalidad": 12,
+  "relevancia": 13,
+  "titular": 9,
+  "interaccion": 8,
+  "marca": 5,
+  "total": 87
+ }
 }

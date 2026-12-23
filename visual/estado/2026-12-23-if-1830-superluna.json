@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-23-if-1830-superluna",
+ "archivo": "docs/tarjetas/2026-12-23-if-1830-superluna.jpg",
+ "hora": "2026-12-23 18:30 (Ciudad Juárez)",
+ "utc": "2026-12-24T01:30:00Z",
+ "segmento": "Nuestra Frontera",
+ "plantilla": "general",
+ "origen_imagen": "arte dibujado en código (luna)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122102827491591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 87,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://starwalk.space/es/news/full-moon-december",
+  "https://www.nmas.com.mx/ciencia-tecnologia/astronomia/cuando-es-luna-llena-diciembre-2026-esta-noche-veras-ultima-superluna-fria-por-que-especial/"
+ ],
+ "error": null
+}
