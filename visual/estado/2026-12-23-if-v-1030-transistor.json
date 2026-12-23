@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-23-if-v-1030-transistor",
+ "archivo": "docs/tarjetas/2026-12-23-if-v-1030-transistor.jpg",
+ "hora": "2026-12-23 10:30 (Ciudad Juárez)",
+ "utc": "2026-12-23T17:30:00Z",
+ "categoria": "TECNOLOGÍA",
+ "formato": "G",
+ "origen_imagen": "ilustracion (motor de cómic)",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122102801559591018",
+ "programado": true,
+ "verificado": true,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/",
+  "https://physicstoday.aip.org/news/demonstration-of-the-transistor"
+ ],
+ "error": null
+}
