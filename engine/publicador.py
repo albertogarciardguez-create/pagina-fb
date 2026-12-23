@@ -28,9 +28,11 @@ import redes  # noqa: E402
 TZ = ZoneInfo("America/Ciudad_Juarez")
 MOTORES = {"reel": "engine/build.py", "diorama": "engine/build_diorama.py", "anime": "engine/build_anime.py", "largo": "engine/build_largo.py",
            "post": "engine/build_post.py",  # post = foto de Facebook (no reel), solo red "facebook"
+           "visual": "engine/build_visual.py",  # visual = noticias visuales de IR (22 dic 2026), foto, solo "facebook"
            "presentador": "engine/presentador.py",  # Alberto a cámara (lipsync); el agente sube el MP4 al release antes
            "plastilina": "engine/build_plastilina.py",  # documental 3D de IR; plastilina.yml deja el MP4 en el release antes
            "comic": "engine/build_comic.py"}  # presentador ilustrado de IR (2D, lip sync)
+FOTOS = ("post", "visual")  # motores que producen una foto (JPG), no un video
 PREF = {"senorfutbol": "SF", "impulsoreal": "IR", "pulsofronterizo": "PF"}
 ESPERAN_HORA = {"instagram": 5 * 60, "tiktok": 30 * 60}  # se mandan hasta (hora - margen); FB y YouTube se programan desde ya
 MAX_INTENTOS = 3
@@ -134,7 +136,7 @@ def asegurar_video(item, est):
     historia = json.load(open(os.path.join(ROOT, item["historia"]), encoding="utf-8"))
     sid = historia["id"]
     carpeta = os.path.join(ROOT, "salida", sid)
-    ext = ".jpg" if item.get("motor") == "post" else ".mp4"
+    ext = ".jpg" if item.get("motor") in FOTOS else ".mp4"
     mp4 = os.path.join(carpeta, f"{sid}{ext}")
     if not os.path.exists(mp4) and est.get("video") and not SIMULAR:
         os.makedirs(carpeta, exist_ok=True)
@@ -265,9 +267,9 @@ def publicar(red, item, mp4, texto, cred, ahora):
     futuro = ts > ahora + 15 * 60
     if SIMULAR:
         return {"id": "simulado", "url": None, "programado": futuro and red in ("facebook", "youtube")}
-    if red == "facebook" and item.get("motor") == "post":
+    if red == "facebook" and item.get("motor") in FOTOS:
         return redes.facebook_foto(cred[0], cred[1], mp4, texto, ts if futuro else None)
-    if item.get("motor") == "post":
+    if item.get("motor") in FOTOS:
         raise ValueError(f"las publicaciones de foto solo van a Facebook, no a {red}")
     if red == "facebook":
         return redes.facebook_reel(cred[0], cred[1], mp4, texto, ts if futuro else None)

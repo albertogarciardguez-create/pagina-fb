@@ -24,6 +24,9 @@ Columnas: A Fecha (AAAA-MM-DD) · B Hora (HH:MM, Ciudad Juárez) · C Página (`
 - Nunca pongas tokens ni llaves en el repositorio, en la hoja ni en mensajes. Los secretos viven solo en GitHub.
 - Clona con `git clone --depth 30 https://github.com/albertogarciardguez-create/pagina-fb ~/pagina-fb` (tiempo de espera generoso) y corre `bash setup.sh` antes de generar.
 
+## 🖼️ IMPULSO REAL · NOTICIAS VISUALES (desde el 23 dic 2026, mandato de Alberto del 22 dic)
+5 imágenes diarias en Facebook (07:30 noticia, 10:30 IA y tecnología, 13:00 ciencia o curiosidades, 17:30 negocios o actualidad, 20:30 historia o reflexión) con `engine/build_visual.py` (formatos A–G). Manual completo: **`agentes/IR-VISUAL.md`**. Lo produce su propia tarea a las 5:43 a. m. y se reporta a las 21:40. **Se suma a los videos de IR, no los cambia**: el agente de video no las cuenta en su máximo de 3 ni repite su tema del día.
+
 ## 🟠 ACTUALIZACIÓN AUDIOVISUAL · IR · retro del Panel (21 dic 2026, pedido de Alberto: «tómalo en cuenta y toma acción inmediata»)
 Panel de Facebook de Impulso Real, últimos 30 días (21 nov – 20 dic): 12,658 visualizaciones (−19 %), 4,864 reproducciones de 3 s (+8 %), **52 reproducciones de 1 minuto (−89 %)**, 1 d 6 h de reproducción (+1 %). Reels = 99.6 % de las visualizaciones; **no seguidores = 99.5 %**.
 Lectura: el 3 s sube, pero casi nadie llega al minuto, porque desde el 16 dic todos los videos duran 44–58 s: **no pueden sumar reproducciones de 1 minuto**. Y casi todo el alcance es de gente que no nos sigue: conseguimos vistas, no seguidores.
