@@ -10,7 +10,11 @@
    "nota": "Página separada de Impulso Real y Señor Fútbol (pedido de Alberto, 22 dic 2026). windsor_cuenta se llena cuando la página se conecte en Windsor. 23 dic 2026: Alberto confirmó que es la página que en Facebook se llama «Pulso Fronterizo» (Windsor 1597061963481578; Meta: facebook.com/61597730545673).",
    "manual": "agentes/VISUAL-IMPULSO-FRONTERIZO.md (2.0, 23 dic 2026)",
    "motor": "engine/build_if.py",
-   "eslogan": "Dos países. Una frontera. Toda la información."
+   "eslogan": "Dos países. Una frontera. Toda la información.",
+   "publicador": false,
+   "redes": [
+    "facebook"
+   ]
   }
  }
 }

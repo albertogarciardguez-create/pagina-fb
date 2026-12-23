@@ -28,12 +28,14 @@ import redes  # noqa: E402
 TZ = ZoneInfo("America/Ciudad_Juarez")
 MOTORES = {"reel": "engine/build.py", "diorama": "engine/build_diorama.py", "anime": "engine/build_anime.py", "largo": "engine/build_largo.py",
            "post": "engine/build_post.py",  # post = foto de Facebook (no reel), solo red "facebook"
-           "visual": "engine/build_visual.py",  # visual = noticias visuales de IR (22 dic 2026), foto, solo "facebook"
+           "visual": "engine/build_visual.py",
+           "if": "engine/build_if.py",  # Impulso Fronterizo 2.0 (foto), solo "facebook"  # visual = noticias visuales de IR (22 dic 2026), foto, solo "facebook"
            "presentador": "engine/presentador.py",  # Alberto a cámara (lipsync); el agente sube el MP4 al release antes
            "plastilina": "engine/build_plastilina.py",  # documental 3D de IR; plastilina.yml deja el MP4 en el release antes
            "comic": "engine/build_comic.py"}  # presentador ilustrado de IR (2D, lip sync)
-FOTOS = ("post", "visual")  # motores que producen una foto (JPG), no un video
-PREF = {"senorfutbol": "SF", "impulsoreal": "IR", "pulsofronterizo": "PF"}
+FOTOS = ("post", "visual", "if")  # motores que producen una foto (JPG), no un video
+PREF = {"senorfutbol": "SF", "impulsoreal": "IR", "pulsofronterizo": "PF",
+        "impulsofronterizo": "PF"}  # misma página de Facebook («Pulso Fronterizo»): secretos PF_
 ESPERAN_HORA = {"instagram": 5 * 60, "tiktok": 30 * 60}  # se mandan hasta (hora - margen); FB y YouTube se programan desde ya
 MAX_INTENTOS = 3
 CADUCA = 36 * 3600  # una publicación que no salió 36 h después de su hora ya no se manda (noticias viejas)
