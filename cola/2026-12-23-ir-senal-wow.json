@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-23-ir-senal-wow",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-23-ir-senal-wow.json",
+ "hora": "2026-12-23 19:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Historias que parecen inventadas",
+ "modelo": "A minidocumental",
+ "tema": "La señal Wow! (15 ago 1977, Big Ear): 72 s, ~30 veces sobre el ruido, frecuencia del hidrógeno, nunca se repitió; hipótesis 2024 de Abel Méndez (nube de hidrógeno + magnetar), sin confirmar",
+ "titulo": "La señal Wow!: 72 segundos del espacio que nunca se repitieron #Shorts",
+ "texto": "En 1977, un radiotelescopio captó una señal del espacio que duró 72 segundos… y nunca volvió.\n\nFue el 15 de agosto, en el radiotelescopio Big Ear («la Gran Oreja») de la Universidad Estatal de Ohio. Días después, el astrónomo Jerry Ehman revisó la hoja impresa, encerró la secuencia 6EQUJ5 y escribió al lado: «Wow!». La señal era unas 30 veces más fuerte que el ruido de fondo y llegó casi exacta en la frecuencia del hidrógeno, la que vigilan quienes buscan señales de otras civilizaciones. La buscaron de nuevo, cerca de Sagitario, y nunca se repitió. Big Ear fue desmantelado en 1998.\n\nEn 2024, el astrónomo Abel Méndez y su equipo propusieron otra explicación: una nube fría de hidrógeno que se encendió al recibir el estallido de un magnetar. En archivos de Arecibo (observaciones de 2020) encontraron ocho señales parecidas, entre 50 y 100 veces más débiles. Es una hipótesis: no está comprobada.\n\n¿Tú qué crees que fue?\n\nFuentes: National Geographic, Scientific American y el estudio de Méndez et al. (arXiv, 2024). Recreación ilustrada; voz generada con IA.\n\n#Misterios #Ciencia #Espacio",
+ "redes_textos": {
+  "tiktok": "72 segundos, una señal del espacio y un «Wow!» en rojo. Nunca se repitió. ¿Qué crees que fue? #Misterios #Ciencia #Espacio",
+  "youtube": {
+   "titulo": "La señal Wow!: 72 segundos del espacio que nunca se repitieron #Shorts",
+   "descripcion": "El 15 de agosto de 1977, el radiotelescopio Big Ear captó una señal que nunca volvió. En 2024 surgió una hipótesis natural: una nube de hidrógeno y un magnetar. No está comprobada.\n\nFuentes: National Geographic, Scientific American, arXiv. Voz generada con IA.\n\n#Misterios #Ciencia #Espacio"
+  }
+ },
+ "gancho": "En 1977, un radiotelescopio captó una señal del espacio que duró 72 segundos… y nunca volvió.",
+ "duracion_s": 74,
+ "estilo": "cómic en lugar de Paper Cut (motor no está en el repo); voz grave Jorge −6 Hz; radiotelescopio, hoja impresa con 6EQUJ5 y magnetar (utilería nueva)",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 14,
+  "valor": 13,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 89,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "19:30 del primer día de Paper Cut hecho en cómic; 74 s, re-gancho 28 s, revelación 46–54 s, «Sígueme» después del 62",
+ "solo_render": true
+}

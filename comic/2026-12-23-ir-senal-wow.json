@@ -1,0 +1,847 @@
+{
+ "id": "2026-12-23-ir-senal-wow",
+ "titulo": "La señal Wow!: 72 segundos que nunca se repitieron",
+ "categoria": "Historias que parecen inventadas",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+12%",
+ "edge_tono": "-6Hz",
+ "cola": 1.4,
+ "scenes": [
+  {
+   "say": "En mil novecientos setenta y siete, un radiotelescopio captó una señal del espacio que duró setenta y dos segundos… y nunca volvió.",
+   "fondo": [
+    "#1D2B3A",
+    "#0E151D"
+   ],
+   "rayos": true,
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.4,
+     "t": "72 segundos.\nNunca volvió.",
+     "x": 540,
+     "y": -1420,
+     "tam": 118,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    },
+    {
+     "k": "radiotel",
+     "r": -0.3,
+     "x": 720,
+     "y": -330,
+     "esc": 0.85,
+     "capta": {
+      "r": 0.2
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_der",
+     "cara": "serio",
+     "yaw": 0.85,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "para",
+     "cara": "preocupado",
+     "yaw": 0.5,
+     "p": "nunca",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 930,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.08,
+     "dur": 0.5,
+     "p": "nunca",
+     "d": -0.2
+    }
+   ],
+   "fuente": "Ilustración genérica sin escala",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "nunca",
+     "d": -0.1
+    }
+   ]
+  },
+  {
+   "say": "Fue el quince de agosto, en Ohio, en un radiotelescopio llamado Big Ear: la Gran Oreja.",
+   "fondo": [
+    "#E9DFC7",
+    "#C98A52"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "dia",
+     "r": 0,
+     "x": 720,
+     "y": -1150,
+     "esc": 1,
+     "mes": "AGOSTO 1977",
+     "de": "15",
+     "c": "#7A4A2A"
+    },
+    {
+     "k": "cartel",
+     "t": "BIG EAR",
+     "l": "«LA GRAN OREJA» · OHIO",
+     "x": 740,
+     "y": -620,
+     "w": 540,
+     "h": 210,
+     "tam": 110,
+     "tl": 28,
+     "c": "#7A4A2A",
+     "p": "Big",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "Oreja",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02
+    }
+   ],
+   "fuente": "Fuentes: National Geographic y Scientific American",
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.1
+    },
+    {
+     "k": "pop",
+     "p": "Big",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Días después, el astrónomo Jerry Ehman revisó las hojas impresas… y vio esto.",
+   "fondo": [
+    "#E9DFC7",
+    "#B9A27A"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "impreso",
+     "r": 0,
+     "x": 720,
+     "y": -830,
+     "esc": 0.95,
+     "t": "BIG EAR · 15/08/1977"
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.85,
+     "p": "esto",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 930,
+     "z": 1.02
+    },
+    {
+     "x": 680,
+     "y": 820,
+     "z": 1.15,
+     "dur": 0.6,
+     "p": "esto",
+     "d": -0.1
+    }
+   ],
+   "fuente": "Recreación de la hoja (ilustración)",
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.2
+    },
+    {
+     "k": "pop",
+     "p": "esto",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Seis, E, Q, U, J, cinco. Lo encerró en rojo… y escribió una sola palabra: Wow.",
+   "fondo": [
+    "#E9DFC7",
+    "#B9A27A"
+   ],
+   "x": -700,
+   "gap": 0.8,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "impreso",
+     "r": 0,
+     "x": 540,
+     "y": -860,
+     "esc": 1.25,
+     "t": "BIG EAR · 15/08/1977",
+     "marca": {
+      "p": "rojo",
+      "d": -0.3
+     },
+     "wow": {
+      "p": "Wow",
+      "d": 0
+     }
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 900,
+     "z": 1.05
+    },
+    {
+     "x": 540,
+     "y": 880,
+     "z": 1.12,
+     "dur": 2,
+     "p": "rojo",
+     "d": -0.2
+    }
+   ],
+   "fuente": "Fuentes: National Geographic y Scientific American",
+   "sfx": [
+    {
+     "k": "tick",
+     "p": "Seis",
+     "d": 0
+    },
+    {
+     "k": "tick",
+     "p": "cinco",
+     "d": 0
+    },
+    {
+     "k": "golpe",
+     "p": "Wow",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Era unas treinta veces más fuerte que el ruido de fondo.",
+   "fondo": [
+    "#1D2B3A",
+    "#0E151D"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "curva",
+     "r": 0,
+     "x": 420,
+     "y": -560,
+     "w": 560,
+     "h": 520,
+     "pts": [
+      1,
+      1,
+      1,
+      6,
+      14,
+      26,
+      30,
+      19,
+      5,
+      1,
+      1
+     ],
+     "min": 0,
+     "max": 32,
+     "meta": 1,
+     "tm": "RUIDO",
+     "tn": "PICO",
+     "dur": 1.4
+    },
+    {
+     "k": "numero",
+     "x": 700,
+     "y": -1360,
+     "v": 30,
+     "pre": "×",
+     "tam": 150,
+     "l": "MÁS FUERTE",
+     "c": "#FF6D19",
+     "p": "treinta",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 930,
+     "z": 1.02
+    }
+   ],
+   "fuente": "Fuente: National Geographic",
+   "sfx": [
+    {
+     "k": "tambor",
+     "p": "treinta",
+     "d": -0.1
+    }
+   ]
+  },
+  {
+   "say": "Pero lo que la volvió leyenda fue su frecuencia: la del hidrógeno… justo la que vigilan quienes buscan otras civilizaciones.",
+   "fondo": [
+    "#F2F1EB",
+    "#7FA6E0"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "1,420 MHz",
+     "l": "LA FRECUENCIA DEL HIDRÓGENO",
+     "x": 740,
+     "y": -1200,
+     "w": 560,
+     "h": 220,
+     "tam": 104,
+     "tl": 26,
+     "c": "#2B3570",
+     "r": 0.2
+    },
+    {
+     "k": "radiotel",
+     "x": 720,
+     "y": -280,
+     "esc": 0.7,
+     "capta": {
+      "p": "vigilan",
+      "d": -0.2
+     },
+     "c": "#FF6D19",
+     "p": "vigilan",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "para",
+     "cara": "picaro",
+     "yaw": 0.5,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "hidrógeno",
+     "d": 0
+    },
+    {
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.5,
+     "p": "civilizaciones",
+     "d": -0.3
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.08,
+     "dur": 0.5,
+     "p": "hidrógeno",
+     "d": -0.2
+    }
+   ],
+   "fuente": "Fuentes: National Geographic y Scientific American",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "pop",
+     "p": "frecuencia",
+     "d": 0
+    },
+    {
+     "k": "campana",
+     "p": "hidrógeno",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "La buscaron una y otra vez, cerca de Sagitario. Nunca se repitió.",
+   "fondo": [
+    "#2A2238",
+    "#120E1A"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "fugaces",
+     "r": 0,
+     "x": 720,
+     "y": -1000,
+     "w": 620,
+     "h": 620,
+     "rad": [
+      0,
+      0
+     ],
+     "l": "SAGITARIO",
+     "cada": 2.5
+    },
+    {
+     "k": "marcax",
+     "x": 900,
+     "y": -560,
+     "tipo": "no",
+     "p": "Nunca",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_arriba",
+     "cara": "serio",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "preocupado",
+     "yaw": 0.4,
+     "p": "Nunca",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "fuente": "Fuentes: National Geographic y Scientific American",
+   "sfx": [
+    {
+     "k": "resbalon",
+     "g": 0.6,
+     "p": "Nunca",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "En mil novecientos noventa y ocho, la Gran Oreja fue desmantelada.",
+   "fondo": [
+    "#3A3330",
+    "#1A1614"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "radiotel",
+     "r": 0,
+     "x": 700,
+     "y": -300,
+     "esc": 0.8
+    },
+    {
+     "k": "sello",
+     "t": "DESMANTELADO\n1998",
+     "x": 740,
+     "y": -1150,
+     "tam": 74,
+     "p": "desmantelada",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 520,
+     "y": 1000,
+     "z": 0.96,
+     "dur": 3
+    }
+   ],
+   "fuente": "Fuente: National Geographic",
+   "sfx": [
+    {
+     "k": "tambor",
+     "p": "desmantelada",
+     "d": -0.1
+    }
+   ]
+  },
+  {
+   "say": "Hasta que, en dos mil veinticuatro, el astrónomo Abel Méndez propuso otra respuesta: una nube fría de hidrógeno… que se encendió de golpe con el estallido de un magnetar, una estrella muerta muy magnética.",
+   "fondo": [
+    "#0E1222",
+    "#2B1E3A"
+   ],
+   "rayos": true,
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "magnetar",
+     "r": 0,
+     "x": 780,
+     "y": -1150,
+     "esc": 0.95,
+     "nube": [
+      -60,
+      420
+     ],
+     "t": "NUBE DE HIDRÓGENO",
+     "l": "MAGNETAR",
+     "enciende": {
+      "p": "golpe",
+      "d": -0.1
+     }
+    },
+    {
+     "k": "sello",
+     "t": "HIPÓTESIS",
+     "x": 760,
+     "y": -560,
+     "tam": 82,
+     "c": "#FF6D19",
+     "p": "magnética",
+     "d": -0.4
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre_der",
+     "cara": "enfasis",
+     "yaw": 0.7,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.85,
+     "p": "golpe",
+     "d": 0
+    },
+    {
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.5,
+     "p": "magnética",
+     "d": -0.2
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 930,
+     "z": 1.02
+    },
+    {
+     "x": 640,
+     "y": 840,
+     "z": 1.12,
+     "dur": 0.4,
+     "p": "golpe",
+     "d": -0.1
+    }
+   ],
+   "fuente": "Fuentes: Scientific American y arXiv (Méndez et al., 2024)",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "golpe",
+     "p": "golpe",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "En archivos de Arecibo, su equipo halló ocho señales parecidas, mucho más débiles. Ojo: no está comprobado.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "ARECIBO",
+     "l": "ARCHIVOS DE 2020",
+     "x": 740,
+     "y": -1250,
+     "w": 540,
+     "h": 210,
+     "tam": 104,
+     "tl": 28,
+     "c": "#2B3570",
+     "r": 0.1,
+     "hasta": {
+      "p": "ocho",
+      "d": -0.4
+     }
+    },
+    {
+     "k": "numero",
+     "x": 720,
+     "y": -1330,
+     "v": 8,
+     "tam": 260,
+     "l": "SEÑALES PARECIDAS",
+     "c": "#FF6D19",
+     "p": "ocho",
+     "d": -0.3
+    },
+    {
+     "k": "cartel",
+     "t": "50–100 VECES",
+     "l": "MÁS DÉBILES QUE EL WOW!",
+     "x": 740,
+     "y": -860,
+     "w": 560,
+     "h": 210,
+     "tam": 90,
+     "tl": 26,
+     "c": "#444444",
+     "p": "débiles",
+     "d": -0.3
+    },
+    {
+     "k": "sello",
+     "t": "SIN\nCONFIRMAR",
+     "x": 760,
+     "y": -540,
+     "tam": 78,
+     "p": "comprobado",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "para",
+     "cara": "serio",
+     "yaw": 0.5,
+     "p": "ojo",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 930,
+     "z": 1.02
+    }
+   ],
+   "fuente": "Fuente: Scientific American",
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "ocho",
+     "d": 0
+    },
+    {
+     "k": "tambor",
+     "p": "comprobado",
+     "d": -0.1
+    }
+   ]
+  },
+  {
+   "say": "Si tiene razón, no nos llamó nadie… fue el universo, gritando una sola vez. Sígueme: cada noche, una historia que no te contaron.",
+   "fondo": [
+    "#FFE3C9",
+    "#FF6D19"
+   ],
+   "rayos": true,
+   "x": 200,
+   "mus": "mayor",
+   "marca": true,
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0,
+     "t": "¿Aliens o\nel universo?",
+     "x": 540,
+     "y": -1380,
+     "tam": 124,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1
+    },
+    {
+     "k": "impreso",
+     "r": 0,
+     "x": 740,
+     "y": -760,
+     "esc": 0.7,
+     "marca": {
+      "r": 0
+     },
+     "wow": {
+      "r": 0.2
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "neutral",
+     "yaw": 0.1,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre",
+     "cara": "enfasis",
+     "yaw": 0.2,
+     "p": "universo",
+     "d": 0
+    },
+    {
+     "g": "senala_der",
+     "cara": "picaro",
+     "yaw": 0.7,
+     "p": "Sígueme",
+     "d": -0.1
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "Sígueme",
+     "d": 0
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#Misterios",
+  "#Ciencia",
+  "#Espacio"
+ ],
+ "sources": [
+  "https://www.nationalgeographic.com/science/article/wow-radio-signal-aliens-mystery",
+  "https://scientificamerican.com/article/the-wow-signal-seti-mystery-might-at-last-be-solved",
+  "https://arxiv.org/abs/2408.08513"
+ ],
+ "post": "En 1977, un radiotelescopio captó una señal del espacio que duró 72 segundos… y nunca volvió.\n\nFue el 15 de agosto, en el radiotelescopio Big Ear («la Gran Oreja») de la Universidad Estatal de Ohio. Días después, el astrónomo Jerry Ehman revisó la hoja impresa, encerró la secuencia 6EQUJ5 y escribió al lado: «Wow!». La señal era unas 30 veces más fuerte que el ruido de fondo y llegó casi exacta en la frecuencia del hidrógeno, la que vigilan quienes buscan señales de otras civilizaciones. La buscaron de nuevo, cerca de Sagitario, y nunca se repitió. Big Ear fue desmantelado en 1998.\n\nEn 2024, el astrónomo Abel Méndez y su equipo propusieron otra explicación: una nube fría de hidrógeno que se encendió al recibir el estallido de un magnetar. En archivos de Arecibo (observaciones de 2020) encontraron ocho señales parecidas, entre 50 y 100 veces más débiles. Es una hipótesis: no está comprobada.\n\n¿Tú qué crees que fue?\n\nFuentes: National Geographic, Scientific American y el estudio de Méndez et al. (arXiv, 2024). Recreación ilustrada; voz generada con IA.\n\n#Misterios #Ciencia #Espacio",
+ "redes_textos": {
+  "tiktok": "72 segundos, una señal del espacio y un «Wow!» en rojo. Nunca se repitió. ¿Qué crees que fue? #Misterios #Ciencia #Espacio",
+  "youtube": {
+   "titulo": "La señal Wow!: 72 segundos del espacio que nunca se repitieron #Shorts",
+   "descripcion": "El 15 de agosto de 1977, el radiotelescopio Big Ear captó una señal que nunca volvió. En 2024 surgió una hipótesis natural: una nube de hidrógeno y un magnetar. No está comprobada.\n\nFuentes: National Geographic, Scientific American, arXiv. Voz generada con IA.\n\n#Misterios #Ciencia #Espacio"
+  }
+ }
+}

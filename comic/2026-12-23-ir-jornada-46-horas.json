@@ -1,0 +1,574 @@
+{
+ "id": "2026-12-23-ir-jornada-46-horas",
+ "titulo": "Jornada de 46 horas: lo que cambia el 1 de enero",
+ "categoria": "Cosas que nadie te explicó",
+ "persona": "ella",
+ "edge_voz": "es-MX-DaliaNeural",
+ "rate": "+12%",
+ "edge_tono": "+0Hz",
+ "cola": 1.2,
+ "scenes": [
+  {
+   "say": "Si trabajas cuarenta y ocho horas a la semana, esto cambia en nueve días.",
+   "fondo": [
+    "#111111",
+    "#2A2A2A"
+   ],
+   "rayos": true,
+   "x": 180,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.4,
+     "t": "48 → 46 horas\ndesde el 1 de enero",
+     "x": 540,
+     "y": -1400,
+     "tam": 104,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 0
+    },
+    {
+     "k": "dia",
+     "r": 0.2,
+     "x": 720,
+     "y": -820,
+     "esc": 1.1,
+     "mes": "ENERO",
+     "de": "1",
+     "c": "#FF6D19"
+    },
+    {
+     "k": "sello",
+     "t": "EN 9\nDÍAS",
+     "x": 800,
+     "y": -420,
+     "tam": 84,
+     "c": "#FF6D19",
+     "p": "nueve",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.85,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre_der",
+     "cara": "enfasis",
+     "yaw": 0.6,
+     "p": "nueve",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 580,
+     "y": 930,
+     "z": 1.06,
+     "dur": 0.4,
+     "p": "nueve",
+     "d": -0.2
+    }
+   ],
+   "fuente": "Fuente: DOF (reforma a la LFT, 1 may 2026)",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "nueve",
+     "d": -0.1
+    }
+   ]
+  },
+  {
+   "say": "Desde el primero de enero, el máximo baja a cuarenta y seis. Y sigue: cuarenta y cuatro en dos mil veintiocho, cuarenta y dos en dos mil veintinueve… y cuarenta en dos mil treinta.",
+   "fondo": [
+    "#F2F1EB",
+    "#FFD9BF"
+   ],
+   "x": 150,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "barra",
+     "x": 460,
+     "w": 100,
+     "h": 624,
+     "v": 48,
+     "uni": "",
+     "l": "HOY",
+     "c": "#444444",
+     "tn": 70,
+     "tx": 50,
+     "r": 0.2
+    },
+    {
+     "k": "barra",
+     "x": 580,
+     "w": 100,
+     "h": 598,
+     "v": 46,
+     "uni": "",
+     "l": "2027",
+     "c": "#FF6D19",
+     "tn": 70,
+     "tx": 50,
+     "p": "cuarenta",
+     "n": 1,
+     "d": -0.1
+    },
+    {
+     "k": "barra",
+     "x": 700,
+     "w": 100,
+     "h": 572,
+     "v": 44,
+     "uni": "",
+     "l": "2028",
+     "c": "#FF8A3D",
+     "tn": 70,
+     "tx": 50,
+     "p": "cuarenta",
+     "n": 2,
+     "d": -0.1
+    },
+    {
+     "k": "barra",
+     "x": 820,
+     "w": 100,
+     "h": 546,
+     "v": 42,
+     "uni": "",
+     "l": "2029",
+     "c": "#FFA766",
+     "tn": 70,
+     "tx": 50,
+     "p": "cuarenta",
+     "n": 3,
+     "d": -0.1
+    },
+    {
+     "k": "barra",
+     "x": 940,
+     "w": 100,
+     "h": 520,
+     "v": 40,
+     "uni": "",
+     "l": "2030",
+     "c": "#FFC48F",
+     "tn": 70,
+     "tx": 50,
+     "p": "cuarenta",
+     "n": 4,
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "sigue",
+     "d": 0
+    },
+    {
+     "g": "abre_der",
+     "cara": "feliz",
+     "yaw": 0.6,
+     "p": "treinta",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02
+    }
+   ],
+   "fuente": "Fuentes: DOF, Récord y El Imparcial",
+   "sfx": [
+    {
+     "k": "pop",
+     "r": 0.2
+    },
+    {
+     "k": "pop",
+     "p": "seis",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "veintiocho",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "veintinueve",
+     "d": 0
+    },
+    {
+     "k": "tambor",
+     "p": "treinta",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Ojo: tu sueldo no puede bajar por esto. Trabajas menos horas… y cobras lo mismo.",
+   "fondo": [
+    "#111111",
+    "#1F3A2B"
+   ],
+   "x": 180,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "sobre",
+     "r": 0.1,
+     "x": 720,
+     "y": -760,
+     "esc": 1.1,
+     "t": "TU SUELDO",
+     "sale": {
+      "p": "cobras",
+      "d": -0.2
+     }
+    },
+    {
+     "k": "marcax",
+     "x": 860,
+     "y": -1150,
+     "tipo": "ok",
+     "p": "cobras",
+     "d": -0.2
+    },
+    {
+     "k": "cartel",
+     "t": "NO BAJA",
+     "l": "LO PROHÍBE LA REFORMA",
+     "x": 720,
+     "y": -380,
+     "w": 560,
+     "h": 210,
+     "tam": 104,
+     "tl": 28,
+     "c": "#FF6D19",
+     "p": "bajar",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "para",
+     "cara": "serio",
+     "yaw": 0.5,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.4,
+     "p": "cobras",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "fuente": "Fuentes: Récord y El Imparcial (con datos de la STPS)",
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "bajar",
+     "d": 0
+    },
+    {
+     "k": "campana",
+     "p": "cobras",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Lo que no cambia: no te dan dos días de descanso automáticos. La ley sigue pidiendo uno por cada seis trabajados.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 180,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "2 DÍAS",
+     "l": "NO SON AUTOMÁTICOS",
+     "x": 720,
+     "y": -1180,
+     "w": 560,
+     "h": 210,
+     "tam": 104,
+     "tl": 28,
+     "c": "#444444",
+     "r": 0.1
+    },
+    {
+     "k": "marcax",
+     "x": 930,
+     "y": -1280,
+     "tipo": "no",
+     "p": "automáticos",
+     "d": -0.2
+    },
+    {
+     "k": "cartel",
+     "t": "6 + 1",
+     "l": "TRABAJAS 6, DESCANSAS 1",
+     "x": 720,
+     "y": -700,
+     "w": 560,
+     "h": 210,
+     "tam": 120,
+     "tl": 28,
+     "c": "#FF6D19",
+     "p": "seis",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "para",
+     "cara": "serio",
+     "yaw": 0.5,
+     "p": "automáticos",
+     "d": 0
+    },
+    {
+     "g": "explica",
+     "cara": "enfasis",
+     "yaw": 0.7,
+     "p": "seis",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 930,
+     "z": 1.04
+    }
+   ],
+   "fuente": "Fuentes: N+ y El Imparcial (STPS)",
+   "sfx": [
+    {
+     "k": "resbalon",
+     "g": 0.6,
+     "p": "automáticos",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "seis",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Y tu patrón tendrá que registrar a qué hora entras y a qué hora sales.",
+   "fondo": [
+    "#111111",
+    "#2A2A2A"
+   ],
+   "x": 180,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "despertador",
+     "r": 0.1,
+     "x": 720,
+     "y": -1050,
+     "esc": 1.1,
+     "t": "08:00",
+     "t2": "17:00",
+     "ap": " ",
+     "cambia": {
+      "p": "sales",
+      "d": -0.2
+     }
+    },
+    {
+     "k": "libreta",
+     "x": 720,
+     "y": -560,
+     "esc": 0.95,
+     "tapa": "REGISTRO",
+     "items": [
+      {
+       "t": "ENTRADA",
+       "p": "entras",
+       "d": 0
+      },
+      {
+       "t": "SALIDA",
+       "p": "sales",
+       "d": 0
+      }
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "junta",
+     "cara": "picaro",
+     "yaw": 0.5,
+     "p": "sales",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "fuente": "Fuentes: Récord y El Imparcial",
+   "sfx": [
+    {
+     "k": "tick",
+     "p": "entras",
+     "d": 0
+    },
+    {
+     "k": "tick",
+     "p": "sales",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "¿En tu trabajo ya te dijeron cómo te va a quedar el horario?",
+   "fondo": [
+    "#FFE3C9",
+    "#FF6D19"
+   ],
+   "rayos": true,
+   "x": 200,
+   "mus": "mayor",
+   "marca": true,
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0,
+     "t": "¿Ya te dijeron\ntu nuevo horario?",
+     "x": 540,
+     "y": -1380,
+     "tam": 112,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1
+    },
+    {
+     "k": "dia",
+     "r": 0.2,
+     "x": 720,
+     "y": -760,
+     "esc": 1,
+     "mes": "ENERO 2027",
+     "de": "46",
+     "c": "#111111"
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "neutral",
+     "yaw": 0.1,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "picaro",
+     "yaw": 0.7,
+     "p": "horario",
+     "d": -0.3
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "horario",
+     "d": 0
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#Trabajo",
+  "#JornadaLaboral",
+  "#Mexico"
+ ],
+ "sources": [
+  "https://dof.gob.mx/nota_detalle.php?codigo=5781417&fecha=03/03/2026",
+  "https://www.diputados.gob.mx/LeyesBiblio/ref/lft/LFT_ref52_01may26.doc",
+  "https://www.record.com.mx/historia/que-cambiara-con-la-reforma-laboral-2027-en-mexico-a-partir-del-1-de-enero-2026121321173071645",
+  "https://www.elimparcial.com/mexico/2026/10/08/de-48-a-46-horas-asi-sera-el-inicio-de-la-reduccion-de-la-jornada-laboral-a-partir-de-enero-de-2027/",
+  "https://www.nmas.com.mx/sociedad/reduccion-jornada-laboral-cuantos-dias-descanso-trabajadores-2027-cambio-ley-federal-trabajo/"
+ ],
+ "post": "Si trabajas 48 horas a la semana, esto cambia en nueve días.\n\nDesde el 1 de enero de 2027, la jornada máxima ordinaria baja a 46 horas. Y sigue bajando cada 1 de enero: 44 en 2028, 42 en 2029 y 40 en 2030 (reforma a la Ley Federal del Trabajo publicada en el DOF el 1 de mayo de 2026).\n\nLo que conviene saber:\n• Tu sueldo no puede bajar por esta reducción.\n• No te dan dos días de descanso automáticos: la ley sigue pidiendo al menos uno por cada seis trabajados (más días, solo si se acuerda).\n• Tu patrón deberá registrar tu hora de entrada y de salida.\n\n¿En tu trabajo ya te dijeron cómo te va a quedar el horario?\n\nFuentes: DOF, Récord, El Imparcial (con datos de la STPS) y N+. Información general, no asesoría legal. Ilustración y voz generadas con IA.\n\n#Trabajo #JornadaLaboral #Mexico",
+ "redes_textos": {
+  "tiktok": "De 48 a 46 horas desde el 1 de enero. Tu sueldo no baja, pero ojo con los días de descanso. ¿Ya te dijeron tu horario? #Trabajo #JornadaLaboral #Mexico",
+  "youtube": {
+   "titulo": "Jornada de 46 horas en México: lo que cambia el 1 de enero de 2027 #Shorts",
+   "descripcion": "La jornada máxima baja de 48 a 46 horas en 2027, y llega a 40 en 2030. Tu sueldo no puede bajar y tu patrón deberá registrar tus horas.\n\nFuentes: DOF, Récord, El Imparcial y N+. Voz generada con IA.\n\n#Trabajo #JornadaLaboral #Mexico"
+  }
+ }
+}

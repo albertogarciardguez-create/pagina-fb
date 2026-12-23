@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-23-ir-starship-doble-atrapada",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-23-ir-starship-doble-atrapada.json",
+ "hora": "2026-12-23 16:00",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Actualidad explicada",
+ "modelo": "C noticia explicada",
+ "tema": "Starship vuelo 16: la torre atrapó propulsor (21 dic) y nave (22 dic) en el mismo vuelo; falta recarga de combustible en órbita",
+ "titulo": "Starship: la torre atrapó las dos partes del cohete por primera vez #Shorts",
+ "texto": "Por primera vez, la torre atrapó las dos partes de un cohete gigante… en el mismo vuelo.\n\nStarship (vuelo 16) despegó el lunes 21 de diciembre desde Texas. Unos seis minutos y medio después, la torre atrapó el propulsor con sus brazos. La nave pasó más de 20 horas en órbita y el martes 22 regresó: los mismos brazos, a los que les dicen «palillos», la atraparon también.\n\nEn noviembre ya habían atrapado la nave sola; lo nuevo es que esta vez volvieron las dos partes.\n\n¿Por qué importa? La idea es reusar el cohete completo, como un avión, en vez de tirar piezas en cada viaje.\n\nLo que falta: cargarle combustible en el espacio. Nadie lo ha demostrado a esa escala, y la NASA lo necesita para su módulo de alunizaje.\n\n¿Tú te subirías a un cohete que ya voló?\n\nFuentes: SpacePolicyOnline, Gizmodo y Newsweek. Ilustración genérica sin escala y voz generadas con IA.\n\n#Ciencia #Starship #Espacio",
+ "redes_textos": {
+  "tiktok": "La torre atrapó las dos partes del cohete Starship en el mismo vuelo, por primera vez. ¿Te subirías a un cohete reusado? #Ciencia #Starship #Espacio",
+  "youtube": {
+   "titulo": "Starship: la torre atrapó las dos partes del cohete por primera vez #Shorts",
+   "descripcion": "El vuelo 16 de Starship (21–22 dic 2026) terminó con el propulsor y la nave atrapados por la torre. Qué significa y qué falta para la Luna.\n\nFuentes: SpacePolicyOnline, Gizmodo y Newsweek. Voz generada con IA.\n\n#Ciencia #Starship #Espacio"
+  }
+ },
+ "gancho": "Por primera vez, la torre atrapó las dos partes de un cohete gigante… en el mismo vuelo.",
+ "duracion_s": 40,
+ "estilo": "cómic, presentador (Jorge), torre con brazos que atrapan el cohete (utilería nueva)",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 17,
+  "retencion": 16,
+  "originalidad": 13,
+  "valor": 14,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 87,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "seguimiento con hecho nuevo del Starship del 18 dic",
+ "solo_render": true
+}

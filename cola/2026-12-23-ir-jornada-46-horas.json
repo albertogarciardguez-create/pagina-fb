@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-23-ir-jornada-46-horas",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-23-ir-jornada-46-horas.json",
+ "hora": "2026-12-23 12:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Cosas que nadie te explicó",
+ "modelo": "C conocimiento práctico",
+ "tema": "Piloto IR-6: la jornada máxima baja de 48 a 46 horas el 1 ene 2027 (44/42/40 en 2028–2030); sueldo no baja; descanso 1 por 6; registro de entrada y salida",
+ "titulo": "Jornada de 46 horas en México: lo que cambia el 1 de enero de 2027 #Shorts",
+ "texto": "Si trabajas 48 horas a la semana, esto cambia en nueve días.\n\nDesde el 1 de enero de 2027, la jornada máxima ordinaria baja a 46 horas. Y sigue bajando cada 1 de enero: 44 en 2028, 42 en 2029 y 40 en 2030 (reforma a la Ley Federal del Trabajo publicada en el DOF el 1 de mayo de 2026).\n\nLo que conviene saber:\n• Tu sueldo no puede bajar por esta reducción.\n• No te dan dos días de descanso automáticos: la ley sigue pidiendo al menos uno por cada seis trabajados (más días, solo si se acuerda).\n• Tu patrón deberá registrar tu hora de entrada y de salida.\n\n¿En tu trabajo ya te dijeron cómo te va a quedar el horario?\n\nFuentes: DOF, Récord, El Imparcial (con datos de la STPS) y N+. Información general, no asesoría legal. Ilustración y voz generadas con IA.\n\n#Trabajo #JornadaLaboral #Mexico",
+ "redes_textos": {
+  "tiktok": "De 48 a 46 horas desde el 1 de enero. Tu sueldo no baja, pero ojo con los días de descanso. ¿Ya te dijeron tu horario? #Trabajo #JornadaLaboral #Mexico",
+  "youtube": {
+   "titulo": "Jornada de 46 horas en México: lo que cambia el 1 de enero de 2027 #Shorts",
+   "descripcion": "La jornada máxima baja de 48 a 46 horas en 2027, y llega a 40 en 2030. Tu sueldo no puede bajar y tu patrón deberá registrar tus horas.\n\nFuentes: DOF, Récord, El Imparcial y N+. Voz generada con IA.\n\n#Trabajo #JornadaLaboral #Mexico"
+  }
+ },
+ "gancho": "Si trabajas cuarenta y ocho horas a la semana, esto cambia en nueve días.",
+ "duracion_s": 36,
+ "estilo": "cómic, presentadora (Dalia), barras 48→40, calendario",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 16,
+  "originalidad": 12,
+  "valor": 15,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 88,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "piloto IR-6 antes del 1 de enero; modelo C de 36 s",
+ "solo_render": true
+}

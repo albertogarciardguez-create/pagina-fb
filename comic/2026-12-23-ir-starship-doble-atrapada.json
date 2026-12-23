@@ -1,0 +1,611 @@
+{
+ "id": "2026-12-23-ir-starship-doble-atrapada",
+ "titulo": "Starship: la torre atrapó las dos partes del cohete",
+ "categoria": "Actualidad explicada",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+16%",
+ "edge_tono": "+0Hz",
+ "cola": 1.2,
+ "scenes": [
+  {
+   "say": "Por primera vez, la torre atrapó las dos partes de un cohete gigante… en el mismo vuelo.",
+   "fondo": [
+    "#1B2340",
+    "#0E1222"
+   ],
+   "rayos": true,
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.4,
+     "t": "Las dos partes,\nde vuelta a la torre",
+     "x": 540,
+     "y": -1420,
+     "tam": 100,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    },
+    {
+     "k": "torre",
+     "r": -0.3,
+     "x": 640,
+     "y": 0,
+     "esc": 0.95,
+     "h": 1100,
+     "pieza": "nave",
+     "atrapa": {
+      "r": 1.3
+     },
+     "baja": 1.5
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.85,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre_der",
+     "cara": "enfasis",
+     "yaw": 0.6,
+     "p": "dos",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 900,
+     "z": 1.02
+    },
+    {
+     "x": 620,
+     "y": 860,
+     "z": 1.1,
+     "dur": 0.5,
+     "r": 1.3
+    }
+   ],
+   "fuente": "Ilustración genérica sin escala",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "golpe",
+     "r": 1.3
+    },
+    {
+     "k": "tambor",
+     "p": "dos",
+     "d": -0.1
+    }
+   ]
+  },
+  {
+   "say": "Starship despegó el lunes desde Texas, y a los seis minutos y medio la torre atrapó el propulsor.",
+   "fondo": [
+    "#F2F1EB",
+    "#9FB7D9"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "torre",
+     "r": 0,
+     "x": 640,
+     "y": 0,
+     "esc": 0.9,
+     "h": 1100,
+     "pieza": "propulsor",
+     "atrapa": {
+      "p": "atrapó",
+      "d": 0.1
+     },
+     "baja": 1.6,
+     "t": "PROPULSOR"
+    },
+    {
+     "k": "cartel",
+     "t": "6.5 MIN",
+     "l": "DEL DESPEGUE A LA TORRE",
+     "x": 780,
+     "y": -1270,
+     "w": 480,
+     "h": 200,
+     "tam": 100,
+     "tl": 26,
+     "c": "#FF6D19",
+     "p": "seis",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "atrapó",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 930,
+     "z": 1.02
+    }
+   ],
+   "fuente": "Fuentes: SpacePolicyOnline y Gizmodo",
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "seis",
+     "d": 0
+    },
+    {
+     "k": "golpe",
+     "p": "atrapó",
+     "d": 0.1
+    }
+   ]
+  },
+  {
+   "say": "La nave pasó más de veinte horas en órbita.",
+   "fondo": [
+    "#1B2340",
+    "#2B3570"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "globot",
+     "r": 0,
+     "x": 700,
+     "y": -820,
+     "rad": 250
+    },
+    {
+     "k": "numero",
+     "x": 720,
+     "y": -1330,
+     "v": 20,
+     "pre": "+",
+     "suf": " H",
+     "tam": 200,
+     "l": "EN ÓRBITA",
+     "c": "#FF6D19",
+     "p": "veinte",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_arriba",
+     "cara": "sorpresa",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "fuente": "Fuentes: SpacePolicyOnline y Gizmodo",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0.1
+    },
+    {
+     "k": "tambor",
+     "p": "veinte",
+     "d": -0.1
+    }
+   ]
+  },
+  {
+   "say": "El martes regresó… y los brazos de la torre, los palillos, la atraparon también.",
+   "fondo": [
+    "#F2F1EB",
+    "#FFC48F"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "torre",
+     "r": 0,
+     "x": 640,
+     "y": 0,
+     "esc": 0.9,
+     "h": 1100,
+     "pieza": "nave",
+     "atrapa": {
+      "p": "atraparon",
+      "d": 0.1
+     },
+     "baja": 2.2,
+     "t": "NAVE"
+    },
+    {
+     "k": "cartel",
+     "t": "PALILLOS",
+     "l": "ASÍ LES DICEN A LOS BRAZOS",
+     "x": 780,
+     "y": -1270,
+     "w": 480,
+     "h": 200,
+     "tam": 96,
+     "tl": 24,
+     "c": "#444444",
+     "p": "palillos",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre_der",
+     "cara": "feliz",
+     "yaw": 0.7,
+     "p": "atraparon",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 930,
+     "z": 1.02
+    },
+    {
+     "x": 620,
+     "y": 880,
+     "z": 1.1,
+     "dur": 0.4,
+     "p": "atraparon",
+     "d": 0.1
+    }
+   ],
+   "fuente": "Fuentes: SpacePolicyOnline y Gizmodo",
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "palillos",
+     "d": 0
+    },
+    {
+     "k": "golpe",
+     "p": "atraparon",
+     "d": 0.1
+    }
+   ]
+  },
+  {
+   "say": "En noviembre ya habían atrapado la nave; ahora volvieron las dos partes.",
+   "fondo": [
+    "#111111",
+    "#2A2A2A"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "NOVIEMBRE",
+     "l": "SOLO LA NAVE",
+     "x": 740,
+     "y": -1200,
+     "w": 520,
+     "h": 200,
+     "tam": 96,
+     "tl": 28,
+     "c": "#444444",
+     "r": 0.1
+    },
+    {
+     "k": "cartel",
+     "t": "DICIEMBRE",
+     "l": "NAVE + PROPULSOR",
+     "x": 740,
+     "y": -850,
+     "w": 520,
+     "h": 200,
+     "tam": 96,
+     "tl": 28,
+     "c": "#FF6D19",
+     "p": "ahora",
+     "d": -0.1
+    },
+    {
+     "k": "marcax",
+     "x": 960,
+     "y": -930,
+     "tipo": "ok",
+     "p": "dos",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "dos",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "fuente": "Fuentes: Newsweek y Gizmodo",
+   "sfx": [
+    {
+     "k": "pop",
+     "r": 0.1
+    },
+    {
+     "k": "campana",
+     "p": "dos",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "¿Por qué importa? Para reusarlo completo, como un avión, en vez de tirar piezas en cada viaje.",
+   "fondo": [
+    "#F2F1EB",
+    "#FFD9BF"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "torre",
+     "r": 0,
+     "x": 640,
+     "y": 0,
+     "esc": 0.8,
+     "h": 1100,
+     "pieza": "nave",
+     "quieto": true
+    },
+    {
+     "k": "cartel",
+     "t": "COMO UN AVIÓN",
+     "l": "SE USA, SE RECARGA, VUELVE A VOLAR",
+     "x": 760,
+     "y": -1280,
+     "w": 560,
+     "h": 200,
+     "tam": 84,
+     "tl": 22,
+     "c": "#FF6D19",
+     "p": "avión",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "duda",
+     "yaw": 0.3,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.7,
+     "p": "avión",
+     "d": 0
+    },
+    {
+     "g": "encoge",
+     "cara": "serio",
+     "yaw": 0.4,
+     "p": "tirar",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02
+    }
+   ],
+   "fuente": "Fuente: SpacePolicyOnline",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "p": "avión",
+     "d": -0.1
+    }
+   ]
+  },
+  {
+   "say": "Lo que falta: cargarle combustible en el espacio. Nadie lo ha demostrado a esa escala… y la NASA lo necesita para volver a la Luna.",
+   "fondo": [
+    "#1B2340",
+    "#0E1222"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "luna",
+     "r": 0,
+     "x": 760,
+     "y": -1050,
+     "esc": 1
+    },
+    {
+     "k": "sello",
+     "t": "AÚN NO\nDEMOSTRADO",
+     "x": 740,
+     "y": -600,
+     "tam": 78,
+     "p": "demostrado",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "para",
+     "cara": "serio",
+     "yaw": 0.5,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_arriba",
+     "cara": "preocupado",
+     "yaw": 0.6,
+     "p": "Luna",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "fuente": "Fuentes: SpacePolicyOnline y Newsweek",
+   "sfx": [
+    {
+     "k": "tambor",
+     "p": "demostrado",
+     "d": -0.1
+    },
+    {
+     "k": "campana",
+     "p": "Luna",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "¿Tú te subirías a un cohete que ya voló?",
+   "fondo": [
+    "#FFE3C9",
+    "#FF6D19"
+   ],
+   "rayos": true,
+   "x": 200,
+   "mus": "mayor",
+   "marca": true,
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0,
+     "t": "¿Te subirías a un\ncohete que ya voló?",
+     "x": 540,
+     "y": -1380,
+     "tam": 104,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1
+    },
+    {
+     "k": "torre",
+     "r": 0,
+     "x": 660,
+     "y": 0,
+     "esc": 0.7,
+     "h": 1100,
+     "pieza": "nave",
+     "quieto": true
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "neutral",
+     "yaw": 0.1,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "picaro",
+     "yaw": 0.7,
+     "p": "voló",
+     "d": -0.3
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "voló",
+     "d": 0
+    }
+   ]
+  }
+ ],
+ "hashtags": [
+  "#Ciencia",
+  "#Starship",
+  "#Espacio"
+ ],
+ "sources": [
+  "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/",
+  "https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204",
+  "https://newsweek.com/what-elon-musks-starship-catch-means-for-moon-missions-12717074"
+ ],
+ "post": "Por primera vez, la torre atrapó las dos partes de un cohete gigante… en el mismo vuelo.\n\nStarship (vuelo 16) despegó el lunes 21 de diciembre desde Texas. Unos seis minutos y medio después, la torre atrapó el propulsor con sus brazos. La nave pasó más de 20 horas en órbita y el martes 22 regresó: los mismos brazos, a los que les dicen «palillos», la atraparon también.\n\nEn noviembre ya habían atrapado la nave sola; lo nuevo es que esta vez volvieron las dos partes.\n\n¿Por qué importa? La idea es reusar el cohete completo, como un avión, en vez de tirar piezas en cada viaje.\n\nLo que falta: cargarle combustible en el espacio. Nadie lo ha demostrado a esa escala, y la NASA lo necesita para su módulo de alunizaje.\n\n¿Tú te subirías a un cohete que ya voló?\n\nFuentes: SpacePolicyOnline, Gizmodo y Newsweek. Ilustración genérica sin escala y voz generadas con IA.\n\n#Ciencia #Starship #Espacio",
+ "redes_textos": {
+  "tiktok": "La torre atrapó las dos partes del cohete Starship en el mismo vuelo, por primera vez. ¿Te subirías a un cohete reusado? #Ciencia #Starship #Espacio",
+  "youtube": {
+   "titulo": "Starship: la torre atrapó las dos partes del cohete por primera vez #Shorts",
+   "descripcion": "El vuelo 16 de Starship (21–22 dic 2026) terminó con el propulsor y la nave atrapados por la torre. Qué significa y qué falta para la Luna.\n\nFuentes: SpacePolicyOnline, Gizmodo y Newsweek. Voz generada con IA.\n\n#Ciencia #Starship #Espacio"
+  }
+ }
+}
