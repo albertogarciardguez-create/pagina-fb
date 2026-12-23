@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-23-if-1200-economia-noviembre",
+ "plantilla": "economia",
+ "segmento": "12:00 Impulso Económico",
+ "seccion": "Economía y negocios",
+ "lugar": "México",
+ "titulo": "INEGI estima que la economía creció <em>2.8 %</em> en noviembre",
+ "bajada": "Es una estimación nacional. La industria, clave para Juárez, avanzó menos que los servicios.",
+ "arte": {
+  "k": "barras",
+  "titulo": "Crecimiento anual estimado · noviembre 2026",
+  "items": [
+   {
+    "t": "Economía",
+    "v": 2.8,
+    "hl": true
+   },
+   {
+    "t": "Servicios",
+    "v": 3.5
+   },
+   {
+    "t": "Industria",
+    "v": 1.9
+   }
+  ],
+  "nota": "Estimación oportuna (IOAE), cifras desestacionalizadas. Frente a octubre: −0.1 %."
+ },
+ "fuente": "Fuente: INEGI (IOAE, 18 dic 2026)",
+ "post": "INEGI estima que la economía mexicana creció 2.8 % en noviembre\n\nLa economía del país habría crecido 2.8 % frente a noviembre de 2025, según el Indicador Oportuno de la Actividad Económica que el INEGI publicó el 18 de diciembre.\n\nEs una estimación anticipada, con rango de error; el dato definitivo llega después con el IGAE. Comercio y servicios crecieron 3.5 % anual y la industria, 1.9 %. Frente a octubre, la economía quedó prácticamente igual (−0.1 %).\n\nPor qué importa en la frontera: en Juárez la industria y la maquila pesan mucho, y es justo el sector que avanza más lento. La siguiente estimación sale el 20 de enero.\n\n¿Lo estás notando en tu trabajo o en tu negocio?\n\nFuentes:\nINEGI, Indicador Oportuno de la Actividad Económica: https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/ioae/ioae2026_12.pdf\nEl Independiente: https://elindependiente.mx/economia/2026/12/22/mexico-cierra-2026-con-crecimiento-moderado-servicios-al-frente-industria-desigual-y-riesgos-a-la-baja/",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#Economía",
+  "#INEGI",
+  "#CiudadJuárez"
+ ],
+ "sources": [
+  "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/ioae/ioae2026_12.pdf",
+  "https://elindependiente.mx/economia/2026/12/22/mexico-cierra-2026-con-crecimiento-moderado-servicios-al-frente-industria-desigual-y-riesgos-a-la-baja/"
+ ]
+}
