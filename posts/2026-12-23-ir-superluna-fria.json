@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-23-ir-superluna-fria",
+ "pagina": "impulsoreal",
+ "estilo": "editorial",
+ "fondo": "negro",
+ "kicker": "Esta noche, mira al oriente",
+ "texto": "La última luna llena del año es <em>la más cercana a la Tierra</em> de 2026.",
+ "texto_y": 150,
+ "texto_ancho": 760,
+ "texto_alto": 430,
+ "texto_max": 80,
+ "filas_y": 640,
+ "filas": [
+  {
+   "n": "23–25",
+   "t": "Las noches para verla. Sale al atardecer, por el oriente."
+  },
+  {
+   "n": "24 DIC",
+   "t": "La fase llena es la madrugada del jueves (hora del centro, según el INAOE)."
+  },
+  {
+   "n": "ENE",
+   "t": "La siguiente superluna llega en enero de 2027."
+  }
+ ],
+ "fuente": "Fuentes: N+ (con datos de la NASA) y Uno TV (con datos del INAOE)",
+ "pregunta": "¿Vas a salir a verla?",
+ "post": "La última luna llena del año es la más cercana a la Tierra de todo 2026.\n\nSe le llama «Luna Fría» y es superluna: llega llena cuando está cerca del punto de su órbita más próximo a nosotros. Se ve un poco más grande y brillante, aunque a simple vista la diferencia no siempre se nota. La fase llena cae en la madrugada del jueves 24 (hora del centro de México, según el INAOE), pero puedes verla del 23 al 25: sale al atardecer por el oriente. Busca un lugar con el horizonte despejado.\n\nLa siguiente superluna llega en enero de 2027.\n\n¿Vas a salir a verla?",
+ "hashtags": [
+  "#Ciencia",
+  "#Superluna",
+  "#Mexico"
+ ],
+ "sources": [
+  "https://www.nmas.com.mx/ciencia-tecnologia/astronomia/cuando-es-luna-llena-diciembre-2026-esta-noche-veras-ultima-superluna-fria-por-que-especial/",
+  "https://www.unotv.com/ciencia-y-tecnologia/superluna-fria-de-diciembre-2026-a-que-hora-verla-en-mexico-y-cuando-sera-la-ultima-luna-llena-del-ano/"
+ ],
+ "nota": "23 dic: N+ (NASA) y Uno TV (INAOE) coinciden en superluna, última luna llena y la más cercana del año, siguiente en enero 2027. La hora exacta no coincide entre fuentes: no se pone. Pieza extra por los objetivos semanales del panel (pedido de Alberto 23 dic)."
+}

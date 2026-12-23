@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-23-ir-regla-del-72",
+ "pagina": "impulsoreal",
+ "motor": "post",
+ "historia": "posts/2026-12-23-ir-regla-del-72.json",
+ "hora": "2026-12-23 18:30",
+ "redes": [
+  "facebook"
+ ],
+ "formato": "IR · Gráfica",
+ "serie": "Cosas que nadie te explicó",
+ "tema": "Regla del 72: en cuántos años se duplica el dinero (y la inflación al revés)",
+ "texto": "Divide 72 entre la tasa anual y sabrás, más o menos, en cuántos años se duplica tu dinero.\n\nSe llama «regla del 72» y funciona con interés compuesto, es decir, cuando los rendimientos se reinvierten:\n• Al 4 % anual: 72 ÷ 4 = unos 18 años.\n• Al 9 % anual: 72 ÷ 9 = unos 8 años.\n\nLa misma cuenta sirve al revés: si divides 72 entre la inflación, te da una idea de en cuántos años tu dinero guardado bajo el colchón compra la mitad.\n\nEs una aproximación: no cuenta impuestos, comisiones ni que las tasas cambien, y pierde exactitud con tasas muy bajas o muy altas. No es una recomendación de inversión.\n\n¿Ya sabías esta cuenta?\n\n#FinanzasPersonales #Dinero #Ahorro",
+ "imagen": "https://raw.githubusercontent.com/albertogarciardguez-create/pagina-fb/main/docs/tarjetas/2026-12-23-ir-regla-del-72.jpg",
+ "costo": "$0",
+ "experimento": "pieza extra por los objetivos semanales del panel (35 publicaciones)",
+ "solo_render": true
+}

@@ -1,0 +1,18 @@
+{
+ "id": "2026-12-23-ir-superluna-fria",
+ "pagina": "impulsoreal",
+ "motor": "post",
+ "historia": "posts/2026-12-23-ir-superluna-fria.json",
+ "hora": "2026-12-23 17:30",
+ "redes": [
+  "facebook"
+ ],
+ "formato": "IR · Gráfica",
+ "serie": "Actualidad explicada",
+ "tema": "Superluna Fría: última luna llena de 2026 y la más cercana del año",
+ "texto": "La última luna llena del año es la más cercana a la Tierra de todo 2026.\n\nSe le llama «Luna Fría» y es superluna: llega llena cuando está cerca del punto de su órbita más próximo a nosotros. Se ve un poco más grande y brillante, aunque a simple vista la diferencia no siempre se nota. La fase llena cae en la madrugada del jueves 24 (hora del centro de México, según el INAOE), pero puedes verla del 23 al 25: sale al atardecer por el oriente. Busca un lugar con el horizonte despejado.\n\nLa siguiente superluna llega en enero de 2027.\n\n¿Vas a salir a verla?\n\n#Ciencia #Superluna #Mexico",
+ "imagen": "https://raw.githubusercontent.com/albertogarciardguez-create/pagina-fb/main/docs/tarjetas/2026-12-23-ir-superluna-fria.jpg",
+ "costo": "$0",
+ "experimento": "pieza extra por los objetivos semanales del panel (35 publicaciones)",
+ "solo_render": true
+}

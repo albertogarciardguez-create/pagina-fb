@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-23-ir-regla-del-72",
+ "pagina": "impulsoreal",
+ "estilo": "editorial",
+ "fondo": "claro",
+ "kicker": "Cuentas que nadie te enseñó",
+ "texto": "Divide 72 entre la tasa anual y sabrás en cuántos años <em>se duplica tu dinero.</em>",
+ "texto_y": 150,
+ "texto_ancho": 780,
+ "texto_alto": 430,
+ "texto_max": 76,
+ "filas_y": 640,
+ "filas": [
+  {
+   "n": "4 %",
+   "t": "72 ÷ 4 = unos 18 años para duplicar lo que ahorras."
+  },
+  {
+   "n": "9 %",
+   "t": "72 ÷ 9 = unos 8 años. A más tasa, menos tiempo."
+  },
+  {
+   "n": "AL REVÉS",
+   "t": "Con la inflación, te dice en cuántos años tu dinero vale la mitad."
+  }
+ ],
+ "fuente": "Aproximación, no es recomendación. Fuentes: Openbank y Schroders",
+ "pregunta": "¿Ya sabías esta cuenta?",
+ "post": "Divide 72 entre la tasa anual y sabrás, más o menos, en cuántos años se duplica tu dinero.\n\nSe llama «regla del 72» y funciona con interés compuesto, es decir, cuando los rendimientos se reinvierten:\n• Al 4 % anual: 72 ÷ 4 = unos 18 años.\n• Al 9 % anual: 72 ÷ 9 = unos 8 años.\n\nLa misma cuenta sirve al revés: si divides 72 entre la inflación, te da una idea de en cuántos años tu dinero guardado bajo el colchón compra la mitad.\n\nEs una aproximación: no cuenta impuestos, comisiones ni que las tasas cambien, y pierde exactitud con tasas muy bajas o muy altas. No es una recomendación de inversión.\n\n¿Ya sabías esta cuenta?",
+ "hashtags": [
+  "#FinanzasPersonales",
+  "#Dinero",
+  "#Ahorro"
+ ],
+ "sources": [
+  "https://www.openbank.es/open-to-learn/regla-del-72",
+  "https://www.schroders.com/es-es/es/inversores-particulares/visi%C3%B3n-de-mercado/la-regla-del-72-en-cuanto-tiempo-podrias-duplicar-tu-dinero/"
+ ],
+ "nota": "Ejemplos 4 % → 18 años (Openbank y Schroders) y 9 % → 8 años (Openbank). La aplicación a la inflación es la misma aritmética (72/tasa). Pieza extra por los objetivos semanales del panel."
+}
