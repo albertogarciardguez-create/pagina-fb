@@ -4,11 +4,16 @@
  "motor": "sabiduria",
  "historia": "sabiduria/2026-12-23-sab-seneca-tiempo.json",
  "hora": "2026-12-24 13:00",
- "redes": ["facebook", "tiktok", "youtube"],
+ "redes": [
+  "facebook",
+  "tiktok",
+  "youtube"
+ ],
  "formato": "IR · Sabiduría en 15 segundos",
  "serie": "Sabiduría en 15 segundos",
  "tema": "Piloto: Séneca, De la brevedad de la vida 1.3 (plantilla E, reloj de arena)",
  "titulo": "Séneca: no es que tengamos poco tiempo… #Shorts",
  "solo_render": true,
- "nota": "Piloto para aprobación de Alberto: solo se renderiza, no se publica ni se programa."
+ "nota": "Piloto para aprobación de Alberto: solo se renderiza, no se publica ni se programa.",
+ "voz": "ElevenLabs · Edgardo Narración Profesional"
 }
