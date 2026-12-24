@@ -32,7 +32,8 @@ MOTORES = {"reel": "engine/build.py", "diorama": "engine/build_diorama.py", "ani
            "if": "engine/build_if.py",  # Impulso Fronterizo 2.0 (foto), solo "facebook"  # visual = noticias visuales de IR (22 dic 2026), foto, solo "facebook"
            "presentador": "engine/presentador.py",  # Alberto a cámara (lipsync); el agente sube el MP4 al release antes
            "plastilina": "engine/build_plastilina.py",  # documental 3D de IR; plastilina.yml deja el MP4 en el release antes
-           "comic": "engine/build_comic.py"}  # presentador ilustrado de IR (2D, lip sync)
+           "comic": "engine/build_comic.py",  # presentador ilustrado de IR (2D, lip sync)
+           "sabiduria": "engine/build_sabiduria.py"}  # IR · Sabiduría en 15 segundos (frase + ElevenLabs, 23 dic 2026)
 FOTOS = ("post", "visual", "if")  # motores que producen una foto (JPG), no un video
 PREF = {"senorfutbol": "SF", "impulsoreal": "IR", "pulsofronterizo": "PF",
         "impulsofronterizo": "PF"}  # misma página de Facebook («Pulso Fronterizo»): secretos PF_

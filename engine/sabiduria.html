@@ -1,0 +1,95 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:CG;font-weight:600;src:url(fonts/cormorant-garamond-latin-600-normal.woff2)}
+@font-face{font-family:CG;font-weight:700;src:url(fonts/cormorant-garamond-latin-700-normal.woff2)}
+@font-face{font-family:CG;font-weight:600;font-style:italic;src:url(fonts/cormorant-garamond-latin-600-italic.woff2)}
+@font-face{font-family:CZ;src:url(fonts/cinzel-latin-600-normal.woff2)}
+body{margin:0;background:#000}</style><canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// Sabiduría en 15 segundos · Impulso Real. Una frase por video, narrada, con ilustración de grabado animada.
+// window.STORY: frase, resaltar [palabras], autor, obra, kicker, escena; window.TIMING: {words [{w,t0,t1}], total, fin_voz}
+const S = window.STORY, T = window.TIMING, W = 1080, H = 1920, g = document.getElementById('c').getContext('2d');
+const C = { negro: '#080808', marfil: '#F5F1E8', nar: '#F97316', oro: '#C69C54', carbon: '#202020', sepia: '#A67C52' };
+const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), ease = x => { x = cl(x); return x * x * (3 - 2 * x); }, lerp = (a, b, p) => a + (b - a) * p;
+const rnd = n => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+const limpia = w => w.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9ñ]/g, '');
+const HL = new Set((S.resaltar || []).map(limpia));
+
+// ---------- grano de papel (se precalcula) ----------
+const grano = document.createElement('canvas'); grano.width = 540; grano.height = 960; { const x = grano.getContext('2d'), d = x.createImageData(540, 960); for (let i = 0; i < d.data.length; i += 4) { const v = Math.random() * 255; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 18; } x.putImageData(d, 0, 0); }
+
+// ---------- texto: acomodo en renglones ----------
+let LAY = null, GH = 0; // GH: hasta qué palabra se ve en tenue desde el cuadro 0 (la primera oración = el gancho)
+function acomoda() {
+  const ws = T.words; let tam = S.tam || 100, lines;
+  for (; tam >= 60; tam -= 4) {
+    g.font = `600 ${tam}px CG`; lines = [[]]; let w = 0; const max = 900, sp = g.measureText(' ').width;
+    for (const p of ws) { const pw = g.measureText(p.w).width; if (w + pw > max && lines[lines.length - 1].length) { lines.push([]); w = 0; } lines[lines.length - 1].push({ ...p, pw }); w += pw + sp; }
+    if (lines.length <= (S.max_renglones || 5)) break;
+  }
+  g.font = `600 ${tam}px CG`; const sp = g.measureText(' ').width, lh = tam * 1.16, y0 = (S.texto_y || 560) - (lines.length - 1) * lh / 2;
+  lines.forEach((ln, i) => { const tot = ln.reduce((a, p) => a + p.pw, 0) + sp * (ln.length - 1); let x = W / 2 - tot / 2; ln.forEach(p => { p.x = x; p.y = y0 + i * lh; x += p.pw + sp; }); });
+  LAY = { lines, tam, lh, y1: y0 + (lines.length - 1) * lh }; let i = 0; lines.flat().forEach(p => { p.i = i++; }); GH = Math.max(0, lines.flat().findIndex(p => /[…\.]$/.test(p.w)));
+}
+
+// ---------- escena: reloj de arena en grabado ----------
+function hatch(path, ang, sep, col, lw, x0, y0, w, h) { g.save(); g.clip(path); g.strokeStyle = col; g.lineWidth = lw; g.beginPath(); const c = Math.cos(ang), s = Math.sin(ang), R = Math.hypot(w, h); for (let d = -R; d < R; d += sep) { const cx = x0 + w / 2 + d * -s, cy = y0 + h / 2 + d * c; g.moveTo(cx - c * R, cy - s * R); g.lineTo(cx + c * R, cy + s * R); } g.stroke(); g.restore(); }
+function bulbo(arriba) { const p = new Path2D(), k = arriba ? -1 : 1; p.moveTo(-200, k * 330); p.bezierCurveTo(-210, k * 190, -40, k * 90, -14, k * 8); p.lineTo(14, k * 8); p.bezierCurveTo(40, k * 90, 210, k * 190, 200, k * 330); p.closePath(); return p; }
+function reloj(t, D) {
+  const p = cl(t / (D * 1.25)); // cuánto ha caído (nunca se vacía del todo en el video)
+  g.save(); g.lineJoin = g.lineCap = 'round';
+  // resplandor detrás
+  const rg = g.createRadialGradient(0, 0, 40, 0, 0, 560); rg.addColorStop(0, 'rgba(198,156,84,.30)'); rg.addColorStop(1, 'rgba(198,156,84,0)'); g.fillStyle = rg; g.fillRect(-600, -600, 1200, 1200);
+  // arena de arriba (baja) y de abajo (sube)
+  const top = bulbo(true), bot = bulbo(false);
+  g.save(); g.clip(top); const ya = lerp(-300, -40, p); g.fillStyle = C.oro; g.beginPath(); g.moveTo(-220, ya + 18); g.quadraticCurveTo(0, ya + 70, 220, ya + 18); g.lineTo(220, 0); g.lineTo(-220, 0); g.fill(); hatch(top, .9, 9, 'rgba(60,40,20,.35)', 2, -220, ya, 440, 340); g.restore();
+  g.save(); g.clip(bot); const hb = lerp(40, 170, p); g.fillStyle = C.oro; g.beginPath(); g.moveTo(-220, 330); g.lineTo(-220, 330 - hb * .35); g.quadraticCurveTo(0, 330 - hb * 1.5, 220, 330 - hb * .35); g.lineTo(220, 330); g.fill(); g.restore();
+  hatch(bot, .9, 9, 'rgba(60,40,20,.25)', 2, -220, 330 - hb * 1.5, 440, hb * 1.5);
+  // chorro y granos
+  g.strokeStyle = C.oro; g.lineWidth = 5; g.beginPath(); g.moveTo(0, 6); g.lineTo(0, 330 - hb * 1.45); g.stroke();
+  for (let k = 0; k < 26; k++) { const q = (t * 1.6 + rnd(k)) % 1, y = lerp(10, 330 - hb * 1.45, q); g.fillStyle = 'rgba(245,241,232,.85)'; g.beginPath(); g.arc((rnd(k + 3) - .5) * 8, y, 2.2, 0, 7); g.fill(); }
+  // vidrio: contorno y sombreado de grabado del lado izquierdo
+  for (const b of [top, bot]) { g.strokeStyle = C.marfil; g.lineWidth = 5; g.stroke(b); g.save(); g.clip(b); const sh = new Path2D(); sh.rect(-230, -340, 110, 680); hatch(sh, -1.1, 10, 'rgba(245,241,232,.22)', 2, -230, -340, 110, 680); g.restore(); g.strokeStyle = 'rgba(245,241,232,.5)'; g.lineWidth = 3; g.beginPath(); g.moveTo(120, b === top ? -300 : 300); g.quadraticCurveTo(150, b === top ? -220 : 220, 110, b === top ? -160 : 160); g.stroke(); }
+  // marco de madera: tapas y postes con achurado
+  for (const y of [-372, 330]) { const tp = new Path2D(); tp.roundRect(-270, y, 540, 42, 10); g.fillStyle = C.sepia; g.fill(tp); hatch(tp, 0, 7, 'rgba(8,8,8,.45)', 2, -270, y, 540, 42); hatch(tp, .7, 11, 'rgba(8,8,8,.25)', 1.5, -270, y, 540, 42); g.strokeStyle = C.negro; g.lineWidth = 4; g.stroke(tp); }
+  for (const x of [-250, 250]) { const po = new Path2D(); po.roundRect(x - 12, -332, 24, 664, 8); g.fillStyle = C.sepia; g.fill(po); hatch(po, Math.PI / 2, 6, 'rgba(8,8,8,.5)', 2, x - 12, -332, 24, 664); g.strokeStyle = C.negro; g.lineWidth = 3; g.stroke(po); for (let y = -300; y < 330; y += 90) { g.strokeStyle = 'rgba(8,8,8,.6)'; g.lineWidth = 4; g.beginPath(); g.moveTo(x - 12, y); g.lineTo(x + 12, y + 8); g.stroke(); } }
+  g.restore();
+}
+const ESCENAS = { reloj };
+
+// ---------- cuadro ----------
+window.frame = t => {
+  if (!LAY) acomoda();
+  const D = T.total, fv = T.fin_voz;
+  g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = C.negro; g.fillRect(0, 0, W, H);
+  // luz cálida que respira
+  const lz = g.createRadialGradient(540, 1250, 50, 540, 1250, 900); lz.addColorStop(0, `rgba(166,124,82,${.20 + .04 * Math.sin(t * 1.3)})`); lz.addColorStop(1, 'rgba(8,8,8,0)'); g.fillStyle = lz; g.fillRect(0, 0, W, H);
+  // polvo en suspensión (capa lejana, parallax lento)
+  for (let k = 0; k < 40; k++) { const x = (rnd(k) * W + t * (8 + rnd(k + 1) * 10)) % W, y = 900 + rnd(k + 2) * 900 - t * (4 + rnd(k + 5) * 6), a = .15 + .25 * Math.sin(t * 1.5 + k); g.fillStyle = `rgba(245,241,232,${Math.max(0, a)})`; g.beginPath(); g.arc(x, y, 1.2 + rnd(k + 7) * 2, 0, 7); g.fill(); }
+  // ilustración: Ken Burns lento + leve deriva (capa cercana)
+  const z = lerp(1, 1.09, t / D), dx = Math.sin(t * .35) * 10;
+  g.save(); g.translate(540 + dx, (S.escena_y || 1370)); g.scale(.78 * z, .78 * z); (ESCENAS[S.escena] || reloj)(t, D); g.restore();
+  // velo para que el texto respire
+  const vg = g.createLinearGradient(0, 0, 0, 1100); vg.addColorStop(0, 'rgba(8,8,8,.92)'); vg.addColorStop(.75, 'rgba(8,8,8,.6)'); vg.addColorStop(1, 'rgba(8,8,8,0)'); g.fillStyle = vg; g.fillRect(0, 0, W, 1100);
+  // kicker (gancho visual del segundo 0)
+  if (S.kicker) { g.globalAlpha = cl(1 - (t - fv) / .6, .55, 1); g.font = '40px CZ'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = C.oro; const ky = (S.texto_y || 560) - LAY.lh * (LAY.lines.length - 1) / 2 - 135, kw = g.measureText(S.kicker).width; g.fillText(S.kicker, W / 2, ky); g.fillRect(W / 2 - kw / 2 - 90, ky - 1, 60, 2); g.fillRect(W / 2 + kw / 2 + 30, ky - 1, 60, 2); g.globalAlpha = 1; }
+  // frase palabra por palabra (la primera ya está en el cuadro 0)
+  g.font = `600 ${LAY.tam}px CG`; g.textAlign = 'left'; g.textBaseline = 'middle';
+  for (const ln of LAY.lines) for (const p of ln) {
+    const a0 = p.t0 - .18; let q = ease((t - a0) / .28); if (p === LAY.lines[0][0]) q = 1; if (p.i <= GH) q = Math.max(q, .3); if (q <= 0) continue;
+    const hl = HL.has(limpia(p.w)), on = t >= p.t0 - .05 && t <= p.t1 + .1;
+    g.globalAlpha = q; g.fillStyle = hl && t >= p.t0 - .05 ? C.nar : (on ? '#FFFFFF' : C.marfil);
+    g.shadowColor = 'rgba(0,0,0,.8)'; g.shadowBlur = 18; g.fillText(p.w, p.x, p.y + (1 - q) * 16); g.shadowBlur = 0;
+  }
+  g.globalAlpha = 1;
+  // autor y obra
+  const ua = ease((t - fv - .25) / .5);
+  if (ua > 0) { g.globalAlpha = ua; g.textAlign = 'center'; g.font = '50px CZ'; g.fillStyle = C.oro; g.fillText('— ' + S.autor, W / 2, LAY.y1 + LAY.lh * .5 + 80 + (1 - ua) * 10); if (S.obra) { g.font = 'italic 600 36px CG'; g.fillStyle = 'rgba(245,241,232,.7)'; g.fillText(S.obra, W / 2, LAY.y1 + LAY.lh * .5 + 136 + (1 - ua) * 10); } g.globalAlpha = 1; }
+  // firma discreta
+  g.textAlign = 'center'; g.font = '26px CZ'; g.fillStyle = 'rgba(245,241,232,.45)'; g.fillText('IMPULSO REAL', W / 2, 1745); g.fillStyle = C.nar; g.beginPath(); g.arc(W / 2 - 132, 1745, 5, 0, 7); g.fill();
+  // grano, viñeta y entrada en negro de 3 cuadros nada más
+  g.globalCompositeOperation = 'overlay'; g.drawImage(grano, ((t * 37) % 2) * -40, ((t * 53) % 2) * -40, 1200, 2100); g.globalCompositeOperation = 'source-over';
+  const vi = g.createRadialGradient(540, 960, 520, 540, 960, 1250); vi.addColorStop(0, 'rgba(0,0,0,0)'); vi.addColorStop(1, 'rgba(0,0,0,.75)'); g.fillStyle = vi; g.fillRect(0, 0, W, H);
+  return g.canvas.toDataURL('image/jpeg', .9).split(',')[1];
+};
+document.fonts.load('600 80px CG').then(() => document.fonts.load('40px CZ')).then(() => document.fonts.load('italic 600 36px CG')).then(() => { window.READY = true; });
+</script>
