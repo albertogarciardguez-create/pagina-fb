@@ -40,6 +40,9 @@ Reglas desde el 22 dic (prueba de una sola variable esta semana: la duración):
 3. Comentarios: cada corrida revisa con Windsor los comentarios de las publicaciones de Impulso Real de los últimos 7 días y responde los genuinos (máx. 10 al día) con una respuesta útil y humana, en español de México, sin plantillas repetidas, sin pedir nada y sin datos que no estén verificados; ignora spam y ofensas (no los respondas). Regístralo en el control. Hasta el 23 dic había 0 comentarios en 30 días.
 4. En el control diario anota el avance contra los objetivos (publicaciones, reels, comentarios respondidos). El domingo 27, en el reporte semanal, evalúa si subir a 8 publicaciones bajó el alcance o el % visto por pieza y propón a Alberto si se mantiene.
 
+## 📜 SABIDURÍA EN 15 SEGUNDOS (aprobada por Alberto el 24 dic 2026) — serie ADICIONAL de Impulso Real
+3 videos diarios de 10–15 s (07:00 Biblia · 11:00 estoicos/filósofos/grandes personajes · 21:30 reflexión), voz Jorge, estilos «hud» y «biblia». No cuentan contra el máximo de piezas del agente IR ni lo sustituyen: los produce su propia tarea programada («IR · Sabiduría en 15 segundos»). Guía completa: `engine/sabiduria.md`. El agente IR no los produce ni los mueve; solo los registra en el control diario.
+
 ## 🎬 FORMATO DE VIDEO DE IMPULSO REAL (desde el 16 dic 2026, aprobado por Alberto el 15 dic)
 Los videos diarios de Impulso Real son dos: **cómic** a las 12:30 (`"motor": "comic"`) y **plastilina 3D** a las 19:30 (`"motor": "plastilina"`). Reemplazan a la plantilla 2D «personas» solo en Impulso Real; Señor Fútbol no cambia. **Los temas no cambian**: mandan las filas autorizadas de la hoja Temario. A las 16:00 va una **noticia explicada** en cómic (pedido de Alberto, 15 dic): un hecho de las últimas 72 h con 2 fuentes y qué significa para la gente; si ese día no hay noticia verificable, va la gráfica. Máximo 3 piezas al día. Guía: `engine/plastilina/LEEME.md`.
 
