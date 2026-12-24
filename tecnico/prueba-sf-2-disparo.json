@@ -1,0 +1,202 @@
+{
+ "plantilla": "explicador3d",
+ "modelo": "balon",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "voice": "em_alex",
+ "speed": 1.06,
+ "pausaFrase": 0.2,
+ "pausaEscena": 0.25,
+ "inicio": 0.2,
+ "cola": 1.2,
+ "post": "",
+ "hashtags": [],
+ "id": "prueba-sf-2-disparo",
+ "titulo": "Prueba 2 · física de un disparo",
+ "scenes": [
+  {
+   "say": "Así se ve un disparo en cámara lenta.",
+   "titulo": "LA CIENCIA\nDEL DISPARO",
+   "golpe": {
+    "a": 0.47,
+    "s": 0,
+    "f": 0,
+    "dur": 2.6,
+    "lineal": true
+   },
+   "cam": {
+    "az": 100,
+    "el": 6,
+    "dist": 9.5,
+    "mira": [
+     0,
+     0.9,
+     12.4
+    ]
+   },
+   "cam2": {
+    "az": 85,
+    "el": 5,
+    "dist": 5.0,
+    "mira": [
+     0,
+     0.55,
+     11.6
+    ]
+   },
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "estadio",
+     "s": 0,
+     "at": 0,
+     "g": 0.5
+    },
+    {
+     "k": "pasos",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.5
+    }
+   ],
+   "fuente": "Simulación ilustrativa"
+  },
+  {
+   "say": "Pie y balón están juntos apenas nueve milésimas de segundo… y el balón se aplasta hasta seis centímetros.",
+   "golpe": {
+    "de": 0.47,
+    "a": 0.66,
+    "s": 0,
+    "f": 0,
+    "dur": 5.2,
+    "lineal": true
+   },
+   "vuelo": {
+    "a": 0.1,
+    "s": 1,
+    "f": 0.3,
+    "dur": 2.2,
+    "lineal": true
+   },
+   "lento": {
+    "s": 0,
+    "f": 0,
+    "t": "CÁMARA LENTA"
+   },
+   "dato": {
+    "n": "9 MS · 6.2 CM",
+    "l": "MEDICIÓN REAL · ESTUDIO DE 2009",
+    "s": 0,
+    "f": 0.6,
+    "y": 330
+   },
+   "cam": {
+    "az": 62,
+    "el": 4,
+    "dist": 1.9,
+    "mira": [
+     0,
+     0.16,
+     11.12
+    ]
+   },
+   "cam2": {
+    "az": 75,
+    "el": 3,
+    "dist": 1.55,
+    "mira": [
+     0,
+     0.14,
+     11.1
+    ]
+   },
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.9
+    }
+   ],
+   "fuente": "Simulación ilustrativa · medición: Shinkai et al. (2009), cámaras de 5,000 cuadros/s"
+  },
+  {
+   "say": "Al recuperar su forma, sale disparado.",
+   "golpe": {
+    "a": 1,
+    "s": 0,
+    "f": 0,
+    "dur": 0.6
+   },
+   "vuelo": {
+    "a": 1,
+    "s": 0,
+    "f": 0.1,
+    "dur": 1.6,
+    "lineal": true
+   },
+   "cam": {
+    "az": 150,
+    "el": 8,
+    "dist": 3.0,
+    "mira": [
+     0,
+     0.3,
+     10.5
+    ],
+    "sigue": [
+     0,
+     0.2,
+     0
+    ]
+   },
+   "cam2": {
+    "az": 175,
+    "el": 6,
+    "dist": 4.0,
+    "mira": [
+     0,
+     0.3,
+     9
+    ],
+    "sigue": [
+     0,
+     0.3,
+     0
+    ]
+   },
+   "mus": "mayor",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.8
+    },
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0.95,
+     "g": 0.6
+    }
+   ],
+   "fuente": "Simulación ilustrativa"
+  },
+  {
+   "say": "Síguenos.",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "LA CIENCIA",
+    "DEL FÚTBOL"
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.pubmed.gov/19276844/",
+  "https://edu.rsc.org/download?ac=14978",
+  "https://store.epicsports.com/resources/ballconstruction.html"
+ ]
+}

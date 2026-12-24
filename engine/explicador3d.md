@@ -61,3 +61,23 @@ En `engine/explicador3d.html`, `MOD.<nombre> = () => { …construye con caja/cil
 - **Three.js en el navegador** usa el mismo flujo de render que ya tienen las otras plantillas. Es gratis, corre en la nube y en GitHub, y cada escena se escribe como datos (JSON).
 - **Blender** daría mejor acabado, pero cada objeto hay que modelarlo a mano y en la nube renderiza mucho más lento. Queda como opción para piezas estrella.
 - **Remotion** no hace falta: la composición, los subtítulos y la exportación ya los hace el motor.
+
+## v2 (24 dic 2026, tras la revisión de Alberto: «La Ciencia del Fútbol»)
+
+- **Contorno de tinta por posproceso:** se dibujan normales y profundidad en otra pasada, y los bordes (silueta y aristas internas) salen en negro. Ya no se usa el «casco invertido».
+- **Modelos con detalle:**
+  - Balón de 32 paneles (12 pentágonos y 20 hexágonos) con costuras hundidas en la geometría y grano de poliuretano.
+  - Cinco capas en mitades con textura de material: cubierta, tres forros de tela y cámara de hule, más la válvula.
+  - Futbolista original articulado (cadera, muslo, espinilla, botín extruido con franja) con una patada en 8 poses clave.
+  - Elevador: rieles en T con soportes y tornillos, chasis en C, polea con canales hecha en torno, motor con aletas, bancada de vigas I y cables con textura trenzada.
+- **Escenarios:**
+  - Estadio completo de noche: cancha de 105 × 68 m con todas sus líneas, dos porterías con red, cuatro tribunas escalonadas con butacas y público, techos con columnas, publicidad sin marcas, cuatro torres de luz con halo y estrellas.
+  - Edificio en la ciudad con fachada de vidrio que se vuelve transparente.
+- **Simulación:** el balón se deforma en el golpe (se aplana del lado del pie), sale con giro, deja estela y estira la red. Hay onda de impacto y sombra de contacto.
+- **Vista desmontada:** las capas se apilan en vertical, como en una lámina técnica.
+- **Subtítulos secundarios:** abajo, en una pastilla oscura y más chicos, para no tapar el objeto.
+- **Campos nuevos:**
+  - Balón: `golpe` (0–1, la patada completa), `vuelo` (0–1), `regresa`, `abre` (0–1, desmontaje), `giro`, `jugador` (0 = oculto).
+  - Escena: `lento` (chip «CÁMARA LENTA»), `cam.sigue` (la cámara sigue al balón) y `etiquetas[].hasta`.
+- **Pruebas:** `tecnico/prueba-sf-1-desmontaje.json`, `tecnico/prueba-sf-2-disparo.json` y `tecnico/prueba-sf-3-estadio.json`. Evaluación y comparación en `kits/la-ciencia-del-futbol-pruebas/`.
+- **Límite del motor (auditoría):** con Three.js en CPU de la nube (2 núcleos, sin GPU) el render tarda unos 2 s por cuadro. Blender sí corre en la nube (`bpy` 5.0.1), pero EEVEE necesita GPU y falla. Cycles en CPU tardó 16 s por cuadro a 540 × 960, así que a 1080 × 1920 serían más de 1 min por cuadro (unas 10 h por 20 s). Para acercarse a la referencia (90/100) hace falta Blender con EEVEE en una Mac con chip M, o en una máquina con GPU, y modelos hechos a mano o con licencia.
