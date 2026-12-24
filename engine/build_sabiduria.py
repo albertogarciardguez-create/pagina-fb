@@ -44,7 +44,39 @@ def _api(path, key, body=None):
         return json.loads(r.read())
 
 
+def eleven_mcp(h, out):
+    """Audio ya generado con ElevenLabs desde el conector de Claude (historia: voz_eleven {url, words, voice_id, modelo, creditos}).
+    Sirve mientras falte el secreto ELEVENLABS_API_KEY en GitHub: el runner baja el MP3 una vez y lo guarda en caché."""
+    v = h["voz_eleven"]; os.makedirs(CACHE, exist_ok=True)
+    cm = os.path.join(CACHE, "sabiduria-" + hashlib.sha1((v.get("generation_id") or v["url"]).encode()).hexdigest()[:16] + ".mp3")
+    if not os.path.exists(cm):
+        with urllib.request.urlopen(v["url"], timeout=120) as r:
+            open(cm, "wb").write(r.read())
+    mp3 = os.path.join(out, "voz.mp3"); open(mp3, "wb").write(open(cm, "rb").read())
+    json.dump({"voice_id": v.get("voice_id"), "modelo": v.get("modelo"), "creditos": v.get("creditos"), "via": "conector ElevenLabs (Claude)"},
+              open(os.path.join(out, "creditos.json"), "w"), ensure_ascii=False, indent=1)
+    return mp3, [(w["start"], w["end"], w["text"]) for w in v["words"]], "elevenlabs"
+
+
+def pausas(mp3, ws, h, out):
+    """Silencios con intención después de las palabras que cierran idea (pausas {"tiempo…": 0.45}), sin acelerar ni estirar la voz."""
+    ps = h.get("pausas") or {}
+    if not ps:
+        return mp3, ws
+    wav = os.path.join(out, "voz_p.wav")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp3, "-ac", "1", "-ar", str(SR), wav], check=True)
+    a, _ = sf.read(wav); a = a if a.ndim == 1 else a.mean(1); piezas, nuevo, corr, i0 = [], [], 0.0, 0
+    for k, (t0, t1, tx) in enumerate(ws):
+        nuevo.append((t0 + corr, t1 + corr, tx))
+        if tx in ps and k + 1 < len(ws):
+            cut = int((t1 + ws[k + 1][0]) / 2 * SR); piezas += [a[i0:cut], np.zeros(int(ps[tx] * SR))]; i0 = cut; corr += ps[tx]
+    piezas.append(a[i0:]); sf.write(wav, np.concatenate(piezas).astype(np.float32), SR)
+    return wav, nuevo
+
+
 def eleven(h, out):
+    if h.get("voz_eleven"):
+        return eleven_mcp(h, out)
     cfg = json.load(open(os.path.join(ROOT, "config", "voz.json")))["elevenlabs"]
     e = h.get("eleven", {})
     vid, modelo = e.get("voice_id", cfg["voice_id"]), e.get("modelo", cfg.get("modelo", "eleven_multilingual_v2"))
@@ -134,6 +166,7 @@ def main():
             sys.exit(f"ALERTA ElevenLabs: {e}. No se genera el video (la serie no cambia de voz sin autorización).")
         log("AVISO: sin ElevenLabs en esta sesión (", str(e)[:120], "); la hoja de revisión usa la voz de prueba")
         mp3, ws, motor = edge(h, out)
+    mp3, ws = pausas(mp3, ws, h, out)
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", mp3], capture_output=True, text=True).stdout)
     W = palabras(h["frase"], ws); fin_voz = W[-1]["t1"]
     total = round(min(15.0, max(10.0, fin_voz + h.get("cola", 3.2))), 2)

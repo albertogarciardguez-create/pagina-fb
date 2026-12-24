@@ -8,18 +8,153 @@
  "texto_y": 540,
  "tam": 108,
  "frase": "No es que tengamos poco tiempo… es que perdemos mucho. La vida es lo bastante larga, si la sabemos usar.",
- "resaltar": ["perdemos", "mucho.", "usar."],
+ "resaltar": [
+  "perdemos",
+  "mucho.",
+  "usar."
+ ],
  "autor": "Séneca",
  "obra": "De la brevedad de la vida, 1.3 · traducción libre",
  "fuente": {
   "cita": "Séneca, De brevitate vitae 1.3: «Non exiguum temporis habemus, sed multum perdidimus. Satis longa vita… si tota bene collocaretur». Traducción libre al español; versión inglesa de Gareth D. Williams: «It's not that we have a short time to live, but that we waste much of it. Life is long enough…».",
-  "urls": ["https://archive.org/stream/SenecaOnTheShortnessOfLife/Seneca+on+the+Shortness+of+Life_djvu.txt", "https://quotewise.io/q/7uw45g/", "https://en.wikipedia.org/wiki/De_Brevitate_Vitae_(Seneca)"]
+  "urls": [
+   "https://archive.org/stream/SenecaOnTheShortnessOfLife/Seneca+on+the+Shortness+of+Life_djvu.txt",
+   "https://quotewise.io/q/7uw45g/",
+   "https://en.wikipedia.org/wiki/De_Brevitate_Vitae_(Seneca)"
+  ]
  },
- "eleven": {"estabilidad": 0.5, "estilo": 0.3, "velocidad": 0.95},
+ "eleven": {
+  "estabilidad": 0.5,
+  "estilo": 0.3,
+  "velocidad": 0.95
+ },
  "post": "No es que tengamos poco tiempo… es que perdemos mucho.\n\nLo escribió Séneca hace casi dos mil años, en «De la brevedad de la vida». Su idea: la vida alcanza para mucho, si no la regalamos en lo que no importa.\n\n¿En qué se te va el tiempo sin darte cuenta?",
- "hashtags": ["#ImpulsoReal", "#SabiduriaDiaria", "#Estoicismo", "#Seneca"],
+ "hashtags": [
+  "#ImpulsoReal",
+  "#SabiduriaDiaria",
+  "#Estoicismo",
+  "#Seneca"
+ ],
  "redes_textos": {
   "tiktok": "No es que tengamos poco tiempo… es que perdemos mucho. ¿En qué se te va el tiempo? #Estoicismo #Seneca #SabiduriaDiaria",
-  "youtube": {"titulo": "Séneca: no es que tengamos poco tiempo… #Shorts", "descripcion": "Séneca, De la brevedad de la vida (1.3), traducción libre. Voz generada con IA (ElevenLabs).\n\n#Estoicismo #Seneca #SabiduriaDiaria"}
+  "youtube": {
+   "titulo": "Séneca: no es que tengamos poco tiempo… #Shorts",
+   "descripcion": "Séneca, De la brevedad de la vida (1.3), traducción libre. Voz generada con IA (ElevenLabs).\n\n#Estoicismo #Seneca #SabiduriaDiaria"
+  }
+ },
+ "voz_eleven": {
+  "voice_id": "4Y9UUigvJkfz1nT3iTlC",
+  "voz": "Edgardo Narración Profesional",
+  "modelo": "eleven_multilingual_v2",
+  "generation_id": "t0BYRyeT6oz6vjnDRscj",
+  "creditos": 52,
+  "url": "https://elevenlabsusercontent.com/database/workspace/29b3e9fd63584d4c8b371c3cf279dd9b/content_generation/As8ettEEfJJQpiCzjvPJ/t0BYRyeT6oz6vjnDRscj/content.mp3?Expires=1798178400&KeyName=assets-cdn-key-1&Signature=pfWLQa8PC6h85qO6ZKxd7oDHZ_I=",
+  "words": [
+   {
+    "text": "No",
+    "start": 0,
+    "end": 0.163
+   },
+   {
+    "text": "es",
+    "start": 0.209,
+    "end": 0.255
+   },
+   {
+    "text": "que",
+    "start": 0.279,
+    "end": 0.348
+   },
+   {
+    "text": "tengamos",
+    "start": 0.406,
+    "end": 0.801
+   },
+   {
+    "text": "poco",
+    "start": 0.836,
+    "end": 1.045
+   },
+   {
+    "text": "tiempo…",
+    "start": 1.091,
+    "end": 1.579
+   },
+   {
+    "text": "es",
+    "start": 1.625,
+    "end": 1.683
+   },
+   {
+    "text": "que",
+    "start": 1.718,
+    "end": 1.8
+   },
+   {
+    "text": "perdemos",
+    "start": 1.846,
+    "end": 2.229
+   },
+   {
+    "text": "mucho.",
+    "start": 2.264,
+    "end": 2.659
+   },
+   {
+    "text": "La",
+    "start": 2.717,
+    "end": 2.81
+   },
+   {
+    "text": "vida",
+    "start": 2.856,
+    "end": 3.03
+   },
+   {
+    "text": "es",
+    "start": 3.053,
+    "end": 3.1
+   },
+   {
+    "text": "lo",
+    "start": 3.123,
+    "end": 3.181
+   },
+   {
+    "text": "bastante",
+    "start": 3.216,
+    "end": 3.622
+   },
+   {
+    "text": "larga,",
+    "start": 3.68,
+    "end": 4.04
+   },
+   {
+    "text": "si",
+    "start": 4.075,
+    "end": 4.18
+   },
+   {
+    "text": "la",
+    "start": 4.238,
+    "end": 4.307
+   },
+   {
+    "text": "sabemos",
+    "start": 4.354,
+    "end": 4.725
+   },
+   {
+    "text": "usar.",
+    "start": 4.795,
+    "end": 5.294
+   }
+  ]
+ },
+ "pausas": {
+  "tiempo…": 0.45,
+  "mucho.": 0.7,
+  "larga,": 0.25
  }
 }
