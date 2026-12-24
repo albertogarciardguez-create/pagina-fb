@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-24-if-1200-tmec-aranceles",
+ "plantilla": "economia",
+ "segmento": "12:00 Impulso Económico",
+ "seccion": "Economía y comercio",
+ "lugar": "México–EUA",
+ "titulo": "México y EU cierran 2026 <em>sin acuerdo</em> en aranceles",
+ "bajada": "El T-MEC sigue vigente, pero ahora se revisa cada año.",
+ "arte": {
+  "k": "linea",
+  "titulo": "T-MEC: de contrato largo a examen anual",
+  "puntos": [
+   {
+    "a": "JUL 2026",
+    "t": "Revisión sin consenso para extenderlo"
+   },
+   {
+    "a": "DIC 2026",
+    "t": "Fin de año sin acuerdo arancelario",
+    "hl": true
+   },
+   {
+    "a": "2027",
+    "t": "Revisiones del tratado cada año"
+   },
+   {
+    "a": "2036",
+    "t": "Vigencia actual del T-MEC"
+   }
+  ]
+ },
+ "fuente": "Fuente: EFE (Infobae) y Político MX, 23 dic 2026",
+ "post": "México y Estados Unidos cierran 2026 sin acuerdo en aranceles\n\nMéxico y Estados Unidos terminan el año sin un acuerdo arancelario. La presidenta Claudia Sheinbaum dijo que las pláticas siguen, pero no dio fecha: «Vamos a esperar a ver si llegamos a un acuerdo con Estados Unidos». El 22 de diciembre descartó garantizar un acuerdo inmediato y el 23 dijo que las exigencias de Washington que rechazó no eran de seguridad.\n\nContexto: en la primera revisión conjunta del T-MEC, en julio, no hubo consenso para extenderlo. El tratado sigue vigente hasta 2036, pero desde ahora se revisa cada año. Un analista citado por EFE lo resumió así: el T-MEC «pasó de ser un contrato a largo plazo a ser un examen anual prácticamente». Según Político MX, siguen los aranceles de 50 % al acero, aluminio y cobre, y de 25 % a los autos y a los productos que no cumplen las reglas del tratado; Washington pide reglas de origen más estrictas para frenar componentes asiáticos que entran por México.\n\nPor qué importa en la frontera: la industria maquiladora de Juárez exporta sobre todo a Estados Unidos, y las reglas de origen y los aranceles definen cuánto le cuesta hacerlo.\n\n¿Cómo se está viviendo esto en tu trabajo?\n\nFuentes:\nEFE vía Infobae: https://www.infobae.com/america/agencias/2026/12/23/el-t-mec-sobrevive-a-2026-con-la-integracion-norteamericana-en-terapia-intensiva/\nPolítico MX: https://politico.mx/2026/12/24/el-acuerdo-comercial-entre-mexico-y-estados-unidos-que-no-llega/",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#TMEC",
+  "#Aranceles",
+  "#CiudadJuárez"
+ ],
+ "sources": [
+  "https://www.infobae.com/america/agencias/2026/12/23/el-t-mec-sobrevive-a-2026-con-la-integracion-norteamericana-en-terapia-intensiva/",
+  "https://politico.mx/2026/12/24/el-acuerdo-comercial-entre-mexico-y-estados-unidos-que-no-llega/"
+ ],
+ "puntaje": {
+  "veracidad": 24,
+  "diseno": 16,
+  "originalidad": 13,
+  "relevancia": 15,
+  "titular": 9,
+  "interaccion": 6,
+  "marca": 5,
+  "total": 88
+ }
+}

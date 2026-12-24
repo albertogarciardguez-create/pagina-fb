@@ -11,7 +11,7 @@ JSON:
    "bajada": "una línea de contexto (opcional)",
    "foto": {"archivo": "visual/fotos/x.jpg", "credito": "Foto: Autor / Wikimedia Commons (CC BY 4.0)", "foco": [0.5, 0.4],
             "anio": "1965"},                                   # foto con licencia revisada (protagonista, 55–70 %)
-   "arte": {"k": "luna|papel_picado|barras", ...},             # sin foto: ilustración dibujada en código (etiqueta ILUSTRACIÓN)
+   "arte": {"k": "luna|papel_picado|barras|linea|mapa|puente", ...},  # linea: puntos [{a,t,hl}]; mapa: rio [[x,y]], puntos [{t,sub,x,y,hl,lado}], flecha, chip; puente: izq, der             # sin foto: ilustración dibujada en código (etiqueta ILUSTRACIÓN)
        # barras: {"titulo": "...", "items": [{"t": "Total", "v": 2.8}], "unidad": " %", "nota": "..."}
    "indicadores": [{"t": "Dólar (FIX)", "v": "$18.10", "nota": "↑ 3 cts", "color": "verde|rojo"}],  # servicio (2–5)
    "actualizado": "23 dic 2026 · 11:30 a. m.",                 # ultima y servicio (obligatorio ahí)
@@ -183,7 +183,111 @@ def arte_barras(w, h, o):
     return im
 
 
-ARTE = {"luna": arte_luna, "papel_picado": arte_papel_picado, "barras": arte_barras}
+def _cielo(w, h, top, low, sem=5, estrellas=120):
+    rnd = random.Random(sem); im = Image.new("RGB", (w, h)); d = ImageDraw.Draw(im, "RGBA")
+    for y in range(h):
+        t = y / h; d.line([(0, y), (w, y)], fill=tuple(int(top[k] + (low[k] - top[k]) * t) for k in range(3)))
+    for _ in range(estrellas):
+        x, y = rnd.random() * w, rnd.random() * h * .5; r = rnd.choice([1, 1, 1.6])
+        d.ellipse([x - r, y - r, x + r, y + r], fill=(230, 235, 250, 220))
+    return im, d, rnd
+
+
+def arte_linea(w, h, o):
+    """Línea de tiempo: {"titulo", "puntos": [{"a": "JUL 2026", "t": "texto corto", "hl": true}], "nota"}."""
+    im = Image.new("RGB", (w, h), AZUL); d = ImageDraw.Draw(im, "RGBA")
+    for x in range(-h, w, 34):
+        d.line([(x, 0), (x + h, h)], fill=(255, 255, 255, 10), width=2)
+    d.text((M, 150), o.get("titulo", ""), font=F("b", 34), fill=BLA)
+    pts = o["puntos"]; n = len(pts); y = 330; cw = (w - 2 * M) / n; x0, x1 = M + cw / 2, w - M - cw / 2
+    d.line([(x0, y), (x1, y)], fill=(255, 255, 255, 90), width=6)
+    paso = (x1 - x0) / max(1, n - 1)
+    for i, p in enumerate(pts):
+        x = x0 + i * paso; c = NAR if p.get("hl") else BLA
+        d.ellipse([x - 22, y - 22, x + 22, y + 22], fill=c); d.ellipse([x - 9, y - 9, x + 9, y + 9], fill=AZUL)
+        d.text((x, y - 56), p["a"], font=F("xb", 34), fill=c, anchor="ms")
+        f = F("is", 30); ancho = cw - 26
+        for j, l in enumerate(lineas(d, [(q, False) for q in p["t"].split()], f, ancho)[:5]):
+            d.text((x, y + 70 + j * 40), " ".join(q for q, _ in l), font=f, fill=BLA, anchor="ma")
+    if o.get("nota"):
+        parrafo(d, o["nota"], M, h - 300, w - 2 * M, F("i", 26), "#C9D3E0", maxl=2)
+    return im
+
+
+def arte_mapa(w, h, o):
+    """Mapa esquemático del río: {"puntos": [{"t", "sub", "x", "y", "hl"}], "rio": [[x,y],...] (0–1), "chip": "1846"}."""
+    im, d, rnd = _cielo(w, h, (24, 38, 58), (58, 64, 70), sem=9, estrellas=0)
+    for _ in range(900):  # textura de terreno
+        x, y = rnd.random() * w, rnd.random() * h; d.point((x, y), fill=(255, 255, 255, 18))
+    for k in range(0, w, 90):
+        d.line([(k, 0), (k, h)], fill=(255, 255, 255, 10)); 
+    for k in range(0, h, 90):
+        d.line([(0, k), (w, k)], fill=(255, 255, 255, 10))
+    rio = [(px * w, py * h) for px, py in o["rio"]]
+    d.line(rio, fill=(60, 150, 220, 120), width=26, joint="curve"); d.line(rio, fill=(110, 190, 245), width=10, joint="curve")
+    if o.get("rio_t"):
+        d.text((rio[1][0] + 30, rio[1][1]), o["rio_t"], font=F("is", 26), fill=(150, 205, 245), anchor="lm")
+    for p in o["puntos"]:
+        x, y = p["x"] * w, p["y"] * h; c = NAR if p.get("hl") else BLA
+        if p.get("hl"):
+            d.ellipse([x - 46, y - 46, x + 46, y + 46], fill=(255, 120, 29, 60))
+        d.ellipse([x - 16, y - 16, x + 16, y + 16], fill=c, outline=NEG, width=4)
+        lado = p.get("lado", "r"); ax = x + 34 if lado == "r" else x - 34; an = "l" if lado == "r" else "r"
+        d.text((ax, y - 4), p["t"], font=F("xb", 36), fill=c, anchor=an + "s")
+        if p.get("sub"):
+            d.text((ax, y + 6), p["sub"], font=F("is", 24), fill=GRI, anchor=an + "t")
+    if o.get("flecha"):
+        (ax, ay), (bx, by) = [(q[0] * w, q[1] * h) for q in o["flecha"]]
+        for k in range(0, 100, 8):
+            t0, t1 = k / 100, (k + 4) / 100
+            d.line([(ax + (bx - ax) * t0, ay + (by - ay) * t0), (ax + (bx - ax) * t1, ay + (by - ay) * t1)], fill=NAR, width=6)
+        ang = math.atan2(by - ay, bx - ax)
+        d.polygon([(bx, by), (bx - 30 * math.cos(ang - .45), by - 30 * math.sin(ang - .45)), (bx - 30 * math.cos(ang + .45), by - 30 * math.sin(ang + .45))], fill=NAR)
+    if o.get("chip"):
+        f = F("xb", 40); t = o["chip"]; tw = d.textlength(t, font=f)
+        d.rounded_rectangle([M, 130, M + tw + 44, 196], 14, fill=NAR); d.text((M + 22, 163), t, font=f, fill=NEG, anchor="lm")
+    d.text((w - M, 163), "N ↑", font=F("b", 30), fill=GRI, anchor="rm")
+    return im
+
+
+def arte_puente(w, h, o):
+    """Dos ciudades y un puente de noche: {"izq": "JUÁREZ", "der": "EL PASO"}."""
+    im, d, rnd = _cielo(w, h, (12, 18, 40), (64, 48, 78), sem=4, estrellas=160)
+    for capa, (col, base, amp, sem) in enumerate([((44, 36, 66), .52, .10, 2), ((28, 24, 44), .60, .06, 8)]):
+        r2 = random.Random(sem); f0 = r2.uniform(0, 6); pts = [(0, h)]
+        for x in range(0, w + 20, 20):
+            pts.append((x, h * base - amp * h * (.6 * math.sin(x / w * 3 + f0) + .4 * math.sin(x / w * 7 + f0 * 2))))
+        pts.append((w, h)); d.polygon(pts, fill=col)
+    yb = h * .70
+    for lado in (0, 1):  # edificios con ventanas encendidas
+        xs = range(0, int(w * .42), 46) if lado == 0 else range(int(w * .58), w, 46)
+        for x in xs:
+            bh = rnd.uniform(.05, .17) * h; d.rectangle([x, yb - bh, x + 40, yb], fill=(20, 18, 32))
+            for wy in range(int(yb - bh) + 10, int(yb) - 8, 16):
+                for wx in (x + 8, x + 24):
+                    if rnd.random() < .55:
+                        d.rectangle([wx, wy, wx + 7, wy + 7], fill=rnd.choice([(255, 196, 110), (255, 226, 160), (255, 150, 70)]))
+    d.rectangle([0, yb, w, h], fill=(16, 22, 36))
+    for y in range(int(yb + 40), int(h), 14):  # reflejos del río
+        for _ in range(4):
+            x = rnd.random() * w; d.line([(x, y), (x + rnd.uniform(20, 70), y)], fill=(255, 190, 110, 60), width=2)
+    d.rectangle([0, yb + 20, w, yb + 34], fill=(70, 130, 190, 90))
+    x0, x1, yt = w * .18, w * .82, yb - 40  # puente
+    d.rectangle([x0, yt, x1, yt + 16], fill=(210, 214, 224))
+    for k in range(8):
+        x = x0 + (x1 - x0) * (k + .5) / 8; d.rectangle([x - 6, yt + 16, x + 6, yb + 30], fill=(170, 176, 190))
+    for k in range(14):
+        x = x0 + (x1 - x0) * k / 13; d.ellipse([x - 5, yt - 14, x + 5, yt - 4], fill=(255, 214, 140))
+        g = Image.new("L", (w, h)); ImageDraw.Draw(g).ellipse([x - 28, yt - 36, x + 28, yt + 18], fill=70)
+    f = F("xb", 40)
+    if o.get("izq"):
+        d.text((M, yb + 70), o["izq"], font=f, fill=BLA)
+    if o.get("der"):
+        d.text((w - M, yb + 70), o["der"], font=f, fill=BLA, anchor="ra")
+    return im
+
+
+ARTE = {"luna": arte_luna, "papel_picado": arte_papel_picado, "barras": arte_barras, "linea": arte_linea, "mapa": arte_mapa, "puente": arte_puente}
 
 
 def media(h, alto):

@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-24-if-1830-batalla-brazito",
+ "plantilla": "general",
+ "segmento": "18:30 Nuestra Frontera",
+ "seccion": "Nuestra Frontera",
+ "lugar": "El Paso del Norte · 1846",
+ "titulo": "Navidad de 1846: la <em>batalla de Brazito</em> junto al río Bravo",
+ "bajada": "Días después, tropas de EU llegaron a El Paso del Norte, hoy Ciudad Juárez.",
+ "arte": {
+  "k": "mapa",
+  "chip": "25 DIC 1846",
+  "rio": [
+   [
+    0.62,
+    0
+   ],
+   [
+    0.56,
+    0.16
+   ],
+   [
+    0.47,
+    0.3
+   ],
+   [
+    0.5,
+    0.44
+   ],
+   [
+    0.62,
+    0.56
+   ],
+   [
+    0.8,
+    0.72
+   ],
+   [
+    1,
+    0.82
+   ]
+  ],
+  "puntos": [
+   {
+    "t": "LAS CRUCES",
+    "sub": "referencia actual",
+    "x": 0.6,
+    "y": 0.17
+   },
+   {
+    "t": "BRAZITO",
+    "sub": "25 de diciembre de 1846",
+    "x": 0.46,
+    "y": 0.33,
+    "hl": true,
+    "lado": "l"
+   },
+   {
+    "t": "EL PASO DEL NORTE",
+    "sub": "hoy Ciudad Juárez",
+    "x": 0.6,
+    "y": 0.58,
+    "lado": "l"
+   }
+  ],
+  "flecha": [
+   [
+    0.49,
+    0.37
+   ],
+   [
+    0.585,
+    0.535
+   ]
+  ]
+ },
+ "fuente": "Fuente: American Battlefield Trust y Wikipedia",
+ "post": "Navidad de 1846: la batalla de Brazito, junto al río Bravo\n\nEl 25 de diciembre de 1846, en plena guerra entre México y Estados Unidos, unos 500 voluntarios de Misuri al mando del coronel Alexander W. Doniphan se enfrentaron con fuerzas mexicanas en Brazito, a orillas del río Bravo, unos 15 kilómetros al sur de lo que hoy es Las Cruces, Nuevo México.\n\nLas tropas mexicanas, que habían exigido la rendición de los estadounidenses, atacaron y fueron derrotadas; en la retirada dejaron su única pieza de artillería. Las fuentes no coinciden en cuántos soldados mexicanos participaron.\n\nDías después, las tropas de Doniphan llegaron a El Paso del Norte, la ciudad que hoy es Juárez, tomaron armas y pólvora y luego siguieron hacia Chihuahua.\n\n¿Conocías esta historia de la frontera?\n\nFuentes:\nAmerican Battlefield Trust, El Brazito: https://www.battlefields.org/learn/battles/el-brazito\nWikipedia, Battle of El Bracito (con el relato de Philip St. George Cooke): https://en.wikipedia.org/wiki/Battle_of_El_Bracito",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#HistoriaFronteriza",
+  "#CiudadJuárez",
+  "#ElPaso"
+ ],
+ "sources": [
+  "https://www.battlefields.org/learn/battles/el-brazito",
+  "https://en.wikipedia.org/wiki/Battle_of_El_Bracito"
+ ],
+ "puntaje": {
+  "veracidad": 23,
+  "diseno": 16,
+  "originalidad": 15,
+  "relevancia": 14,
+  "titular": 9,
+  "interaccion": 7,
+  "marca": 5,
+  "total": 89
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "2026-12-24-if-2030-navidad-dos-lados",
+ "plantilla": "comunidad",
+ "segmento": "20:30 La Conversación",
+ "seccion": "La Conversación",
+ "lugar": "Juárez–El Paso",
+ "titulo": "Esta Navidad, ¿de qué lado de la <em>frontera</em> la pasas?",
+ "bajada": "Muchas familias de la región viven entre dos ciudades.",
+ "arte": {
+  "k": "puente",
+  "izq": "JUÁREZ",
+  "der": "EL PASO"
+ },
+ "post": "Esta Navidad, ¿de qué lado de la frontera la pasas?\n\nEn Juárez y El Paso hay familias que cenan de este lado, otras que cruzan para estar juntas y algunas que se reparten entre las dos ciudades.\n\n¿Dónde te toca este año: en Juárez, en El Paso o en los dos?\n\nFeliz Nochebuena de parte de Impulso Fronterizo.",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#Nochebuena",
+  "#CiudadJuárez",
+  "#ElPaso"
+ ],
+ "sources": [],
+ "puntaje": {
+  "veracidad": 25,
+  "diseno": 15,
+  "originalidad": 13,
+  "relevancia": 15,
+  "titular": 9,
+  "interaccion": 9,
+  "marca": 5,
+  "total": 91
+ }
+}
