@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-24-ir-norad-santa",
+ "pagina": "impulsoreal",
+ "estilo": "editorial",
+ "fondo": "negro",
+ "kicker": "La historia real",
+ "texto": "El radar que «sigue» a Santa nació por <em>una llamada equivocada</em> en 1955.",
+ "texto_y": 150,
+ "texto_ancho": 800,
+ "texto_alto": 430,
+ "texto_max": 78,
+ "filas_y": 640,
+ "filas": [
+  {
+   "n": "1955",
+   "t": "Un anuncio de Sears invitaba a los niños a llamarle a Santa."
+  },
+  {
+   "n": "30 NOV",
+   "t": "Una contestó el coronel Harry Shoup, en un centro de defensa aérea."
+  },
+  {
+   "n": "1958",
+   "t": "NORAD heredó la tradición y la sigue cada Nochebuena."
+  }
+ ],
+ "fuente": "Fuentes: Smithsonian y Military Times",
+ "pregunta": "¿Sabías de dónde salió?",
+ "post": "El radar que «sigue» a Santa nació por una llamada equivocada en 1955.\n\nUn anuncio de la tienda Sears invitaba a los niños a llamarle a Santa. El 30 de noviembre de 1955, una de esas llamadas no llegó a Santa: sonó en el escritorio del coronel Harry Shoup, en el Comando Continental de Defensa Aérea de Estados Unidos, que vigilaba el cielo en plena Guerra Fría. Todavía no está claro si el niño marcó mal o si el número salió mal impreso.\n\nEsa Navidad, su equipo dibujó un trineo en el mapa con el que seguían aviones, y anunció a la prensa que «rastrearía» a Santa. En 1958 nació NORAD y siguió la tradición, que hoy cumple más de 70 años.\n\nLo que se cuenta de que Shoup se hizo pasar por Santa al teléfono es parte de la leyenda: la nota de la época lo cita bromeando con que Santa no era a quien él vigilaba.\n\n¿Sabías de dónde salió?",
+ "hashtags": [
+  "#Historia",
+  "#Navidad",
+  "#Curiosidades"
+ ],
+ "sources": [
+  "https://www.smithsonianmag.com/blogs/air-space-museum/2020/12/21/why-norad-tracks-santa-claus/",
+  "https://www.militarytimes.com/veterans/military-history/2025/12/24/the-real-story-of-how-norad-began-tracking-santa-claus/"
+ ],
+ "nota": "Smithsonian: 30 nov 1955, ad de Sears, CONAD, Shoup, mapa de plexiglás, NORAD 1958. Military Times: confirma 1955/Sears/Shoup; no está claro si fue error de marcado o de impresión; cita del cable."
+}

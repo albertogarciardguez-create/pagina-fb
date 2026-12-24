@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-24-ir-navidad-pago-triple",
+ "pagina": "impulsoreal",
+ "estilo": "editorial",
+ "fondo": "negro",
+ "kicker": "Tus derechos · trabajo",
+ "texto": "Si mañana trabajas, te deben pagar <em>tu día más el doble.</em>",
+ "texto_y": 150,
+ "texto_ancho": 800,
+ "texto_alto": 430,
+ "texto_max": 82,
+ "filas_y": 640,
+ "filas": [
+  {
+   "n": "25 DIC",
+   "t": "Es descanso obligatorio por ley (art. 74 de la LFT)."
+  },
+  {
+   "n": "×3",
+   "t": "Ejemplo: si ganas $400 al día, ese día te toca $1,200."
+  },
+  {
+   "n": "24 Y 31",
+   "t": "No son descanso obligatorio: se pagan como un día normal."
+  }
+ ],
+ "fuente": "LFT, arts. 74 y 75 · Uno TV y Expansión · No es asesoría legal",
+ "pregunta": "¿Mañana te toca trabajar?",
+ "post": "Si mañana trabajas, te deben pagar tu día más el doble.\n\nEl 25 de diciembre es día de descanso obligatorio (Ley Federal del Trabajo, artículo 74, fracción VIII). Nadie te puede obligar a trabajarlo sin acuerdo; si lo trabajas, el artículo 75 dice que además de tu salario del día te corresponde un salario doble por el servicio prestado. Es decir, cobras tres veces tu salario diario.\n\nEjemplo: con $400 al día, ese día te tocan $1,200 ($400 de tu salario + $800 adicionales).\n\nOjo: el 24 y el 31 de diciembre no son de descanso obligatorio, así que se pagan como un día normal. El 1 de enero sí lo es, con la misma regla.\n\n¿Mañana te toca trabajar?\n\nFuentes: Ley Federal del Trabajo, Uno TV y Expansión. Información general, no asesoría legal.",
+ "hashtags": [
+  "#Trabajo",
+  "#Derechos",
+  "#Navidad"
+ ],
+ "sources": [
+  "https://www.unotv.com/negocios/el-24-y-25-de-diciembre-de-2026-son-dias-de-descanso-obligatorio-esto-dice-la-ley-federal-del-trabajo/",
+  "https://expansion.mx/finanzas-personales/2026/12/22/lft-cuanto-deben-pagarte-por-trabajar-24-y-25-de-diciembre"
+ ],
+ "nota": "Uno TV cita art. 74 fr. VIII y art. 75 (salario doble adicional); Expansión da el ejemplo de 400 → 1,200 y confirma que 24 y 31 no son obligatorios."
+}

@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-24-ir-norad-santa",
+ "pagina": "impulsoreal",
+ "motor": "post",
+ "historia": "posts/2026-12-24-ir-norad-santa.json",
+ "hora": "2026-12-24 18:00",
+ "redes": [
+  "facebook"
+ ],
+ "formato": "IR · Gráfica",
+ "serie": "Historias que parecen inventadas",
+ "tema": "El rastreo de Santa de NORAD nació por una llamada equivocada (30 nov 1955)",
+ "texto": "El radar que «sigue» a Santa nació por una llamada equivocada en 1955.\n\nUn anuncio de la tienda Sears invitaba a los niños a llamarle a Santa. El 30 de noviembre de 1955, una de esas llamadas no llegó a Santa: sonó en el escritorio del coronel Harry Shoup, en el Comando Continental de Defensa Aérea de Estados Unidos, que vigilaba el cielo en plena Guerra Fría. Todavía no está claro si el niño marcó mal o si el número salió mal impreso.\n\nEsa Navidad, su equipo dibujó un trineo en el mapa con el que seguían aviones, y anunció a la prensa que «rastrearía» a Santa. En 1958 nació NORAD y siguió la tradición, que hoy cumple más de 70 años.\n\nLo que se cuenta de que Shoup se hizo pasar por Santa al teléfono es parte de la leyenda: la nota de la época lo cita bromeando con que Santa no era a quien él vigilaba.\n\n¿Sabías de dónde salió?\n\n#Historia #Navidad #Curiosidades",
+ "imagen": "https://raw.githubusercontent.com/albertogarciardguez-create/pagina-fb/main/docs/tarjetas/2026-12-24-ir-norad-santa.jpg",
+ "costo": "$0",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 16,
+  "originalidad": 14,
+  "valor": 13,
+  "interaccion": 9,
+  "audiovisual": 8,
+  "monetizable": 9,
+  "total": 87,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "objetivos del panel: 8 publicaciones del 24 al 26 dic",
+ "solo_render": true
+}

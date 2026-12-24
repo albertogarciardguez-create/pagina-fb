@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-24-ir-earthrise-apolo8",
+ "pagina": "impulsoreal",
+ "estilo": "editorial",
+ "fondo": "claro",
+ "ilustracion": "luna",
+ "kicker": "Un día como hoy · 24 dic 1968",
+ "texto": "Hoy hace 58 años, tres hombres vieron por primera vez <em>la Tierra salir detrás de la Luna.</em>",
+ "texto_y": 150,
+ "texto_ancho": 650,
+ "texto_alto": 430,
+ "texto_max": 66,
+ "filas_y": 660,
+ "filas": [
+  {
+   "n": "APOLO 8",
+   "t": "Borman, Lovell y Anders: los primeros en orbitar la Luna."
+  },
+  {
+   "n": "10",
+   "t": "Vueltas a la Luna. En una, Anders tomó la foto «Earthrise»."
+  },
+  {
+   "n": "1 FOTO",
+   "t": "Se le atribuye haber impulsado el movimiento ambientalista."
+  }
+ ],
+ "fuente": "Fuentes: NASA y National Geographic",
+ "pregunta": "¿Te tocó ver esa foto alguna vez?",
+ "post": "Hoy hace 58 años, tres hombres vieron por primera vez la Tierra salir detrás de la Luna.\n\nEl 24 de diciembre de 1968, la tripulación del Apolo 8 —Frank Borman, Jim Lovell y Bill Anders— se convirtió en la primera en orbitar la Luna. Dieron diez vueltas. En una de ellas, Anders vio la Tierra asomarse sobre el horizonte lunar y tomó la foto que hoy conocemos como «Earthrise» (Salida de la Tierra).\n\nNASA la publicó días después, y desde entonces se le atribuye haber ayudado a impulsar el movimiento ambientalista: por primera vez veíamos nuestro planeta pequeño, solo, en medio del negro.\n\n¿Te tocó ver esa foto alguna vez?",
+ "hashtags": [
+  "#Historia",
+  "#Espacio",
+  "#Apolo8"
+ ],
+ "sources": [
+  "https://www.nasa.gov/image-article/earthrise-by-nasa-astronaut-bill-anders/",
+  "https://www.nationalgeographic.com/science/article/earthrise-apollo-8-photo-at-50-how-it-changed-the-world"
+ ],
+ "nota": "Fecha, autor y tripulación: NASA y NatGeo. 10 órbitas y atribución ambientalista: NatGeo («often credited»). Efeméride verificada."
+}

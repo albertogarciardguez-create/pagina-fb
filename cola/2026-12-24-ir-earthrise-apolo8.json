@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-24-ir-earthrise-apolo8",
+ "pagina": "impulsoreal",
+ "motor": "post",
+ "historia": "posts/2026-12-24-ir-earthrise-apolo8.json",
+ "hora": "2026-12-24 14:00",
+ "redes": [
+  "facebook"
+ ],
+ "formato": "IR · Gráfica",
+ "serie": "Efeméride verificada",
+ "tema": "24 dic 1968: Apolo 8 y la foto Earthrise",
+ "texto": "Hoy hace 58 años, tres hombres vieron por primera vez la Tierra salir detrás de la Luna.\n\nEl 24 de diciembre de 1968, la tripulación del Apolo 8 —Frank Borman, Jim Lovell y Bill Anders— se convirtió en la primera en orbitar la Luna. Dieron diez vueltas. En una de ellas, Anders vio la Tierra asomarse sobre el horizonte lunar y tomó la foto que hoy conocemos como «Earthrise» (Salida de la Tierra).\n\nNASA la publicó días después, y desde entonces se le atribuye haber ayudado a impulsar el movimiento ambientalista: por primera vez veíamos nuestro planeta pequeño, solo, en medio del negro.\n\n¿Te tocó ver esa foto alguna vez?\n\n#Historia #Espacio #Apolo8",
+ "imagen": "https://raw.githubusercontent.com/albertogarciardguez-create/pagina-fb/main/docs/tarjetas/2026-12-24-ir-earthrise-apolo8.jpg",
+ "costo": "$0",
+ "calidad": {
+  "gancho": 17,
+  "retencion": 16,
+  "originalidad": 13,
+  "valor": 13,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 86,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "objetivos del panel: 8 publicaciones del 24 al 26 dic",
+ "solo_render": true
+}
