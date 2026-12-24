@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-24-ir-registro-celular-9",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-24-ir-registro-celular-9.json",
+ "hora": "2026-12-24 16:00",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Actualidad explicada",
+ "modelo": "C noticia",
+ "tema": "Registro de líneas móviles: 113,073,978 vinculadas (94.2 %) al 22 dic; terminación 9 vence el 31 dic; suspensión y reactivación gratis; sin prórroga anunciada (CRT, 23 dic)",
+ "titulo": "Registro de celulares en México: si tu número termina en 9, vence el 31 de diciembre #Shorts",
+ "texto": "Si tu número de celular termina en 9, te quedan días para registrarlo… o te lo suspenden.\n\nLo que se sabe (boletín de la Comisión Reguladora de Telecomunicaciones, 23 de diciembre):\n• Al 22 de diciembre había 113,073,978 líneas móviles vinculadas: 94.2 % de lo esperado.\n• Para los números que terminan en 9, el plazo vence el 31 de diciembre.\n• Si no se vincula, la línea se suspende: sin llamadas, mensajes ni datos. Quedan las llamadas de emergencia.\n• Se puede reactivar en cualquier momento y sin costo, al completar el registro.\n• Se hace en la página o app de tu compañía, o en sus centros de atención, con tu CURP e identificación oficial (pasaporte si eres extranjero). Dudas: 079, las 24 horas.\n\nLo que no se sabe: en ese boletín, la CRT no habló de prórroga. Mejor no lo dejes para el último día.\n\n¿Tu número ya está registrado?\n\nFuentes: CRT, vía El Imparcial y La Razón (23 dic 2026); El CEO. Ilustración y voz generadas con IA.\n\n#Celular #Mexico #Noticias",
+ "redes_textos": {
+  "tiktok": "¿Tu celular termina en 9? El plazo para vincularlo vence el 31 de diciembre. Reactivar es gratis. ¿Ya lo registraste? #Celular #Mexico #Noticias",
+  "youtube": {
+   "titulo": "Registro de celulares en México: si tu número termina en 9, vence el 31 de diciembre #Shorts",
+   "descripcion": "Al 22 de diciembre había 113 millones de líneas vinculadas (94.2 %), según la CRT. Si no registras, te suspenden llamadas, mensajes y datos; reactivar es gratis.\n\nFuentes: CRT vía El Imparcial y La Razón. Voz generada con IA.\n\n#Celular #Mexico #Noticias"
+  }
+ },
+ "gancho": "Si tu número de celular termina en 9, te quedan días para registrarlo… o te lo suspenden.",
+ "duracion_s": 41,
+ "estilo": "presentador Jorge; celular con chat, calendario 24→31, pasos, sello",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 16,
+  "originalidad": 12,
+  "valor": 15,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 88,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "noticia de servicio con fecha límite",
+ "solo_render": true
+}

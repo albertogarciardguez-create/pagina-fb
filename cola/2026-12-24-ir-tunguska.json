@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-24-ir-tunguska",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-24-ir-tunguska.json",
+ "hora": "2026-12-24 19:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Historias que parecen inventadas",
+ "modelo": "A minidocumental",
+ "tema": "Tunguska, 30 jun 1908: 80 millones de árboles en >2,150 km², sin cráter; explosión en el aire a 6–10 km; Kulik 1927; Cheliábinsk 2013",
+ "titulo": "Tunguska 1908: tumbó 80 millones de árboles y no dejó cráter #Shorts",
+ "texto": "El 30 de junio de 1908, algo explotó sobre Siberia… y tumbó unos 80 millones de árboles.\n\nFue al amanecer, cerca del río Podkamennaya Tunguska. Testigos vieron una luz azulada casi tan brillante como el Sol; luego vino un estallido cuya onda tiró a personas al suelo y rompió ventanas a cientos de kilómetros. El bosque quedó tendido en más de 2,150 km² —más que toda la Ciudad de México— y esas noches el cielo se vio extrañamente brillante en Europa.\n\nLa primera expedición científica llegó en 1927, con el mineralogista Leonid Kulik. Encontró los árboles caídos en abanico, apuntando hacia afuera… pero en el centro no había cráter.\n\nHoy, la explicación más aceptada: una roca espacial de unos 50 metros (las estimaciones van de 50 a 100) estalló en el aire, a 6–10 km de altura, antes de tocar el suelo. Por eso no dejó cráter. La energía estimada equivale a cientos de bombas como la de Hiroshima (EarthSky calcula unas 250; CBC, unas 1,000).\n\nY no es cosa del pasado: en 2013, sobre Cheliábinsk, Rusia, otra roca estalló en el aire y dejó más de mil heridos, según NASA.\n\n¿Sabías que había pasado esto?\n\nFuentes: NASA Earth Observatory, EarthSky (con datos de NASA) y CBC. Recreación ilustrada; voz generada con IA.\n\n#Misterios #Ciencia #Historia",
+ "redes_textos": {
+  "tiktok": "1908: algo explotó sobre Siberia y tumbó 80 millones de árboles… pero no dejó cráter. ¿Sabías qué fue? #Misterios #Ciencia #Historia",
+  "youtube": {
+   "titulo": "Tunguska 1908: tumbó 80 millones de árboles y no dejó cráter #Shorts",
+   "descripcion": "El 30 de junio de 1908, una explosión derribó el bosque en más de 2,150 km² de Siberia. La explicación más aceptada: una roca espacial que estalló en el aire.\n\nFuentes: NASA Earth Observatory, EarthSky y CBC. Recreación ilustrada; voz generada con IA.\n\n#Misterios #Ciencia #Historia"
+  }
+ },
+ "gancho": "El 30 de junio de 1908, algo explotó sobre Siberia… y tumbó unos 80 millones de árboles.",
+ "duracion_s": 73,
+ "estilo": "cómic en lugar de Paper Cut (motor no está en el repo); voz grave Jorge −6 Hz; utilería nueva «bosque» (taiga que cae y vista aérea en abanico)",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 14,
+  "valor": 13,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 89,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "19:30 en cómic (Paper Cut sin motor); ~72 s, re-gancho ~25 s, revelación ~45–55 s, «Sígueme» al final",
+ "solo_render": true
+}

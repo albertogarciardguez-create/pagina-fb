@@ -1,0 +1,575 @@
+{
+ "id": "2026-12-24-ir-registro-celular-9",
+ "titulo": "Registro de celulares: los que terminan en 9 tienen hasta el 31 de diciembre",
+ "categoria": "Actualidad explicada",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+14%",
+ "edge_tono": "+0Hz",
+ "cola": 1.2,
+ "scenes": [
+  {
+   "say": "Si tu número de celular termina en nueve, te quedan días para registrarlo… o te lo suspenden.",
+   "fondo": [
+    "#1D2B3A",
+    "#0E151D"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.4,
+     "t": "¿Termina\nen 9?",
+     "x": 540,
+     "y": -1330,
+     "tam": 112,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    },
+    {
+     "k": "telefono",
+     "r": -0.2,
+     "x": 740,
+     "y": -720,
+     "esc": 0.72,
+     "cab": "MI LÍNEA",
+     "c": "#FF6D19",
+     "msj": [
+      {
+       "t": "Número:\n•••• ••9",
+       "r": 0.3
+      },
+      {
+       "t": "¿Vinculado?",
+       "yo": true,
+       "p": "días",
+       "d": 0
+      }
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_der",
+     "cara": "serio",
+     "yaw": 0.85,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "para",
+     "cara": "preocupado",
+     "yaw": 0.5,
+     "p": "suspenden",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "suspenden",
+     "d": -0.1
+    }
+   ],
+   "rayos": true
+  },
+  {
+   "say": "Ya van ciento trece millones de líneas vinculadas: el noventa y cuatro por ciento, según la Comisión Reguladora de Telecomunicaciones.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "numero",
+     "x": 740,
+     "y": -1220,
+     "v": 113,
+     "suf": " M",
+     "tam": 190,
+     "l": "LÍNEAS VINCULADAS",
+     "c": "#FF6D19",
+     "p": "trece",
+     "d": -0.4
+    },
+    {
+     "k": "numero",
+     "x": 740,
+     "y": -860,
+     "v": 94,
+     "suf": "%",
+     "tam": 170,
+     "l": "DEL TOTAL ESPERADO",
+     "c": "#2E9E5F",
+     "p": "noventa",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "trece",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Fuentes: CRT vía El Imparcial y La Razón (23 dic)",
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "trece",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "noventa",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Para los números que terminan en nueve, el plazo vence el treinta y uno de diciembre.",
+   "fondo": [
+    "#FFE3C9",
+    "#FFB57F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "dia",
+     "r": 0,
+     "x": 740,
+     "y": -1000,
+     "esc": 1.1,
+     "mes": "DICIEMBRE 2026",
+     "de": "24",
+     "a": "31",
+     "cambia": {
+      "p": "treinta",
+      "d": -0.2
+     },
+     "c": "#D8392B"
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.85,
+     "p": "treinta",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Fuentes: CRT vía El Imparcial y La Razón (23 dic)",
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.2
+    },
+    {
+     "k": "tambor",
+     "p": "treinta",
+     "d": -0.1
+    }
+   ]
+  },
+  {
+   "say": "Se hace con tu CURP e identificación, en la app de tu compañía o en sus tiendas.",
+   "fondo": [
+    "#F2F1EB",
+    "#DCE8F2"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "pasos",
+     "x": 680,
+     "y": -1250,
+     "w": 540,
+     "items": [
+      {
+       "t": "CURP + INE",
+       "l": "O PASAPORTE",
+       "p": "CURP",
+       "d": -0.2
+      },
+      {
+       "t": "APP O PÁGINA",
+       "l": "DE TU COMPAÑÍA",
+       "p": "app",
+       "d": -0.2
+      },
+      {
+       "t": "O EN TIENDA",
+       "l": "CENTROS DE ATENCIÓN",
+       "p": "tiendas",
+       "d": -0.3
+      }
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "CURP",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Fuentes: El CEO y La Razón",
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "CURP",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "app",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "tiendas",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Si no lo haces, te cortan llamadas, mensajes y datos. Solo te quedan las emergencias.",
+   "fondo": [
+    "#2A1A1A",
+    "#120C0C"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "telefono",
+     "r": 0,
+     "x": 740,
+     "y": -900,
+     "esc": 0.8,
+     "cab": "SIN SERVICIO",
+     "c": "#D8392B",
+     "msj": [
+      {
+       "t": "Llamadas ✗",
+       "p": "llamadas",
+       "d": -0.1
+      },
+      {
+       "t": "Mensajes ✗",
+       "p": "mensajes",
+       "d": -0.1
+      },
+      {
+       "t": "Datos ✗",
+       "p": "datos",
+       "d": -0.1
+      },
+      {
+       "t": "911 ✓",
+       "yo": true,
+       "p": "emergencias",
+       "d": -0.2
+      }
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "g": "para",
+     "cara": "serio",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "preocupado",
+     "yaw": 0.5,
+     "p": "emergencias",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Fuente: El Imparcial (CRT)",
+   "sfx": [
+    {
+     "k": "golpe",
+     "p": "cortan",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Lo bueno: reactivarla es gratis, cuando quieras. ¿Dudas? Cero, setenta y nueve.",
+   "fondo": [
+    "#F2F1EB",
+    "#D9F0E0"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "GRATIS",
+     "l": "REACTIVAR UNA LÍNEA SUSPENDIDA",
+     "x": 720,
+     "y": -1230,
+     "w": 540,
+     "h": 210,
+     "tam": 96,
+     "tl": 24,
+     "c": "#2E9E5F",
+     "p": "gratis",
+     "d": -0.3
+    },
+    {
+     "k": "cartel",
+     "t": "079",
+     "l": "DUDAS, LAS 24 HORAS",
+     "x": 720,
+     "y": -940,
+     "w": 420,
+     "h": 210,
+     "tam": 120,
+     "tl": 26,
+     "c": "#2E4B8F",
+     "p": "Dudas",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre_der",
+     "cara": "feliz",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "setenta",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Fuentes: CRT vía El Imparcial y La Razón (23 dic)",
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "gratis",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "setenta",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Lo que no se sabe: la CRT no habló de prórroga. No lo dejes al último día.",
+   "fondo": [
+    "#FFE3C9",
+    "#FF6D19"
+   ],
+   "x": 200,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "sello",
+     "t": "SIN PRÓRROGA\nANUNCIADA",
+     "x": 740,
+     "y": -880,
+     "tam": 74,
+     "p": "prórroga",
+     "d": -0.2
+    },
+    {
+     "k": "titulo",
+     "t": "¿Ya está\nel tuyo?",
+     "x": 540,
+     "y": -1330,
+     "tam": 110,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1,
+     "p": "dejes",
+     "d": -0.3,
+     "hasta": {
+      "r": 99
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "g": "para",
+     "cara": "serio",
+     "yaw": 0.4,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "camara",
+     "cara": "picaro",
+     "yaw": 0.1,
+     "p": "dejes",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "p": "prórroga",
+     "d": -0.1
+    },
+    {
+     "k": "pop",
+     "p": "dejes",
+     "d": 0
+    }
+   ],
+   "marca": true,
+   "rayos": true
+  }
+ ],
+ "hashtags": [
+  "#Celular",
+  "#Mexico",
+  "#Noticias"
+ ],
+ "sources": [
+  "https://www.elimparcial.com/mexico/2026/12/23/mexico-supera-los-113-millones-de-lineas-moviles-vinculadas-y-usuarios-con-numeros-terminados-en-9-tienen-hasta-el-31-de-diciembre-para-evitar-la-suspension-del-servicio/",
+  "https://www.razon.com.mx/mexico/2026/12/23/registro-de-telefonia-suma-127-millones-de-lineas-en-48-dias-y-alcanza-942-de-avance/",
+  "https://elceo.com/actualidad/registro-lineas-telefonicas-2026-crt-avanza-suspension-numeros-no-vinculados/"
+ ],
+ "post": "Si tu número de celular termina en 9, te quedan días para registrarlo… o te lo suspenden.\n\nLo que se sabe (boletín de la Comisión Reguladora de Telecomunicaciones, 23 de diciembre):\n• Al 22 de diciembre había 113,073,978 líneas móviles vinculadas: 94.2 % de lo esperado.\n• Para los números que terminan en 9, el plazo vence el 31 de diciembre.\n• Si no se vincula, la línea se suspende: sin llamadas, mensajes ni datos. Quedan las llamadas de emergencia.\n• Se puede reactivar en cualquier momento y sin costo, al completar el registro.\n• Se hace en la página o app de tu compañía, o en sus centros de atención, con tu CURP e identificación oficial (pasaporte si eres extranjero). Dudas: 079, las 24 horas.\n\nLo que no se sabe: en ese boletín, la CRT no habló de prórroga. Mejor no lo dejes para el último día.\n\n¿Tu número ya está registrado?\n\nFuentes: CRT, vía El Imparcial y La Razón (23 dic 2026); El CEO. Ilustración y voz generadas con IA.\n\n#Celular #Mexico #Noticias",
+ "redes_textos": {
+  "tiktok": "¿Tu celular termina en 9? El plazo para vincularlo vence el 31 de diciembre. Reactivar es gratis. ¿Ya lo registraste? #Celular #Mexico #Noticias",
+  "youtube": {
+   "titulo": "Registro de celulares en México: si tu número termina en 9, vence el 31 de diciembre #Shorts",
+   "descripcion": "Al 22 de diciembre había 113 millones de líneas vinculadas (94.2 %), según la CRT. Si no registras, te suspenden llamadas, mensajes y datos; reactivar es gratis.\n\nFuentes: CRT vía El Imparcial y La Razón. Voz generada con IA.\n\n#Celular #Mexico #Noticias"
+  }
+ },
+ "nota": "El CEO (14 dic) decía 30 dic para la terminación 9; el boletín CRT del 23 dic (El Imparcial, La Razón, Publimetro) dice 31 dic: se usa el más reciente y se pide no dejarlo al último día."
+}

@@ -1,0 +1,951 @@
+{
+ "id": "2026-12-24-ir-tunguska",
+ "titulo": "Tunguska 1908: la explosión que tumbó 80 millones de árboles y no dejó cráter",
+ "categoria": "Historias que parecen inventadas",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+12%",
+ "edge_tono": "-6Hz",
+ "cola": 1.4,
+ "scenes": [
+  {
+   "say": "El treinta de junio de mil novecientos ocho, algo explotó sobre Siberia… y tumbó ochenta millones de árboles.",
+   "fondo": [
+    "#3A2A22",
+    "#120C0A"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.4,
+     "t": "80 millones\nde árboles.",
+     "x": 540,
+     "y": -1330,
+     "tam": 110,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    },
+    {
+     "k": "bosque",
+     "r": -0.3,
+     "x": 680,
+     "y": -830,
+     "w": 700,
+     "h": 560,
+     "centro": [
+      0,
+      -170
+     ],
+     "cae": {
+      "p": "explotó",
+      "d": 0
+     },
+     "t": "SIBERIA · 1908"
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_der",
+     "cara": "serio",
+     "yaw": 0.85,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "para",
+     "cara": "sorpresa",
+     "yaw": 0.5,
+     "p": "explotó",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Recreación ilustrada · Fuente: CBC",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "golpe",
+     "p": "explotó",
+     "d": 0
+    },
+    {
+     "k": "tambor",
+     "p": "árboles",
+     "d": -0.1
+    }
+   ],
+   "rayos": true
+  },
+  {
+   "say": "Fue al amanecer, junto al río Tunguska: una luz azulada, casi tan brillante como el Sol.",
+   "fondo": [
+    "#F3C99A",
+    "#E39A62"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "bosque",
+     "r": 0,
+     "x": 680,
+     "y": -900,
+     "w": 700,
+     "h": 620,
+     "centro": [
+      0,
+      -200
+     ],
+     "llega": {
+      "p": "luz",
+      "d": -0.3
+     },
+     "cae": {
+      "r": 99
+     },
+     "t": "RÍO TUNGUSKA"
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_arriba",
+     "cara": "sorpresa",
+     "yaw": 0.6,
+     "p": "luz",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Recreación ilustrada · Fuente: EarthSky",
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.2
+    },
+    {
+     "k": "whoosh",
+     "p": "luz",
+     "d": -0.2
+    }
+   ]
+  },
+  {
+   "say": "Luego, el estallido: tiró gente al suelo y rompió ventanas a cientos de kilómetros.",
+   "fondo": [
+    "#2A1A14",
+    "#120C0A"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "bosque",
+     "r": 0,
+     "x": 680,
+     "y": -900,
+     "w": 700,
+     "h": 620,
+     "centro": [
+      0,
+      -200
+     ],
+     "cae": {
+      "p": "estallido",
+      "d": -0.1
+     }
+    },
+    {
+     "k": "sello",
+     "t": "CIENTOS\nDE KM",
+     "x": 760,
+     "y": -1360,
+     "tam": 70,
+     "p": "ventanas",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "para",
+     "cara": "sorpresa",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "preocupado",
+     "yaw": 0.5,
+     "p": "ventanas",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Recreación ilustrada · Fuente: EarthSky",
+   "sfx": [
+    {
+     "k": "golpe",
+     "p": "estallido",
+     "d": 0
+    },
+    {
+     "k": "tambor",
+     "p": "ventanas",
+     "d": -0.1
+    }
+   ]
+  },
+  {
+   "say": "El bosque quedó tendido en más de dos mil kilómetros cuadrados: más que la Ciudad de México.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "numero",
+     "x": 740,
+     "y": -1250,
+     "v": 2150,
+     "suf": " km²",
+     "tam": 150,
+     "l": "DE BOSQUE DERRIBADO",
+     "c": "#FF6D19",
+     "p": "dos",
+     "d": -0.3
+    },
+    {
+     "k": "cartel",
+     "t": "> CDMX",
+     "l": "LA CIUDAD MIDE UNOS 1,495 KM²",
+     "x": 720,
+     "y": -850,
+     "w": 520,
+     "h": 210,
+     "tam": 104,
+     "tl": 24,
+     "c": "#444444",
+     "p": "Ciudad",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "Ciudad",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Fuentes: EarthSky, CBC e INEGI",
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "dos",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "Ciudad",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Pero lo más extraño se descubrió diecinueve años después.",
+   "fondo": [
+    "#111111",
+    "#2A2A2A"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0,
+     "t": "19 años\ndespués…",
+     "x": 540,
+     "y": -1300,
+     "tam": 120,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "piensa",
+     "cara": "picaro",
+     "yaw": 0.3,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "camara",
+     "cara": "serio",
+     "yaw": 0.1,
+     "p": "diecinueve",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    },
+    {
+     "x": 560,
+     "y": 900,
+     "z": 1.1,
+     "dur": 2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "p": "diecinueve",
+     "d": -0.1
+    }
+   ]
+  },
+  {
+   "say": "En mil novecientos veintisiete llegó la primera expedición, con Leonid Kulik. Los árboles estaban caídos en abanico… apuntando hacia afuera.",
+   "fondo": [
+    "#E9DFC7",
+    "#B9A27A"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "dia",
+     "r": 0,
+     "x": 760,
+     "y": -1310,
+     "esc": 0.62,
+     "mes": "EXPEDICIÓN",
+     "de": "1927",
+     "c": "#7A4A2A"
+    },
+    {
+     "k": "bosque",
+     "arriba": true,
+     "x": 700,
+     "y": -780,
+     "w": 600,
+     "h": 560,
+     "centro": [
+      0,
+      0
+     ],
+     "p": "Kulik",
+     "d": -0.2,
+     "t": "VISTA DESDE ARRIBA"
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.85,
+     "p": "afuera",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Recreación · Fuentes: NASA Earth Observatory y EarthSky",
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.2
+    },
+    {
+     "k": "pop",
+     "p": "abanico",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Pero en el centro… no había cráter. Ni una roca gigante. Nada.",
+   "fondo": [
+    "#E9DFC7",
+    "#B9A27A"
+   ],
+   "x": -700,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "bosque",
+     "arriba": true,
+     "x": 620,
+     "y": -900,
+     "w": 720,
+     "h": 700,
+     "centro": [
+      0,
+      0
+     ],
+     "r": -2,
+     "vacio": {
+      "p": "cráter",
+      "d": -0.2
+     }
+    },
+    {
+     "k": "marcax",
+     "x": 860,
+     "y": -1320,
+     "tipo": "no",
+     "p": "Nada",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "para",
+     "cara": "serio",
+     "yaw": 0.5,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "duda",
+     "yaw": 0.4,
+     "p": "Nada",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 900,
+     "z": 1.04
+    },
+    {
+     "x": 560,
+     "y": 880,
+     "z": 1.12,
+     "dur": 2.5
+    }
+   ],
+   "fuente": "Fuentes: NASA Earth Observatory y EarthSky",
+   "sfx": [
+    {
+     "k": "tambor",
+     "p": "cráter",
+     "d": -0.1
+    },
+    {
+     "k": "resbalon",
+     "g": 0.6,
+     "p": "Nada",
+     "d": 0
+    }
+   ],
+   "gap": 0.6
+  },
+  {
+   "say": "Hubo teorías de todo tipo. Hoy, la más aceptada es esta:",
+   "fondo": [
+    "#2B1E3A",
+    "#0E1222"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "¿QUÉ FUE?",
+     "l": "DÉCADAS DE TEORÍAS",
+     "x": 720,
+     "y": -1250,
+     "w": 520,
+     "h": 210,
+     "tam": 104,
+     "tl": 26,
+     "c": "#2B3570",
+     "r": 0.1
+    },
+    {
+     "k": "sello",
+     "t": "LA MÁS\nACEPTADA",
+     "x": 740,
+     "y": -860,
+     "tam": 80,
+     "c": "#FF6D19",
+     "p": "aceptada",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.5,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "esta",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Fuentes: NASA Earth Observatory y EarthSky",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "aceptada",
+     "d": -0.1
+    }
+   ]
+  },
+  {
+   "say": "Una roca espacial de unos cincuenta metros explotó en el aire, entre seis y diez kilómetros de altura… antes de tocar el suelo.",
+   "fondo": [
+    "#F3C99A",
+    "#E39A62"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "bosque",
+     "r": 0,
+     "x": 680,
+     "y": -800,
+     "w": 700,
+     "h": 600,
+     "centro": [
+      0,
+      -170
+     ],
+     "llega": {
+      "r": 0.2
+     },
+     "cae": {
+      "p": "aire",
+      "d": 0
+     },
+     "t": "ESTALLÓ A 6–10 KM DE ALTURA"
+    },
+    {
+     "k": "cartel",
+     "t": "≈ 50 m",
+     "l": "LA ROCA (ESTIMADO)",
+     "x": 720,
+     "y": -1320,
+     "w": 440,
+     "h": 180,
+     "tam": 96,
+     "tl": 24,
+     "c": "#7A4A2A",
+     "p": "cincuenta",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.85,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre_der",
+     "cara": "sorpresa",
+     "yaw": 0.7,
+     "p": "aire",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Recreación · Fuentes: NASA Earth Observatory y CBC",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0.2
+    },
+    {
+     "k": "golpe",
+     "p": "aire",
+     "d": 0
+    }
+   ],
+   "rayos": true
+  },
+  {
+   "say": "Por eso no dejó cráter. Liberó la energía de cientos de bombas como la de Hiroshima.",
+   "fondo": [
+    "#2A1A14",
+    "#120C0A"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "SIN CRÁTER",
+     "l": "EXPLOTÓ EN EL AIRE",
+     "x": 720,
+     "y": -1250,
+     "w": 520,
+     "h": 210,
+     "tam": 100,
+     "tl": 26,
+     "c": "#444444",
+     "r": 0.1
+    },
+    {
+     "k": "cartel",
+     "t": "CIENTOS",
+     "l": "DE BOMBAS COMO LA DE HIROSHIMA",
+     "x": 720,
+     "y": -960,
+     "w": 560,
+     "h": 210,
+     "tam": 104,
+     "tl": 22,
+     "c": "#D8392B",
+     "p": "cientos",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "para",
+     "cara": "preocupado",
+     "yaw": 0.5,
+     "p": "Hiroshima",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Estimaciones de EarthSky (≈250) y CBC (≈1,000)",
+   "sfx": [
+    {
+     "k": "tambor",
+     "p": "cientos",
+     "d": -0.1
+    }
+   ]
+  },
+  {
+   "say": "Y no es del pasado: en dos mil trece, en Cheliábinsk, Rusia, otra roca estalló en el aire y dejó más de mil heridos.",
+   "fondo": [
+    "#DCE8F2",
+    "#9FB6D0"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "2013",
+     "l": "CHELIÁBINSK, RUSIA",
+     "x": 720,
+     "y": -1250,
+     "w": 460,
+     "h": 210,
+     "tam": 120,
+     "tl": 26,
+     "c": "#2E4B8F",
+     "r": 0.1
+    },
+    {
+     "k": "numero",
+     "x": 740,
+     "y": -900,
+     "v": 1000,
+     "pre": "+",
+     "tam": 170,
+     "l": "HERIDOS",
+     "c": "#D8392B",
+     "p": "mil",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "para",
+     "cara": "serio",
+     "yaw": 0.5,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "preocupado",
+     "yaw": 0.8,
+     "p": "mil",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Fuente: NASA, vía EarthSky",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "golpe",
+     "p": "estalló",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "El cielo no avisa… por eso hoy lo vigilamos. Sígueme: cada noche, una historia que no te contaron.",
+   "fondo": [
+    "#FFE3C9",
+    "#FF6D19"
+   ],
+   "x": 200,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0,
+     "t": "Sin cráter.\nSin aviso.",
+     "x": 540,
+     "y": -1330,
+     "tam": 112,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1
+    },
+    {
+     "k": "bosque",
+     "arriba": true,
+     "x": 740,
+     "y": -820,
+     "w": 520,
+     "h": 480,
+     "esc": 0.85,
+     "centro": [
+      0,
+      0
+     ],
+     "vacio": {
+      "r": 0.3
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "neutral",
+     "yaw": 0.1,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre",
+     "cara": "enfasis",
+     "yaw": 0.2,
+     "p": "vigilamos",
+     "d": 0
+    },
+    {
+     "g": "senala_der",
+     "cara": "picaro",
+     "yaw": 0.7,
+     "p": "Sígueme",
+     "d": -0.1
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "Sígueme",
+     "d": 0
+    }
+   ],
+   "marca": true,
+   "rayos": true
+  }
+ ],
+ "hashtags": [
+  "#Misterios",
+  "#Ciencia",
+  "#Historia"
+ ],
+ "sources": [
+  "https://earthobservatory.nasa.gov/images/154488/a-cosmic-explosion-over-siberia",
+  "https://earthsky.org/space/what-is-the-tunguska-explosion/",
+  "https://www.cbc.ca/technology/story/2008/06/27/f-tunguska.html"
+ ],
+ "post": "El 30 de junio de 1908, algo explotó sobre Siberia… y tumbó unos 80 millones de árboles.\n\nFue al amanecer, cerca del río Podkamennaya Tunguska. Testigos vieron una luz azulada casi tan brillante como el Sol; luego vino un estallido cuya onda tiró a personas al suelo y rompió ventanas a cientos de kilómetros. El bosque quedó tendido en más de 2,150 km² —más que toda la Ciudad de México— y esas noches el cielo se vio extrañamente brillante en Europa.\n\nLa primera expedición científica llegó en 1927, con el mineralogista Leonid Kulik. Encontró los árboles caídos en abanico, apuntando hacia afuera… pero en el centro no había cráter.\n\nHoy, la explicación más aceptada: una roca espacial de unos 50 metros (las estimaciones van de 50 a 100) estalló en el aire, a 6–10 km de altura, antes de tocar el suelo. Por eso no dejó cráter. La energía estimada equivale a cientos de bombas como la de Hiroshima (EarthSky calcula unas 250; CBC, unas 1,000).\n\nY no es cosa del pasado: en 2013, sobre Cheliábinsk, Rusia, otra roca estalló en el aire y dejó más de mil heridos, según NASA.\n\n¿Sabías que había pasado esto?\n\nFuentes: NASA Earth Observatory, EarthSky (con datos de NASA) y CBC. Recreación ilustrada; voz generada con IA.\n\n#Misterios #Ciencia #Historia",
+ "redes_textos": {
+  "tiktok": "1908: algo explotó sobre Siberia y tumbó 80 millones de árboles… pero no dejó cráter. ¿Sabías qué fue? #Misterios #Ciencia #Historia",
+  "youtube": {
+   "titulo": "Tunguska 1908: tumbó 80 millones de árboles y no dejó cráter #Shorts",
+   "descripcion": "El 30 de junio de 1908, una explosión derribó el bosque en más de 2,150 km² de Siberia. La explicación más aceptada: una roca espacial que estalló en el aire.\n\nFuentes: NASA Earth Observatory, EarthSky y CBC. Recreación ilustrada; voz generada con IA.\n\n#Misterios #Ciencia #Historia"
+  }
+ },
+ "nota": "Área 2,150 km² (EarthSky y CBC); 80 millones de árboles (CBC); Kulik 1927 (EarthSky; NASA EO: expediciones 1920s–30s, patrón radial); sin cráter (NASA EO, EarthSky); 6–10 km (NASA EO, CBC); 50 m (CBC; NASA EO 50–100); energía 250× (EarthSky) a 1,000× (CBC) Hiroshima → 'cientos'; Europa cielos brillantes (CBC); Cheliábinsk >1,000 heridos (NASA vía EarthSky); CDMX 1,495 km² (INEGI). Utilería nueva 'bosque'."
+}
