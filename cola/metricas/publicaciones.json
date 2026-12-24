@@ -5542,7 +5542,7 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "cortes": {
    "24h": {
@@ -5598,7 +5598,7 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "cortes": {
    "24h": {
@@ -5654,7 +5654,7 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "cortes": {
    "24h": {
@@ -5710,7 +5710,7 @@
    }
   },
   "puntaje": 0.6,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "reel",
   "cortes": {
    "24h": {
@@ -5766,7 +5766,7 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "cortes": {
    "24h": {
@@ -5822,7 +5822,7 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "cortes": {
    "24h": {
@@ -5878,7 +5878,7 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "cortes": {
    "24h": {
@@ -5934,7 +5934,7 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "cortes": {
    "24h": {
@@ -5990,7 +5990,7 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "cortes": {
    "24h": {
@@ -6046,7 +6046,7 @@
    }
   },
   "puntaje": 0.3,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "cortes": {
    "24h": {
@@ -6102,7 +6102,7 @@
    }
   },
   "puntaje": 0.2,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "cortes": {
    "24h": {
@@ -6158,7 +6158,7 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "reel",
   "cortes": {
    "24h": {
@@ -6214,7 +6214,7 @@
    }
   },
   "puntaje": 0.2,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "cortes": {
    "24h": {
@@ -6266,7 +6266,7 @@
    }
   },
   "puntaje": 0.2,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "post",
   "franquicia": "Adivina al Futbolista / El Dato del Día",
   "objetivo": "conversación",
@@ -6318,7 +6318,7 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "Resultados y Posiciones",
   "objetivo": "retención",
@@ -6374,7 +6374,7 @@
    }
   },
   "puntaje": 0.2,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "post",
   "franquicia": "La Voz del Aficionado / Fútbol Femenil",
   "objetivo": "conversación",
@@ -6426,7 +6426,7 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "Leyendas del Fútbol",
   "objetivo": "seguidores",
@@ -6482,7 +6482,7 @@
    }
   },
   "puntaje": 0.2,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "post",
   "franquicia": "Resultados y Posiciones",
   "objetivo": "descubrimiento",
@@ -6530,7 +6530,7 @@
    }
   },
   "puntaje": 0.2,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "post",
   "franquicia": "Cara a Cara",
   "objetivo": "conversación",
@@ -6600,7 +6600,7 @@
    }
   },
   "puntaje": 0.2,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "post",
   "franquicia": "Tu Dinero",
   "objetivo": "guardados y comentarios",
@@ -6648,7 +6648,7 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "post",
   "franquicia": "Mitos y Realidades",
   "objetivo": "compartidos",
@@ -6700,7 +6700,7 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "cortes": {
    "24h": {
@@ -6752,7 +6752,7 @@
    }
   },
   "puntaje": 0.2,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "post",
   "franquicia": "Señor Fútbol Informa",
   "objetivo": "descubrimiento",
@@ -6800,7 +6800,7 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "post",
   "franquicia": "Adivina / El Dato del Día",
   "objetivo": "conversación",
@@ -6848,7 +6848,7 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "post",
   "franquicia": "Impulso Real Informa",
   "objetivo": "descubrimiento",
@@ -6896,7 +6896,7 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "post",
   "franquicia": "El Dato del Día",
   "objetivo": "conversación",
@@ -6948,7 +6948,7 @@
    }
   },
   "puntaje": 0.2,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "Señor Fútbol Informa",
   "objetivo": "retención",
@@ -7008,7 +7008,7 @@
    }
   },
   "puntaje": 0.6,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "Así Funciona",
   "objetivo": "retención",
@@ -7064,7 +7064,7 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "post",
   "franquicia": "Señor Fútbol Informa / La Polémica del Día",
   "objetivo": "descubrimiento",
@@ -7134,7 +7134,7 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "post",
   "objetivo": "guardados y comentarios",
   "experimento": "primera infografía editorial #111111 / #FF6D19",
@@ -7184,7 +7184,7 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "Historias que Dejan Huella",
   "objetivo": "seguidores",
@@ -7244,7 +7244,7 @@
    }
   },
   "puntaje": 0.4,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "cortes": {
    "24h": {
@@ -7300,7 +7300,7 @@
    }
   },
   "puntaje": 10.1,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "Lo que Nadie te Explica",
   "objetivo": "tiempo de reproducción",
@@ -7360,7 +7360,7 @@
    }
   },
   "puntaje": 11.5,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "El Señor Fútbol",
   "objetivo": "descubrimiento",
@@ -7416,7 +7416,7 @@
    }
   },
   "puntaje": 0.2,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "post",
   "franquicia": "Deportivo La Cuota",
   "objetivo": "comentarios",
@@ -7468,7 +7468,7 @@
    }
   },
   "puntaje": 0.6,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "plastilina",
   "experimento": "primer reel en plastilina 3D; sustituye a Petrov (tema repetido, pedido de Alberto 15 dic)",
   "cortes": {
@@ -7521,7 +7521,7 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "post",
   "franquicia": "Nostalgia de barrio",
   "objetivo": "comentarios",
@@ -7573,7 +7573,7 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "comic",
   "experimento": "primer video en cómic",
   "cortes": {
@@ -7630,7 +7630,7 @@
    }
   },
   "puntaje": 10.6,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "Deportivo La Cuota",
   "objetivo": "retención y comentarios",
@@ -7690,7 +7690,7 @@
    }
   },
   "puntaje": 10.5,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "reel",
   "franquicia": "Plan anterior",
   "objetivo": "comentarios",
@@ -7750,7 +7750,7 @@
    }
   },
   "puntaje": 0.6,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "comic",
   "experimento": "primer cómic histórico con utilería nueva; cierre con pregunta A/B",
   "cortes": {
@@ -7807,7 +7807,7 @@
    }
   },
   "puntaje": 9.9,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "Plan anterior",
   "objetivo": "comentarios",
@@ -7867,7 +7867,7 @@
    }
   },
   "puntaje": 11.0,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "El Señor Fútbol",
   "objetivo": "descubrimiento",
@@ -7927,7 +7927,7 @@
    }
   },
   "puntaje": 195.1,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "comic",
   "experimento": "noticia de ciencia con sistema solar animado",
   "cortes": {
@@ -7973,8 +7973,8 @@
   "tema": "La cuauhtemiña en Francia 98",
   "redes": {
    "facebook": {
-    "reproducciones": 914,
-    "reproducciones_total": 914,
+    "reproducciones": 915,
+    "reproducciones_total": 915,
     "seguidores": 0,
     "seg_promedio_vistos": 9.2,
     "comentarios": 0,
@@ -7984,7 +7984,7 @@
    }
   },
   "puntaje": 42.1,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "Plan anterior",
   "objetivo": "retención",
@@ -8044,7 +8044,7 @@
    }
   },
   "puntaje": 19.4,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "plastilina",
   "experimento": "primer reel de IR publicado por Windsor",
   "cortes": {
@@ -8101,7 +8101,7 @@
    }
   },
   "puntaje": 11.4,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "reel",
   "franquicia": "Plan anterior",
   "objetivo": "comentarios",
@@ -8161,7 +8161,7 @@
    }
   },
   "puntaje": 9.6,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "Deportivo La Cuota",
   "objetivo": "retención y comentarios",
@@ -8221,7 +8221,7 @@
    }
   },
   "puntaje": 0.2,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "plastilina",
   "experimento": "plastilina 3D, tema de negocios",
   "cortes": {
@@ -8274,7 +8274,7 @@
    }
   },
   "puntaje": 0.0,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "post",
   "franquicia": "Deportivo La Cuota",
   "objetivo": "comentarios",
@@ -8326,7 +8326,7 @@
    }
   },
   "puntaje": 140.9,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "comic",
   "experimento": "presentadora con la voz de Dalia; consejo en 3 reglas",
   "cortes": {
@@ -8383,7 +8383,7 @@
    }
   },
   "puntaje": 0.2,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "El Señor Fútbol",
   "objetivo": "descubrimiento",
@@ -8443,7 +8443,7 @@
    }
   },
   "puntaje": 9.7,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "Plan anterior",
   "objetivo": "comentarios",
@@ -8492,18 +8492,18 @@
   "tema": "Quién vistió de rojo a Santa Claus: San Nicolás, los dibujos del siglo XIX y el mito de Coca-Cola",
   "redes": {
    "facebook": {
-    "reproducciones": 1635,
-    "reproducciones_total": 1635,
+    "reproducciones": 1637,
+    "reproducciones_total": 1637,
     "seguidores": 2,
     "seg_promedio_vistos": 9.1,
     "comentarios": 0,
     "compartidos": 1,
     "reacciones": 11,
-    "puntaje": 92.9
+    "puntaje": 93.0
    }
   },
-  "puntaje": 92.9,
-  "medido": "2026-12-23 07:39",
+  "puntaje": 93.0,
+  "medido": "2026-12-24 07:29",
   "motor": "comic",
   "experimento": "mito navideño desmentido con fechas",
   "cortes": {
@@ -8560,7 +8560,7 @@
    }
   },
   "puntaje": 21.1,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "El Señor Fútbol",
   "objetivo": "descubrimiento",
@@ -8620,7 +8620,7 @@
    }
   },
   "puntaje": 11.2,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "Plan anterior",
   "objetivo": "guardados y comentarios",
@@ -8676,7 +8676,7 @@
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "post",
   "franquicia": "Deportivo La Cuota",
   "objetivo": "comentarios",
@@ -8728,7 +8728,7 @@
    }
   },
   "puntaje": 12.3,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "Deportivo La Cuota",
   "objetivo": "retención y comentarios",
@@ -8788,7 +8788,7 @@
    }
   },
   "puntaje": 5.7,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "comic",
   "experimento": "noticia de dinero con efecto directo en el bolsillo",
   "cortes": {
@@ -8845,7 +8845,7 @@
    }
   },
   "puntaje": 98.3,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "plastilina",
   "experimento": "plastilina, pregunta emocional en el segundo 0",
   "cortes": {
@@ -8891,8 +8891,8 @@
   "tema": "El aguinaldo: de dónde viene la palabra, cuándo se volvió obligatorio y qué hacer si no llega",
   "redes": {
    "facebook": {
-    "reproducciones": 162,
-    "reproducciones_total": 162,
+    "reproducciones": 163,
+    "reproducciones_total": 163,
     "seguidores": 0,
     "seg_promedio_vistos": 3.4,
     "comentarios": 0,
@@ -8902,7 +8902,7 @@
    }
   },
   "puntaje": 7.0,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "comic",
   "experimento": "conocimiento práctico con fecha límite al día siguiente",
   "cortes": {
@@ -8948,8 +8948,8 @@
   "tema": "El gol de cabeza de Borgetti a Italia en el Mundial 2002",
   "redes": {
    "facebook": {
-    "reproducciones": 1074,
-    "reproducciones_total": 1074,
+    "reproducciones": 1075,
+    "reproducciones_total": 1075,
     "seguidores": 0,
     "seg_promedio_vistos": 4.1,
     "comentarios": 0,
@@ -8959,7 +8959,7 @@
    }
   },
   "puntaje": 45.0,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "Plan anterior",
   "objetivo": "retención y compartidos",
@@ -9019,7 +9019,7 @@
    }
   },
   "puntaje": 3.6,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "comic",
   "experimento": "noticia institucional contada con una situación personal (empleo o crédito) en el segundo 5",
   "cortes": {
@@ -9072,7 +9072,7 @@
    }
   },
   "puntaje": 0.5,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "post",
   "franquicia": "Deportivo La Cuota",
   "objetivo": "comentarios",
@@ -9124,7 +9124,7 @@
    }
   },
   "puntaje": 11.7,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "Plan anterior",
   "objetivo": "comentarios",
@@ -9184,7 +9184,7 @@
    }
   },
   "puntaje": 10.5,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "plastilina",
   "experimento": "plastilina, deportista mexicana con decisión inesperada",
   "cortes": {
@@ -9241,7 +9241,7 @@
    }
   },
   "puntaje": 40.1,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "El Señor Fútbol",
   "objetivo": "descubrimiento",
@@ -9301,7 +9301,7 @@
    }
   },
   "puntaje": 9.1,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "Deportivo La Cuota",
   "objetivo": "retención y comentarios",
@@ -9357,7 +9357,7 @@
    }
   },
   "puntaje": 0.2,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "post",
   "franquicia": "Deportivo La Cuota",
   "objetivo": "comentarios",
@@ -9409,7 +9409,7 @@
    }
   },
   "puntaje": 9.0,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "plastilina",
   "experimento": "plastilina, objeto como protagonista",
   "cortes": {
@@ -9428,6 +9428,22 @@
       "puntaje": 8.9
      }
     }
+   },
+   "72h": {
+    "medido": "2026-12-24 07:29",
+    "horas": 84,
+    "redes": {
+     "facebook": {
+      "reproducciones": 212,
+      "reproducciones_total": 212,
+      "seguidores": 0,
+      "seg_promedio_vistos": 4.7,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 1,
+      "puntaje": 9.0
+     }
+    }
    }
   }
  },
@@ -9439,8 +9455,8 @@
   "tema": "Aviso de Profeco (19 dic) sobre agencias de viajes falsas: señales, pasos antes de pagar y qué hacer",
   "redes": {
    "facebook": {
-    "reproducciones": 130,
-    "reproducciones_total": 130,
+    "reproducciones": 131,
+    "reproducciones_total": 131,
     "seguidores": 0,
     "seg_promedio_vistos": 3.5,
     "comentarios": 0,
@@ -9450,7 +9466,7 @@
    }
   },
   "puntaje": 5.2,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "comic",
   "experimento": "noticia práctica que abre con la víctima y no con la institución",
   "cortes": {
@@ -9461,6 +9477,22 @@
      "facebook": {
       "reproducciones": 130,
       "reproducciones_total": 130,
+      "seguidores": 0,
+      "seg_promedio_vistos": 3.5,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 5.2
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-24 07:29",
+    "horas": 87,
+    "redes": {
+     "facebook": {
+      "reproducciones": 131,
+      "reproducciones_total": 131,
       "seguidores": 0,
       "seg_promedio_vistos": 3.5,
       "comentarios": 0,
@@ -9480,18 +9512,18 @@
   "tema": "El once ideal del Apertura 2026 (SofaScore): cero de Cruz Azul, el campeón",
   "redes": {
    "facebook": {
-    "reproducciones": 5986,
-    "reproducciones_total": 5986,
+    "reproducciones": 6004,
+    "reproducciones_total": 6004,
     "seguidores": 2,
     "seg_promedio_vistos": 9.2,
     "comentarios": 0,
     "compartidos": 0,
     "reacciones": 53,
-    "puntaje": 285.9
+    "puntaje": 286.7
    }
   },
-  "puntaje": 285.9,
-  "medido": "2026-12-23 07:39",
+  "puntaje": 286.7,
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "Plan anterior",
   "objetivo": "comentarios",
@@ -9513,6 +9545,22 @@
       "puntaje": 284.1
      }
     }
+   },
+   "72h": {
+    "medido": "2026-12-24 07:29",
+    "horas": 89,
+    "redes": {
+     "facebook": {
+      "reproducciones": 6004,
+      "reproducciones_total": 6004,
+      "seguidores": 2,
+      "seg_promedio_vistos": 9.2,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 53,
+      "puntaje": 286.7
+     }
+    }
    }
   }
  },
@@ -9524,18 +9572,18 @@
   "tema": "El Barça gana 3-0 con diez y llega a 12 victorias seguidas",
   "redes": {
    "facebook": {
-    "reproducciones": 348,
-    "reproducciones_total": 348,
+    "reproducciones": 349,
+    "reproducciones_total": 349,
     "seguidores": 0,
     "seg_promedio_vistos": 4.4,
     "comentarios": 0,
     "compartidos": 0,
     "reacciones": 0,
-    "puntaje": 13.9
+    "puntaje": 14.0
    }
   },
-  "puntaje": 13.9,
-  "medido": "2026-12-23 07:39",
+  "puntaje": 14.0,
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "El Señor Fútbol",
   "objetivo": "descubrimiento",
@@ -9555,6 +9603,22 @@
       "compartidos": 0,
       "reacciones": 0,
       "puntaje": 13.9
+     }
+    }
+   },
+   "72h": {
+    "medido": "2026-12-24 07:29",
+    "horas": 85,
+    "redes": {
+     "facebook": {
+      "reproducciones": 349,
+      "reproducciones_total": 349,
+      "seguidores": 0,
+      "seg_promedio_vistos": 4.4,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 14.0
      }
     }
    }
@@ -9579,7 +9643,7 @@
    }
   },
   "puntaje": 10.1,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "Deportivo La Cuota",
   "objetivo": "retención y comentarios",
@@ -9628,18 +9692,18 @@
   "tema": "Luis Hernández: cuatro goles en Francia 98",
   "redes": {
    "facebook": {
-    "reproducciones": 6682,
-    "reproducciones_total": 6682,
+    "reproducciones": 6701,
+    "reproducciones_total": 6701,
     "seguidores": 3,
     "seg_promedio_vistos": 10.9,
     "comentarios": 4,
     "compartidos": 0,
     "reacciones": 75,
-    "puntaje": 342.8
+    "puntaje": 343.5
    }
   },
-  "puntaje": 342.8,
-  "medido": "2026-12-23 07:39",
+  "puntaje": 343.5,
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "Plan anterior",
   "objetivo": "retención",
@@ -9661,6 +9725,22 @@
       "puntaje": 341.7
      }
     }
+   },
+   "72h": {
+    "medido": "2026-12-24 07:29",
+    "horas": 87,
+    "redes": {
+     "facebook": {
+      "reproducciones": 6701,
+      "reproducciones_total": 6701,
+      "seguidores": 3,
+      "seg_promedio_vistos": 10.9,
+      "comentarios": 4,
+      "compartidos": 0,
+      "reacciones": 75,
+      "puntaje": 343.5
+     }
+    }
    }
   }
  },
@@ -9672,8 +9752,8 @@
   "tema": "Scott Kelly y el estudio de los gemelos de la NASA: qué cambió, qué volvió y el mito del 7 % del ADN",
   "redes": {
    "facebook": {
-    "reproducciones": 235,
-    "reproducciones_total": 235,
+    "reproducciones": 236,
+    "reproducciones_total": 236,
     "seguidores": 1,
     "seg_promedio_vistos": 11.0,
     "comentarios": 0,
@@ -9683,7 +9763,7 @@
    }
   },
   "puntaje": 20.4,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "comic",
   "experimento": "ciencia sorprendente con comparación visual de dos personajes",
   "cortes": {
@@ -9729,18 +9809,18 @@
   "tema": "El elefante y la estaca: lo que aprendiste de niño te sigue amarrando",
   "redes": {
    "facebook": {
-    "reproducciones": 261,
-    "reproducciones_total": 261,
+    "reproducciones": 262,
+    "reproducciones_total": 262,
     "seguidores": 0,
     "seg_promedio_vistos": 8.9,
     "comentarios": 0,
     "compartidos": 0,
     "reacciones": 11,
-    "puntaje": 15.9
+    "puntaje": 16.0
    }
   },
-  "puntaje": 15.9,
-  "medido": "2026-12-23 07:39",
+  "puntaje": 16.0,
+  "medido": "2026-12-24 07:29",
   "motor": "plastilina",
   "experimento": "plastilina, metáfora animal con cierre A/B",
   "cortes": {
@@ -9770,10 +9850,10 @@
   "tema": "Solsticio de invierno, 21 dic 2026: la noche más larga y por qué el Sol ya se mete más tarde",
   "redes": {
    "facebook": {
-    "reproducciones": 225,
-    "reproducciones_total": 225,
+    "reproducciones": 226,
+    "reproducciones_total": 226,
     "seguidores": 0,
-    "seg_promedio_vistos": 6.7,
+    "seg_promedio_vistos": 6.6,
     "comentarios": 0,
     "compartidos": 0,
     "reacciones": 2,
@@ -9781,7 +9861,7 @@
    }
   },
   "puntaje": 10.0,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "comic",
   "experimento": "ciencia del día con giro contraintuitivo, en lugar de instituciones",
   "cortes": {
@@ -9811,14 +9891,14 @@
   "tema": "El intercambio de regalos del equipo",
   "redes": {
    "facebook": {
-    "vistas": 2,
+    "vistas": 3,
     "alcance": 0,
-    "reproducciones": 2,
+    "reproducciones": 3,
     "puntaje": 0.1
    }
   },
   "puntaje": 0.1,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "post",
   "franquicia": "Deportivo La Cuota",
   "objetivo": "comentarios",
@@ -9836,6 +9916,18 @@
       "puntaje": 0.1
      }
     }
+   },
+   "72h": {
+    "medido": "2026-12-24 07:29",
+    "horas": 67,
+    "redes": {
+     "facebook": {
+      "vistas": 3,
+      "alcance": 0,
+      "reproducciones": 3,
+      "puntaje": 0.1
+     }
+    }
    }
   }
  },
@@ -9847,18 +9939,18 @@
   "tema": "Piloto SF-6: el que solo va por el tercer tiempo",
   "redes": {
    "facebook": {
-    "reproducciones": 33,
-    "reproducciones_total": 33,
+    "reproducciones": 34,
+    "reproducciones_total": 34,
     "seguidores": 0,
-    "seg_promedio_vistos": 4.6,
+    "seg_promedio_vistos": 4.5,
     "comentarios": 0,
     "compartidos": 0,
     "reacciones": 0,
-    "puntaje": 1.3
+    "puntaje": 1.4
    }
   },
-  "puntaje": 1.3,
-  "medido": "2026-12-23 07:39",
+  "puntaje": 1.4,
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "Deportivo La Cuota",
   "objetivo": "compartidos",
@@ -9880,6 +9972,22 @@
       "puntaje": 1.3
      }
     }
+   },
+   "72h": {
+    "medido": "2026-12-24 07:29",
+    "horas": 83,
+    "redes": {
+     "facebook": {
+      "reproducciones": 34,
+      "reproducciones_total": 34,
+      "seguidores": 0,
+      "seg_promedio_vistos": 4.5,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 1.4
+     }
+    }
    }
   }
  },
@@ -9891,8 +9999,8 @@
   "tema": "Mbappé cumple 28 y se regala dos goles en Riazor",
   "redes": {
    "facebook": {
-    "reproducciones": 250,
-    "reproducciones_total": 250,
+    "reproducciones": 251,
+    "reproducciones_total": 251,
     "seguidores": 0,
     "seg_promedio_vistos": 3.8,
     "comentarios": 0,
@@ -9902,7 +10010,7 @@
    }
   },
   "puntaje": 11.0,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "El Señor Fútbol",
   "objetivo": "alcance",
@@ -9935,18 +10043,18 @@
   "tema": "Ep. 7: ¿quién va por el balón que se voló?",
   "redes": {
    "facebook": {
-    "reproducciones": 256,
-    "reproducciones_total": 256,
+    "reproducciones": 257,
+    "reproducciones_total": 257,
     "seguidores": 0,
-    "seg_promedio_vistos": 3.6,
+    "seg_promedio_vistos": 3.5,
     "comentarios": 0,
     "compartidos": 0,
     "reacciones": 1,
-    "puntaje": 10.7
+    "puntaje": 10.8
    }
   },
-  "puntaje": 10.7,
-  "medido": "2026-12-23 07:39",
+  "puntaje": 10.8,
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "Deportivo La Cuota",
   "objetivo": "comentarios",
@@ -9990,7 +10098,7 @@
    }
   },
   "puntaje": 8.3,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "comic",
   "experimento": "psicología con situación cotidiana y humor ligero; cierre A/B",
   "cortes": {
@@ -10009,6 +10117,22 @@
       "puntaje": 8.0
      }
     }
+   },
+   "72h": {
+    "medido": "2026-12-24 07:29",
+    "horas": 67,
+    "redes": {
+     "facebook": {
+      "reproducciones": 183,
+      "reproducciones_total": 183,
+      "seguidores": 0,
+      "seg_promedio_vistos": 5.2,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 2,
+      "puntaje": 8.3
+     }
+    }
    }
   }
  },
@@ -10020,21 +10144,38 @@
   "tema": "Úrsidas: máximo el 22 dic, ~10 por hora con cielo ideal, pero con la Luna casi llena; cómo intentar verlas",
   "redes": {
    "facebook": {
-    "reproducciones": 259,
-    "reproducciones_total": 259,
+    "reproducciones": 265,
+    "reproducciones_total": 265,
     "seguidores": 1,
-    "seg_promedio_vistos": 8.9,
+    "seg_promedio_vistos": 8.6,
     "comentarios": 0,
     "compartidos": 0,
     "reacciones": 3,
-    "puntaje": 21.9
+    "puntaje": 22.1
    }
   },
-  "puntaje": 21.9,
-  "medido": "2026-12-23 07:39",
+  "puntaje": 22.1,
+  "medido": "2026-12-24 07:29",
   "motor": "comic",
   "experimento": "noticia de ciencia útil para esa misma noche",
-  "cortes": {}
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-24 07:29",
+    "horas": 39,
+    "redes": {
+     "facebook": {
+      "reproducciones": 265,
+      "reproducciones_total": 265,
+      "seguidores": 1,
+      "seg_promedio_vistos": 8.6,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 3,
+      "puntaje": 22.1
+     }
+    }
+   }
+  }
  },
  "2026-12-22-ir-la-lonchera": {
   "pagina": "impulsoreal",
@@ -10055,7 +10196,7 @@
    }
   },
   "puntaje": 9.8,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "comic",
   "experimento": "primer cómic de 68 s: re-gancho a los 27 s, revelación a los 44–55 s, silencio de 3.6 s en la escena clave y cierre «Sígueme»",
   "cortes": {
@@ -10085,24 +10226,41 @@
   "tema": "Arsenal 3-2 Manchester United: el United pasa la Navidad en el último lugar (2.ª parte de la mascota del 16 dic)",
   "redes": {
    "facebook": {
-    "reproducciones": 249,
-    "reproducciones_total": 249,
+    "reproducciones": 295,
+    "reproducciones_total": 295,
     "seguidores": 0,
-    "seg_promedio_vistos": 3.6,
+    "seg_promedio_vistos": 3.5,
     "comentarios": 0,
     "compartidos": 0,
     "reacciones": 0,
-    "puntaje": 10.0
+    "puntaje": 11.8
    }
   },
-  "puntaje": 10.0,
-  "medido": "2026-12-23 07:39",
+  "puntaje": 11.8,
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "Mascota presentadora",
   "objetivo": "alcance",
   "puntaje_tema": 88,
   "experimento": "segunda parte de una mascota anterior (como Riazor → Mbappé); 33 s",
-  "cortes": {}
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-24 07:29",
+    "horas": 37,
+    "redes": {
+     "facebook": {
+      "reproducciones": 295,
+      "reproducciones_total": 295,
+      "seguidores": 0,
+      "seg_promedio_vistos": 3.5,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 11.8
+     }
+    }
+   }
+  }
  },
  "2026-12-21-sf-negrete-tijera-2d": {
   "pagina": "senorfutbol",
@@ -10112,8 +10270,8 @@
   "tema": "La tijera de Negrete en México 86, el gol más votado de los Mundiales",
   "redes": {
    "facebook": {
-    "reproducciones": 324,
-    "reproducciones_total": 324,
+    "reproducciones": 326,
+    "reproducciones_total": 326,
     "seguidores": 0,
     "seg_promedio_vistos": 6.1,
     "comentarios": 0,
@@ -10123,7 +10281,7 @@
    }
   },
   "puntaje": 15.5,
-  "medido": "2026-12-23 07:39",
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "Leyendas del Tri",
   "objetivo": "alcance",
@@ -10156,21 +10314,38 @@
   "tema": "Jacobo Grinberg: el científico mexicano que desapareció en 1994",
   "redes": {
    "facebook": {
-    "reproducciones": 217,
-    "reproducciones_total": 217,
+    "reproducciones": 219,
+    "reproducciones_total": 219,
     "seguidores": 0,
-    "seg_promedio_vistos": 5.6,
+    "seg_promedio_vistos": 5.8,
     "comentarios": 0,
     "compartidos": 0,
     "reacciones": 0,
-    "puntaje": 8.7
+    "puntaje": 8.8
    }
   },
-  "puntaje": 8.7,
-  "medido": "2026-12-23 07:39",
+  "puntaje": 8.8,
+  "medido": "2026-12-24 07:29",
   "motor": "plastilina",
   "experimento": "plastilina 3D, misterio",
-  "cortes": {}
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-24 07:29",
+    "horas": 36,
+    "redes": {
+     "facebook": {
+      "reproducciones": 219,
+      "reproducciones_total": 219,
+      "seguidores": 0,
+      "seg_promedio_vistos": 5.8,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 8.8
+     }
+    }
+   }
+  }
  },
  "2026-12-22-sf-partido-24": {
   "pagina": "senorfutbol",
@@ -10180,14 +10355,14 @@
   "tema": "El partido del 24 en la mañana, en números",
   "redes": {
    "facebook": {
-    "vistas": 3,
+    "vistas": 4,
     "alcance": 0,
-    "reproducciones": 3,
-    "puntaje": 0.1
+    "reproducciones": 4,
+    "puntaje": 0.2
    }
   },
-  "puntaje": 0.1,
-  "medido": "2026-12-23 07:39",
+  "puntaje": 0.2,
+  "medido": "2026-12-24 07:29",
   "motor": "post",
   "franquicia": "Deportivo La Cuota",
   "objetivo": "comentarios",
@@ -10216,23 +10391,279 @@
   "tema": "El gol de Rafa Márquez a Argentina en Alemania 2006 y la volea de Maxi en el tiempo extra",
   "redes": {
    "facebook": {
-    "reproducciones": 286,
-    "reproducciones_total": 286,
+    "reproducciones": 291,
+    "reproducciones_total": 291,
     "seguidores": 0,
-    "seg_promedio_vistos": 5.1,
+    "seg_promedio_vistos": 5.0,
     "comentarios": 0,
     "compartidos": 0,
     "reacciones": 0,
-    "puntaje": 11.4
+    "puntaje": 11.6
    }
   },
-  "puntaje": 11.4,
-  "medido": "2026-12-23 07:39",
+  "puntaje": 11.6,
+  "medido": "2026-12-24 07:29",
   "motor": "diorama",
   "franquicia": "Leyendas del Tri",
   "objetivo": "alcance",
   "puntaje_tema": 90,
   "experimento": "leyenda a las 14:00 (tercera hora distinta para la serie); 43.7 s",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-24 07:29",
+    "horas": 41,
+    "redes": {
+     "facebook": {
+      "reproducciones": 291,
+      "reproducciones_total": 291,
+      "seguidores": 0,
+      "seg_promedio_vistos": 5.0,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 11.6
+     }
+    }
+   }
+  }
+ },
+ "2026-12-23-sf-ochoa-brasil-2d": {
+  "pagina": "senorfutbol",
+  "hora": "2026-12-23 16:00",
+  "dia": "Wed",
+  "formato": "SF · Leyenda 2D",
+  "tema": "Memo Ochoa contra Brasil en 2014: el portero sin equipo que paró a Neymar y a Thiago Silva (0-0, jugador del partido)",
+  "redes": {
+   "facebook": {
+    "reproducciones": 269,
+    "reproducciones_total": 269,
+    "seguidores": 0,
+    "seg_promedio_vistos": 4.3,
+    "comentarios": 0,
+    "compartidos": 0,
+    "reacciones": 2,
+    "puntaje": 11.8
+   }
+  },
+  "puntaje": 11.8,
+  "medido": "2026-12-24 07:29",
+  "motor": "diorama",
+  "franquicia": "Leyendas del Tri",
+  "objetivo": "alcance",
+  "puntaje_tema": 91,
+  "experimento": "leyenda de vuelta a las 16:00 (la hora de Matador, Borgetti y la cuauhtemiña); primera leyenda sin gol; 44.5 s",
+  "cortes": {}
+ },
+ "2026-12-23-ir-regla-del-72": {
+  "pagina": "impulsoreal",
+  "hora": "2026-12-23 18:30",
+  "dia": "Wed",
+  "formato": "IR · Gráfica",
+  "tema": "Regla del 72: en cuántos años se duplica el dinero (y la inflación al revés)",
+  "redes": {
+   "facebook": {
+    "vistas": 3,
+    "alcance": 0,
+    "reproducciones": 3,
+    "puntaje": 0.1
+   }
+  },
+  "puntaje": 0.1,
+  "medido": "2026-12-24 07:29",
+  "motor": "post",
+  "experimento": "pieza extra por los objetivos semanales del panel (35 publicaciones)",
+  "cortes": {}
+ },
+ "2026-12-23-ir-jornada-46-horas": {
+  "pagina": "impulsoreal",
+  "hora": "2026-12-23 12:30",
+  "dia": "Wed",
+  "formato": "IR · Reel cómic",
+  "tema": "Piloto IR-6: la jornada máxima baja de 48 a 46 horas el 1 ene 2027 (44/42/40 en 2028–2030); sueldo no baja; descanso 1 por 6; registro de entrada y salida",
+  "redes": {
+   "facebook": {
+    "reproducciones": 381,
+    "reproducciones_total": 381,
+    "seguidores": 0,
+    "seg_promedio_vistos": 8.2,
+    "comentarios": 0,
+    "compartidos": 0,
+    "reacciones": 3,
+    "puntaje": 16.7
+   }
+  },
+  "puntaje": 16.7,
+  "medido": "2026-12-24 07:29",
+  "motor": "comic",
+  "experimento": "piloto IR-6 antes del 1 de enero; modelo C de 36 s",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-24 07:29",
+    "horas": 19,
+    "redes": {
+     "facebook": {
+      "reproducciones": 381,
+      "reproducciones_total": 381,
+      "seguidores": 0,
+      "seg_promedio_vistos": 8.2,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 3,
+      "puntaje": 16.7
+     }
+    }
+   }
+  }
+ },
+ "2026-12-22-sf-primo-refuerzo-2d": {
+  "pagina": "senorfutbol",
+  "hora": "2026-12-22 20:00",
+  "dia": "Tue",
+  "formato": "SF · Comedia 2D",
+  "tema": "Deportivo La Cuota, ep. 8: el primo de Toño que «probó en Primera»",
+  "redes": {
+   "facebook": {
+    "reproducciones": 249,
+    "reproducciones_total": 249,
+    "seguidores": 0,
+    "seg_promedio_vistos": 4.2,
+    "comentarios": 0,
+    "compartidos": 0,
+    "reacciones": 0,
+    "puntaje": 10.0
+   }
+  },
+  "puntaje": 10.0,
+  "medido": "2026-12-24 07:29",
+  "motor": "diorama",
+  "franquicia": "Deportivo La Cuota",
+  "objetivo": "alcance",
+  "puntaje_tema": 87,
+  "experimento": "abre con caída en el segundo 0–1; 31 s; 2.º episodio de la semana (meta: 3 por semana)",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-24 07:29",
+    "horas": 35,
+    "redes": {
+     "facebook": {
+      "reproducciones": 249,
+      "reproducciones_total": 249,
+      "seguidores": 0,
+      "seg_promedio_vistos": 4.2,
+      "comentarios": 0,
+      "compartidos": 0,
+      "reacciones": 0,
+      "puntaje": 10.0
+     }
+    }
+   }
+  }
+ },
+ "2026-12-23-sf-propositos-2027": {
+  "pagina": "senorfutbol",
+  "hora": "2026-12-23 12:30",
+  "dia": "Wed",
+  "formato": "SF · Gráfica 3.0",
+  "tema": "Propósitos futboleros 2027: marcador final «Tus propósitos 0 – Enero 4»",
+  "redes": {
+   "facebook": {
+    "vistas": 3,
+    "alcance": 0,
+    "reproducciones": 3,
+    "puntaje": 0.1
+   }
+  },
+  "puntaje": 0.1,
+  "medido": "2026-12-24 07:29",
+  "motor": "post",
+  "franquicia": "Deportivo La Cuota",
+  "objetivo": "comentarios",
+  "puntaje_tema": 86,
+  "experimento": "composición nueva (marcador de estadio + minutos); la gráfica sigue a prueba hasta que Alberto decida si se suspende",
+  "cortes": {
+   "24h": {
+    "medido": "2026-12-24 07:29",
+    "horas": 19,
+    "redes": {
+     "facebook": {
+      "vistas": 3,
+      "alcance": 0,
+      "reproducciones": 3,
+      "puntaje": 0.1
+     }
+    }
+   }
+  }
+ },
+ "2026-12-23-sf-mascota-boxing-day": {
+  "pagina": "senorfutbol",
+  "hora": "2026-12-23 18:00",
+  "dia": "Wed",
+  "formato": "SF · Mascota",
+  "tema": "Regresa el Boxing Day: siete partidos de Premier el 26 (el año pasado, uno); Newcastle-City a la 1:00 p. m. de Juárez; Arsenal seis puntos arriba",
+  "redes": {
+   "facebook": {
+    "reproducciones": 261,
+    "reproducciones_total": 261,
+    "seguidores": 0,
+    "seg_promedio_vistos": 3.7,
+    "comentarios": 0,
+    "compartidos": 1,
+    "reacciones": 3,
+    "puntaje": 13.9
+   }
+  },
+  "puntaje": 13.9,
+  "medido": "2026-12-24 07:29",
+  "motor": "diorama",
+  "franquicia": "El Señor Fútbol",
+  "objetivo": "alcance",
+  "puntaje_tema": 88,
+  "experimento": "mascota de servicio (qué ver y a qué hora) en vez de resultado; 25.6 s",
+  "cortes": {}
+ },
+ "2026-12-23-ir-superluna-fria": {
+  "pagina": "impulsoreal",
+  "hora": "2026-12-23 17:30",
+  "dia": "Wed",
+  "formato": "IR · Gráfica",
+  "tema": "Superluna Fría: última luna llena de 2026 y la más cercana del año",
+  "redes": {
+   "facebook": {
+    "vistas": 3,
+    "alcance": 0,
+    "reproducciones": 3,
+    "puntaje": 0.1
+   }
+  },
+  "puntaje": 0.1,
+  "medido": "2026-12-24 07:29",
+  "motor": "post",
+  "experimento": "pieza extra por los objetivos semanales del panel (35 publicaciones)",
+  "cortes": {}
+ },
+ "2026-12-23-ir-starship-doble-atrapada": {
+  "pagina": "impulsoreal",
+  "hora": "2026-12-23 16:00",
+  "dia": "Wed",
+  "formato": "IR · Reel cómic",
+  "tema": "Starship vuelo 16: la torre atrapó propulsor (21 dic) y nave (22 dic) en el mismo vuelo; falta recarga de combustible en órbita",
+  "redes": {
+   "facebook": {
+    "reproducciones": 592,
+    "reproducciones_total": 592,
+    "seguidores": 0,
+    "seg_promedio_vistos": 7.0,
+    "comentarios": 0,
+    "compartidos": 0,
+    "reacciones": 1,
+    "puntaje": 24.2
+   }
+  },
+  "puntaje": 24.2,
+  "medido": "2026-12-24 07:29",
+  "motor": "comic",
+  "experimento": "seguimiento con hecho nuevo del Starship del 18 dic",
   "cortes": {}
  }
 }
