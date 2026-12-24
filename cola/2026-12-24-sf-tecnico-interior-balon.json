@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-24-sf-tecnico-interior-balon",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "tecnico/2026-12-24-sf-tecnico-interior-balon.json",
+ "hora": "2026-12-24 21:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Así funciona 3D",
+ "serie": "Así funciona (3D)",
+ "tema": "PILOTO · ¿Qué hay dentro de un balón profesional? (cubierta, forro, cámara, válvula y Ley 2)",
+ "piloto": true,
+ "nota": "Piloto para revisión de Alberto: NO publicar hasta su aprobación.",
+ "costo": "$0 render · 1 voz ElevenLabs (respaldo edge)"
+}

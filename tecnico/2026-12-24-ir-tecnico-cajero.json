@@ -1,0 +1,891 @@
+{
+ "id": "2026-12-24-ir-tecnico-cajero",
+ "titulo": "¿Qué pasa dentro de un cajero automático?",
+ "serie": "Así funciona (3D)",
+ "plantilla": "tecnico",
+ "marca": "impulso",
+ "kind": "explicador",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-3Hz",
+ "voice": "em_alex",
+ "speed": 1.06,
+ "pausaFrase": 0.22,
+ "pausaEscena": 0.3,
+ "inicio": 0.2,
+ "cola": 1.6,
+ "gancho": "¿Qué pasa dentro\n<em>de un cajero?</em>",
+ "gancho_dur": 2.0,
+ "pisoY": 0,
+ "cam0": {
+  "pos": [
+   0.9,
+   2.4,
+   6.2
+  ],
+  "mira": [
+   0.3,
+   2.2,
+   0.6
+  ],
+  "fov": 34
+ },
+ "objetos": [
+  {
+   "id": "cajero",
+   "k": "cajero",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "color": 12107464
+  },
+  {
+   "id": "banco",
+   "k": "edificio",
+   "pos": [
+    0,
+    0,
+    -9
+   ],
+   "esc": 0.001
+  },
+  {
+   "id": "senal",
+   "k": "senal",
+   "de": [
+    0,
+    3.6,
+    0.3
+   ],
+   "a": [
+    0,
+    2.4,
+    -9
+   ],
+   "alto": 3
+  },
+  {
+   "id": "candado",
+   "k": "candado",
+   "pos": [
+    0.55,
+    2.15,
+    2.45
+   ],
+   "esc": 0.001,
+   "rot": [
+    0,
+    -15,
+    0
+   ]
+  },
+  {
+   "id": "casete",
+   "k": "casete",
+   "pos": [
+    0,
+    0.35,
+    0.3
+   ],
+   "esc": 0.001,
+   "rot": [
+    0,
+    25,
+    0
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "say": "Metes tu tarjeta… y en segundos, te da dinero. Pero, ¿qué pasa allá adentro?",
+   "mus": "menor",
+   "tw": [
+    {
+     "p": "cajero.tarjeta",
+     "a": 0,
+     "r": 0,
+     "dur": 0.01
+    },
+    {
+     "p": "cajero.tarjeta",
+     "a": 1,
+     "s": 0,
+     "at": 0.25,
+     "dur": 0.8
+    },
+    {
+     "p": "cajero.billetes",
+     "a": 0.7,
+     "s": 0,
+     "at": 0.75,
+     "dur": 0.9,
+     "e": "lin"
+    },
+    {
+     "p": "cajero.billetes",
+     "a": 0,
+     "s": 1,
+     "at": 0.2,
+     "dur": 0.01
+    },
+    {
+     "p": "cajero.explota",
+     "a": 0.7,
+     "s": 1,
+     "at": 0.35,
+     "dur": 0.9,
+     "e": "back"
+    }
+   ],
+   "cam": [
+    {
+     "s": 1,
+     "at": 0.3,
+     "pos": [
+      3.2,
+      3.4,
+      11.5
+     ],
+     "mira": [
+      0,
+      1.8,
+      0.6
+     ],
+     "dur": 1.0,
+     "orbita": 5
+    }
+   ],
+   "flash": {
+    "s": 1,
+    "at": 0.35
+   },
+   "sfx": [
+    {
+     "k": "caja",
+     "s": 0,
+     "at": 0.75,
+     "g": 0.6
+    },
+    {
+     "k": "whoosh",
+     "s": 1,
+     "at": 0.35,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "say": "Paso uno: el lector. Lee el chip… o la banda magnética de tu tarjeta.",
+   "mus": "menor",
+   "cam": [
+    {
+     "r": 0,
+     "pos": [
+      1.2,
+      3.9,
+      6.6
+     ],
+     "mira": [
+      1.2,
+      3.3,
+      0.9
+     ],
+     "dur": 1.4,
+     "orbita": 0
+    }
+   ],
+   "chips": [
+    {
+     "t": "PASO 1 · LECTOR",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "etq": [
+    {
+     "o": "cajero",
+     "parte": "lector",
+     "t": "LECTOR",
+     "sub": "CHIP O BANDA MAGNÉTICA",
+     "s": 0,
+     "at": 0.55,
+     "lado": "i",
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.55,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Paso dos: tu NIP. El teclado lo cifra ahí mismo, antes de que salga del teclado. Nunca viaja a la vista.",
+   "mus": "menor",
+   "tw": [
+    {
+     "p": "cajero.tarjeta",
+     "a": -1,
+     "r": 0,
+     "dur": 0.01
+    },
+    {
+     "p": "cajero.pin",
+     "a": 1,
+     "s": 0,
+     "at": 0.4,
+     "dur": 1.4,
+     "e": "lin"
+    },
+    {
+     "p": "candado.esc",
+     "a": 0.5,
+     "s": 1,
+     "at": 0.3,
+     "dur": 0.5,
+     "e": "back"
+    },
+    {
+     "p": "candado.cierra",
+     "a": 1,
+     "s": 2,
+     "at": 0.2,
+     "dur": 0.4
+    }
+   ],
+   "cam": [
+    {
+     "r": 0,
+     "pos": [
+      0.9,
+      2.9,
+      6.4
+     ],
+     "mira": [
+      0,
+      1.5,
+      2.0
+     ],
+     "dur": 1.4
+    }
+   ],
+   "chips": [
+    {
+     "t": "PASO 2 · TU NIP",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "etq": [
+    {
+     "o": "cajero",
+     "parte": "teclado",
+     "t": "TECLADO CIFRADO",
+     "sub": "TU NIP SALE YA CIFRADO",
+     "s": 1,
+     "at": 0.2,
+     "lado": "i",
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.45,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.75,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.9,
+     "g": 0.5
+    },
+    {
+     "k": "sello",
+     "s": 2,
+     "at": 0.3,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Paso tres: el cajero le pregunta a tu banco, por la red. ¿Es tu tarjeta? ¿Tienes saldo? Y el banco contesta: autorizado.",
+   "mus": "menor",
+   "tw": [
+    {
+     "p": "candado.esc",
+     "a": 0.001,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "p": "cajero.explota",
+     "a": 0,
+     "r": 0,
+     "dur": 0.8
+    },
+    {
+     "p": "banco.esc",
+     "a": 1,
+     "s": 0,
+     "at": 0.2,
+     "dur": 0.6,
+     "e": "back"
+    },
+    {
+     "p": "senal.ver",
+     "a": 1,
+     "s": 0,
+     "at": 0.5,
+     "dur": 0
+    },
+    {
+     "p": "senal.viaje",
+     "a": 0.5,
+     "s": 0,
+     "at": 0.6,
+     "dur": 2.4,
+     "e": "lin"
+    },
+    {
+     "p": "senal.viaje",
+     "a": 1,
+     "s": 3,
+     "at": 0.1,
+     "dur": 1.0,
+     "e": "lin"
+    }
+   ],
+   "cam": [
+    {
+     "r": 0,
+     "pos": [
+      6.5,
+      6.5,
+      9.5
+     ],
+     "mira": [
+      0,
+      2.2,
+      -4.2
+     ],
+     "dur": 1.6
+    }
+   ],
+   "chips": [
+    {
+     "t": "PASO 3 · TU BANCO",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "cifras": [
+    {
+     "t": "¿ES TU TARJETA?",
+     "s": 1,
+     "at": 0,
+     "hasta": {
+      "s": 2,
+      "at": 0
+     },
+     "y": 360,
+     "tam": 110
+    },
+    {
+     "t": "¿TIENES SALDO?",
+     "s": 2,
+     "at": 0,
+     "hasta": {
+      "s": 3,
+      "at": 0.3
+     },
+     "y": 360,
+     "tam": 110
+    },
+    {
+     "t": "AUTORIZADO",
+     "s": 3,
+     "at": 0.7,
+     "y": 360,
+     "tam": 130,
+     "col": "#3DDC84"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    },
+    {
+     "k": "campana",
+     "s": 3,
+     "at": 0.7,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Paso cuatro: la bóveda. Sí: el cajero trae su propia caja fuerte… adentro.",
+   "mus": "menor",
+   "tw": [
+    {
+     "p": "senal.ver",
+     "a": 0,
+     "r": 0,
+     "dur": 0
+    },
+    {
+     "p": "banco.esc",
+     "a": 0.001,
+     "r": 0,
+     "dur": 0.4
+    },
+    {
+     "p": "cajero.puerta",
+     "a": 1,
+     "s": 1,
+     "at": 0.3,
+     "dur": 1.2
+    }
+   ],
+   "cam": [
+    {
+     "r": 0,
+     "pos": [
+      2.2,
+      1.9,
+      6.6
+     ],
+     "mira": [
+      0,
+      1.0,
+      0.3
+     ],
+     "dur": 1.5
+    }
+   ],
+   "chips": [
+    {
+     "t": "PASO 4 · BÓVEDA",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "etq": [
+    {
+     "o": "cajero",
+     "parte": "puerta",
+     "t": "BÓVEDA",
+     "sub": "CAJA FUERTE INTERNA",
+     "s": 0,
+     "at": 0.6,
+     "lado": "d",
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "k": "piedra",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Ahí viven los billetes: en casetes, separados por denominación.",
+   "mus": "menor",
+   "tw": [
+    {
+     "p": "cajero.casetes",
+     "a": 0.85,
+     "s": 0,
+     "at": 0.3,
+     "dur": 1.4
+    }
+   ],
+   "cam": [
+    {
+     "r": 0,
+     "pos": [
+      3.4,
+      2.6,
+      6.6
+     ],
+     "mira": [
+      0,
+      0.7,
+      1.0
+     ],
+     "dur": 1.5
+    }
+   ],
+   "chips": [
+    {
+     "t": "PASO 4 · BÓVEDA",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "etq": [
+    {
+     "o": "cajero",
+     "parte": "casetes",
+     "t": "CASETES",
+     "sub": "SEPARADOS POR DENOMINACIÓN",
+     "s": 0,
+     "at": 0.55,
+     "lado": "i",
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "El dispensador los jala… y unos sensores revisan que salga la cantidad correcta.",
+   "mus": "mayor",
+   "tw": [
+    {
+     "p": "cajero.casetes",
+     "a": 0,
+     "r": 0,
+     "dur": 0.8
+    },
+    {
+     "p": "cajero.carcasa",
+     "a": 0,
+     "r": 0,
+     "dur": 0
+    },
+    {
+     "p": "cajero.billetes",
+     "a": 1,
+     "s": 0,
+     "at": 0.25,
+     "dur": 3.2,
+     "e": "lin"
+    }
+   ],
+   "cam": [
+    {
+     "r": 0,
+     "pos": [
+      5.0,
+      2.6,
+      3.6
+     ],
+     "mira": [
+      0,
+      1.5,
+      0.4
+     ],
+     "dur": 1.4
+    }
+   ],
+   "chips": [
+    {
+     "t": "PASO 5 · DISPENSADOR",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "etq": [
+    {
+     "o": "cajero",
+     "parte": "dispensador",
+     "t": "DISPENSADOR",
+     "s": 0,
+     "at": 0.2,
+     "hasta": {
+      "s": 0,
+      "at": 0.95
+     },
+     "lado": "d",
+     "y": 330
+    },
+    {
+     "o": "cajero",
+     "parte": "sensor",
+     "t": "SENSORES",
+     "sub": "CUENTAN LOS BILLETES",
+     "s": 0,
+     "at": 0.95,
+     "lado": "d",
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "k": "caja",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Pero lo más curioso… es lo que pasa si alguien abre un casete a la fuerza.",
+   "mus": "foso",
+   "tw": [
+    {
+     "p": "cajero.esc",
+     "a": 0.001,
+     "s": 0,
+     "at": 0.1,
+     "dur": 0.5
+    },
+    {
+     "p": "casete.esc",
+     "a": 1,
+     "s": 0,
+     "at": 0.2,
+     "dur": 0.6,
+     "e": "back"
+    },
+    {
+     "p": "casete.sacude",
+     "a": 1,
+     "s": 0,
+     "at": 0.7,
+     "dur": 0.1
+    }
+   ],
+   "cam": [
+    {
+     "r": 0,
+     "pos": [
+      2.6,
+      2.6,
+      4.6
+     ],
+     "mira": [
+      0,
+      0.5,
+      0.2
+     ],
+     "dur": 1.4
+    }
+   ],
+   "sfx": [
+    {
+     "k": "latido",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.8
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.72,
+     "g": 0.7
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.85,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "En muchos cajeros, los billetes se manchan con tinta permanente. Así, quien se los roba… casi no los puede gastar.",
+   "mus": "foso",
+   "tw": [
+    {
+     "p": "casete.sacude",
+     "a": 0,
+     "r": 0,
+     "dur": 0.2
+    },
+    {
+     "p": "casete.tinta",
+     "a": 1,
+     "s": 0,
+     "at": 0.45,
+     "dur": 1.3
+    }
+   ],
+   "cam": [
+    {
+     "r": 0,
+     "pos": [
+      1.6,
+      3.2,
+      4.2
+     ],
+     "mira": [
+      0,
+      0.5,
+      0.2
+     ],
+     "dur": 2.0,
+     "orbita": 6
+    }
+   ],
+   "flash": {
+    "s": 0,
+    "at": 0.45
+   },
+   "etq": [
+    {
+     "o": "casete",
+     "parte": "casete",
+     "t": "TINTA PERMANENTE",
+     "sub": "BILLETES MARCADOS",
+     "s": 0,
+     "at": 0.8,
+     "lado": "d",
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "k": "agua",
+     "s": 0,
+     "at": 0.45,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Lector, teclado, red, bóveda y dispensador: todo eso trabaja… mientras tú esperas tu dinero.",
+   "mus": "mayor",
+   "tw": [
+    {
+     "p": "casete.esc",
+     "a": 0.001,
+     "r": 0,
+     "dur": 0.4
+    },
+    {
+     "p": "cajero.esc",
+     "a": 1,
+     "r": 0.2,
+     "dur": 0.6,
+     "e": "back"
+    },
+    {
+     "p": "cajero.carcasa",
+     "a": 1,
+     "r": 0,
+     "dur": 0
+    },
+    {
+     "p": "cajero.puerta",
+     "a": 0,
+     "r": 0,
+     "dur": 0.5
+    },
+    {
+     "p": "cajero.billetes",
+     "a": 0,
+     "r": 0,
+     "dur": 0
+    },
+    {
+     "p": "cajero.billetes",
+     "a": 1,
+     "s": 0,
+     "at": 0.6,
+     "dur": 2.0,
+     "e": "lin"
+    }
+   ],
+   "cam": [
+    {
+     "r": 0,
+     "pos": [
+      1.6,
+      2.4,
+      8.8
+     ],
+     "mira": [
+      0,
+      1.7,
+      0.5
+     ],
+     "dur": 1.4,
+     "orbita": 4
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0.2,
+     "g": 0.5
+    },
+    {
+     "k": "caja",
+     "s": 0,
+     "at": 0.8,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Tú todavía usas el cajero… o ya pagas todo con tarjeta?",
+   "q": [
+    "¿Todavía usas",
+    "el cajero?"
+   ],
+   "opts": [
+    "SÍ, SEGUIDO",
+    "CASI NUNCA"
+   ],
+   "mus": "mayor"
+  }
+ ],
+ "post": "Metes tu tarjeta y en segundos te da dinero. ¿Qué pasa allá adentro?\n\n1. El lector lee el chip o la banda magnética.\n2. El teclado cifra tu NIP antes de que salga del teclado.\n3. El cajero le pregunta a tu banco por la red si la tarjeta es tuya y si tienes saldo.\n4. Los billetes viven en casetes dentro de una caja fuerte, separados por denominación.\n5. El dispensador los saca y unos sensores revisan que salga la cantidad correcta.\n\nY en muchos cajeros, si alguien abre un casete a la fuerza, los billetes se manchan con tinta permanente.\n\n¿Tú todavía usas el cajero o ya pagas todo con tarjeta?",
+ "hashtags": [
+  "#ComoFunciona",
+  "#Tecnologia",
+  "#Dinero"
+ ],
+ "redes_textos": {
+  "facebook": "Metes tu tarjeta y en segundos te da dinero. ¿Qué pasa allá adentro?\n\n1. El lector lee el chip o la banda magnética.\n2. El teclado cifra tu NIP antes de que salga del teclado.\n3. El cajero le pregunta a tu banco por la red si la tarjeta es tuya y si tienes saldo.\n4. Los billetes viven en casetes dentro de una caja fuerte, separados por denominación.\n5. El dispensador los saca y unos sensores revisan que salga la cantidad correcta.\n\nY en muchos cajeros, si alguien abre un casete a la fuerza, los billetes se manchan con tinta permanente.\n\n¿Tú todavía usas el cajero o ya pagas todo con tarjeta?\n\n#ComoFunciona #Tecnologia #Dinero",
+  "instagram": "¿Qué pasa dentro de un cajero automático? Lector, NIP cifrado, tu banco, la bóveda y la tinta que mancha los billetes. ¿Todavía usas el cajero? #ComoFunciona #Tecnologia #Dinero",
+  "youtube": {
+   "titulo": "¿Qué pasa dentro de un cajero automático? #Shorts",
+   "descripcion": "Lector, teclado cifrado, autorización del banco, bóveda con casetes y dispensador: así funciona un cajero por dentro.\n#ComoFunciona #Tecnologia #Dinero"
+  },
+  "tiktok": "¿Qué pasa dentro de un cajero? 🏧 Hasta trae su propia caja fuerte. ¿Todavía lo usas? #comofunciona #tecnologia #dinero"
+ },
+ "comentario_fijado": "Dato: el primer cajero automático se instaló en Enfield, Londres, el 27 de junio de 1967. ¿Te acuerdas de la primera vez que usaste uno?",
+ "sources": [
+  "https://en.wikipedia.org/wiki/Automated_teller_machine",
+  "https://www.univision.com/explora/como-funciona-un-cajero-automatico",
+  "https://www.bbva.es/finanzas-vistazo/ef/tarjetas/cajero-automatico.html",
+  "https://patents.google.com/patent/US7298850",
+  "https://nbb.be/en/node/198486"
+ ],
+ "nota": "Lector de chip o banda: Wikipedia y Univision. Teclado que cifra el NIP antes de salir: Wikipedia ('PIN pad for accepting and encrypting') y patente US7298850 ('encrypts the entered digits... prior to leaving the EPP'; 'never conveyed as plaintext'). Consulta al banco por la red (tarjeta, bloqueo, saldo): Univision, BBVA y Wikipedia (autorización del emisor). Bóveda dentro del cajero: Wikipedia ('vault... within the footprint') y BBVA ('caja fuerte'). Casetes / bandejas separadas por denominación: Wikipedia y Univision. Sensores que verifican la cantidad: Univision (único medio; se dice sin cifras). Tinta permanente en casetes forzados: Wikipedia ('dye the money if incorrectly opened') y Banco Nacional de Bélgica (IBNS: tinta permanente, billetes difíciles de gastar); por eso la voz dice 'en muchos cajeros'. Comentario fijado (Enfield, 27 jun 1967): Wikipedia; falta segunda fuente antes de usarlo. El modelo 3D es ilustrativo: la disposición interna cambia según el fabricante."
+}

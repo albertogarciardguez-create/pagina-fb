@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-24-ir-tecnico-cajero",
+ "pagina": "impulsoreal",
+ "motor": "diorama",
+ "historia": "tecnico/2026-12-24-ir-tecnico-cajero.json",
+ "hora": "2026-12-24 21:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "IR · Así funciona 3D",
+ "serie": "Así funciona (3D)",
+ "tema": "PILOTO · ¿Qué pasa dentro de un cajero automático? (lector, NIP cifrado, autorización, bóveda, dispensador, tinta)",
+ "piloto": true,
+ "nota": "Piloto para revisión de Alberto: NO publicar hasta su aprobación.",
+ "costo": "$0 render · 1 voz ElevenLabs (respaldo edge)"
+}

@@ -201,6 +201,16 @@ Imágenes/clips en `anime/img/<carpeta>/tNN.png|mp4` y audios propios en `anime/
 
 ---
 
+# Así funciona · 3D Technical Explainer, cel shading (desde el 24 dic 2026, piloto)
+
+Línea adicional de SF e IR (pedido de Alberto: «agrega este estilo de videos, no cambies lo calendarizado»): objetos 3D con sombreado cel y contorno negro, vista explotada, corte transversal y flujos internos. Plantilla `tecnico` (`engine/tecnico.html`, guía `engine/tecnico.md`), historias en `tecnico/`, reglas en `agentes/AGENTES.md` → «ASÍ FUNCIONA». En piloto: no se publica nada de esta línea hasta que Alberto apruebe.
+
+```bash
+python3 engine/build_diorama.py tecnico/<id>.json --preview
+```
+
+---
+
 # Videos diarios de Impulso Real: plastilina 3D y cómic (desde el 16 dic 2026)
 
 Alberto los aprobó el 15 dic 2026 en lugar de la plantilla 2D «personas» (que sigue vigente en Señor Fútbol). Los temas no cambian: salen de la hoja Temario. Guía única: **`engine/plastilina/LEEME.md`**.

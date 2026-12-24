@@ -499,7 +499,7 @@ def clips(story, out):
 
 
 def abrir(pw, story, timing, imgs, cl=None):
-    br = pw.chromium.launch(args=(["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] if story.get("plantilla") in ("cine", "cine25d") else ["--disable-gpu"]) + ["--allow-file-access-from-files"])
+    br = pw.chromium.launch(args=(["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] if story.get("plantilla") in ("cine", "cine25d", "tecnico") else ["--disable-gpu"]) + ["--allow-file-access-from-files"])
     hz = story.get("formato") == "horizontal"
     pg = br.new_page(viewport={"width": 1920 if hz else 1080, "height": 1080 if hz else 1920})
     errors = []

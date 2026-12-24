@@ -1,0 +1,717 @@
+{
+ "id": "2026-12-24-sf-tecnico-interior-balon",
+ "titulo": "¿Qué hay dentro de un balón profesional?",
+ "serie": "Así funciona (3D)",
+ "plantilla": "tecnico",
+ "marca": "senorfutbol",
+ "kind": "explicador",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-2Hz",
+ "voice": "em_alex",
+ "speed": 1.08,
+ "pausaFrase": 0.22,
+ "pausaEscena": 0.3,
+ "inicio": 0.2,
+ "cola": 1.6,
+ "gancho": "¿Qué hay dentro\n<em>de un balón?</em>",
+ "gancho_dur": 2.0,
+ "cam0": {
+  "pos": [
+   0,
+   0.6,
+   7.2
+  ],
+  "mira": [
+   0,
+   0.05,
+   0
+  ],
+  "fov": 34
+ },
+ "objetos": [
+  {
+   "id": "balon",
+   "k": "balon",
+   "pos": [
+    -5,
+    3,
+    0
+   ],
+   "gira": 0
+  }
+ ],
+ "scenes": [
+  {
+   "say": "¿Qué hay dentro de un balón profesional? Spoiler: no es solo aire.",
+   "mus": "menor",
+   "tw": [
+    {
+     "p": "balon.pos",
+     "a": [
+      0,
+      0.15,
+      0
+     ],
+     "r": 0,
+     "dur": 0.7,
+     "e": "back"
+    },
+    {
+     "p": "balon.explota",
+     "a": 0.55,
+     "s": 0,
+     "at": 0.55,
+     "dur": 0.6,
+     "e": "back"
+    },
+    {
+     "p": "balon.explota",
+     "a": 0,
+     "s": 1,
+     "at": 0.5,
+     "dur": 0.6
+    },
+    {
+     "p": "balon.gira",
+     "a": 30,
+     "r": 0,
+     "dur": 0.05
+    },
+    {
+     "p": "balon.gira",
+     "a": 12,
+     "s": 1,
+     "at": 0,
+     "dur": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "s": 0,
+     "at": 0.5,
+     "pos": [
+      0,
+      0.8,
+      9.5
+     ],
+     "dur": 0.7
+    },
+    {
+     "s": 1,
+     "at": 0.4,
+     "pos": [
+      0,
+      0.6,
+      7.2
+     ],
+     "orbita": 6,
+     "dur": 1.0
+    }
+   ],
+   "flash": {
+    "s": 0,
+    "at": 0.55
+   },
+   "sfx": [
+    {
+     "k": "patada",
+     "r": 0.05,
+     "g": 0.9
+    },
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "El reglamento lo dice clarito: entre sesenta y ocho y setenta centímetros de circunferencia.",
+   "mus": "menor",
+   "tw": [
+    {
+     "p": "balon.cinta",
+     "a": 1,
+     "s": 0,
+     "at": 0.45,
+     "dur": 1.4,
+     "e": "lin"
+    }
+   ],
+   "cam": [
+    {
+     "s": 0,
+     "at": 0.1,
+     "pos": [
+      0,
+      2.6,
+      6.4
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "dur": 1.4
+    }
+   ],
+   "cifras": [
+    {
+     "t": "68–70 CM",
+     "sub": "DE CIRCUNFERENCIA",
+     "s": 0,
+     "at": 0.62,
+     "y": 360
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.62,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Y entre cuatrocientos diez y cuatrocientos cincuenta gramos al empezar el partido.",
+   "mus": "menor",
+   "tw": [
+    {
+     "p": "balon.cinta",
+     "a": 0,
+     "r": 0,
+     "dur": 0.5
+    },
+    {
+     "p": "balon.pos",
+     "a": [
+      0,
+      0.35,
+      0
+     ],
+     "r": 0.2,
+     "dur": 0.5
+    },
+    {
+     "p": "balon.pos",
+     "a": [
+      0,
+      0.15,
+      0
+     ],
+     "s": 0,
+     "at": 0.6,
+     "dur": 0.4,
+     "e": "back"
+    }
+   ],
+   "cam": [
+    {
+     "r": 0,
+     "pos": [
+      1.2,
+      0.9,
+      7.0
+     ],
+     "mira": [
+      0,
+      0.1,
+      0
+     ],
+     "dur": 1.6
+    }
+   ],
+   "cifras": [
+    {
+     "t": "410–450 G",
+     "sub": "AL INICIO DEL PARTIDO",
+     "s": 0,
+     "at": 0.3,
+     "y": 360
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Capa uno: la cubierta. Paneles de poliuretano, cosidos o pegados con calor.",
+   "mus": "menor",
+   "tw": [
+    {
+     "p": "balon.explota",
+     "a": 0.42,
+     "s": 0,
+     "at": 0.5,
+     "dur": 0.9,
+     "e": "back"
+    }
+   ],
+   "cam": [
+    {
+     "r": 0,
+     "pos": [
+      2.2,
+      1.6,
+      8.8
+     ],
+     "mira": [
+      0,
+      0.1,
+      0
+     ],
+     "dur": 1.6,
+     "orbita": 0
+    }
+   ],
+   "chips": [
+    {
+     "t": "CAPA 1 · CUBIERTA",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "etq": [
+    {
+     "o": "balon",
+     "parte": "cubierta",
+     "t": "PANELES",
+     "sub": "POLIURETANO",
+     "s": 1,
+     "at": 0.1,
+     "lado": "d",
+     "y": 360
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.6
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Debajo viene el forro: en los balones de gama alta, cuatro capas de poliéster y algodón. Son las que le dan forma y resistencia.",
+   "mus": "menor",
+   "tw": [
+    {
+     "p": "balon.explota",
+     "a": 3.0,
+     "s": 0,
+     "at": 0.2,
+     "dur": 1.3
+    },
+    {
+     "p": "balon.corte",
+     "a": 0.75,
+     "s": 0,
+     "at": 0.55,
+     "dur": 1.2
+    }
+   ],
+   "cam": [
+    {
+     "r": 0,
+     "pos": [
+      0.4,
+      1.4,
+      6.6
+     ],
+     "mira": [
+      0,
+      0.05,
+      0
+     ],
+     "dur": 1.8
+    },
+    {
+     "s": 1,
+     "at": 0,
+     "pos": [
+      -0.4,
+      0.7,
+      5.8
+     ],
+     "mira": [
+      0,
+      0.0,
+      0.3
+     ],
+     "dur": 2.0
+    }
+   ],
+   "chips": [
+    {
+     "t": "CAPA 2 · FORRO",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "etq": [
+    {
+     "o": "balon",
+     "parte": "forro",
+     "t": "FORRO",
+     "sub": "4 CAPAS · POLIÉSTER Y ALGODÓN",
+     "s": 0,
+     "at": 0.7,
+     "lado": "i",
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.6
+    },
+    {
+     "k": "papel",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Y hasta el centro, la cámara: una bolsa de hule que guarda el aire.",
+   "mus": "menor",
+   "tw": [
+    {
+     "p": "balon.capas",
+     "a": 1,
+     "s": 0,
+     "at": 0.3,
+     "dur": 1.2
+    }
+   ],
+   "cam": [
+    {
+     "r": 0,
+     "pos": [
+      0.3,
+      1.0,
+      8.6
+     ],
+     "mira": [
+      -0.9,
+      0.0,
+      0.0
+     ],
+     "dur": 1.6
+    }
+   ],
+   "chips": [
+    {
+     "t": "CAPA 3 · CÁMARA",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "etq": [
+    {
+     "o": "balon",
+     "parte": "camara",
+     "t": "CÁMARA",
+     "sub": "LÁTEX O BUTILO",
+     "s": 0,
+     "at": 0.6,
+     "lado": "d",
+     "y": 360
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Si es de butilo, aguanta más tiempo inflada. Si es de látex, se siente más suave… pero hay que inflarla más seguido.",
+   "mus": "menor",
+   "cam": [
+    {
+     "r": 0,
+     "pos": [
+      1.0,
+      0.9,
+      6.4
+     ],
+     "mira": [
+      0.2,
+      0.4,
+      0.0
+     ],
+     "dur": 2.2
+    }
+   ],
+   "cifras": [
+    {
+     "t": "BUTILO",
+     "sub": "GUARDA MÁS EL AIRE",
+     "s": 0,
+     "at": 0.05,
+     "hasta": {
+      "s": 1,
+      "at": 0
+     },
+     "y": 330,
+     "tam": 150
+    },
+    {
+     "t": "LÁTEX",
+     "sub": "MÁS SUAVE · SE DESINFLA ANTES",
+     "s": 1,
+     "at": 0.05,
+     "y": 330,
+     "tam": 150
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.05,
+     "g": 0.5
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.05,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "El aire entra por la válvula… y empuja hacia afuera, en todas direcciones.",
+   "mus": "mayor",
+   "tw": [
+    {
+     "p": "balon.capas",
+     "a": 0,
+     "r": 0,
+     "dur": 0.8
+    },
+    {
+     "p": "balon.presion",
+     "a": 1,
+     "s": 0,
+     "at": 0.55,
+     "dur": 1.0
+    }
+   ],
+   "cam": [
+    {
+     "r": 0,
+     "pos": [
+      0,
+      1.6,
+      6.0
+     ],
+     "mira": [
+      0,
+      0.2,
+      0
+     ],
+     "dur": 1.6
+    }
+   ],
+   "etq": [
+    {
+     "o": "balon",
+     "parte": "valvula",
+     "t": "VÁLVULA",
+     "s": 0,
+     "at": 0.25,
+     "lado": "d",
+     "y": 330
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.55,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Y esa presión también está en el reglamento: de cero punto seis a uno punto uno atmósferas.",
+   "mus": "mayor",
+   "cam": [
+    {
+     "r": 0,
+     "pos": [
+      -1.2,
+      0.8,
+      6.4
+     ],
+     "mira": [
+      0,
+      0.1,
+      0
+     ],
+     "dur": 2.0
+    }
+   ],
+   "cifras": [
+    {
+     "t": "0.6–1.1 ATM",
+     "sub": "AL NIVEL DEL MAR",
+     "s": 0,
+     "at": 0.45,
+     "y": 360,
+     "tam": 150
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.45,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Así que cuando le pegas, no le pegas a una bolsa de aire: le pegas a tres capas trabajando juntas.",
+   "mus": "mayor",
+   "tw": [
+    {
+     "p": "balon.presion",
+     "a": 0,
+     "r": 0,
+     "dur": 0.5
+    },
+    {
+     "p": "balon.corte",
+     "a": 0,
+     "s": 0,
+     "at": 0.1,
+     "dur": 0.9
+    },
+    {
+     "p": "balon.explota",
+     "a": 0,
+     "s": 0,
+     "at": 0.3,
+     "dur": 0.9
+    },
+    {
+     "p": "balon.pos",
+     "a": [
+      5,
+      2.5,
+      -2
+     ],
+     "s": 0,
+     "at": 0.97,
+     "dur": 0.6,
+     "e": "lin"
+    },
+    {
+     "p": "balon.gira",
+     "a": 400,
+     "s": 0,
+     "at": 0.95,
+     "dur": 0.2
+    }
+   ],
+   "cam": [
+    {
+     "r": 0,
+     "pos": [
+      0,
+      0.6,
+      7.2
+     ],
+     "mira": [
+      0,
+      0.1,
+      0
+     ],
+     "dur": 1.4,
+     "orbita": 8
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.6
+    },
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.97,
+     "g": 1
+    },
+    {
+     "k": "ovacion",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Tú con cuál jugabas de niño: con el de gajos cosidos… o con el de plástico de la tienda?",
+   "q": [
+    "¿Con cuál jugabas",
+    "de niño?"
+   ],
+   "opts": [
+    "COSIDO",
+    "DE PLÁSTICO"
+   ],
+   "mus": "mayor"
+  }
+ ],
+ "post": "¿Qué hay dentro de un balón profesional? Spoiler: no es solo aire.\n\nPor fuera: paneles de poliuretano, cosidos o pegados con calor. Debajo: un forro de varias capas de poliéster y algodón (cuatro en los de gama alta) que le da forma. Al centro: la cámara, de látex o de butilo.\n\nY el reglamento lo mide todo: 68–70 cm, 410–450 g y 0.6–1.1 atmósferas.\n\n¿Con cuál jugabas de niño: con el de gajos cosidos o con el de plástico?",
+ "hashtags": [
+  "#Futbol",
+  "#Balón",
+  "#CienciaDelFutbol"
+ ],
+ "redes_textos": {
+  "facebook": "¿Qué hay dentro de un balón profesional? Spoiler: no es solo aire.\n\nPor fuera: paneles de poliuretano, cosidos o pegados con calor. Debajo: un forro de varias capas de poliéster y algodón (cuatro en los de gama alta) que le da forma. Al centro: la cámara, de látex o de butilo.\n\nY el reglamento lo mide todo: 68–70 cm, 410–450 g y 0.6–1.1 atmósferas.\n\n¿Con cuál jugabas de niño: con el de gajos cosidos o con el de plástico?\n\n#Futbol #Balón #CienciaDelFutbol",
+  "instagram": "¿Qué hay dentro de un balón profesional? 3 capas y un reglamento que lo mide todo. ¿Con cuál jugabas de niño? #Futbol #Balón #CienciaDelFutbol",
+  "youtube": {
+   "titulo": "¿Qué hay dentro de un balón profesional? #Shorts",
+   "descripcion": "Cubierta de poliuretano, forro de poliéster y algodón y cámara de látex o butilo: así se arma un balón, con las medidas del reglamento.\n#Futbol #Balón #CienciaDelFutbol"
+  },
+  "tiktok": "¿Qué hay dentro de un balón? ⚽ No es solo aire. ¿Con cuál jugabas de niño? #futbol #balon #cienciadelfutbol"
+ },
+ "comentario_fijado": "Dato del reglamento (Ley 2 de la IFAB): 68–70 cm, 410–450 g y 0.6–1.1 atmósferas. ¿El tuyo de la cascarita pasaría la prueba?",
+ "sources": [
+  "https://www.theifab.com/laws/chapter/22/section/32",
+  "https://en.wikipedia.org/wiki/Ball_(association_football)",
+  "https://store.epicsports.com/resources/ballconstruction.html",
+  "https://edu.rsc.org/download?ac=14978"
+ ],
+ "nota": "Medidas, peso y presión: IFAB (Ley 2). Cubierta de poliuretano y paneles cosidos o termosellados ('glued and bonded by heat'): Wikipedia; Epic Sports confirma cosidos o pegados. Forro: Epic Sports ('four layers of polyester and cotton' en gama alta; dan forma y estructura) y Compound Interest/RSC (varias capas que mejoran el bote y la resistencia). Cámara de látex o butilo: Wikipedia, Epic Sports y Compound Interest; butilo retiene mejor el aire y el látex es más suave y se desinfla antes: Epic Sports y Compound Interest. No se menciona capa de espuma porque no hubo dos fuentes. La vista explotada es ilustrativa: el número y la forma de los paneles cambia según el modelo."
+}
