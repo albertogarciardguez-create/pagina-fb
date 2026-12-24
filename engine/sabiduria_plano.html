@@ -69,6 +69,18 @@ const VIS = {
     const ab = ease((t - at(S.clave || '') + .1) / .7); if (ab > 0) { g.save(); g.globalAlpha = .9 * ab; g.fillStyle = C.acento; g.beginPath(); g.moveTo(434, y - 416); g.lineTo(646, y - 416); g.lineTo(646 + 160 * ab, y + 120); g.lineTo(434 - 160 * ab, y + 120); g.closePath(); g.globalAlpha = .18 * ab; g.fill(); g.globalAlpha = 1; g.fillStyle = C.acento; g.fillRect(434, y - 416, 212 * ab, 412); g.restore(); }
     g.strokeStyle = C.linea; g.lineWidth = 5; g.beginPath(); g.moveTo(646 - 212 * (1 - ab), y - 416); g.lineTo(646 - 212 * (1 - ab) + 60 * ab, y - 380); g.lineTo(646 - 212 * (1 - ab) + 60 * ab, y - 30); g.lineTo(646 - 212 * (1 - ab), y); g.stroke();
     busto(540, y + 230, .9, C.linea, ease((t - .3) / .7)); },
+  // espejo: una persona frente a un espejo ovalado; su reflejo es punteado con un «?» y se vuelve nítido (naranja) con la palabra clave
+  espejo(t) { const y = S.vis_y || 1330, mx = 700, a = ease(t / .7), cl2 = ease((t - at(S.clave || '') + .1) / .6);
+    const ov = new Path2D(); ov.ellipse(mx, y - 20, 150, 200, 0, 0, 6.283); traza(ov, 1150, a, C.linea, 5);
+    const pie = new Path2D(); pie.moveTo(mx, y + 180); pie.lineTo(mx, y + 230); pie.moveTo(mx - 70, y + 230); pie.lineTo(mx + 70, y + 230); traza(pie, 200, ease((t - .3) / .5), C.linea, 5);
+    busto(340, y + 90, 1.2, C.linea, ease((t - .15) / .7));
+    g.save(); g.beginPath(); g.ellipse(mx, y - 20, 140, 190, 0, 0, 6.283); g.clip();
+    if (cl2 < 1) { g.save(); g.globalAlpha = (1 - cl2) * ease((t - .5) / .5); g.setLineDash([12, 12]); const p = new Path2D(); p.arc(mx, y - 60, 46 * .95, 0, 6.283); p.moveTo(mx - 90, y + 160); p.bezierCurveTo(mx - 90, y + 40, mx + 90, y + 40, mx + 90, y + 160); g.strokeStyle = C.tenue; g.lineWidth = 4; g.stroke(p); g.restore(); }
+    if (cl2 > 0) { g.globalAlpha = .12 * cl2; g.fillStyle = C.acento; g.fillRect(mx - 150, y - 220, 300, 400); g.globalAlpha = 1; const p = new Path2D(); p.arc(mx, y - 60, 46 * .95, 0, 6.283); p.moveTo(mx - 90, y + 160); p.bezierCurveTo(mx - 90, y + 40, mx + 90, y + 40, mx + 90, y + 160); traza(p, 800, cl2, C.acento, 5); }
+    g.restore();
+    const q = ease((t - .6) / .4) * (1 - cl2); if (q > 0) { g.globalAlpha = q; tx('?', mx, y - 62, '700 64px IN', C.acento); g.globalAlpha = 1; }
+    const lb = ease((t - tq) / .5); if (lb > 0) { g.globalAlpha = lb; tx('TÚ', 340, y + 250, '500 26px MO', C.tenue, 'center', 4); g.globalAlpha = 1; }
+    if (cl2 > 0) { g.globalAlpha = cl2; tx('QUIEN ERES', mx, y + 275, '500 26px MO', C.acento, 'center', 4); g.globalAlpha = 1; } },
   // Josué con su bastón frente a montañas; el sol abre sus rayos cuando se dice «contigo»
   camino(t) { const y = S.vis_y || 980, k = 1.15, sol = ease((t - at(S.clave || 'contigo') + .3) / .8);
     g.save(); g.translate(540, y); g.scale(k, k);
@@ -115,7 +127,7 @@ window.frame = t => {
     const y0 = 470; ls.forEach((ln, i) => { const tot = ln.reduce((a, [, m]) => a + m, 0) + sp * (ln.length - 1); let x = 540 - tot / 2; for (const [w, m] of ln) { const a = ease((t - w.t0 + .14) / .22); if (a > 0) { g.globalAlpha = a; g.font = fs(w); g.fillStyle = HL.has(limpia(w.w)) ? C.acento : C.texto; g.textAlign = 'left'; g.textBaseline = 'middle'; g.fillText(w.w, x, y0 + i * tam * 1.25 + (1 - a) * 12); } x += m + sp; } }); g.globalAlpha = 1;
     const ua = ease((t - fv - .15) / .4); if (ua > 0) { const ya = y0 + ls.length * tam * 1.25 + 30; g.globalAlpha = ua; tx('— ' + S.autor.toUpperCase(), 540, ya, '500 30px MO', C.texto, 'center', 5); tx(S.obra || '', 540, ya + 50, 'italic 500 32px LI', C.tenue); g.globalAlpha = 1; } }
   // subtítulos: en hud solo el gancho hablado; en biblia todo el texto, grande y en serif
-  if (B) subtitulo(t, S.texto_y || 1440, S.tam || 66); else if (t < tq + .1) subtitulo(t, 1560, 46);
+  if (B) subtitulo(t, S.texto_y || 1440, S.tam || 66); else if (t < tq + .1) subtitulo(t, S.sub_y || 1560, 46);
   if (B && S.cierre && t > fv + .25) { const ua = ease((t - fv - .25) / .4); g.globalAlpha = ua; S.cierre.split('\n').forEach((ln, i, A) => tx(ln, 540, (S.texto_y || 1440) + (i - (A.length - 1) / 2) * (S.tam || 66) * 1.25 + (1 - ua) * 14, `italic 600 ${(S.tam || 66) + 6}px LI`, C.acento)); g.globalAlpha = 1; }
   // cierre: botón seguir discreto
   const sg = ease((t - fv - .6) / .35); if (sg > 0) { g.globalAlpha = sg; const y = B ? 1640 : 1690; g.fillStyle = C.acento; g.beginPath(); g.roundRect(540 - 95, y - 28, 190, 56, 8); g.fill(); tx('SEGUIR +', 540, y + 2, '700 26px IN', B ? '#FFF8EC' : '#111', 'center', 2); g.globalAlpha = 1; }

@@ -1,0 +1,55 @@
+{
+ "serie": "Sabiduría en 15 segundos",
+ "voz": "jorge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_rate": "+3%",
+ "edge_tono": "-4Hz",
+ "cola": 2.4,
+ "id": "2026-12-24-sab-cervantes-conocerte",
+ "estilo": "hud",
+ "categoria": "Reflexión de vida · carácter",
+ "vis": "espejo",
+ "clave": "conocerte",
+ "vis_y": 1360,
+ "tam": 70,
+ "hud": {
+  "tr": "SABIDURÍA 003",
+  "bl": "REFLEXIÓN DE VIDA"
+ },
+ "gancho": {
+  "kicker": "DON QUIJOTE A SANCHO",
+  "titulo": "¿Sabes quién eres?",
+  "sub": "lo más difícil de saber"
+ },
+ "gancho_voz": "¿De verdad sabes quién eres?",
+ "frase": "Has de poner los ojos en quien eres, procurando conocerte a ti mismo, que es el más difícil conocimiento que puede imaginarse.",
+ "resaltar": [
+  "eres,",
+  "conocerte",
+  "difícil"
+ ],
+ "autor": "Miguel de Cervantes",
+ "obra": "Don Quijote de la Mancha, II parte, cap. XLII",
+ "fuente": {
+  "cita": "Don Quijote de la Mancha, segunda parte (1615), capítulo XLII, consejos de don Quijote a Sancho: «Lo segundo, has de poner los ojos en quien eres, procurando conocerte a ti mismo, que es el más difícil conocimiento que puede imaginarse.» Texto original en español, dominio público.",
+  "urls": [
+   "https://www.cervantesvirtual.com/obra-visor/segunda-parte-del-ingenioso-caballero-don-quijote-de-la-mancha--0/html/ff311ff4-82b1-11df-acc7-002185ce6064_106.html",
+   "https://www.gutenberg.org/ebooks/2000"
+  ]
+ },
+ "post": "Has de poner los ojos en quien eres, procurando conocerte a ti mismo, que es el más difícil conocimiento que puede imaginarse.\n\nEs uno de los consejos que don Quijote le da a Sancho antes de que vaya a gobernar la ínsula (Miguel de Cervantes, Don Quijote de la Mancha, segunda parte, capítulo XLII). Antes de querer cambiar lo de afuera, toca mirarse por dentro.\n\n¿Qué descubriste de ti este año?",
+ "hashtags": [
+  "#ImpulsoReal",
+  "#SabiduriaDiaria",
+  "#Cervantes",
+  "#DonQuijote"
+ ],
+ "redes_textos": {
+  "tiktok": "«Has de poner los ojos en quien eres, procurando conocerte a ti mismo.» — Don Quijote a Sancho (Cervantes, II, cap. XLII). ¿Qué descubriste de ti este año? #Cervantes #DonQuijote #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "Cervantes: lo más difícil de saber #Shorts",
+   "descripcion": "Consejo de don Quijote a Sancho. Miguel de Cervantes, Don Quijote de la Mancha, segunda parte, capítulo XLII (texto original). Voz generada con IA.\n\n#Cervantes #DonQuijote #SabiduriaDiaria"
+  }
+ },
+ "sub_y": 1680
+}
