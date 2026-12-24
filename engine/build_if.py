@@ -223,7 +223,7 @@ def pie(d, h):
 def construir(h, out):
     pl = h.get("plantilla", "general"); im = Image.new("RGB", (W, H), NEG); alto = MEDIA[pl]; cred = ""
     if pl == "servicio":
-        d = ImageDraw.Draw(im, "RGBA"); d.rectangle([0, 0, W, 300], fill=AZUL); sello_marca(d)
+        d = ImageDraw.Draw(im, "RGBA"); d.rectangle([0, 0, W, 136], fill=AZUL); sello_marca(d)
         y = 150
     else:
         img, cred = media(h, alto)
@@ -248,15 +248,17 @@ def construir(h, out):
     if h.get("bajada"):
         y = parrafo(d, h["bajada"], M, y + 10, W - 2 * M, F("i", 30), GRI, maxl=2)
     if pl == "servicio":
-        y = max(y + 30, 520)
-        for it in h.get("indicadores", [])[:5]:
-            d.rounded_rectangle([M, y, W - M, y + 84], 16, fill="#151C28")
-            d.text((M + 28, y + 42), it["t"], font=F("is", 30), fill=GRI, anchor="lm")
-            d.text((W - M - 28, y + 42), it["v"], font=F("xb", 40), fill=BLA, anchor="rm")
+        ind = h.get("indicadores", [])[:5]
+        y = max(y + 40, 520); paso = max(100, min(150, (tope - 30 - y) // max(1, len(ind)))); alto_c = paso - 18
+        for it in ind:
+            d.rounded_rectangle([M, y, W - M, y + alto_c], 16, fill="#151C28")
+            d.rectangle([M, y + 16, M + 6, y + alto_c - 16], fill=NAR)
+            d.text((M + 32, y + alto_c // 2), it["t"], font=F("is", 32), fill=GRI, anchor="lm")
+            d.text((W - M - 28, y + alto_c // 2), it["v"], font=F("xb", 46), fill=BLA, anchor="rm")
             if it.get("nota"):
-                c = {"verde": VERDE, "rojo": ROJO}.get(it.get("color"), NAR); vw = d.textlength(it["v"], font=F("xb", 40))
-                d.text((W - M - 52 - vw, y + 42), it["nota"], font=F("is", 24), fill=c, anchor="rm")
-            y += 100
+                c = {"verde": VERDE, "rojo": ROJO}.get(it.get("color"), NAR); vw = d.textlength(it["v"], font=F("xb", 46))
+                d.text((W - M - 52 - vw, y + alto_c // 2), it["nota"], font=F("is", 26), fill=c, anchor="rm")
+            y += paso
     pie(d, h)
     return im
 
