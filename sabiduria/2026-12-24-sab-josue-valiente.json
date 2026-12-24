@@ -1,0 +1,46 @@
+{
+ "serie": "Sabiduría en 15 segundos",
+ "voz": "jorge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_rate": "+4%",
+ "edge_tono": "-4Hz",
+ "cola": 2.4,
+ "id": "2026-12-24-sab-josue-valiente",
+ "estilo": "biblia",
+ "categoria": "Sabiduría bíblica",
+ "vis": "camino",
+ "clave": "contigo",
+ "etiqueta": "LA BIBLIA · JOSUÉ",
+ "referencia": "JOSUÉ 1, 9 · REINA-VALERA 1909",
+ "gancho_voz": "¿Tienes miedo de lo que viene?",
+ "frase": "Mira que te mando que te esfuerces y seas valiente: no temas ni desmayes, porque Jehová tu Dios será contigo en donde quiera que fueres.",
+ "resaltar": [
+  "miedo",
+  "valiente:",
+  "temas",
+  "contigo"
+ ],
+ "autor": "Josué 1, 9",
+ "obra": "Reina-Valera 1909",
+ "fuente": {
+  "cita": "Josué 1:9, Reina-Valera 1909 (dominio público)",
+  "urls": [
+   "https://www.blueletterbible.org/rvr09/jos/1"
+  ]
+ },
+ "post": "¿Tienes miedo de lo que viene?\n\n«Mira que te mando que te esfuerces y seas valiente: no temas ni desmayes, porque Jehová tu Dios será contigo en donde quiera que fueres.» (Josué 1:9, Reina-Valera 1909)\n\n¿En qué momento de tu vida necesitabas escuchar esto?",
+ "hashtags": [
+  "#ImpulsoReal",
+  "#Fe",
+  "#Biblia",
+  "#SabiduriaDiaria"
+ ],
+ "redes_textos": {
+  "tiktok": "«Esfuérzate y sé valiente» — Josué 1:9. ¿Para qué momento de tu vida lo necesitabas? #Fe #Biblia #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "Josué 1:9: esfuérzate y sé valiente #Shorts",
+   "descripcion": "Josué 1:9, Reina-Valera 1909 (dominio público). Voz generada con IA.\n\n#Fe #Biblia #SabiduriaDiaria"
+  }
+ },
+ "cierre": "«…que te esfuerces\ny seas valiente»"
+}

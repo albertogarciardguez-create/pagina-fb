@@ -8,7 +8,8 @@ y se revela palabra por palabra con la voz; ilustración de grabado animada; aut
   python3 engine/build_sabiduria.py sabiduria/<id>.json             # salida/<id>/<id>.mp4 + post.txt + creditos.json
 
 Voz (cambio de Alberto, 23 dic): Jorge de Microsoft (es-MX-JorgeNeural, edge), con "gancho_voz" = frase corta antes de la cita.
-Plantillas: "F" = collage editorial (engine/sabiduria_collage.html); las demás, engine/sabiduria.html.
+Estilos de Impulso Real (24 dic, referencias de Alberto): "estilo": "hud" (grafito, retícula, íconos de línea) o "biblia"
+(ilustración plana cálida) → engine/sabiduria_plano.html. Plantillas: "F" = collage editorial (engine/sabiduria_collage.html); las demás, engine/sabiduria.html.
 Con "voz": "elevenlabs", ElevenLabs es obligatoria (voice_id y modelo de config/voz.json, o "eleven" en la historia), con marcas de
 tiempo por carácter. Cada audio se guarda en ~/.cache/senorfutbol/voz/ para no volver a cobrarlo. Antes de generar
 consulta el saldo; si no alcanza, o si ElevenLabs falla, el video NO se hace (no se sustituye la voz sin permiso de
@@ -157,7 +158,8 @@ def palabras(h, ws):
     return out
 
 
-def mezcla(mp3, out, total, seed, eventos=()):
+def mezcla(mp3, out, total, seed, eventos=(), h=None):
+    h = h or {}
     v = os.path.join(out, "voz.wav")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp3, "-ac", "1", "-ar", str(SR), "-af",
                     "highpass=f=70,acompressor=threshold=-20dB:ratio=2.5:attack=5:release=150:makeup=2,alimiter=limit=0.9", v], check=True)
@@ -173,8 +175,8 @@ def mezcla(mp3, out, total, seed, eventos=()):
         for e in eventos:
             x = D.sfx_sig(e["k"], rng); i = int(max(0, e["t"]) * SR); n = min(len(x), N - i)
             if n > 0:
-                mix[i:i + n] += x[:n] * (0.55 if e["k"] == "sello" else 0.9)
-        for k in range(1, int(total)):  # tic del reloj
+                mix[i:i + n] += x[:n] * {"sello": .55, "campana": .3, "whoosh": .45, "tick": .7}.get(e["k"], .9)
+        for k in (range(1, int(total)) if h.get("plantilla") == "F" else ()):  # tic del reloj
             x = D.sfx_sig("tick", rng); i = int((k + 0.6) * SR); n = min(len(x), N - i)
             if n > 0:
                 mix[i:i + n] += x[:n] * 0.25
@@ -209,7 +211,7 @@ def main():
         br = pw.chromium.launch(args=["--disable-gpu", "--allow-file-access-from-files"]); pg = br.new_page(viewport={"width": 1080, "height": 1920})
         er = []; pg.on("pageerror", lambda e: er.append(str(e)))
         pg.add_init_script(f"window.STORY={json.dumps(h, ensure_ascii=False)};window.TIMING={json.dumps(tm, ensure_ascii=False)};")
-        pg.goto(f"file://{ENGINE}/" + ("sabiduria_collage.html" if h.get("plantilla") == "F" else "sabiduria.html"))
+        pg.goto(f"file://{ENGINE}/" + ("sabiduria_plano.html" if h.get("estilo") in ("hud", "biblia") else "sabiduria_collage.html" if h.get("plantilla") == "F" else "sabiduria.html"))
         try:
             pg.wait_for_function("window.READY===true", timeout=30000)
         except Exception:
@@ -222,7 +224,7 @@ def main():
             for k, t in enumerate(ts):
                 hj.paste(Image.open(io.BytesIO(cua(t))).resize((270, 480)), (k % 5 * 280 + 5, k // 5 * 490 + 5))
             hj.save(os.path.join(out, "revision.png")); br.close(); log("hoja lista:", os.path.join(out, "revision.png")); return
-        au = mezcla(mp3, out, total, int(hashlib.md5(h["id"].encode()).hexdigest()[:8], 16), pg.evaluate("window.EVENTS||[]")); mp4 = os.path.join(out, h["id"] + ".mp4")
+        au = mezcla(mp3, out, total, int(hashlib.md5(h["id"].encode()).hexdigest()[:8], 16), pg.evaluate("window.EVENTS||[]"), h); mp4 = os.path.join(out, h["id"] + ".mp4")
         ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "mjpeg", "-i", "-", "-i", au,
                                "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-r", str(FPS), "-c:a", "aac", "-b:a", "192k",
                                "-shortest", "-movflags", "+faststart", mp4], stdin=subprocess.PIPE)

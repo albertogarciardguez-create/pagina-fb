@@ -1,0 +1,100 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:IN;font-weight:700;src:url(fonts/inter-latin-700-normal.woff2)}
+@font-face{font-family:LO;src:url(fonts/Lora-Variable.ttf)}
+@font-face{font-family:LI;src:url(fonts/Lora-Italic-Variable.ttf)}
+@font-face{font-family:MO;src:url(fonts/ibm-plex-mono-latin-500-normal.woff2)}
+body{margin:0;background:#000}</style><canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// Sabiduría en 15 segundos · estilo propio de Impulso Real (referencias de Alberto, 24 dic 2026):
+//   "hud"    → fondo grafito con retícula, esquinas con etiquetas en mono, íconos de línea que se dibujan, Inter + Lora itálica naranja,
+//              subtítulos en caja oscura y barra de progreso (filosofía, oriente, historia, reflexiones).
+//   "biblia" → ilustración plana cálida (café/arena), figura geométrica sin rostro definido, Lora con la palabra clave en itálica ocre.
+const S = window.STORY, T = window.TIMING, W = 1080, H = 1920, g = document.getElementById('c').getContext('2d'), B = S.estilo === 'biblia';
+const C = B ? { fondo: '#EFE6D3', fondo2: '#D8C9AC', texto: '#3B2A20', acento: '#B5692B', tenue: 'rgba(59,42,32,.55)', linea: '#3B2A20' }
+            : { fondo: '#121212', fondo2: '#0B0B0B', texto: '#F2F0EC', acento: '#FF6A3D', tenue: '#8C8C8C', linea: '#F2F0EC' };
+const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), ease = x => { x = cl(x); return x * x * (3 - 2 * x); }, lerp = (a, b, p) => a + (b - a) * p;
+const back = x => { x = cl(x); return 1 + 2.2 * Math.pow(x - 1, 3) + 1.2 * Math.pow(x - 1, 2); };
+const rnd = n => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+const limpia = w => w.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9ñ]/g, '');
+const HL = new Set((S.resaltar || []).map(limpia));
+const WS = T.words, GW = WS.filter(w => w.gancho), QW = WS.filter(w => !w.gancho), tq = QW[0].t0 - .25, fv = T.fin_voz, D = T.total;
+function tx(s, x, y, f, col, al = 'center', ls = 0) { g.font = f; g.fillStyle = col; g.textAlign = al; g.textBaseline = 'middle'; if (ls) { g.letterSpacing = ls + 'px'; } g.fillText(s, x, y); g.letterSpacing = '0px'; }
+function traza(p, L, prog, col, lw) { if (prog <= 0) return; g.save(); g.strokeStyle = col; g.lineWidth = lw; g.lineCap = g.lineJoin = 'round'; g.setLineDash([L, L]); g.lineDashOffset = L * (1 - cl(prog)); g.stroke(p); g.restore(); }
+const at = w => { const q = WS.find(x => limpia(x.w) === limpia(w)); return q ? q.t0 : 1e9; };
+
+// ---------- grupos de subtítulos (máx. 4 palabras o fin de frase) ----------
+function grupos(ws, max) { const out = []; let q = []; ws.forEach((w, k) => { q.push(w); if (q.length >= max || /[.,:;?!…]$/.test(w.w) || k === ws.length - 1) { out.push(q); q = []; } }); return out; }
+const GG = grupos(B ? WS : GW, B ? 7 : 4);
+function subtitulo(t, y, tam) {
+  const gi = GG.findIndex((q, k) => t >= (k ? q[0].t0 - .12 : -1) && t <= (GG[k + 1] ? GG[k + 1][0].t0 - .12 : q[q.length - 1].t1 + .25)), gr = GG[gi]; if (!gr) return;
+  if (B) { // texto grande en serif, palabra clave en itálica ocre (como la referencia de Elías)
+    g.textBaseline = 'middle'; const fs = w => `${HL.has(limpia(w.w)) ? 'italic 600' : '600'} ${tam}px ${HL.has(limpia(w.w)) ? 'LI' : 'LO'}`, sp = tam * .26;
+    const ls = [[]]; let ww = 0; for (const w of gr) { g.font = fs(w); const m = g.measureText(w.w).width; if (ww + m > 900 && ls[ls.length - 1].length) { ls.push([]); ww = 0; } ls[ls.length - 1].push([w, m]); ww += m + sp; }
+    ls.forEach((ln, i) => { const tot = ln.reduce((a, [, m]) => a + m, 0) + sp * (ln.length - 1); let x = 540 - tot / 2; for (const [w, m] of ln) { const a = ease((t - w.t0 + .15) / .2); g.globalAlpha = .25 + .75 * a; g.font = fs(w); g.fillStyle = HL.has(limpia(w.w)) ? C.acento : C.texto; g.textAlign = 'left'; g.fillText(w.w, x, y + i * tam * 1.22 - (ls.length - 1) * tam * .61); x += m + sp; } }); g.globalAlpha = 1; return;
+  }
+  const s = gr.map(w => w.w).join(' '); g.font = `700 ${tam}px IN`; const m = g.measureText(s).width; g.fillStyle = 'rgba(16,16,16,.92)'; g.beginPath(); g.roundRect(540 - m / 2 - 22, y - tam * .78, m + 44, tam * 1.56, 10); g.fill(); tx(s, 540, y + 2, `700 ${tam}px IN`, '#FFFFFF');
+}
+
+// ---------- ilustraciones ----------
+function busto(x, y, s, col, prog, lw = 5) { const p = new Path2D(); p.arc(x, y - 70 * s, 46 * s, 0, 6.283); p.moveTo(x - 95 * s, y + 90 * s); p.bezierCurveTo(x - 95 * s, y - 10 * s, x + 95 * s, y - 10 * s, x + 95 * s, y + 90 * s); traza(p, 900 * s, prog, col, lw); }
+const VIS = {
+  // dos personas frente a frente: la ofensa va de la naranja a la blanca; al decir la frase, la blanca no se vuelve igual (≠)
+  venganza(t) { const y = S.vis_y || 1130, a = ease(t / .7), b = ease((t - .25) / .7);
+    busto(330, y, 1.25, C.linea, a); busto(750, y, 1.25, C.acento, b);
+    const ray = ease((t - .9) / .5), ry = y - 60; if (ray > 0 && t < tq + .3) { const p = new Path2D(); p.moveTo(640, ry - 40); p.lineTo(560, ry); p.lineTo(600, ry + 8); p.lineTo(470, ry + 50); traza(p, 320, ray, C.acento, 6); }
+    const ne = ease((t - at(S.clave || 'parecerte') + .1) / .35); if (ne > 0) { g.save(); g.globalAlpha = ne; g.strokeStyle = C.acento; g.lineWidth = 7; g.lineCap = 'round'; g.beginPath(); g.moveTo(500, y - 20); g.lineTo(580, y - 20); g.moveTo(500, y + 10); g.lineTo(580, y + 10); g.moveTo(565, y - 55); g.lineTo(515, y + 45); g.stroke(); g.restore(); tx('TÚ', 330, y + 170, '500 26px MO', C.tenue, 'center', 4); tx('QUIEN TE HIRIÓ', 750, y + 170, '500 26px MO', C.acento, 'center', 4); }
+  },
+  // Josué con su bastón frente a montañas; el sol abre sus rayos cuando se dice «contigo»
+  camino(t) { const y = S.vis_y || 980, k = 1.15, sol = ease((t - at(S.clave || 'contigo') + .3) / .8);
+    g.save(); g.translate(540, y); g.scale(k, k);
+    g.fillStyle = '#D98A3D'; g.globalAlpha = .9; g.beginPath(); g.arc(150, -330, 70 + 10 * sol, 0, 6.283); g.fill(); g.globalAlpha = 1;
+    g.strokeStyle = '#C9773A'; g.lineWidth = 5; g.lineCap = 'round'; for (let i = 0; i < 14; i++) { const a = -Math.PI + i / 13 * Math.PI, r0 = 95 + 10 * sol, r1 = r0 + (25 + 60 * sol) * (.4 + .6 * ease((t - i * .05) / .6)); g.beginPath(); g.moveTo(150 + Math.cos(a) * r0, -330 + Math.sin(a) * r0); g.lineTo(150 + Math.cos(a) * r1, -330 + Math.sin(a) * r1); g.stroke(); }
+    [['#C9A880', -380, -80, 260], ['#B08860', 60, -40, 330], ['#9C7550', 300, -90, 230]].forEach(([c, x, yy, w], i) => { const up = ease((t - i * .15) / .6) * 40; g.fillStyle = c; g.beginPath(); g.moveTo(x - w, 40); g.lineTo(x, yy - w * .5 - up + 40); g.lineTo(x + w, 40); g.closePath(); g.fill(); });
+    g.fillStyle = '#B9A07A'; g.fillRect(-520, 40, 1040, 60);
+    // figura plana (túnica, barba, cinta), con bastón que se levanta en «valiente»
+    const lev = ease((t - at('valiente') + .2) / .4), bob = Math.sin(t * 2) * 2; g.translate(-40, bob);
+    g.fillStyle = '#6B4A34'; g.beginPath(); g.moveTo(-60, -172); g.lineTo(60, -172); g.lineTo(82, 40); g.lineTo(-82, 40); g.closePath(); g.fill(); g.fillStyle = '#F3EAD8'; g.beginPath(); g.moveTo(-16, -172); g.lineTo(16, -172); g.lineTo(22, 40); g.lineTo(-22, 40); g.closePath(); g.fill();
+    g.fillStyle = '#C8955A'; g.fillRect(-62, -96, 124, 16);
+    g.fillStyle = '#C68B5E'; g.fillRect(-34, -258, 68, 86); g.fillStyle = '#3A2618'; g.fillRect(-36, -212, 72, 50); g.fillRect(-38, -270, 76, 16); g.fillStyle = '#C68B5E'; g.fillRect(-18, -226, 36, 12); g.fillStyle = '#F3EAD8'; g.fillRect(-38, -256, 76, 10); g.fillStyle = '#3A2618'; g.fillRect(-20, -242, 10, 8); g.fillRect(10, -242, 10, 8);
+    g.save(); g.translate(62, -150); g.rotate(lerp(.25, -.55, lev)); g.fillStyle = '#6B4A34'; g.fillRect(-12, 0, 24, 90); g.fillStyle = '#B98257'; g.beginPath(); g.arc(0, 95, 13, 0, 6.283); g.fill(); g.strokeStyle = '#5B4030'; g.lineWidth = 10; g.beginPath(); g.moveTo(0, -60); g.lineTo(0, 200); g.stroke(); g.restore();
+    g.restore();
+  }
+};
+
+// ---------- cuadro ----------
+window.frame = t => {
+  g.setTransform(1, 0, 0, 1, 0, 0);
+  const z = lerp(1.04, 1, ease(t / .6)) * lerp(1, 1.035, t / D); g.translate(540, 960); g.scale(z, z); g.translate(-540, -960); // empuje suave constante
+  const fg = g.createRadialGradient(540, 900, 100, 540, 900, 1300); fg.addColorStop(0, C.fondo); fg.addColorStop(1, C.fondo2); g.fillStyle = fg; g.fillRect(-60, -60, 1200, 2040);
+  if (B) { for (let i = 0; i < 2600; i++) { g.fillStyle = `rgba(${rnd(i) < .5 ? '255,250,240' : '60,40,20'},.08)`; g.fillRect(rnd(i + 1) * 1080, rnd(i + 2) * 1920, 2, 2); } }
+  else { g.strokeStyle = 'rgba(255,255,255,.028)'; g.lineWidth = 1; g.beginPath(); for (let x = 0; x <= 1080; x += 60) { g.moveTo(x, 0); g.lineTo(x, 1920); } for (let y = 0; y <= 1920; y += 60) { g.moveTo(0, y); g.lineTo(1080, y); } g.stroke(); }
+  g.setTransform(1, 0, 0, 1, 0, 0);
+  // marco y etiquetas
+  if (B) { tx('Impulso Real', 64, 92, '700 34px LO', C.texto, 'left'); g.fillStyle = C.acento; g.beginPath(); g.arc(64 + g.measureText('Impulso Real').width + 10, 102, 5, 0, 6.283); g.fill(); }
+  else { g.strokeStyle = '#5A5A5A'; g.lineWidth = 2; [[50, 60, 1, 1], [1030, 60, -1, 1], [50, 1860, 1, -1], [1030, 1860, -1, -1]].forEach(([x, y, sx, sy]) => { g.beginPath(); g.moveTo(x, y + 30 * sy); g.lineTo(x, y); g.lineTo(x + 30 * sx, y); g.stroke(); });
+    const hud = S.hud || {}; tx('IMPULSO REAL', 96, 62, '500 22px MO', C.tenue, 'left', 3); tx(hud.tr || 'SABIDURÍA', 984, 62, '500 22px MO', C.tenue, 'right', 3); tx(hud.bl || '', 96, 1858, '500 22px MO', C.tenue, 'left', 3); tx('ESC 1:1', 984, 1858, '500 22px MO', C.tenue, 'right', 3);
+    g.fillStyle = '#2A2A2A'; g.fillRect(50, 1820, 980, 3); g.fillStyle = C.acento; g.fillRect(50, 1820, 980 * cl(t / D), 3); }
+  // ilustración (se dibuja desde el cuadro 0)
+  (VIS[S.vis] || (() => {}))(t);
+  // gancho escrito: visible desde el cuadro 0, sale cuando empieza la cita
+  const sal = ease((t - tq) / .35);
+  if (!B && sal < 1 && S.gancho) { g.globalAlpha = 1 - sal; const dy = -sal * 40, gk = S.gancho;
+    tx(gk.kicker || '', 540, 430 + dy, '500 30px MO', C.tenue, 'center', 6); g.fillStyle = C.acento; g.fillRect(538, 470 + dy, 4, 50 * ease(t / .4));
+    const e = lerp(.9, 1, back(t / .35)); g.save(); g.translate(540, 600 + dy); g.scale(e, e); tx(gk.titulo || '', 0, 0, '700 96px IN', C.texto); g.restore();
+    const e2 = ease((t - .35) / .4); g.globalAlpha = (1 - sal) * e2; tx(gk.sub || '', 540, 700 + dy + (1 - e2) * 14, 'italic 600 64px LI', C.acento); g.globalAlpha = 1; }
+  if (B && S.etiqueta) { const lab = t < tq ? S.etiqueta : (S.referencia || S.etiqueta); tx(lab, 540, S.etiqueta_y || 1290, '700 30px IN', C.acento, 'center', 6); }
+  // la cita (hud): renglones centrados, palabra por palabra; claves en Lora itálica naranja
+  if (!B && t >= tq) { const ap = ease((t - tq) / .3); g.globalAlpha = ap; tx('“', 540, 360, '700 150px LI', C.acento); g.globalAlpha = 1;
+    const tam = S.tam || 78, sp = tam * .28, fs = w => HL.has(limpia(w.w)) ? `italic 600 ${tam * 1.04}px LI` : `700 ${tam}px IN`, ls = [[]]; let ww = 0;
+    for (const w of QW) { g.font = fs(w); const m = g.measureText(w.w).width; if (ww + m > 880 && ls[ls.length - 1].length) { ls.push([]); ww = 0; } ls[ls.length - 1].push([w, m]); ww += m + sp; }
+    const y0 = 470; ls.forEach((ln, i) => { const tot = ln.reduce((a, [, m]) => a + m, 0) + sp * (ln.length - 1); let x = 540 - tot / 2; for (const [w, m] of ln) { const a = ease((t - w.t0 + .14) / .22); if (a > 0) { g.globalAlpha = a; g.font = fs(w); g.fillStyle = HL.has(limpia(w.w)) ? C.acento : C.texto; g.textAlign = 'left'; g.textBaseline = 'middle'; g.fillText(w.w, x, y0 + i * tam * 1.25 + (1 - a) * 12); } x += m + sp; } }); g.globalAlpha = 1;
+    const ua = ease((t - fv - .15) / .4); if (ua > 0) { const ya = y0 + ls.length * tam * 1.25 + 30; g.globalAlpha = ua; tx('— ' + S.autor.toUpperCase(), 540, ya, '500 30px MO', C.texto, 'center', 5); tx(S.obra || '', 540, ya + 50, 'italic 500 32px LI', C.tenue); g.globalAlpha = 1; } }
+  // subtítulos: en hud solo el gancho hablado; en biblia todo el texto, grande y en serif
+  if (B) subtitulo(t, S.texto_y || 1440, S.tam || 66); else if (t < tq + .1) subtitulo(t, 1560, 46);
+  if (B && S.cierre && t > fv + .25) { const ua = ease((t - fv - .25) / .4); g.globalAlpha = ua; S.cierre.split('\n').forEach((ln, i, A) => tx(ln, 540, (S.texto_y || 1440) + (i - (A.length - 1) / 2) * (S.tam || 66) * 1.25 + (1 - ua) * 14, `italic 600 ${(S.tam || 66) + 6}px LI`, C.acento)); g.globalAlpha = 1; }
+  // cierre: botón seguir discreto
+  const sg = ease((t - fv - .6) / .35); if (sg > 0) { g.globalAlpha = sg; const y = B ? 1640 : 1690; g.fillStyle = C.acento; g.beginPath(); g.roundRect(540 - 95, y - 28, 190, 56, 8); g.fill(); tx('SEGUIR +', 540, y + 2, '700 26px IN', B ? '#FFF8EC' : '#111', 'center', 2); g.globalAlpha = 1; }
+  return g.canvas.toDataURL('image/jpeg', .9).split(',')[1];
+};
+Promise.all(['700 40px IN', '40px LO', '40px LI', '30px MO'].map(f => document.fonts.load(f))).then(() => { window.EVENTS = [{ k: 'whoosh', t: 0 }, { k: 'tick', t: Math.max(0, tq) }, { k: 'campana', t: fv + .2 }]; window.READY = true; });
+</script>

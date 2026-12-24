@@ -1,0 +1,51 @@
+{
+ "serie": "Sabiduría en 15 segundos",
+ "voz": "jorge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_rate": "+0%",
+ "edge_tono": "-4Hz",
+ "cola": 2.4,
+ "id": "2026-12-24-sab-marco-aurelio-venganza",
+ "estilo": "hud",
+ "categoria": "Estoicismo y filosofía clásica",
+ "vis": "venganza",
+ "clave": "parecerte",
+ "hud": {
+  "tr": "SABIDURÍA 001",
+  "bl": "ESTOICISMO"
+ },
+ "gancho": {
+  "kicker": "UN EMPERADOR ROMANO",
+  "titulo": "¿Quieres vengarte?",
+  "sub": "él tenía una idea mejor"
+ },
+ "gancho_voz": "¿Quieres vengarte de quien te hizo daño? Un emperador romano escribió esto:",
+ "frase": "La mejor venganza es no parecerte a quien te hizo daño.",
+ "resaltar": [
+  "venganza",
+  "parecerte"
+ ],
+ "autor": "Marco Aurelio",
+ "obra": "Meditaciones, libro VI, 6 · traducción libre",
+ "fuente": {
+  "cita": "Meditaciones VI, 6 (trad. George Long): «The best way of avenging thyself is not to become like the wrong doer.»",
+  "urls": [
+   "https://classics.mit.edu/Antoninus/meditations.6.six.html",
+   "https://lexundria.com/m_aur_med/6/lg"
+  ]
+ },
+ "post": "La mejor venganza es no parecerte a quien te hizo daño.\n\nLo escribió Marco Aurelio, emperador de Roma, en sus Meditaciones (libro VI, 6). Vengarte te convierte en lo que te lastimó; no hacerlo es ganar dos veces.\n\n¿Qué te costó más trabajo perdonar?",
+ "hashtags": [
+  "#ImpulsoReal",
+  "#Estoicismo",
+  "#MarcoAurelio",
+  "#SabiduriaDiaria"
+ ],
+ "redes_textos": {
+  "tiktok": "La mejor venganza es no parecerte a quien te hizo daño. — Marco Aurelio ¿Estás de acuerdo? #Estoicismo #MarcoAurelio #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "Marco Aurelio: la mejor venganza #Shorts",
+   "descripcion": "Meditaciones, libro VI, 6 (traducción libre). Voz generada con IA.\n\n#Estoicismo #MarcoAurelio #SabiduriaDiaria"
+  }
+ }
+}
