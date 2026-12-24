@@ -24,6 +24,7 @@ Esquema (posts/<id>.json):
         # "ilustracion": "cuerpo" + "partes" [[lado "i"|"d", y del rótulo, [x, y] del punto en la figura, TÍTULO, texto]]: jugador de frente con rótulos (19 dic)
         # "ilustracion": "carta" + "carta" {para, filas [texto], pd [líneas], firma, y, rot}: carta en hoja rayada con palomitas de balón (20 dic)
         # "ilustracion": "marcador" + "marcador" {local, visita (\n = 2 renglones), gl, gv, etiqueta, pie, y}: marcador de estadio; "filas" debajo = los minutos (n "3'") (23 dic)
+        # "ilustracion": "chat" + "chat" {titulo, sub, y, fin, tam, ancho, sep, msgs [{de, t, h, c, yo}], escribiendo}: chat del equipo con globos (24 dic)
         # "ilustracion": "regalos" + "regalos" [{quien, pidio, toco, c, c2, rot, dx}]: intercambio, caja abierta con lo que pidió (tachado) y lo que le tocó; "fondo": "claro" (21 dic)
         # IR 3.0 (15 dic 2026): infografía editorial minimalista (#111111, #FF6D19, #F2F1EB); "texto" = titular, máx. 4 filas
    "post": "texto del post con pregunta 👇", "hashtags": ["#..."], "sources": ["https://..."]}
@@ -315,6 +316,29 @@ def editorial(h):
         d.text((W / 2, my + mh / 2 + 10), f'{mc["gl"]} - {mc["gv"]}', font=font("bb", 170), fill=acc, anchor="mm")
         if mc.get("pie"):
             d.text((W / 2, my + mh + 40), mc["pie"], font=font("sb", 28), fill=gris, anchor="mm")
+    ch = h.get("chat") if h.get("ilustracion") == "chat" else None
+    if ch:  # chat del equipo: barra con el nombre del grupo y globos con nombre y hora (24 dic)
+        cy, cb = ch.get("y", 360), ch.get("fin", 1180)
+        d.rounded_rectangle([x0, cy, W - x0, cb], 34, fill="#1C1C1C", outline="#3A3936", width=3)
+        d.rounded_rectangle([x0, cy, W - x0, cy + 96], 34, fill=acc); d.rectangle([x0, cy + 60, W - x0, cy + 96], fill=acc)
+        d.text((x0 + 36, cy + 50), ch["titulo"], font=font("bb", 52), fill="#111111", anchor="lm")
+        d.text((W - x0 - 36, cy + 50), ch.get("sub", ""), font=font("sb", 26), fill="#111111", anchor="rm")
+        yy = cy + 124; fn, fnm, fh = font("sb", ch.get("tam", 33)), font("bb", 30), font("rg", 22); lh = ch.get("tam", 33) * 1.27
+        for m in ch["msgs"]:
+            ls, _ = envolver(d, [(w, False) for w in m["t"].split()], fn, ch.get("ancho", 660))
+            lines = [" ".join(w for w, _, _ in ln) for ln in ls]
+            tw = max(max(d.textlength(l, font=fn) for l in lines), d.textlength(m["de"].upper(), font=fnm) + d.textlength(m.get("h", ""), font=fh) + 40)
+            bh = 48 + len(lines) * lh + 16; yo = m.get("yo")
+            bx0 = (W - x0 - 28 - tw - 44) if yo else x0 + 28; bx1 = bx0 + tw + 44
+            d.rounded_rectangle([bx0, yy, bx1, yy + bh], 24, fill=acc if yo else "#F2F1EB")
+            d.text((bx0 + 22, yy + 28), m["de"].upper(), font=fnm, fill="#111111" if yo else m.get("c", "#2E7D1F"), anchor="lm")
+            d.text((bx1 - 22, yy + 28), m.get("h", ""), font=fh, fill="#6F6A62", anchor="rm")
+            ty = yy + 50
+            for l in lines:
+                d.text((bx0 + 22, ty), l, font=fn, fill="#111111"); ty += lh
+            yy += bh + ch.get("sep", 20)
+        if ch.get("escribiendo"):
+            d.text((x0 + 40, min(yy + 22, cb - 30)), ch["escribiendo"], font=font("sb", 28), fill=acc, anchor="lm")
     if h.get("kicker"):
         d.text((x0, 96), h["kicker"].upper(), font=font("sb", 30), fill=tinta, anchor="lm")
     y = h.get("texto_y", 150)

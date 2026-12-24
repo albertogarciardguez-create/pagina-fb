@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-24-sf-oribe-wembley-2d",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-24-sf-oribe-wembley-2d.json",
+ "hora": "2026-12-24 16:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Leyenda 2D",
+ "serie": "Leyendas del Tri",
+ "franquicia": "Leyendas del Tri",
+ "personaje": "Oribe Peralta",
+ "tema": "Oribe Peralta en Wembley 2012: gol en menos de medio minuto y de cabeza; México 2-1 Brasil, primer oro olímpico del futbol mexicano",
+ "objetivo": "alcance",
+ "puntaje_tema": 91,
+ "calidad": {
+  "total": 91,
+  "gancho": 19,
+  "retencion": 18,
+  "originalidad": 13,
+  "comico_emocional_o_informativo": 15,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 8
+ },
+ "costo": "$0",
+ "experimento": "leyenda a las 16:00 (4.ª de la semana, meta de escalar); primera fuera de un Mundial; 42.2 s"
+}

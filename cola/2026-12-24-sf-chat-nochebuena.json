@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-24-sf-chat-nochebuena",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-24-sf-chat-nochebuena.json",
+ "hora": "2026-12-24 12:30",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Gráfica 3.0",
+ "serie": "Deportivo La Cuota",
+ "franquicia": "Deportivo La Cuota",
+ "personaje": "Tacho, Brayan, Kevin, Memo, Toño y Don Chuy",
+ "tema": "El chat del equipo en Nochebuena: reta a las 8 del 25 y nadie piensa llegar",
+ "objetivo": "comentarios",
+ "puntaje_tema": 87,
+ "calidad": {
+  "total": 87,
+  "gancho": 17,
+  "retencion": 16,
+  "originalidad": 15,
+  "comico_emocional_o_informativo": 14,
+  "interaccion": 10,
+  "audiovisual": 8,
+  "monetizable": 7
+ },
+ "costo": "$0",
+ "experimento": "composición nueva (chat del equipo); tema de temporada; la gráfica sigue a prueba"
+}

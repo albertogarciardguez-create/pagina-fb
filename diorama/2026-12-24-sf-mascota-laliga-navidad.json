@@ -1,0 +1,518 @@
+{
+ "id": "2026-12-24-sf-mascota-laliga-navidad",
+ "titulo": "LaLiga en Navidad: el Barça, ocho puntos arriba del Madrid",
+ "serie": "El Señor Fútbol",
+ "plantilla": "mascota",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+10Hz",
+ "voice": "em_alex",
+ "voces": {
+  "grito": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+26Hz",
+   "vel": 1.12
+  },
+  "alegre": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+16Hz",
+   "vel": 1.16
+  },
+  "misterio": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+2Hz",
+   "vel": 1.0
+  },
+  "rapido": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+12Hz",
+   "vel": 1.24
+  },
+  "susto": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+22Hz",
+   "vel": 1.02
+  }
+ },
+ "speed": 1.12,
+ "pausaFrase": 0.12,
+ "pausaEscena": 0.2,
+ "inicio": 0.75,
+ "cola": 1.9,
+ "bpm": 108,
+ "musica_vol": 2.3,
+ "gancho": "",
+ "zapato": "#FF8A3B",
+ "post": "¡Ya pasó Santa por Barcelona… y le dejó ocho puntitos! 🎩⚽\n\nAsí cierra LaLiga en 2026: Barcelona 51 puntos, Real Madrid 43.\n\nLos dos se despidieron del año con un 3-0: el Barça a la Real Sociedad, con dos de Raphinha, y el Madrid al Deportivo, con dos de Mbappé. LaLiga regresa a principios de 2027.\n\n¿Ya es campeón el Barça o el Madrid lo alcanza?",
+ "hashtags": [
+  "#LaLiga",
+  "#FCBarcelona",
+  "#RealMadrid"
+ ],
+ "redes_textos": {
+  "facebook": "¡Ya pasó Santa por Barcelona… y le dejó ocho puntitos! 🎩⚽\n\nAsí cierra LaLiga en 2026: Barcelona 51 puntos, Real Madrid 43.\n\nLos dos se despidieron del año con un 3-0: el Barça a la Real Sociedad, con dos de Raphinha, y el Madrid al Deportivo, con dos de Mbappé. LaLiga regresa a principios de 2027.\n\n¿Ya es campeón el Barça o el Madrid lo alcanza?\n\n#LaLiga #FCBarcelona #RealMadrid",
+  "tiktok": "Santa le dejó 8 puntos al Barça 🎁 ¿Ya es campeón o el Madrid lo alcanza? #laliga #barcelona #realmadrid"
+ },
+ "sources": [
+  "https://www.prensa-latina.cu/2026/12/21/barca-real-madrid-porfia-diferida-para-2027/",
+  "https://www.elgoldigital.com/futbol/clasificacion-laliga-jornada-17-barca-real-madrid-2026-27/",
+  "https://www.eldiario.es/spin/deportes/laliga-echa-cierre-2026-barcelona-record-real-madrid-ocho-puntos-pelea-descenso-abierta-pm_1_13752548.html",
+  "verificado 2026-12-24 (Ciudad Juárez)"
+ ],
+ "nota": "Barça 51 y Madrid 43 (8 de diferencia): Prensa Latina, El Gol Digital y elDiario.es. Barça 3-0 Real Sociedad con dos de Raphinha y Madrid 3-0 Deportivo con dos de Mbappé: Prensa Latina y El Gol Digital (no se dice dónde se jugó el del Madrid porque no coinciden). Regreso «a principios de 2027»: Prensa Latina (sin fecha exacta). No se usa el dato del club (14 veces campeón de invierno, 11 Ligas) porque solo está en fcbarcelona.es, ni los puntos del Atlético (elDiario.es se contradice).",
+ "scenes": [
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "¡Ya pasó Santa por Barcelona… y le dejó ocho puntitos!",
+   "voz": [
+    "grito",
+    "alegre"
+   ],
+   "fondo": "blaugrana",
+   "pose": "sombrero",
+   "cara": "picaro",
+   "resalta": [
+    "santa",
+    "barcelona",
+    "ocho",
+    "puntitos"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.5,
+     "pose": "camara",
+     "cara": "sorpresa"
+    },
+    {
+     "s": 0,
+     "at": 0.85,
+     "pose": "arriba",
+     "cara": "feliz",
+     "salto": 90
+    }
+   ],
+   "graf": [
+    {
+     "k": "grande",
+     "t": "+8",
+     "y": 470,
+     "z": 300,
+     "c": "#FFD23B",
+     "ya": true,
+     "r": 0,
+     "sub": "EL BARÇA EN NAVIDAD"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "corneta",
+     "s": 0,
+     "at": 0.85,
+     "g": 0.6
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.02
+    },
+    {
+     "s": 0,
+     "at": 0.85
+    }
+   ],
+   "entra": "rodando"
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "Barça, cincuenta y uno. Madrid, cuarenta y tres. ¡Échale cuentas, compadre!",
+   "voz": [
+    "alegre",
+    "alegre",
+    "grito"
+   ],
+   "fondo": "morado",
+   "pose": "senala",
+   "cara": "feliz",
+   "resalta": [
+    "cincuenta",
+    "uno",
+    "cuarenta",
+    "tres"
+   ],
+   "acc": [
+    {
+     "s": 1,
+     "at": 0.1,
+     "pose": "senala_izq",
+     "cara": "picaro"
+    },
+    {
+     "s": 2,
+     "at": 0.1,
+     "pose": "lentes",
+     "cara": "picaro"
+    }
+   ],
+   "graf": [
+    {
+     "k": "carrera",
+     "items": [
+      {
+       "t": "BARÇA",
+       "v": 51,
+       "c": "#A50044"
+      },
+      {
+       "t": "REAL MADRID",
+       "v": 43,
+       "c": "#FFFFFF"
+      }
+     ],
+     "base": 55,
+     "y": 560,
+     "s": 0,
+     "at": 0.0
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.6
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.6
+    },
+    {
+     "k": "golpe",
+     "s": 2,
+     "at": 0.1,
+     "g": 0.8
+    }
+   ],
+   "golpes": [
+    {
+     "s": 2,
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "¿Y su último partido del año? ¡Los dos ganaron tres a cero!",
+   "voz": [
+    "misterio",
+    "grito"
+   ],
+   "fondo": "lima",
+   "pose": "encoger",
+   "cara": "duda",
+   "resalta": [
+    "último",
+    "dos",
+    "tres",
+    "cero"
+   ],
+   "acc": [
+    {
+     "s": 1,
+     "at": 0.1,
+     "pose": "baile",
+     "cara": "feliz",
+     "gira": 1
+    },
+    {
+     "s": 1,
+     "at": 0.7,
+     "pose": "arriba",
+     "cara": "sorpresa",
+     "salto": 80
+    }
+   ],
+   "graf": [
+    {
+     "k": "grande",
+     "t": "3-0",
+     "y": 480,
+     "z": 330,
+     "c": "#111111",
+     "s": 1,
+     "at": 0.05,
+     "sub": "BARÇA Y MADRID"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.6
+    },
+    {
+     "k": "ovacion",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.5
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0.05
+    }
+   ],
+   "confeti": 24
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "Raphinha metió dos… ¡y Mbappé también metió dos!",
+   "voz": [
+    "rapido",
+    "grito"
+   ],
+   "fondo": "noche",
+   "pose": "jarras",
+   "cara": "bravo",
+   "resalta": [
+    "raphinha",
+    "dos",
+    "mbappé",
+    "también"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.4,
+     "pose": "senala",
+     "cara": "picaro"
+    },
+    {
+     "s": 0,
+     "at": 0.8,
+     "pose": "baile",
+     "cara": "feliz",
+     "gira": 1
+    }
+   ],
+   "graf": [
+    {
+     "k": "camisetas",
+     "items": [
+      {
+       "t": "RAPHINHA",
+       "p": "2",
+       "c": "#A50044"
+      },
+      {
+       "t": "MBAPPÉ",
+       "p": "2",
+       "c": "#FFFFFF"
+      }
+     ],
+     "y": 560,
+     "s": 0,
+     "at": 0.05
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.05,
+     "g": 0.7
+    },
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.7
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "Ahora, a descansar… ¡y a principios de dos mil veintisiete, regresa la fiesta!",
+   "voz": [
+    "misterio",
+    "grito"
+   ],
+   "fondo": "fiesta",
+   "pose": "saludo",
+   "cara": "normal",
+   "resalta": [
+    "descansar",
+    "veintisiete",
+    "regresa",
+    "fiesta"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.6,
+     "pose": "encoger",
+     "cara": "duda"
+    },
+    {
+     "s": 0,
+     "at": 0.85,
+     "pose": "arriba",
+     "cara": "feliz",
+     "salto": 90
+    }
+   ],
+   "graf": [
+    {
+     "k": "grande",
+     "t": "2027",
+     "y": 480,
+     "z": 300,
+     "c": "#C4F52B",
+     "s": 0,
+     "at": 0.6,
+     "sub": "REGRESA LALIGA"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.6
+    },
+    {
+     "k": "corneta",
+     "s": 0,
+     "at": 0.85,
+     "g": 0.6
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.85
+    }
+   ],
+   "confeti": 30
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "¿Tú qué dices? ¿Ya es campeón el Barça… o el Madrid lo alcanza?",
+   "voz": [
+    "alegre",
+    "misterio"
+   ],
+   "fondo": "blanco",
+   "pose": "camara",
+   "cara": "picaro",
+   "resalta": [
+    "campeón",
+    "barça",
+    "madrid",
+    "alcanza"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.6,
+     "pose": "senala",
+     "cara": "feliz"
+    },
+    {
+     "s": 1,
+     "at": 0.3,
+     "pose": "encoger",
+     "cara": "duda"
+    },
+    {
+     "s": 1,
+     "at": 0.85,
+     "pose": "baile",
+     "cara": "feliz"
+    }
+   ],
+   "graf": [
+    {
+     "k": "globo",
+     "t": "A) YA ES CAMPEÓN",
+     "y": 440,
+     "z": 110,
+     "c": "#C4F52B",
+     "s": 1,
+     "at": 0,
+     "rot": -0.03
+    },
+    {
+     "k": "globo",
+     "t": "B) EL MADRID LO ALCANZA",
+     "y": 640,
+     "z": 100,
+     "c": "#FFD23B",
+     "s": 1,
+     "at": 0.45,
+     "rot": 0.03
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.45,
+     "g": 0.7
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0.45
+    }
+   ],
+   "firma": {
+    "s": 1,
+    "at": 0.75
+   }
+  }
+ ]
+}

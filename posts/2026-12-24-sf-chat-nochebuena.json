@@ -1,0 +1,65 @@
+{
+ "id": "2026-12-24-sf-chat-nochebuena",
+ "pagina": "senorfutbol",
+ "estilo": "editorial",
+ "fondo": "negro",
+ "ilustracion": "chat",
+ "kicker": "Deportivo La Cuota · 24 de diciembre",
+ "texto": "El chat del equipo <em>en Nochebuena</em>",
+ "texto_y": 140,
+ "texto_alto": 190,
+ "texto_max": 118,
+ "chat": {
+  "titulo": "LA CUOTA · OFICIAL",
+  "sub": "6 participantes",
+  "y": 285,
+  "fin": 1105,
+  "msgs": [
+   {
+    "de": "Profe Tacho",
+    "h": "23:41",
+    "c": "#2F6FD0",
+    "t": "Mañana hay reta a las 8. Nadie falta."
+   },
+   {
+    "de": "Brayan",
+    "h": "23:44",
+    "c": "#C8202B",
+    "t": "Ya me puse los tacos dorados. Duermo con ellos."
+   },
+   {
+    "de": "Kevin",
+    "h": "23:50",
+    "c": "#2E7D1F",
+    "t": "Llevo seis tamales. Mañana tapo la portería completa."
+   },
+   {
+    "de": "Memo",
+    "h": "23:56",
+    "c": "#B5651D",
+    "t": "Yo llevo el recalentado para el medio tiempo."
+   },
+   {
+    "de": "Toño",
+    "h": "23:58",
+    "c": "#7A3FA0",
+    "t": "Yo llego al segundo tiempo, como siempre."
+   }
+  ],
+  "escribiendo": "Don Chuy está escribiendo…",
+  "tam": 31,
+  "ancho": 790,
+  "sep": 16
+ },
+ "pregunta": "¿Quién de tu equipo sí llega el 25?",
+ "post": "El chat del equipo en Nochebuena.\n\nReta a las 8, Brayan duerme con los tacos puestos, Kevin ya va en el sexto tamal y Toño avisa que llega al segundo tiempo. Don Chuy sigue escribiendo.\n\n¿Quién de tu equipo sí llega mañana?",
+ "hashtags": [
+  "#FutbolAmateur",
+  "#Nochebuena",
+  "#DeportivoLaCuota"
+ ],
+ "redes_textos": {
+  "facebook": "El chat del equipo en Nochebuena.\n\nReta a las 8, Brayan duerme con los tacos puestos, Kevin ya va en el sexto tamal y Toño avisa que llega al segundo tiempo. Don Chuy sigue escribiendo.\n\n¿Quién de tu equipo sí llega mañana?\n\n#FutbolAmateur #Nochebuena #DeportivoLaCuota"
+ },
+ "sources": []
+}

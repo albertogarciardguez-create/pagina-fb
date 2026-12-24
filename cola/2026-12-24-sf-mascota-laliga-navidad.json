@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-24-sf-mascota-laliga-navidad",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-24-sf-mascota-laliga-navidad.json",
+ "hora": "2026-12-24 18:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Mascota",
+ "serie": "El Señor Fútbol",
+ "franquicia": "El Señor Fútbol",
+ "personaje": "Señor Fútbol (mascota)",
+ "tema": "LaLiga cierra 2026: Barça 51, Madrid 43; los dos ganaron 3-0 su último partido (dobletes de Raphinha y Mbappé)",
+ "objetivo": "alcance",
+ "puntaje_tema": 88,
+ "calidad": {
+  "total": 88,
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 13,
+  "comico_emocional_o_informativo": 14,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 8
+ },
+ "costo": "$0",
+ "experimento": "mascota de tabla con tono navideño; 25.9 s"
+}
