@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1734262558275394",
+   "url": "https://www.facebook.com/1734262558275394",
+   "programado": "2026-12-24 21:30",
+   "via": "windsor",
+   "nota": "Windsor confirmó la programación; en la verificación (05:24) aún no aparecía en la lista de programados (video en procesamiento)"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-24-sab-cervantes-conocerte.mp4",
- "actualizado": "2026-12-24 05:23"
+ "actualizado": "2026-12-24 05:24",
+ "estado": "completo"
 }
