@@ -1,5 +1,14 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "3295658680629512",
+   "url": "https://www.facebook.com/3295658680629512",
+   "programado": "2026-12-24 07:00",
+   "via": "windsor"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-24-sab-josue-valiente.mp4",
- "actualizado": "2026-12-23 22:53"
+ "actualizado": "2026-12-23 22:53",
+ "estado": "completo"
 }

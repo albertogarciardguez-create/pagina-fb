@@ -1,5 +1,14 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1173094729077846",
+   "url": "https://www.facebook.com/1173094729077846",
+   "programado": "2026-12-24 11:00",
+   "via": "windsor"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-24-sab-marco-aurelio-venganza.mp4",
- "actualizado": "2026-12-23 22:53"
+ "actualizado": "2026-12-23 22:53",
+ "estado": "completo"
 }
