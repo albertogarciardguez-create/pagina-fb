@@ -1,0 +1,721 @@
+{
+ "id": "piloto-tecnico-ir-elevador",
+ "titulo": "¿Si se rompe el cable de un elevador, te caes?",
+ "plantilla": "explicador3d",
+ "modelo": "elevador",
+ "marca": "impulso",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-2Hz",
+ "voice": "em_alex",
+ "speed": 1.06,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.35,
+ "inicio": 0.2,
+ "cola": 3.0,
+ "scenes": [
+  {
+   "say": "Si se rompe el cable de un elevador… ¿te caes?",
+   "titulo": "SI SE ROMPE\nEL CABLE…\n¿TE CAES?",
+   "carro": 3.6,
+   "rompe": {
+    "a": 1,
+    "s": 0,
+    "f": 0.35,
+    "dur": 0.08
+   },
+   "caida": {
+    "a": 2.6,
+    "s": 0,
+    "f": 0.4,
+    "dur": 1.3
+   },
+   "cam": {
+    "az": 22,
+    "el": 4,
+    "dist": 11,
+    "mira": [
+     -0.3,
+     5.2,
+     0
+    ]
+   },
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.36,
+     "g": 0.9
+    }
+   ],
+   "fuente": "Ilustración simplificada"
+  },
+  {
+   "say": "Para saberlo, hay que abrirlo.",
+   "explota": {
+    "a": 1,
+    "s": 0,
+    "f": 0.1,
+    "dur": 1.6
+   },
+   "cam": {
+    "az": 38,
+    "el": 14,
+    "dist": 25,
+    "mira": [
+     0.4,
+     5.4,
+     0
+    ]
+   },
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "say": "Arriba hay un motor que gira una polea con ranuras. Sobre ella pasan los cables de acero.",
+   "explota": {
+    "a": 0.12,
+    "s": 0,
+    "f": 0.0,
+    "dur": 1.2
+   },
+   "carro": {
+    "a": 4.0,
+    "s": 0,
+    "f": 0.3,
+    "dur": 5
+   },
+   "cam": {
+    "az": 62,
+    "el": 14,
+    "dist": 9,
+    "mira": [
+     0.5,
+     8.9,
+     -0.5
+    ]
+   },
+   "resalta": [
+    "motor",
+    "polea"
+   ],
+   "etiquetas": [
+    {
+     "t": "MOTOR",
+     "parte": "motor",
+     "lado": "d",
+     "dy": -140,
+     "s": 0,
+     "f": 0.25
+    },
+    {
+     "t": "POLEA",
+     "parte": "polea",
+     "lado": "i",
+     "dy": -120,
+     "s": 0,
+     "f": 0.65
+    },
+    {
+     "t": "CABLES",
+     "parte": "cables",
+     "lado": "i",
+     "dy": 80,
+     "s": 1,
+     "f": 0.5,
+     "off": [
+      0,
+      1.2,
+      0
+     ]
+    }
+   ],
+   "mus": "menor",
+   "fuente": "Ilustración simplificada · Fuentes: Explain that Stuff y Mass.gov (Elevator 101)",
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.25,
+     "g": 0.5
+    },
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.65,
+     "g": 0.5
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "De un lado cuelga la cabina. Del otro, un contrapeso.",
+   "cam": {
+    "az": 24,
+    "el": 8,
+    "dist": 17,
+    "mira": [
+     0.4,
+     4.6,
+     0
+    ]
+   },
+   "carro": {
+    "a": 3.2,
+    "s": 0,
+    "f": 0,
+    "dur": 4
+   },
+   "resalta": [
+    "contrapeso"
+   ],
+   "etiquetas": [
+    {
+     "t": "CABINA",
+     "parte": "cabina",
+     "lado": "i",
+     "s": 0,
+     "f": 0.5
+    },
+    {
+     "t": "CONTRAPESO",
+     "parte": "contrapeso",
+     "lado": "d",
+     "s": 1,
+     "f": 0.4
+    }
+   ],
+   "mus": "menor",
+   "fuente": "Ilustración simplificada · Fuentes: Explain that Stuff y Mass.gov (Elevator 101)",
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.5
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.4,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "El contrapeso pesa lo que la cabina… más entre el cuarenta y el cincuenta por ciento de lo que puede cargar.",
+   "cam": {
+    "az": -20,
+    "el": 10,
+    "dist": 15,
+    "mira": [
+     0.6,
+     4.4,
+     0
+    ]
+   },
+   "resalta": [
+    "contrapeso"
+   ],
+   "dato": {
+    "n": "+40–50 %",
+    "l": "DE LA CARGA MÁXIMA",
+    "s": 0,
+    "f": 0.55,
+    "y": 520
+   },
+   "carro": {
+    "a": 2.2,
+    "s": 0,
+    "f": 0.2,
+    "dur": 4
+   },
+   "mus": "menor",
+   "fuente": "Ilustración simplificada · Fuentes: Explain that Stuff y Mass.gov (Elevator 101)",
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.55,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Así, el motor casi no levanta peso: solo mueve la diferencia.",
+   "cam": {
+    "az": 40,
+    "el": 6,
+    "dist": 19,
+    "mira": [
+     0.4,
+     5.0,
+     0
+    ]
+   },
+   "carro": {
+    "a": 5.2,
+    "s": 0,
+    "f": 0.05,
+    "dur": 3.2
+   },
+   "resalta": [
+    "motor"
+   ],
+   "mus": "menor",
+   "fuente": "Ilustración simplificada · Fuentes: Explain that Stuff y Mass.gov (Elevator 101)",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Pero lo que de verdad te protege… es lo que casi nadie ve.",
+   "titulo": {
+    "t": "LO QUE\nNADIE VE",
+    "s": 0,
+    "f": 0.3
+   },
+   "cam": {
+    "az": -35,
+    "el": 18,
+    "dist": 21,
+    "mira": [
+     0.2,
+     5.6,
+     0
+    ]
+   },
+   "cam2": {
+    "az": -55,
+    "el": 22,
+    "dist": 16,
+    "mira": [
+     -0.6,
+     6.4,
+     0.4
+    ]
+   },
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "No cuelga de un cable, sino de varios: por lo general, de cuatro a seis. Y cada uno está hecho de muchos alambres trenzados.",
+   "seccion": {
+    "a": 1,
+    "s": 1,
+    "f": 0.0,
+    "dur": 0.8
+   },
+   "cam": {
+    "az": -10,
+    "el": 8,
+    "dist": 9,
+    "mira": [
+     -0.6,
+     7.6,
+     0.6
+    ]
+   },
+   "cam2": {
+    "az": -20,
+    "el": 10,
+    "dist": 5.6,
+    "mira": [
+     -1.0,
+     8.1,
+     1.1
+    ],
+    "s": 1,
+    "f": 0,
+    "dur": 2
+   },
+   "dato": {
+    "n": "4 A 6",
+    "l": "CABLES, POR LO GENERAL",
+    "s": 0,
+    "f": 0.6,
+    "y": 420
+   },
+   "etiquetas": [
+    {
+     "t": "ALAMBRES TRENZADOS",
+     "parte": "seccion",
+     "lado": "d",
+     "dy": 160,
+     "s": 1,
+     "f": 0.7
+    }
+   ],
+   "mus": "menor",
+   "fuente": "Fuentes: Mass.gov (Elevator 101) y Explain that Stuff",
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    },
+    {
+     "k": "whoosh",
+     "s": 1,
+     "at": 0.0,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Y si aun así la cabina baja demasiado rápido, entra el regulador: una rueda que gira con ella.",
+   "seccion": {
+    "a": 0,
+    "s": 0,
+    "f": 0,
+    "dur": 0.5
+   },
+   "velocidad": {
+    "a": 1,
+    "s": 0,
+    "f": 0.3,
+    "dur": 2
+   },
+   "cam": {
+    "az": 25,
+    "el": 8,
+    "dist": 5.5,
+    "mira": [
+     -1.5,
+     8.8,
+     0.45
+    ]
+   },
+   "resalta": [
+    "regulador"
+   ],
+   "etiquetas": [
+    {
+     "t": "REGULADOR",
+     "parte": "regulador",
+     "lado": "d",
+     "dy": -150,
+     "s": 0,
+     "f": 0.65
+    }
+   ],
+   "mus": "foso",
+   "fuente": "Ilustración simplificada · Fuentes: Explain that Stuff y Mass.gov (Elevator 101)",
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    },
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.65,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Al pasar de cierta velocidad, corta la corriente del motor… y activa unas pinzas.",
+   "velocidad": 1,
+   "cam": {
+    "az": 38,
+    "el": 8,
+    "dist": 4.2,
+    "mira": [
+     0.47,
+     3.3,
+     0
+    ]
+   },
+   "carro": 3.0,
+   "resalta": [
+    "pinzas"
+   ],
+   "etiquetas": [
+    {
+     "t": "PINZAS",
+     "parte": "pinzas",
+     "lado": "i",
+     "dy": -260,
+     "s": 0,
+     "f": 0.85
+    }
+   ],
+   "mus": "foso",
+   "fuente": "Ilustración simplificada · Fuentes: Explain that Stuff y Mass.gov (Elevator 101)",
+   "sfx": [
+    {
+     "k": "alarma",
+     "s": 0,
+     "at": 0.45,
+     "g": 0.35
+    },
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.85,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Esas pinzas muerden los rieles de acero… y la cabina se detiene.",
+   "rompe": {
+    "a": 1,
+    "s": 0,
+    "f": 0.0,
+    "dur": 0.05
+   },
+   "caida": {
+    "a": 0.7,
+    "s": 0,
+    "f": 0.05,
+    "dur": 0.7
+   },
+   "pinzas": {
+    "a": 1,
+    "s": 0,
+    "f": 0.3,
+    "dur": 0.35
+   },
+   "flash": {
+    "s": 0,
+    "f": 0.32
+   },
+   "sello": {
+    "t": "FRENO DE SEGURIDAD",
+    "s": 0,
+    "f": 0.75,
+    "y": 560
+   },
+   "cam": {
+    "az": 38,
+    "el": 8,
+    "dist": 4.2,
+    "mira": [
+     0.47,
+     3.1,
+     0
+    ]
+   },
+   "cam2": {
+    "az": 30,
+    "el": 5,
+    "dist": 3.6,
+    "mira": [
+     0.47,
+     2.6,
+     0
+    ]
+   },
+   "mus": "mayor",
+   "fuente": "Ilustración simplificada · Fuentes: Explain that Stuff y Mass.gov (Elevator 101)",
+   "sfx": [
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.05,
+     "g": 0.7
+    },
+    {
+     "k": "piedra",
+     "s": 0,
+     "at": 0.32,
+     "g": 0.9
+    },
+    {
+     "k": "sello",
+     "s": 0,
+     "at": 0.75,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "say": "Y en el fondo del cubo hay amortiguadores, por si todo lo demás falla.",
+   "carro": {
+    "a": 2.6,
+    "s": 0,
+    "f": 0,
+    "dur": 0.1
+   },
+   "cam": {
+    "az": 30,
+    "el": 24,
+    "dist": 7,
+    "mira": [
+     0.2,
+     0.7,
+     0.3
+    ]
+   },
+   "resalta": [
+    "amortiguadores"
+   ],
+   "etiquetas": [
+    {
+     "t": "AMORTIGUADORES",
+     "parte": "amortiguadores",
+     "lado": "d",
+     "dy": -160,
+     "off": [
+      0.4,
+      0.3,
+      0
+     ],
+     "s": 0,
+     "f": 0.5
+    }
+   ],
+   "mus": "menor",
+   "fuente": "Ilustración simplificada · Fuentes: Explain that Stuff y Mass.gov (Elevator 101)",
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "La idea se demostró en mil ochocientos cincuenta y cuatro: Elisha Otis mandó cortar con un hacha la cuerda de su plataforma… y cayó apenas unos centímetros.",
+   "dato": {
+    "n": "1854",
+    "l": "NUEVA YORK · ELISHA OTIS",
+    "s": 0,
+    "f": 0.2,
+    "y": 500
+   },
+   "cam": {
+    "az": 35,
+    "el": 12,
+    "dist": 13,
+    "mira": [
+     -0.2,
+     4.2,
+     0.2
+    ]
+   },
+   "cam2": {
+    "az": 10,
+    "el": 8,
+    "dist": 9,
+    "mira": [
+     -0.35,
+     3.6,
+     0.3
+    ]
+   },
+   "rompe": {
+    "a": 1,
+    "s": 0,
+    "f": 0.62,
+    "dur": 0.05
+   },
+   "caida": {
+    "a": 0.25,
+    "s": 0,
+    "f": 0.65,
+    "dur": 0.35
+   },
+   "pinzas": {
+    "a": 1,
+    "s": 0,
+    "f": 0.72,
+    "dur": 0.25
+   },
+   "mus": "mayor",
+   "fuente": "Fuentes: ASME y Explain that Stuff",
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.6
+    },
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.62,
+     "g": 0.8
+    },
+    {
+     "k": "piedra",
+     "s": 0,
+     "at": 0.72,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Así que no: si se rompe un cable, no te caes. ¿Tú te subes tranquilo?",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿Tú te subes",
+    "tranquilo?"
+   ]
+  }
+ ],
+ "post": "Si se rompe el cable de un elevador… ¿te caes?\n\nUn elevador de tracción tiene arriba un motor que gira una polea con ranuras. Por ella pasan los cables de acero: de un lado cuelga la cabina y del otro un contrapeso, que pesa lo que la cabina más alrededor del 40–50 % de la carga máxima. Así, el motor casi no levanta peso.\n\nLo que te protege:\n• No es un cable: por lo general son de cuatro a seis, cada uno de muchos alambres trenzados.\n• Si la cabina baja demasiado rápido, el regulador (una rueda que gira con ella) corta la corriente del motor y activa unas pinzas que muerden los rieles de acero.\n• En el fondo del cubo hay amortiguadores por si todo lo demás falla.\n\nLa idea se demostró en 1854, en Nueva York: Elisha Otis mandó cortar con un hacha la cuerda de su plataforma y cayó apenas unos centímetros.\n\n¿Tú te subes tranquilo a un elevador?\n\nFuentes: Explain that Stuff, Mass.gov (Elevator 101), ASME. Ilustración simplificada; voz generada con IA.\n\n#Ingenieria #ComoFunciona #Ciencia",
+ "hashtags": [
+  "#Ingenieria",
+  "#ComoFunciona",
+  "#Ciencia"
+ ],
+ "sources": [
+  "https://explainthatstuff.com/how-elevators-work.html",
+  "https://www.mass.gov/files/documents/2016/07/qw/elevator-101.pdf",
+  "https://www.asme.org/topics-resources/content/elisha-graves-otis",
+  "https://science.howstuffworks.com/transport/engines-equipment/elevator5.htm"
+ ],
+ "redes_textos": {
+  "tiktok": "Si se rompe el cable de un elevador… ¿te caes? Lo abrimos para verlo por dentro. #Ingenieria #ComoFunciona #Ciencia",
+  "youtube": {
+   "titulo": "¿Si se rompe el cable de un elevador, te caes? Así funciona por dentro #Shorts",
+   "descripcion": "Motor, polea, contrapeso, regulador y pinzas que muerden los rieles: así funciona el freno de seguridad de un elevador. La idea se demostró en 1854.\n\nFuentes: Explain that Stuff, Mass.gov, ASME. Ilustración simplificada; voz generada con IA.\n\n#Ingenieria #ComoFunciona #Ciencia"
+  },
+  "facebook": "Si se rompe el cable de un elevador… ¿te caes?\n\nUn elevador de tracción tiene arriba un motor que gira una polea con ranuras. Por ella pasan los cables de acero: de un lado cuelga la cabina y del otro un contrapeso, que pesa lo que la cabina más alrededor del 40–50 % de la carga máxima. Así, el motor casi no levanta peso.\n\nLo que te protege:\n• No es un cable: por lo general son de cuatro a seis, cada uno de muchos alambres trenzados.\n• Si la cabina baja demasiado rápido, el regulador (una rueda que gira con ella) corta la corriente del motor y activa unas pinzas que muerden los rieles de acero.\n• En el fondo del cubo hay amortiguadores por si todo lo demás falla.\n\nLa idea se demostró en 1854, en Nueva York: Elisha Otis mandó cortar con un hacha la cuerda de su plataforma y cayó apenas unos centímetros.\n\n¿Tú te subes tranquilo a un elevador?\n\nFuentes: Explain that Stuff, Mass.gov (Elevator 101), ASME. Ilustración simplificada; voz generada con IA.\n\n#Ingenieria #ComoFunciona #Ciencia"
+ }
+}

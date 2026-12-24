@@ -1,0 +1,402 @@
+{
+ "id": "piloto-tecnico-sf-balon",
+ "titulo": "¿Qué hay dentro de un balón de fútbol?",
+ "plantilla": "explicador3d",
+ "modelo": "balon",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "voice": "em_alex",
+ "speed": 1.1,
+ "pausaFrase": 0.2,
+ "pausaEscena": 0.3,
+ "inicio": 0.2,
+ "cola": 3.0,
+ "scenes": [
+  {
+   "say": "Pesa menos de medio kilo… y por dentro tiene más capas de las que crees.",
+   "titulo": "¿QUÉ HAY DENTRO\nDE UN BALÓN?",
+   "cam": {
+    "az": 20,
+    "el": 10,
+    "dist": 8.5,
+    "mira": [
+     0,
+     0.85,
+     0
+    ]
+   },
+   "cam2": {
+    "az": 35,
+    "el": 14,
+    "dist": 7.2,
+    "mira": [
+     0,
+     0.95,
+     0
+    ]
+   },
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0,
+     "g": 0.7
+    },
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.4
+    }
+   ],
+   "fuente": "Ilustración simplificada"
+  },
+  {
+   "say": "El reglamento pide de sesenta y ocho a setenta centímetros de circunferencia… y de cuatrocientos diez a cuatrocientos cincuenta gramos.",
+   "cinta": {
+    "a": 1,
+    "s": 0,
+    "f": 0.25,
+    "dur": 0.6
+   },
+   "etiquetas": [
+    {
+     "t": "68–70 CM",
+     "parte": "cinta",
+     "lado": "d",
+     "dy": 120,
+     "off": [
+      1.0,
+      0,
+      0
+     ],
+     "s": 0,
+     "f": 0.3
+    }
+   ],
+   "dato": {
+    "n": "410–450 G",
+    "l": "REGLA 2 · IFAB",
+    "s": 0,
+    "f": 0.72,
+    "y": 420
+   },
+   "cam": {
+    "az": 10,
+    "el": 22,
+    "dist": 8.0,
+    "mira": [
+     0,
+     0.8,
+     0
+    ]
+   },
+   "mus": "menor",
+   "fuente": "Fuente: IFAB, Reglas de Juego (Regla 2)",
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.6
+    },
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.72,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Ábrelo. Afuera está la cubierta: paneles de poliuretano o PVC, que aguantan los golpes y el agua.",
+   "corte": {
+    "a": 1,
+    "s": 0,
+    "f": 0.05,
+    "dur": 1.6
+   },
+   "resalta": [
+    "cubierta"
+   ],
+   "etiquetas": [
+    {
+     "t": "CUBIERTA",
+     "parte": "cubierta",
+     "lado": "i",
+     "dy": -200,
+     "off": [
+      0,
+      0.55,
+      0.92
+     ],
+     "s": 1,
+     "f": 0.2
+    }
+   ],
+   "cam": {
+    "az": 45,
+    "el": 16,
+    "dist": 7.4,
+    "mira": [
+     0,
+     1.05,
+     0
+    ]
+   },
+   "mus": "menor",
+   "fuente": "Ilustración simplificada · Fuentes: RSC y Epic Sports",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.05,
+     "g": 0.7
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Debajo, el forro: varias capas de poliéster o algodón que le dan forma y rebote.",
+   "resalta": [
+    "forro"
+   ],
+   "cam": {
+    "az": 45,
+    "el": 14,
+    "dist": 6.2,
+    "mira": [
+     0.15,
+     1.1,
+     0.15
+    ]
+   },
+   "etiquetas": [
+    {
+     "t": "FORRO",
+     "parte": "forro",
+     "lado": "d",
+     "dy": -120,
+     "off": [
+      0.8,
+      0.42,
+      0
+     ],
+     "s": 0,
+     "f": 0.2
+    }
+   ],
+   "mus": "menor",
+   "fuente": "Ilustración simplificada · Fuentes: RSC y Epic Sports",
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Y en el centro, la cámara: el globo que guarda el aire.",
+   "resalta": [
+    "camara"
+   ],
+   "cam": {
+    "az": 45,
+    "el": 12,
+    "dist": 5.6,
+    "mira": [
+     0.2,
+     1.15,
+     0.2
+    ]
+   },
+   "etiquetas": [
+    {
+     "t": "CÁMARA",
+     "parte": "camara",
+     "lado": "d",
+     "dy": 150,
+     "off": [
+      0.68,
+      -0.36,
+      0
+     ],
+     "s": 0,
+     "f": 0.3
+    }
+   ],
+   "mus": "menor",
+   "fuente": "Ilustración simplificada · Fuentes: RSC y Epic Sports",
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Si es de látex, se siente más suave… pero pierde aire más rápido. La de butilo lo guarda mejor.",
+   "compara": {
+    "a": 1,
+    "s": 0,
+    "f": 0.0,
+    "dur": 0.8
+   },
+   "desinfla": {
+    "a": 1,
+    "s": 1,
+    "f": 0.2,
+    "dur": 2.2
+   },
+   "etiquetas": [
+    {
+     "t": "LÁTEX",
+     "parte": "latex",
+     "lado": "i",
+     "dy": -170,
+     "s": 0,
+     "f": 0.2
+    },
+    {
+     "t": "BUTILO",
+     "parte": "butilo",
+     "lado": "d",
+     "dy": -170,
+     "s": 2,
+     "f": 0.1
+    }
+   ],
+   "cam": {
+    "az": 20,
+    "el": 8,
+    "dist": 6.8,
+    "mira": [
+     0,
+     2.6,
+     0.3
+    ]
+   },
+   "mus": "menor",
+   "fuente": "Ilustración simplificada · Fuentes: RSC y Epic Sports",
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.5
+    },
+    {
+     "k": "resbalon",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.4
+    },
+    {
+     "k": "pop",
+     "s": 2,
+     "at": 0.1,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Por eso hay que inflarlo bien: de cero punto seis a uno punto uno atmósferas, a nivel del mar.",
+   "aguja": {
+    "a": 1,
+    "s": 0,
+    "f": 0.25,
+    "dur": 1.0
+   },
+   "resalta": [
+    "valvula"
+   ],
+   "dato": {
+    "n": "0.6–1.1 ATM",
+    "l": "PRESIÓN · REGLA 2",
+    "s": 0,
+    "f": 0.6,
+    "y": 420
+   },
+   "etiquetas": [
+    {
+     "t": "VÁLVULA",
+     "parte": "valvula",
+     "lado": "i",
+     "dy": -60,
+     "off": [
+      0.3,
+      1.0,
+      -0.2
+     ],
+     "s": 0,
+     "f": 0.3
+    }
+   ],
+   "cam": {
+    "az": 30,
+    "el": 30,
+    "dist": 5.2,
+    "mira": [
+     0.25,
+     2.0,
+     -0.1
+    ]
+   },
+   "mus": "mayor",
+   "fuente": "Fuente: IFAB, Reglas de Juego (Regla 2)",
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.5
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "say": "¿El balón de tu cascarita es de látex o de butilo? Síguenos.",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿TU BALÓN ES DE",
+    "LÁTEX O BUTILO?"
+   ]
+  }
+ ],
+ "post": "Pesa menos de medio kilo… y por dentro tiene más capas de las que crees.\n\nLo que pide el reglamento (Regla 2 de la IFAB): de 68 a 70 cm de circunferencia, de 410 a 450 g al inicio del partido y una presión de 0.6 a 1.1 atmósferas a nivel del mar.\n\nSi lo abres:\n• Cubierta: paneles de poliuretano (o PVC en los más baratos), que protegen y casi no absorben agua.\n• Forro: varias capas de poliéster o algodón que le dan forma y rebote.\n• Cámara: el globo que guarda el aire. La de látex se siente más suave pero pierde aire más rápido; la de butilo lo guarda mejor.\n\n¿El balón de tu cascarita es de látex o de butilo?\n\nFuentes: IFAB (Reglas de Juego), Royal Society of Chemistry, Epic Sports. Ilustración simplificada de un balón genérico; voz generada con IA.\n\n#Futbol #ComoFunciona #Balon",
+ "hashtags": [
+  "#Futbol",
+  "#ComoFunciona",
+  "#Balon"
+ ],
+ "sources": [
+  "https://www.theifab.com/laws/chapter/22/section/32",
+  "https://edu.rsc.org/download?ac=14978",
+  "https://store.epicsports.com/resources/ballconstruction.html"
+ ],
+ "redes_textos": {
+  "tiktok": "¿Qué hay dentro de un balón? Lo abrimos: cubierta, forro y cámara. ¿El tuyo es de látex o butilo? #Futbol #ComoFunciona #Balon",
+  "youtube": {
+   "titulo": "¿Qué hay dentro de un balón de fútbol? Lo abrimos por capas #Shorts",
+   "descripcion": "Cubierta, forro y cámara: así está hecho un balón por dentro, y lo que pide el reglamento (68–70 cm, 410–450 g, 0.6–1.1 atm).\n\nFuentes: IFAB, RSC, Epic Sports. Ilustración simplificada; voz generada con IA.\n\n#Futbol #ComoFunciona #Balon"
+  },
+  "facebook": "Pesa menos de medio kilo… y por dentro tiene más capas de las que crees.\n\nLo que pide el reglamento (Regla 2 de la IFAB): de 68 a 70 cm de circunferencia, de 410 a 450 g al inicio del partido y una presión de 0.6 a 1.1 atmósferas a nivel del mar.\n\nSi lo abres:\n• Cubierta: paneles de poliuretano (o PVC en los más baratos), que protegen y casi no absorben agua.\n• Forro: varias capas de poliéster o algodón que le dan forma y rebote.\n• Cámara: el globo que guarda el aire. La de látex se siente más suave pero pierde aire más rápido; la de butilo lo guarda mejor.\n\n¿El balón de tu cascarita es de látex o de butilo?\n\nFuentes: IFAB (Reglas de Juego), Royal Society of Chemistry, Epic Sports. Ilustración simplificada de un balón genérico; voz generada con IA.\n\n#Futbol #ComoFunciona #Balon"
+ }
+}
