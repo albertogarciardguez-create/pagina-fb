@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1176893411407099",
+   "url": "https://www.facebook.com/reel/1176893411407099",
+   "programado": "2026-12-24 18:00",
+   "via": "windsor",
+   "fecha": "2026-12-24 09:10"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-24-sf-mascota-laliga-navidad.mp4",
- "actualizado": "2026-12-24 08:56"
+ "actualizado": "2026-12-24 09:10",
+ "estado": "completo"
 }

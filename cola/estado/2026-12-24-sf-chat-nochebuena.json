@@ -1,5 +1,16 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1551302153713792",
+   "url": "https://www.facebook.com/1551302153713792",
+   "programado": "2026-12-24 12:30",
+   "via": "windsor",
+   "fecha": "2026-12-24 09:10"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-24-sf-chat-nochebuena.jpg",
- "actualizado": "2026-12-24 08:56"
+ "actualizado": "2026-12-24 09:10",
+ "estado": "completo",
+ "imagen": "https://raw.githubusercontent.com/albertogarciardguez-create/pagina-fb/main/docs/tarjetas/2026-12-24-sf-chat-nochebuena.jpg"
 }
