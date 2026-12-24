@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-24-if-1830-batalla-brazito",
+ "archivo": "docs/tarjetas/2026-12-24-if-1830-batalla-brazito.jpg",
+ "hora": "2026-12-24 18:30 (Ciudad Juárez)",
+ "utc": "2026-12-25T01:30:00Z",
+ "segmento": "Nuestra Frontera",
+ "plantilla": "general",
+ "origen_imagen": "arte dibujado en código (mapa esquemático)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122103527973591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 89,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://www.battlefields.org/learn/battles/el-brazito",
+  "https://en.wikipedia.org/wiki/Battle_of_El_Bracito"
+ ],
+ "error": null
+}

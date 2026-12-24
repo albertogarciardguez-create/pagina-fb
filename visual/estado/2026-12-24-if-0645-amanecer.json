@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-24-if-0645-amanecer",
+ "archivo": "docs/tarjetas/2026-12-24-if-0645-amanecer.jpg",
+ "hora": "2026-12-24 06:45 (Ciudad Juárez)",
+ "utc": "2026-12-24T13:45:00Z",
+ "segmento": "Amanecer Fronterizo",
+ "plantilla": "servicio",
+ "origen_imagen": "sin imagen (plantilla servicio)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122103523113591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 86,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=es",
+  "https://www.weatherbug.com/markdown/weather-forecast/10-day-weather/el-paso-tx-79925",
+  "https://kvia.com/weather/2026/12/21/abc-7-first-alert-powerful-winter-storm-set-to-bring-high-winds-mountain-snow-and-bitter-cold-to-el-paso/"
+ ],
+ "error": null
+}

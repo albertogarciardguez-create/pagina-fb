@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-24-if-1200-tmec-aranceles",
+ "archivo": "docs/tarjetas/2026-12-24-if-1200-tmec-aranceles.jpg",
+ "hora": "2026-12-24 12:00 (Ciudad Juárez)",
+ "utc": "2026-12-24T19:00:00Z",
+ "segmento": "Impulso Económico",
+ "plantilla": "economia",
+ "origen_imagen": "arte dibujado en código (linea)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122103527847591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 88,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://www.infobae.com/america/agencias/2026/12/23/el-t-mec-sobrevive-a-2026-con-la-integracion-norteamericana-en-terapia-intensiva/",
+  "https://politico.mx/2026/12/24/el-acuerdo-comercial-entre-mexico-y-estados-unidos-que-no-llega/"
+ ],
+ "error": null
+}
