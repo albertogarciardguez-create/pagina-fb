@@ -1,0 +1,6 @@
+{
+ "redes": {},
+ "error_video": "el motor falló (1): ALERTA ElevenLabs: falta la llave de ElevenLabs (secreto ELEVENLABS_API_KEY). No se genera el video (la serie no cambia de voz sin autorización).\n",
+ "intentos_video": 1,
+ "actualizado": "2026-12-23 21:24"
+}
