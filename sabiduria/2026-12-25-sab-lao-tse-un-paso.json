@@ -1,0 +1,56 @@
+{
+ "serie": "Sabiduría en 15 segundos",
+ "voz": "jorge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_rate": "+3%",
+ "edge_tono": "-4Hz",
+ "cola": 2.4,
+ "id": "2026-12-25-sab-lao-tse-un-paso",
+ "estilo": "hud",
+ "categoria": "Sabiduría oriental",
+ "vis": "arbol",
+ "clave": "paso.",
+ "vis_y": 1560,
+ "tam": 70,
+ "sub_y": 1740,
+ "hud": {
+  "tr": "SABIDURÍA 005",
+  "bl": "SABIDURÍA ORIENTAL"
+ },
+ "gancho": {
+  "kicker": "UN SABIO DE LA ANTIGUA CHINA",
+  "titulo": "¿Tu meta es enorme?",
+  "sub": "empieza más pequeño"
+ },
+ "gancho_voz": "¿Tu meta se ve demasiado lejos?",
+ "frase": "El árbol que no cabe en tus brazos nació de un brote diminuto; un viaje de mil li comienza con un solo paso.",
+ "resaltar": [
+  "brote",
+  "diminuto;",
+  "paso."
+ ],
+ "autor": "Lao Tse",
+ "obra": "Tao Te King, capítulo 64 · traducción libre",
+ "fuente": {
+  "cita": "Tao Te King, cap. 64. Trad. James Legge (Sacred Books of the East, vol. 39): «The tree which fills the arms grew from the tiniest sprout; the tower of nine storeys rose from a (small) heap of earth; the journey of a thousand lî commenced with a single step.» Trad. de Laotzu's Tao and Wu Wei: «A tree that it takes both arms to encircle grew from a tiny rootlet... A journey of three thousand miles is begun by a single step.» Original: 千里之行，始於足下. Un li es una medida china de distancia.",
+  "urls": [
+   "https://sacred-texts.com/tao/sbe39/sbe39071.htm",
+   "https://sacred-texts.com/tao/ltw2/tao64.htm",
+   "https://en.wikipedia.org/wiki/A_journey_of_a_thousand_miles_begins_with_a_single_step"
+  ]
+ },
+ "post": "El árbol que no cabe en tus brazos nació de un brote diminuto; un viaje de mil li comienza con un solo paso.\n\nLo dice el Tao Te King de Lao Tse (capítulo 64). El li es una antigua medida china de distancia. Nada grande nace grande: todo empieza con algo que hoy parece pequeño.\n\n¿Cuál es el primer paso que llevas tiempo posponiendo?",
+ "hashtags": [
+  "#ImpulsoReal",
+  "#SabiduriaDiaria",
+  "#LaoTse",
+  "#Tao"
+ ],
+ "redes_textos": {
+  "tiktok": "«Un viaje de mil li comienza con un solo paso.» — Lao Tse, Tao Te King 64. ¿Cuál es el primer paso que llevas tiempo posponiendo? #LaoTse #Tao #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "Lao Tse: todo empieza con un solo paso #Shorts",
+   "descripcion": "Tao Te King, capítulo 64 (traducción libre). El li es una antigua medida china de distancia. Voz generada con IA.\n\n#LaoTse #Tao #SabiduriaDiaria"
+  }
+ }
+}

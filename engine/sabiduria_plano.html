@@ -81,6 +81,17 @@ const VIS = {
     const q = ease((t - .6) / .4) * (1 - cl2); if (q > 0) { g.globalAlpha = q; tx('?', mx, y - 62, '700 64px IN', C.acento); g.globalAlpha = 1; }
     const lb = ease((t - tq) / .5); if (lb > 0) { g.globalAlpha = lb; tx('TÚ', 340, y + 250, '500 26px MO', C.tenue, 'center', 4); g.globalAlpha = 1; }
     if (cl2 > 0) { g.globalAlpha = cl2; tx('QUIEN ERES', mx, y + 275, '500 26px MO', C.acento, 'center', 4); g.globalAlpha = 1; } },
+  // cuarto: persona sentada en una silla junto a una ventana; notificaciones naranjas laten a su alrededor y se apagan con la palabra clave (la ventana se enciende)
+  cuarto(t) { const y = S.vis_y || 1350, a = ease(t / .7), calma = ease((t - at(S.clave || '') + .1) / .6);
+    const pi = new Path2D(); pi.moveTo(200, y); pi.lineTo(880, y); pi.moveTo(260, y); pi.lineTo(260, y - 520); traza(pi, 1300, a, C.tenue, 3);
+    const ve = new Path2D(); ve.rect(610, y - 470, 210, 230); ve.moveTo(715, y - 470); ve.lineTo(715, y - 240); ve.moveTo(610, y - 355); ve.lineTo(820, y - 355); traza(ve, 1300, ease((t - .15) / .7), C.linea, 4);
+    if (calma > 0) { g.save(); g.globalAlpha = .22 * calma; g.fillStyle = C.acento; g.fillRect(612, y - 468, 206, 226); g.globalAlpha = calma; g.beginPath(); g.arc(770, y - 420, 22, 0, 6.283); g.fill(); g.restore(); }
+    const si = new Path2D(); si.moveTo(330, y); si.lineTo(330, y - 130); si.lineTo(470, y - 130); si.lineTo(470, y); si.moveTo(330, y - 130); si.lineTo(320, y - 330); traza(si, 900, ease((t - .1) / .7), C.linea, 6);
+    busto(410, y - 225, 1.05, C.linea, ease((t - .25) / .7));
+    for (let k = 0; k < 4; k++) { const ang = -2.2 + k * .6, r = 170 + 18 * Math.sin(t * 5 + k), px = 410 + Math.cos(ang) * r, py = y - 280 + Math.sin(ang) * r * .8, ap = ease((t - .5 - k * .15) / .25) * (1 - calma), pu = 1 + .18 * Math.sin(t * 9 + k * 2);
+      if (ap > 0) { g.save(); g.globalAlpha = ap; g.strokeStyle = C.acento; g.lineWidth = 4; g.beginPath(); g.roundRect(px - 26 * pu, py - 18 * pu, 52 * pu, 36 * pu, 8); g.stroke(); g.fillStyle = C.acento; g.beginPath(); g.arc(px + 24 * pu, py - 16 * pu, 8, 0, 6.283); g.fill(); g.restore(); } }
+    const lb = ease((t - tq) / .5); if (lb > 0) { g.globalAlpha = lb; tx('TÚ', 400, y + 50, '500 26px MO', C.tenue, 'center', 4); g.globalAlpha = 1; }
+    if (calma > 0) { g.globalAlpha = calma; tx('EN REPOSO', 715, y - 190, '500 26px MO', C.acento, 'center', 4); g.globalAlpha = 1; } },
   // Josué con su bastón frente a montañas; el sol abre sus rayos cuando se dice «contigo»
   camino(t) { const y = S.vis_y || 980, k = 1.15, sol = ease((t - at(S.clave || 'contigo') + .3) / .8);
     g.save(); g.translate(540, y); g.scale(k, k);

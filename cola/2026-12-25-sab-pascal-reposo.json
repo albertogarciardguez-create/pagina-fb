@@ -1,0 +1,27 @@
+{
+ "id": "2026-12-25-sab-pascal-reposo",
+ "pagina": "impulsoreal",
+ "motor": "sabiduria",
+ "historia": "sabiduria/2026-12-25-sab-pascal-reposo.json",
+ "hora": "2026-12-25 21:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Sabiduría en 15 segundos",
+ "serie": "Sabiduría en 15 segundos",
+ "tema": "Blaise Pascal · Toda la desdicha de los hombres viene de una sola cosa: no saber queda",
+ "titulo": "Pascal: por qué no podemos estar en silencio #Shorts",
+ "texto": "Toda la desdicha de los hombres viene de una sola cosa: no saber quedarse en reposo en una habitación.\n\nLo escribió Blaise Pascal en sus Pensamientos (fragmento 139), hace más de trescientos cincuenta años, mucho antes de los celulares. Huimos del silencio porque ahí nos encontramos con nosotros mismos.\n\n¿Cuándo fue la última vez que estuviste en silencio sin hacer nada?\n\n#ImpulsoReal #SabiduriaDiaria #Pascal #Silencio",
+ "redes_textos": {
+  "tiktok": "«Toda la desdicha de los hombres viene de no saber quedarse en reposo en una habitación.» — Blaise Pascal. ¿Cuándo fue la última vez que estuviste en silencio? #Pascal #Silencio #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "Pascal: por qué no podemos estar en silencio #Shorts",
+   "descripcion": "Blaise Pascal, Pensamientos, fragmento 139 (traducción libre). Voz generada con IA.\n\n#Pascal #Silencio #SabiduriaDiaria"
+  }
+ },
+ "costo": "$0",
+ "solo_render": true
+}

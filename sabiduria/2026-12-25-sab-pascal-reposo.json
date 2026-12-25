@@ -1,0 +1,54 @@
+{
+ "serie": "Sabiduría en 15 segundos",
+ "voz": "jorge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_rate": "+3%",
+ "edge_tono": "-4Hz",
+ "cola": 2.4,
+ "id": "2026-12-25-sab-pascal-reposo",
+ "estilo": "hud",
+ "categoria": "Reflexión de vida · silencio",
+ "vis": "cuarto",
+ "clave": "reposo",
+ "vis_y": 1540,
+ "tam": 74,
+ "sub_y": 1680,
+ "hud": {
+  "tr": "SABIDURÍA 006",
+  "bl": "REFLEXIÓN DE VIDA"
+ },
+ "gancho": {
+  "kicker": "BLAISE PASCAL · SIGLO XVII",
+  "titulo": "¿Puedes estar solo?",
+  "sub": "sin hacer nada"
+ },
+ "gancho_voz": "¿Aguantas estar a solas sin el celular?",
+ "frase": "Toda la desdicha de los hombres viene de una sola cosa: no saber quedarse en reposo en una habitación.",
+ "resaltar": [
+  "desdicha",
+  "reposo"
+ ],
+ "autor": "Blaise Pascal",
+ "obra": "Pensamientos, fragmento 139 · traducción libre",
+ "fuente": {
+  "cita": "Pensées, fragmento 139 (ed. Brunschvicg): «j'ai dit souvent que tout le malheur des hommes vient d'une seule chose, qui est de ne savoir pas demeurer en repos dans une chambre». En la 2.ª ed. Desprez (XXVI): «tout le malheur des hommes vient de ne savoir pas se tenir en repos dans une chambre».",
+  "urls": [
+   "https://people.wku.edu/nathan.love/325/Pensees_brunschvicg.pdf",
+   "https://fr.wikisource.org/wiki/Pens%C3%A9es_(Pascal)/2e_%C3%A9d._Desprez/XXVI"
+  ]
+ },
+ "post": "Toda la desdicha de los hombres viene de una sola cosa: no saber quedarse en reposo en una habitación.\n\nLo escribió Blaise Pascal en sus Pensamientos (fragmento 139), hace más de trescientos cincuenta años, mucho antes de los celulares. Huimos del silencio porque ahí nos encontramos con nosotros mismos.\n\n¿Cuándo fue la última vez que estuviste en silencio sin hacer nada?",
+ "hashtags": [
+  "#ImpulsoReal",
+  "#SabiduriaDiaria",
+  "#Pascal",
+  "#Silencio"
+ ],
+ "redes_textos": {
+  "tiktok": "«Toda la desdicha de los hombres viene de no saber quedarse en reposo en una habitación.» — Blaise Pascal. ¿Cuándo fue la última vez que estuviste en silencio? #Pascal #Silencio #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "Pascal: por qué no podemos estar en silencio #Shorts",
+   "descripcion": "Blaise Pascal, Pensamientos, fragmento 139 (traducción libre). Voz generada con IA.\n\n#Pascal #Silencio #SabiduriaDiaria"
+  }
+ }
+}
