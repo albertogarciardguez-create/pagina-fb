@@ -5,13 +5,13 @@
  "formato": "9:16",
  "tts": "edge",
  "pausa": 0.7,
- "estilo": "Japanese sports anime film still, cel shading, clean bold line art, dramatic night stadium floodlights, volumetric light beams, lens flare, painterly packed crowd, high contrast cinematic color grade. No text, no letters, no numbers on scoreboards, no logos, no club crests, no sponsor marks, no brand logos on boots or kits, no watermark.",
+ "estilo": "Original Japanese sports anime film still, cel shading, clean bold line art, night stadium with bright floodlights, volumetric light beams, soft lens flare, high contrast cinematic colors, 16:9 widescreen. Fictional original characters only. No text, no letters, no numbers on screens, no logos, no badges, no sponsor marks, no watermark.",
  "personajes": {
-  "ESTRELLA": "football superstar inspired by a famous Portuguese forward: tall athletic build, short dark hair with faded sides, determined eyes, plain white kit with no crest and no sponsor, number 7 on the back, white socks",
-  "PORTERO": "veteran goalkeeper, late 30s, short greying hair, grey goalkeeper kit with black trim, no logos",
-  "DEFENSA": "central defender, early 30s, dark hair, black-and-white vertical striped kit with no crest and no sponsor",
-  "AFICIONADO": "home supporter in his 40s in the stands, black-and-white striped scarf without logos, beard",
-  "NINO": "boy about 10 years old in the stands next to AFICIONADO, black-and-white striped jersey without logos"
+  "ESTRELLA": "original anime football player, tall and athletic, short dark hair with faded sides, confident determined eyes, plain white football kit with no badge and no sponsor, number 7 on the back, white socks",
+  "PORTERO": "original anime goalkeeper in his late 30s, short grey hair, plain grey goalkeeper kit with black trim, no badge",
+  "DEFENSA": "original anime central defender, dark hair, plain black-and-white vertical striped football kit with no badge and no sponsor",
+  "AFICIONADO": "original anime football fan in his 40s with a short beard, plain black-and-white striped scarf, casual jacket",
+  "AMIGO": "original anime football fan in his 30s, glasses, plain black-and-white striped scarf, casual hoodie"
  },
  "voces": {
   "AFICIONADO": {
@@ -20,17 +20,16 @@
    "vel": 1.05,
    "grito": true
   },
-  "NINO": {
-   "edge": "es-MX-DaliaNeural",
-   "kokoro": "ef_dora",
-   "semitonos": 3,
-   "vel": 1.08
-  },
   "COMENTARISTA": {
    "edge": "es-US-AlonsoNeural",
    "kokoro": "em_santa",
    "vel": 1.12,
    "grito": true
+  },
+  "AMIGO": {
+   "edge": "es-CO-GonzaloNeural",
+   "kokoro": "em_santa",
+   "vel": 1.06
   }
  },
  "tomas": [
@@ -90,7 +89,7 @@
    "mov": "left",
    "fx": [],
    "sfx": [],
-   "prompt": "AFICIONADO in the stands with his head in his hands, NINO next to him looking worried, crowd blurred",
+   "prompt": "AFICIONADO in the stands holding his head with both hands, AMIGO next to him looking worried, blurred crowd behind",
    "dice": {
     "quien": "AFICIONADO",
     "t": "Otra vez él…"
@@ -128,7 +127,7 @@
    "sfx": [],
    "prompt": "the ball flying high above the penalty area against the floodlights, players looking up, low angle",
    "dice": {
-    "quien": "NINO",
+    "quien": "AMIGO",
     "t": "¿Está muy alta?"
    }
   },
@@ -198,10 +197,10 @@
    "mov": "in",
    "fx": [],
    "sfx": [],
-   "prompt": "NINO in the stands with mouth open in awe, AFICIONADO beside him speechless",
+   "prompt": "AMIGO in the stands with his mouth open in amazement, AFICIONADO beside him speechless",
    "dice": {
-    "quien": "NINO",
-    "t": "Papá… ¿qué fue eso?"
+    "quien": "AMIGO",
+    "t": "¿Qué acaba de pasar?"
    }
   },
   {
@@ -269,5 +268,5 @@
   "https://espndeportes.espn.com/futbol/reporte/_/juegoId/509303",
   "verificado 2026-12-25 (Ciudad Juárez)"
  ],
- "nota": "Fecha, Turín, cuartos de final ida, 0-3, gol de Cristiano al 3', chilena después de la hora (ESPN: 64') y aplausos de la afición local: UEFA y ESPN. No se dice quién centró ni se pone a Cristiano a decir nada: solo hablan personajes genéricos (comentarista, aficionado y su hijo). Sin escudos, patrocinadores ni marcas; personaje inspirado, no retrato. Imágenes: Alberto las genera gratis en Open-Generative-AI (sd.cpp en su Mac) con prompts.txt."
+ "nota": "Fecha, Turín, cuartos de final ida, 0-3, gol de Cristiano al 3', chilena después de la hora (ESPN: 64') y aplausos de la afición local: UEFA y ESPN. No se dice quién centró ni se pone a Cristiano a decir nada: solo hablan personajes genéricos (comentarista, aficionado y su hijo). Sin escudos, patrocinadores ni marcas; personaje inspirado, no retrato. Imágenes: Alberto las genera gratis en Gemini con anime/prompts-gemini/2026-12-26-cristiano-chilena.md (personajes originales, sin nombres reales ni marcas, para que Gemini no los rechace)."
 }
