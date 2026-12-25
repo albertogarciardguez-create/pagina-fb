@@ -1,0 +1,590 @@
+{
+ "id": "2026-12-25-sf-ciencia-balon-golpe",
+ "titulo": "La Ciencia del Fútbol 1 · Qué le pasa al balón cuando le pegas",
+ "serie": "La Ciencia del Fútbol",
+ "plantilla": "explicador3d",
+ "modelo": "balon",
+ "marca": "senorfutbol",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-2Hz",
+ "voice": "em_alex",
+ "speed": 1.06,
+ "pausaFrase": 0.22,
+ "pausaEscena": 0.28,
+ "inicio": 0.2,
+ "cola": 1.6,
+ "scenes": [
+  {
+   "say": "Este es el instante exacto en que le pegas a un balón… y se aplasta.",
+   "titulo": "¿QUÉ LE PASA\nAL BALÓN?",
+   "golpe": {
+    "de": 0.535,
+    "a": 0.56,
+    "s": 0,
+    "f": 0,
+    "dur": 3.2,
+    "lineal": true
+   },
+   "lento": {
+    "s": 0,
+    "f": 0,
+    "t": "CÁMARA LENTA"
+   },
+   "cam": {
+    "az": 62,
+    "el": 4,
+    "dist": 1.9,
+    "mira": [
+     0,
+     0.16,
+     11.08
+    ]
+   },
+   "cam2": {
+    "az": 80,
+    "el": 3,
+    "dist": 1.4,
+    "mira": [
+     0,
+     0.14,
+     10.98
+    ]
+   },
+   "flash": {
+    "s": 0,
+    "f": 0.85
+   },
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "estadio",
+     "s": 0,
+     "at": 0,
+     "g": 0.4
+    },
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.85,
+     "g": 0.9
+    }
+   ],
+   "fuente": "Simulación ilustrativa · balón genérico"
+  },
+  {
+   "say": "Pero antes del golpe, mira el balón. Por fuera: paneles de poliuretano, unidos con costuras… y una válvula para inflarlo.",
+   "golpe": {
+    "a": 0,
+    "s": 0,
+    "f": 0,
+    "dur": 0.05
+   },
+   "regresa": {
+    "a": 1,
+    "s": 0,
+    "f": 0,
+    "dur": 1.2
+   },
+   "giro": {
+    "a": 0.6,
+    "s": 0,
+    "f": 0,
+    "dur": 7,
+    "lineal": true
+   },
+   "cam": {
+    "az": 100,
+    "el": 20,
+    "dist": 0.95,
+    "mira": [
+     0,
+     0.6,
+     11
+    ]
+   },
+   "cam2": {
+    "az": 150,
+    "el": 30,
+    "dist": 0.82,
+    "mira": [
+     0,
+     0.6,
+     11
+    ]
+   },
+   "etiquetas": [
+    {
+     "t": "PANEL · POLIURETANO",
+     "parte": "panel",
+     "lado": "i",
+     "dy": -120,
+     "s": 1,
+     "f": 0.1,
+     "hasta": {
+      "s": 1,
+      "f": 0.5
+     }
+    },
+    {
+     "t": "COSTURA",
+     "parte": "costura",
+     "lado": "d",
+     "dy": -140,
+     "s": 1,
+     "f": 0.45,
+     "hasta": {
+      "s": 1,
+      "f": 0.8
+     }
+    },
+    {
+     "t": "VÁLVULA",
+     "parte": "valvulaExt",
+     "lado": "d",
+     "dy": -200,
+     "s": 1,
+     "f": 0.8
+    }
+   ],
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.05,
+     "g": 0.5
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.4
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.45,
+     "g": 0.4
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.8,
+     "g": 0.4
+    }
+   ],
+   "fuente": "Fuentes: RSC y Epic Sports · ilustración"
+  },
+  {
+   "say": "Y el reglamento lo mide todo: de sesenta y ocho a setenta centímetros… y de cuatrocientos diez a cuatrocientos cincuenta gramos.",
+   "giro": {
+    "a": 1.0,
+    "s": 0,
+    "f": 0,
+    "dur": 7,
+    "lineal": true
+   },
+   "cam": {
+    "az": 200,
+    "el": 10,
+    "dist": 0.9,
+    "mira": [
+     0,
+     0.6,
+     11
+    ]
+   },
+   "cam2": {
+    "az": 240,
+    "el": 16,
+    "dist": 0.8,
+    "mira": [
+     0,
+     0.6,
+     11
+    ]
+   },
+   "dato": {
+    "n": "68–70 CM · 410–450 G",
+    "l": "LEY 2 DEL REGLAMENTO",
+    "s": 0,
+    "f": 0.45,
+    "y": 330
+   },
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.45,
+     "g": 0.6
+    }
+   ],
+   "fuente": "Fuente: IFAB, Ley 2"
+  },
+  {
+   "say": "Ahora, desármalo. Debajo de la cubierta van capas de forro de tela, que le dan forma… y al centro, la cámara, de látex o de butilo, que guarda el aire.",
+   "abre": {
+    "a": 1,
+    "s": 0,
+    "f": 0.1,
+    "dur": 4.0,
+    "lineal": true
+   },
+   "cam": {
+    "az": 60,
+    "el": 8,
+    "dist": 1.7,
+    "mira": [
+     0,
+     0.66,
+     11
+    ]
+   },
+   "cam2": {
+    "az": 25,
+    "el": 12,
+    "dist": 1.6,
+    "mira": [
+     0,
+     0.74,
+     11
+    ]
+   },
+   "etiquetas": [
+    {
+     "t": "CUBIERTA · PU",
+     "parte": "cubierta",
+     "lado": "d",
+     "dy": -60,
+     "off": [
+      0.1,
+      0.06,
+      0
+     ],
+     "s": 1,
+     "f": 0.05
+    },
+    {
+     "t": "FORRO · TELA",
+     "parte": "forro2",
+     "lado": "i",
+     "dy": -40,
+     "off": [
+      -0.09,
+      0.03,
+      0
+     ],
+     "s": 1,
+     "f": 0.3
+    },
+    {
+     "t": "CÁMARA · LÁTEX O BUTILO",
+     "parte": "camara",
+     "lado": "d",
+     "dy": 40,
+     "off": [
+      0.08,
+      0.02,
+      0
+     ],
+     "s": 2,
+     "f": 0.2
+    }
+   ],
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.5
+    }
+   ],
+   "fuente": "Fuentes: RSC y Epic Sports · grosores exagerados para que se vean"
+  },
+  {
+   "say": "Y ese aire va a presión: de cero punto seis a uno punto uno atmósferas.",
+   "cam": {
+    "az": 10,
+    "el": 18,
+    "dist": 2.0,
+    "mira": [
+     0,
+     0.78,
+     11
+    ]
+   },
+   "cam2": {
+    "az": -20,
+    "el": 24,
+    "dist": 1.85,
+    "mira": [
+     0,
+     0.78,
+     11
+    ]
+   },
+   "resalta": [
+    "camara"
+   ],
+   "dato": {
+    "n": "0.6–1.1 ATM",
+    "l": "LEY 2 · AL NIVEL DEL MAR",
+    "s": 0,
+    "f": 0.4,
+    "y": 330
+   },
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.6
+    }
+   ],
+   "fuente": "Fuente: IFAB, Ley 2"
+  },
+  {
+   "say": "Ahora sí, vuelve a armarlo… y pégale.",
+   "abre": {
+    "a": 0,
+    "s": 0,
+    "f": 0,
+    "dur": 1.4
+   },
+   "regresa": {
+    "a": 0,
+    "s": 0,
+    "f": 0.3,
+    "dur": 1.0
+   },
+   "golpe": {
+    "de": 0,
+    "a": 0.47,
+    "s": 0,
+    "f": 0.5,
+    "dur": 2.4,
+    "lineal": true
+   },
+   "cam": {
+    "az": 100,
+    "el": 6,
+    "dist": 9.5,
+    "mira": [
+     0,
+     0.9,
+     12.4
+    ]
+   },
+   "cam2": {
+    "az": 85,
+    "el": 5,
+    "dist": 5.0,
+    "mira": [
+     0,
+     0.55,
+     11.6
+    ]
+   },
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "pasos",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ],
+   "fuente": "Simulación ilustrativa · balón genérico"
+  },
+  {
+   "say": "Pie y balón están juntos apenas entre nueve y doce milésimas de segundo… y en ese instante, el balón se aplasta.",
+   "golpe": {
+    "de": 0.47,
+    "a": 0.545,
+    "s": 0,
+    "f": 0,
+    "dur": 3.4,
+    "lineal": true
+   },
+   "lento": {
+    "s": 0,
+    "f": 0,
+    "t": "CÁMARA LENTA"
+   },
+   "dato": {
+    "n": "9–12 MS",
+    "l": "MEDICIÓN REAL",
+    "s": 0,
+    "f": 0.55,
+    "y": 330
+   },
+   "cam": {
+    "az": 62,
+    "el": 4,
+    "dist": 1.9,
+    "mira": [
+     0,
+     0.16,
+     11.08
+    ]
+   },
+   "cam2": {
+    "az": 78,
+    "el": 3,
+    "dist": 1.6,
+    "mira": [
+     0,
+     0.14,
+     10.98
+    ]
+   },
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.9
+    }
+   ],
+   "fuente": "Simulación ilustrativa · medición real: Shinkai 2009 y Nunome 2012"
+  },
+  {
+   "say": "Al recuperar su forma, sale disparado.",
+   "golpe": {
+    "a": 1,
+    "s": 0,
+    "f": 0,
+    "dur": 0.6
+   },
+   "vuelo": {
+    "a": 1,
+    "s": 0,
+    "f": 0.1,
+    "dur": 1.6,
+    "lineal": true
+   },
+   "cam": {
+    "az": 150,
+    "el": 8,
+    "dist": 3.0,
+    "mira": [
+     0,
+     0.3,
+     10.5
+    ],
+    "sigue": [
+     0,
+     0.2,
+     0
+    ]
+   },
+   "cam2": {
+    "az": 175,
+    "el": 6,
+    "dist": 4.0,
+    "mira": [
+     0,
+     0.3,
+     9
+    ],
+    "sigue": [
+     0,
+     0.3,
+     0
+    ]
+   },
+   "mus": "mayor",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.8
+    },
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0.95,
+     "g": 0.6
+    }
+   ],
+   "fuente": "Simulación ilustrativa · balón genérico",
+   "gap": 0.5
+  },
+  {
+   "say": "Paneles, forro, cámara y aire a presión: todo eso trabaja en unas cuantas milésimas de segundo, cada vez que le pegas.",
+   "jugador": 0,
+   "cam": {
+    "az": 20,
+    "el": 42,
+    "dist": 150,
+    "mira": [
+     0,
+     0,
+     30
+    ]
+   },
+   "cam2": {
+    "az": 12,
+    "el": 40,
+    "dist": 135,
+    "mira": [
+     0,
+     0,
+     26
+    ]
+   },
+   "mus": "mayor",
+   "sfx": [
+    {
+     "k": "estadio",
+     "s": 0,
+     "at": 0,
+     "g": 0.5
+    }
+   ],
+   "fuente": "Estadio original en 3D",
+   "corteCam": true
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Qué explicamos la próxima: el efecto de Roberto Carlos… o el fuera de lugar semiautomático?",
+   "mus": "mayor",
+   "q": [
+    "¿QUÉ EXPLICAMOS",
+    "LA PRÓXIMA?"
+   ]
+  }
+ ],
+ "post": "Este es el instante exacto en que le pegas a un balón… y se aplasta.\n\nPor fuera: paneles de poliuretano unidos con costuras. Por dentro: capas de forro de tela que le dan forma y una cámara de látex o butilo que guarda el aire. El reglamento lo mide todo: 68–70 cm, 410–450 g y 0.6–1.1 atmósferas.\n\nEn el golpe, pie y balón están juntos apenas entre 9 y 12 milésimas de segundo (medición con cámaras de 5,000 cuadros por segundo). La animación es una simulación ilustrativa.\n\n¿Qué explicamos la próxima: el efecto de Roberto Carlos o el fuera de lugar semiautomático?",
+ "hashtags": [
+  "#Futbol",
+  "#CienciaDelFutbol",
+  "#Balón"
+ ],
+ "redes_textos": {
+  "facebook": "Este es el instante exacto en que le pegas a un balón… y se aplasta.\n\nPor fuera: paneles de poliuretano unidos con costuras. Por dentro: capas de forro de tela que le dan forma y una cámara de látex o butilo que guarda el aire. El reglamento lo mide todo: 68–70 cm, 410–450 g y 0.6–1.1 atmósferas.\n\nEn el golpe, pie y balón están juntos apenas entre 9 y 12 milésimas de segundo (medición con cámaras de 5,000 cuadros por segundo). La animación es una simulación ilustrativa.\n\n¿Qué explicamos la próxima: el efecto de Roberto Carlos o el fuera de lugar semiautomático?\n\n#Futbol #CienciaDelFutbol #Balón",
+  "instagram": "Qué le pasa a un balón cuando le pegas: capas, presión y 9–12 milésimas de contacto. ¿Qué explicamos la próxima? #Futbol #CienciaDelFutbol #Balón",
+  "youtube": {
+   "titulo": "Qué le pasa al balón cuando le pegas #Shorts",
+   "descripcion": "Paneles, forro, cámara y aire a presión: así es un balón por dentro y así se aplasta en el golpe (9–12 ms de contacto). Animación ilustrativa.\n#Futbol #CienciaDelFutbol #Balón"
+  },
+  "tiktok": "Así se aplasta un balón cuando le pegas ⚽ ¿Qué explicamos la próxima? #futbol #cienciadelfutbol #balon"
+ },
+ "comentario_fijado": "Dato real: el contacto pie-balón dura entre 9 y 12 milésimas de segundo; se midió con cámaras de 5,000 cuadros por segundo. ¿Qué tema quieres en el siguiente episodio?",
+ "sources": [
+  "https://www.pubmed.gov/19276844/",
+  "https://ojs.ub.uni-konstanz.de/cpa/article/view/5153",
+  "https://www.theifab.com/laws/chapter/22/section/32",
+  "https://en.wikipedia.org/wiki/Ball_(association_football)",
+  "https://edu.rsc.org/download?ac=14978",
+  "https://store.epicsports.com/resources/ballconstruction.html"
+ ],
+ "nota": "Contacto 9–12 ms: Shinkai et al. 2009 (PubMed 19276844: 9.0 ± 0.4 ms, 11 jugadores, cámaras de 5000 Hz) y Nunome, Shinkai e Ikegami 2012 (ISBS: 'ranges between 9 and 12 ms', 'typically less than 10 ms', 5000 Hz). No se dice cuánto se aplasta en cm porque el 6.2 cm solo está en una fuente. Medidas, peso y presión: IFAB Ley 2. Cubierta de PU, forro de tela y cámara de látex o butilo: Wikipedia, RSC (Compound Interest) y Epic Sports. Rotulado: 'MEDICIÓN REAL' solo en el dato de 9–12 ms; todo lo animado lleva 'Simulación ilustrativa'."
+}

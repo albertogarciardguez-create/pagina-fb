@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-25-sf-ciencia-balon-golpe",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "tecnico/2026-12-25-sf-ciencia-balon-golpe.json",
+ "hora": "2026-12-25 13:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · La Ciencia del Fútbol 3D",
+ "serie": "La Ciencia del Fútbol",
+ "franquicia": "La Ciencia del Fútbol",
+ "personaje": "balón y futbolista genérico",
+ "tema": "Ep. 1 · Qué le pasa al balón cuando le pegas: paneles, forro, cámara, presión (Ley 2) y 9–12 ms de contacto",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 89,
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 15,
+  "comico_emocional_o_informativo": 14,
+  "interaccion": 9,
+  "audiovisual": 8,
+  "monetizable": 8
+ },
+ "costo": "$0 render · voz ElevenLabs si hay llave (respaldo edge)",
+ "experimento": "primer episodio de la serie autorizada; 65.7 s; publicación por Windsor a las 13:00"
+}
