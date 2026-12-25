@@ -1,0 +1,20 @@
+{
+ "id": "ejemplo-sf4-resultado-img",
+ "plantilla": "resultado",
+ "liga": "LALIGA · J17",
+ "local": "REAL MADRID",
+ "visita": "DEPORTIVO",
+ "cl": "#F2F1EB",
+ "cv": "#1E4FB0",
+ "gl": 3,
+ "gv": 0,
+ "estado": "FINAL",
+ "autores": {
+  "l": [
+   "Mbappé (2)"
+  ]
+ },
+ "nota": "El Madrid cierra 2026 <em>a 8 puntos</em> del Barça",
+ "proximo": "Getafe · 3 de enero",
+ "fuente": "Fuentes: Prensa Latina · El Gol Digital"
+}

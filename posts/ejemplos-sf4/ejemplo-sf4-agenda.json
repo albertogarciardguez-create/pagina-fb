@@ -1,0 +1,24 @@
+{
+ "id": "ejemplo-sf4-agenda",
+ "plantilla": "agenda",
+ "liga": "EJEMPLO DE DISEÑO",
+ "fecha": "SÁBADO 26 DE DICIEMBRE",
+ "items": [
+  {
+   "h": "6:30",
+   "partido": "EQUIPO A VS EQUIPO B",
+   "liga": "Premier League"
+  },
+  {
+   "h": "9:00",
+   "partido": "EQUIPO C VS EQUIPO D",
+   "liga": "Premier League"
+  },
+  {
+   "h": "11:30",
+   "partido": "EQUIPO E VS EQUIPO F",
+   "liga": "Premier League"
+  }
+ ],
+ "fuente": "Diseño de ejemplo: equipos y horas ficticios"
+}

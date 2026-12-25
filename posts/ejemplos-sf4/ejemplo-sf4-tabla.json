@@ -1,0 +1,22 @@
+{
+ "id": "ejemplo-sf4-tabla",
+ "plantilla": "tabla",
+ "liga": "LALIGA",
+ "titulo": "ASÍ CIERRA 2026",
+ "filas": [
+  {
+   "pos": 1,
+   "t": "BARCELONA",
+   "pts": 51,
+   "c": "#A50044",
+   "hl": true
+  },
+  {
+   "pos": 2,
+   "t": "REAL MADRID",
+   "pts": 43,
+   "c": "#F2F1EB"
+  }
+ ],
+ "fuente": "Fuentes: Prensa Latina · El Gol Digital · elDiario.es"
+}

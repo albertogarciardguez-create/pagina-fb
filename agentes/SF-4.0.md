@@ -1,0 +1,94 @@
+# Señor Fútbol 4.0 — Reestructuración estratégica (aprobada por Alberto el 25 dic 2026)
+
+> **Manda sobre todo lo anterior de Señor Fútbol** (SF 3.0, mascota presentadora, Deportivo La Cuota, PLAN 8 DIC en lo que toca a SF).
+> Filosofía: **informar rápido, diseñar excepcionalmente y publicar cuando el aficionado está buscando información.**
+> Prueba de **30 días: del 26 dic 2026 al 24 ene 2027.** Lo publicado antes no se borra: es la referencia para medir.
+
+## 1. Qué se suspende (desde el 26 dic)
+| Formato | Estado | Nota |
+|---|---|---|
+| Mascota presentadora (`plantilla: mascota`) | **Suspendido** | El logo sigue como marca de la página; no aparece en gráficas ni videos nuevos |
+| Deportivo La Cuota (2D «personas», elenco `la-cuota`) | **Suspendido** | Historias de barrio y ficción |
+| Leyendas del Tri en 2D (personajes animados) | **Suspendido** | Las historias reales vuelven solo si se ligan a la actualidad y en la plantilla `deportivo` (sin personajes) |
+| Gráficas de humor SF 3.0 (`build_post.py` estilo editorial con mascota) | **Suspendido** | Las sustituye `engine/build_sf4.py` |
+| Juegos con personajes (cuadrícula, once, trayectoria) | **Suspendido** | |
+| Documental dominical 2.5D con personajes | **Pausado** | Vuelve como análisis horizontal sin personajes cuando exista la plantilla horizontal |
+| **La Ciencia del Fútbol 3D** | **Se queda dentro del 10 %** (decisión de Alberto, 25 dic) | No es diaria: máx. 2–3 por semana y, cuando se pueda, ligada a algo de la jornada (un penal fallado, un gol de tiro libre, el VAR del día) |
+
+Las piezas que ya estaban programadas para el 25 dic salen igual (decisión de Alberto).
+
+## 2. Mezcla de la prueba de 30 días
+**Por formato (recursos):** 50 % imágenes informativas y resultados · 40 % videos cortos de actualidad · 10 % videos horizontales de análisis.
+**Por tema:** 35 % resultados y noticias de partidos importantes · 25 % actualidad y fichajes · 20 % estadísticas y comparativas · 10 % análisis y debate · 10 % curiosidades e historias reales ligadas a la actualidad.
+
+**Competencias, en orden:** Liga MX · Champions League · LaLiga · Premier League · Serie A · Bundesliga · Ligue 1 · Copa Libertadores · Selección Mexicana · torneos internacionales de selecciones · Liga MX Femenil · mexicanos en el extranjero. Cada día se eligen los partidos con más interés para el aficionado mexicano (México, Real Madrid/Barcelona, clásicos, mexicanos en Europa, FC Juárez).
+
+## 3. Calendario diario (hora de Ciudad Juárez; se ajusta cada semana con datos)
+| Hora | Pieza | Formato |
+|---|---|---|
+| 07:00 | Agenda futbolística del día | Imagen `agenda` |
+| 09:00 | Noticia internacional | Imagen `ultima` / `fichaje` |
+| 12:00 | Estadística o comparativa | Imagen `comparativa` / `tabla` / `destacado`, o video |
+| 13:00 | La Ciencia del Fútbol (solo los días que toque, máx. 2–3 por semana) | Video 3D |
+| 14:00 | Actualidad deportiva | Video corto `deportivo` (20–45 s) |
+| 17:00 | Noticias y previas de los partidos de la noche | Imagen o video |
+| Al terminar cada partido prioritario | Resultado final | Imagen `resultado` + video corto si el partido lo amerita |
+| 21:30–23:00 | **EL FÚTBOL DEL DÍA — Señor Fútbol** | Video 45–90 s |
+
+- Mínimo 60 min entre piezas que no sean resultados. Windsor permite hasta 30 publicaciones al día.
+- Sin partidos relevantes: noticias confirmadas, fichajes, estadísticas o la agenda que viene. **Nunca relleno.**
+- Si una hora ya pasó o faltan menos de 25 min, la pieza pasa a la siguiente media hora libre o no se hace.
+
+## 4. Cobertura de partidos (antes, durante y después)
+- **Antes:** horario, alineaciones confirmadas (solo cuando el club o la liga las publique), antecedentes, jugadores clave, estadística y diseño del enfrentamiento.
+- **Durante:** marcador, goles, expulsiones y medio tiempo. **Límite real:** los agentes corren en horarios fijos (06:07, 15:37 y 21:03), así que «durante» solo se cubre si una corrida cae con el partido en juego. Para un partido de máxima prioridad (clásico, final, México, liguilla) el agente de la mañana puede crear UNA corrida extra de una sola vez al final del partido (create_trigger con `run_once_at`); nada más.
+- **Después:** resultado final, autores de los goles, jugador destacado (si no hay reconocimiento oficial, decir «selección editorial de Señor Fútbol»), estadística, consecuencia en la tabla, próximo partido y una pregunta concreta. Se publica en cuanto una fuente confiable confirma el resultado.
+
+## 5. Plantillas
+### Gráficas 1080×1350 — `engine/build_sf4.py` (nuevo, 25 dic)
+`resultado` · `medio_tiempo` · `gol` · `ultima` · `fichaje` · `alineacion` · `tabla` · `destacado` · `comparativa` · `agenda`. Esquema en el docstring; ejemplos en `posts/ejemplos-sf4/`. Negro #0B0D10, verde lima #C4F52B, blanco cálido #F2F1EB, rojo #FF3B30 solo para ÚLTIMA HORA/EN VIVO/GOL; Bebas Neue en titulares y números. Colores de los clubes solo como barras o bloques. **Sin mascota, sin escudos, sin logos.**
+Archivos: `posts/AAAA-MM-DD-sf4-<HHMM>-<tema>.json` → `python3 engine/build_sf4.py <json>` → `salida/<id>/<id>.jpg` y copia en `docs/tarjetas/` (liga raw para Windsor).
+
+### Video vertical 1080×1920 — plantilla `deportivo` (`engine/deportivo.html`, motor diorama)
+`"plantilla": "deportivo"`, `"mus": "deportivo"` (pulso original de 124 bpm), `"liga"`, `"colores"` [c1, c2] de los equipos. Escena: `say`, `resalta`, `chip` {t, s, at, rojo}, `colores`, `golpes`, `fuente` y `graf` [{k, s/at o r, hasta, ya}]:
+`marcador` {local, visita, cl, cv, gl, gv, min, goles [{lado l|v, s, at}] (el gol suma y truena «¡GOL!»), autores {l, v}} · `titular` {t (\n), hl [renglones en lima], sub} · `dato` {n, l, cuenta, pre, suf} · `barras` {titulo, items [{t, v, c}], base} · `versus` {l, r, filas [{label, l, r, mejor}]} · `tabla` {titulo, filas [{pos, t, pts, hl, c}]} · `lista` {titulo, items [{a, t, c}]} (goles con minuto, agenda con hora). Cierre `"tipo": "cierre"` con `q` [2 líneas] y `opts` [2]. Ejemplo: `diorama/ejemplo-sf4-resultado.json`.
+**Estructura obligatoria:** 0–3 s titular impactante y resultado (gancho escrito en el cuadro 0) · 3–10 s contexto · 10–25 s goles, protagonistas y estadísticas · 25–35 s impacto (tabla, consecuencia) · cierre con pregunta futbolística concreta. 20–45 s; «El Fútbol del Día» 45–90 s.
+Remotion: no hace falta por ahora; esta plantilla hace lo mismo (JSON → video) y se renderiza gratis en GitHub Actions. Si algún día se cambia, ojo con su licencia para empresas.
+
+### Fotografías
+**Sin fotos por ahora** (decisión de Alberto, 25 dic): el proyecto no tiene licencia. Cuando la haya, se agrega un campo `foto` a las plantillas. Nunca fotos, capturas ni clips de transmisiones sin derechos.
+
+## 6. Voz
+`"tts": "edge", "edge_voz": "es-MX-JorgeNeural"` en todo. ElevenLabs solo en «El Fútbol del Día» y dentro del tope de 45 videos al mes (`"tts": "elevenlabs", "tts_respaldo": "edge"`). Hoy GitHub no tiene la llave de ElevenLabs: sale con Jorge y el estado trae `aviso`.
+
+## 7. Verificación (cada pieza)
+1. Fuentes confiables y oficiales: sitio de la liga o del club, ESPN, TUDN, Mediotiempo, Récord, Claro Sports, Marca, AS, Mundo Deportivo, BBC, Reuters, AP, EFE, The Athletic, UEFA.com, OneFootball (solo como guía de marcador; el dato se confirma en otra fuente).
+2. Estado real del partido (terminado, en juego, suspendido) y la fecha de la nota (los buscadores traen la del año pasado).
+3. Nombres, marcador, minutos y cifras **con 2 fuentes**. Si no coinciden, no se usa.
+4. Rumor ≠ noticia: un rumor no va como titular; si se menciona, dice «se reporta», quién lo reporta y lo que falta confirmar.
+5. Diseño → voz (si aplica) → control de calidad → publicación por Windsor → registro.
+Si una fuente o integración no está disponible, se dice. **Nunca se inventa información ni se simula una publicación.**
+
+**Calidad (≥ 85 publica; 70–84 mejora; < 70 no sale):** gancho 20 · actualidad y rapidez 20 · exactitud verificada 15 · valor informativo 15 · conversación 10 · calidad visual 10 · monetizable 10.
+**RETÉN** (J = «Retenido: revisión de Alberto»): acusaciones, lesiones graves o fallecimientos, temas legales, dopaje sin confirmación del club, patrocinios y derechos dudosos.
+
+## 8. Plataformas
+- **Facebook:** todo (gráficas, Reels, estadísticas, debates) por Windsor (`facebook_organic_create_photo_post` / `_video_post`, cuenta 325163200942174) mientras la app de Meta no esté «En vivo».
+- **TikTok:** videos dinámicos, resultados, comparativas y resúmenes; los sube Alberto con el texto del mensaje final (no hay publicación automática).
+- **YouTube Shorts:** resultados grandes, noticias y análisis breves (`redes_textos.youtube`).
+- **YouTube horizontal:** análisis de jornada, rivalidades, fichajes y documentales de 8–10 min **sin personajes** (pendiente: plantilla horizontal).
+Cada red con su propio texto (`redes_textos`): primera línea = el dato; una pregunta concreta; 3–5 hashtags del tema; nunca pedir likes ni #fyp.
+
+## 9. Benchmark (referencias, nunca copia)
+Somos Invictos (noticias, resultados y estadísticas) · 433 (tendencias y cultura) · B/R Football (calidad gráfica) · ESPN FC (comparativas y debate) · OneFootball (marcadores y alineaciones) · Juanfutbol (lenguaje cercano) · MedioTiempo (fútbol mexicano) · Bolavip (fichajes).
+- **Diario (gratis):** revisar titulares de sus sitios web (WebSearch/WebFetch) para detectar los temas del día. Desde la nube no se pueden leer sus métricas de Facebook/Instagram/TikTok: no se inventan.
+- **Semanal (viernes, Radar):** vidIQ con tope de 10 créditos para ver publicaciones destacadas de esas cuentas (temas, diseño, duración, horarios). Se toma la estructura, nunca textos, diseños, videos ni identidad visual.
+
+## 10. Indicadores y tablero semanal (domingo, `agentes/sf-control/semana-<fecha>.md`)
+Seguidores nuevos · alcance · reproducciones · comentarios · reacciones · compartidos · retención (s promedio) · mejores horarios · 5 mejores y 5 peores · costo y créditos · estado de monetización (Panel). **Comparación contra los 30 días anteriores de SF 3.0** (línea base abajo). Pruebas de una variable a la vez (formato, titular, hora o duración); escalar lo que funciona, ajustar o suspender lo que no, nunca por una sola pieza.
+
+### Línea base SF 3.0 (Windsor, 25 dic 2026)
+- Reels de los últimos 14 días: **mediana 262 reproducciones**; dos picos (El Matador 6,704; Once ideal 6,013) y el resto 200–350.
+- Personas alcanzadas por día: 564 (24 dic), 776 (23 dic), 846 (22 dic), 10,777 (21 dic, por los dos picos), 1,454 (20 dic).
+- Seguidores: 1,624 (25 dic). +10 en la última semana.
+- El domingo 27 dic el agente completa la línea base de 30 días (26 nov–25 dic) con Windsor.

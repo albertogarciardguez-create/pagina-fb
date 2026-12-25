@@ -262,6 +262,23 @@ def mezcla(story, out, raw, timing):
                     nota(b * bt, f, 0.07, 0.3, (1, .4, .15))
             nota(b * bt, mel[b % 16], 0.11, 0.32, (1, .25, .1)); nota((b + 0.5) * bt, mel[(b * 3 + 5) % 16] if b % 4 == 3 else 0, 0.08, 0.22, (1, .25))
         capas["comedia"] = com
+    if any(sc.get("mus") == "deportivo" for sc in story["scenes"]):  # pulso deportivo original, 124 bpm: bombo, palmada, hi-hat y bajo (SF 4.0)
+        dep = np.zeros(N); bt = 60 / 124; kb = bombo(); nz = rng.standard_normal(int(0.25 * SR))
+        def pega(at, x, gn):
+            i0 = int(at * SR); i1 = min(N, i0 + len(x))
+            if 0 <= i0 < N:
+                dep[i0:i1] += x[:i1 - i0] * gn
+        palm = lp(nz, 0.25) * np.exp(-np.arange(len(nz)) / SR / 0.05); hat = (nz - lp(nz, 0.4))[:int(0.06 * SR)] * np.exp(-np.arange(int(0.06 * SR)) / SR / 0.012)
+        raiz = [55.0, 55.0, 43.65, 49.0]
+        for b in range(int(total / bt) + 1):
+            pega(b * bt, kb, 1.0)
+            if b % 2 == 1:
+                pega(b * bt, palm, 0.55)
+            for h in (0, 0.5):
+                pega((b + h) * bt, hat, 0.35 if h else 0.2)
+            f = raiz[(b // 4) % 4]; n = int(bt * 0.45 * SR); y = np.arange(n) / SR
+            pega((b + 0.5) * bt, _tono(f * 2, y, 0, (1, .6, .35, .2)) * np.exp(-y / 0.12), 0.5)
+        capas["deportivo"] = dep
     if any(sc.get("mus") == "cumbia" for sc in story["scenes"]):  # cumbia original generada: güira, congas, bajo, acordeón y trompetas
         com = np.zeros(N); bt = 60 / story.get("bpm", 104)
         bajo = [[65.41, 98.0, 82.41], [87.31, 130.81, 110.0], [98.0, 146.83, 123.47], [65.41, 98.0, 82.41]]
@@ -342,6 +359,8 @@ def mezcla(story, out, raw, timing):
             add("whoosh", cuts[i] - 0.3)
         elif i > 0 and story.get("plantilla") == "mascota":
             add("whoosh", cuts[i] - 0.18, 0.9); add("pop", cuts[i] + 0.1, 0.9)
+        elif i > 0 and story.get("plantilla") == "deportivo":
+            add("whoosh", cuts[i] - 0.12, 0.8)
         elif i > 0 and story.get("plantilla") == "toon":
             add("whoosh", cuts[i] - 0.12, 0.35)
         elif i > 0 and story.get("plantilla") == "cine25d":
@@ -531,7 +550,7 @@ def revision(pg, story, timing, out):
     d = ImageDraw.Draw(hoja)
     for i, sc in enumerate(story["scenes"]):
         fin = cuts[i + 1] if i + 1 < len(cuts) else total
-        t = total - 0.4 if sc.get("tipo") == "cierre" else (cuts[i] + 0.85 * (fin - cuts[i])) if sc.get("tipo") == "recorte" or story.get("plantilla") in ("iso", "explica") else min(fin - 0.35, max([cuts[i] + 0.8] + [x + 0.7 for x in ev[i]["titles"]] + ([ev[i]["dial"] + 2.3] if "dial" in ev[i] else [])))
+        t = total - 0.4 if sc.get("tipo") == "cierre" else (cuts[i] + 0.85 * (fin - cuts[i])) if sc.get("tipo") == "recorte" or story.get("plantilla") in ("iso", "explica", "deportivo") else min(fin - 0.35, max([cuts[i] + 0.8] + [x + 0.7 for x in ev[i]["titles"]] + ([ev[i]["dial"] + 2.3] if "dial" in ev[i] else [])))
         im = Image.open(io.BytesIO(cuadro(pg, t))).resize((tw, th))
         dd = ImageDraw.Draw(im)  # zona segura: 250 px abajo y 150 px a la derecha (botones de TikTok/Reels)
         if not hz:

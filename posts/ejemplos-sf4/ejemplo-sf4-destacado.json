@@ -1,0 +1,24 @@
+{
+ "id": "ejemplo-sf4-destacado",
+ "plantilla": "destacado",
+ "liga": "EJEMPLO DE DISEÑO",
+ "nombre": "NOMBRE DEL JUGADOR",
+ "equipo": "EQUIPO",
+ "c": "#C4F52B",
+ "partido": "vs RIVAL",
+ "stats": [
+  {
+   "n": "2",
+   "l": "GOLES"
+  },
+  {
+   "n": "1",
+   "l": "ASISTENCIA"
+  },
+  {
+   "n": "90'",
+   "l": "MINUTOS"
+  }
+ ],
+ "fuente": "Diseño de ejemplo"
+}

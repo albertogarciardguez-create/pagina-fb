@@ -1,0 +1,28 @@
+{
+ "id": "ejemplo-sf4-comparativa",
+ "plantilla": "comparativa",
+ "liga": "LALIGA",
+ "titulo": "BARÇA VS MADRID EN 2026",
+ "l": {
+  "t": "BARCELONA",
+  "c": "#A50044"
+ },
+ "r": {
+  "t": "REAL MADRID",
+  "c": "#F2F1EB"
+ },
+ "filas": [
+  {
+   "label": "Puntos",
+   "l": 51,
+   "r": 43,
+   "mejor": "l"
+  },
+  {
+   "label": "Último partido del año",
+   "l": "3-0",
+   "r": "3-0"
+  }
+ ],
+ "fuente": "Fuentes: Prensa Latina · El Gol Digital"
+}
