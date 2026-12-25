@@ -1,0 +1,567 @@
+{
+ "id": "2026-12-25-ir-regalo-o-momento",
+ "titulo": "Por qué la emoción de un regalo se acaba (y la de un viaje no)",
+ "categoria": "Psicología de todos los días",
+ "persona": "ella",
+ "edge_voz": "es-MX-DaliaNeural",
+ "rate": "+10%",
+ "edge_tono": "+0Hz",
+ "cola": 1.2,
+ "scenes": [
+  {
+   "say": "El regalo que hoy te emociona… en unas semanas ya ni lo vas a notar.",
+   "fondo": [
+    "#F2F1EB",
+    "#FFD9BF"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.4,
+     "t": "¿Por qué la\nemoción se acaba?",
+     "x": 540,
+     "y": -1310,
+     "tam": 96,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    },
+    {
+     "k": "regalos",
+     "r": -0.2,
+     "x": 740,
+     "y": -330,
+     "cajas": 8,
+     "por": 4,
+     "sep": 100
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "feliz",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "preocupado",
+     "yaw": 0.8,
+     "p": "notar",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "notar",
+     "d": -0.1
+    }
+   ]
+  },
+  {
+   "say": "Pasa con casi todo lo que compramos: la emoción empieza arriba… y baja rápido.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "curva",
+     "r": 0,
+     "x": 540,
+     "y": -560,
+     "w": 440,
+     "h": 380,
+     "pts": [
+      10,
+      7,
+      5,
+      3.6,
+      3,
+      2.7
+     ],
+     "min": 0,
+     "max": 11,
+     "meta": 10,
+     "tm": "EL DÍA 1",
+     "tn": "↓",
+     "p": "compramos",
+     "d": -0.2
+    },
+    {
+     "k": "cartel",
+     "t": "LAS COSAS",
+     "l": "LA EMOCIÓN DE ESTRENAR",
+     "x": 720,
+     "y": -1260,
+     "w": 500,
+     "h": 190,
+     "tam": 92,
+     "tl": 24,
+     "c": "#444444",
+     "r": 0.1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "preocupado",
+     "yaw": 0.8,
+     "p": "rápido",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Ilustración · Fuente: Cornell Chronicle",
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.2
+    }
+   ]
+  },
+  {
+   "say": "Con las experiencias pasa al revés: un viaje, una comida, una tarde con alguien.",
+   "fondo": [
+    "#FFE3C9",
+    "#FFB57F"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "playa",
+     "r": -0.1,
+     "x": 740,
+     "y": -1080,
+     "esc": 0.85,
+     "rot": -0.06
+    },
+    {
+     "k": "nube",
+     "r": 0.4,
+     "x": 740,
+     "y": -560,
+     "w": 560,
+     "h": 330,
+     "t": "UNA TARDE\nCON ALGUIEN",
+     "p": "tarde",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre_der",
+     "cara": "feliz",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "alguien",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Ilustración",
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "viaje",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "tarde",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "El psicólogo Thomas Gilovich, de Cornell, lo estudió: la satisfacción de una experiencia empieza alta… y sigue creciendo.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "curva",
+     "r": 0,
+     "x": 540,
+     "y": -560,
+     "w": 440,
+     "h": 380,
+     "pts": [
+      7,
+      7.6,
+      8.3,
+      9,
+      9.6,
+      10.2
+     ],
+     "min": 0,
+     "max": 11,
+     "meta": 7,
+     "tm": "EL DÍA 1",
+     "tn": "↑",
+     "p": "satisfacción",
+     "d": -0.2
+    },
+    {
+     "k": "cartel",
+     "t": "LAS EXPERIENCIAS",
+     "l": "ESTUDIOS DE THOMAS GILOVICH",
+     "x": 700,
+     "y": -1260,
+     "w": 560,
+     "h": 190,
+     "tam": 80,
+     "tl": 24,
+     "c": "#2E9E5F",
+     "r": 0.1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "creciendo",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Fuentes: Cornell Chronicle y Universidad de Colorado",
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.2
+    },
+    {
+     "k": "pop",
+     "p": "creciendo",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "¿Por qué? Porque una experiencia se vuelve recuerdo… y el recuerdo se vuelve parte de quién eres.",
+   "fondo": [
+    "#1D1D1D",
+    "#3A2A20"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "nube",
+     "r": 0,
+     "x": 720,
+     "y": -1000,
+     "w": 620,
+     "h": 420,
+     "l": "25 DIC",
+     "a": "¿Te acuerdas?",
+     "b": "¡Cómo no!",
+     "p": "recuerdo",
+     "d": -0.2,
+     "bAt": {
+      "p": "quién",
+      "d": 0
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "g": "pecho",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "eres",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Fuente: Universidad de Colorado (Van Boven y Gilovich, 2003)",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ]
+  },
+  {
+   "say": "Y además, no se compara: siempre habrá una tele más grande que la tuya… pero tu recuerdo es solo tuyo.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "TELE: 50\"",
+     "l": "LA DEL VECINO: 75\"",
+     "x": 720,
+     "y": -1250,
+     "w": 520,
+     "h": 200,
+     "tam": 92,
+     "tl": 26,
+     "c": "#D8392B",
+     "r": 0.1
+    },
+    {
+     "k": "marcax",
+     "x": 900,
+     "y": -1020,
+     "tipo": "no",
+     "p": "grande",
+     "d": 0
+    },
+    {
+     "k": "cartel",
+     "t": "TU RECUERDO",
+     "l": "NO TIENE COMPARACIÓN",
+     "x": 720,
+     "y": -760,
+     "w": 520,
+     "h": 200,
+     "tam": 88,
+     "tl": 24,
+     "c": "#2E9E5F",
+     "p": "recuerdo",
+     "d": -0.3
+    },
+    {
+     "k": "marcax",
+     "x": 900,
+     "y": -540,
+     "tipo": "ok",
+     "p": "tuyo",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "para",
+     "cara": "picaro",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "tuyo",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Fuente: Cornell Chronicle (Gilovich)",
+   "sfx": [
+    {
+     "k": "golpe",
+     "p": "grande",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "tuyo",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Así que hoy, además de cosas, regala tiempo. Y tú: ¿qué recuerdas más, un regalo… o un momento?",
+   "fondo": [
+    "#FFE3C9",
+    "#FF6D19"
+   ],
+   "x": 200,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0,
+     "t": "¿Un regalo…\no un momento?",
+     "x": 540,
+     "y": -1310,
+     "tam": 100,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1
+    },
+    {
+     "k": "regalos",
+     "r": 0.1,
+     "x": 760,
+     "y": -420,
+     "cajas": 4,
+     "por": 4,
+     "sep": 100
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "feliz",
+     "yaw": 0.1,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre",
+     "cara": "enfasis",
+     "yaw": 0.3,
+     "p": "momento",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "momento",
+     "d": 0
+    }
+   ],
+   "marca": true,
+   "rayos": true
+  }
+ ],
+ "hashtags": [
+  "#Psicologia",
+  "#Felicidad",
+  "#Navidad"
+ ],
+ "sources": [
+  "https://news.cornell.edu/stories/2010/03/study-shows-experiences-are-better-possessions",
+  "https://www.colorado.edu/today/2003/12/09/experiences-make-people-happier-material-goods-says-cu-prof"
+ ],
+ "post": "El regalo que hoy te emociona… en unas semanas ya ni lo vas a notar.\n\nEl psicólogo Thomas Gilovich, de la Universidad Cornell, lleva años estudiándolo: la satisfacción por las cosas que compramos empieza alta y baja rápido, mientras que la de las experiencias (un viaje, una comida, una tarde con alguien) empieza alta y sigue creciendo.\n\n¿Por qué? Las experiencias se vuelven recuerdos y parte de quiénes somos, y son difíciles de comparar: siempre habrá una tele más grande que la tuya, pero tu recuerdo es solo tuyo. Así lo reportaron Leaf Van Boven y Gilovich en el Journal of Personality and Social Psychology (2003) y Gilovich y Travis Carter (2010).\n\n¿Qué recuerdas más: un regalo o un momento?\n\nFuentes: Cornell Chronicle y Universidad de Colorado. Voz generada con IA.\n\n#Psicologia #Felicidad #Navidad",
+ "redes_textos": {
+  "tiktok": "La emoción del regalo se acaba; la de un viaje crece. Lo estudió Thomas Gilovich (Cornell). ¿Qué recuerdas más? #Psicologia #Felicidad #Navidad",
+  "youtube": {
+   "titulo": "¿Por qué la emoción de un regalo se acaba y la de un viaje no? #Shorts",
+   "descripcion": "Según los estudios de Thomas Gilovich (Cornell), la satisfacción por las cosas baja rápido y la de las experiencias sigue creciendo: se vuelven recuerdos y no se comparan.\n\nFuentes: Cornell Chronicle, Universidad de Colorado. Voz generada con IA.\n\n#Psicologia #Felicidad #Navidad"
+  }
+ },
+ "nota": "Curvas ilustrativas (sin valores). Cornell 2010: experiences 'start high and keep growing', material 'trails off rather quickly'; 'inherently less comparative'. Colorado 2003: identidad, reinterpretación positiva, relaciones."
+}

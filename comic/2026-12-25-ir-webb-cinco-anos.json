@@ -1,0 +1,927 @@
+{
+ "id": "2026-12-25-ir-webb-cinco-anos",
+ "titulo": "El telescopio que despegó en Navidad: 5 años del James Webb",
+ "categoria": "Historias que parecen inventadas",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+12%",
+ "edge_tono": "-6Hz",
+ "cola": 1.4,
+ "scenes": [
+  {
+   "say": "Hace cinco años, en Navidad, despegó un telescopio de casi diez mil millones de dólares.",
+   "fondo": [
+    "#16203F",
+    "#2B3A70"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.4,
+     "t": "Navidad,\n2021.",
+     "x": 540,
+     "y": -1330,
+     "tam": 118,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    },
+    {
+     "k": "cohete",
+     "r": -0.3,
+     "x": 760,
+     "y": -120,
+     "esc": 0.95,
+     "sube": {
+      "p": "despegó",
+      "d": 0
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "sorpresa",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "dólares",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Recreación ilustrada · Fuente: Planetary Society (NASA)",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "despegó",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Y si algo salía mal allá arriba… nadie podría ir a arreglarlo.",
+   "fondo": [
+    "#0E1430",
+    "#1E2A5A"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "webb",
+     "r": 0,
+     "x": 730,
+     "y": -960,
+     "esc": 1.25,
+     "plegado": true
+    },
+    {
+     "k": "sello",
+     "t": "SIN\nREPARACIÓN",
+     "x": 760,
+     "y": -1330,
+     "tam": 74,
+     "p": "nadie",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "para",
+     "cara": "preocupado",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "serio",
+     "yaw": 0.8,
+     "p": "arreglarlo",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Fuente: Planetary Society",
+   "sfx": [
+    {
+     "k": "golpe",
+     "p": "nadie",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Iba a un millón y medio de kilómetros: casi cuatro veces más lejos que la Luna.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "1.5 MILLONES",
+     "l": "DE KILÓMETROS DE LA TIERRA",
+     "x": 720,
+     "y": -1250,
+     "w": 600,
+     "h": 220,
+     "tam": 100,
+     "tl": 26,
+     "c": "#FF6D19",
+     "p": "millón",
+     "d": -0.3
+    },
+    {
+     "k": "cartel",
+     "t": "≈ 4 × LUNA",
+     "l": "LA LUNA ESTÁ A ~384,000 KM",
+     "x": 720,
+     "y": -880,
+     "w": 540,
+     "h": 210,
+     "tam": 96,
+     "tl": 24,
+     "c": "#2E4B8F",
+     "p": "Luna",
+     "d": -0.4
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "Luna",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Fuentes: Space.com y Planetary Society",
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.2
+    },
+    {
+     "k": "pop",
+     "p": "Luna",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "El problema: era demasiado grande para cualquier cohete. Tuvo que viajar doblado, como un origami.",
+   "fondo": [
+    "#0E1430",
+    "#1E2A5A"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "webb",
+     "r": 0,
+     "x": 730,
+     "y": -960,
+     "esc": 1.25,
+     "plegado": true,
+     "t": "DOBLADO PARA EL VIAJE"
+    },
+    {
+     "k": "cartel",
+     "t": "ORIGAMI",
+     "l": "DEMASIADO GRANDE PARA EL COHETE",
+     "x": 720,
+     "y": -1330,
+     "w": 560,
+     "h": 190,
+     "tam": 96,
+     "tl": 22,
+     "c": "#FF6D19",
+     "p": "doblado",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "ancho",
+     "cara": "duda",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "junta",
+     "cara": "picaro",
+     "yaw": 0.8,
+     "p": "origami",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Recreación ilustrada · Fuente: Planetary Society",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ]
+  },
+  {
+   "say": "Para abrirse tenía trescientos cuarenta y cuatro puntos críticos. Si uno solo fallaba… la misión podía perderse.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8C9B5"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "numero",
+     "x": 690,
+     "y": -1150,
+     "v": 344,
+     "tam": 250,
+     "l": "PUNTOS DE FALLA",
+     "c": "#D8392B",
+     "p": "trescientos",
+     "d": -0.2
+    },
+    {
+     "k": "marcax",
+     "x": 760,
+     "y": -760,
+     "tipo": "no",
+     "p": "perderse",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "preocupado",
+     "yaw": 0.8,
+     "p": "fallaba",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Fuentes: NASA vía Space.com y National Geographic",
+   "sfx": [
+    {
+     "k": "tambor",
+     "p": "trescientos",
+     "d": 0
+    },
+    {
+     "k": "golpe",
+     "p": "perderse",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Pero lo increíble no era el riesgo… era lo que iba a ver.",
+   "fondo": [
+    "#111111",
+    "#2A2A2A"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0,
+     "t": "Lo que\niba a ver…",
+     "x": 540,
+     "y": -1300,
+     "tam": 120,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    },
+    {
+     "k": "galaxia",
+     "r": 0.2,
+     "x": 740,
+     "y": -820,
+     "esc": 0.45,
+     "l": "?"
+    }
+   ],
+   "gestos": [
+    {
+     "g": "piensa",
+     "cara": "picaro",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "camara",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "ver",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ]
+  },
+  {
+   "say": "Antes, tenía que abrirse. Primero desplegó un parasol de cinco capas, casi del tamaño de una cancha de tenis.",
+   "fondo": [
+    "#0E1430",
+    "#1E2A5A"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "webb",
+     "r": 0,
+     "x": 730,
+     "y": -960,
+     "esc": 1.25,
+     "plegado": true,
+     "parasol": {
+      "p": "desplegó",
+      "d": 0
+     },
+     "t": "PARASOL: 5 CAPAS"
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre_der",
+     "cara": "sorpresa",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "tenis",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Recreación · Fuentes: National Geographic y Planetary Society",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "p": "desplegó",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Y el ocho de enero abrió las alas de su espejo: dieciocho hexágonos. En la NASA, alivio total.",
+   "fondo": [
+    "#0E1430",
+    "#1E2A5A"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "webb",
+     "r": 0,
+     "x": 730,
+     "y": -960,
+     "esc": 1.25,
+     "plegado": true,
+     "parasol": {
+      "r": -9
+     },
+     "alas": {
+      "p": "alas",
+      "d": 0
+     },
+     "brilla": true,
+     "t": "8 DE ENERO DE 2022"
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "alivio",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Recreación · Fuentes: National Geographic y Planetary Society",
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "alas",
+     "d": 0.4
+    },
+    {
+     "k": "tambor",
+     "p": "alivio",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Su espejo junta seis veces más luz que el del Hubble. Y la luz, aunque es rapidísima, tarda en llegar.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "barra",
+     "x": 600,
+     "w": 170,
+     "h": 110,
+     "v": 1,
+     "uni": "×",
+     "l": "HUBBLE",
+     "c": "#444444",
+     "tn": 80,
+     "tx": 50,
+     "p": "Hubble",
+     "d": -0.3
+    },
+    {
+     "k": "barra",
+     "x": 830,
+     "w": 170,
+     "h": 560,
+     "v": 6,
+     "uni": "×",
+     "l": "WEBB",
+     "c": "#F2B632",
+     "tn": 80,
+     "tx": 50,
+     "p": "seis",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "seis",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Fuente: Planetary Society",
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "seis",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Por eso, mirar muy lejos en el espacio… es mirar al pasado.",
+   "fondo": [
+    "#0A0F24",
+    "#1B2550"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "galaxia",
+     "r": 0,
+     "x": 760,
+     "y": -950,
+     "esc": 0.55,
+     "l": "LEJOS = PASADO"
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_arriba",
+     "cara": "sorpresa",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "pasado",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Ilustración",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ]
+  },
+  {
+   "say": "En dos mil veinticuatro, Webb confirmó una galaxia de cuando el universo tenía apenas doscientos noventa millones de años.",
+   "fondo": [
+    "#0A0F24",
+    "#1B2550"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "galaxia",
+     "r": 0,
+     "x": 720,
+     "y": -1000,
+     "esc": 1.05,
+     "zoom": {
+      "p": "galaxia",
+      "d": -0.2
+     },
+     "l": "JADES-GS-z14-0 · 2024"
+    },
+    {
+     "k": "cartel",
+     "t": "290 MILLONES",
+     "l": "DE AÑOS TENÍA EL UNIVERSO",
+     "x": 720,
+     "y": -520,
+     "w": 600,
+     "h": 210,
+     "tam": 96,
+     "tl": 24,
+     "c": "#FF6D19",
+     "p": "noventa",
+     "d": -0.4
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "sorpresa",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "noventa",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Ilustración · Fuentes: ESA y CBS News",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "p": "galaxia",
+     "d": 0
+    },
+    {
+     "k": "tambor",
+     "p": "noventa",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Es luz que salió mucho antes de que existieran el Sol… y la Tierra.",
+   "fondo": [
+    "#0A0F24",
+    "#1B2550"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "galaxia",
+     "r": -9,
+     "x": 720,
+     "y": -1000,
+     "esc": 1.05
+    },
+    {
+     "k": "sello",
+     "t": "ANTES DEL SOL\nY LA TIERRA",
+     "x": 760,
+     "y": -560,
+     "tam": 66,
+     "c": "#FF6D19",
+     "p": "Tierra",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "pecho",
+     "cara": "sorpresa",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre",
+     "cara": "serio",
+     "yaw": 0.8,
+     "p": "Tierra",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Ilustración · Fuentes: ESA y CBS News",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "gap": 0.5
+  },
+  {
+   "say": "Un regalo de Navidad que todavía estamos abriendo. Sígueme: cada noche, una historia que no te contaron.",
+   "fondo": [
+    "#FFE3C9",
+    "#FF6D19"
+   ],
+   "x": 200,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0,
+     "t": "Un regalo\nque seguimos\nabriendo.",
+     "x": 540,
+     "y": -1330,
+     "tam": 96,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1
+    },
+    {
+     "k": "webb",
+     "r": 0,
+     "x": 760,
+     "y": -760,
+     "esc": 0.6,
+     "brilla": true
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "feliz",
+     "yaw": 0.1,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.7,
+     "p": "Sígueme",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "Sígueme",
+     "d": 0
+    }
+   ],
+   "marca": true,
+   "rayos": true
+  }
+ ],
+ "hashtags": [
+  "#Ciencia",
+  "#Espacio",
+  "#JamesWebb"
+ ],
+ "sources": [
+  "https://www.space.com/james-webb-space-telescope-deployment-points-of-failure",
+  "https://www.space.com/nasa-james-webb-space-telescope-next-steps",
+  "https://www.planetary.org/articles/jwst-launch-guide",
+  "https://www.nationalgeographic.com/science/article/relief-as-nasas-most-powerful-space-telescope-finishes-risky-unfolding",
+  "https://www.esa.int/ESA_Multimedia/Images/2024/05/Webb_finds_most_distant_known_galaxy",
+  "https://www.cbsnews.com/amp/news/james-webb-telescope-early-galaxy-nasa"
+ ],
+ "post": "Hace cinco años, en Navidad, despegó un telescopio de casi diez mil millones de dólares… y nadie podría ir a arreglarlo si algo fallaba.\n\nEl 25 de diciembre de 2021 despegó el telescopio espacial James Webb, rumbo a un punto a 1.5 millones de kilómetros de la Tierra. Era tan grande que tuvo que viajar doblado, y para abrirse tenía 344 puntos únicos de falla. Primero desplegó un parasol de cinco capas, casi del tamaño de una cancha de tenis; el 8 de enero de 2022 terminó de abrir su espejo de 18 hexágonos.\n\nLo increíble vino después: mirar lejos en el espacio es mirar al pasado. En 2024, Webb confirmó la galaxia JADES-GS-z14-0, de cuando el universo tenía apenas 290 millones de años. Luz que salió mucho antes de que existieran el Sol y la Tierra.\n\n¿Sabías que el Webb despegó en Navidad?\n\nFuentes: NASA (vía Space.com y Planetary Society), National Geographic, ESA y CBS News. Recreación ilustrada; voz generada con IA.\n\n#Ciencia #Espacio #JamesWebb",
+ "redes_textos": {
+  "tiktok": "Despegó en Navidad de 2021, doblado como origami y sin posibilidad de reparación. Hoy ve luz de antes de la Tierra. #Ciencia #Espacio #JamesWebb",
+  "youtube": {
+   "titulo": "El telescopio que despegó en Navidad y ve luz de antes de la Tierra #Shorts",
+   "descripcion": "El 25 de diciembre de 2021 despegó el James Webb: viajó doblado, tenía 344 puntos únicos de falla y nadie podía repararlo. En 2024 confirmó una galaxia de cuando el universo tenía 290 millones de años.\n\nFuentes: NASA, ESA, National Geographic. Recreación ilustrada; voz generada con IA.\n\n#Ciencia #Espacio #JamesWebb"
+  }
+ },
+ "nota": "Costo 9.7 mil millones de USD (Planetary; Space.com: 10 mil millones) → 'casi diez mil millones'. 1.5 M km (Planetary y Space.com); Luna 384,400 km → 3.9 veces. 344 (Menzel/NASA en Space.com; NatGeo 344 possible points of failure). Parasol 5 capas (Planetary) y cancha de tenis (NatGeo). 8 ene 2022 alas del espejo (NatGeo). 18 hexágonos y 6× luz que Hubble (Planetary). JADES-GS-z14-0, 290 M años (ESA 30 may 2024; CBS). Luz anterior al Sol (4.6 Ga): 13.8−0.29 ≫ 4.6, deducción directa."
+}

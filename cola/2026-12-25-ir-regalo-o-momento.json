@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-25-ir-regalo-o-momento",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-25-ir-regalo-o-momento.json",
+ "hora": "2026-12-25 12:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Psicología de todos los días",
+ "modelo": "B cortometraje/psicología (sin revelación)",
+ "tema": "Experiencias vs. cosas: la satisfacción de una experiencia sigue creciendo (Gilovich, Cornell)",
+ "titulo": "¿Por qué la emoción de un regalo se acaba y la de un viaje no? #Shorts",
+ "texto": "El regalo que hoy te emociona… en unas semanas ya ni lo vas a notar.\n\nEl psicólogo Thomas Gilovich, de la Universidad Cornell, lleva años estudiándolo: la satisfacción por las cosas que compramos empieza alta y baja rápido, mientras que la de las experiencias (un viaje, una comida, una tarde con alguien) empieza alta y sigue creciendo.\n\n¿Por qué? Las experiencias se vuelven recuerdos y parte de quiénes somos, y son difíciles de comparar: siempre habrá una tele más grande que la tuya, pero tu recuerdo es solo tuyo. Así lo reportaron Leaf Van Boven y Gilovich en el Journal of Personality and Social Psychology (2003) y Gilovich y Travis Carter (2010).\n\n¿Qué recuerdas más: un regalo o un momento?\n\nFuentes: Cornell Chronicle y Universidad de Colorado. Voz generada con IA.\n\n#Psicologia #Felicidad #Navidad",
+ "redes_textos": {
+  "tiktok": "La emoción del regalo se acaba; la de un viaje crece. Lo estudió Thomas Gilovich (Cornell). ¿Qué recuerdas más? #Psicologia #Felicidad #Navidad",
+  "youtube": {
+   "titulo": "¿Por qué la emoción de un regalo se acaba y la de un viaje no? #Shorts",
+   "descripcion": "Según los estudios de Thomas Gilovich (Cornell), la satisfacción por las cosas baja rápido y la de las experiencias sigue creciendo: se vuelven recuerdos y no se comparan.\n\nFuentes: Cornell Chronicle, Universidad de Colorado. Voz generada con IA.\n\n#Psicologia #Felicidad #Navidad"
+  }
+ },
+ "gancho": "El regalo que hoy te emociona… en unas semanas ya ni lo vas a notar.",
+ "duracion_s": 42,
+ "estilo": "presentadora Dalia; regalos, curvas, postal, nube de recuerdo",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 17,
+  "retencion": 15,
+  "originalidad": 13,
+  "valor": 14,
+  "interaccion": 10,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 87,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "objetivos del panel 24–26 dic",
+ "solo_render": true
+}

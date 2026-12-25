@@ -1,0 +1,476 @@
+{
+ "id": "2026-12-25-ir-ia-citas-inventadas",
+ "titulo": "La IA inventó más de 128 mil citas científicas en 2025",
+ "categoria": "Actualidad explicada",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+12%",
+ "edge_tono": "-4Hz",
+ "cola": 1.2,
+ "scenes": [
+  {
+   "say": "La inteligencia artificial está inventando fuentes… y se están colando en la ciencia.",
+   "fondo": [
+    "#1D1D1D",
+    "#3A2A20"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.4,
+     "t": "Citas que\nno existen.",
+     "x": 540,
+     "y": -1310,
+     "tam": 110,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    },
+    {
+     "k": "libreta",
+     "r": -0.2,
+     "x": 740,
+     "y": -720,
+     "esc": 0.85,
+     "tapa": "REFERENCIAS",
+     "items": [
+      {
+       "t": "1. Pérez, 2019",
+       "r": 0
+      },
+      {
+       "t": "2. Smith, 2021",
+       "r": 0.4
+      },
+      {
+       "t": "3. ¿¿¿ ???",
+       "r": 0.8,
+       "c": "#D8392B"
+      }
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "serio",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "preocupado",
+     "yaw": 0.8,
+     "p": "ciencia",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "ciencia",
+     "d": -0.1
+    }
+   ]
+  },
+  {
+   "say": "Un estudio de la Universidad Cornell, publicado este miércoles en la revista Nature, revisó dos millones y medio de artículos.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "NATURE · 23 DIC",
+     "l": "ESTUDIO DE LA UNIVERSIDAD CORNELL",
+     "x": 700,
+     "y": -1250,
+     "w": 580,
+     "h": 200,
+     "tam": 84,
+     "tl": 24,
+     "c": "#2E4B8F",
+     "r": 0.1
+    },
+    {
+     "k": "cartel",
+     "t": "2.5 MILLONES",
+     "l": "DE ARTÍCULOS (2020–2025)",
+     "x": 720,
+     "y": -960,
+     "w": 560,
+     "h": 210,
+     "tam": 96,
+     "tl": 26,
+     "c": "#FF6D19",
+     "p": "millones",
+     "d": -0.4
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "artículos",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Fuentes: Cornell Chronicle y Courthouse News",
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.2
+    },
+    {
+     "k": "pop",
+     "p": "millones",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Y estimó que solo en dos mil veinticinco aparecieron más de ciento veintiocho mil citas a trabajos que no existen.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8C9B5"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "numero",
+     "x": 650,
+     "y": -1180,
+     "v": 128,
+     "pre": "+",
+     "suf": " mil",
+     "tam": 170,
+     "l": "CITAS INVENTADAS EN 2025",
+     "c": "#D8392B",
+     "p": "veintiocho",
+     "d": -0.4
+    },
+    {
+     "k": "sello",
+     "t": "NO\nEXISTEN",
+     "x": 760,
+     "y": -780,
+     "tam": 80,
+     "p": "existen",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "p": "existen",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Fuente: Cornell Chronicle (estimación del estudio)",
+   "sfx": [
+    {
+     "k": "tambor",
+     "p": "veintiocho",
+     "d": 0
+    },
+    {
+     "k": "golpe",
+     "p": "existen",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Eran raras y estables hasta finales de dos mil veintidós. Se dispararon a mediados de dos mil veinticuatro, con el auge de la IA.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "curva",
+     "r": 0,
+     "x": 540,
+     "y": -560,
+     "w": 440,
+     "h": 380,
+     "pts": [
+      1,
+      1,
+      1.1,
+      1.3,
+      2.6,
+      6,
+      9.5
+     ],
+     "min": 0,
+     "max": 11,
+     "meta": 1,
+     "tm": "2020–2022",
+     "tn": "↑",
+     "p": "raras",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_der",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "p": "dispararon",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Ilustración (sin escala) · Fuente: Cornell Chronicle",
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.2
+    },
+    {
+     "k": "pop",
+     "p": "dispararon",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Lo que falta saber: no todas son culpa de la IA. Algunas pueden ser errores humanos.",
+   "fondo": [
+    "#FFE3C9",
+    "#FFB57F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "LO QUE FALTA SABER",
+     "l": "",
+     "x": 700,
+     "y": -1250,
+     "w": 580,
+     "h": 160,
+     "tam": 76,
+     "tl": 24,
+     "c": "#444444",
+     "r": 0.1
+    },
+    {
+     "k": "sello",
+     "t": "NO TODAS\nSON DE LA IA",
+     "x": 740,
+     "y": -900,
+     "tam": 70,
+     "c": "#2E4B8F",
+     "p": "culpa",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "para",
+     "cara": "duda",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "p": "humanos",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "fuente": "Fuente: Cornell Chronicle",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ]
+  },
+  {
+   "say": "¿Y a ti qué? Si una IA te da un dato o una fuente, búscala tú antes de creerla… o de compartirla.",
+   "fondo": [
+    "#FFE3C9",
+    "#FF6D19"
+   ],
+   "x": 200,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0,
+     "t": "Antes de creerle:\nbusca la fuente.",
+     "x": 540,
+     "y": -1310,
+     "tam": 92,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1
+    },
+    {
+     "k": "marcax",
+     "x": 760,
+     "y": -860,
+     "tipo": "ok",
+     "p": "búscala",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "enfasis",
+     "yaw": 0.1,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "p": "búscala",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "búscala",
+     "d": 0
+    }
+   ],
+   "marca": true,
+   "rayos": true
+  }
+ ],
+ "hashtags": [
+  "#InteligenciaArtificial",
+  "#Ciencia",
+  "#Noticias"
+ ],
+ "sources": [
+  "https://news.cornell.edu/node/334086",
+  "https://www.courthousenews.com/fake-ai-generated-citations-are-creeping-into-scientific-papers"
+ ],
+ "post": "La inteligencia artificial está inventando fuentes… y se están colando en la ciencia.\n\nUn estudio de la Universidad Cornell, publicado el 23 de diciembre en la revista Nature, revisó 2.5 millones de artículos (2020–2025) y 111 millones de citas en cuatro repositorios (arXiv, bioRxiv, SSRN y PubMed Central). Estimó que solo en 2025 aparecieron 128,193 citas a trabajos que no existen. Eran raras y estables hasta finales de 2022 y se dispararon a mediados de 2024, con el auge de los modelos de lenguaje.\n\nLo que falta saber: el estudio aclara que una cita sin coincidencia no siempre es culpa de la IA; algunas pueden ser errores humanos.\n\nQué significa para ti: si una IA te da un dato o una fuente, búscala antes de creerla o compartirla.\n\n¿Tú revisas lo que te dice la IA: sí o no?\n\nFuentes: Cornell Chronicle y Courthouse News (23 dic 2026). Voz generada con IA.\n\n#InteligenciaArtificial #Ciencia #Noticias",
+ "redes_textos": {
+  "tiktok": "Un estudio en Nature estima 128 mil citas científicas inventadas solo en 2025. Si la IA te da una fuente, búscala. #InteligenciaArtificial #Ciencia",
+  "youtube": {
+   "titulo": "La IA inventó más de 128 mil citas científicas en 2025 #Shorts",
+   "descripcion": "Estudio de Cornell en Nature (23 dic 2026): 2.5 millones de artículos revisados; 128,193 citas a trabajos inexistentes en 2025. No todas son culpa de la IA.\n\nFuentes: Cornell Chronicle, Courthouse News. Voz generada con IA.\n\n#InteligenciaArtificial #Ciencia #Noticias"
+  }
+ },
+ "nota": "Cornell Chronicle: 2.5 M artículos 2020–25, 111 M citas, 4 repositorios, 128,193 en 2025, bajo y estable hasta fines de 2022, subida más fuerte a mediados de 2024; advertencia de errores humanos. Courthouse News confirma 2.5 M, 111 M, >128,000, Nature. Curva ilustrativa sin escala."
+}

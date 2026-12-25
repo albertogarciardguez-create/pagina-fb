@@ -12,6 +12,7 @@ Escena: say; fondo [papel, banda]; rayos; x (dónde se para, 540 = centro); cam 
   historias y cielo (22 dic): lonchera {abre, nota (false = vacía), c}, nota {t, firma, fecha, cerrada, sello, abre, escribe {<tiempo>, dur}}, cajazap {t, abre, lluvia, n}, fugaces {rad, l, cada, luna {<tiempo>}, lunaPos, t}, cometa {cruza, dur}.
   cohete y cielo profundo (23 dic): torre {pieza nave|propulsor, atrapa, baja, quieto, t}, radiotel {capta}, impreso {codigo, marca, wow, t}, magnetar {enciende, nube, t, l}.
   bosque (24 dic): bosque {cae, llega, centro, arriba (vista aérea en abanico), vacio, t, n}.
+  espacio (25 dic): webb {plegado, parasol, alas, brilla, t}, galaxia {zoom, l, estrellas}, cohete {sube, carga}.
   Sin presentador en una escena: "x": -700 (silencio con la escena clave: "gap" largo).
 Historia: "persona": "ella" = presentadora (úsala con es-MX-DaliaNeural); sin ese campo, el presentador de siempre.
 Tiempo: {"p": "palabra", "n": 2 (segunda vez), "d": ±s} = cuando dice esa palabra · {"r": s} = segundos desde el inicio de la escena.

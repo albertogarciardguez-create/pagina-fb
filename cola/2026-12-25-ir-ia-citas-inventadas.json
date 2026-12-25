@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-25-ir-ia-citas-inventadas",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-25-ir-ia-citas-inventadas.json",
+ "hora": "2026-12-25 16:00",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Actualidad explicada",
+ "modelo": "C noticia",
+ "tema": "Nature/Cornell (23 dic): 128,193 citas a trabajos inexistentes en 2025; 2.5 M artículos revisados",
+ "titulo": "La IA inventó más de 128 mil citas científicas en 2025 #Shorts",
+ "texto": "La inteligencia artificial está inventando fuentes… y se están colando en la ciencia.\n\nUn estudio de la Universidad Cornell, publicado el 23 de diciembre en la revista Nature, revisó 2.5 millones de artículos (2020–2025) y 111 millones de citas en cuatro repositorios (arXiv, bioRxiv, SSRN y PubMed Central). Estimó que solo en 2025 aparecieron 128,193 citas a trabajos que no existen. Eran raras y estables hasta finales de 2022 y se dispararon a mediados de 2024, con el auge de los modelos de lenguaje.\n\nLo que falta saber: el estudio aclara que una cita sin coincidencia no siempre es culpa de la IA; algunas pueden ser errores humanos.\n\nQué significa para ti: si una IA te da un dato o una fuente, búscala antes de creerla o compartirla.\n\n¿Tú revisas lo que te dice la IA: sí o no?\n\nFuentes: Cornell Chronicle y Courthouse News (23 dic 2026). Voz generada con IA.\n\n#InteligenciaArtificial #Ciencia #Noticias",
+ "redes_textos": {
+  "tiktok": "Un estudio en Nature estima 128 mil citas científicas inventadas solo en 2025. Si la IA te da una fuente, búscala. #InteligenciaArtificial #Ciencia",
+  "youtube": {
+   "titulo": "La IA inventó más de 128 mil citas científicas en 2025 #Shorts",
+   "descripcion": "Estudio de Cornell en Nature (23 dic 2026): 2.5 millones de artículos revisados; 128,193 citas a trabajos inexistentes en 2025. No todas son culpa de la IA.\n\nFuentes: Cornell Chronicle, Courthouse News. Voz generada con IA.\n\n#InteligenciaArtificial #Ciencia #Noticias"
+  }
+ },
+ "gancho": "La inteligencia artificial está inventando fuentes… y se están colando en la ciencia.",
+ "duracion_s": 40,
+ "estilo": "presentador Jorge; libreta de referencias, cifra, curva, sellos",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 16,
+  "originalidad": 13,
+  "valor": 15,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 89,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "objetivos del panel 24–26 dic",
+ "solo_render": true
+}
