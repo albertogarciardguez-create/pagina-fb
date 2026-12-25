@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-25-if-1200-empleo-chihuahua",
+ "archivo": "docs/tarjetas/2026-12-25-if-1200-empleo-chihuahua.jpg",
+ "hora": "2026-12-25 12:00 (Ciudad Juárez)",
+ "utc": "2026-12-25T19:00:00Z",
+ "segmento": "Impulso Económico",
+ "plantilla": "economia",
+ "origen_imagen": "arte barras (gráfica en código)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122104415439591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 88,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://www.imss.gob.mx/sites/all/statics/pdf/informes/afiliacion/2026/11_Nota_Indicadores_HCT_2026-11-30.pdf",
+  "https://www.imss.gob.mx/sites/all/statics/i2f_news/IMSS.%20Boletin%20635..pdf",
+  "https://expansion.mx/economia/2026/12/08/creacion-empleo-formal-imss-22-banamex-preve-expansion-2027"
+ ],
+ "error": null
+}
