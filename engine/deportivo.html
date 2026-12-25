@@ -5,6 +5,8 @@
 @font-face{font-family:MB;src:url(fonts/Montserrat-ExtraBold.ttf)}
 @font-face{font-family:BC;src:url(fonts/barlow-condensed-latin-800-normal.woff2)}
 @font-face{font-family:BC6;src:url(fonts/barlow-condensed-latin-600-normal.woff2)}
+@font-face{font-family:CZ;src:url(fonts/cinzel-latin-600-normal.woff2)}
+@font-face{font-family:CGI;font-style:italic;src:url(fonts/cormorant-garamond-latin-600-italic.woff2)}
 html,body{margin:0;background:#000}canvas{display:block}
 </style></head><body><canvas id="c" width="1080" height="1920"></canvas>
 <script>
@@ -12,7 +14,7 @@ html,body{margin:0;background:#000}canvas{display:block}
 // ni personajes»). Noticias, resultados y estadísticas en video vertical: marcador animado, titulares, datos gigantes,
 // barras, cara a cara, tabla, listas (goles, agenda) y cierre con pregunta. Todo depende del tiempo t (cada cuadro sale suelto).
 // Esquema y reglas: agentes/SF-4.0.md · ejemplo: diorama/ejemplo-sf4-resultado.json
-const S = window.STORY, T = window.TIMING, W = 1080, H = 1920, g = document.getElementById('c').getContext('2d');
+const S = window.STORY, T = window.TIMING, W = 1080, H = 1920, REAL = document.getElementById('c').getContext('2d'); let g = REAL;
 const cl = (x, a, b) => Math.max(a, Math.min(b, x)), lerp = (a, b, p) => a + (b - a) * p, ease = p => { p = cl(p, 0, 1); return 0.5 - 0.5 * Math.cos(Math.PI * p); };
 const out3 = p => { p = cl(p, 0, 1); return 1 - Math.pow(1 - p, 3); };
 const back = p => { p = cl(p, 0, 1); const c = 1.7; return 1 + (c + 1) * Math.pow(p - 1, 3) + c * Math.pow(p - 1, 2); };
@@ -107,6 +109,63 @@ function dibuja(t) { const i = sceneAt(t), sc = S.scenes[i], r = t - T.cuts[i], 
   if (sc.fuente) { g.globalAlpha = .85; txt(sc.fuente, 540, 1700, 30, GR, 'BC6'); g.globalAlpha = 1; }
   // barrido de corte: banda lima diagonal
   if (i > 0 && r < .32) { const q = r / .32, x = lerp(-900, 1500, ease(q)); g.save(); g.fillStyle = LIMA; g.beginPath(); g.moveTo(x, -50); g.lineTo(x + 420, -50); g.lineTo(x + 20, H + 50); g.lineTo(x - 400, H + 50); g.fill(); g.restore(); } }
-window.render = dibuja; window.frame = t => { dibuja(t); return document.getElementById('c').toDataURL('image/jpeg', .92).split(',')[1]; };
-(async () => { await document.fonts.load('80px BB'); await document.fonts.load('800 40px MB'); await document.fonts.load('800 40px BC'); await document.fonts.load('600 40px BC6'); window.READY = true; })();
+
+// ================= TEMA «mesa» (25 dic 2026, referencia de Alberto): mesa de trabajo vista desde arriba =================
+// Madera, utilería (lápices, clip, silbato, libreta con la cancha) y cada gráfico impreso como foto con borde crema que
+// cae sobre la mesa; la anterior queda debajo. Texto arriba que se va escribiendo palabra por palabra: versalitas Cinzel
+// y las palabras de `resalta` en cursiva Cormorant. Se activa con "tema": "mesa" en la historia.
+const OFF = document.createElement('canvas'); OFF.width = W; OFF.height = H; const OG = OFF.getContext('2d');
+const CREMA = '#F1E8D8', TINTA = '#2B1D14';
+function madera() { const gr = g.createLinearGradient(0, 0, W, H); gr.addColorStop(0, '#6B4329'); gr.addColorStop(.55, '#4E2F1C'); gr.addColorStop(1, '#3A2214'); g.fillStyle = gr; g.fillRect(0, 0, W, H);
+  for (let k = 0; k < 70; k++) { const y0 = rnd(k) * H, a = 6 + rnd(k + 3) * 22, f = .004 + rnd(k + 5) * .006; g.strokeStyle = `rgba(${k % 3 ? '30,16,8' : '120,80,50'},${.10 + rnd(k + 9) * .14})`; g.lineWidth = 1 + rnd(k + 2) * 3; g.beginPath(); for (let x = -20; x <= W + 20; x += 20) { const y = y0 + Math.sin(x * f + k) * a + Math.sin(x * f * 3.1 + k * 2) * a * .3; x < 0 ? g.moveTo(x, y) : g.lineTo(x, y); } g.stroke(); }
+  for (const x of [270, 540, 810]) { g.fillStyle = 'rgba(20,10,4,.35)'; g.fillRect(x - 2, 0, 4, H); }
+  const l = g.createRadialGradient(260, 260, 50, 260, 260, 1500); l.addColorStop(0, 'rgba(255,200,140,.22)'); l.addColorStop(1, 'rgba(0,0,0,.45)'); g.fillStyle = l; g.fillRect(0, 0, W, H); }
+function sombra(fn, dx, dy, bl, a) { g.save(); g.shadowColor = `rgba(0,0,0,${a || .55})`; g.shadowBlur = bl || 28; g.shadowOffsetX = dx || 10; g.shadowOffsetY = dy || 16; fn(); g.restore(); }
+function utileria(t) {
+  // vaso de lápices (arriba a la izquierda, cortado)
+  sombra(() => { g.fillStyle = '#C9B79C'; g.beginPath(); g.arc(70, 70, 150, 0, 7); g.fill(); }); g.fillStyle = '#B5A385'; g.beginPath(); g.arc(70, 70, 128, 0, 7); g.fill();
+  for (let k = 0; k < 9; k++) { const a = k * .7 + .3, x = 70 + Math.cos(a) * 70, y = 70 + Math.sin(a) * 70; g.fillStyle = ['#2F6B3A', '#C4F52B', '#E8C07A', '#B23A2E', '#F1E8D8'][k % 5]; g.beginPath(); g.arc(x, y, 18, 0, 7); g.fill(); g.fillStyle = '#3A2A1C'; g.beginPath(); g.arc(x, y, 6, 0, 7); g.fill(); }
+  // tela a cuadros (arriba a la derecha)
+  sombra(() => { g.fillStyle = '#6E2A2A'; g.beginPath(); g.moveTo(W - 300, 0); g.lineTo(W, 0); g.lineTo(W, 230); g.closePath(); g.fill(); }, 6, 10, 20, .5);
+  g.save(); g.beginPath(); g.moveTo(W - 300, 0); g.lineTo(W, 0); g.lineTo(W, 230); g.closePath(); g.clip(); g.strokeStyle = 'rgba(20,20,20,.35)'; g.lineWidth = 10; for (let k = 0; k < 12; k++) { g.beginPath(); g.moveTo(W - 300 + k * 28, 0); g.lineTo(W - 300 + k * 28, 240); g.stroke(); g.beginPath(); g.moveTo(W - 300, k * 28); g.lineTo(W, k * 28); g.stroke(); } g.restore();
+  // silbato (derecha)
+  g.save(); g.translate(990, 1180); g.rotate(-.5); sombra(() => { g.fillStyle = '#C9CDD2'; g.beginPath(); g.roundRect(-70, -30, 110, 60, 28); g.fill(); g.beginPath(); g.arc(-40, 0, 44, 0, 7); g.fill(); }); g.fillStyle = '#9AA0A8'; g.beginPath(); g.arc(-40, 0, 20, 0, 7); g.fill(); g.strokeStyle = '#1C1C1C'; g.lineWidth = 6; g.beginPath(); g.moveTo(40, 0); g.quadraticCurveTo(140, 60, 120, 220); g.stroke(); g.restore();
+  // libreta con la cancha a lápiz (abajo a la izquierda)
+  g.save(); g.translate(170, 1700); g.rotate(-.12); sombra(() => { g.fillStyle = '#EDE6D8'; g.fillRect(-190, -140, 380, 280); }); g.strokeStyle = 'rgba(60,60,60,.55)'; g.lineWidth = 3; g.strokeRect(-160, -110, 320, 220); g.beginPath(); g.moveTo(0, -110); g.lineTo(0, 110); g.stroke(); g.beginPath(); g.arc(0, 0, 40, 0, 7); g.stroke(); g.strokeRect(-160, -50, 50, 100); g.strokeRect(110, -50, 50, 100);
+  g.fillStyle = 'rgba(60,60,60,.6)'; for (const [x, y] of [[-70, -40], [-60, 50], [60, -20], [80, 60]]) { g.beginPath(); g.arc(x, y, 9, 0, 7); g.fill(); } g.restore();
+  // clip
+  g.save(); g.translate(60, 820); g.rotate(.3); sombra(() => { g.fillStyle = '#B88B3A'; g.fillRect(-30, -22, 60, 44); }, 4, 6, 10); g.strokeStyle = '#8A6526'; g.lineWidth = 5; g.beginPath(); g.moveTo(-20, -22); g.lineTo(-30, -60); g.lineTo(30, -60); g.lineTo(20, -22); g.stroke(); g.restore(); }
+// el gráfico de la escena i, dibujado como en el tema oscuro, en el lienzo de atrás
+function contenido(i, t) { const sc = S.scenes[i]; g = OG; g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; fondo(t, sc, i); chip(sc, i, t);
+  for (const o of (sc.graf || [])) { const t0 = tAt(i, o, T.cuts[i]); if (t < t0 || (o.hasta && t > tAt(i, o.hasta, 1e9))) continue; G[o.k](o, t, t - t0 + (o.ya ? 2 : 0), i); } g = REAL; }
+// foto impresa con borde crema: recorta la zona del gráfico (y0–y1) y la pone en la mesa
+function foto(i, t, cx, cy, s, rot, y0, y1) { contenido(i, t); const w = W, h = y1 - y0, bw = 34; g.save(); g.translate(cx, cy); g.rotate(rot); g.scale(s, s);
+  sombra(() => { g.fillStyle = CREMA; g.fillRect(-w / 2 - bw, -h / 2 - bw, w + 2 * bw, h + 2 * bw + 40); }, 14, 22, 36, .6);
+  g.drawImage(OFF, 0, y0, w, h, -w / 2, -h / 2, w, h); g.fillStyle = 'rgba(255,240,215,.06)'; g.fillRect(-w / 2, -h / 2, w, h); g.restore(); }
+function tarjetaPregunta(sc, i, t) { const r = t - T.cuts[i], p = out3(r / .5); g.save(); g.translate(540, 980 + (1 - p) * -900); g.rotate(-.03 + (1 - p) * .2);
+  sombra(() => { g.fillStyle = CREMA; g.fillRect(-430, -330, 860, 660); }, 14, 22, 36, .6); g.strokeStyle = 'rgba(43,29,20,.18)'; g.lineWidth = 2; for (let k = 0; k < 9; k++) { g.beginPath(); g.moveTo(-390, -220 + k * 64); g.lineTo(390, -220 + k * 64); g.stroke(); }
+  (sc.q || []).forEach((l, k) => { g.font = `600 ${k ? 64 : 58}px ${k ? 'CGI' : 'CZ'}`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = TINTA; g.fillText(k ? l : l.toUpperCase(), 0, -230 + k * 90); });
+  (sc.opts || []).forEach((o, k) => { const q = out3((r - .6 - k * .25) / .3); g.globalAlpha = q; g.font = '600 58px CGI'; g.fillStyle = k ? '#7A2E22' : '#2F5D34'; g.fillText(['A) ', 'B) ', 'C) '][k] + o.toLowerCase(), 0, 20 + k * 100); g.globalAlpha = 1; });
+  g.font = '600 40px CZ'; g.fillStyle = TINTA; g.fillText('SEÑOR FÚTBOL', 0, 270); g.restore(); }
+// texto que se va escribiendo: versalitas y cursiva en las palabras clave
+function letrero(sc, i, t) { const cla = new Set((sc.resalta || []).map(norm)), ss = T.scenes[i].sents; let pal = [];
+  for (const se of ss) { const ws = se.text.split(/\s+/).filter(Boolean), tot = ws.reduce((a, w) => a + w.length + 2, 0); let ac = 0; for (const w of ws) { const a = (i === 0 && se === ss[0]) ? T.cuts[0] - 1 : se.start + ac / tot * (se.end - se.start); ac += w.length + 2; pal.push({ w, a }); } }  // escena 1: la primera oración ya está escrita desde el cuadro 0 (gancho)
+  const vis = pal.filter(p => t >= p.a - .02); if (!vis.length) return; const tam = w => cla.has(norm(w)) ? ['CGI', 66, w.replace(/[.,!?¡¿…]/g, m => m)] : ['CZ', 44, w.toUpperCase()];
+  const med = p => { const [f, z, s] = tam(p.w); g.font = `600 ${z}px ${f}`; return g.measureText(s).width; }; const lines = []; let cur = [], cw = 0; const sp = 16, MAX = 900;
+  for (const p of vis) { const w = med(p); if (cur.length && cw + sp + w > MAX) { lines.push(cur); cur = []; cw = 0; } cur.push({ ...p, wd: w }); cw += (cur.length > 1 ? sp : 0) + w; } if (cur.length) lines.push(cur);
+  const L = lines.slice(-4), y0 = (sc.textoY || 250); L.forEach((ln, k) => { const tot = ln.reduce((a, b) => a + b.wd, 0) + sp * (ln.length - 1); let x = 540 - tot / 2; for (const p of ln) { const [f, z, s] = tam(p.w), q = out3((t - p.a) / .25); g.save(); g.globalAlpha = q; g.font = `600 ${z}px ${f}`; g.textAlign = 'left'; g.textBaseline = 'alphabetic'; g.shadowColor = 'rgba(0,0,0,.55)'; g.shadowBlur = 10; g.fillStyle = '#F6EEDF'; g.fillText(s, x, y0 + k * 76 + (1 - q) * 10); g.restore(); x += p.wd + sp; } }); }
+function dibujaMesa(t) { const i = sceneAt(t), sc = S.scenes[i], r = t - T.cuts[i], D = winEnd(i) - T.cuts[i]; g = REAL; g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1;
+  const z = 1 + .03 * r / D; g.save(); g.translate(540, 960); g.scale(z, z); g.translate(-540, -960); madera(); utileria(t);
+  const y0 = sc.recorte ? sc.recorte[0] : 260, y1 = sc.recorte ? sc.recorte[1] : 1360, giro = k => (rnd(k * 7 + 1) - .5) * .09;
+  // la foto anterior queda debajo
+  if (i > 0 && S.scenes[i - 1].tipo !== 'cierre') { const pv = S.scenes[i - 1]; foto(i - 1, winEnd(i - 1) - .02, 520 + (rnd(i) - .5) * 60, 1060, .74, giro(i - 1) - .05, pv.recorte ? pv.recorte[0] : 260, pv.recorte ? pv.recorte[1] : 1360); }
+  if (sc.tipo === 'cierre') tarjetaPregunta(sc, i, t);
+  else { const p = i === 0 ? 1 : out3(r / .55); foto(i, t, 545, 1060 + (1 - p) * -1300, .8, giro(i) + (1 - p) * .25, y0, y1); }
+  g.restore(); if (sc.tipo !== 'cierre') letrero(sc, i, t);
+  if (sc.fuente) { g.save(); g.translate(820, 1650); g.rotate(.04); sombra(() => { g.fillStyle = CREMA; g.fillRect(-200, -34, 400, 68); }, 6, 8, 14, .5); g.font = '600 24px CZ'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = TINTA; g.fillText(sc.fuente.replace(/^Fuentes?: /, '').toUpperCase().slice(0, 34), 0, 2); g.restore(); }
+  if (r < .14 && i > 0) { g.globalAlpha = .25 * (1 - r / .14); g.fillStyle = '#000'; g.fillRect(0, 0, W, H); g.globalAlpha = 1; } }
+
+const pinta = t => (S.tema === 'mesa' ? dibujaMesa : dibuja)(t);
+window.render = pinta; window.frame = t => { pinta(t); return document.getElementById('c').toDataURL('image/jpeg', .92).split(',')[1]; };
+(async () => { await document.fonts.load('80px BB'); await document.fonts.load('800 40px MB'); await document.fonts.load('800 40px BC'); await document.fonts.load('600 40px BC6'); await document.fonts.load('600 40px CZ'); await document.fonts.load('italic 600 40px CGI'); window.READY = true; })();
 </script></body></html>

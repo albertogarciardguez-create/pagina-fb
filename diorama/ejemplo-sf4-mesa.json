@@ -1,0 +1,193 @@
+{
+ "id": "ejemplo-sf4-mesa",
+ "titulo": "EJEMPLO SF 4.0 · tema mesa de trabajo",
+ "plantilla": "deportivo",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "liga": "LALIGA",
+ "colores": [
+  "#F2F1EB",
+  "#1E4FB0"
+ ],
+ "nota": "EJEMPLO de la plantilla, no se publica. Datos del 24 dic (verificados ese día en diorama/2026-12-24-sf-mascota-laliga-navidad.json): Madrid 3-0 Deportivo con dos de Mbappé (Prensa Latina y El Gol Digital); Barça 51 y Madrid 43 (Prensa Latina, El Gol Digital y elDiario.es).",
+ "scenes": [
+  {
+   "say": "Doblete de Mbappé… y el Real Madrid cierra el año con un tres a cero.",
+   "mus": "deportivo",
+   "resalta": [
+    "mbappé",
+    "tres",
+    "cero"
+   ],
+   "chip": {
+    "t": "FINAL · JORNADA 17",
+    "r": 0
+   },
+   "graf": [
+    {
+     "k": "marcador",
+     "local": "REAL MADRID",
+     "visita": "DEPORTIVO",
+     "cl": "#F2F1EB",
+     "cv": "#1E4FB0",
+     "gl": 3,
+     "gv": 0,
+     "min": "FINAL",
+     "autores": {
+      "l": [
+       "Mbappé (2)"
+      ]
+     },
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "golpes": [
+    {
+     "r": 0.05
+    }
+   ],
+   "fuente": "Fuentes: Prensa Latina · El Gol Digital"
+  },
+  {
+   "say": "Kylian Mbappé metió dos goles en el último partido del año.",
+   "mus": "deportivo",
+   "resalta": [
+    "mbappé",
+    "dos"
+   ],
+   "colores": [
+    "#F2F1EB",
+    "#C4F52B"
+   ],
+   "graf": [
+    {
+     "k": "dato",
+     "n": "2",
+     "l": "GOLES DE MBAPPÉ",
+     "s": 0,
+     "at": 0.3
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.3
+    }
+   ],
+   "fuente": "Fuentes: Prensa Latina · El Gol Digital"
+  },
+  {
+   "say": "Pero el Barcelona también ganó… y se va de vacaciones arriba.",
+   "mus": "deportivo",
+   "resalta": [
+    "barcelona",
+    "arriba"
+   ],
+   "colores": [
+    "#A50044",
+    "#1E4FB0"
+   ],
+   "chip": {
+    "t": "ASÍ CIERRA 2026",
+    "s": 0,
+    "at": 0
+   },
+   "graf": [
+    {
+     "k": "tabla",
+     "titulo": "TABLA DE LALIGA",
+     "filas": [
+      {
+       "pos": 1,
+       "t": "BARCELONA",
+       "pts": 51,
+       "c": "#A50044",
+       "hl": true
+      },
+      {
+       "pos": 2,
+       "t": "REAL MADRID",
+       "pts": 43,
+       "c": "#F2F1EB"
+      }
+     ],
+     "s": 0,
+     "at": 0.2
+    }
+   ],
+   "fuente": "Fuentes: Prensa Latina · El Gol Digital · elDiario.es"
+  },
+  {
+   "say": "Cincuenta y uno contra cuarenta y tres: ocho puntos de distancia.",
+   "mus": "deportivo",
+   "resalta": [
+    "ocho",
+    "puntos"
+   ],
+   "colores": [
+    "#A50044",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "barras",
+     "titulo": "PUNTOS",
+     "items": [
+      {
+       "t": "BARCELONA",
+       "v": 51,
+       "c": "#A50044"
+      },
+      {
+       "t": "REAL MADRID",
+       "v": 43,
+       "c": "#F2F1EB"
+      }
+     ],
+     "base": 55,
+     "s": 0,
+     "at": 0
+    },
+    {
+     "k": "dato",
+     "n": "+8",
+     "l": "VENTAJA DEL BARÇA",
+     "y": 1120,
+     "z": 200,
+     "s": 1,
+     "at": 0.1
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0.1
+    }
+   ],
+   "fuente": "Fuentes: Prensa Latina · El Gol Digital · elDiario.es"
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿El Madrid alcanza al Barça en dos mil veintisiete?",
+   "mus": "deportivo",
+   "q": [
+    "¿EL MADRID ALCANZA",
+    "AL BARÇA EN 2027?"
+   ],
+   "opts": [
+    "SÍ, LO ALCANZA",
+    "NO, YA ES DEL BARÇA"
+   ]
+  }
+ ],
+ "tema": "mesa"
+}

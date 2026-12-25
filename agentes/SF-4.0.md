@@ -55,6 +55,9 @@ Archivos: `posts/AAAA-MM-DD-sf4-<HHMM>-<tema>.json` → `python3 engine/build_sf
 **Estructura obligatoria:** 0–3 s titular impactante y resultado (gancho escrito en el cuadro 0) · 3–10 s contexto · 10–25 s goles, protagonistas y estadísticas · 25–35 s impacto (tabla, consecuencia) · cierre con pregunta futbolística concreta. 20–45 s; «El Fútbol del Día» 45–90 s.
 Remotion: no hace falta por ahora; esta plantilla hace lo mismo (JSON → video) y se renderiza gratis en GitHub Actions. Si algún día se cambia, ojo con su licencia para empresas.
 
+### Estilo «mesa de trabajo» — **el estilo de todos los videos de SF 4.0** (pedido de Alberto, 25 dic, con video de referencia)
+`"tema": "mesa"` en la historia (misma plantilla `deportivo`, mismos `graf`): vista desde arriba de una mesa de madera con utilería (vaso de lápices, tela a cuadros, silbato, clip, libreta con la cancha a lápiz); cada gráfico sale impreso como foto con borde crema que cae sobre la mesa y la anterior queda debajo; arriba, el texto se va escribiendo palabra por palabra en versalitas (Cinzel) y las palabras de `resalta` en cursiva (Cormorant). La fuente va en una etiqueta de papel. Cierre: tarjeta de libreta con la pregunta y las opciones. **En este tema no se usa `gancho`**: la primera oración ya aparece escrita en el cuadro 0. Opcional por escena: `recorte` [y0, y1] (zona del gráfico que se imprime; def. [260, 1360]) y `textoY`. Ejemplo: `diorama/ejemplo-sf4-mesa.json`. Los documentales horizontales del 10 % se harán en este mismo estilo cuando exista la versión horizontal.
+
 ### Fotografías
 **Sin fotos por ahora** (decisión de Alberto, 25 dic): el proyecto no tiene licencia. Cuando la haya, se agrega un campo `foto` a las plantillas. Nunca fotos, capturas ni clips de transmisiones sin derechos.
 
