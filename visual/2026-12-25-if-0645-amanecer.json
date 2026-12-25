@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-25-if-0645-amanecer",
+ "plantilla": "servicio",
+ "segmento": "06:45 Amanecer Fronterizo",
+ "seccion": "Amanecer Fronterizo",
+ "lugar": "Juárez–El Paso",
+ "titulo": "Navidad <em>soleada</em> y fría; dólar FIX en 19.85",
+ "bajada": "Hoy no hay FIX: Banxico no lo publica en días inhábiles.",
+ "indicadores": [
+  {"t": "Dólar FIX (24 dic)", "v": "$19.85", "nota": "↓ 6 cts", "color": "verde"},
+  {"t": "Máxima en El Paso", "v": "53 °F · 12 °C"},
+  {"t": "Mínima esta noche", "v": "31 °F · -1 °C"},
+  {"t": "Puentes en vivo", "v": "bwt.cbp.gov"}
+ ],
+ "actualizado": "25 dic · 5:55 a. m.",
+ "fuente": "Banxico, WeatherBug, KVIA",
+ "post": "Navidad soleada y fría; dólar FIX en 19.85\n\nDólar: el tipo de cambio FIX que publicó el Banco de México el 24 de diciembre fue de 19.8510 pesos por dólar, casi 6 centavos menos que el del día 23 (19.9072). Hoy, 25 de diciembre, Banxico no publica FIX por ser día inhábil; el siguiente sale el próximo día hábil. En casas de cambio el precio varía.\n\nClima: el pronóstico que consultamos (WeatherBug, emitido el 23 de diciembre) marca un 25 de diciembre soleado en El Paso, con máxima de 53 °F (unos 12 °C), viento ligero del suroeste y una noche despejada con mínima cercana a 31 °F (alrededor de -1 °C). KVIA también anticipó una Navidad seca, con mañana fría y tardes más templadas tras la tormenta invernal de esta semana. Es un pronóstico de hace dos días: puede variar.\n\nPuentes: no tenemos el dato de espera de esta mañana. Antes de cruzar, revisa los tiempos en vivo de CBP en bwt.cbp.gov.\n\n¿Vas a cruzar hoy para visitar a la familia?\n\nFuentes:\nBanco de México, tipo de cambio FIX: https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=es\nWeatherBug, pronóstico El Paso: https://www.weatherbug.com/weather-forecast/10-day-weather/el-paso-tx-79925\nKVIA ABC-7, pronóstico de Navidad: https://kvia.com/news/2026/12/22/abc-7-first-alert-continues-el-paso-weather-winter-storm-brings-snow-strong-winds-and-bitter-cold-before-a-christmas-warm-up/",
+ "hashtags": ["#ImpulsoFronterizo", "#CiudadJuárez", "#ElPaso", "#Dólar", "#Navidad"],
+ "sources": [
+  "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=es",
+  "https://www.weatherbug.com/markdown/weather-forecast/10-day-weather/el-paso-tx-79925",
+  "https://kvia.com/news/2026/12/22/abc-7-first-alert-continues-el-paso-weather-winter-storm-brings-snow-strong-winds-and-bitter-cold-before-a-christmas-warm-up/"
+ ],
+ "puntaje": {"veracidad": 23, "diseno": 16, "originalidad": 12, "relevancia": 15, "titular": 9, "interaccion": 6, "marca": 5, "total": 86}
+}
