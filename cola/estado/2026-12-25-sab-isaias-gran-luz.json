@@ -1,5 +1,14 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1231575666487764",
+   "url": "https://www.facebook.com/1231575666487764",
+   "programado": "2026-12-25 07:00",
+   "via": "windsor"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-25-sab-isaias-gran-luz.mp4",
- "actualizado": "2026-12-25 05:22"
+ "actualizado": "2026-12-25 05:27",
+ "estado": "completo"
 }

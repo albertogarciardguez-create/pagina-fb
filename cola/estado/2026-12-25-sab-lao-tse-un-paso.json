@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "3733196286848304",
+   "url": "https://www.facebook.com/3733196286848304",
+   "programado": "2026-12-25 11:00",
+   "via": "windsor",
+   "nota": "Windsor confirmó la programación; aún no aparecía en la lista de programados al revisar (Facebook seguía procesando el video)"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-25-sab-lao-tse-un-paso.mp4",
- "actualizado": "2026-12-25 05:23"
+ "actualizado": "2026-12-25 05:27",
+ "estado": "completo"
 }
