@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-25-sf-mascota-madrid-entreno",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-25-sf-mascota-madrid-entreno.json",
+ "hora": "2026-12-25 18:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Mascota",
+ "serie": "El Señor Fútbol",
+ "franquicia": "Mascota",
+ "personaje": "mascota del logo",
+ "tema": "Real Madrid: 9,622 solicitudes para 4,000 lugares en su entrenamiento abierto del 31 dic",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 87,
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 13,
+  "comico_emocional_o_informativo": 13,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 8
+ },
+ "costo": "$0",
+ "experimento": "mascota con dato curioso en día sin partidos; 22.5 s"
+}

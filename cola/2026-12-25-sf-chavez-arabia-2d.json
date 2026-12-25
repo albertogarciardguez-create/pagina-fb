@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-25-sf-chavez-arabia-2d",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-25-sf-chavez-arabia-2d.json",
+ "hora": "2026-12-25 20:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · Leyenda 2D",
+ "serie": "Leyendas del Tri",
+ "franquicia": "Leyendas del Tri",
+ "personaje": "Luis Chávez",
+ "tema": "Luis Chávez contra Arabia Saudita en Qatar 2022: golazo de tiro libre, 2-1, y México fuera en grupos por primera vez desde 1978",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 90,
+  "gancho": 19,
+  "retencion": 17,
+  "originalidad": 13,
+  "comico_emocional_o_informativo": 15,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 8
+ },
+ "costo": "$0",
+ "experimento": "decisión 3 del 20 dic: primera leyenda a las 20:00 (antes siempre 16:00); 41.7 s; Navidad"
+}

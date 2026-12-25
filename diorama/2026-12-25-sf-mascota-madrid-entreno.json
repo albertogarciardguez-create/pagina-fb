@@ -1,0 +1,501 @@
+{
+ "id": "2026-12-25-sf-mascota-madrid-entreno",
+ "titulo": "9,622 solicitudes para ver entrenar al Real Madrid",
+ "serie": "El Señor Fútbol",
+ "plantilla": "mascota",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+10Hz",
+ "voice": "em_alex",
+ "voces": {
+  "grito": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+26Hz",
+   "vel": 1.12
+  },
+  "alegre": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+16Hz",
+   "vel": 1.16
+  },
+  "misterio": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+2Hz",
+   "vel": 1.0
+  },
+  "rapido": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+12Hz",
+   "vel": 1.24
+  },
+  "susto": {
+   "voz": "es-MX-JorgeNeural",
+   "tono": "+22Hz",
+   "vel": 1.02
+  }
+ },
+ "speed": 1.12,
+ "pausaFrase": 0.12,
+ "pausaEscena": 0.2,
+ "inicio": 0.75,
+ "cola": 1.9,
+ "bpm": 108,
+ "musica_vol": 2.3,
+ "gancho": "",
+ "zapato": "#3BB4FF",
+ "post": "¡Nueve mil seiscientas solicitudes… para ver un entrenamiento! 🎩⚽\n\nEl Real Madrid abre su entrenamiento del 31 de diciembre solo para socios: 10:30 de la mañana en el estadio Alfredo Di Stéfano.\n\nLlegaron 9,622 solicitudes para 4,000 lugares, más del doble, y los boletos se repartieron por sorteo.\n\n¿Tú irías a ver un entrenamiento o nomás partidos?",
+ "hashtags": [
+  "#RealMadrid",
+  "#LaLiga",
+  "#Fútbol"
+ ],
+ "redes_textos": {
+  "facebook": "¡Nueve mil seiscientas solicitudes… para ver un entrenamiento! 🎩⚽\n\nEl Real Madrid abre su entrenamiento del 31 de diciembre solo para socios: 10:30 de la mañana en el estadio Alfredo Di Stéfano.\n\nLlegaron 9,622 solicitudes para 4,000 lugares, más del doble, y los boletos se repartieron por sorteo.\n\n¿Tú irías a ver un entrenamiento o nomás partidos?\n\n#RealMadrid #LaLiga #Fútbol",
+  "tiktok": "9,622 solicitudes para 4,000 lugares… ¡y es un entrenamiento! ¿Tú irías? #realmadrid #laliga #futbol"
+ },
+ "sources": [
+  "https://www.realmadrid.com/es-ES/noticias/club/actualidad/el-real-madrid-llevo-a-cabo-el-sorteo-de-entradas-para-el-entrenamiento-a-puerta-abierta-para-los-socios-21-12-2026",
+  "https://sports.yahoo.com/soccer/articles/real-madrid-members-ask-9-142800201.html",
+  "verificado 2026-12-25 (Ciudad Juárez)"
+ ],
+ "nota": "9,622 solicitudes, 4,000 lugares, sorteo, 31 dic en el Alfredo Di Stéfano: realmadrid.com (21 dic) y Football España vía Yahoo (25 dic). 10:30: realmadrid.com; Yahoo dice «por la mañana». «Más del doble»: Yahoo y cálculo (9,622/4,000). La línea de la colonia es chiste, no dato.",
+ "scenes": [
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "¡Nueve mil seiscientas solicitudes! ¡Para ver un entrenamiento!",
+   "voz": [
+    "grito",
+    "alegre"
+   ],
+   "fondo": "morado",
+   "pose": "sombrero",
+   "cara": "sorpresa",
+   "resalta": [
+    "nueve",
+    "mil",
+    "seiscientas",
+    "entrenamiento"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.5,
+     "pose": "camara",
+     "cara": "sorpresa"
+    },
+    {
+     "s": 1,
+     "at": 0.3,
+     "pose": "arriba",
+     "cara": "feliz",
+     "salto": 90
+    }
+   ],
+   "graf": [
+    {
+     "k": "grande",
+     "t": "9,622",
+     "y": 470,
+     "z": 260,
+     "c": "#FFFFFF",
+     "ya": true,
+     "r": 0,
+     "sub": "SOLICITUDES"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 0,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "corneta",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.6
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.02
+    },
+    {
+     "s": 1,
+     "at": 0.3
+    }
+   ],
+   "entra": "rodando"
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "Puros socios del Real Madrid… ¡y solo hay cuatro mil lugares!",
+   "voz": [
+    "alegre",
+    "grito"
+   ],
+   "fondo": "lima",
+   "pose": "senala",
+   "cara": "picaro",
+   "resalta": [
+    "socios",
+    "real",
+    "madrid",
+    "cuatro",
+    "mil"
+   ],
+   "acc": [
+    {
+     "s": 1,
+     "at": 0.1,
+     "pose": "senala_izq",
+     "cara": "sorpresa"
+    },
+    {
+     "s": 1,
+     "at": 0.7,
+     "pose": "jarras",
+     "cara": "bravo"
+    }
+   ],
+   "graf": [
+    {
+     "k": "carrera",
+     "items": [
+      {
+       "t": "SOLICITUDES",
+       "v": 9622,
+       "c": "#FFFFFF"
+      },
+      {
+       "t": "LUGARES",
+       "v": 4000,
+       "c": "#111111"
+      }
+     ],
+     "base": 10000,
+     "y": 560,
+     "s": 0,
+     "at": 0.0
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.6
+    },
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.8
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "¡Más del doble, compadre! Tuvieron que hacer sorteo.",
+   "voz": [
+    "grito",
+    "rapido"
+   ],
+   "fondo": "noche",
+   "pose": "lentes",
+   "cara": "picaro",
+   "resalta": [
+    "doble",
+    "compadre",
+    "sorteo"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.6,
+     "pose": "baile",
+     "cara": "feliz",
+     "gira": 1
+    },
+    {
+     "s": 1,
+     "at": 0.3,
+     "pose": "senala",
+     "cara": "picaro"
+    }
+   ],
+   "graf": [
+    {
+     "k": "regalo",
+     "t": "x2",
+     "sub": "MÁS DEL DOBLE",
+     "c": "#C4F52B",
+     "c2": "#111111",
+     "y": 745,
+     "s": 0,
+     "at": 0.05,
+     "abre": {
+      "s": 0,
+      "at": 0.5
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.6
+    },
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.7
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.5
+    }
+   ],
+   "confeti": 20
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "El treinta y uno de diciembre, a las diez y media. ¡En el Alfredo Di Stéfano!",
+   "voz": [
+    "misterio",
+    "alegre"
+   ],
+   "fondo": "fiesta",
+   "pose": "saludo",
+   "cara": "normal",
+   "resalta": [
+    "treinta",
+    "uno",
+    "diciembre",
+    "stéfano"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.6,
+     "pose": "senala",
+     "cara": "feliz"
+    },
+    {
+     "s": 1,
+     "at": 0.6,
+     "pose": "arriba",
+     "cara": "feliz",
+     "salto": 80
+    }
+   ],
+   "graf": [
+    {
+     "k": "grande",
+     "t": "31 DIC",
+     "y": 470,
+     "z": 260,
+     "c": "#FFD23B",
+     "s": 0,
+     "at": 0.05,
+     "sub": "10:30 · ALFREDO DI STÉFANO"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "campana",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.6
+    },
+    {
+     "k": "corneta",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "Y en mi colonia… ¡a la reta del domingo no llegan ni once!",
+   "voz": [
+    "misterio",
+    "grito"
+   ],
+   "fondo": "blaugrana",
+   "pose": "encoger",
+   "cara": "duda",
+   "resalta": [
+    "colonia",
+    "reta",
+    "domingo",
+    "once"
+   ],
+   "acc": [
+    {
+     "s": 1,
+     "at": 0.3,
+     "pose": "jarras",
+     "cara": "bravo",
+     "suda": true
+    },
+    {
+     "s": 1,
+     "at": 0.85,
+     "pose": "baile",
+     "cara": "feliz",
+     "gira": 1
+    }
+   ],
+   "graf": [
+    {
+     "k": "balones",
+     "n": 3,
+     "y": 560,
+     "s": 1,
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.6
+    },
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.8
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "mus": "cumbia",
+   "subY": 200,
+   "y": 1270,
+   "s_": 0.8,
+   "say": "¿Tú irías a ver un entrenamiento? ¿O nomás partidos?",
+   "voz": [
+    "alegre",
+    "misterio"
+   ],
+   "fondo": "blanco",
+   "pose": "camara",
+   "cara": "picaro",
+   "resalta": [
+    "irías",
+    "entrenamiento",
+    "partidos"
+   ],
+   "acc": [
+    {
+     "s": 0,
+     "at": 0.6,
+     "pose": "senala",
+     "cara": "feliz"
+    },
+    {
+     "s": 1,
+     "at": 0.2,
+     "pose": "encoger",
+     "cara": "duda"
+    },
+    {
+     "s": 1,
+     "at": 0.8,
+     "pose": "baile",
+     "cara": "feliz"
+    }
+   ],
+   "graf": [
+    {
+     "k": "globo",
+     "t": "A) ¡CLARO QUE IRÍA!",
+     "y": 440,
+     "z": 110,
+     "c": "#C4F52B",
+     "s": 1,
+     "at": 0.0,
+     "rot": -0.03
+    },
+    {
+     "k": "globo",
+     "t": "B) NOMÁS PARTIDOS",
+     "y": 640,
+     "z": 100,
+     "c": "#FFD23B",
+     "s": 1,
+     "at": 0.5,
+     "rot": 0.03
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.0,
+     "g": 0.7
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.7
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0.5
+    }
+   ],
+   "firma": {
+    "s": 1,
+    "at": 0.8
+   }
+  }
+ ]
+}

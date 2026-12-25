@@ -1,0 +1,1721 @@
+{
+ "plantilla": "personas",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-2Hz",
+ "voice": "em_alex",
+ "speed": 1.17,
+ "pausaFrase": 0.18,
+ "pausaEscena": 0.2,
+ "inicio": 0.15,
+ "cola": 1.3,
+ "id": "2026-12-25-sf-chavez-arabia-2d",
+ "titulo": "Luis Chávez contra Arabia: el golazo que no alcanzó",
+ "kind": "leyenda",
+ "gancho": "Metió un golazo…\n<em>y nos fuimos a casa</em>",
+ "gancho_dur": 2.0,
+ "sources": [
+  "https://espndeportes.espn.com/futbol/reporte/_/juegoId/633823",
+  "https://www.nbcnewyork.com/news/local/mexico-falls-short-on-goal-differential-vs-saudi-arabia-eliminated-from-world-cup/3978369/",
+  "https://expansion.mx/vida-arte/2022/11/30/mexico-fuera-del-mundial-fase-de-grupos",
+  "verificado 2026-12-25 (Ciudad Juárez)"
+ ],
+ "nota": "Fecha y Lusail: ESPN; 47' Henry Martín tras tiro de esquina: ESPN y Expansión; 52' Chávez de tiro libre: ESPN (52', falta directa), NBC (tiro libre, ~5 min después del primero) y Expansión (52'); candidato a mejor gol: NBC y Expansión; 95' Al-Dawsari: ESPN, NBC y Expansión; con 2-0 tampoco pasaba (faltaba un gol): ESPN y NBC; primera eliminación en grupos desde 1978: ESPN y Expansión. No se dice el criterio de desempate porque ESPN y NBC lo explican distinto. Uniformes genéricos.",
+ "post": "Metió un golazo de tiro libre… y aun así nos fuimos a casa.\n\n30 de noviembre de 2022, Qatar. Último partido de grupo contra Arabia Saudita: había que ganar y meter goles.\n\nMinuto 47, Henry Martín la empuja tras un tiro de esquina. Minuto 52, tiro libre de Luis Chávez: golazo, candidato a mejor gol del Mundial. Pero el 2-0 no alcanzaba y en el 95 Arabia descontó.\n\nMéxico ganó y quedó fuera en la fase de grupos por primera vez desde 1978.\n\nAquí vamos contando las historias del Tri, una por una. ¿Es el mejor gol de México en un Mundial?",
+ "hashtags": [
+  "#SelecciónMexicana",
+  "#LuisChávez",
+  "#Qatar2022"
+ ],
+ "redes_textos": {
+  "facebook": "Metió un golazo de tiro libre… y aun así nos fuimos a casa.\n\n30 de noviembre de 2022, Qatar. Último partido de grupo contra Arabia Saudita: había que ganar y meter goles.\n\nMinuto 47, Henry Martín la empuja tras un tiro de esquina. Minuto 52, tiro libre de Luis Chávez: golazo, candidato a mejor gol del Mundial. Pero el 2-0 no alcanzaba y en el 95 Arabia descontó.\n\nMéxico ganó y quedó fuera en la fase de grupos por primera vez desde 1978.\n\nAquí vamos contando las historias del Tri, una por una. ¿Es el mejor gol de México en un Mundial?\n\n#SelecciónMexicana #LuisChávez #Qatar2022",
+  "tiktok": "Golazo de tiro libre… y aun así nos fuimos a casa 💔 ¿El mejor gol del Tri en un Mundial? #luischavez #seleccionmexicana #qatar2022"
+ },
+ "scenes": [
+  {
+   "say": "Metió un golazo de tiro libre… y aun así nos fuimos a casa.",
+   "gap": 0.15,
+   "fondo": "porteria_frente",
+   "fondoOpc": {
+    "salta": 0.2
+   },
+   "resalta": [
+    "golazo",
+    "tiro",
+    "libre",
+    "casa"
+   ],
+   "cam": {
+    "x": 430,
+    "y": 1120,
+    "z": 1.25
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.3,
+     "cam": {
+      "x": 420,
+      "y": 1300,
+      "z": 1.8
+     },
+     "dur": 0.3
+    },
+    {
+     "s": 0,
+     "at": 0.5,
+     "cam": {
+      "x": 640,
+      "y": 1060,
+      "z": 1.1
+     },
+     "dur": 0.3
+    },
+    {
+     "s": 1,
+     "at": 0.3,
+     "cam": {
+      "x": 330,
+      "y": 1250,
+      "z": 1.7
+     },
+     "dur": 0.5
+    }
+   ],
+   "mus": "foso",
+   "lento": {
+    "s": 0,
+    "at": 0.4,
+    "hasta": {
+     "s": 0,
+     "at": 0.6
+    }
+   },
+   "flash": {
+    "s": 0,
+    "at": 0.47
+   },
+   "props": [
+    {
+     "k": "balon",
+     "x": 470,
+     "y": 1500,
+     "radio": 27,
+     "sinPop": true,
+     "capa": "frente",
+     "gira": 0,
+     "hasta": {
+      "s": 0,
+      "at": 0.45
+     }
+    },
+    {
+     "k": "balon",
+     "x": 470,
+     "y": 1500,
+     "radio": 27,
+     "sinPop": true,
+     "capa": "frente",
+     "gira": 14,
+     "s": 0,
+     "at": 0.45,
+     "mov": {
+      "s": 0,
+      "at": 0.45,
+      "x": 950,
+      "y": 1000,
+      "dur": 0.8,
+      "arco": 280,
+      "s_": 0.72,
+      "lineal": true
+     }
+    }
+   ],
+   "actores": [
+    {
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#5B5F6B",
+       "c2": "#1A1A1E",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#5B5F6B",
+      "pelo": {
+       "c": "#2A1A12",
+       "e": "corto"
+      },
+      "piel": "#D9A879",
+      "guantes": "#F4F4F0"
+     },
+     "id": "g",
+     "x": 690,
+     "y": 1430,
+     "esc": 0.86,
+     "z": -2,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "mira": [
+      -0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "pose": {
+        "ai": [
+         2.7,
+         0.1
+        ],
+        "ad": [
+         2.6,
+         0.1
+        ],
+        "pi": [
+         0.3,
+         -0.3
+        ],
+        "pd": [
+         0.3,
+         -0.3
+        ],
+        "hy": -20
+       },
+       "cara": "asustado",
+       "mira": [
+        0.6,
+        -1
+       ],
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#0B7A3B",
+      "pelo": {
+       "c": "#15110F",
+       "e": "corto"
+      },
+      "piel": "#C98E64"
+     },
+     "id": "b",
+     "x": 200,
+     "y": 1560,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.05,
+       "x": 330,
+       "corre": true,
+       "dur": 0.6
+      },
+      {
+       "s": 0,
+       "at": 0.3,
+       "pose": "carrera_tiro",
+       "dur": 0.12
+      },
+      {
+       "s": 0,
+       "at": 0.45,
+       "pose": "patear",
+       "dur": 0.08
+      },
+      {
+       "s": 0,
+       "at": 0.62,
+       "v": 0,
+       "pose": "celebrar",
+       "cara": "grito",
+       "salto": 70,
+       "dur": 0.25
+      },
+      {
+       "s": 1,
+       "at": 0.35,
+       "v": 0,
+       "pose": "manos_cabeza",
+       "cara": "triste",
+       "dur": 0.35
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0,
+     "g": 0.6
+    },
+    {
+     "k": "latido",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.8
+    },
+    {
+     "k": "patada",
+     "s": 0,
+     "at": 0.46,
+     "g": 1
+    },
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.8
+    },
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0.35,
+     "g": 0.8
+    }
+   ],
+   "chips": [
+    {
+     "t": "QATAR 2022",
+     "s": 0,
+     "at": 0.02,
+     "x": 540,
+     "y": 520,
+     "size": 110,
+     "lleno": true
+    }
+   ]
+  },
+  {
+   "say": "Qatar, dos mil veintidós. Último partido de grupo… México contra Arabia Saudita.",
+   "fondo": "tunel",
+   "trans": "corte",
+   "subY": 300,
+   "resalta": [
+    "qatar",
+    "último",
+    "méxico",
+    "arabia"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1060,
+    "z": 1.2
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.2,
+     "cam": {
+      "x": 360,
+      "y": 1060,
+      "z": 1.7
+     },
+     "dur": 0.4
+    },
+    {
+     "s": 2,
+     "at": 0.3,
+     "cam": {
+      "x": 740,
+      "y": 1060,
+      "z": 1.7
+     },
+     "dur": 0.4
+    }
+   ],
+   "mus": "foso",
+   "chips": [
+    {
+     "t": "30 DE NOVIEMBRE DE 2022 · LUSAIL",
+     "s": 0,
+     "at": 0.1,
+     "x": 540,
+     "y": 1640,
+     "size": 42
+    }
+   ],
+   "actores": [
+    {
+     "id": "o",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#0B7A3B",
+      "pelo": {
+       "c": "#15110F",
+       "e": "corto"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 360,
+     "y": 1500,
+     "pose": "manos_cadera",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "salto": 18
+      }
+     ]
+    },
+    {
+     "id": "r",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F4F4F0",
+       "c2": "#0B6B3A",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#F4F4F0",
+      "pelo": {
+       "c": "#17100D",
+       "e": "corto"
+      },
+      "piel": "#B07A50",
+      "barba": 0.5
+     },
+     "x": 740,
+     "y": 1500,
+     "pose": "brazos_cruzados",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.4,
+       "mira": [
+        -0.8,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.2,
+     "g": 0.8
+    },
+    {
+     "k": "tambor",
+     "s": 2,
+     "at": 0.3,
+     "g": 0.8
+    }
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Había que ganar… y meter goles. Muchos goles.",
+   "fondo": "sala",
+   "fondoOpc": {
+    "luz": "dia"
+   },
+   "trans": "corte",
+   "resalta": [
+    "ganar",
+    "goles",
+    "muchos"
+   ],
+   "cam": {
+    "x": 570,
+    "y": 1120,
+    "z": 1.15
+   },
+   "cam2": {
+    "x": 570,
+    "y": 1100,
+    "z": 1.35
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "marcador",
+     "x": 570,
+     "y": 880,
+     "local": "MÉXICO",
+     "visita": "ARABIA",
+     "gl": 0,
+     "gv": 0,
+     "min": "ÚLTIMO PARTIDO",
+     "cl": "#0B7A3B",
+     "cv": "#3A3F4A",
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "p",
+     "p": "ernesto",
+     "cambia": {
+      "ropa": {
+       "t": "playera",
+       "c": "#0B7A3B"
+      }
+     },
+     "x": 330,
+     "y": 1520,
+     "pose": "brazos_cruzados",
+     "cara": "preocupado",
+     "mira": [
+      0,
+      0.1
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "senalar",
+       "cara": "determinado",
+       "dur": 0.2
+      },
+      {
+       "s": 2,
+       "at": 0.1,
+       "pose": "puno",
+       "cara": "determinado",
+       "dur": 0.2
+      }
+     ]
+    },
+    {
+     "id": "n",
+     "p": "nino",
+     "x": 590,
+     "y": 1530,
+     "pose": "pie",
+     "cara": "preocupado",
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.3,
+       "salto": 30
+      }
+     ]
+    },
+    {
+     "id": "l",
+     "p": "lucia",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#8A5AA8"
+      }
+     },
+     "x": 830,
+     "y": 1520,
+     "pose": "manos_cabeza",
+     "cara": "preocupado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.4,
+       "pose": "puno",
+       "cara": "determinado",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "latido",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.8
+    },
+    {
+     "k": "tambor",
+     "s": 2,
+     "at": 0.1,
+     "g": 0.8
+    }
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Minuto cuarenta y siete. Tiro de esquina… ¡y Henry Martín la empuja!",
+   "fondo": "porteria_frente",
+   "fondoOpc": {
+    "salta": 0.4
+   },
+   "resalta": [
+    "cuarenta",
+    "siete",
+    "esquina",
+    "henry",
+    "martín"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.15
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.3,
+     "cam": {
+      "x": 380,
+      "y": 1100,
+      "z": 1.25
+     },
+     "dur": 0.6
+    },
+    {
+     "s": 2,
+     "at": 0.02,
+     "cam": {
+      "x": 420,
+      "y": 1160,
+      "z": 1.5
+     },
+     "dur": 0.25
+    },
+    {
+     "s": 2,
+     "at": 0.3,
+     "cam": {
+      "x": 680,
+      "y": 1100,
+      "z": 1.2
+     },
+     "dur": 0.4
+    }
+   ],
+   "mus": "foso",
+   "props": [
+    {
+     "k": "balon",
+     "x": -150,
+     "y": 820,
+     "radio": 27,
+     "sinPop": true,
+     "capa": "frente",
+     "gira": 8,
+     "s": 1,
+     "at": 0.3,
+     "hasta": {
+      "s": 2,
+      "at": 0.12
+     },
+     "mov": {
+      "s": 1,
+      "at": 0.35,
+      "x": 330,
+      "y": 1170,
+      "dur": 1.4,
+      "arco": 260,
+      "lineal": true
+     }
+    },
+    {
+     "k": "balon",
+     "x": 330,
+     "y": 1170,
+     "radio": 27,
+     "sinPop": true,
+     "capa": "frente",
+     "gira": 14,
+     "s": 2,
+     "at": 0.12,
+     "mov": {
+      "s": 2,
+      "at": 0.12,
+      "x": 960,
+      "y": 1060,
+      "dur": 0.45,
+      "lineal": true
+     }
+    },
+    {
+     "k": "marcador",
+     "x": 430,
+     "y": 800,
+     "local": "MÉXICO",
+     "visita": "ARABIA",
+     "gl": 0,
+     "gv": 0,
+     "min": "MINUTO 47",
+     "cl": "#0B7A3B",
+     "cv": "#3A3F4A",
+     "capa": "frente",
+     "hasta": {
+      "s": 1,
+      "at": 0.9
+     }
+    },
+    {
+     "k": "marcador",
+     "x": 680,
+     "y": 760,
+     "local": "MÉXICO",
+     "visita": "ARABIA",
+     "gl": 1,
+     "gv": 0,
+     "min": "MINUTO 47",
+     "cl": "#0B7A3B",
+     "cv": "#3A3F4A",
+     "capa": "frente",
+     "s": 2,
+     "at": 0.6
+    }
+   ],
+   "actores": [
+    {
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#5B5F6B",
+       "c2": "#1A1A1E",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#5B5F6B",
+      "pelo": {
+       "c": "#2A1A12",
+       "e": "corto"
+      },
+      "piel": "#D9A879",
+      "guantes": "#F4F4F0"
+     },
+     "id": "g",
+     "x": 690,
+     "y": 1430,
+     "esc": 0.86,
+     "z": -2,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "mira": [
+      -0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.25,
+       "pose": {
+        "ai": [
+         2.7,
+         0.1
+        ],
+        "ad": [
+         2.6,
+         0.1
+        ],
+        "pi": [
+         0.3,
+         -0.3
+        ],
+        "pd": [
+         0.3,
+         -0.3
+        ],
+        "hy": -20
+       },
+       "cara": "asustado",
+       "mira": [
+        0,
+        -1
+       ],
+       "dur": 0.2
+      },
+      {
+       "s": 2,
+       "at": 0.8,
+       "pose": "manos_cabeza",
+       "cara": "frustrado",
+       "dur": 0.25
+      }
+     ]
+    },
+    {
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#0B7A3B",
+      "pelo": {
+       "c": "#15110F",
+       "e": "rapado"
+      },
+      "piel": "#A8704A",
+      "barba": 0.3
+     },
+     "id": "b",
+     "x": -60,
+     "y": 1560,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.3,
+       "x": 330,
+       "corre": true,
+       "dur": 1.0
+      },
+      {
+       "s": 2,
+       "at": 0.0,
+       "pose": "pie",
+       "cara": "determinado",
+       "mira": [
+        0.2,
+        -1
+       ],
+       "salto": 140,
+       "dur": 0.3
+      },
+      {
+       "s": 2,
+       "at": 0.6,
+       "v": 0,
+       "pose": "celebrar",
+       "cara": "grito",
+       "salto": 80,
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.5
+    },
+    {
+     "k": "latido",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.8
+    },
+    {
+     "k": "patada",
+     "s": 1,
+     "at": 0.35,
+     "g": 0.7
+    },
+    {
+     "k": "patada",
+     "s": 2,
+     "at": 0.12,
+     "g": 1
+    },
+    {
+     "k": "ovacion",
+     "s": 2,
+     "at": 0.5,
+     "g": 0.9
+    }
+   ],
+   "gap": 0.25,
+   "trans": "corte",
+   "lento": {
+    "s": 2,
+    "at": 0.0,
+    "hasta": {
+     "s": 2,
+     "at": 0.4
+    }
+   },
+   "flash": {
+    "s": 2,
+    "at": 0.15
+   }
+  },
+  {
+   "say": "Cinco minutos después… tiro libre. Se para Luis Chávez.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0.3
+   },
+   "trans": "corte",
+   "subY": 300,
+   "resalta": [
+    "cinco",
+    "minutos",
+    "tiro",
+    "libre",
+    "chávez"
+   ],
+   "cam": {
+    "x": 620,
+    "y": 1080,
+    "z": 1.3
+   },
+   "cam2": {
+    "x": 560,
+    "y": 1060,
+    "z": 1.55
+   },
+   "mus": "foso",
+   "chips": [
+    {
+     "t": "MINUTO 52 · TIRO LIBRE",
+     "s": 1,
+     "at": 0.1,
+     "x": 540,
+     "y": 1640,
+     "size": 50,
+     "lleno": true
+    }
+   ],
+   "actores": [
+    {
+     "id": "n",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#0B7A3B",
+      "pelo": {
+       "c": "#15110F",
+       "e": "corto"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 560,
+     "y": 1500,
+     "pose": "manos_cadera",
+     "cara": "concentrado",
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.3,
+       "pose": "puno",
+       "cara": "determinado",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 1,
+     "at": 0.05,
+     "g": 0.6
+    },
+    {
+     "k": "latido",
+     "s": 2,
+     "at": 0.1,
+     "g": 0.9
+    }
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Toma vuelo… ¡y la clava! Candidato a mejor gol del Mundial.",
+   "gap": 0.2,
+   "fondo": "porteria_frente",
+   "fondoOpc": {
+    "salta": 0.2
+   },
+   "trans": "corte",
+   "resalta": [
+    "vuelo",
+    "clava",
+    "mejor",
+    "gol"
+   ],
+   "cam": {
+    "x": 480,
+    "y": 1120,
+    "z": 1.35
+   },
+   "camSteps": [
+    {
+     "s": 0,
+     "at": 0.4,
+     "cam": {
+      "x": 420,
+      "y": 1320,
+      "z": 1.9
+     },
+     "dur": 0.5
+    },
+    {
+     "s": 1,
+     "at": 0.1,
+     "cam": {
+      "x": 640,
+      "y": 1050,
+      "z": 1.05
+     },
+     "dur": 0.35
+    },
+    {
+     "s": 2,
+     "at": 0.05,
+     "cam": {
+      "x": 540,
+      "y": 1080,
+      "z": 1.15
+     },
+     "dur": 0.4
+    }
+   ],
+   "mus": "foso",
+   "lento": {
+    "s": 0,
+    "at": 0.5,
+    "hasta": {
+     "s": 1,
+     "at": 0.3
+    }
+   },
+   "flash": {
+    "s": 1,
+    "at": 0.12
+   },
+   "props": [
+    {
+     "k": "balon",
+     "x": 470,
+     "y": 1500,
+     "radio": 27,
+     "sinPop": true,
+     "capa": "frente",
+     "gira": 0,
+     "hasta": {
+      "s": 1,
+      "at": 0.1
+     }
+    },
+    {
+     "k": "balon",
+     "x": 470,
+     "y": 1500,
+     "radio": 27,
+     "sinPop": true,
+     "capa": "frente",
+     "gira": 16,
+     "s": 1,
+     "at": 0.1,
+     "mov": {
+      "s": 1,
+      "at": 0.1,
+      "x": 955,
+      "y": 990,
+      "dur": 1.1,
+      "arco": 300,
+      "s_": 0.72,
+      "lineal": true
+     }
+    },
+    {
+     "k": "marcador",
+     "x": 540,
+     "y": 800,
+     "local": "MÉXICO",
+     "visita": "ARABIA",
+     "gl": 2,
+     "gv": 0,
+     "min": "MINUTO 52",
+     "cl": "#0B7A3B",
+     "cv": "#3A3F4A",
+     "capa": "frente",
+     "s": 2,
+     "at": 0.0
+    }
+   ],
+   "actores": [
+    {
+     "p": "portero",
+     "cambia": {
+      "ropa": {
+       "t": "portero",
+       "c": "#5B5F6B",
+       "c2": "#1A1A1E",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#1A1A1E",
+       "corto": true
+      },
+      "medias": "#5B5F6B",
+      "pelo": {
+       "c": "#2A1A12",
+       "e": "corto"
+      },
+      "piel": "#D9A879",
+      "guantes": "#F4F4F0"
+     },
+     "id": "g",
+     "x": 690,
+     "y": 1430,
+     "esc": 0.86,
+     "z": -2,
+     "pose": "portero_listo",
+     "cara": "concentrado",
+     "mira": [
+      -0.8,
+      0
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": {
+        "ai": [
+         2.7,
+         0.1
+        ],
+        "ad": [
+         2.6,
+         0.1
+        ],
+        "pi": [
+         0.3,
+         -0.3
+        ],
+        "pd": [
+         0.3,
+         -0.3
+        ],
+        "hy": -20
+       },
+       "cara": "asustado",
+       "mira": [
+        0.6,
+        -1
+       ],
+       "dur": 0.3
+      },
+      {
+       "s": 2,
+       "at": 0.2,
+       "pose": "manos_cabeza",
+       "cara": "frustrado",
+       "dur": 0.25
+      }
+     ]
+    },
+    {
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#0B7A3B",
+      "pelo": {
+       "c": "#15110F",
+       "e": "corto"
+      },
+      "piel": "#C98E64"
+     },
+     "id": "b",
+     "x": 150,
+     "y": 1560,
+     "v": 1,
+     "dir": 1,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.2,
+       "x": 330,
+       "corre": true,
+       "dur": 0.9
+      },
+      {
+       "s": 0,
+       "at": 0.75,
+       "pose": "carrera_tiro",
+       "dur": 0.2
+      },
+      {
+       "s": 1,
+       "at": 0.08,
+       "pose": "patear",
+       "dur": 0.1
+      },
+      {
+       "s": 1,
+       "at": 0.7,
+       "v": 0,
+       "pose": "celebrar",
+       "cara": "grito",
+       "salto": 90,
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "latido",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.8
+    },
+    {
+     "k": "latido",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.9
+    },
+    {
+     "k": "patada",
+     "s": 1,
+     "at": 0.1,
+     "g": 1
+    },
+    {
+     "k": "ovacion",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.9
+    }
+   ],
+   "chips": [
+    {
+     "t": "CANDIDATO A MEJOR GOL DEL MUNDIAL",
+     "s": 2,
+     "at": 0.1,
+     "x": 540,
+     "y": 1640,
+     "size": 44,
+     "lleno": true
+    }
+   ]
+  },
+  {
+   "say": "Dos a cero… pero no alcanzaba. Faltaba un gol más.",
+   "fondo": "sala",
+   "fondoOpc": {
+    "luz": "dia"
+   },
+   "trans": "corte",
+   "resalta": [
+    "dos",
+    "cero",
+    "alcanzaba",
+    "gol",
+    "más"
+   ],
+   "cam": {
+    "x": 570,
+    "y": 1120,
+    "z": 1.15
+   },
+   "cam2": {
+    "x": 570,
+    "y": 1100,
+    "z": 1.35
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "marcador",
+     "x": 570,
+     "y": 880,
+     "local": "MÉXICO",
+     "visita": "ARABIA",
+     "gl": 2,
+     "gv": 0,
+     "min": "MINUTO 52",
+     "cl": "#0B7A3B",
+     "cv": "#3A3F4A",
+     "capa": "frente"
+    }
+   ],
+   "actores": [
+    {
+     "id": "p",
+     "p": "ernesto",
+     "cambia": {
+      "ropa": {
+       "t": "playera",
+       "c": "#0B7A3B"
+      }
+     },
+     "x": 330,
+     "y": 1520,
+     "pose": "celebrar",
+     "cara": "grito",
+     "mira": [
+      0,
+      0.1
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.2,
+       "salto": 50
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "manos_cabeza",
+       "cara": "preocupado",
+       "dur": 0.25
+      }
+     ]
+    },
+    {
+     "id": "n",
+     "p": "nino",
+     "x": 590,
+     "y": 1530,
+     "pose": "celebrar",
+     "cara": "muyfeliz",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "pie",
+       "cara": "preocupado",
+       "dur": 0.25
+      }
+     ]
+    },
+    {
+     "id": "l",
+     "p": "lucia",
+     "cambia": {
+      "ropa": {
+       "t": "sudadera",
+       "c": "#8A5AA8"
+      }
+     },
+     "x": 830,
+     "y": 1520,
+     "pose": "puno",
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.2,
+       "pose": "senalar",
+       "cara": "determinado",
+       "dur": 0.2
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "ovacion",
+     "s": 0,
+     "at": 0.0,
+     "g": 0.5
+    },
+    {
+     "k": "latido",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.9
+    },
+    {
+     "k": "golpe",
+     "s": 2,
+     "at": 0.1,
+     "g": 0.8
+    }
+   ],
+   "gap": 0.1,
+   "chips": [
+    {
+     "t": "FALTABA 1 GOL",
+     "s": 2,
+     "at": 0.1,
+     "x": 570,
+     "y": 1660,
+     "size": 70,
+     "lleno": true
+    }
+   ]
+  },
+  {
+   "say": "Y en el minuto noventa y cinco… Arabia descontó.",
+   "fondo": "cancha_lado",
+   "fondoOpc": {
+    "luz": "dia",
+    "porteriaX": 3000,
+    "puntoX": 3000
+   },
+   "trans": "corte",
+   "resalta": [
+    "noventa",
+    "cinco",
+    "arabia",
+    "descontó"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.2
+   },
+   "cam2": {
+    "x": 540,
+    "y": 1060,
+    "z": 1.4
+   },
+   "mus": "foso",
+   "props": [
+    {
+     "k": "marcador",
+     "x": 540,
+     "y": 840,
+     "local": "MÉXICO",
+     "visita": "ARABIA",
+     "gl": 2,
+     "gv": 0,
+     "min": "MINUTO 95",
+     "cl": "#0B7A3B",
+     "cv": "#3A3F4A",
+     "capa": "frente",
+     "hasta": {
+      "s": 1,
+      "at": 0.3
+     }
+    },
+    {
+     "k": "marcador",
+     "x": 540,
+     "y": 840,
+     "local": "MÉXICO",
+     "visita": "ARABIA",
+     "gl": 2,
+     "gv": 1,
+     "min": "MINUTO 95",
+     "cl": "#0B7A3B",
+     "cv": "#3A3F4A",
+     "capa": "frente",
+     "s": 1,
+     "at": 0.3
+    }
+   ],
+   "actores": [
+    {
+     "id": "h",
+     "p": "rival",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#F4F4F0",
+       "c2": "#0B6B3A",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#F4F4F0",
+      "pelo": {
+       "c": "#17100D",
+       "e": "corto"
+      },
+      "piel": "#B07A50",
+      "barba": 0.5
+     },
+     "x": 360,
+     "y": 1505,
+     "pose": "pie",
+     "cara": "determinado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "celebrar",
+       "cara": "grito",
+       "salto": 80,
+       "dur": 0.25
+      }
+     ]
+    },
+    {
+     "id": "o",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#0B7A3B",
+      "pelo": {
+       "c": "#15110F",
+       "e": "corto"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 760,
+     "y": 1505,
+     "pose": "manos_cadera",
+     "cara": "preocupado",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.35,
+       "pose": "manos_cabeza",
+       "cara": "triste",
+       "dur": 0.3
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "latido",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.9
+    },
+    {
+     "k": "patada",
+     "s": 1,
+     "at": 0.25,
+     "g": 0.8
+    },
+    {
+     "k": "golpe",
+     "s": 1,
+     "at": 0.35,
+     "g": 0.8
+    }
+   ],
+   "gap": 0.1
+  },
+  {
+   "say": "Ganamos… y nos fuimos a casa. Primera vez desde mil novecientos setenta y ocho.",
+   "fondo": "estadio",
+   "fondoOpc": {
+    "luz": "noche",
+    "salta": 0
+   },
+   "trans": "corte",
+   "subY": 300,
+   "resalta": [
+    "ganamos",
+    "casa",
+    "primera",
+    "setenta",
+    "ocho"
+   ],
+   "cam": {
+    "x": 540,
+    "y": 1080,
+    "z": 1.2
+   },
+   "camSteps": [
+    {
+     "s": 1,
+     "at": 0.1,
+     "cam": {
+      "x": 540,
+      "y": 1120,
+      "z": 1.55
+     },
+     "dur": 0.8
+    }
+   ],
+   "mus": "foso",
+   "props": [],
+   "chips": [
+    {
+     "t": "FUERA EN FASE DE GRUPOS · 1.ª VEZ DESDE 1978",
+     "s": 1,
+     "at": 0.1,
+     "x": 540,
+     "y": 1640,
+     "size": 40,
+     "lleno": true
+    }
+   ],
+   "actores": [
+    {
+     "id": "a",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#0B7A3B",
+      "pelo": {
+       "c": "#15110F",
+       "e": "rapado"
+      },
+      "piel": "#A8704A",
+      "barba": 0.3
+     },
+     "x": 300,
+     "y": 1505,
+     "pose": "manos_cabeza",
+     "cara": "triste",
+     "acc": []
+    },
+    {
+     "id": "o",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#0B7A3B",
+      "pelo": {
+       "c": "#15110F",
+       "e": "corto"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 540,
+     "y": 1510,
+     "pose": "encoger",
+     "cara": "frustrado",
+     "acc": []
+    },
+    {
+     "id": "f",
+     "p": "jugador",
+     "cambia": {
+      "ropa": {
+       "t": "jersey",
+       "c": "#0B7A3B",
+       "c2": "#FFFFFF",
+       "num": ""
+      },
+      "pantalon": {
+       "c": "#F4F4F0",
+       "corto": true
+      },
+      "medias": "#0B7A3B",
+      "pelo": {
+       "c": "#2A1A12",
+       "e": "rizado"
+      },
+      "piel": "#C98E64"
+     },
+     "x": 780,
+     "y": 1505,
+     "pose": "brazos_cruzados",
+     "cara": "triste",
+     "acc": []
+    }
+   ],
+   "sfx": [
+    {
+     "k": "silbato",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.8
+    },
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.6
+    }
+   ],
+   "gap": 0.2
+  },
+  {
+   "tipo": "cierre",
+   "say": "Aquí vamos contando las historias del Tri, una por una. ¿El mejor gol de México en un Mundial?",
+   "q": [
+    "¿El mejor gol de México",
+    "en un Mundial?"
+   ],
+   "opts": [
+    "SÍ",
+    "NO"
+   ],
+   "mus": "foso"
+  }
+ ]
+}
