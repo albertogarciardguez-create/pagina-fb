@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-25-ir-newton-hombros-gigantes",
+ "pagina": "impulsoreal",
+ "motor": "post",
+ "historia": "posts/2026-12-25-ir-newton-hombros-gigantes.json",
+ "hora": "2026-12-25 14:00",
+ "redes": [
+  "facebook"
+ ],
+ "formato": "IR · Gráfica",
+ "serie": "Frase verificada con interpretación",
+ "tema": "Newton (25 dic 1642): «sobre hombros de gigantes», carta a Hooke 1675",
+ "texto": "«Si he visto más lejos, es porque estoy parado sobre hombros de gigantes».\n\nLo escribió Isaac Newton en una carta a Robert Hooke fechada el 5 de febrero de 1675 (1676 en el calendario actual). Y hoy es su cumpleaños: nació el 25 de diciembre de 1642 en Woolsthorpe, Inglaterra, según el calendario juliano que se usaba entonces (en el nuestro sería el 4 de enero de 1643). Su padre había muerto dos meses antes.\n\nLa idea va más allá de la ciencia: nadie llega lejos solo. Lo que sabes, lo que tienes y hasta tu forma de ver la vida se apoya en lo que otros construyeron antes que tú: padres, maestros, alguien que te enseñó un oficio.\n\n¿Quién es tu gigante?\n\nFuentes: Newton Project (Universidad de Oxford), Historical Society of Pennsylvania y Linda Hall Library.\n\n#Historia #IsaacNewton #Ciencia",
+ "imagen": "https://raw.githubusercontent.com/albertogarciardguez-create/pagina-fb/main/docs/tarjetas/2026-12-25-ir-newton-hombros-gigantes.jpg",
+ "costo": "$0",
+ "calidad": {
+  "gancho": 17,
+  "retencion": 16,
+  "originalidad": 13,
+  "valor": 14,
+  "interaccion": 10,
+  "audiovisual": 9,
+  "monetizable": 8,
+  "total": 87,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "objetivos del panel: 8 publicaciones del 24 al 26 dic",
+ "solo_render": true
+}

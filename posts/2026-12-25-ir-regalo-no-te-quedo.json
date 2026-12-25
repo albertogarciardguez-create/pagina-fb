@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-25-ir-regalo-no-te-quedo",
+ "pagina": "impulsoreal",
+ "estilo": "editorial",
+ "fondo": "claro",
+ "kicker": "Tus derechos · compras",
+ "texto": "¿El regalo no te quedó? La tienda <em>no está obligada a cambiarlo…</em> salvo que lo haya prometido.",
+ "texto_y": 150,
+ "texto_ancho": 820,
+ "texto_alto": 430,
+ "texto_max": 70,
+ "filas_y": 660,
+ "filas": [
+  {
+   "n": "POLÍTICA",
+   "t": "Si anunció cambios (ticket, letrero o web), debe cumplirlos."
+  },
+  {
+   "n": "90 DÍAS",
+   "t": "Garantía mínima si sale con defecto: reposición o tu dinero."
+  },
+  {
+   "n": "5 DÍAS",
+   "t": "Hábiles para cancelar compras a domicilio o a distancia."
+  }
+ ],
+ "fuente": "LFPC, arts. 56, 77 y 92 · Excélsior · No es asesoría legal",
+ "pregunta": "¿Te tocó un regalo que no te quedó?",
+ "post": "¿El regalo no te quedó? La tienda no está obligada a cambiarlo… salvo que lo haya prometido.\n\nEn México, el cambio por gusto o talla depende de la política de cada tienda. Pero si la tienda anunció que acepta cambios (en el ticket, en un letrero o en su página), tiene que respetarlo.\n\nSi el producto sale con defecto, es otra historia: la Ley Federal de Protección al Consumidor dice que la garantía no puede ser menor a noventa días desde la entrega (art. 77), y puedes pedir la reposición o la devolución de lo que pagaste (art. 92).\n\nY en compras a domicilio o a distancia, tienes cinco días hábiles para cancelar sin responsabilidad (art. 56).\n\nGuarda el ticket. Si no te responden, el Teléfono del Consumidor de Profeco es 55 5568 8722 o 800 468 8722.\n\n¿Te tocó un regalo que no te quedó?\n\nFuentes: Ley Federal de Protección al Consumidor (Cámara de Diputados) y Excélsior (16 dic 2026). Información general, no asesoría legal.",
+ "hashtags": [
+  "#Profeco",
+  "#Derechos",
+  "#Navidad"
+ ],
+ "sources": [
+  "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+  "https://www.excelsior.com.mx/finanzas/compras-navidenas-garantias-devoluciones-como-reclamar-profeco",
+  "https://www.noticiasgobierno.com/cambio-o-devolucion-de-regalos-de-navidad-que-debe-aceptarte-la-tienda/"
+ ],
+ "nota": "Arts. 56, 77 y 92 leídos en el texto vigente de la LFPC (diputados.gob.mx). Excélsior: cambios por gusto = condiciones voluntarias del proveedor; teléfonos de Profeco."
+}

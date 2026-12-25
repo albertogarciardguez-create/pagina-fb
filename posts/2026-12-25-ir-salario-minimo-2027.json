@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-25-ir-salario-minimo-2027",
+ "pagina": "impulsoreal",
+ "estilo": "editorial",
+ "fondo": "claro",
+ "kicker": "Tu dinero · desde el 1 de enero",
+ "texto": "En siete días sube el salario mínimo: <em>$348.12 al día</em> en casi todo el país.",
+ "texto_y": 150,
+ "texto_ancho": 820,
+ "texto_alto": 430,
+ "texto_max": 76,
+ "filas_y": 660,
+ "filas": [
+  {
+   "n": "+10.5 %",
+   "t": "General: de $315.04 a $348.12 diarios (≈ $10,589 al mes)."
+  },
+  {
+   "n": "+5 %",
+   "t": "Frontera norte: de $440.87 a $462.91 diarios (≈ $14,080)."
+  },
+  {
+   "n": "1 ENE",
+   "t": "Entra en vigor. Ya está publicado en el DOF."
+  }
+ ],
+ "fuente": "Conasami (DOF, 21 dic 2026) vía Expansión y La Razón",
+ "pregunta": "¿Te toca el general o el de la frontera?",
+ "post": "En siete días sube el salario mínimo: $348.12 al día en casi todo el país.\n\nLa Conasami publicó en el Diario Oficial el aumento para 2027, que entra en vigor el 1 de enero:\n• Zona general: de $315.04 a $348.12 diarios (+10.5 %), unos $10,589 al mes.\n• Zona Libre de la Frontera Norte: de $440.87 a $462.91 diarios (+5 %), unos $14,080 al mes.\n\nEl mensual se calcula multiplicando el diario por 365 y dividiendo entre 12. Si ganas el mínimo, revisa tu primer recibo de enero.\n\n¿Te toca el general o el de la frontera?\n\nFuentes: Conasami (DOF, 21 de diciembre de 2026), Expansión y La Razón. Información general.",
+ "hashtags": [
+  "#SalarioMinimo",
+  "#Dinero",
+  "#Trabajo"
+ ],
+ "sources": [
+  "https://expansion.mx/economia/2026/12/21/la-conasami-publica-en-el-dof-aumento-de-10-5-al-salario-minimo-para-2027",
+  "https://www.razon.com.mx/negocios/2026/12/22/conasami-hace-oficial-alza-al-salario-minimo/"
+ ],
+ "nota": "Ambas fuentes: 348.12 (+10.5 %, MIR 11.83) y 462.91 (+5 %); mensual 10,588.65 y 14,080.18 (Expansión). 2026: 315.04 y 440.87 (Expansión). 348.12×365/12 = 10,588.65 ✓; 462.91×365/12 = 14,080.18 ✓."
+}

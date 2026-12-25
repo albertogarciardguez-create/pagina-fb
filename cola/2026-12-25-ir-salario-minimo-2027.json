@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-25-ir-salario-minimo-2027",
+ "pagina": "impulsoreal",
+ "motor": "post",
+ "historia": "posts/2026-12-25-ir-salario-minimo-2027.json",
+ "hora": "2026-12-25 18:00",
+ "redes": [
+  "facebook"
+ ],
+ "formato": "IR · Gráfica",
+ "serie": "Tu dinero (conocimiento práctico)",
+ "tema": "Salario mínimo 2027: 348.12 general (+10.5 %) y 462.91 frontera (+5 %) desde el 1 de enero",
+ "texto": "En siete días sube el salario mínimo: $348.12 al día en casi todo el país.\n\nLa Conasami publicó en el Diario Oficial el aumento para 2027, que entra en vigor el 1 de enero:\n• Zona general: de $315.04 a $348.12 diarios (+10.5 %), unos $10,589 al mes.\n• Zona Libre de la Frontera Norte: de $440.87 a $462.91 diarios (+5 %), unos $14,080 al mes.\n\nEl mensual se calcula multiplicando el diario por 365 y dividiendo entre 12. Si ganas el mínimo, revisa tu primer recibo de enero.\n\n¿Te toca el general o el de la frontera?\n\nFuentes: Conasami (DOF, 21 de diciembre de 2026), Expansión y La Razón. Información general.\n\n#SalarioMinimo #Dinero #Trabajo",
+ "imagen": "https://raw.githubusercontent.com/albertogarciardguez-create/pagina-fb/main/docs/tarjetas/2026-12-25-ir-salario-minimo-2027.jpg",
+ "costo": "$0",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 16,
+  "originalidad": 12,
+  "valor": 15,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 88,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "objetivos del panel: 8 publicaciones del 24 al 26 dic",
+ "solo_render": true
+}

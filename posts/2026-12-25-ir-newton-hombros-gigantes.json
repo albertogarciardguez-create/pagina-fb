@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-25-ir-newton-hombros-gigantes",
+ "pagina": "impulsoreal",
+ "estilo": "editorial",
+ "fondo": "negro",
+ "kicker": "Isaac Newton · nació un 25 de diciembre",
+ "texto": "«Si he visto más lejos, es porque estoy parado <em>sobre hombros de gigantes.</em>»",
+ "autor": "— Isaac Newton, carta a Robert Hooke (1675)",
+ "texto_y": 150,
+ "texto_ancho": 820,
+ "texto_alto": 430,
+ "texto_max": 76,
+ "filas_y": 700,
+ "filas": [
+  {
+   "n": "25 DIC",
+   "t": "Nació Newton en Woolsthorpe, Inglaterra (calendario juliano)."
+  },
+  {
+   "n": "2 MESES",
+   "t": "Antes, había muerto su padre. Creció sin conocerlo."
+  },
+  {
+   "n": "LA IDEA",
+   "t": "Nadie llega lejos solo: caminas sobre lo que otros hicieron."
+  }
+ ],
+ "fuente": "Carta a R. Hooke, 1675 · Newton Project (Oxford) · HSP",
+ "pregunta": "¿Quién es tu gigante?",
+ "post": "«Si he visto más lejos, es porque estoy parado sobre hombros de gigantes».\n\nLo escribió Isaac Newton en una carta a Robert Hooke fechada el 5 de febrero de 1675 (1676 en el calendario actual). Y hoy es su cumpleaños: nació el 25 de diciembre de 1642 en Woolsthorpe, Inglaterra, según el calendario juliano que se usaba entonces (en el nuestro sería el 4 de enero de 1643). Su padre había muerto dos meses antes.\n\nLa idea va más allá de la ciencia: nadie llega lejos solo. Lo que sabes, lo que tienes y hasta tu forma de ver la vida se apoya en lo que otros construyeron antes que tú: padres, maestros, alguien que te enseñó un oficio.\n\n¿Quién es tu gigante?\n\nFuentes: Newton Project (Universidad de Oxford), Historical Society of Pennsylvania y Linda Hall Library.",
+ "hashtags": [
+  "#Historia",
+  "#IsaacNewton",
+  "#Ciencia"
+ ],
+ "sources": [
+  "https://newtonproject.ox.ac.uk/his-life-and-work-at-a-glance",
+  "https://digitallibrary.hsp.org/Detail/objects/9792",
+  "https://www.lindahall.org/about/news/scientist-of-the-day/isaac-newton-3/",
+  "https://earthsky.org/human-world/this-date-in-science-isaac-newtons-birthday"
+ ],
+ "nota": "Fecha juliana/gregoriana y muerte del padre (oct 1642): Newton Project; EarthSky confirma 25 dic juliano / 4 ene 1643. Carta del 5 feb 1675(/76): HSP (custodia el original) y Linda Hall. Traducción propia de «standing on the shoulders of giants»."
+}
