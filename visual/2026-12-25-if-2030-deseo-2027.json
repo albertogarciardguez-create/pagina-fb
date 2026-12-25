@@ -1,0 +1,68 @@
+{
+ "id": "2026-12-25-if-2030-deseo-2027",
+ "plantilla": "comunidad",
+ "segmento": "20:30 La Conversación",
+ "seccion": "La Conversación",
+ "lugar": "Juárez–El Paso",
+ "titulo": "Se acaba 2026: ¿qué quieres que <em>mejore</em> en Juárez en 2027?",
+ "bajada": "Calles, empleo, seguridad, cruces, servicios… cuéntanos lo tuyo.",
+ "arte": {
+  "k": "mapa",
+  "rio": [
+   [
+    0.0,
+    0.38
+   ],
+   [
+    0.25,
+    0.48
+   ],
+   [
+    0.5,
+    0.52
+   ],
+   [
+    0.75,
+    0.6
+   ],
+   [
+    1.0,
+    0.72
+   ]
+  ],
+  "rio_t": "Río Bravo",
+  "puntos": [
+   {
+    "t": "El Paso",
+    "x": 0.62,
+    "y": 0.32
+   },
+   {
+    "t": "Juárez",
+    "sub": "¿Qué cambiarías en 2027?",
+    "x": 0.36,
+    "y": 0.74,
+    "hl": true
+   }
+  ],
+  "chip": "2027"
+ },
+ "post": "Se acaba 2026: ¿qué quieres que mejore en Juárez en 2027?\n\nEsta Navidad cerramos la última semana del año. Antes de que llegue 2027 queremos escucharte: ¿qué es lo que más te gustaría que cambiara para bien en la ciudad? Puede ser algo grande, como el empleo o la seguridad, o algo de todos los días, como las calles de tu colonia, el transporte o los tiempos en los puentes.\n\nLas respuestas nos ayudan a decidir qué temas seguir en Impulso Fronterizo el próximo año.\n\nFeliz Navidad de parte de todo el equipo.",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#CiudadJuárez",
+  "#ElPaso",
+  "#2027"
+ ],
+ "sources": [],
+ "puntaje": {
+  "veracidad": 25,
+  "diseno": 15,
+  "originalidad": 13,
+  "relevancia": 15,
+  "titular": 9,
+  "interaccion": 9,
+  "marca": 5,
+  "total": 91
+ }
+}

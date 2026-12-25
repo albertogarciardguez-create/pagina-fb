@@ -1,0 +1,59 @@
+{
+ "id": "2026-12-25-if-1830-estrella-montana",
+ "plantilla": "general",
+ "segmento": "18:30 Nuestra Frontera",
+ "seccion": "Nuestra Frontera",
+ "lugar": "El Paso",
+ "titulo": "La <em>estrella</em> de la montaña ilumina la frontera desde 1940",
+ "bajada": "Se ve hasta a 30 millas en tierra, según El Paso Electric.",
+ "arte": {
+  "k": "linea",
+  "titulo": "La estrella de las montañas Franklin",
+  "puntos": [
+   {
+    "a": "1940",
+    "t": "Primera estrella",
+    "hl": true
+   },
+   {
+    "a": "1946",
+    "t": "Diseño con 459 focos"
+   },
+   {
+    "a": "1979",
+    "t": "444 días por rehenes en Irán"
+   },
+   {
+    "a": "1993",
+    "t": "Encendida todo el año"
+   },
+   {
+    "a": "2000",
+    "t": "La mantiene la Cámara"
+   }
+  ]
+ },
+ "fuente": "Fuente: El Paso Electric, KVIA",
+ "post": "La estrella de la montaña ilumina la frontera desde 1940\n\nLa estrella que brilla en las montañas Franklin, en El Paso, la construyó El Paso Electric en 1940 como adorno de Navidad. Aquella primera estrella medía apenas 50 pies de ancho y una tormenta le tumbó casi todos los focos.\n\nEn 1946 se rediseñó con las medidas que conserva: 459 pies de largo por 278 de ancho y 459 focos, sostenidos por postes de acero clavados en concreto. Según la compañía, se ve hasta a 100 millas desde el aire y a 30 millas en tierra.\n\nMás que adorno: en 1979 se mantuvo encendida 444 días por los rehenes estadounidenses en Irán, y durante la Guerra del Golfo, 263 días, de la Navidad de 1990 al 21 de agosto de 1991. Hasta 1993 solo se encendía en temporada navideña; desde ese año brilla todo el año, y desde diciembre de 2000 su mantenimiento está a cargo de la Cámara de Comercio de El Paso, que, según KVIA, la cambió a focos LED.\n\nPara quienes viven a los dos lados del río, es una de las luces más reconocibles de la noche fronteriza.\n\n¿Desde qué punto de Juárez o El Paso la ves mejor?\n\nFuentes:\nEl Paso Electric, historia de la estrella: https://epelectric.com/about-el-paso-electric/el-pasos-star\nKVIA ABC-7, los 80 años de la estrella: https://kvia.com/?p=448742",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#ElPaso",
+  "#CiudadJuárez",
+  "#Navidad",
+  "#Historia"
+ ],
+ "sources": [
+  "https://epelectric.com/about-el-paso-electric/el-pasos-star",
+  "https://kvia.com/?p=448742"
+ ],
+ "puntaje": {
+  "veracidad": 24,
+  "diseno": 16,
+  "originalidad": 14,
+  "relevancia": 14,
+  "titular": 9,
+  "interaccion": 8,
+  "marca": 5,
+  "total": 90
+ }
+}
