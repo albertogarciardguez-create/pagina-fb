@@ -16,27 +16,27 @@
  "titulo": "Prueba 3 · recorrido por el estadio",
  "scenes": [
   {
-   "say": "Esto es La Ciencia del Fútbol.",
+   "say": "Esto es La Ciencia del Fútbol: el juego, explicado por dentro.",
    "titulo": "LA CIENCIA\nDEL FÚTBOL",
    "jugador": 0,
    "cam": {
-    "az": 20,
-    "el": 68,
-    "dist": 135,
+    "az": 38,
+    "el": 30,
+    "dist": 165,
     "mira": [
      0,
-     0,
-     50
+     4,
+     52
     ]
    },
    "cam2": {
-    "az": 8,
-    "el": 30,
-    "dist": 70,
+    "az": 15,
+    "el": 22,
+    "dist": 80,
     "mira": [
      0,
-     2,
-     34
+     3,
+     36
     ]
    },
    "mus": "foso",
@@ -51,7 +51,7 @@
    "fuente": "Estadio original en 3D"
   },
   {
-   "say": "Vamos a bajar a la cancha… y ver el juego por dentro.",
+   "say": "Bajamos a la cancha, donde cada pase y cada disparo tiene su física.",
    "cam": {
     "az": 4,
     "el": 12,
@@ -84,7 +84,7 @@
    "fuente": "Estadio original en 3D"
   },
   {
-   "say": "Balones, jugadas y estadios, explicados.",
+   "say": "Y te la vamos a mostrar, paso a paso.",
    "cam": {
     "az": -4,
     "el": 4,

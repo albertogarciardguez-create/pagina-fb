@@ -434,7 +434,7 @@ function viñeta() { const v = g.createRadialGradient(W / 2, H * 0.45, H * 0.35,
 window.render = function (t) {
   const i = sceneAt(t), sc = S.scenes[i]; g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1;
   if (sc.tipo === 'cierre') { cierre(i, t); return; }
-  const est = MODELO(i, t); ponCam(camEn(i, t, est)); renderTodo(); g.drawImage(R.domElement, 0, 0); viñeta();
+  const est = MODELO(i, t), cc = camEn(i, t, est); ponCam(cc); if (scene.fog) { scene.fog.near = Math.max(60, cc.dist * 0.9); scene.fog.far = Math.max(260, cc.dist * 3); } renderTodo(); g.drawImage(R.domElement, 0, 0); viñeta();
   const fl = sc.flash ? Math.max(0, 1 - Math.abs(t - momento(i, sc.flash, 0.3)) / 0.15) : 0; if (fl > 0) { g.fillStyle = `rgba(255,255,255,${fl * 0.75})`; g.fillRect(0, 0, W, H); }
   titulo(i, t); etiquetas(i, t); dato(i, t); fuenteTxt(i); subtitulos(i, t);
   if (sc.lento) { const a = cl((t - momento(i, sc.lento, 0)) / 0.2, 0, 1) * (1 - cl((t - momento(i, sc.lento.hasta || {}, 99)) / 0.2, 0, 1)); if (a > 0) chip(sc.lento.t || 'CÁMARA LENTA', 190, 120, SF ? 44 : 30, C.tinta, C.acento, a); }
