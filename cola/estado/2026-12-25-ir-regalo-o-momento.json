@@ -1,5 +1,14 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "122277235916101860",
+   "url": "https://www.facebook.com/122277235916101860",
+   "programado": "2026-12-25 12:30",
+   "via": "windsor"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-25-ir-regalo-o-momento.mp4",
- "actualizado": "2026-12-25 07:42"
+ "actualizado": "2026-12-25 07:42",
+ "estado": "completo"
 }
