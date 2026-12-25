@@ -203,7 +203,7 @@ Imágenes/clips en `anime/img/<carpeta>/tNN.png|mp4` y audios propios en `anime/
 
 # Así funciona · 3D Technical Explainer, cel shading (desde el 24 dic 2026, piloto)
 
-Línea adicional de SF e IR (pedido de Alberto: «agrega este estilo de videos, no cambies lo calendarizado»): objetos 3D con sombreado cel y contorno negro, vista explotada, corte transversal y flujos internos. Plantilla `tecnico` (`engine/tecnico.html`, guía `engine/tecnico.md`), historias en `tecnico/`, reglas en `agentes/AGENTES.md` → «ASÍ FUNCIONA». En piloto: no se publica nada de esta línea hasta que Alberto apruebe.
+Línea adicional de SF e IR (pedido de Alberto: «agrega este estilo de videos, no cambies lo calendarizado»): objetos 3D con sombreado cel y contorno negro, vista explotada, corte transversal y flujos internos. Motor elegido (24 dic): plantilla `explicador3d` v2 (`engine/explicador3d.html`, guía `engine/explicador3d.md`); la plantilla `tecnico` queda archivada. Historias en `tecnico/`, reglas en `agentes/AGENTES.md` → «ASÍ FUNCIONA» y «🎬 FORMATO DE VIDEO DE IMPULSO REAL». IR: aprobado como pieza extra diaria a las 20:45. SF («La Ciencia del Fútbol»): pruebas en revisión con el agente de SF.
 
 ```bash
 python3 engine/build_diorama.py tecnico/<id>.json --preview
