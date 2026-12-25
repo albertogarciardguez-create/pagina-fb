@@ -1,0 +1,51 @@
+{
+ "serie": "Sabiduría en 15 segundos",
+ "voz": "jorge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_rate": "+4%",
+ "edge_tono": "-4Hz",
+ "cola": 2.4,
+ "id": "2026-12-25-sab-isaias-gran-luz",
+ "estilo": "biblia",
+ "categoria": "Sabiduría bíblica",
+ "vis": "camino",
+ "escena": "desierto",
+ "clave": "luz",
+ "accion": "resplandeció",
+ "etiqueta": "LA BIBLIA · ISAÍAS",
+ "referencia": "ISAÍAS 9, 2 · REINA-VALERA 1909",
+ "gancho_voz": "¿Sientes que caminas en la oscuridad?",
+ "frase": "El pueblo que andaba en tinieblas vió gran luz: los que moraban en tierra de sombra de muerte, luz resplandeció sobre ellos.",
+ "resaltar": [
+  "oscuridad?",
+  "tinieblas",
+  "luz:",
+  "luz",
+  "resplandeció"
+ ],
+ "autor": "Isaías 9, 2",
+ "obra": "Reina-Valera 1909",
+ "fuente": {
+  "cita": "Isaías 9:2, Reina-Valera 1909 (dominio público): «El pueblo que andaba en tinieblas vió gran luz: los que moraban en tierra de sombra de muerte, luz resplandeció sobre ellos.»",
+  "urls": [
+   "https://www.blueletterbible.org/rvr09/isa/9",
+   "https://bibliaparalela.com/isaiah/9-2.htm"
+  ]
+ },
+ "post": "¿Sientes que caminas en la oscuridad?\n\n«El pueblo que andaba en tinieblas vió gran luz: los que moraban en tierra de sombra de muerte, luz resplandeció sobre ellos.» (Isaías 9:2, Reina-Valera 1909)\n\nEs una de las profecías que más se leen en Navidad. Ninguna noche es tan larga que la luz no pueda alcanzarla.\n\n¿Qué luz llegó a tu vida este año?",
+ "hashtags": [
+  "#ImpulsoReal",
+  "#Fe",
+  "#Biblia",
+  "#Navidad",
+  "#SabiduriaDiaria"
+ ],
+ "redes_textos": {
+  "tiktok": "«El pueblo que andaba en tinieblas vió gran luz» — Isaías 9:2. ¿Qué luz llegó a tu vida este año? #Fe #Biblia #Navidad #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "Isaías 9:2: el pueblo que andaba en tinieblas vio gran luz #Shorts",
+   "descripcion": "Isaías 9:2, Reina-Valera 1909 (dominio público). Voz generada con IA.\n\n#Fe #Biblia #Navidad #SabiduriaDiaria"
+  }
+ },
+ "cierre": "«…andaba en tinieblas\nvió gran luz»"
+}
