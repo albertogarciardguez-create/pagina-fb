@@ -41,7 +41,7 @@ Las piezas que ya estaban programadas para el 25 dic salen igual (decisión de A
 
 ## 4. Cobertura de partidos (antes, durante y después)
 - **Antes:** horario, alineaciones confirmadas (solo cuando el club o la liga las publique), antecedentes, jugadores clave, estadística y diseño del enfrentamiento.
-- **Durante:** marcador, goles, expulsiones y medio tiempo. **Límite real:** los agentes corren en horarios fijos (06:07, 15:37 y 21:03), así que «durante» solo se cubre si una corrida cae con el partido en juego. Para un partido de máxima prioridad (clásico, final, México, liguilla) el agente de la mañana puede crear UNA corrida extra de una sola vez al final del partido (create_trigger con `run_once_at`); nada más.
+- **Durante:** marcador, goles, expulsiones y medio tiempo. **Límite real:** los agentes corren en horarios fijos (06:07 activa; 15:37 y 21:03 en cuanto Alberto apruebe crear esas dos tareas), así que «durante» solo se cubre si una corrida cae con el partido en juego. Para un partido de máxima prioridad (clásico, final, México, liguilla) el agente de la mañana puede crear UNA corrida extra de una sola vez al final del partido (create_trigger con `run_once_at`); nada más.
 - **Después:** resultado final, autores de los goles, jugador destacado (si no hay reconocimiento oficial, decir «selección editorial de Señor Fútbol»), estadística, consecuencia en la tabla, próximo partido y una pregunta concreta. Se publica en cuanto una fuente confiable confirma el resultado.
 
 ## 5. Plantillas
