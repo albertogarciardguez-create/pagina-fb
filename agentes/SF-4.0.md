@@ -21,7 +21,7 @@ Las piezas que ya estaban programadas para el 25 dic salen igual (decisión de A
 **Por formato (recursos):** 50 % imágenes informativas y resultados · 40 % videos cortos de actualidad · 10 % videos horizontales de análisis.
 **Por tema:** 35 % resultados y noticias de partidos importantes · 25 % actualidad y fichajes · 20 % estadísticas y comparativas · 10 % análisis y debate · 10 % curiosidades e historias reales ligadas a la actualidad.
 
-**Competencias, en orden:** Liga MX · Champions League · LaLiga · Premier League · Serie A · Bundesliga · Ligue 1 · Copa Libertadores · Selección Mexicana · torneos internacionales de selecciones · Liga MX Femenil · mexicanos en el extranjero. Cada día se eligen los partidos con más interés para el aficionado mexicano (México, Real Madrid/Barcelona, clásicos, mexicanos en Europa, FC Juárez).
+**Temas: SOLO estos (pedido de Alberto, 25 dic: «nada más que sea noticias de…»):** Premier League · Champions League · Liga MX · Real Madrid · Barcelona · PSG · Cristiano Ronaldo · Messi. Todo lo demás queda fuera (otras ligas, Selección, Femenil, mexicanos en el extranjero), salvo que el hecho toque a uno de estos (p. ej. un mexicano que juega la Champions o la Premier). Cada día se eligen las noticias y partidos de esta lista con más interés para el aficionado mexicano.
 
 ## 3. Calendario diario (hora de Ciudad Juárez; se ajusta cada semana con datos)
 | Hora | Pieza | Formato |
