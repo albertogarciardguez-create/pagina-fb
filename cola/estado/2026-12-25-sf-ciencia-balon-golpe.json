@@ -1,6 +1,16 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1311806231153749",
+   "url": "https://www.facebook.com/reel/1311806231153749",
+   "programado": "2026-12-25 13:00",
+   "via": "windsor",
+   "fecha": "2026-12-25 09:40"
+  }
+ },
  "aviso": "[diorama] AVISO: la voz no salió con el motor elegido; se usó el respaldo (falta la llave de ElevenLabs (ELEVENLABS_API_KEY o ~/.config/senorfutbol/elevenlabs.key)).",
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-25-sf-ciencia-balon-golpe.mp4",
- "actualizado": "2026-12-24 21:07"
+ "actualizado": "2026-12-25 09:40",
+ "estado": "completo"
 }
