@@ -1,0 +1,553 @@
+{
+ "id": "2026-12-24-ir-asi-funciona-elevador",
+ "titulo": "¿Qué pasa si se rompe el cable de un elevador?",
+ "plantilla": "explicador3d",
+ "modelo": "elevador",
+ "marca": "impulso",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "voice": "em_alex",
+ "speed": 1.06,
+ "pausaFrase": 0.2,
+ "pausaEscena": 0.25,
+ "inicio": 0.2,
+ "cola": 1.6,
+ "scenes": [
+  {
+   "say": "¿Qué pasa si se rompe el cable de un elevador?",
+   "titulo": "SI SE ROMPE\nEL CABLE…",
+   "fachada": 0.45,
+   "carro": {
+    "a": 8,
+    "s": 0,
+    "f": 0,
+    "dur": 4
+   },
+   "cam": {
+    "az": 16,
+    "el": 6,
+    "dist": 34,
+    "mira": [
+     0,
+     9,
+     1
+    ]
+   },
+   "cam2": {
+    "az": 22,
+    "el": 8,
+    "dist": 24,
+    "mira": [
+     0,
+     10,
+     0.5
+    ]
+   },
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "ciudad",
+     "s": 0,
+     "at": 0,
+     "g": 0.4
+    }
+   ],
+   "fuente": "Recreación 3D"
+  },
+  {
+   "say": "Para saberlo, hay que verlo por dentro.",
+   "fachada": {
+    "a": 0,
+    "s": 0,
+    "f": 0.1,
+    "dur": 1.6
+   },
+   "cam": {
+    "az": 26,
+    "el": 8,
+    "dist": 26,
+    "mira": [
+     0,
+     10.5,
+     0
+    ]
+   },
+   "cam2": {
+    "az": 35,
+    "el": 10,
+    "dist": 16,
+    "mira": [
+     0,
+     9.5,
+     -0.3
+    ]
+   },
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.6
+    }
+   ],
+   "fuente": "Recreación 3D"
+  },
+  {
+   "say": "Arriba, un motor gira una polea con canales. Por ella pasan los cables de acero.",
+   "carro": {
+    "a": 12,
+    "s": 0,
+    "f": 0,
+    "dur": 6
+   },
+   "cam": {
+    "az": 38,
+    "el": 16,
+    "dist": 6.5,
+    "mira": [
+     0.35,
+     23.1,
+     -0.7
+    ]
+   },
+   "cam2": {
+    "az": 58,
+    "el": 12,
+    "dist": 5.2,
+    "mira": [
+     0.3,
+     22.9,
+     -0.6
+    ]
+   },
+   "etiquetas": [
+    {
+     "t": "MOTOR",
+     "parte": "motor",
+     "lado": "d",
+     "dy": -170,
+     "s": 0,
+     "f": 0.35
+    },
+    {
+     "t": "POLEA",
+     "parte": "polea",
+     "lado": "i",
+     "dy": -150,
+     "s": 0,
+     "f": 0.75
+    },
+    {
+     "t": "CABLES",
+     "parte": "cables",
+     "lado": "i",
+     "dy": 80,
+     "off": [
+      0,
+      -2.5,
+      0
+     ],
+     "s": 1,
+     "f": 0.5
+    }
+   ],
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.35,
+     "g": 0.5
+    },
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.75,
+     "g": 0.5
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ],
+   "fuente": "Ilustración simplificada · Fuentes: Explain that Stuff y Mass.gov"
+  },
+  {
+   "say": "Del otro lado cuelga un contrapeso: pesa lo que la cabina, más entre el cuarenta y el cincuenta por ciento de su carga máxima.",
+   "edificio": 0,
+   "explota": {
+    "a": 1,
+    "s": 0,
+    "f": 0.05,
+    "dur": 1.6
+   },
+   "carro": {
+    "a": 7,
+    "s": 0,
+    "f": 0,
+    "dur": 4
+   },
+   "cam": {
+    "az": 62,
+    "el": 10,
+    "dist": 24,
+    "mira": [
+     0,
+     11.5,
+     -0.5
+    ]
+   },
+   "cam2": {
+    "az": 45,
+    "el": 12,
+    "dist": 21,
+    "mira": [
+     0,
+     11,
+     -0.5
+    ]
+   },
+   "dato": {
+    "n": "+40–50 %",
+    "l": "DE LA CARGA MÁXIMA",
+    "s": 0,
+    "f": 0.6,
+    "y": 330
+   },
+   "etiquetas": [
+    {
+     "t": "CONTRAPESO",
+     "parte": "contrapeso",
+     "lado": "i",
+     "s": 0,
+     "f": 0.3
+    },
+    {
+     "t": "CABINA",
+     "parte": "cabina",
+     "lado": "d",
+     "s": 0,
+     "f": 0.45
+    }
+   ],
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.05,
+     "g": 0.6
+    },
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.5
+    }
+   ],
+   "fuente": "Vista desmontada · Ilustración simplificada · Fuentes: Explain that Stuff y Mass.gov"
+  },
+  {
+   "say": "Así, el motor casi no levanta peso: solo mueve la diferencia.",
+   "explota": {
+    "a": 0,
+    "s": 0,
+    "f": 0,
+    "dur": 1.0
+   },
+   "carro": {
+    "a": 13,
+    "s": 0,
+    "f": 0.1,
+    "dur": 3.5
+   },
+   "cam": {
+    "az": 70,
+    "el": 8,
+    "dist": 19,
+    "mira": [
+     0,
+     12,
+     -0.5
+    ]
+   },
+   "cam2": {
+    "az": 80,
+    "el": 6,
+    "dist": 17,
+    "mira": [
+     0,
+     13,
+     -0.5
+    ]
+   },
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.4
+    }
+   ],
+   "fuente": "Ilustración simplificada · Fuentes: Explain that Stuff y Mass.gov"
+  },
+  {
+   "say": "Pero lo que te protege casi no se ve. No es un cable: son varios, por lo general de cuatro a seis.",
+   "cam": {
+    "az": 30,
+    "el": 10,
+    "dist": 3.2,
+    "mira": [
+     0,
+     17.5,
+     -0.3
+    ]
+   },
+   "cam2": {
+    "az": 55,
+    "el": 14,
+    "dist": 2.6,
+    "mira": [
+     0,
+     18.5,
+     -0.4
+    ]
+   },
+   "carro": {
+    "a": 13.5,
+    "s": 0,
+    "f": 0,
+    "dur": 5
+   },
+   "dato": {
+    "n": "4 A 6",
+    "l": "CABLES, POR LO GENERAL",
+    "s": 1,
+    "f": 0.5,
+    "y": 330
+   },
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.6
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ],
+   "fuente": "Fuentes: Mass.gov y Explain that Stuff"
+  },
+  {
+   "say": "Y si la cabina baja demasiado rápido, un regulador corta la corriente del motor… y activa unas pinzas.",
+   "velocidad": {
+    "a": 1,
+    "s": 0,
+    "f": 0.3,
+    "dur": 1.5
+   },
+   "carro": {
+    "a": 6,
+    "s": 0,
+    "f": 0,
+    "dur": 5
+   },
+   "cam": {
+    "az": 40,
+    "el": 14,
+    "dist": 3.0,
+    "mira": [
+     -1.25,
+     23.3,
+     0
+    ]
+   },
+   "cam2": {
+    "az": 20,
+    "el": 10,
+    "dist": 2.6,
+    "mira": [
+     -1.25,
+     23.3,
+     0
+    ]
+   },
+   "etiquetas": [
+    {
+     "t": "REGULADOR",
+     "parte": "regulador",
+     "lado": "d",
+     "dy": -180,
+     "s": 0,
+     "f": 0.5
+    }
+   ],
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "alarma",
+     "s": 0,
+     "at": 0.6,
+     "g": 0.3
+    },
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ],
+   "fuente": "Ilustración simplificada · Fuentes: Explain that Stuff y Mass.gov"
+  },
+  {
+   "say": "Las pinzas muerden los rieles de acero… y la cabina se detiene.",
+   "caida": {
+    "a": 0.9,
+    "s": 0,
+    "f": 0.05,
+    "dur": 0.6
+   },
+   "pinzas": {
+    "a": 1,
+    "s": 0,
+    "f": 0.25,
+    "dur": 0.35
+   },
+   "flash": {
+    "s": 0,
+    "f": 0.27
+   },
+   "cam": {
+    "az": 45,
+    "el": 6,
+    "dist": 2.4,
+    "mira": [
+     0.98,
+     5.4,
+     0
+    ]
+   },
+   "cam2": {
+    "az": 58,
+    "el": 4,
+    "dist": 2.0,
+    "mira": [
+     0.98,
+     5.0,
+     0
+    ]
+   },
+   "etiquetas": [
+    {
+     "t": "PINZAS DE SEGURIDAD",
+     "parte": "pinzas",
+     "lado": "i",
+     "dy": -260,
+     "s": 0,
+     "f": 0.35
+    }
+   ],
+   "mus": "mayor",
+   "sfx": [
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.05,
+     "g": 0.6
+    },
+    {
+     "k": "piedra",
+     "s": 0,
+     "at": 0.26,
+     "g": 0.9
+    }
+   ],
+   "fuente": "Fuentes: Explain that Stuff y HowStuffWorks"
+  },
+  {
+   "say": "La idea se demostró en mil ochocientos cincuenta y cuatro: Elisha Otis mandó cortar con un hacha la cuerda de su plataforma… y cayó apenas unos centímetros.",
+   "edificio": 1,
+   "dato": {
+    "n": "1854",
+    "l": "NUEVA YORK · ELISHA OTIS",
+    "s": 0,
+    "f": 0.15,
+    "y": 330
+   },
+   "cam": {
+    "az": 30,
+    "el": 6,
+    "dist": 30,
+    "mira": [
+     0,
+     9,
+     1
+    ]
+   },
+   "cam2": {
+    "az": 18,
+    "el": 4,
+    "dist": 44,
+    "mira": [
+     0,
+     9,
+     2
+    ]
+   },
+   "fachada": {
+    "a": 1,
+    "s": 0,
+    "f": 0.5,
+    "dur": 2.5
+   },
+   "mus": "mayor",
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.15,
+     "g": 0.6
+    }
+   ],
+   "fuente": "Fuentes: ASME y Explain that Stuff"
+  },
+  {
+   "say": "¿Tú te subes tranquilo? Sígueme para ver más cosas por dentro.",
+   "tipo": "cierre",
+   "mus": "mayor",
+   "q": [
+    "¿TÚ TE SUBES",
+    "TRANQUILO?"
+   ]
+  }
+ ],
+ "post": "¿Qué pasa si se rompe el cable de un elevador?\n\nUn elevador de tracción tiene arriba un motor que gira una polea con canales; por ella pasan los cables de acero. De un lado cuelga la cabina y del otro un contrapeso, que pesa lo que la cabina más alrededor del 40–50 % de su carga máxima. Así, el motor casi no levanta peso.\n\nLo que te protege:\n• No es un cable: por lo general son de cuatro a seis.\n• Si la cabina baja demasiado rápido, un regulador corta la corriente del motor y activa unas pinzas que muerden los rieles de acero.\n\nLa idea se demostró en 1854, en Nueva York: Elisha Otis mandó cortar con un hacha la cuerda de su plataforma y cayó apenas unos centímetros.\n\n¿Tú te subes tranquilo a un elevador?\n\nFuentes: Explain that Stuff, Mass.gov (Elevator 101), HowStuffWorks y ASME. Animación 3D ilustrativa; voz generada con IA.\n\n#ComoFunciona #Ingenieria #Ciencia",
+ "hashtags": [
+  "#ComoFunciona",
+  "#Ingenieria",
+  "#Ciencia"
+ ],
+ "sources": [
+  "https://explainthatstuff.com/how-elevators-work.html",
+  "https://www.mass.gov/files/documents/2016/07/qw/elevator-101.pdf",
+  "https://science.howstuffworks.com/transport/engines-equipment/elevator5.htm",
+  "https://www.asme.org/topics-resources/content/elisha-graves-otis"
+ ],
+ "redes_textos": {
+  "tiktok": "¿Qué pasa si se rompe el cable de un elevador? Lo abrimos en 3D para verlo por dentro. #ComoFunciona #Ingenieria #Ciencia",
+  "youtube": {
+   "titulo": "¿Qué pasa si se rompe el cable de un elevador? Así funciona por dentro #Shorts",
+   "descripcion": "Motor, polea, contrapeso, regulador y pinzas que muerden los rieles: así funciona el freno de seguridad de un elevador. La idea se demostró en 1854.\n\nFuentes: Explain that Stuff, Mass.gov, HowStuffWorks, ASME. Animación 3D ilustrativa; voz generada con IA.\n\n#ComoFunciona #Ingenieria #Ciencia"
+  },
+  "facebook": "¿Qué pasa si se rompe el cable de un elevador?\n\nUn elevador de tracción tiene arriba un motor que gira una polea con canales; por ella pasan los cables de acero. De un lado cuelga la cabina y del otro un contrapeso, que pesa lo que la cabina más alrededor del 40–50 % de su carga máxima. Así, el motor casi no levanta peso.\n\nLo que te protege:\n• No es un cable: por lo general son de cuatro a seis.\n• Si la cabina baja demasiado rápido, un regulador corta la corriente del motor y activa unas pinzas que muerden los rieles de acero.\n\nLa idea se demostró en 1854, en Nueva York: Elisha Otis mandó cortar con un hacha la cuerda de su plataforma y cayó apenas unos centímetros.\n\n¿Tú te subes tranquilo a un elevador?\n\nFuentes: Explain that Stuff, Mass.gov (Elevator 101), HowStuffWorks y ASME. Animación 3D ilustrativa; voz generada con IA.\n\n#ComoFunciona #Ingenieria #Ciencia"
+ }
+}

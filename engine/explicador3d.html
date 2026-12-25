@@ -359,11 +359,11 @@ MOD.elevador = () => {
   A.chispas = Array.from({ length: 24 }, (_, k) => { const c = new THREE.Mesh(new THREE.BoxGeometry(0.02, 0.09, 0.02), new THREE.MeshBasicMaterial({ color: k % 3 ? '#FFC24D' : '#FFF3C4' })); c.layers.set(2); scene.add(c); return c; });
   return (i, t) => {
     const fach = val(i, t, 'fachada', 1, true), car = val(i, t, 'carro', 6.4, true), ex = val(i, t, 'explota', 0, true), pinza = val(i, t, 'pinzas', 0), caida = val(i, t, 'caida', 0);
-    A.vidrio.opacity = 0.08 + 0.67 * fach; A.mullion.opacity = 0.15 + 0.85 * fach; A.fach.visible = fach > 0.02; A.edif.children.forEach(o => o.visible = true);
+    A.vidrio.opacity = 0.08 + 0.67 * fach; A.mullion.opacity = 0.15 + 0.85 * fach; A.fach.visible = fach > 0.02; A.edif.visible = val(i, t, 'edificio', 1, true) > 0.5;
     const y = car - caida; A.cab.position.set(0, y, ex * 1.8);
     const cwy = TOP - 2.6 - (car - 0.4); A.cw.position.set(0, Math.max(0.2, cwy), -1.15 - ex * 1.6);
     A.maq.position.set(0, TOP + 3.33 + ex * 1.6, -0.65 - ex * 0.4); A.polea.rotation.x = -car / 0.47;
-    A.reg.rotation.z = -car * 2 - (caida > 0 ? t * 18 : 0); A.vol.forEach((v, k) => { v.position.x = (k ? 1 : -1) * (0.08 + (caida > 0 ? 0.05 : 0)); });
+    const vel = Math.max(val(i, t, 'velocidad', 0), caida > 0 ? 1 : 0); A.reg.rotation.z = -car * 2 - vel * t * 18; A.vol.forEach((v, k) => { v.position.x = (k ? 1 : -1) * (0.08 + 0.05 * vel); });
     const mq = A.maq.position;
     A.cables.forEach(([m, x]) => pon(m, V3(x, y + 2.85, -0.2 + A.cab.position.z * 0), V3(x, mq.y + 0.62, mq.z + 0.45)));
     A.cables.forEach(([m]) => { m.position.z += 0; });

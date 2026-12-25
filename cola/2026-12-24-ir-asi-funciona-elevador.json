@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-24-ir-asi-funciona-elevador",
+ "pagina": "impulsoreal",
+ "motor": "diorama",
+ "historia": "tecnico/2026-12-24-ir-asi-funciona-elevador.json",
+ "hora": "2026-12-24 20:45",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Así funciona 3D",
+ "serie": "Así funciona (3D)",
+ "modelo": "C conocimiento práctico",
+ "tema": "¿Qué pasa si se rompe el cable de un elevador? Motor y polea, contrapeso (+40–50 % de la carga), 4–6 cables, regulador y pinzas de seguridad; Otis 1854",
+ "titulo": "¿Qué pasa si se rompe el cable de un elevador? Así funciona por dentro #Shorts",
+ "texto": "¿Qué pasa si se rompe el cable de un elevador?\n\nUn elevador de tracción tiene arriba un motor que gira una polea con canales; por ella pasan los cables de acero. De un lado cuelga la cabina y del otro un contrapeso, que pesa lo que la cabina más alrededor del 40–50 % de su carga máxima. Así, el motor casi no levanta peso.\n\nLo que te protege:\n• No es un cable: por lo general son de cuatro a seis.\n• Si la cabina baja demasiado rápido, un regulador corta la corriente del motor y activa unas pinzas que muerden los rieles de acero.\n\nLa idea se demostró en 1854, en Nueva York: Elisha Otis mandó cortar con un hacha la cuerda de su plataforma y cayó apenas unos centímetros.\n\n¿Tú te subes tranquilo a un elevador?\n\nFuentes: Explain that Stuff, Mass.gov (Elevator 101), HowStuffWorks y ASME. Animación 3D ilustrativa; voz generada con IA.\n\n#ComoFunciona #Ingenieria #Ciencia",
+ "redes_textos": {
+  "tiktok": "¿Qué pasa si se rompe el cable de un elevador? Lo abrimos en 3D para verlo por dentro. #ComoFunciona #Ingenieria #Ciencia",
+  "youtube": {
+   "titulo": "¿Qué pasa si se rompe el cable de un elevador? Así funciona por dentro #Shorts",
+   "descripcion": "Motor, polea, contrapeso, regulador y pinzas que muerden los rieles: así funciona el freno de seguridad de un elevador. La idea se demostró en 1854.\n\nFuentes: Explain that Stuff, Mass.gov, HowStuffWorks, ASME. Animación 3D ilustrativa; voz generada con IA.\n\n#ComoFunciona #Ingenieria #Ciencia"
+  },
+  "facebook": "¿Qué pasa si se rompe el cable de un elevador?\n\nUn elevador de tracción tiene arriba un motor que gira una polea con canales; por ella pasan los cables de acero. De un lado cuelga la cabina y del otro un contrapeso, que pesa lo que la cabina más alrededor del 40–50 % de su carga máxima. Así, el motor casi no levanta peso.\n\nLo que te protege:\n• No es un cable: por lo general son de cuatro a seis.\n• Si la cabina baja demasiado rápido, un regulador corta la corriente del motor y activa unas pinzas que muerden los rieles de acero.\n\nLa idea se demostró en 1854, en Nueva York: Elisha Otis mandó cortar con un hacha la cuerda de su plataforma y cayó apenas unos centímetros.\n\n¿Tú te subes tranquilo a un elevador?\n\nFuentes: Explain that Stuff, Mass.gov (Elevator 101), HowStuffWorks y ASME. Animación 3D ilustrativa; voz generada con IA.\n\n#ComoFunciona #Ingenieria #Ciencia"
+ },
+ "gancho": "¿Qué pasa si se rompe el cable de un elevador?",
+ "duracion_s": 56,
+ "estilo": "3D Technical Explainer cel shading (motor explicador3d v2): edificio con fachada que se vuelve transparente, vista desmontada, pinzas sobre el riel",
+ "costo": "$0 (voz edge)",
+ "calidad": {
+  "gancho": 17,
+  "retencion": 17,
+  "originalidad": 14,
+  "valor": 14,
+  "interaccion": 9,
+  "audiovisual": 8,
+  "monetizable": 9,
+  "total": 88,
+  "evaluador": "autoevaluación del agente; formato aprobado por Alberto en vivo el 24 dic"
+ },
+ "experimento": "primer episodio publicado de «Así funciona 3D» (pieza extra; Alberto lo pidió en vivo el 24 dic)",
+ "solo_render": true
+}
