@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "122277234290101860",
+   "url": "https://www.facebook.com/122277234290101860",
+   "programado": "2026-12-25 10:00",
+   "via": "windsor"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-25-ir-regalo-no-te-quedo.jpg",
- "actualizado": "2026-12-25 07:33"
+ "actualizado": "2026-12-25 07:33",
+ "imagen": "https://raw.githubusercontent.com/albertogarciardguez-create/pagina-fb/main/docs/tarjetas/2026-12-25-ir-regalo-no-te-quedo.jpg",
+ "estado": "completo"
 }
