@@ -1,0 +1,273 @@
+{
+ "id": "2026-12-26-sf-anime-cristiano-chilena",
+ "marca": "senorfutbol",
+ "titulo": "El día que *Cristiano* hizo que lo aplaudiera el estadio rival",
+ "formato": "9:16",
+ "tts": "edge",
+ "pausa": 0.7,
+ "estilo": "Japanese sports anime film still, cel shading, clean bold line art, dramatic night stadium floodlights, volumetric light beams, lens flare, painterly packed crowd, high contrast cinematic color grade. No text, no letters, no numbers on scoreboards, no logos, no club crests, no sponsor marks, no brand logos on boots or kits, no watermark.",
+ "personajes": {
+  "ESTRELLA": "football superstar inspired by a famous Portuguese forward: tall athletic build, short dark hair with faded sides, determined eyes, plain white kit with no crest and no sponsor, number 7 on the back, white socks",
+  "PORTERO": "veteran goalkeeper, late 30s, short greying hair, grey goalkeeper kit with black trim, no logos",
+  "DEFENSA": "central defender, early 30s, dark hair, black-and-white vertical striped kit with no crest and no sponsor",
+  "AFICIONADO": "home supporter in his 40s in the stands, black-and-white striped scarf without logos, beard",
+  "NINO": "boy about 10 years old in the stands next to AFICIONADO, black-and-white striped jersey without logos"
+ },
+ "voces": {
+  "AFICIONADO": {
+   "edge": "es-MX-JorgeNeural",
+   "kokoro": "em_alex",
+   "vel": 1.05,
+   "grito": true
+  },
+  "NINO": {
+   "edge": "es-MX-DaliaNeural",
+   "kokoro": "ef_dora",
+   "semitonos": 3,
+   "vel": 1.08
+  },
+  "COMENTARISTA": {
+   "edge": "es-US-AlonsoNeural",
+   "kokoro": "em_santa",
+   "vel": 1.12,
+   "grito": true
+  }
+ },
+ "tomas": [
+  {
+   "src": "anime/img/2026-12-26-cristiano-chilena/t01.png",
+   "dur": 2.0,
+   "mov": "in",
+   "fx": [
+    "flash"
+   ],
+   "sfx": [
+    "estadio"
+   ],
+   "prompt": "extreme close-up of a white football resting on the penalty spot grass at night, floodlights blooming behind, shallow depth of field"
+  },
+  {
+   "src": "anime/img/2026-12-26-cristiano-chilena/t02.png",
+   "dur": 2.2,
+   "mov": "right",
+   "fx": [],
+   "sfx": [
+    "silbato"
+   ],
+   "prompt": "wide establishing shot of a packed European stadium at night from high above, home crowd in black-and-white, tense atmosphere"
+  },
+  {
+   "src": "anime/img/2026-12-26-cristiano-chilena/t03.png",
+   "dur": 2.2,
+   "mov": "in",
+   "fx": [],
+   "sfx": [],
+   "prompt": "ESTRELLA walking onto the pitch under floodlights, crowd whistling behind him, low angle heroic shot",
+   "dice": {
+    "quien": "COMENTARISTA",
+    "t": "Turín. Cuartos de final de la Champions."
+   }
+  },
+  {
+   "src": "anime/img/2026-12-26-cristiano-chilena/t04.png",
+   "dur": 2.0,
+   "mov": "golpe",
+   "fx": [
+    "golpe"
+   ],
+   "sfx": [
+    "golpe"
+   ],
+   "prompt": "ESTRELLA tapping the ball into the net with his right foot, ball bulging the net, motion lines",
+   "dice": {
+    "quien": "COMENTARISTA",
+    "t": "¡Gol al minuto tres!"
+   }
+  },
+  {
+   "src": "anime/img/2026-12-26-cristiano-chilena/t05.png",
+   "dur": 2.2,
+   "mov": "left",
+   "fx": [],
+   "sfx": [],
+   "prompt": "AFICIONADO in the stands with his head in his hands, NINO next to him looking worried, crowd blurred",
+   "dice": {
+    "quien": "AFICIONADO",
+    "t": "Otra vez él…"
+   }
+  },
+  {
+   "src": "anime/img/2026-12-26-cristiano-chilena/t06.png",
+   "dur": 2.0,
+   "mov": "in",
+   "fx": [
+    "lento"
+   ],
+   "sfx": [
+    "latido"
+   ],
+   "prompt": "extreme close-up of ESTRELLA's eyes, reflection of floodlights in the iris, intense anime eye detail"
+  },
+  {
+   "src": "anime/img/2026-12-26-cristiano-chilena/t07.png",
+   "dur": 2.0,
+   "mov": "right",
+   "fx": [
+    "lineas"
+   ],
+   "sfx": [
+    "whoosh"
+   ],
+   "prompt": "a white-kit winger running down the right flank and whipping a cross into the box, speed lines"
+  },
+  {
+   "src": "anime/img/2026-12-26-cristiano-chilena/t08.png",
+   "dur": 2.0,
+   "mov": "up",
+   "fx": [],
+   "sfx": [],
+   "prompt": "the ball flying high above the penalty area against the floodlights, players looking up, low angle",
+   "dice": {
+    "quien": "NINO",
+    "t": "¿Está muy alta?"
+   }
+  },
+  {
+   "src": "anime/img/2026-12-26-cristiano-chilena/t09.png",
+   "dur": 1.8,
+   "mov": "in",
+   "fx": [
+    "lento"
+   ],
+   "sfx": [
+    "latido"
+   ],
+   "prompt": "ESTRELLA leaping backwards into the air, body horizontal, scissor kick starting, dramatic low angle against floodlights"
+  },
+  {
+   "src": "anime/img/2026-12-26-cristiano-chilena/t10.png",
+   "dur": 1.8,
+   "mov": "none",
+   "fx": [
+    "lento",
+    "lineas"
+   ],
+   "sfx": [],
+   "prompt": "side view of ESTRELLA fully horizontal in mid-air, right foot high above his head striking the ball, sparks of light, speed lines",
+   "climax": true,
+   "portada": true
+  },
+  {
+   "src": "anime/img/2026-12-26-cristiano-chilena/t11.png",
+   "dur": 1.6,
+   "mov": "golpe",
+   "fx": [
+    "blanco",
+    "temblor"
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "prompt": "view from behind the goal: the ball rocketing toward the net, PORTERO frozen and unable to move"
+  },
+  {
+   "src": "anime/img/2026-12-26-cristiano-chilena/t12.png",
+   "dur": 2.0,
+   "mov": "in",
+   "fx": [],
+   "sfx": [
+    "ovacion"
+   ],
+   "prompt": "the net bulging violently, PORTERO on the ground looking back, ball in the top of the net",
+   "dice": {
+    "quien": "COMENTARISTA",
+    "t": "¡Golazo! ¡De chilena!"
+   }
+  },
+  {
+   "src": "anime/img/2026-12-26-cristiano-chilena/t13.png",
+   "dur": 2.0,
+   "mov": "left",
+   "fx": [],
+   "sfx": [],
+   "prompt": "DEFENSA standing frozen with hands on his head, disbelief"
+  },
+  {
+   "src": "anime/img/2026-12-26-cristiano-chilena/t14.png",
+   "dur": 2.2,
+   "mov": "in",
+   "fx": [],
+   "sfx": [],
+   "prompt": "NINO in the stands with mouth open in awe, AFICIONADO beside him speechless",
+   "dice": {
+    "quien": "NINO",
+    "t": "Papá… ¿qué fue eso?"
+   }
+  },
+  {
+   "src": "anime/img/2026-12-26-cristiano-chilena/t15.png",
+   "dur": 2.2,
+   "mov": "out",
+   "fx": [
+    "fundido"
+   ],
+   "sfx": [
+    "ovacion"
+   ],
+   "prompt": "AFICIONADO standing up and starting to applaud, other home fans in black-and-white around him beginning to stand",
+   "dice": {
+    "quien": "AFICIONADO",
+    "t": "No sé… pero se aplaude."
+   }
+  },
+  {
+   "src": "anime/img/2026-12-26-cristiano-chilena/t16.png",
+   "dur": 2.4,
+   "mov": "up",
+   "fx": [],
+   "sfx": [
+    {
+     "k": "ovacion",
+     "at": 0,
+     "dur": 4,
+     "g": 1
+    }
+   ],
+   "prompt": "the whole home stand on its feet applauding, black-and-white scarves raised, golden floodlight glow",
+   "dice": {
+    "quien": "COMENTARISTA",
+    "t": "¡Hasta la afición rival lo aplaude!"
+   }
+  },
+  {
+   "src": "anime/img/2026-12-26-cristiano-chilena/t17.png",
+   "dur": 2.4,
+   "mov": "in",
+   "fx": [
+    "fundido"
+   ],
+   "sfx": [],
+   "prompt": "ESTRELLA on the pitch raising his hand to thank the home crowd, humble expression, floodlights behind"
+  }
+ ],
+ "cierre": {
+  "pregunta": "¿La mejor chilena de la historia de la Champions?",
+  "dur": 3.5
+ },
+ "post": "El día que Cristiano hizo que lo aplaudiera el estadio rival.\n\n3 de abril de 2018, Turín, cuartos de final de la Champions. Cristiano Ronaldo anotó al minuto 3 y, después de la hora de juego, metió una chilena que puso de pie a la afición de la Juventus. El Real Madrid ganó 0-3.\n\nRecreación animada con personajes inspirados.\n\n¿Es la mejor chilena de la historia de la Champions?",
+ "hashtags": [
+  "#CristianoRonaldo",
+  "#ChampionsLeague",
+  "#RealMadrid"
+ ],
+ "redes_textos": {
+  "facebook": "El día que Cristiano hizo que lo aplaudiera el estadio rival.\n\n3 de abril de 2018, Turín, cuartos de final de la Champions. Cristiano Ronaldo anotó al minuto 3 y, después de la hora de juego, metió una chilena que puso de pie a la afición de la Juventus. El Real Madrid ganó 0-3.\n\nRecreación animada con personajes inspirados.\n\n¿Es la mejor chilena de la historia de la Champions?\n\n#CristianoRonaldo #ChampionsLeague #RealMadrid",
+  "tiktok": "El día que hasta la afición rival aplaudió a Cristiano 👏 ¿La mejor chilena de la Champions? #cristianoronaldo #championsleague #anime"
+ },
+ "sources": [
+  "https://www.uefa.com/uefachampionsleague/match/2021701--juventus-vs-real-madrid/postmatch/report/",
+  "https://espndeportes.espn.com/futbol/reporte/_/juegoId/509303",
+  "verificado 2026-12-25 (Ciudad Juárez)"
+ ],
+ "nota": "Fecha, Turín, cuartos de final ida, 0-3, gol de Cristiano al 3', chilena después de la hora (ESPN: 64') y aplausos de la afición local: UEFA y ESPN. No se dice quién centró ni se pone a Cristiano a decir nada: solo hablan personajes genéricos (comentarista, aficionado y su hijo). Sin escudos, patrocinadores ni marcas; personaje inspirado, no retrato. Imágenes: Alberto las genera gratis en Open-Generative-AI (sd.cpp en su Mac) con prompts.txt."
+}
