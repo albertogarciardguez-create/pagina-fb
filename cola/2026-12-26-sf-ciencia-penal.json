@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-26-sf-ciencia-penal",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "tecnico/2026-12-26-sf-ciencia-penal.json",
+ "hora": "2026-12-26 13:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF · La Ciencia del Fútbol 3D",
+ "serie": "La Ciencia del Fútbol",
+ "franquicia": "La Ciencia del Fútbol",
+ "personaje": "balón, futbolista genérico y vista del portero",
+ "tema": "Ep. 2 · La ciencia del penal: 11 m, portería 7.32 × 2.44, Ley 14, ≈0.4 s a 100 km/h (cálculo) y estudio de 286 penales (Bar-Eli 2007)",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 89,
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 15,
+  "comico_emocional_o_informativo": 14,
+  "interaccion": 9,
+  "audiovisual": 8,
+  "monetizable": 8
+ },
+ "costo": "$0 render · voz ElevenLabs si hay llave (respaldo edge)",
+ "experimento": "ep. 2; calendario piloto (sábado = penal); 56.8 s; vista del portero (no hay modelo de portero)"
+}

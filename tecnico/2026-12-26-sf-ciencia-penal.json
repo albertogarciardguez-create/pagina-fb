@@ -1,0 +1,548 @@
+{
+ "serie": "La Ciencia del Fútbol",
+ "plantilla": "explicador3d",
+ "modelo": "balon",
+ "marca": "senorfutbol",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-2Hz",
+ "voice": "em_alex",
+ "speed": 1.06,
+ "pausaFrase": 0.22,
+ "pausaEscena": 0.28,
+ "inicio": 0.2,
+ "cola": 1.6,
+ "id": "2026-12-26-sf-ciencia-penal",
+ "titulo": "La Ciencia del Fútbol 2 · Por qué es tan difícil atajar un penal",
+ "scenes": [
+  {
+   "say": "Eres el portero. El balón está a once metros… y ya te lo patearon.",
+   "titulo": "¿ALCANZAS\nA LLEGAR?",
+   "golpe": {
+    "de": 0.3,
+    "a": 1,
+    "s": 1,
+    "f": 0.0,
+    "dur": 2.2,
+    "lineal": true
+   },
+   "vuelo": {
+    "a": 1,
+    "s": 2,
+    "f": 0.25,
+    "dur": 0.6,
+    "lineal": true
+   },
+   "cam": {
+    "az": 180,
+    "el": 8,
+    "dist": 11,
+    "mira": [
+     0,
+     0.2,
+     11
+    ]
+   },
+   "cam2": {
+    "az": 184,
+    "el": 9,
+    "dist": 10,
+    "mira": [
+     0,
+     0.3,
+     11
+    ]
+   },
+   "flash": {
+    "s": 2,
+    "f": 0.55
+   },
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "estadio",
+     "s": 0,
+     "at": 0,
+     "g": 0.4
+    },
+    {
+     "k": "latido",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.8
+    },
+    {
+     "k": "patada",
+     "s": 2,
+     "at": 0.25,
+     "g": 0.9
+    },
+    {
+     "k": "whoosh",
+     "s": 2,
+     "at": 0.3,
+     "g": 0.8
+    }
+   ],
+   "fuente": "Simulación ilustrativa · balón genérico"
+  },
+  {
+   "golpe": {
+    "a": 0,
+    "s": 0,
+    "f": 0,
+    "dur": 0.05
+   },
+   "vuelo": {
+    "a": 0,
+    "s": 0,
+    "f": 0,
+    "dur": 0.05
+   },
+   "say": "Hoy, la ciencia del penal: por qué es tan difícil atajarlo.",
+   "jugador": 0,
+   "cam": {
+    "az": 20,
+    "el": 42,
+    "dist": 150,
+    "mira": [
+     0,
+     0,
+     30
+    ]
+   },
+   "cam2": {
+    "az": 12,
+    "el": 36,
+    "dist": 120,
+    "mira": [
+     0,
+     0,
+     20
+    ]
+   },
+   "corteCam": true,
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "estadio",
+     "s": 0,
+     "at": 0,
+     "g": 0.5
+    }
+   ],
+   "fuente": "Estadio original en 3D"
+  },
+  {
+   "say": "El punto penal está a once metros de la portería.",
+   "jugador": 0,
+   "cam": {
+    "az": 0,
+    "el": 30,
+    "dist": 24,
+    "mira": [
+     0,
+     0.5,
+     8.5
+    ]
+   },
+   "cam2": {
+    "az": 8,
+    "el": 28,
+    "dist": 22,
+    "mira": [
+     0,
+     0.5,
+     8.5
+    ]
+   },
+   "dato": {
+    "n": "11 M",
+    "l": "LEY 1 DEL REGLAMENTO",
+    "s": 0,
+    "f": 0.5,
+    "y": 330
+   },
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.6
+    }
+   ],
+   "fuente": "Fuente: IFAB, Ley 1"
+  },
+  {
+   "say": "La portería mide siete metros treinta y dos de ancho… y dos cuarenta y cuatro de alto.",
+   "jugador": 0,
+   "cam": {
+    "az": 0,
+    "el": 3,
+    "dist": 30,
+    "mira": [
+     0,
+     1.2,
+     0
+    ]
+   },
+   "cam2": {
+    "az": 6,
+    "el": 3,
+    "dist": 26,
+    "mira": [
+     0,
+     1.2,
+     0
+    ]
+   },
+   "dato": {
+    "n": "7.32 × 2.44 M",
+    "l": "LEY 1 DEL REGLAMENTO",
+    "s": 1,
+    "f": 0.2,
+    "y": 330
+   },
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.4,
+     "g": 0.6
+    },
+    {
+     "k": "tick",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.6
+    }
+   ],
+   "fuente": "Fuente: IFAB, Ley 1"
+  },
+  {
+   "say": "Y tú no te puedes adelantar: al momento del disparo, al menos parte de un pie tiene que estar en la línea.",
+   "jugador": 0,
+   "cam": {
+    "az": 90,
+    "el": 3,
+    "dist": 5,
+    "mira": [
+     0,
+     0.3,
+     0
+    ]
+   },
+   "cam2": {
+    "az": 110,
+    "el": 5,
+    "dist": 4,
+    "mira": [
+     0,
+     0.3,
+     0
+    ]
+   },
+   "sello": {
+    "t": "LEY 14",
+    "s": 1,
+    "f": 0.4,
+    "y": 330
+   },
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.4,
+     "g": 0.7
+    }
+   ],
+   "fuente": "Fuente: IFAB, Ley 14"
+  },
+  {
+   "say": "Ahora, la cuenta. Si el balón sale a cien kilómetros por hora… llega en unas cuatro décimas de segundo.",
+   "jugador": 1,
+   "golpe": {
+    "de": 0.3,
+    "a": 1,
+    "s": 0,
+    "f": 0.2,
+    "dur": 2.4,
+    "lineal": true
+   },
+   "vuelo": {
+    "a": 1,
+    "s": 1,
+    "f": 0.0,
+    "dur": 1.0,
+    "lineal": true
+   },
+   "lento": {
+    "s": 0,
+    "f": 0,
+    "t": "CÁMARA LENTA"
+   },
+   "cam": {
+    "az": 150,
+    "el": 8,
+    "dist": 3.0,
+    "mira": [
+     0,
+     0.3,
+     10.5
+    ],
+    "sigue": [
+     0,
+     0.2,
+     0
+    ]
+   },
+   "cam2": {
+    "az": 175,
+    "el": 6,
+    "dist": 4.0,
+    "mira": [
+     0,
+     0.3,
+     9
+    ],
+    "sigue": [
+     0,
+     0.3,
+     0
+    ]
+   },
+   "dato": {
+    "n": "≈ 0.4 S",
+    "l": "CÁLCULO: 11 M A 100 KM/H",
+    "s": 2,
+    "f": 0.4,
+    "y": 330
+   },
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "patada",
+     "s": 1,
+     "at": 0.0,
+     "g": 0.9
+    },
+    {
+     "k": "whoosh",
+     "s": 1,
+     "at": 0.05,
+     "g": 0.8
+    },
+    {
+     "k": "tick",
+     "s": 2,
+     "at": 0.4,
+     "g": 0.6
+    }
+   ],
+   "fuente": "Simulación ilustrativa · cálculo: 11 m ÷ 27.8 m/s"
+  },
+  {
+   "golpe": {
+    "a": 0,
+    "s": 0,
+    "f": 0,
+    "dur": 0.05
+   },
+   "vuelo": {
+    "a": 0,
+    "s": 0,
+    "f": 0,
+    "dur": 0.05
+   },
+   "say": "Con tan poco tiempo… muchos porteros mejor se avientan a un lado.",
+   "jugador": 0,
+   "cam": {
+    "az": 180,
+    "el": 8,
+    "dist": 11,
+    "mira": [
+     0,
+     0.2,
+     11
+    ]
+   },
+   "cam2": {
+    "az": 200,
+    "el": 10,
+    "dist": 10,
+    "mira": [
+     0,
+     0.2,
+     11
+    ]
+   },
+   "corteCam": true,
+   "mus": "foso",
+   "sfx": [
+    {
+     "k": "latido",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.8
+    }
+   ],
+   "fuente": "Simulación ilustrativa · balón genérico"
+  },
+  {
+   "say": "Un estudio revisó doscientos ochenta y seis penales: los porteros casi siempre se lanzaron a la izquierda o a la derecha.",
+   "jugador": 0,
+   "cam": {
+    "az": 60,
+    "el": 20,
+    "dist": 9,
+    "mira": [
+     0,
+     1,
+     1
+    ]
+   },
+   "cam2": {
+    "az": 40,
+    "el": 16,
+    "dist": 8,
+    "mira": [
+     0,
+     1,
+     1
+    ]
+   },
+   "dato": {
+    "n": "286 PENALES",
+    "l": "MEDICIÓN REAL · BAR-ELI Y OTROS, 2007",
+    "s": 0,
+    "f": 0.5,
+    "y": 330
+   },
+   "mus": "menor",
+   "sfx": [
+    {
+     "k": "tick",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.6
+    }
+   ],
+   "fuente": "Fuente: Journal of Economic Psychology, 2007"
+  },
+  {
+   "say": "Y lo que más atajó fue… quedarse al centro.",
+   "jugador": 0,
+   "cam": {
+    "az": 180,
+    "el": 6,
+    "dist": 8,
+    "mira": [
+     0,
+     1.2,
+     3
+    ]
+   },
+   "cam2": {
+    "az": 180,
+    "el": 5,
+    "dist": 6,
+    "mira": [
+     0,
+     1.2,
+     3
+    ]
+   },
+   "sello": {
+    "t": "AL CENTRO",
+    "s": 1,
+    "f": 0.3,
+    "y": 330
+   },
+   "mus": "mayor",
+   "sfx": [
+    {
+     "k": "sello",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.7
+    }
+   ],
+   "fuente": "Fuentes: Bar-Eli y otros, 2007 · British Psychological Society"
+  },
+  {
+   "say": "Once metros, cuatro décimas de segundo… y una decisión antes de que te pateen.",
+   "jugador": 0,
+   "cam": {
+    "az": 20,
+    "el": 42,
+    "dist": 150,
+    "mira": [
+     0,
+     0,
+     30
+    ]
+   },
+   "cam2": {
+    "az": 12,
+    "el": 40,
+    "dist": 135,
+    "mira": [
+     0,
+     0,
+     26
+    ]
+   },
+   "corteCam": true,
+   "mus": "mayor",
+   "sfx": [
+    {
+     "k": "estadio",
+     "s": 0,
+     "at": 0,
+     "g": 0.5
+    }
+   ],
+   "fuente": "Estadio original en 3D"
+  },
+  {
+   "tipo": "cierre",
+   "say": "Y tú, de portero: ¿te avientas… o te quedas al centro?",
+   "mus": "mayor",
+   "q": [
+    "¿TE AVIENTAS",
+    "O TE QUEDAS?"
+   ]
+  }
+ ],
+ "post": "Eres el portero: el balón está a 11 metros… y ya te lo patearon.\n\nEl punto penal está a 11 m y la portería mide 7.32 m por 2.44 m. El reglamento no te deja adelantarte: al momento del disparo, al menos parte de un pie tiene que estar en la línea.\n\nLa cuenta: un balón a 100 km/h recorre esos 11 metros en unas cuatro décimas de segundo. Un estudio de 286 penales (Bar-Eli y otros, 2007) encontró que los porteros casi siempre se lanzan a un lado… y que quedarse al centro fue lo que más atajó. La animación es una simulación ilustrativa.\n\nY tú, de portero: ¿te avientas o te quedas al centro?",
+ "hashtags": [
+  "#Futbol",
+  "#CienciaDelFutbol",
+  "#Penal"
+ ],
+ "redes_textos": {
+  "facebook": "Eres el portero: el balón está a 11 metros… y ya te lo patearon.\n\nEl punto penal está a 11 m y la portería mide 7.32 m por 2.44 m. El reglamento no te deja adelantarte: al momento del disparo, al menos parte de un pie tiene que estar en la línea.\n\nLa cuenta: un balón a 100 km/h recorre esos 11 metros en unas cuatro décimas de segundo. Un estudio de 286 penales (Bar-Eli y otros, 2007) encontró que los porteros casi siempre se lanzan a un lado… y que quedarse al centro fue lo que más atajó. La animación es una simulación ilustrativa.\n\nY tú, de portero: ¿te avientas o te quedas al centro?\n\n#Futbol #CienciaDelFutbol #Penal",
+  "tiktok": "11 metros y 0.4 segundos ⚽🧤 ¿Te avientas o te quedas al centro? #futbol #cienciadelfutbol #penal",
+  "youtube": {
+   "titulo": "Por qué es tan difícil atajar un penal #Shorts",
+   "descripcion": "11 metros, 0.4 segundos y una decisión: la ciencia del penal. Animación ilustrativa.\n#Futbol #CienciaDelFutbol #Penal"
+  }
+ },
+ "comentario_fijado": "Dato real: en 286 penales analizados (Bar-Eli y otros, 2007) los porteros casi siempre se lanzaron a un lado, aunque quedarse al centro fue lo que más atajó. ¿Tú qué harías?",
+ "sources": [
+  "https://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-1---the-field-of-play",
+  "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)",
+  "https://en.wikipedia.org/wiki/Goal_area",
+  "https://theifab.com/laws/latest/the-penalty-kick",
+  "https://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-14---the-penalty-kick",
+  "https://mpra.ub.uni-muenchen.de/4477/",
+  "https://ideas.repec.org/a/eee/joepsy/v28y2007i5p606-621.html",
+  "https://www.bps.org.uk/research-digest/dont-jump-advice-goalkeepers-economic-psychology",
+  "verificado 2026-12-25 (Ciudad Juárez)"
+ ],
+ "nota": "11 m: Ley 1 (The FA) y Wikipedia (penalty kick). 7.32 × 2.44 m: Ley 1 (The FA) y Wikipedia (goal area). Pie en la línea al disparar: IFAB y The FA, Ley 14. 286 penales y 'casi siempre se lanzan': resumen del estudio (MPRA/RePEc) y BPS (93.7 %, no se dice en voz porque el resumen no lo trae). Quedarse al centro fue lo óptimo: resumen; atajó más (33.3 % contra 12.6–14.2 %): BPS. 0.4 s = cálculo (11 m ÷ 27.8 m/s), se dice como condición «si sale a 100 km/h», no como medición. No hay modelo de portero: se usa la vista del portero."
+}
