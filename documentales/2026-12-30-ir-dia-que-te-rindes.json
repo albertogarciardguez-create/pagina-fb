@@ -78,84 +78,83 @@
  ],
  "thumbChip": "12 DE ENERO",
  "miniatura": 0,
- "miniatura_t": 0.62,
+ "miniatura_t": 0.85,
  "scenes": [
   {
-   "set": "calle",
+   "set": "gimnasio",
    "say": "Martes doce de enero de dos mil veintisiete. Anótalo. Según los datos de Strava, una de las aplicaciones deportivas más usadas del mundo, ese es el día en que más gente abandona su propósito de Año Nuevo. Tiene hasta nombre: el Día de los que se rinden.",
    "cam": [
     {
      "at": 0,
      "pos": [
-      -16,
-      1.0,
-      -2.0
+      3,
+      1.8,
+      5.5
      ],
      "mira": [
-      -7,
-      1.6,
-      -8
+      -3,
+      1.3,
+      -2.5
      ],
-     "fov": 34
+     "fov": 40
     },
     {
-     "at": 0.5,
+     "at": 0.55,
      "pos": [
-      -5.5,
-      1.5,
-      -2.2
+      -4.5,
+      2.0,
+      1.0
      ],
      "mira": [
-      -1,
+      -9.9,
       2.2,
-      -10
+      -1.5
      ],
      "fov": 36
     },
     {
      "at": 1,
      "pos": [
-      -2.6,
-      1.5,
-      -4.6
+      -7.4,
+      2.3,
+      -0.9
      ],
      "mira": [
-      0.5,
-      2.0,
-      -10.5
+      -9.9,
+      2.3,
+      -1.5
      ],
      "fov": 30
     }
    ],
-   "ambiente": "ciudad",
    "mus": "foso",
    "nivel": 0.6,
    "actores": [
     {
      "id": "beto",
      "p": [
-      -11,
-      -7.0
+      1.5,
+      -0.8
      ],
-     "mira": 1,
-     "cara": "neutral",
+     "mira": -1,
+     "cara": "contento",
      "obj": "celular",
      "ruta": [
       {
        "s": 0,
-       "at": 0.0,
+       "at": 0.05,
        "a": [
-        -1.6,
-        -7.2
+        -5.8,
+        -1.0
        ],
-       "dur": 6.0
+       "dur": 5.5
       }
      ],
      "acc": [
       {
        "s": 1,
        "at": 0.5,
-       "pose": "sorpresa",
+       "pose": "senala",
        "cara": "sorpresa",
        "obj": null
       },
@@ -166,18 +165,6 @@
        "cara": "preocupado"
       }
      ]
-    }
-   ],
-   "precios": [
-    {
-     "t": "12 ENE",
-     "x": 0.4,
-     "y": 2.4,
-     "z": -9.4,
-     "s": 1,
-     "at": 0.3,
-     "tam": 0.9,
-     "color": "nar"
     }
    ],
    "rotulo": {
@@ -200,7 +187,8 @@
      "at": 0.3,
      "g": 0.7
     }
-   ]
+   ],
+   "ambiente": "interior"
   },
   {
    "set": "ciudad",
@@ -215,7 +203,7 @@
      ],
      "mira": [
       0,
-      0,
+      8,
       0
      ],
      "fov": 40
@@ -224,134 +212,137 @@
      "at": 1,
      "pos": [
       50,
-      60,
+      50,
       75
      ],
      "mira": [
       0,
-      0,
+      10,
       0
      ],
      "fov": 40
     }
    ],
-   "ciudad": {
-    "s": 0,
-    "at": 0.1,
-    "dur": 9
-   },
    "mus": "foso",
-   "nivel": 0.6
+   "nivel": 0.6,
+   "fuegos": true,
+   "ciudad": {
+    "ocultar": true
+   }
   },
   {
-   "set": "tienda",
+   "set": "casa",
    "say": "Beto es uno de ellos. Esta noche va a comer sus doce uvas y a pedir doce deseos, como cada año. Y como cada año, en febrero ya ni se va a acordar de cuáles eran.",
    "cam": [
     {
      "at": 0,
      "pos": [
-      -0.2,
+      0.5,
       1.7,
-      7.0
+      5.2
      ],
      "mira": [
-      2.6,
+      0,
       1.2,
-      1.4
+      -1.5
      ],
-     "fov": 36
+     "fov": 40
+    },
+    {
+     "at": 0.6,
+     "pos": [
+      -1.6,
+      1.4,
+      2.2
+     ],
+     "mira": [
+      0.1,
+      1.0,
+      -1.05
+     ],
+     "fov": 32
     },
     {
      "at": 1,
      "pos": [
-      0.9,
-      1.55,
-      5.0
+      0.4,
+      1.6,
+      3.6
      ],
      "mira": [
-      2.8,
-      1.2,
-      1.3
+      0,
+      1.4,
+      -3
      ],
-     "fov": 32
+     "fov": 38
     }
    ],
-   "ambiente": "interior",
    "mus": "menor",
    "nivel": 0.6,
    "actores": [
     {
      "id": "beto",
      "p": [
-      -1.0,
-      2.3
+      -0.9,
+      -0.15
      ],
      "mira": 1,
      "cara": "feliz",
-     "ruta": [
-      {
-       "s": 0,
-       "at": 0.1,
-       "a": [
-        2.1,
-        2.3
-       ],
-       "dur": 2.6
-      }
-     ],
      "acc": [
       {
        "s": 1,
-       "at": 0.2,
-       "pose": "paga",
-       "obj": "recibo"
+       "at": 0.1,
+       "pose": "sostiene",
+       "cara": "contento"
       },
       {
        "s": 2,
        "at": 0.3,
        "pose": "piensa",
-       "cara": "curioso",
-       "obj": null
+       "cara": "curioso"
       }
      ]
     },
     {
-     "id": "lupita",
+     "id": "ana",
      "p": [
-      3.6,
-      0.1
+      1.1,
+      -0.2
      ],
      "mira": -1,
      "cara": "feliz",
      "acc": [
       {
-       "s": 1,
-       "at": 0.3,
+       "s": 0,
+       "at": 0.6,
        "pose": "saluda",
        "habla": true
       },
       {
-       "s": 2,
-       "at": 0.1,
-       "habla": false
+       "s": 1,
+       "at": 0.3,
+       "habla": false,
+       "pose": "brazos"
       }
      ]
     }
    ],
    "sfx": [
     {
-     "k": "puerta",
-     "s": 0,
-     "at": 0.05,
-     "g": 0.7
-    },
-    {
-     "k": "caja",
+     "k": "campana",
      "s": 1,
-     "at": 0.6,
-     "g": 0.8
+     "at": 0.2,
+     "g": 0.6
     }
-   ]
+   ],
+   "fuegos": true,
+   "reloj": {
+    "de": 57,
+    "a": 60,
+    "s": 0,
+    "at": 0,
+    "dur": 11
+   }
   },
   {
    "set": "aula",
@@ -462,36 +453,36 @@
    }
   },
   {
-   "set": "1978",
+   "set": "babilonia",
    "say": "Capítulo uno. Cuatro mil años de promesas.",
    "cam": [
     {
      "at": 0,
      "pos": [
-      8,
-      2.6,
-      7
+      0,
+      4,
+      16
      ],
      "mira": [
       0,
-      1.6,
-      -3
+      7,
+      -30
      ],
-     "fov": 38
+     "fov": 46
     },
     {
      "at": 1,
      "pos": [
-      3,
-      1.8,
-      6
+      0,
+      2.4,
+      8
      ],
      "mira": [
-      -2,
-      1.4,
-      1.5
+      0,
+      4,
+      -16
      ],
-     "fov": 34
+     "fov": 40
     }
    ],
    "tipo": "capitulo",
@@ -501,10 +492,10 @@
    "nivel": 0.6,
    "actores": [
     {
-     "id": "rogelio",
+     "id": "babilonio",
      "p": [
-      -2.2,
-      2.0
+      0.0,
+      -12.5
      ],
      "mira": 1,
      "cara": "contento",
@@ -513,61 +504,60 @@
    ]
   },
   {
-   "set": "aula",
+   "set": "babilonia",
    "say": "Hace unos cuatro mil años, en Babilonia, el año nuevo no empezaba en enero. Empezaba en primavera, cuando se sembraban los campos. Y se celebraba con un festival de doce días llamado Akitu.",
    "cam": [
     {
      "at": 0,
      "pos": [
-      -6,
-      1.8,
-      3
+      8,
+      2.4,
+      6
      ],
      "mira": [
-      -3.9,
-      1.4,
-      -4.5
+      0,
+      3,
+      -16
      ],
-     "fov": 34
+     "fov": 40
     },
     {
      "at": 1,
      "pos": [
-      0,
-      2.2,
-      3.2
+      3,
+      1.9,
+      3.5
      ],
      "mira": [
-      0,
-      2.6,
-      -5.7
+      -1,
+      1.4,
+      -2
      ],
-     "fov": 42
+     "fov": 34
     }
    ],
    "mus": "mayor",
    "nivel": 0.55,
    "actores": [
     {
-     "id": "sofia",
+     "id": "babilonio",
      "p": [
-      -3.9,
-      -4.5
+      -1.0,
+      -2.0
      ],
      "mira": 1,
      "cara": "contento",
      "acc": [
       {
        "s": 0,
-       "at": 0.1,
+       "at": 0.3,
        "pose": "senala",
        "habla": true
       },
       {
-       "s": 1,
-       "at": 0.2,
-       "pose": "brazos",
-       "habla": true
+       "s": 2,
+       "at": 0.1,
+       "pose": "brazos"
       }
      ]
     }
@@ -587,51 +577,58 @@
       "color": "ambar"
      }
     ]
+   },
+   "rotulo": {
+    "t": "BABILONIA",
+    "sub": "Hace unos 4,000 años · festival Akitu",
+    "s": 0,
+    "at": 0.1,
+    "dur": 5
    }
   },
   {
-   "set": "1978",
+   "set": "babilonia",
    "say": "Durante ese festival, la gente le hacía promesas a sus dioses: pagar lo que debía y devolver lo que le habían prestado. Si cumplían, creían que los dioses los iban a favorecer todo el año. Si no, perdían su favor.",
    "cam": [
     {
      "at": 0,
      "pos": [
-      -3.5,
+      2,
       1.9,
-      8.0
+      6.5
      ],
      "mira": [
-      -1.0,
+      -3.5,
       1.3,
-      2.4
+      0.8
      ],
      "fov": 34
     },
     {
      "at": 0.6,
      "pos": [
-      2.5,
+      -1,
       1.7,
-      7.4
+      5.5
      ],
      "mira": [
-      -0.6,
+      -3.8,
       1.3,
-      2.6
+      1.0
      ],
      "fov": 32
     },
     {
      "at": 1,
      "pos": [
-      4.0,
+      0.5,
       1.6,
-      6.6
+      4.6
      ],
      "mira": [
-      -0.4,
-      1.3,
-      2.8
+      -3.6,
+      1.4,
+      1.2
      ],
      "fov": 30
     }
@@ -640,10 +637,10 @@
    "nivel": 0.55,
    "actores": [
     {
-     "id": "rogelio",
+     "id": "babilonio",
      "p": [
-      -1.0,
-      2.0
+      -5.2,
+      1.9
      ],
      "mira": 1,
      "cara": "contento",
@@ -662,10 +659,10 @@
      ]
     },
     {
-     "id": "ana",
+     "id": "babilonia",
      "p": [
-      4.5,
-      3.7
+      0.5,
+      2.0
      ],
      "mira": -1,
      "cara": "feliz",
@@ -674,8 +671,8 @@
        "s": 0,
        "at": 0.2,
        "a": [
-        1.3,
-        3.7
+        -3.0,
+        2.0
        ],
        "dur": 3
       }
@@ -719,49 +716,48 @@
    ]
   },
   {
-   "set": "calle",
+   "set": "casa",
    "say": "Hoy ya no le prometemos nada a los dioses. Nos lo prometemos a nosotros mismos. Y ahí está el detalle: si fallamos, nadie nos cobra la deuda. Nadie se entera. Solo nosotros.",
    "cam": [
     {
      "at": 0,
      "pos": [
-      6,
-      3.5,
-      -1
+      2.5,
+      1.6,
+      3.0
      ],
      "mira": [
       0,
-      2.5,
-      -10
+      2.0,
+      -6
      ],
-     "fov": 40
+     "fov": 38
     },
     {
      "at": 1,
      "pos": [
+      0.6,
       1.5,
-      1.5,
-      -4.8
+      1.6
      ],
      "mira": [
-      -0.5,
-      1.6,
-      -9
+      0,
+      2.2,
+      -8
      ],
-     "fov": 32
+     "fov": 34
     }
    ],
-   "ambiente": "ciudad",
    "mus": "foso",
    "nivel": 0.55,
    "actores": [
     {
      "id": "beto",
      "p": [
-      -0.4,
-      -7.4
+      0.2,
+      -3.6
      ],
-     "mira": 1,
+     "mira": -1,
      "cara": "reflexion",
      "pose": "piensa",
      "acc": [
@@ -772,7 +768,8 @@
       }
      ]
     }
-   ]
+   ],
+   "fuegos": true
   },
   {
    "set": "aula",
@@ -1090,7 +1087,7 @@
    ]
   },
   {
-   "set": "calle",
+   "set": "parque",
    "say": "O sea: prometer no garantiza nada. Pero no prometer casi garantiza que todo siga igual. El problema no es hacer propósitos. El problema es cómo los hacemos.",
    "cam": [
     {
@@ -1098,31 +1095,30 @@
      "pos": [
       -4.5,
       1.6,
-      -3.0
+      -2.4
      ],
      "mira": [
       -0.8,
       1.4,
-      -7.4
+      -6.5
      ],
-     "fov": 32
+     "fov": 34
     },
     {
      "at": 1,
      "pos": [
       3.2,
       1.7,
-      -3.4
+      -2.8
      ],
      "mira": [
       -0.6,
       1.5,
-      -7.6
+      -6.6
      ],
-     "fov": 30
+     "fov": 32
     }
    ],
-   "ambiente": "ciudad",
    "mus": "menor",
    "nivel": 0.6,
    "actores": [
@@ -1130,7 +1126,7 @@
      "id": "beto",
      "p": [
       -0.8,
-      -7.4
+      -6.4
      ],
      "mira": 1,
      "cara": "sorpresa",
@@ -1183,11 +1179,6 @@
      "fov": 44
     }
    ],
-   "ciudad": {
-    "s": 0,
-    "at": 0.2,
-    "dur": 10
-   },
    "mus": "menor",
    "nivel": 0.6,
    "contador": {
@@ -1199,6 +1190,9 @@
     "at": 0.5,
     "dur": 2.5,
     "l": "BÚSQUEDAS DE «DIETA» EL 1 DE ENERO"
+   },
+   "ciudad": {
+    "ocultar": true
    }
   },
   {
@@ -1371,36 +1365,36 @@
    }
   },
   {
-   "set": "calle",
+   "set": "gimnasio",
    "say": "Capítulo tres. Por qué fallamos en enero.",
    "cam": [
     {
      "at": 0,
      "pos": [
       6,
-      3.5,
-      -1
+      2.6,
+      5
      ],
      "mira": [
-      0,
-      2.5,
-      -10
+      -2,
+      1.4,
+      -3
      ],
-     "fov": 40
+     "fov": 42
     },
     {
      "at": 1,
      "pos": [
       2.5,
       2.0,
-      -3.5
+      2.5
      ],
      "mira": [
-      0,
-      2.2,
-      -10
+      -3,
+      1.3,
+      -3.6
      ],
-     "fov": 34
+     "fov": 36
     }
    ],
    "tipo": "capitulo",
@@ -1412,18 +1406,18 @@
     {
      "id": "beto",
      "p": [
-      0.2,
-      -7.4
+      -1.8,
+      -1.4
      ],
-     "mira": 1,
+     "mira": -1,
      "cara": "preocupado",
      "pose": "piensa"
     }
    ],
-   "ambiente": "ciudad"
+   "ambiente": "interior"
   },
   {
-   "set": "tienda",
+   "set": "gimnasio",
    "say": "Dos de enero. Beto arranca con todo. Se compra un termo nuevo, descarga una aplicación para correr y se promete ir al gimnasio todos los días. Todos.",
    "cam": [
     {
@@ -1431,41 +1425,40 @@
      "pos": [
       2.6,
       1.7,
-      5.2
+      4.2
      ],
      "mira": [
       -2.4,
-      1.6,
-      -0.5
+      1.3,
+      -2.0
      ],
-     "fov": 34
+     "fov": 36
     },
     {
      "at": 1,
      "pos": [
       0.4,
       1.55,
-      3.0
+      2.4
      ],
      "mira": [
-      -2.6,
-      1.7,
-      -0.6
+      -2.4,
+      1.4,
+      -2.2
      ],
      "fov": 30
     }
    ],
-   "ambiente": "interior",
    "mus": "comedia",
    "nivel": 0.55,
    "actores": [
     {
      "id": "beto",
      "p": [
-      -1.2,
-      1.4
+      -2.4,
+      -1.2
      ],
-     "mira": -1,
+     "mira": 1,
      "cara": "feliz",
      "acc": [
       {
@@ -1509,64 +1502,64 @@
      "at": 0.3,
      "g": 0.5
     }
-   ]
+   ],
+   "ambiente": "interior"
   },
   {
-   "set": "calle",
+   "set": "parque",
    "say": "La primera semana va bien. En la segunda, un día llueve. Otro día sale tarde del trabajo. Otro día simplemente no tiene ganas. Y el martes doce, casi sin darse cuenta, ya no sale a correr.",
    "cam": [
     {
      "at": 0,
      "pos": [
-      -16,
-      1.0,
-      -2.0
-     ],
-     "mira": [
-      -7,
+      -12,
       1.6,
-      -8
-     ],
-     "fov": 34
-    },
-    {
-     "at": 0.5,
-     "pos": [
-      -5.5,
-      1.5,
-      -2.2
+      -2.5
      ],
      "mira": [
-      -1,
-      2.2,
-      -10
+      -8,
+      1.4,
+      -6.5
      ],
      "fov": 36
     },
     {
-     "at": 1,
+     "at": 0.5,
      "pos": [
-      -2.6,
-      1.5,
-      -4.6
+      -4,
+      1.6,
+      -2.4
      ],
      "mira": [
-      0.5,
-      2.0,
-      -10.5
+      -4,
+      1.4,
+      -6.5
      ],
-     "fov": 30
+     "fov": 38
+    },
+    {
+     "at": 1,
+     "pos": [
+      0.5,
+      1.5,
+      -3.2
+     ],
+     "mira": [
+      -1.6,
+      1.4,
+      -6.6
+     ],
+     "fov": 32
     }
    ],
-   "ambiente": "ciudad",
    "mus": "foso",
    "nivel": 0.55,
    "actores": [
     {
      "id": "beto",
      "p": [
-      -11,
-      -7.0
+      -14,
+      -6.4
      ],
      "mira": 1,
      "cara": "contento",
@@ -1575,8 +1568,8 @@
        "s": 0,
        "at": 0.1,
        "a": [
-        -6,
-        -7.1
+        -7,
+        -6.45
        ],
        "dur": 3.0
       },
@@ -1585,7 +1578,7 @@
        "at": 0.0,
        "a": [
         -1.6,
-        -7.2
+        -6.5
        ],
        "dur": 3.5
       }
@@ -1605,18 +1598,6 @@
      ]
     }
    ],
-   "precios": [
-    {
-     "t": "12 ENE",
-     "x": 0.4,
-     "y": 2.4,
-     "z": -9.4,
-     "s": 4,
-     "at": 0.3,
-     "tam": 0.9,
-     "color": "rojo"
-    }
-   ],
    "sfx": [
     {
      "k": "pasos",
@@ -1629,6 +1610,19 @@
      "s": 2,
      "at": 0.05,
      "g": 0.6
+    }
+   ],
+   "lluvia": true,
+   "precios": [
+    {
+     "t": "12 ENE",
+     "x": -1.2,
+     "y": 2.6,
+     "z": -8.2,
+     "s": 4,
+     "at": 0.3,
+     "tam": 0.8,
+     "color": "rojo"
     }
    ]
   },
@@ -1892,7 +1886,7 @@
    }
   },
   {
-   "set": "calle",
+   "set": "parque",
    "say": "Así que si el doce de enero sientes que ya no puedes, no es que seas flojo. Es que apenas vas en el día doce de un camino que, en promedio, dura más de sesenta.",
    "cam": [
     {
@@ -1900,39 +1894,38 @@
      "pos": [
       2.6,
       1.6,
-      -2.4
+      -3.0
      ],
      "mira": [
-      1.0,
+      0.5,
       1.6,
-      -9
+      -7
      ],
-     "fov": 30
+     "fov": 32
     },
     {
      "at": 1,
      "pos": [
       2.0,
-      3.2,
-      2.5
+      3.0,
+      1.5
      ],
      "mira": [
-      0.6,
+      0,
       2.4,
-      -11
+      -9
      ],
-     "fov": 36
+     "fov": 38
     }
    ],
-   "ambiente": "ciudad",
    "mus": "mayor",
    "nivel": 0.6,
    "actores": [
     {
      "id": "beto",
      "p": [
-      1.2,
-      -7.6
+      0.6,
+      -6.6
      ],
      "mira": 1,
      "cara": "reflexion",
@@ -2251,11 +2244,6 @@
      "fov": 42
     }
    ],
-   "ciudad": {
-    "s": 0,
-    "at": 0.1,
-    "dur": 8
-   },
    "mus": "menor",
    "nivel": 0.6,
    "contador": {
@@ -2266,52 +2254,54 @@
     "at": 0.5,
     "dur": 2.5,
     "l": "LO MANTUVO DESPUÉS DE UN AÑO"
+   },
+   "ciudad": {
+    "ocultar": true
    }
   },
   {
-   "set": "tienda",
+   "set": "casa",
    "say": "Uno de los autores, Per Carlbring, lo explica así: si quieres dejar los dulces, te va a ir mejor si te prometes comer fruta varias veces al día. Tu cerebro necesita algo que hacer, no solo algo que no hacer.",
    "cam": [
     {
      "at": 0,
      "pos": [
-      3.5,
-      1.6,
-      4.5
+      2.2,
+      1.7,
+      3.6
      ],
      "mira": [
-      -1.5,
-      1.3,
-      0.3
+      0,
+      1.1,
+      -1.2
      ],
      "fov": 36
     },
     {
      "at": 1,
      "pos": [
-      0.6,
-      1.45,
-      2.6
+      0.9,
+      1.5,
+      2.0
      ],
      "mira": [
-      -1.6,
-      1.4,
-      0.2
+      0,
+      1.1,
+      -1.1
      ],
-     "fov": 28
+     "fov": 30
     }
    ],
-   "ambiente": "interior",
    "mus": "menor",
    "nivel": 0.6,
    "actores": [
     {
      "id": "beto",
      "p": [
-      -1.4,
-      0.6
+      -0.9,
+      -0.15
      ],
-     "mira": -1,
+     "mira": 1,
      "cara": "curioso",
      "acc": [
       {
@@ -2337,9 +2327,9 @@
    "precios": [
     {
      "t": "DULCES",
-     "x": -2.6,
-     "y": 2.2,
-     "z": -0.8,
+     "x": -0.7,
+     "y": 1.9,
+     "z": -1.6,
      "s": 0,
      "at": 0.4,
      "tam": 0.45,
@@ -2351,9 +2341,9 @@
     },
     {
      "t": "FRUTA",
-     "x": -2.6,
-     "y": 1.5,
-     "z": -0.8,
+     "x": 0.9,
+     "y": 1.9,
+     "z": -1.6,
      "s": 0,
      "at": 0.75,
      "tam": 0.45,
@@ -2704,47 +2694,46 @@
    }
   },
   {
-   "set": "calle",
+   "set": "parque",
    "say": "Y un consejo extra que sale de los datos de Strava: en sus registros, los ciclistas que salen a rodar en grupo recorren el doble de distancia que los que salen solos. Si puedes, busca a alguien que se comprometa contigo. Es más difícil rendirse cuando alguien te está esperando.",
    "cam": [
     {
      "at": 0,
      "pos": [
-      16.5,
+      -6,
       1.7,
-      1.5
+      -2.2
      ],
      "mira": [
-      11.5,
-      1.3,
-      -5.5
+      -2,
+      1.4,
+      -6.5
      ],
-     "fov": 34
+     "fov": 36
     },
     {
      "at": 1,
      "pos": [
-      13.8,
-      1.55,
-      -0.5
+      -1,
+      1.6,
+      -2.6
      ],
      "mira": [
-      11.8,
-      1.3,
-      -5.5
+      0.5,
+      1.4,
+      -6.6
      ],
-     "fov": 30
+     "fov": 32
     }
    ],
-   "ambiente": "ciudad",
    "mus": "mayor",
    "nivel": 0.6,
    "actores": [
     {
      "id": "beto",
      "p": [
-      6.0,
-      -5.6
+      -8,
+      -6.3
      ],
      "mira": 1,
      "cara": "feliz",
@@ -2753,8 +2742,8 @@
        "s": 0,
        "at": 0.3,
        "a": [
-        10.0,
-        -5.6
+        -1.2,
+        -6.4
        ],
        "dur": 4
       }
@@ -2771,8 +2760,8 @@
     {
      "id": "ana",
      "p": [
-      14.0,
-      -5.4
+      1.2,
+      -6.6
      ],
      "mira": -1,
      "cara": "feliz",
@@ -2802,59 +2791,58 @@
    ]
   },
   {
-   "set": "calle",
+   "set": "gimnasio",
    "say": "Y si un día fallas, no esperes al próximo diciembre. Acuérdate del efecto del nuevo comienzo: cada lunes y cada primero de mes son una oportunidad para empezar otra vez. Rendirse un día no es rendirse para siempre.",
    "cam": [
     {
      "at": 0,
      "pos": [
-      6,
-      3.5,
-      -1
+      5,
+      1.8,
+      4
      ],
      "mira": [
       0,
-      2.5,
-      -10
+      1.3,
+      -2
      ],
-     "fov": 40
+     "fov": 38
     },
     {
      "at": 1,
      "pos": [
-      1.5,
-      1.5,
-      -4.8
+      1.6,
+      1.6,
+      2.2
      ],
      "mira": [
-      -0.5,
-      1.6,
-      -9
+      -1.2,
+      1.4,
+      -1.6
      ],
      "fov": 32
     }
    ],
-   "ambiente": "ciudad",
    "mus": "mayor",
    "nivel": 0.65,
    "actores": [
     {
      "id": "beto",
      "p": [
-      -6,
-      -7.3
+      3.5,
+      -1.0
      ],
-     "mira": 1,
+     "mira": -1,
      "cara": "contento",
      "ruta": [
       {
        "s": 0,
        "at": 0.2,
        "a": [
-        -0.4,
-        -7.4
+        -1.0,
+        -1.4
        ],
-       "dur": 4.5
+       "dur": 4
       }
      ],
      "acc": [
@@ -2874,99 +2862,111 @@
      "at": 0.2,
      "g": 0.6
     }
-   ]
+   ],
+   "ambiente": "interior"
   },
   {
-   "set": "ciudad",
+   "set": "babilonia",
    "say": "Los babilonios prometían pagar sus deudas para quedar bien con sus dioses. Hoy la promesa es contigo. Y la ciencia dice algo claro: hacer un propósito, y hacerlo bien, sí cambia tus probabilidades.",
    "cam": [
     {
      "at": 0,
      "pos": [
-      20,
-      16,
-      -30
+      0,
+      2.2,
+      6
      ],
      "mira": [
       0,
-      2,
-      0
+      4,
+      -16
      ],
-     "fov": 44
+     "fov": 40
     },
     {
      "at": 1,
      "pos": [
-      -60,
-      45,
-      70
+      0,
+      6,
+      22
      ],
      "mira": [
       0,
-      0,
-      0
+      8,
+      -30
      ],
-     "fov": 40
+     "fov": 46
     }
    ],
-   "ciudad": {
-    "s": 0,
-    "at": 0.0,
-    "dur": 0.1
-   },
    "mus": "mayor",
-   "nivel": 0.7
+   "nivel": 0.7,
+   "actores": [
+    {
+     "id": "babilonio",
+     "p": [
+      1.5,
+      -12.0
+     ],
+     "mira": -1,
+     "cara": "contento",
+     "pose": "saluda"
+    }
+   ]
   },
   {
-   "set": "calle",
+   "set": "casa",
    "say": "Y tú, ¿cuál es tu propósito para dos mil veintisiete, escrito en positivo? Déjalo en los comentarios. Y si quieres entender cómo tu cerebro decide sin pedirte permiso, mira nuestro video de por qué todo cuesta noventa y nueve pesos.",
    "cam": [
     {
      "at": 0,
      "pos": [
-      2.6,
+      0.4,
       1.6,
-      -2.4
+      3.0
      ],
      "mira": [
-      1.0,
+      0,
       1.6,
-      -9
+      -3
      ],
-     "fov": 30
+     "fov": 34
     },
     {
      "at": 1,
      "pos": [
-      2.0,
-      3.2,
-      2.5
+      0.3,
+      2.2,
+      4.8
      ],
      "mira": [
-      0.6,
-      2.4,
-      -11
+      0,
+      2.2,
+      -6
      ],
-     "fov": 36
+     "fov": 40
     }
    ],
    "tipo": "cierre",
    "q": "¿Cuál es tu propósito\npara 2027, en positivo?",
-   "ambiente": "ciudad",
    "mus": "mayor",
    "nivel": 0.8,
    "actores": [
     {
      "id": "beto",
      "p": [
-      1.2,
-      -7.6
+      0.3,
+      -0.1
      ],
      "mira": 1,
      "cara": "feliz",
      "pose": "saluda"
     }
-   ]
+   ],
+   "fuegos": true,
+   "reloj": {
+    "de": 60,
+    "a": 60
+   }
   }
  ],
  "youtube": {
@@ -3013,5 +3013,30 @@
   "https://www.history.com/articles/the-history-of-new-years-resolutions",
   "https://www.npr.org/2008/12/26/98738130/how-to-make-new-years-resolutions-stick",
   "https://endurance.biz/2020/industry-news/january-19th-2020-dubbed-quitters-day-by-strava/"
- ]
+ ],
+ "elenco": {
+  "babilonio": {
+   "piel": "#B07A4E",
+   "pelo": "#1a120c",
+   "peinado": "largo",
+   "bigote": true,
+   "camisa": "#e8dcc0",
+   "manga": "corta",
+   "chaleco": "#8a3a2a",
+   "pantalon": "#e8dcc0",
+   "zapato": "#6a4a2a",
+   "alto": 1.66
+  },
+  "babilonia": {
+   "piel": "#C08860",
+   "pelo": "#1a120c",
+   "peinado": "chongo",
+   "camisa": "#d9c7a0",
+   "chaleco": "#2f5aa8",
+   "manga": "larga",
+   "pantalon": "#d9c7a0",
+   "zapato": "#6a4a2a",
+   "alto": 1.55
+  }
+ }
 }
