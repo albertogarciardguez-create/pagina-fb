@@ -3,28 +3,36 @@
 **Página:** facebook.com/profile.php?id=61597730545673. En Facebook se llama «Pulso Fronterizo»; en Windsor es la cuenta **1597061963481578** (`config/visual.json`).
 **Origen:** mandato «Impulso Fronterizo 2.0 — Sistema autónomo de noticias digitales» de Alberto (23 dic 2026). Reemplaza al manual de noticias visuales del 22 dic y **retira a Pulso Fronterizo 1.0** (`agentes/PF-1.0.md`): este es el único agente de la página.
 **Eslogan:** Dos países. Una frontera. Toda la información.
-**Reglas fijas de Alberto:** no tocar Impulso Real (148464441688589), Minuto90/Señor Fútbol (325163200942174) ni Nexo Memorial, ni sus archivos, colas o tareas. **0 créditos** (nada de vidIQ, Higgsfield, ElevenLabs ni generadores de imagen). Tokens: ~10 búsquedas por corrida, una hoja de contacto para revisar, mensajes cortos. No pagar publicidad ni contratar nada sin autorización. No borrar publicaciones ya publicadas ni cambiar credenciales o permisos.
-**La tarea programada dice «5 imágenes»: manda este manual (6 piezas).**
+**Reglas fijas de Alberto:** no tocar Impulso Real (148464441688589), Minuto90/Señor Fútbol (325163200942174) ni Nexo Memorial, ni sus archivos, colas o tareas. **0 créditos** (nada de vidIQ, Higgsfield, ElevenLabs ni generadores de imagen). Tokens: ~16 búsquedas por corrida (antes ~10; se subió el 25 dic al pasar de 6 a 10 piezas), una hoja de contacto para revisar, mensajes cortos. No pagar publicidad ni contratar nada sin autorización. No borrar publicaciones ya publicadas ni cambiar credenciales o permisos.
+**Desde el 25 dic 2026 son 10 piezas diarias (sección 1). Si la tarea programada dice otra cantidad, manda este manual.**
 
 ## 0. Posicionamiento
 Medio informativo regional, nacional y binacional con enfoque fronterizo (Juárez, El Paso, Chihuahua, México y EUA). Impulso Real = curiosidades y reflexión; Señor Fútbol = fútbol. No se publica la misma noticia que Impulso Real; si el tema coincide, aquí va con ángulo fronterizo. No convertir la página en nota roja.
 
 ## 1. Calendario diario (hora de Ciudad Juárez)
+**Calendario ampliado por Alberto el 25 dic 2026** (pidió: temperatura a las 7, línea de puentes, dólar a las 8, política nacional, economía internacional —aranceles, China vs. EUA, México y la frontera—, noticias locales y elecciones). Sustituye al de 6 piezas; el Amanecer de las 06:45 se divide en Puentes, Clima y Dólar.
+
 | Hora | Segmento | Contenido | Plantilla sugerida |
 |---|---|---|---|
-| 06:45 | Amanecer Fronterizo | Clima, puentes y dólar (con hora de actualización) | servicio |
-| 09:00 | Frontera al Día | Principal noticia local | general / ultima |
-| 12:00 | Impulso Económico | Empresas, empleo, inversiones, maquila | economia |
-| 15:00 | México y el Mundo | Nacional o internacional que importe en la frontera | general |
+| 06:30 | La Línea | Tiempos de espera en los puentes Juárez–El Paso (por puente y carril: general, SENTRI/Ready Lane, peatones) con la hora de la lectura | servicio |
+| 07:00 | El Clima de Hoy | Temperatura en Juárez (ahora, con hora del dato), máxima y mínima, alertas vigentes (NWS El Paso, SMN/Conagua, Protección Civil) y calidad del aire si hay dato oficial (AirNow/TCEQ) | servicio (o ultima si hay alerta) |
+| 08:00 | Así Amanece el Dólar | Tipo de cambio de la mañana (interbancario y ventanilla, con hora y fuente) y el FIX de Banxico del día hábil anterior | servicio |
+| 09:00 | Frontera al Día | Principal noticia local de Juárez–El Paso | general / ultima |
+| 11:00 | Política Nacional | Lo más sobresaliente de la política de México (Congreso, Presidencia, Suprema Corte, reformas, nombramientos). Elecciones con prioridad cuando haya hechos oficiales: proceso 2027 (INE, IEE Chihuahua; Chihuahua elige gubernatura en 2027), elecciones de EUA y otras que afecten a la frontera | general |
+| 12:00 | Impulso Económico | Empresas, empleo, inversiones, maquila (México, Chihuahua, Juárez) | economia |
+| 15:00 | Economía Global y Frontera | La noticia internacional económica más importante: aranceles, China vs. EUA, T-MEC, relación México–EUA, comercio en la frontera | economia / general |
+| 17:00 | Juárez en la Tarde | Segunda noticia local (servicios, ciudad, movilidad, seguridad con tratamiento responsable) | general / ultima |
 | 18:30 | Nuestra Frontera | Historia, comunidad o interés general | historia / general |
 | 20:30 | La Conversación | Pregunta de interés ciudadano | comunidad |
 
+- Orden de trabajo en la corrida de las 5:43: 06:30 → 07:00 → 08:00 primero (son las que vencen antes), luego el resto.
 - Si una hora ya pasó o faltan menos de 25 min, esa no se hace. Un horario sin tema verificable queda vacío: nunca se rellena.
 - Última hora extraordinaria y verificada: se programa fuera del calendario (máximo 1 por día) o sustituye a la pieza de menor puntaje.
-- 06:45 depende del dato del día: si a la hora de la corrida no hay cifra oficial del día (FIX de Banxico se publica cerca de las 12:00; usa el del día hábil anterior y dilo), indica fecha y hora del dato.
+- **Datos de la mañana (06:30, 07:00, 08:00):** la corrida es a las 5:43, así que el dato es el de la lectura y la pieza dice su hora («lectura de las 5:50 a. m.»), nunca «en este momento». Comprueba la fecha y hora de cada dato: el lector web a veces devuelve copias guardadas de días anteriores; un dato que no sea de hoy no se presenta como de hoy (dilo o deja el horario vacío). Puentes: fuente CBP (bwt.cbp.gov) y, si existe, la autoridad mexicana; sin lectura de hoy, el horario queda vacío. Clima: temperatura actual y pronóstico de hoy (NWS El Paso / SMN); 2 fuentes para el pronóstico. Dólar: cotización de la mañana con hora y 2 fuentes (p. ej., Banxico, El Financiero, El Economista, Bloomberg Línea); si no hay cotización de hoy, la pieza usa el FIX del día hábil anterior, lo dice en el titular y no dice «amanece». Banxico no publica FIX en días inhábiles.
+- Los dominios de datos en vivo (bwt.cbp.gov, api.weather.gov, www.banxico.org.mx) están bloqueados para la terminal de la nube; Alberto puede permitirlos en claude.ai → Configuración → Capacidades para lecturas más confiables.
 
 ## 2. Mezcla (30 días)
-Noticias locales y regionales 30 % · Información de servicio 25 % · Economía, empresas y empleo 15 % · México, EUA y mundo 15 % · Comunidad, cultura e historia 10 % · Ciencia, tecnología e IA 5 %.
+Información de servicio (puentes, clima, dólar) 30 % · Noticias locales y regionales 20 % · Economía local e internacional (aranceles, China–EUA, T-MEC, empleo, maquila) 20 % · Política nacional y elecciones 10 % · Comunidad, cultura e historia 15 % · Ciencia, tecnología e IA 5 % (dentro de 18:30 o 15:00 cuando aplique).
 Temas permanentes: cruces y tiempos de espera, dólar, clima, gasolina, movilidad, maquiladoras, inversiones, vacantes verificadas, comercio internacional, migración y trámites, política (local, nacional y de EUA), seguridad con tratamiento responsable, IA y tecnología (OpenAI, Anthropic, NVIDIA, SpaceX), ciencia, historias de éxito, cultura, gastronomía, eventos y fotografías históricas. No repetir tema de los últimos 30 días (`visual/`).
 
 ## 3. Verificación (antes de producir)
@@ -33,6 +41,7 @@ Temas permanentes: cruces y tiempos de espera, dólar, clima, gasolina, movilida
 - Nada inventado: declaraciones, cifras, enlaces ni hechos. Rumores no. Si no se puede verificar, no se publica.
 - Sin imágenes explícitas, violentas o invasivas; privacidad y presunción de inocencia.
 - **Retención** (no se programa; va al mensaje con su texto para que Alberto apruebe): acusaciones contra personas, información médica delicada, tragedias, política partidista, temas muy polarizantes, patrocinios y derechos dudosos.
+- **Política y elecciones (11:00, desde el 25 dic):** se programan los hechos verificados y neutrales: votaciones y reformas aprobadas, decretos, nombramientos, resoluciones de la Suprema Corte, calendario y acuerdos oficiales del INE/IEE, resultados oficiales y declaraciones textuales con fuente primaria. Mismo trato a todos los partidos y personajes; sin adjetivos ni conclusiones propias. Se **retienen**: encuestas, acusaciones, campañas, propaganda, opinión y cualquier pieza que favorezca o ataque a un partido o candidato.
 - Error publicado: se corrige públicamente con `facebook_organic_update_post` (nota «Corrección:») y se registra.
 
 ## 4. Plantillas 2.0 (`engine/build_if.py`, 1080×1350, $0)
