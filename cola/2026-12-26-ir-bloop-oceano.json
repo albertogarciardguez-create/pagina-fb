@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-26-ir-bloop-oceano",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-26-ir-bloop-oceano.json",
+ "hora": "2026-12-26 19:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Historias que parecen inventadas",
+ "modelo": "A",
+ "tema": "El Bloop (NOAA, 1997): el ruido del océano que parecía un monstruo y era un iceberg rompiéndose",
+ "titulo": "El Bloop: el ruido del océano que nadie pudo explicar #Shorts",
+ "texto": "En 1997, el océano hizo un ruido que nadie pudo explicar.\n\nLo captaron hidrófonos (micrófonos submarinos) de la NOAA en el Pacífico sur, que estaban ahí para escuchar volcanes submarinos. Duró cerca de un minuto, era de frecuencia tan baja que casi no se oía, y sensores separados por más de 5,000 km lo registraron. Acelerado 16 veces, sonaba como «bloop».\n\nSe habló de un calamar gigante, de un animal desconocido y hasta de pruebas militares secretas. La respuesta llegó cuando la NOAA grabó sonidos cerca de la Antártida: eran «icequakes», icebergs gigantes que se agrietan y se rompen. El Bloop era hielo.\n\n¿Tú le habrías creído al monstruo: sí o no?\n\nFuentes: NOAA Ocean Service, NOAA PMEL y Popular Science. Animación ilustrativa; el sonido no es la grabación original. Voz generada con IA.\n\n#Misterios #Ciencia #Oceano",
+ "redes_textos": {
+  "tiktok": "En 1997 el océano hizo un ruido más fuerte que cualquier animal conocido. Lo llamaron el Bloop… y era hielo. #Misterios #Ciencia #Oceano",
+  "youtube": {
+   "titulo": "El Bloop: el ruido del océano que nadie pudo explicar #Shorts",
+   "descripcion": "En 1997 los hidrófonos de la NOAA captaron en el Pacífico sur un sonido grave a más de 5,000 km. Se habló de un monstruo; era un iceberg rompiéndose (icequake).\n\nFuentes: NOAA Ocean Service, NOAA PMEL. Voz generada con IA.\n\n#Misterios #Ciencia #Oceano"
+  }
+ },
+ "gancho": "En mil novecientos noventa y siete, el océano hizo un ruido que nadie pudo explicar.",
+ "duracion_s": 70,
+ "estilo": "presentador Jorge; corte del océano con hidrófonos y ondas, calamar en sombra, iceberg que se rompe; escena clave sin presentador",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 14,
+  "valor": 14,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 90,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "modelo A 62–75 s en cómic (Paper Cut sin motor); re-gancho 30 s, revelación 51 s",
+ "solo_render": true
+}

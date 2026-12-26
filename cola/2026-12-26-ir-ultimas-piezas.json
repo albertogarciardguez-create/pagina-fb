@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-26-ir-ultimas-piezas",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-26-ir-ultimas-piezas.json",
+ "hora": "2026-12-26 12:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Psicología de todos los días",
+ "modelo": "B",
+ "tema": "Escasez: experimento de las galletas (Worchel, Lee y Adewole, 1975) y las rebajas",
+ "titulo": "El experimento de las galletas: por qué «últimas piezas» te hace comprar #Shorts",
+ "texto": "¿Por qué cuando dice «últimas piezas»… de repente lo quieres más?\n\nEn 1975, los psicólogos Stephen Worchel, Jerry Lee y Akanbi Adewole pusieron a probar galletas a 134 estudiantes. A unos se las dieron de un frasco con 10 y a otros de uno con solo 2: las del frasco casi vacío les parecieron más deseables, aunque eran idénticas. Y cuando el frasco pasaba de 10 a 2 porque «otros se las habían comido», las valoraban todavía más.\n\nEn las rebajas vas a ver mucho «quedan 2», «solo hoy» o «12 personas lo están viendo». Antes de pagar, pregúntate: ¿lo compraría si hubiera 100?\n\n¿Has comprado algo solo porque ya se acababa: sí o no?\n\nFuente: Worchel, Lee y Adewole (1975), Journal of Personality and Social Psychology. Voz generada con IA.\n\n#Psicologia #Compras #Rebajas",
+ "redes_textos": {
+  "tiktok": "En 1975 un experimento con galletas demostró por qué «últimas piezas» te hace querer comprar. ¿Lo comprarías si hubiera 100? #Psicologia #Compras #Rebajas",
+  "youtube": {
+   "titulo": "El experimento de las galletas: por qué «últimas piezas» te hace comprar #Shorts",
+   "descripcion": "Worchel, Lee y Adewole (1975): las mismas galletas parecieron más deseables en un frasco con 2 que en uno con 10. Antes de comprar en rebajas: ¿lo comprarías si hubiera 100?\n\nFuente: Journal of Personality and Social Psychology (1975). Voz generada con IA.\n\n#Psicologia #Compras #Rebajas"
+  }
+ },
+ "gancho": "¿Por qué cuando dice «últimas piezas»… de repente lo quieres más?",
+ "duracion_s": 42,
+ "estilo": "presentadora Dalia; frascos de galletas que se vacían, carteles de rebajas",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 17,
+  "retencion": 15,
+  "originalidad": 14,
+  "valor": 15,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 88,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "psicología con utilidad en rebajas (escasez)",
+ "solo_render": true
+}

@@ -1,0 +1,484 @@
+{
+ "id": "2026-12-26-ir-jitomate-inflacion",
+ "titulo": "El jitomate subió 58 % en 15 días: la inflación saltó a 4.68 %",
+ "categoria": "Actualidad explicada",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+12%",
+ "edge_tono": "-4Hz",
+ "cola": 1.2,
+ "scenes": [
+  {
+   "say": "El jitomate subió cincuenta y ocho por ciento… en solo quince días.",
+   "fondo": [
+    "#1D1D1D",
+    "#3A2A20"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.4,
+     "t": "En solo\n15 días.",
+     "x": 600,
+     "y": -1330,
+     "tam": 110,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    },
+    {
+     "k": "verdura",
+     "r": -0.2,
+     "x": 640,
+     "y": -800,
+     "tipo": "jitomate",
+     "esc": 1.4,
+     "p": "+58 %"
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "sorpresa",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "ocho",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "ocho",
+     "d": -0.1
+    }
+   ],
+   "fuente": "Fuente: INEGI, vía EFE y Merca2.0 (23 dic)"
+  },
+  {
+   "say": "Lo informó el INEGI este miércoles: en la primera quincena de diciembre, la inflación saltó a cuatro punto sesenta y ocho por ciento anual.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "INEGI · 23 DIC",
+     "l": "1.ª QUINCENA DE DICIEMBRE",
+     "x": 700,
+     "y": -1250,
+     "w": 560,
+     "h": 190,
+     "tam": 80,
+     "tl": 24,
+     "c": "#2E4B8F",
+     "r": 0.1
+    },
+    {
+     "k": "numero",
+     "x": 770,
+     "y": -860,
+     "v": 4.68,
+     "dec": 2,
+     "suf": " %",
+     "tam": 150,
+     "l": "INFLACIÓN ANUAL",
+     "c": "#D8392B",
+     "p": "cuatro",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "saltó",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.2
+    },
+    {
+     "k": "tambor",
+     "p": "cuatro",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: INEGI, vía EFE y Merca2.0 (23 dic)"
+  },
+  {
+   "say": "Hace un año, en la misma quincena, estaba en tres punto setenta y dos.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "3.72 %",
+     "l": "DIC 2025 · 1.ª QUINCENA",
+     "x": 690,
+     "y": -1180,
+     "w": 520,
+     "h": 190,
+     "tam": 100,
+     "tl": 24,
+     "c": "#444444",
+     "r": 0
+    },
+    {
+     "k": "cartel",
+     "t": "4.68 %",
+     "l": "DIC 2026 · 1.ª QUINCENA",
+     "x": 690,
+     "y": -900,
+     "w": 520,
+     "h": 190,
+     "tam": 100,
+     "tl": 24,
+     "c": "#D8392B",
+     "r": 1.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "setenta",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "r": 0.2
+    },
+    {
+     "k": "pop",
+     "r": 1.2
+    }
+   ],
+   "fuente": "Fuente: INEGI, vía EFE y Merca2.0 (23 dic)"
+  },
+  {
+   "say": "También se dispararon la calabacita y los vuelos: veinticuatro por ciento. Y los nopales, veintitrés.",
+   "fondo": [
+    "#FFF3E2",
+    "#F2C9A0"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "verdura",
+     "r": 0,
+     "x": 600,
+     "y": -1150,
+     "tipo": "calabacita",
+     "esc": 1.1,
+     "p": "+24 %"
+    },
+    {
+     "k": "cartel",
+     "t": "✈ +24 %",
+     "l": "TRANSPORTE AÉREO",
+     "x": 690,
+     "y": -800,
+     "w": 460,
+     "h": 170,
+     "tam": 80,
+     "tl": 22,
+     "c": "#D8392B",
+     "p": "vuelos",
+     "d": -0.2
+    },
+    {
+     "k": "cartel",
+     "t": "+23 %",
+     "l": "NOPALES",
+     "x": 690,
+     "y": -560,
+     "w": 460,
+     "h": 170,
+     "tam": 80,
+     "tl": 22,
+     "c": "#3E9B3A",
+     "p": "nopales",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "sorpresa",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "vuelos",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "r": 0.2
+    },
+    {
+     "k": "pop",
+     "p": "vuelos",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "nopales",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: INEGI, vía EFE y Merca2.0 (23 dic)"
+  },
+  {
+   "say": "Lo que falta saber: si es un brinco de temporada… o si se queda. El dato completo de diciembre sale en enero.",
+   "fondo": [
+    "#FFE3C9",
+    "#FFB57F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "LO QUE FALTA SABER",
+     "l": "",
+     "x": 700,
+     "y": -1250,
+     "w": 580,
+     "h": 160,
+     "tam": 76,
+     "tl": 24,
+     "c": "#444444",
+     "r": 0.1
+    },
+    {
+     "k": "sello",
+     "t": "¿TEMPORADA\nO SE QUEDA?",
+     "x": 720,
+     "y": -900,
+     "tam": 70,
+     "c": "#2E4B8F",
+     "p": "temporada",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "para",
+     "cara": "duda",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "p": "queda",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ]
+  },
+  {
+   "say": "¿Y a ti qué? Si vas a hacer salsa, el tomate verde bajó tres por ciento. Compara antes de llenar el carrito.",
+   "fondo": [
+    "#FFE3C9",
+    "#FF6D19"
+   ],
+   "x": 200,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0,
+     "t": "Compara antes\nde comprar.",
+     "x": 600,
+     "y": -1310,
+     "tam": 92,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1
+    },
+    {
+     "k": "verdura",
+     "r": 0.3,
+     "x": 640,
+     "y": -840,
+     "tipo": "tomate",
+     "esc": 1.2,
+     "p": "−3 %",
+     "flecha": "baja",
+     "l": "TOMATE VERDE"
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "enfasis",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "tomate",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "bajó",
+     "d": 0
+    }
+   ],
+   "marca": true,
+   "rayos": true
+  }
+ ],
+ "hashtags": [
+  "#Inflacion",
+  "#Mexico",
+  "#Dinero"
+ ],
+ "sources": [
+  "https://www.swissinfo.ch/spa/la-inflaci%c3%b3n-mexicana-repunta-al-4%2c68-%25-en-v%c3%adsperas-de-navidad/92589391",
+  "https://www.merca20.com/inflacion-en-mexico-llega-a-4-68-y-jitomate-papa-y-calabacita-disparan-sus-precios/"
+ ],
+ "post": "El jitomate subió 58 % en solo quince días.\n\nEl INEGI informó el miércoles 23 de diciembre que la inflación llegó a 4.68 % anual en la primera quincena de diciembre (en la misma quincena de 2025 fue 3.72 %). Los precios subieron 1.02 % en quince días. Lo que más subió: jitomate (+58.2 %), transporte aéreo (+24.49 %), calabacita (+24.33 %), nopales (+22.67 %) y papa (+11.2 %).\n\nLo que falta saber: si es un brinco de temporada o si se mantiene; el dato completo de diciembre se publica en enero.\n\nQué significa para ti: compara antes de llenar el carrito. El tomate verde bajó 3.1 % y la naranja 2.66 %.\n\n¿Ya notaste el precio del jitomate: sí o no?\n\nFuentes: INEGI (INPC, 1.ª quincena de diciembre de 2026), vía EFE y Merca2.0 (23 dic 2026). Voz generada con IA.\n\n#Inflacion #Mexico #Dinero",
+ "redes_textos": {
+  "tiktok": "El jitomate subió 58 % en 15 días y la inflación saltó a 4.68 % (INEGI). El tomate verde bajó: compara antes de comprar. #Inflacion #Mexico #Dinero",
+  "youtube": {
+   "titulo": "El jitomate subió 58 % en 15 días: inflación de 4.68 % en México #Shorts",
+   "descripcion": "INEGI, 1.ª quincena de diciembre de 2026: inflación anual de 4.68 % (3.72 % hace un año). Jitomate +58.2 %, vuelos +24.49 %, calabacita +24.33 %, nopales +22.67 %; tomate verde −3.1 %.\n\nFuentes: INEGI vía EFE y Merca2.0. Voz generada con IA.\n\n#Inflacion #Mexico #Dinero"
+  }
+ },
+ "nota": "EFE (swissinfo, 23 dic 14:45) y Merca2.0 (23 dic) coinciden: 4.68 % anual, 1.02 % quincenal, 2025: 3.72 %; jitomate 58.20, transporte aéreo 24.49, calabacita 24.33, nopales 22.67, papa 11.20; subyacente 3.77. Merca2.0: tomate verde −3.10, naranja −2.66. 23 dic 2026 = miércoles."
+}

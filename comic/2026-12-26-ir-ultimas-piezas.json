@@ -1,0 +1,620 @@
+{
+ "id": "2026-12-26-ir-ultimas-piezas",
+ "titulo": "Por qué «últimas piezas» te hace querer comprar",
+ "categoria": "Psicología de todos los días",
+ "persona": "ella",
+ "edge_voz": "es-MX-DaliaNeural",
+ "rate": "+10%",
+ "edge_tono": "+0Hz",
+ "cola": 1.2,
+ "scenes": [
+  {
+   "say": "¿Por qué cuando dice «últimas piezas»… de repente lo quieres más?",
+   "fondo": [
+    "#1D1D1D",
+    "#3A2A20"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.4,
+     "t": "¡Últimas\npiezas!",
+     "x": 600,
+     "y": -1330,
+     "tam": 108,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    },
+    {
+     "k": "sello",
+     "t": "SOLO\nQUEDAN 2",
+     "x": 700,
+     "y": -860,
+     "tam": 90,
+     "c": "#D8392B",
+     "r": 0.1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "picaro",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "p": "quieres",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "quieres",
+     "d": -0.1
+    }
+   ]
+  },
+  {
+   "say": "En mil novecientos setenta y cinco, unos psicólogos hicieron un experimento… con galletas.",
+   "fondo": [
+    "#FFF3E2",
+    "#F2C9A0"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "frasco",
+     "r": 0,
+     "x": 700,
+     "y": -620,
+     "cuantas": 10,
+     "esc": 1.15,
+     "l": "EXPERIMENTO · 1975"
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "galletas",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.2
+    },
+    {
+     "k": "pop",
+     "p": "galletas",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Worchel, Lee y Adewole (1975)"
+  },
+  {
+   "say": "A unas personas les dieron a probar una galleta de un frasco con diez. A otras, de uno con solo dos.",
+   "fondo": [
+    "#FFF3E2",
+    "#F2C9A0"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "frasco",
+     "r": 0,
+     "x": 560,
+     "y": -640,
+     "cuantas": 10,
+     "esc": 0.9,
+     "l": "10 GALLETAS"
+    },
+    {
+     "k": "frasco",
+     "p": "otras",
+     "d": 0,
+     "x": 860,
+     "y": -640,
+     "cuantas": 2,
+     "esc": 0.9,
+     "l": "2 GALLETAS"
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "dos",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "diez",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "dos",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Worchel, Lee y Adewole (1975)"
+  },
+  {
+   "say": "Las del frasco casi vacío les gustaron más. Y eran exactamente las mismas galletas.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "frasco",
+     "r": 0,
+     "x": 560,
+     "y": -640,
+     "cuantas": 10,
+     "esc": 0.9
+    },
+    {
+     "k": "frasco",
+     "r": 0,
+     "x": 860,
+     "y": -640,
+     "cuantas": 2,
+     "esc": 0.9,
+     "brilla": {
+      "p": "más",
+      "d": 0
+     }
+    },
+    {
+     "k": "sello",
+     "t": "IDÉNTICAS",
+     "x": 710,
+     "y": -1150,
+     "tam": 84,
+     "c": "#2E4B8F",
+     "p": "mismas",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "sorpresa",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "mismas",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "golpe",
+     "p": "mismas",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Worchel, Lee y Adewole (1975)"
+  },
+  {
+   "say": "Y lo más fuerte: si veían que el frasco se vaciaba porque otros se las acababan… las valoraban todavía más.",
+   "fondo": [
+    "#FFF3E2",
+    "#F2C9A0"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "frasco",
+     "r": 0,
+     "x": 700,
+     "y": -620,
+     "cuantas": 10,
+     "esc": 1.1,
+     "quita": {
+      "p": "vaciaba",
+      "d": 0,
+      "a": 2
+     },
+     "brilla": {
+      "p": "valoraban",
+      "d": 0
+     }
+    },
+    {
+     "k": "cartel",
+     "t": "MÁS DEMANDA",
+     "l": "= MÁS VALOR (EN TU CABEZA)",
+     "x": 700,
+     "y": -1270,
+     "w": 560,
+     "h": 190,
+     "tam": 80,
+     "tl": 24,
+     "c": "#FF6D19",
+     "p": "valoraban",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "p": "valoraban",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "p": "vaciaba",
+     "d": 0
+    },
+    {
+     "k": "tambor",
+     "p": "valoraban",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Worchel, Lee y Adewole (1975)"
+  },
+  {
+   "say": "Y en estas rebajas lo vas a ver por todos lados: «quedan dos», «solo hoy», «doce personas lo están viendo».",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "«QUEDAN 2»",
+     "l": "",
+     "x": 700,
+     "y": -1250,
+     "w": 520,
+     "h": 130,
+     "tam": 70,
+     "tl": 22,
+     "c": "#D8392B",
+     "r": 0
+    },
+    {
+     "k": "cartel",
+     "t": "«SOLO HOY»",
+     "l": "",
+     "x": 700,
+     "y": -1020,
+     "w": 520,
+     "h": 130,
+     "tam": 70,
+     "tl": 22,
+     "c": "#444444",
+     "p": "solo",
+     "d": -0.2
+    },
+    {
+     "k": "cartel",
+     "t": "«12 LO ESTÁN VIENDO»",
+     "l": "",
+     "x": 700,
+     "y": -790,
+     "w": 520,
+     "h": 130,
+     "tam": 58,
+     "tl": 22,
+     "c": "#2E4B8F",
+     "p": "doce",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "picaro",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "rebajas",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "r": 0.1
+    },
+    {
+     "k": "pop",
+     "p": "solo",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "doce",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "El truco para no caer: pregúntate si lo comprarías aunque hubiera cien.",
+   "fondo": [
+    "#FFE3C9",
+    "#FFB57F"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0,
+     "t": "¿Y si\nhubiera 100?",
+     "x": 620,
+     "y": -1300,
+     "tam": 104,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1
+    },
+    {
+     "k": "marcax",
+     "x": 740,
+     "y": -860,
+     "tipo": "ok",
+     "p": "cien",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "enfasis",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_arriba",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "cien",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "cien",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Y tú: ¿has comprado algo solo porque «ya se acababa»?",
+   "fondo": [
+    "#FFE3C9",
+    "#FF6D19"
+   ],
+   "x": 200,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0,
+     "t": "¿Lo compraste\nporque se acababa?",
+     "x": 600,
+     "y": -1310,
+     "tam": 86,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1
+    },
+    {
+     "k": "frasco",
+     "r": 0.2,
+     "x": 720,
+     "y": -660,
+     "cuantas": 2,
+     "esc": 0.9
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "picaro",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "acababa",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "marca": true,
+   "rayos": true
+  }
+ ],
+ "hashtags": [
+  "#Psicologia",
+  "#Compras",
+  "#Rebajas"
+ ],
+ "sources": [
+  "https://uni-muenster.de/imperia/md/content/psyifp/aeechterhoff/vorlesungkommunikation/worchelleeeta_suppdemanobjval_jpsp1975.pdf",
+  "https://en.wikipedia.com/wiki/Scarcity_heuristic"
+ ],
+ "post": "¿Por qué cuando dice «últimas piezas»… de repente lo quieres más?\n\nEn 1975, los psicólogos Stephen Worchel, Jerry Lee y Akanbi Adewole pusieron a probar galletas a 134 estudiantes. A unos se las dieron de un frasco con 10 y a otros de uno con solo 2: las del frasco casi vacío les parecieron más deseables, aunque eran idénticas. Y cuando el frasco pasaba de 10 a 2 porque «otros se las habían comido», las valoraban todavía más.\n\nEn las rebajas vas a ver mucho «quedan 2», «solo hoy» o «12 personas lo están viendo». Antes de pagar, pregúntate: ¿lo compraría si hubiera 100?\n\n¿Has comprado algo solo porque ya se acababa: sí o no?\n\nFuente: Worchel, Lee y Adewole (1975), Journal of Personality and Social Psychology. Voz generada con IA.\n\n#Psicologia #Compras #Rebajas",
+ "redes_textos": {
+  "tiktok": "En 1975 un experimento con galletas demostró por qué «últimas piezas» te hace querer comprar. ¿Lo comprarías si hubiera 100? #Psicologia #Compras #Rebajas",
+  "youtube": {
+   "titulo": "El experimento de las galletas: por qué «últimas piezas» te hace comprar #Shorts",
+   "descripcion": "Worchel, Lee y Adewole (1975): las mismas galletas parecieron más deseables en un frasco con 2 que en uno con 10. Antes de comprar en rebajas: ¿lo comprarías si hubiera 100?\n\nFuente: Journal of Personality and Social Psychology (1975). Voz generada con IA.\n\n#Psicologia #Compras #Rebajas"
+  }
+ },
+ "nota": "Artículo original (JPSP 1975, PDF): experimento 1 con 134 estudiantes (UNC), frascos de 2 o 10 galletas; condición de 10→2 por demanda mejor valorada que por accidente y que escasez constante. Wikipedia (Scarcity heuristic) resume: frasco con 2 más deseable que con 10. Ejemplos de rebajas genéricos."
+}

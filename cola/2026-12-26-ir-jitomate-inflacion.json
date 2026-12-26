@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-26-ir-jitomate-inflacion",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-26-ir-jitomate-inflacion.json",
+ "hora": "2026-12-26 16:00",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Actualidad explicada",
+ "modelo": "C noticia",
+ "tema": "INEGI (23 dic): inflación 4.68 % en la 1.ª quincena de diciembre; jitomate +58 % en 15 días; tomate verde −3 %",
+ "titulo": "El jitomate subió 58 % en 15 días: inflación de 4.68 % en México #Shorts",
+ "texto": "El jitomate subió 58 % en solo quince días.\n\nEl INEGI informó el miércoles 23 de diciembre que la inflación llegó a 4.68 % anual en la primera quincena de diciembre (en la misma quincena de 2025 fue 3.72 %). Los precios subieron 1.02 % en quince días. Lo que más subió: jitomate (+58.2 %), transporte aéreo (+24.49 %), calabacita (+24.33 %), nopales (+22.67 %) y papa (+11.2 %).\n\nLo que falta saber: si es un brinco de temporada o si se mantiene; el dato completo de diciembre se publica en enero.\n\nQué significa para ti: compara antes de llenar el carrito. El tomate verde bajó 3.1 % y la naranja 2.66 %.\n\n¿Ya notaste el precio del jitomate: sí o no?\n\nFuentes: INEGI (INPC, 1.ª quincena de diciembre de 2026), vía EFE y Merca2.0 (23 dic 2026). Voz generada con IA.\n\n#Inflacion #Mexico #Dinero",
+ "redes_textos": {
+  "tiktok": "El jitomate subió 58 % en 15 días y la inflación saltó a 4.68 % (INEGI). El tomate verde bajó: compara antes de comprar. #Inflacion #Mexico #Dinero",
+  "youtube": {
+   "titulo": "El jitomate subió 58 % en 15 días: inflación de 4.68 % en México #Shorts",
+   "descripcion": "INEGI, 1.ª quincena de diciembre de 2026: inflación anual de 4.68 % (3.72 % hace un año). Jitomate +58.2 %, vuelos +24.49 %, calabacita +24.33 %, nopales +22.67 %; tomate verde −3.1 %.\n\nFuentes: INEGI vía EFE y Merca2.0. Voz generada con IA.\n\n#Inflacion #Mexico #Dinero"
+  }
+ },
+ "gancho": "El jitomate subió cincuenta y ocho por ciento… en solo quince días.",
+ "duracion_s": 38,
+ "estilo": "presentador Jorge; verduras con flecha de precio, cifra, comparación 2025/2026",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 16,
+  "originalidad": 12,
+  "valor": 15,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 88,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "noticia de dinero con consejo concreto",
+ "solo_render": true
+}
