@@ -1,0 +1,357 @@
+{
+ "id": "2026-12-25-sf4-futbol-del-dia",
+ "titulo": "EL FÚTBOL DEL DÍA · 25 dic: regresa el Boxing Day",
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "liga": "EL FÚTBOL DEL DÍA",
+ "colores": [
+  "#C4F52B",
+  "#3D195B"
+ ],
+ "nota": "Navidad sin partidos de los 8 temas (corrida 15:37). Agenda Premier 26-27 dic: premierleague.com y SI (10 sep 2026), Newcastle-City 20:00 GMT en St James' Park confirmado por mancity.com (20 dic). Horas en centro de México = GMT-6. Cristiano: Al Jazeera y Extra.ec (23 dic): 3-1 a Al-Ahli, gol de penal, 992 goles / a 8 de los mil; el minuto no coincide (71 vs 72) y no se usa. Clausura 2027 inicia el viernes 8 ene (Claro Sports y TUDN). LaLiga: Espanyol-Barça jornada 18 el sábado 2 ene (laliga.com y Récord); la hora no coincide entre fuentes y no se usa; Madrid-Getafe solo en Récord, no se usa.",
+ "scenes": [
+  {
+   "say": "Navidad sin fútbol… pero mañana regresa el Boxing Day: siete partidos de Premier League.",
+   "mus": "deportivo",
+   "resalta": [
+    "boxing",
+    "day",
+    "siete"
+   ],
+   "chip": {
+    "t": "EL FÚTBOL DEL DÍA · 25 DIC",
+    "r": 0
+   },
+   "graf": [
+    {
+     "k": "titular",
+     "t": "MAÑANA REGRESA\nEL BOXING DAY",
+     "hl": [
+      1
+     ],
+     "sub": "7 PARTIDOS DE PREMIER EL 26 DE DICIEMBRE",
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "golpes": [
+    {
+     "r": 0.05
+    }
+   ],
+   "fuente": "Fuentes: Premier League · SI"
+  },
+  {
+   "say": "Arranca tempranito: Aston Villa contra Leeds a las seis y media de la mañana, y a las nueve, cuatro partidos al mismo tiempo.",
+   "mus": "deportivo",
+   "resalta": [
+    "seis",
+    "media",
+    "cuatro"
+   ],
+   "colores": [
+    "#3D195B",
+    "#C4F52B"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "SÁBADO 26 · HORA CDMX",
+     "y": 430,
+     "items": [
+      {
+       "a": "06:30",
+       "t": "ASTON VILLA vs LEEDS"
+      },
+      {
+       "a": "09:00",
+       "t": "EVERTON vs SUNDERLAND"
+      },
+      {
+       "a": "09:00",
+       "t": "FULHAM vs BRIGHTON"
+      },
+      {
+       "a": "09:00",
+       "t": "IPSWICH vs BRENTFORD"
+      },
+      {
+       "a": "09:00",
+       "t": "TOTTENHAM vs BOURNEMOUTH"
+      },
+      {
+       "a": "11:30",
+       "t": "HULL vs LIVERPOOL"
+      },
+      {
+       "a": "14:00",
+       "t": "NEWCASTLE vs MAN CITY"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: Premier League · SI"
+  },
+  {
+   "say": "A las once y media, el Liverpool visita al Hull. Y el plato fuerte cierra el día: Newcastle contra el Manchester City, a las dos de la tarde, en Saint James' Park.",
+   "mus": "deportivo",
+   "resalta": [
+    "liverpool",
+    "newcastle",
+    "city"
+   ],
+   "colores": [
+    "#F2F1EB",
+    "#6CABDD"
+   ],
+   "chip": {
+    "t": "EL PARTIDAZO · 14:00",
+    "s": 1,
+    "at": 0
+   },
+   "graf": [
+    {
+     "k": "titular",
+     "t": "NEWCASTLE\nvs MAN CITY",
+     "hl": [
+      1
+     ],
+     "sub": "ST JAMES' PARK · SÁBADO 26 · 14:00 (CENTRO DE MÉXICO)",
+     "s": 1,
+     "at": 0
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0.05
+    }
+   ],
+   "fuente": "Fuentes: Premier · SI · Man City"
+  },
+  {
+   "say": "Y el domingo, tres más: el Chelsea visita al Coventry, el United recibe al Forest y el Arsenal va a la cancha del Crystal Palace.",
+   "mus": "deportivo",
+   "resalta": [
+    "chelsea",
+    "united",
+    "arsenal"
+   ],
+   "colores": [
+    "#3D195B",
+    "#EF0107"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "DOMINGO 27 · HORA CDMX",
+     "y": 620,
+     "items": [
+      {
+       "a": "08:00",
+       "t": "COVENTRY vs CHELSEA"
+      },
+      {
+       "a": "10:30",
+       "t": "MAN UTD vs FOREST"
+      },
+      {
+       "a": "13:00",
+       "t": "CRYSTAL PALACE vs ARSENAL"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: Premier League · SI"
+  },
+  {
+   "say": "La noticia de la semana: Cristiano anotó de penal y el Al-Nassr le ganó tres a uno al Al-Ahli en la Supercopa de Arabia.",
+   "mus": "deportivo",
+   "resalta": [
+    "cristiano",
+    "penal",
+    "supercopa"
+   ],
+   "colores": [
+    "#FFD200",
+    "#0A6B3D"
+   ],
+   "chip": {
+    "t": "SUPERCOPA SAUDÍ · 23 DIC",
+    "s": 0,
+    "at": 0
+   },
+   "graf": [
+    {
+     "k": "marcador",
+     "local": "AL NASSR",
+     "visita": "AL AHLI",
+     "cl": "#FFD200",
+     "cv": "#0A6B3D",
+     "gl": 3,
+     "gv": 1,
+     "min": "FINAL",
+     "autores": {
+      "l": [
+       "Cristiano (pen.)"
+      ]
+     },
+     "ya": true,
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "fuente": "Fuentes: Al Jazeera · Extra.ec"
+  },
+  {
+   "say": "Con ese gol ya suma novecientos noventa y dos en su carrera. Le faltan ocho para los mil.",
+   "mus": "deportivo",
+   "resalta": [
+    "novecientos",
+    "noventa",
+    "dos",
+    "ocho",
+    "mil"
+   ],
+   "colores": [
+    "#FFD200",
+    "#C4F52B"
+   ],
+   "graf": [
+    {
+     "k": "dato",
+     "n": "992",
+     "l": "GOLES DE CRISTIANO EN SU CARRERA",
+     "cuenta": true,
+     "s": 0,
+     "at": 0.1,
+     "y": 680
+    },
+    {
+     "k": "dato",
+     "n": "8",
+     "l": "LE FALTAN PARA LOS 1,000",
+     "y": 1160,
+     "z": 200,
+     "s": 1,
+     "at": 0.1
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.2
+    },
+    {
+     "s": 1,
+     "at": 0.1
+    }
+   ],
+   "fuente": "Fuentes: Al Jazeera · Extra.ec"
+  },
+  {
+   "say": "Lo que viene: LaLiga vuelve el dos de enero con el derbi Espanyol contra Barça, y el Clausura dos mil veintisiete de la Liga MX arranca el viernes ocho.",
+   "mus": "deportivo",
+   "resalta": [
+    "derbi",
+    "barça",
+    "clausura",
+    "ocho"
+   ],
+   "colores": [
+    "#A50044",
+    "#C4F52B"
+   ],
+   "chip": {
+    "t": "LO QUE VIENE",
+    "s": 0,
+    "at": 0
+   },
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "PRÓXIMOS PARTIDOS",
+     "y": 620,
+     "items": [
+      {
+       "a": "26 DIC",
+       "t": "BOXING DAY: 7 DE PREMIER"
+      },
+      {
+       "a": "2 ENE",
+       "t": "LALIGA: ESPANYOL vs BARÇA",
+       "c": "#A50044"
+      },
+      {
+       "a": "8 ENE",
+       "t": "ARRANCA EL CLAUSURA 2027"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: LaLiga · Récord · TUDN"
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Quién gana el partidazo de mañana: el Newcastle o el City? ¡Te leo en los comentarios!",
+   "mus": "deportivo",
+   "q": [
+    "¿QUIÉN GANA:",
+    "NEWCASTLE O CITY?"
+   ],
+   "opts": [
+    "NEWCASTLE",
+    "MAN CITY"
+   ]
+  }
+ ],
+ "post": "🎄 Navidad sin fútbol… pero MAÑANA regresa el Boxing Day: 7 partidos de Premier League.\n\nSábado 26 (hora del centro de México):\n06:30 Aston Villa vs Leeds\n09:00 Everton vs Sunderland · Fulham vs Brighton · Ipswich vs Brentford · Tottenham vs Bournemouth\n11:30 Hull vs Liverpool\n14:00 Newcastle vs Man City 🔥\n\nDomingo 27: 08:00 Coventry vs Chelsea · 10:30 Man Utd vs Forest · 13:00 Crystal Palace vs Arsenal\n\nAdemás: Cristiano anotó de penal en el 3-1 del Al-Nassr al Al-Ahli (Supercopa saudí) y ya suma 992 goles. LaLiga vuelve el 2 de enero (Espanyol vs Barça) y el Clausura 2027 arranca el viernes 8 de enero.\n\n¿Quién gana mañana: Newcastle o City? 👇",
+ "hashtags": [
+  "#PremierLeague",
+  "#BoxingDay",
+  "#CristianoRonaldo",
+  "#LigaMX"
+ ],
+ "sources": [
+  "https://www.premierleague.com/en/news/4713230",
+  "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule",
+  "https://www.mancity.com/news/mens/newcastle-v-city-match-preview-pl-26-dec-63933283",
+  "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup",
+  "https://www.extra.ec/noticia/deportes/cristiano-ronaldo-marca-gol-992-guia-nassr-titulo-supercopa-arabia-171756.html",
+  "https://www.laliga.com/es-FR/partido/temporada-2026-2027-laliga-ea-sports-rcd-espanyol-de-barcelona-fc-barcelona-18",
+  "https://www.record.com.mx/historia/cuando-regresa-laliga-asi-se-jugara-la-primera-jornada-del-futbol-espanol-en-2027-2026122117051020481",
+  "https://www.clarosports.com/futbol/liga-mx/clausura-2027-cuando-inicia-y-cuales-son-las-fechas-importantes-calendario-de-partidos-y-clasicos/",
+  "https://www.tudn.com/futbol/liga-mx/calendario-de-partidos-del-clausura-2027-de-liga-mx-fechas-del-nuevo-torneo"
+ ],
+ "redes_textos": {
+  "facebook": "🎄 Navidad sin fútbol… pero MAÑANA regresa el Boxing Day: 7 partidos de Premier League.\n\nSábado 26 (hora del centro de México):\n06:30 Aston Villa vs Leeds\n09:00 Everton vs Sunderland · Fulham vs Brighton · Ipswich vs Brentford · Tottenham vs Bournemouth\n11:30 Hull vs Liverpool\n14:00 Newcastle vs Man City 🔥\n\nDomingo 27: 08:00 Coventry vs Chelsea · 10:30 Man Utd vs Forest · 13:00 Crystal Palace vs Arsenal\n\nAdemás: Cristiano anotó de penal en el 3-1 del Al-Nassr al Al-Ahli (Supercopa saudí) y ya suma 992 goles. LaLiga vuelve el 2 de enero (Espanyol vs Barça) y el Clausura 2027 arranca el viernes 8 de enero.\n\n¿Quién gana mañana: Newcastle o City? 👇\n\n#PremierLeague #BoxingDay #CristianoRonaldo #LigaMX",
+  "youtube": {
+   "titulo": "Regresa el Boxing Day: los 7 partidos de Premier y el partidazo Newcastle vs City #Shorts",
+   "descripcion": "Navidad sin fútbol, pero mañana regresa el Boxing Day. Horarios (centro de México), Cristiano a 8 goles de los 1,000 y lo que viene en LaLiga y Liga MX.\n¿Quién gana: Newcastle o City?\n#PremierLeague #BoxingDay #CristianoRonaldo"
+  },
+  "tiktok": "Mañana regresa el Boxing Day: 7 partidos de Premier y el partidazo Newcastle vs City a las 14:00 (centro de México). Cristiano ya va en 992 goles. ¿Quién gana mañana: Newcastle o City? #premierleague #boxingday #cristianoronaldo #futbol"
+ }
+}

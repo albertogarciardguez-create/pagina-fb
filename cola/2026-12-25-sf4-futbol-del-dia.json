@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-25-sf4-futbol-del-dia",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-25-sf4-futbol-del-dia.json",
+ "hora": "2026-12-25 22:30",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · El Fútbol del Día (video deportivo, tema mesa)",
+ "serie": "El Fútbol del Día",
+ "tema": "Navidad sin partidos: regresa el Boxing Day (7 de Premier, Newcastle vs City), Cristiano 992 goles, LaLiga 2 ene y Clausura 2027 8 ene",
+ "objetivo": "alcance",
+ "calidad": {"total": 88, "gancho": 17, "actualidad": 16, "exactitud": 15, "valor_informativo": 14, "conversacion": 9, "visual": 9, "monetizable": 8},
+ "costo": "$0",
+ "experimento": "primer Fútbol del Día de SF 4.0; día sin partidos → agenda de mañana; 64.5 s"
+}
