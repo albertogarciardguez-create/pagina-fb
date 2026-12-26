@@ -20,7 +20,9 @@ JSON:
 
 Plantillas (manual: agentes/VISUAL-IMPULSO-FRONTERIZO.md): ultima (etiqueta roja ÚLTIMA HORA, lugar y hora) ·
 general · economia (foto o gráfica sencilla) · servicio (indicadores con fecha y hora) · comunidad (pregunta) ·
-historia (foto histórica con año y fuente). Paleta 2.0: #0C1119 #1C3854 #FF781D #F5F7FA #DC2626 #22C55E.
+historia (foto histórica con año y fuente) · clima (07:00: cielo noche|amanecer|dia|nublado, ciudad, temperatura gigante,
+máx/mín, tarjetas de alerta, calidad del aire con barra de color e ICA, y pronóstico por hora con íconos dibujados;
+esquema en el ejemplo visual/ejemplo-if-clima.json). Paleta 2.0: #0C1119 #1C3854 #FF781D #F5F7FA #DC2626 #22C55E.
 Montserrat ExtraBold/SemiBold para titulares y encabezados; Inter para textos secundarios.
 """
 import json, math, os, random, re, shutil, sys
@@ -29,8 +31,8 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 ENGINE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(ENGINE)
 W, H, M = 1080, 1350, 64
 NEG, AZUL, NAR, BLA, ROJO, VERDE, GRI = "#0C1119", "#1C3854", "#FF781D", "#F5F7FA", "#DC2626", "#22C55E", "#AEB8C6"
-FT = {"xb": "Montserrat-ExtraBold.ttf", "b": "Montserrat-SemiBold.ttf", "i": "Inter-Regular.otf", "is": "Inter-SemiBold.otf"}
-MEDIA = {"ultima": 860, "general": 860, "economia": 800, "comunidad": 820, "historia": 880, "servicio": 0}
+FT = {"xb": "Montserrat-ExtraBold.ttf", "b": "Montserrat-SemiBold.ttf", "r": "Montserrat-Regular.ttf", "i": "Inter-Regular.otf", "is": "Inter-SemiBold.otf"}
+MEDIA = {"ultima": 860, "general": 860, "economia": 800, "comunidad": 820, "historia": 880, "servicio": 0, "clima": 0}
 
 
 def F(k, s):
@@ -324,7 +326,135 @@ def pie(d, h):
         parrafo(d, izq, M, y + 34, W - 2 * M - tw - 70, F("i", 21), GRI, maxl=1)
 
 
+# ---------- plantilla clima (07:00 El Clima de Hoy; pedido de Alberto, 25 dic 2026) ----------
+CIELOS = {"noche": ((8, 10, 28), (38, 40, 84)), "amanecer": ((22, 32, 74), (168, 96, 92)),
+          "dia": ((30, 96, 170), (120, 176, 226)), "nublado": ((58, 68, 86), (118, 128, 146))}
+
+
+def icono(im, k, x, y, r=26):
+    """Íconos del clima dibujados en código: sol, luna, nube, sol_nube, luna_nube, lluvia, nieve, viento."""
+    S = 4 * r; L = Image.new("RGBA", (S, S), (0, 0, 0, 0)); d = ImageDraw.Draw(L); x0, y0 = x, y; x = y = S / 2
+
+    def nube(cx, cy, s=1, col=(236, 240, 248, 255)):
+        for dx, dy, rr in ((-.55, .15, .55), (0, -.2, .75), (.6, .15, .55)):
+            d.ellipse([cx + dx * r * s - rr * r * s, cy + dy * r * s - rr * r * s, cx + dx * r * s + rr * r * s, cy + dy * r * s + rr * r * s], fill=col)
+        d.rounded_rectangle([cx - 1.1 * r * s, cy, cx + 1.1 * r * s, cy + .7 * r * s], int(.35 * r * s), fill=col)
+    if k in ("sol", "sol_nube"):
+        cx, cy = (x - r * .35, y - r * .3) if k == "sol_nube" else (x, y)
+        for a in range(0, 360, 45):
+            t = math.radians(a); d.line([(cx + math.cos(t) * r * .78, cy + math.sin(t) * r * .78), (cx + math.cos(t) * r * 1.05, cy + math.sin(t) * r * 1.05)], fill=(255, 205, 60, 255), width=5)
+        d.ellipse([cx - r * .55, cy - r * .55, cx + r * .55, cy + r * .55], fill=(255, 214, 70, 255))
+    if k in ("luna", "luna_nube"):
+        cx, cy = (x - r * .35, y - r * .3) if k == "luna_nube" else (x, y)
+        d.ellipse([cx - r * .7, cy - r * .7, cx + r * .7, cy + r * .7], fill=(244, 246, 252, 255))
+        d.ellipse([cx - r * .15, cy - r * .95, cx + r * 1.05, cy + r * .3], fill=(0, 0, 0, 0))  # recorte: media luna
+        for sx, sy, ss in ((.75, -.55, .16), (1.0, .05, .11)):  # estrellitas
+            d.ellipse([cx + sx * r - ss * r, cy + sy * r - ss * r, cx + sx * r + ss * r, cy + sy * r + ss * r], fill=(244, 246, 252, 255))
+    if k in ("nube", "sol_nube", "luna_nube", "lluvia", "nieve"):
+        nube(x + (r * .2 if k in ("sol_nube", "luna_nube") else 0), y + (r * .15 if k != "nube" else 0), .8)
+    if k == "lluvia":
+        for i in (-1, 0, 1):
+            d.line([(x + i * r * .55, y + r * .85), (x + i * r * .55 - 6, y + r * 1.25)], fill=(120, 190, 250, 255), width=5)
+    if k == "nieve":
+        for i in (-1, 0, 1):
+            d.ellipse([x + i * r * .55 - 5, y + r * .9, x + i * r * .55 + 5, y + r * 1.1], fill=(245, 247, 250, 255))
+    if k == "viento":
+        for i, l in enumerate((1.1, .8, 1.0)):
+            yy = y - r * .45 + i * r * .45; d.line([(x - r, yy), (x - r + 2 * r * l, yy)], fill=(220, 228, 240, 255), width=5)
+    im.paste(L, (int(x0 - S / 2), int(y0 - S / 2)), L)
+
+
+def tarjeta(d, x, y, w, h):
+    d.rounded_rectangle([x, y, x + w, y + h], 30, fill=(255, 255, 255, 26), outline=(255, 255, 255, 34), width=2)
+
+
+def construir_clima(h):
+    c = h["clima"]; top, low = CIELOS.get(c.get("cielo", "noche"), CIELOS["noche"])
+    im, d, rnd = _cielo(W, H, top, low, sem=11, estrellas=0)
+    d = ImageDraw.Draw(im, "RGBA")
+    n = {"noche": 260, "amanecer": 70}.get(c.get("cielo", "noche"), 0)
+    while n > 0:  # estrellas fuera de la columna de texto
+        x, y = rnd.random() * W, rnd.random() * 660
+        if 230 < x < 850 and y > 130:
+            continue
+        r = rnd.choice([1, 1, 1.6, 2.2]); d.ellipse([x - r, y - r, x + r, y + r], fill=(230, 235, 250, 220)); n -= 1
+    if c.get("cielo", "noche") == "noche":  # luna llena con cráteres suaves
+        mx, my, mr = 170, 420, 70
+        for k in range(30, 0, -3):
+            d.ellipse([mx - mr - k, my - mr - k, mx + mr + k, my + mr + k], fill=(200, 210, 255, 3))
+        d.ellipse([mx - mr, my - mr, mx + mr, my + mr], fill=(214, 218, 232))
+        for dx, dy, rr in ((-25, -20, 18), (20, 10, 14), (-5, 35, 11), (30, -30, 9), (-38, 18, 8)):
+            d.ellipse([mx + dx - rr, my + dy - rr, mx + dx + rr, my + dy + rr], fill=(178, 184, 204))
+    elif c.get("cielo") in ("dia", "amanecer"):
+        sx, sy, sr = 160, 400, 62
+        for k in range(56, 0, -4):
+            d.ellipse([sx - sr - k, sy - sr - k, sx + sr + k, sy + sr + k], fill=(255, 210, 120, 5))
+        d.ellipse([sx - sr, sy - sr, sx + sr, sy + sr], fill=(255, 214, 110))
+    sello_marca(d)
+    sec = " | ".join(x for x in [h.get("seccion", "El Clima de Hoy").upper(), h.get("lugar", "").upper()] if x)
+    d.text((W - M, M + 18), sec, font=F("b", 24), fill=NAR, anchor="ra")
+    cx = W // 2; y = 150
+    d.text((cx, y), c.get("etiqueta", "HOY").upper(), font=F("b", 28), fill=(230, 234, 244), anchor="mt"); y += 44
+    d.text((cx, y), c.get("ciudad", "Ciudad Juárez"), font=F("b", 78), fill=BLA, anchor="mt"); y += 104
+    t = f'{c["temp"]}°'; ft = F("r", 200)
+    d.text((cx + 16, y), t, font=ft, fill=BLA, anchor="mt"); y += 210
+    sub = c.get("estado", "")
+    if c.get("f", True):
+        sub += f'  ·  {round(c["temp"] * 9 / 5 + 32)} °F'
+    d.text((cx, y), sub, font=F("b", 42), fill=BLA, anchor="mt"); y += 56
+    d.text((cx, y), f'Máxima: {c["max"]}°   Mínima: {c["min"]}°', font=F("b", 40), fill=BLA, anchor="mt"); y += 56
+    if c.get("hora_dato"):
+        d.text((cx, y), f'Temperatura de las {c["hora_dato"]}', font=F("i", 24), fill=(210, 216, 230), anchor="mt"); y += 34
+    tope = H - 118; x0, w = M, W - 2 * M; gap = 18
+    bloques = [k for k in ("alerta", "aire", "horas") if c.get(k)]
+    altos = {"alerta": 140, "aire": 166, "horas": 188}
+    total = sum(altos[k] for k in bloques) + gap * (len(bloques) - 1)
+    y = max(y + 6, tope - total)  # tarjetas ancladas abajo
+    if c.get("alerta"):
+        a = c["alerta"]; hh = altos["alerta"]; tarjeta(d, x0, y, w, hh)
+        tx, ty = x0 + 44, y + 40  # triángulo de alerta
+        d.polygon([(tx, ty - 22), (tx - 22, ty + 18), (tx + 22, ty + 18)], fill=(255, 196, 64)); d.text((tx, ty + 6), "!", font=F("xb", 26), fill=NEG, anchor="mm")
+        d.text((x0 + 84, y + 42), a.get("titulo", "Alerta del clima"), font=F("xb", 38), fill=BLA, anchor="lm")
+        parrafo(d, a["t"], x0 + 36, y + 70, w - 72, F("i", 27), BLA, maxl=1)
+        if a.get("fuente"):
+            d.text((x0 + 36, y + hh - 16), a["fuente"], font=F("i", 21), fill=(190, 198, 216), anchor="ls")
+        y += hh + gap
+    if c.get("aire"):
+        a = c["aire"]; hh = altos["aire"]; tarjeta(d, x0, y, w, hh)
+        d.text((x0 + 36, y + 42), a.get("cat", "Calidad del aire"), font=F("xb", 38), fill=BLA, anchor="lm")
+        if a.get("aqi") is not None:
+            d.text((x0 + w - 36, y + 42), f'ICA {a["aqi"]}', font=F("b", 32), fill=BLA, anchor="rm")
+        bx0, bx1, by = x0 + 36, x0 + w - 36, y + 82
+        stops = [(0, (34, 197, 94)), (.25, (250, 204, 21)), (.45, (249, 115, 22)), (.65, (220, 38, 38)), (.85, (168, 32, 160)), (1, (126, 20, 60))]
+        for xx in range(int(bx0), int(bx1)):
+            t = (xx - bx0) / (bx1 - bx0)
+            for (t0, c0), (t1, c1) in zip(stops, stops[1:]):
+                if t0 <= t <= t1:
+                    u = (t - t0) / (t1 - t0); col = tuple(int(c0[i] + (c1[i] - c0[i]) * u) for i in range(3)); break
+            d.line([(xx, by - 5), (xx, by + 5)], fill=col)
+        nivel = a.get("nivel", min(1, (a.get("aqi") or 0) / 400)); px = bx0 + (bx1 - bx0) * nivel
+        d.ellipse([px - 11, by - 11, px + 11, by + 11], fill=BLA, outline=NEG, width=3)
+        parrafo(d, a.get("t", ""), x0 + 36, y + 100, w - 72, F("i", 26), BLA, maxl=1)
+        if a.get("fuente"):
+            d.text((x0 + 36, y + hh - 14), a["fuente"], font=F("i", 20), fill=(190, 198, 216), anchor="ls")
+        y += hh + gap
+    if c.get("horas"):
+        hs = c["horas"][:6]; hh = altos["horas"]; tarjeta(d, x0, y, w, hh)
+        d.text((x0 + 36, y + 32), c.get("horas_titulo", "Pronóstico por hora (°C)"), font=F("b", 28), fill=(230, 234, 244), anchor="lm")
+        paso = (w - 40) / len(hs)
+        for i, it in enumerate(hs):
+            xx = x0 + 20 + paso * (i + .5)
+            d.text((xx, y + 74), it["h"], font=F("b", 28), fill=BLA, anchor="mm")
+            icono(im, it.get("i", "luna"), xx, y + 116, 22)
+            d.text((xx, y + 160), f'{it["t"]}°', font=F("b", 32), fill=BLA, anchor="mm")
+    d.rectangle([0, H - 104, W, H], fill=(12, 17, 25, 170))
+    pie(d, h)
+    return im
+
+
 def construir(h, out):
+    if h.get("plantilla") == "clima":
+        return construir_clima(h)
     pl = h.get("plantilla", "general"); im = Image.new("RGB", (W, H), NEG); alto = MEDIA[pl]; cred = ""
     if pl == "servicio":
         d = ImageDraw.Draw(im, "RGBA"); d.rectangle([0, 0, W, 136], fill=AZUL); sello_marca(d)

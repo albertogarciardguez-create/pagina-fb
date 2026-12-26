@@ -1,0 +1,26 @@
+{
+ "id": "ejemplo-if-clima",
+ "plantilla": "clima",
+ "segmento": "07:00 El Clima de Hoy",
+ "seccion": "El Clima de Hoy",
+ "lugar": "Juárez",
+ "clima": {
+  "cielo": "noche",
+  "etiqueta": "Viernes 25 de diciembre",
+  "ciudad": "Ciudad Juárez",
+  "temp": 3,
+  "estado": "Despejado",
+  "max": 13,
+  "min": -5,
+  "hora_dato": "8:17 p. m.",
+  "alerta": {"titulo": "Clima extremo", "t": "Alerta en curso: aviso de fenómeno climático severo.", "fuente": "Servicio Meteorológico Nacional (EUA)"},
+  "aire": {"cat": "Extremadamente mala", "nivel": 0.98, "t": "La calidad del aire es peor que la de ayer a esta hora.", "fuente": "Ejemplo de diseño"},
+  "horas": [{"h": "Ahora", "t": 3, "i": "luna"}, {"h": "9 pm", "t": 2, "i": "luna"}, {"h": "10 pm", "t": 1, "i": "luna"}, {"h": "11 pm", "t": 0, "i": "luna"}, {"h": "12 am", "t": -1, "i": "luna"}, {"h": "1 am", "t": -2, "i": "luna"}]
+ },
+ "titulo": "Ejemplo de diseño de la plantilla clima (datos de la captura de Alberto, 25 dic 2026)",
+ "fuente": "Ejemplo de diseño, no publicar",
+ "actualizado": "25 dic · 8:17 p. m.",
+ "post": "EJEMPLO DE DISEÑO — NO PUBLICAR",
+ "hashtags": [],
+ "sources": []
+}
