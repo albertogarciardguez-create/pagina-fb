@@ -1,0 +1,66 @@
+{
+ "id": "2026-12-26-if-0700-clima",
+ "plantilla": "clima",
+ "segmento": "07:00 El Clima de Hoy",
+ "seccion": "El Clima de Hoy",
+ "lugar": "Juárez–El Paso",
+ "clima": {
+  "cielo": "amanecer",
+  "etiqueta": "Sábado 26 de diciembre",
+  "ciudad": "Juárez–El Paso",
+  "temp": 2,
+  "estado": "Despejado  ·  35 °F",
+  "max": 14,
+  "min": 0,
+  "hora_dato": "5:00 a. m.",
+  "f": false,
+  "horas_titulo": "Dato y pronóstico del NWS (°C)",
+  "horas": [
+   {
+    "h": "5 am",
+    "t": 2,
+    "i": "luna"
+   },
+   {
+    "h": "Hoy máx.",
+    "t": 14,
+    "i": "sol"
+   },
+   {
+    "h": "Noche",
+    "t": 0,
+    "i": "luna"
+   },
+   {
+    "h": "Dom. máx.",
+    "t": 14,
+    "i": "sol"
+   }
+  ]
+ },
+ "titulo": "Sábado <em>soleado</em>: de 2 °C al amanecer a 14 °C",
+ "fuente": "Fuente: NWS El Paso · WeatherBug",
+ "actualizado": "26 dic · 5:00 a. m.",
+ "post": "Sábado soleado: de 2 °C al amanecer a 14 °C\n\nA las 5:00 a. m. de hoy, el Servicio Meteorológico Nacional de EUA (NWS) registró en El Paso 35 °F (unos 2 °C), cielo despejado y viento del sureste a 7 mph; la sensación térmica era de 29 °F (cerca de -2 °C).\n\nPronóstico para hoy: soleado, con máxima en la parte alta de los 50 °F (alrededor de 14 °C) y viento ligero del norte. Esta noche, despejado y frío, con mínima en la parte baja de los 30 °F (cerca de 0 °C). Para el domingo, el mismo pronóstico marca otro día soleado con máxima en la parte alta de los 50 °F. Es el pronóstico de zona que el NWS emitió el 25 de diciembre a las 3:53 a. m.; WeatherBug coincide con una máxima de 58 °F. El dato de temperatura es del aeropuerto de El Paso, a unos kilómetros de Juárez.\n\nNo encontramos avisos oficiales vigentes para la zona en el pronóstico consultado.\n\n¿Ya sacaste la chamarra o te aguantas hasta el mediodía?\n\nFuentes:\nNWS, observaciones de Texas (El Paso, 5:00 a. m. MST): https://tgftp.nws.noaa.gov/data/observations/state_roundup/tx/txz274.txt\nNWS El Paso, pronóstico de zona: https://tgftp.ncep.noaa.gov/data/forecasts/zone/tx/txz418.txt\nWeatherBug, pronóstico El Paso: https://www.weatherbug.com/weather-forecast/10-day-weather/el-paso-tx-79925",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#ClimaJuárez",
+  "#ElPaso",
+  "#CiudadJuárez"
+ ],
+ "sources": [
+  "https://tgftp.nws.noaa.gov/data/observations/state_roundup/tx/txz274.txt",
+  "https://tgftp.ncep.noaa.gov/data/forecasts/zone/tx/txz418.txt",
+  "https://www.weatherbug.com/markdown/weather-forecast/10-day-weather/el-paso-tx-79925"
+ ],
+ "puntaje": {
+  "veracidad": 22,
+  "diseno": 17,
+  "originalidad": 12,
+  "relevancia": 15,
+  "titular": 9,
+  "interaccion": 6,
+  "marca": 5,
+  "total": 86
+ }
+}
