@@ -1,0 +1,55 @@
+{
+ "serie": "Sabiduría en 15 segundos",
+ "voz": "jorge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "cola": 2.9,
+ "edge_rate": "+0%",
+ "id": "2026-12-26-sab-epicteto-opiniones",
+ "estilo": "hud",
+ "categoria": "Estoicismo",
+ "vis": "balanza",
+ "clave": "opiniones",
+ "etiquetas": [
+  "LO QUE PASA",
+  "LO QUE PIENSAS"
+ ],
+ "hud": {
+  "tr": "SABIDURÍA 007",
+  "bl": "ESTOICISMO"
+ },
+ "gancho": {
+  "kicker": "EPICTETO · SIGLO I",
+  "titulo": "¿Te arruinaron el día?",
+  "sub": "no fue lo que pasó"
+ },
+ "gancho_voz": "¿Algo te arruinó el día de hoy?",
+ "frase": "No nos perturban las cosas que pasan, sino las opiniones que tenemos sobre ellas.",
+ "resaltar": [
+  "perturban",
+  "opiniones"
+ ],
+ "autor": "Epicteto",
+ "obra": "Enquiridión, 5 · traducción libre",
+ "fuente": {
+  "cita": "Epicteto, Enquiridión (Manual), 5. Trad. George Long: «Men are disturbed not by the things which happen, but by the opinions about the things.» Trad. P. E. Matheson: «What disturbs men's minds is not events but their judgements on events.» Griego: Ταράσσει τοὺς ἀνθρώπους οὐ τὰ πράγματα, ἀλλὰ τὰ περὶ τῶν πραγμάτων δόγματα.",
+  "urls": [
+   "https://cts.perseids.org/read/greekLit/tlg0557/tlg002/perseus-eng3/5",
+   "https://sacred-texts.com/cla/dep/dep102.htm"
+  ]
+ },
+ "post": "No nos perturban las cosas que pasan, sino las opiniones que tenemos sobre ellas.\n\nLo escribió Epicteto en su Enquiridión (capítulo 5), hace casi dos mil años. Lo que pasó ya pasó; lo que te sigue doliendo es la historia que te cuentas sobre eso. Y esa sí la puedes cambiar.\n\n¿Qué te quitó la paz esta semana?",
+ "hashtags": [
+  "#ImpulsoReal",
+  "#SabiduriaDiaria",
+  "#Estoicismo",
+  "#Epicteto"
+ ],
+ "redes_textos": {
+  "tiktok": "«No nos perturban las cosas que pasan, sino las opiniones que tenemos sobre ellas.» — Epicteto, Enquiridión 5. ¿Qué te quitó la paz esta semana? #Estoicismo #Epicteto #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "Epicteto: no son las cosas, es lo que piensas de ellas #Shorts",
+   "descripcion": "Epicteto, Enquiridión, capítulo 5 (traducción libre). Voz generada con IA.\n\n#Estoicismo #Epicteto #SabiduriaDiaria"
+  }
+ }
+}

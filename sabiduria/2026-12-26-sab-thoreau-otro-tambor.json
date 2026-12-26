@@ -1,0 +1,57 @@
+{
+ "serie": "Sabiduría en 15 segundos",
+ "voz": "jorge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "cola": 2.4,
+ "edge_rate": "+4%",
+ "id": "2026-12-26-sab-thoreau-otro-tambor",
+ "estilo": "hud",
+ "categoria": "Reflexión de vida · autenticidad",
+ "vis": "compas",
+ "clave": "tambor.",
+ "vis_y": 1520,
+ "tam": 66,
+ "sub_y": 1710,
+ "hud": {
+  "tr": "SABIDURÍA 008",
+  "bl": "REFLEXIÓN DE VIDA"
+ },
+ "gancho": {
+  "kicker": "HENRY D. THOREAU · 1854",
+  "titulo": "¿No encajas?",
+  "sub": "quizá oyes otra música"
+ },
+ "gancho_voz": "¿Sientes que no encajas con los demás?",
+ "frase": "Si un hombre no lleva el paso de sus compañeros, quizá es porque oye otro tambor. Que camine al compás de la música que oye.",
+ "resaltar": [
+  "paso",
+  "tambor.",
+  "compás",
+  "música"
+ ],
+ "autor": "Henry David Thoreau",
+ "obra": "Walden, «Conclusión» · traducción libre",
+ "fuente": {
+  "cita": "Henry David Thoreau, Walden; or, Life in the Woods (1854), cap. 18, «Conclusion»: «If a man does not keep pace with his companions, perhaps it is because he hears a different drummer. Let him step to the music which he hears, however measured or far away.»",
+  "urls": [
+   "https://etc.usf.edu/lit2go/90/walden-or-life-in-the-woods/1698/conclusion/",
+   "https://wist.info/thoreau-henry-david/16340/",
+   "https://www.walden.org/quotation-category/individuality/"
+  ]
+ },
+ "post": "Si un hombre no lleva el paso de sus compañeros, quizá es porque oye otro tambor. Que camine al compás de la música que oye.\n\nLo escribió Henry David Thoreau en la conclusión de Walden (1854), después de vivir dos años solo en una cabaña junto a un lago. No encajar no siempre es un error: a veces es la señal de que vas por tu propio camino.\n\n¿Cuál es la música que tú oyes y los demás no?",
+ "hashtags": [
+  "#ImpulsoReal",
+  "#SabiduriaDiaria",
+  "#Thoreau",
+  "#Reflexion"
+ ],
+ "redes_textos": {
+  "tiktok": "«Que camine al compás de la música que oye.» — Henry David Thoreau, Walden (1854). ¿Cuál es la música que tú oyes y los demás no? #Thoreau #Reflexion #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "Thoreau: si no encajas, quizá oyes otro tambor #Shorts",
+   "descripcion": "Henry David Thoreau, Walden (1854), capítulo «Conclusion» (traducción libre). Voz generada con IA.\n\n#Thoreau #Reflexion #SabiduriaDiaria"
+  }
+ }
+}

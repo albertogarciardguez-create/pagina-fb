@@ -1,0 +1,51 @@
+{
+ "serie": "Sabiduría en 15 segundos",
+ "voz": "jorge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "cola": 2.4,
+ "edge_rate": "+4%",
+ "id": "2026-12-26-sab-proverbios-fiate",
+ "estilo": "biblia",
+ "categoria": "Sabiduría bíblica",
+ "vis": "camino",
+ "escena": "montanas",
+ "clave": "enderezará",
+ "accion": "Reconócelo",
+ "etiqueta": "LA BIBLIA · PROVERBIOS",
+ "referencia": "PROVERBIOS 3, 5-6 · REINA-VALERA 1909",
+ "gancho_voz": "¿No sabes qué camino tomar?",
+ "frase": "Fíate de Jehová de todo tu corazón, y no estribes en tu prudencia. Reconócelo en todos tus caminos, y él enderezará tus veredas.",
+ "resaltar": [
+  "camino",
+  "Fíate",
+  "corazón,",
+  "enderezará",
+  "veredas."
+ ],
+ "autor": "Proverbios 3, 5-6",
+ "obra": "Reina-Valera 1909",
+ "fuente": {
+  "cita": "Proverbios 3:5-6, Reina-Valera 1909 (dominio público): «Fíate de Jehová de todo tu corazón, y no estribes en tu prudencia. Reconócelo en todos tus caminos, y él enderezará tus veredas.»",
+  "urls": [
+   "https://www.blueletterbible.org/rvr09/pro/3",
+   "https://bibliaparalela.com/rvs/proverbs/3.htm"
+  ]
+ },
+ "post": "¿No sabes qué camino tomar?\n\n«Fíate de Jehová de todo tu corazón, y no estribes en tu prudencia. Reconócelo en todos tus caminos, y él enderezará tus veredas.» (Proverbios 3:5-6, Reina-Valera 1909)\n\nHay decisiones que no se resuelven solo pensando más. A veces el primer paso es soltar el control y confiar.\n\n¿En qué decisión necesitas confiar hoy?",
+ "hashtags": [
+  "#ImpulsoReal",
+  "#SabiduriaDiaria",
+  "#Fe",
+  "#Biblia",
+  "#Proverbios"
+ ],
+ "redes_textos": {
+  "tiktok": "«Fíate de Jehová de todo tu corazón… y él enderezará tus veredas.» — Proverbios 3:5-6. ¿En qué decisión necesitas confiar hoy? #Fe #Biblia #Proverbios #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "Proverbios 3:5-6: fíate de todo corazón #Shorts",
+   "descripcion": "Proverbios 3:5-6, Reina-Valera 1909 (dominio público). Voz generada con IA.\n\n#Fe #Biblia #Proverbios #SabiduriaDiaria"
+  }
+ },
+ "cierre": "«…y él enderezará\ntus veredas»"
+}
