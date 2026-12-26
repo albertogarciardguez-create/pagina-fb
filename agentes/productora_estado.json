@@ -28,27 +28,28 @@
  "adelantados": [
   {
    "fecha": "2026-12-30",
-   "producido": "2026-12-25",
-   "pedido": "Alberto, 25 dic: adelantar la producción y publicar en la fecha",
+   "producido": "2026-12-25 (v2 con diseño temático)",
+   "pedido": "Alberto, 25 dic: adelantar la producción y publicar en la fecha; cada documental con escenarios de su tema",
    "youtube": {
-    "video_id": "ZzailSjZHXk",
+    "video_id": "D5uU8kTguRk",
     "publica": "2026-12-31T02:00:00Z (30 dic 7:00 p. m. Juárez)",
-    "miniatura": true
+    "miniatura": true,
+    "viejo_no_publicar": "ZzailSjZHXk (privado, fecha 2028; Alberto lo borra en Studio)"
    },
    "facebook_ir": [
     {
      "pieza": "avance",
-     "video_id": "3690733041097963",
+     "video_id": "1381902183961520",
      "publica": "2026-12-30T20:30:00Z"
     },
     {
      "pieza": "escena",
-     "video_id": "1176022882076688",
+     "video_id": "2430384504461536",
      "publica": "2026-12-31T02:05:00Z"
     },
     {
      "pieza": "curiosidad",
-     "video_id": "1195413789666200",
+     "video_id": "2102948777040752",
      "publica": "2026-12-31T19:30:00Z"
     }
    ]
