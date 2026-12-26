@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-26-if-1830-mision-guadalupe",
+ "archivo": "docs/tarjetas/2026-12-26-if-1830-mision-guadalupe.jpg",
+ "hora": "2026-12-26 18:30 (Ciudad Juárez)",
+ "utc": "2026-12-27T01:30:00Z",
+ "segmento": "Nuestra Frontera",
+ "plantilla": "historia",
+ "origen_imagen": "sin foto (plantilla servicio/clima o arte dibujado en código)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122105464227591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 86,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://lugares.inah.gob.mx/en/node/6207",
+  "https://en.wikipedia.org/wiki/Mission_Nuestra_Se%C3%B1ora_de_Guadalupe"
+ ],
+ "error": null
+}

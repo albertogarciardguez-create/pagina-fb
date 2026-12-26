@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-26-if-0630-puentes",
+ "archivo": "docs/tarjetas/2026-12-26-if-0630-puentes.jpg",
+ "hora": "2026-12-26 06:30 (Ciudad Juárez)",
+ "utc": "2026-12-26T13:30:00Z",
+ "segmento": "La Línea",
+ "plantilla": "servicio",
+ "origen_imagen": "sin foto (plantilla servicio/clima o arte dibujado en código)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122105446917591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 86,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://bwt.cbp.gov/api/bwtrss/rssbyportnum/HTML/ALL/240202"
+ ],
+ "error": null
+}

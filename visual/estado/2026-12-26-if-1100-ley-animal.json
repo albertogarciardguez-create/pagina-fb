@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-26-if-1100-ley-animal",
+ "archivo": "docs/tarjetas/2026-12-26-if-1100-ley-animal.jpg",
+ "hora": "2026-12-26 11:00 (Ciudad Juárez)",
+ "utc": "2026-12-26T18:00:00Z",
+ "segmento": "Política Nacional",
+ "plantilla": "general",
+ "origen_imagen": "sin foto (plantilla servicio/clima o arte dibujado en código)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122105463939591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 87,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://sidof.segob.gob.mx/notas/5808619",
+  "https://www.unotv.com/nacional/mexico-nueva-ley-bienestar-animal-cambios-cuidado-proteccion/",
+  "https://igualdadanimal.mx/noticia/2026/12/22/ley-animal-publicada/"
+ ],
+ "error": null
+}

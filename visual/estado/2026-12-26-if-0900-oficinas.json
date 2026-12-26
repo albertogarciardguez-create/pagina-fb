@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-26-if-0900-oficinas",
+ "archivo": "docs/tarjetas/2026-12-26-if-0900-oficinas.jpg",
+ "hora": "2026-12-26 09:00 (Ciudad Juárez)",
+ "utc": "2026-12-26T16:00:00Z",
+ "segmento": "Frontera al Día",
+ "plantilla": "servicio",
+ "origen_imagen": "sin foto (plantilla servicio/clima o arte dibujado en código)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122105463825591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 85,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://elbordo.com.mx/local/cierran-oficinas-municipales-por-fiestas-decembrinas-20261222-128361.html",
+  "https://www.adiario.mx/estado/juarez/anuncia-gobierno-del-estado-cierre-de-oficinas-en-ciudad-juarez-por-navidad-y-ano-nuevo/"
+ ],
+ "error": null
+}

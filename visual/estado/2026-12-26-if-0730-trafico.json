@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-26-if-0730-trafico",
+ "archivo": "docs/tarjetas/2026-12-26-if-0730-trafico.jpg",
+ "hora": "2026-12-26 07:30 (Ciudad Juárez)",
+ "utc": "2026-12-26T14:30:00Z",
+ "segmento": "Así Va el Tráfico",
+ "plantilla": "servicio",
+ "origen_imagen": "sin foto (plantilla servicio/clima o arte dibujado en código)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122105449215591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 87,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://nortedigital.mx/habra-cruda-vial-el-26-de-diciembre-modificaran-circulacion-en-juan-pablo-ii/",
+  "https://puentelibre.mx/local/asi-sera-el-cierre-de-carriles-en-las-torres-y-juan-pablo-ii-manana/"
+ ],
+ "error": null
+}

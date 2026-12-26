@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-26-if-1500-tregua-china-eu",
+ "archivo": "docs/tarjetas/2026-12-26-if-1500-tregua-china-eu.jpg",
+ "hora": "2026-12-26 15:00 (Ciudad Juárez)",
+ "utc": "2026-12-26T22:00:00Z",
+ "segmento": "Economía Global",
+ "plantilla": "general",
+ "origen_imagen": "sin foto (plantilla servicio/clima o arte dibujado en código)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122105464095591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 86,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://www.jornada.com.mx/2026/12/24/economia/016n2eco?partner=rss",
+  "https://es.euronews.com/2026/12/24/estados-unidos-china-prorrogan-tregua-comercial-seis-meses-pese-nueva-tension-chips-ia"
+ ],
+ "error": null
+}

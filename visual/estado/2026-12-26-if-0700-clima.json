@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-26-if-0700-clima",
+ "archivo": "docs/tarjetas/2026-12-26-if-0700-clima.jpg",
+ "hora": "2026-12-26 07:00 (Ciudad Juárez)",
+ "utc": "2026-12-26T14:00:00Z",
+ "segmento": "El Clima de Hoy",
+ "plantilla": "clima",
+ "origen_imagen": "sin foto (plantilla servicio/clima o arte dibujado en código)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122105447781591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 86,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://tgftp.nws.noaa.gov/data/observations/state_roundup/tx/txz274.txt",
+  "https://tgftp.ncep.noaa.gov/data/forecasts/zone/tx/txz418.txt",
+  "https://www.weatherbug.com/markdown/weather-forecast/10-day-weather/el-paso-tx-79925"
+ ],
+ "error": null
+}
