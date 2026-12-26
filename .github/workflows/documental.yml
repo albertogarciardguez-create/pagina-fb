@@ -105,5 +105,12 @@ jobs:
           python3 engine/build_diorama.py "documentales/$H.json" --armar
           D=salida/$H
           for f in miniatura.jpg subtitulos.srt youtube.txt; do if [ -f $D/$f ]; then cp $D/$f $D/$H-$f; fi; done
+          # copia para YouTube por Windsor (límite 100 MB): sin grano, 2 pasadas
+          DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $D/$H.mp4)
+          VB=$(python3 -c "print(int(94*8*1024/float('$DUR'))-96)")
+          ffmpeg -v error -y -i $D/$H.mp4 -vf hqdn3d=3:2:4:4 -c:v libx264 -preset slow -b:v ${VB}k -pass 1 -an -f mp4 /dev/null
+          ffmpeg -v error -y -i $D/$H.mp4 -vf hqdn3d=3:2:4:4 -c:v libx264 -preset slow -b:v ${VB}k -pass 2 -c:a aac -b:a 96k -movflags +faststart $D/$H-yt.mp4
+          ls -l $D/$H-yt.mp4
+          gh release upload cola $D/$H-yt.mp4 --clobber
           gh release upload cola $D/$H.mp4 $(ls $D/$H-miniatura.jpg $D/$H-subtitulos.srt $D/$H-youtube.txt 2>/dev/null) --clobber
           ffprobe -v error -show_entries format=duration -of csv=p=0 $D/$H.mp4

@@ -1,0 +1,3017 @@
+{
+ "id": "2026-12-30-ir-dia-que-te-rindes",
+ "formato": "horizontal",
+ "plantilla": "cine25d",
+ "marca": "impulso",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "speed": 1.0,
+ "pausaFrase": 0.35,
+ "pausaEscena": 0.5,
+ "paleta": {
+  "nar": "#FF7A25",
+  "azul": "#141D2B",
+  "vio": "#5844B5",
+  "amb": "#344BC4",
+  "ambar": "#FFC078",
+  "resalta": "#FFC078"
+ },
+ "clave": [
+  "propósito",
+  "propósitos",
+  "promesa",
+  "promesas",
+  "hábito",
+  "positivo",
+  "medir",
+  "acercarse",
+  "evitar",
+  "comienzo",
+  "rinden",
+  "rendirte",
+  "plan"
+ ],
+ "cc": {
+  "doce de enero de dos mil veintisiete": "12 de enero de 2027",
+  "Martes doce de enero": "Martes 12 de enero",
+  "el martes doce": "el martes 12",
+  "el doce de enero": "el 12 de enero",
+  "día doce": "día 12",
+  "cuatro mil años": "4,000 años",
+  "doce días": "12 días",
+  "doce uvas": "12 uvas",
+  "doce deseos": "12 deseos",
+  "seis meses": "6 meses",
+  "ciento cincuenta y nueve": "159",
+  "ciento veintitrés": "123",
+  "cuarenta y seis por ciento": "46 %",
+  "cuatro por ciento": "4 %",
+  "ochenta por ciento": "80 %",
+  "mil novecientos sesenta": "1960",
+  "veintiún días": "21 días",
+  "dos mil nueve": "2009",
+  "sesenta y seis": "66",
+  "dieciocho": "18",
+  "doscientos cincuenta y cuatro": "254",
+  "más de sesenta": "más de 60",
+  "mil sesenta y seis": "1,066",
+  "cincuenta y ocho punto nueve por ciento": "58.9 %",
+  "cuarenta y siete punto uno por ciento": "47.1 %",
+  "Casi doce puntos": "Casi 12 puntos",
+  "tres veces": "3 veces",
+  "prometerte siete": "prometerte 7",
+  "dos mil veintisiete": "2027",
+  "noventa y nueve pesos": "99 pesos",
+  "Dos de enero": "2 de enero",
+  "Regla uno": "Regla 1",
+  "Regla dos": "Regla 2",
+  "Regla tres": "Regla 3",
+  "el día uno": "el día 1",
+  "Tres investigadores": "3 investigadores",
+  "cincuenta y cinco por ciento": "55 %",
+  "el doble": "el doble"
+ },
+ "aviso": "RECREACIÓN ILUSTRATIVA",
+ "thumb": [
+  "EL DÍA EXACTO",
+  "EN QUE TE RINDES"
+ ],
+ "thumbChip": "12 DE ENERO",
+ "miniatura": 0,
+ "miniatura_t": 0.62,
+ "scenes": [
+  {
+   "set": "calle",
+   "say": "Martes doce de enero de dos mil veintisiete. Anótalo. Según los datos de Strava, una de las aplicaciones deportivas más usadas del mundo, ese es el día en que más gente abandona su propósito de Año Nuevo. Tiene hasta nombre: el Día de los que se rinden.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -16,
+      1.0,
+      -2.0
+     ],
+     "mira": [
+      -7,
+      1.6,
+      -8
+     ],
+     "fov": 34
+    },
+    {
+     "at": 0.5,
+     "pos": [
+      -5.5,
+      1.5,
+      -2.2
+     ],
+     "mira": [
+      -1,
+      2.2,
+      -10
+     ],
+     "fov": 36
+    },
+    {
+     "at": 1,
+     "pos": [
+      -2.6,
+      1.5,
+      -4.6
+     ],
+     "mira": [
+      0.5,
+      2.0,
+      -10.5
+     ],
+     "fov": 30
+    }
+   ],
+   "ambiente": "ciudad",
+   "mus": "foso",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      -11,
+      -7.0
+     ],
+     "mira": 1,
+     "cara": "neutral",
+     "obj": "celular",
+     "ruta": [
+      {
+       "s": 0,
+       "at": 0.0,
+       "a": [
+        -1.6,
+        -7.2
+       ],
+       "dur": 6.0
+      }
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.5,
+       "pose": "sorpresa",
+       "cara": "sorpresa",
+       "obj": null
+      },
+      {
+       "s": 2,
+       "at": 0.4,
+       "pose": "piensa",
+       "cara": "preocupado"
+      }
+     ]
+    }
+   ],
+   "precios": [
+    {
+     "t": "12 ENE",
+     "x": 0.4,
+     "y": 2.4,
+     "z": -9.4,
+     "s": 1,
+     "at": 0.3,
+     "tam": 0.9,
+     "color": "nar"
+    }
+   ],
+   "rotulo": {
+    "t": "MARTES 12 DE ENERO DE 2027",
+    "sub": "El «Día de los que se rinden» · Strava",
+    "s": 0,
+    "at": 0.1,
+    "dur": 5
+   },
+   "sfx": [
+    {
+     "k": "pasos",
+     "s": 0,
+     "at": 0.05,
+     "g": 0.8
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.7
+    }
+   ]
+  },
+  {
+   "set": "ciudad",
+   "say": "Cada diciembre, millones de personas hacen su lista de promesas. Bajar de peso. Hacer ejercicio. Ahorrar. Aprender algo nuevo. Y antes de que termine enero, muchas de esas listas ya están olvidadas en un cajón.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -75,
+      42,
+      90
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "fov": 40
+    },
+    {
+     "at": 1,
+     "pos": [
+      50,
+      60,
+      75
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "ciudad": {
+    "s": 0,
+    "at": 0.1,
+    "dur": 9
+   },
+   "mus": "foso",
+   "nivel": 0.6
+  },
+  {
+   "set": "tienda",
+   "say": "Beto es uno de ellos. Esta noche va a comer sus doce uvas y a pedir doce deseos, como cada año. Y como cada año, en febrero ya ni se va a acordar de cuáles eran.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -0.2,
+      1.7,
+      7.0
+     ],
+     "mira": [
+      2.6,
+      1.2,
+      1.4
+     ],
+     "fov": 36
+    },
+    {
+     "at": 1,
+     "pos": [
+      0.9,
+      1.55,
+      5.0
+     ],
+     "mira": [
+      2.8,
+      1.2,
+      1.3
+     ],
+     "fov": 32
+    }
+   ],
+   "ambiente": "interior",
+   "mus": "menor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      -1.0,
+      2.3
+     ],
+     "mira": 1,
+     "cara": "feliz",
+     "ruta": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "a": [
+        2.1,
+        2.3
+       ],
+       "dur": 2.6
+      }
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "paga",
+       "obj": "recibo"
+      },
+      {
+       "s": 2,
+       "at": 0.3,
+       "pose": "piensa",
+       "cara": "curioso",
+       "obj": null
+      }
+     ]
+    },
+    {
+     "id": "lupita",
+     "p": [
+      3.6,
+      0.1
+     ],
+     "mira": -1,
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "saluda",
+       "habla": true
+      },
+      {
+       "s": 2,
+       "at": 0.1,
+       "habla": false
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "puerta",
+     "s": 0,
+     "at": 0.05,
+     "g": 0.7
+    },
+    {
+     "k": "caja",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "set": "aula",
+   "say": "Hoy vamos a ver de dónde salió la costumbre de prometer cosas en Año Nuevo, qué dice la ciencia sobre si de verdad sirve, por qué fallamos justo en enero, y qué hace diferente la gente que sí lo logra. Al final te dejo tres reglas para que este año no te rindas el doce de enero.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -1.5,
+      2.3,
+      4.5
+     ],
+     "mira": [
+      0,
+      2.6,
+      -5.6
+     ],
+     "fov": 44
+    },
+    {
+     "at": 1,
+     "pos": [
+      0.6,
+      2.2,
+      2.6
+     ],
+     "mira": [
+      0,
+      2.6,
+      -5.6
+     ],
+     "fov": 42
+    }
+   ],
+   "mus": "menor",
+   "nivel": 0.7,
+   "actores": [
+    {
+     "id": "sofia",
+     "p": [
+      -3.9,
+      -4.5
+     ],
+     "mira": 1,
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "pose": "saluda",
+       "habla": true
+      },
+      {
+       "s": 0,
+       "at": 0.4,
+       "pose": "senala"
+      },
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "brazos",
+       "cara": "contento"
+      }
+     ]
+    },
+    {
+     "id": "beto",
+     "p": [
+      2.8,
+      -2.0
+     ],
+     "mira": -1,
+     "cara": "curioso",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "pose": "piensa"
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "PROPÓSITOS DE AÑO NUEVO",
+    "lineas": [
+     {
+      "t": "1. CUATRO MIL AÑOS DE PROMESAS",
+      "s": 0,
+      "at": 0.2
+     },
+     {
+      "t": "2. ¿SIRVE DE ALGO?",
+      "s": 0,
+      "at": 0.45
+     },
+     {
+      "t": "3. POR QUÉ FALLAMOS",
+      "s": 0,
+      "at": 0.7
+     },
+     {
+      "t": "4. CÓMO SÍ LOGRARLO",
+      "s": 1,
+      "at": 0.1,
+      "color": "ambar"
+     }
+    ]
+   }
+  },
+  {
+   "set": "1978",
+   "say": "Capítulo uno. Cuatro mil años de promesas.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      8,
+      2.6,
+      7
+     ],
+     "mira": [
+      0,
+      1.6,
+      -3
+     ],
+     "fov": 38
+    },
+    {
+     "at": 1,
+     "pos": [
+      3,
+      1.8,
+      6
+     ],
+     "mira": [
+      -2,
+      1.4,
+      1.5
+     ],
+     "fov": 34
+    }
+   ],
+   "tipo": "capitulo",
+   "cap": 1,
+   "cap_titulo": "CUATRO MIL AÑOS\nDE PROMESAS",
+   "mus": "mayor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "rogelio",
+     "p": [
+      -2.2,
+      2.0
+     ],
+     "mira": 1,
+     "cara": "contento",
+     "pose": "brazos"
+    }
+   ]
+  },
+  {
+   "set": "aula",
+   "say": "Hace unos cuatro mil años, en Babilonia, el año nuevo no empezaba en enero. Empezaba en primavera, cuando se sembraban los campos. Y se celebraba con un festival de doce días llamado Akitu.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -6,
+      1.8,
+      3
+     ],
+     "mira": [
+      -3.9,
+      1.4,
+      -4.5
+     ],
+     "fov": 34
+    },
+    {
+     "at": 1,
+     "pos": [
+      0,
+      2.2,
+      3.2
+     ],
+     "mira": [
+      0,
+      2.6,
+      -5.7
+     ],
+     "fov": 42
+    }
+   ],
+   "mus": "mayor",
+   "nivel": 0.55,
+   "actores": [
+    {
+     "id": "sofia",
+     "p": [
+      -3.9,
+      -4.5
+     ],
+     "mira": 1,
+     "cara": "contento",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "pose": "senala",
+       "habla": true
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "brazos",
+       "habla": true
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "BABILONIA · HACE 4,000 AÑOS",
+    "lineas": [
+     {
+      "t": "FESTIVAL AKITU",
+      "s": 0,
+      "at": 0.6
+     },
+     {
+      "t": "12 DÍAS · EN PRIMAVERA",
+      "s": 2,
+      "at": 0.2,
+      "color": "ambar"
+     }
+    ]
+   }
+  },
+  {
+   "set": "1978",
+   "say": "Durante ese festival, la gente le hacía promesas a sus dioses: pagar lo que debía y devolver lo que le habían prestado. Si cumplían, creían que los dioses los iban a favorecer todo el año. Si no, perdían su favor.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -3.5,
+      1.9,
+      8.0
+     ],
+     "mira": [
+      -1.0,
+      1.3,
+      2.4
+     ],
+     "fov": 34
+    },
+    {
+     "at": 0.6,
+     "pos": [
+      2.5,
+      1.7,
+      7.4
+     ],
+     "mira": [
+      -0.6,
+      1.3,
+      2.6
+     ],
+     "fov": 32
+    },
+    {
+     "at": 1,
+     "pos": [
+      4.0,
+      1.6,
+      6.6
+     ],
+     "mira": [
+      -0.4,
+      1.3,
+      2.8
+     ],
+     "fov": 30
+    }
+   ],
+   "mus": "mayor",
+   "nivel": 0.55,
+   "actores": [
+    {
+     "id": "rogelio",
+     "p": [
+      -1.0,
+      2.0
+     ],
+     "mira": 1,
+     "cara": "contento",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "pose": "saluda",
+       "habla": true
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "habla": false
+      }
+     ]
+    },
+    {
+     "id": "ana",
+     "p": [
+      4.5,
+      3.7
+     ],
+     "mira": -1,
+     "cara": "feliz",
+     "ruta": [
+      {
+       "s": 0,
+       "at": 0.2,
+       "a": [
+        1.3,
+        3.7
+       ],
+       "dur": 3
+      }
+     ],
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.85,
+       "pose": "sostiene",
+       "obj": "recibo"
+      },
+      {
+       "s": 1,
+       "at": 0.5,
+       "pose": "paga"
+      },
+      {
+       "s": 2,
+       "at": 0.3,
+       "pose": "quieto",
+       "obj": null,
+       "cara": "contento"
+      }
+     ]
+    }
+   ],
+   "rotulo": {
+    "t": "PROMESAS A LOS DIOSES",
+    "sub": "Pagar deudas · devolver lo prestado",
+    "s": 0,
+    "at": 0.3,
+    "dur": 5
+   },
+   "sfx": [
+    {
+     "k": "caja",
+     "s": 1,
+     "at": 0.6,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "set": "calle",
+   "say": "Hoy ya no le prometemos nada a los dioses. Nos lo prometemos a nosotros mismos. Y ahí está el detalle: si fallamos, nadie nos cobra la deuda. Nadie se entera. Solo nosotros.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      6,
+      3.5,
+      -1
+     ],
+     "mira": [
+      0,
+      2.5,
+      -10
+     ],
+     "fov": 40
+    },
+    {
+     "at": 1,
+     "pos": [
+      1.5,
+      1.5,
+      -4.8
+     ],
+     "mira": [
+      -0.5,
+      1.6,
+      -9
+     ],
+     "fov": 32
+    }
+   ],
+   "ambiente": "ciudad",
+   "mus": "foso",
+   "nivel": 0.55,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      -0.4,
+      -7.4
+     ],
+     "mira": 1,
+     "cara": "reflexion",
+     "pose": "piensa",
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.2,
+       "cara": "preocupado"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "aula",
+   "say": "Capítulo dos. ¿Sirve de algo prometer?",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      5,
+      3,
+      5
+     ],
+     "mira": [
+      0,
+      2.4,
+      -5
+     ],
+     "fov": 44
+    },
+    {
+     "at": 1,
+     "pos": [
+      2,
+      2.2,
+      3
+     ],
+     "mira": [
+      -1,
+      2.6,
+      -5.6
+     ],
+     "fov": 40
+    }
+   ],
+   "tipo": "capitulo",
+   "cap": 2,
+   "cap_titulo": "¿SIRVE DE ALGO\nPROMETER?",
+   "mus": "mayor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "sofia",
+     "p": [
+      -3.9,
+      -4.5
+     ],
+     "mira": 1,
+     "cara": "contento",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "pose": "brazos"
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "¿SIRVE DE ALGO?"
+   }
+  },
+  {
+   "set": "aula",
+   "say": "Mucha gente dice que los propósitos de Año Nuevo no sirven para nada. El psicólogo John Norcross, de la Universidad de Scranton, en Estados Unidos, decidió dejar de opinar y medirlo.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      0.2,
+      2.1,
+      2.8
+     ],
+     "mira": [
+      0,
+      2.7,
+      -5.7
+     ],
+     "fov": 40
+    },
+    {
+     "at": 1,
+     "pos": [
+      -1.2,
+      2.4,
+      4.8
+     ],
+     "mira": [
+      0,
+      2.6,
+      -5.7
+     ],
+     "fov": 44
+    }
+   ],
+   "mus": "menor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "sofia",
+     "p": [
+      -3.9,
+      -4.5
+     ],
+     "mira": 1,
+     "cara": "contento",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "pose": "senala",
+       "habla": true
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "brazos",
+       "habla": true
+      }
+     ]
+    },
+    {
+     "id": "beto",
+     "p": [
+      2.8,
+      -2.0
+     ],
+     "mira": -1,
+     "cara": "curioso",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.6,
+       "pose": "brazos",
+       "cara": "preocupado"
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "JOHN NORCROSS",
+    "lineas": [
+     {
+      "t": "UNIVERSIDAD DE SCRANTON",
+      "s": 0,
+      "at": 0.7
+     },
+     {
+      "t": "ESTUDIO PUBLICADO EN 2002",
+      "s": 1,
+      "at": 0.5,
+      "color": "ambar"
+     }
+    ]
+   }
+  },
+  {
+   "set": "aula",
+   "say": "Siguió durante seis meses a ciento cincuenta y nueve personas que hicieron un propósito de Año Nuevo. Y las comparó con ciento veintitrés personas que también querían cambiar algo, pero que no hicieron ninguna promesa.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -1.5,
+      2.3,
+      4.5
+     ],
+     "mira": [
+      0,
+      2.6,
+      -5.6
+     ],
+     "fov": 44
+    },
+    {
+     "at": 1,
+     "pos": [
+      0.6,
+      2.2,
+      2.6
+     ],
+     "mira": [
+      0,
+      2.6,
+      -5.6
+     ],
+     "fov": 42
+    }
+   ],
+   "mus": "menor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "sofia",
+     "p": [
+      -3.9,
+      -4.5
+     ],
+     "mira": 1,
+     "cara": "contento",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "pose": "senala",
+       "habla": true
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "brazos",
+       "habla": true
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "SEIS MESES DE SEGUIMIENTO",
+    "lineas": [
+     {
+      "t": "159 CON PROPÓSITO",
+      "s": 0,
+      "at": 0.5,
+      "color": "ambar"
+     },
+     {
+      "t": "123 SIN PROPÓSITO",
+      "s": 1,
+      "at": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "set": "aula",
+   "say": "El resultado sorprendió a muchos. A los seis meses, el cuarenta y seis por ciento de los que hicieron un propósito seguía cumpliéndolo. De los que no prometieron nada, solo el cuatro por ciento lo había logrado.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      0.2,
+      2.1,
+      2.8
+     ],
+     "mira": [
+      0,
+      2.7,
+      -5.7
+     ],
+     "fov": 40
+    },
+    {
+     "at": 1,
+     "pos": [
+      -1.2,
+      2.4,
+      4.8
+     ],
+     "mira": [
+      0,
+      2.6,
+      -5.7
+     ],
+     "fov": 44
+    }
+   ],
+   "mus": "menor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "sofia",
+     "p": [
+      -3.9,
+      -4.5
+     ],
+     "mira": 1,
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "senala",
+       "habla": true
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "ÉXITO A LOS SEIS MESES",
+    "barras": [
+     {
+      "l": "CON PROPÓSITO",
+      "v": 46,
+      "t": "46 %",
+      "s": 1,
+      "at": 0.2,
+      "hl": true
+     },
+     {
+      "l": "SIN PROPÓSITO",
+      "v": 4,
+      "t": "4 %",
+      "s": 2,
+      "at": 0.3
+     }
+    ],
+    "nota": "Norcross, Mrykalo y Blagys · Journal of Clinical Psychology, 2002"
+   },
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.25,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "set": "calle",
+   "say": "O sea: prometer no garantiza nada. Pero no prometer casi garantiza que todo siga igual. El problema no es hacer propósitos. El problema es cómo los hacemos.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -4.5,
+      1.6,
+      -3.0
+     ],
+     "mira": [
+      -0.8,
+      1.4,
+      -7.4
+     ],
+     "fov": 32
+    },
+    {
+     "at": 1,
+     "pos": [
+      3.2,
+      1.7,
+      -3.4
+     ],
+     "mira": [
+      -0.6,
+      1.5,
+      -7.6
+     ],
+     "fov": 30
+    }
+   ],
+   "ambiente": "ciudad",
+   "mus": "menor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      -0.8,
+      -7.4
+     ],
+     "mira": 1,
+     "cara": "sorpresa",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.2,
+       "pose": "sorpresa"
+      },
+      {
+       "s": 2,
+       "at": 0.2,
+       "pose": "senala",
+       "cara": "contento"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "set": "ciudad",
+   "say": "Y hay otro dato curioso. Tres investigadores de la Universidad de Pensilvania revisaron años de búsquedas en Google. El primero de enero, las búsquedas de la palabra dieta se disparan: alrededor de un ochenta por ciento más que en un día normal.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      80,
+      34,
+      -70
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "fov": 40
+    },
+    {
+     "at": 1,
+     "pos": [
+      20,
+      16,
+      -30
+     ],
+     "mira": [
+      0,
+      2,
+      0
+     ],
+     "fov": 44
+    }
+   ],
+   "ciudad": {
+    "s": 0,
+    "at": 0.2,
+    "dur": 10
+   },
+   "mus": "menor",
+   "nivel": 0.6,
+   "contador": {
+    "de": 0,
+    "a": 80,
+    "pre": "+",
+    "suf": " %",
+    "s": 2,
+    "at": 0.5,
+    "dur": 2.5,
+    "l": "BÚSQUEDAS DE «DIETA» EL 1 DE ENERO"
+   }
+  },
+  {
+   "set": "aula",
+   "say": "Lo llamaron el efecto del nuevo comienzo. Las fechas especiales nos hacen sentir que dejamos atrás a la persona que falló el año pasado, y que podemos empezar desde cero.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      6.5,
+      1.7,
+      1.5
+     ],
+     "mira": [
+      2.8,
+      1.3,
+      -2.0
+     ],
+     "fov": 32
+    },
+    {
+     "at": 1,
+     "pos": [
+      3.5,
+      2.3,
+      4.6
+     ],
+     "mira": [
+      -0.5,
+      2.4,
+      -5.6
+     ],
+     "fov": 42
+    }
+   ],
+   "mus": "menor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "sofia",
+     "p": [
+      -3.9,
+      -4.5
+     ],
+     "mira": 1,
+     "cara": "contento",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "pose": "senala",
+       "habla": true
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "brazos",
+       "habla": true
+      }
+     ]
+    },
+    {
+     "id": "beto",
+     "p": [
+      2.8,
+      -2.0
+     ],
+     "mira": -1,
+     "cara": "contento",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "brazos"
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "EL EFECTO DEL NUEVO COMIENZO",
+    "lineas": [
+     {
+      "t": "DAI · MILKMAN · RIIS · 2014",
+      "s": 0,
+      "at": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "set": "aula",
+   "say": "Pero encontraron algo más. Ese mismo empujón aparece, más pequeño, al empezar cada semana y cada mes. Enero es el más famoso, pero no es el único nuevo comienzo que tienes.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      5,
+      3,
+      5
+     ],
+     "mira": [
+      0,
+      2.4,
+      -5
+     ],
+     "fov": 44
+    },
+    {
+     "at": 1,
+     "pos": [
+      2,
+      2.2,
+      3
+     ],
+     "mira": [
+      -1,
+      2.6,
+      -5.6
+     ],
+     "fov": 40
+    }
+   ],
+   "mus": "menor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "sofia",
+     "p": [
+      -3.9,
+      -4.5
+     ],
+     "mira": 1,
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "pose": "senala",
+       "habla": true
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "brazos",
+       "habla": true
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "NUEVOS COMIENZOS",
+    "lineas": [
+     {
+      "t": "AÑO NUEVO",
+      "s": 0,
+      "at": 0.6,
+      "color": "ambar"
+     },
+     {
+      "t": "CADA LUNES",
+      "s": 1,
+      "at": 0.3
+     },
+     {
+      "t": "CADA PRIMERO DE MES",
+      "s": 1,
+      "at": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "set": "calle",
+   "say": "Capítulo tres. Por qué fallamos en enero.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      6,
+      3.5,
+      -1
+     ],
+     "mira": [
+      0,
+      2.5,
+      -10
+     ],
+     "fov": 40
+    },
+    {
+     "at": 1,
+     "pos": [
+      2.5,
+      2.0,
+      -3.5
+     ],
+     "mira": [
+      0,
+      2.2,
+      -10
+     ],
+     "fov": 34
+    }
+   ],
+   "tipo": "capitulo",
+   "cap": 3,
+   "cap_titulo": "POR QUÉ FALLAMOS\nEN ENERO",
+   "mus": "mayor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      0.2,
+      -7.4
+     ],
+     "mira": 1,
+     "cara": "preocupado",
+     "pose": "piensa"
+    }
+   ],
+   "ambiente": "ciudad"
+  },
+  {
+   "set": "tienda",
+   "say": "Dos de enero. Beto arranca con todo. Se compra un termo nuevo, descarga una aplicación para correr y se promete ir al gimnasio todos los días. Todos.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      2.6,
+      1.7,
+      5.2
+     ],
+     "mira": [
+      -2.4,
+      1.6,
+      -0.5
+     ],
+     "fov": 34
+    },
+    {
+     "at": 1,
+     "pos": [
+      0.4,
+      1.55,
+      3.0
+     ],
+     "mira": [
+      -2.6,
+      1.7,
+      -0.6
+     ],
+     "fov": 30
+    }
+   ],
+   "ambiente": "interior",
+   "mus": "comedia",
+   "nivel": 0.55,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      -1.2,
+      1.4
+     ],
+     "mira": -1,
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.3,
+       "pose": "sostiene",
+       "obj": "cafe"
+      },
+      {
+       "s": 1,
+       "at": 0.3,
+       "obj": "celular",
+       "pose": "sostiene"
+      },
+      {
+       "s": 2,
+       "at": 0.6,
+       "pose": "brazos",
+       "obj": null,
+       "cara": "contento"
+      },
+      {
+       "s": 3,
+       "at": 0.1,
+       "pose": "sorpresa",
+       "cara": "sorpresa"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.5
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.3,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "set": "calle",
+   "say": "La primera semana va bien. En la segunda, un día llueve. Otro día sale tarde del trabajo. Otro día simplemente no tiene ganas. Y el martes doce, casi sin darse cuenta, ya no sale a correr.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -16,
+      1.0,
+      -2.0
+     ],
+     "mira": [
+      -7,
+      1.6,
+      -8
+     ],
+     "fov": 34
+    },
+    {
+     "at": 0.5,
+     "pos": [
+      -5.5,
+      1.5,
+      -2.2
+     ],
+     "mira": [
+      -1,
+      2.2,
+      -10
+     ],
+     "fov": 36
+    },
+    {
+     "at": 1,
+     "pos": [
+      -2.6,
+      1.5,
+      -4.6
+     ],
+     "mira": [
+      0.5,
+      2.0,
+      -10.5
+     ],
+     "fov": 30
+    }
+   ],
+   "ambiente": "ciudad",
+   "mus": "foso",
+   "nivel": 0.55,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      -11,
+      -7.0
+     ],
+     "mira": 1,
+     "cara": "contento",
+     "ruta": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "a": [
+        -6,
+        -7.1
+       ],
+       "dur": 3.0
+      },
+      {
+       "s": 2,
+       "at": 0.0,
+       "a": [
+        -1.6,
+        -7.2
+       ],
+       "dur": 3.5
+      }
+     ],
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.5,
+       "cara": "preocupado"
+      },
+      {
+       "s": 4,
+       "at": 0.2,
+       "pose": "piensa",
+       "cara": "reflexion"
+      }
+     ]
+    }
+   ],
+   "precios": [
+    {
+     "t": "12 ENE",
+     "x": 0.4,
+     "y": 2.4,
+     "z": -9.4,
+     "s": 4,
+     "at": 0.3,
+     "tam": 0.9,
+     "color": "rojo"
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pasos",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.7
+    },
+    {
+     "k": "pasos",
+     "s": 2,
+     "at": 0.05,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "set": "aula",
+   "say": "Una de las razones es un mito. Seguramente has oído que un hábito se forma en veintiún días. Esa cifra viene de un cirujano plástico, Maxwell Maltz, que en mil novecientos sesenta escribió que sus pacientes tardaban un mínimo de unos veintiún días en acostumbrarse a su nueva cara.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -6,
+      1.8,
+      3
+     ],
+     "mira": [
+      -3.9,
+      1.4,
+      -4.5
+     ],
+     "fov": 34
+    },
+    {
+     "at": 1,
+     "pos": [
+      0,
+      2.2,
+      3.2
+     ],
+     "mira": [
+      0,
+      2.6,
+      -5.7
+     ],
+     "fov": 42
+    }
+   ],
+   "mus": "menor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "sofia",
+     "p": [
+      -3.9,
+      -4.5
+     ],
+     "mira": 1,
+     "cara": "curioso",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "pose": "senala",
+       "habla": true
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "brazos",
+       "habla": true
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "«21 DÍAS PARA UN HÁBITO»",
+    "lineas": [
+     {
+      "t": "MAXWELL MALTZ · 1960",
+      "s": 2,
+      "at": 0.3
+     },
+     {
+      "t": "CIRUJANO PLÁSTICO",
+      "s": 2,
+      "at": 0.6,
+      "color": "ambar"
+     }
+    ]
+   }
+  },
+  {
+   "set": "aula",
+   "say": "Él nunca midió hábitos. Hablaba de cómo se acostumbraban a su nuevo rostro. Pero la frase se repitió tantas veces que terminó convertida en regla.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      0.2,
+      2.1,
+      2.8
+     ],
+     "mira": [
+      0,
+      2.7,
+      -5.7
+     ],
+     "fov": 40
+    },
+    {
+     "at": 1,
+     "pos": [
+      -1.2,
+      2.4,
+      4.8
+     ],
+     "mira": [
+      0,
+      2.6,
+      -5.7
+     ],
+     "fov": 44
+    }
+   ],
+   "mus": "menor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "sofia",
+     "p": [
+      -3.9,
+      -4.5
+     ],
+     "mira": 1,
+     "cara": "preocupado",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.3,
+       "pose": "brazos",
+       "habla": true
+      }
+     ]
+    },
+    {
+     "id": "beto",
+     "p": [
+      2.8,
+      -2.0
+     ],
+     "mira": -1,
+     "cara": "sorpresa",
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.2,
+       "pose": "sorpresa"
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "«21 DÍAS PARA UN HÁBITO»",
+    "lineas": [
+     {
+      "t": "NUNCA MIDIÓ HÁBITOS",
+      "s": 0,
+      "at": 0.2,
+      "tacha": {
+       "s": 2,
+       "at": 0.5
+      }
+     },
+     {
+      "t": "UN MITO",
+      "s": 2,
+      "at": 0.6,
+      "color": "rojo"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 2,
+     "at": 0.5,
+     "g": 0.5
+    }
+   ]
+  },
+  {
+   "set": "aula",
+   "say": "En dos mil nueve, la psicóloga Phillippa Lally, del University College de Londres, sí lo midió. Siguió a casi cien voluntarios que intentaban un hábito nuevo todos los días. En promedio, tardaron sesenta y seis días en hacerlo automático. Y el rango fue enorme: de dieciocho a doscientos cincuenta y cuatro días.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -1.5,
+      2.3,
+      4.5
+     ],
+     "mira": [
+      0,
+      2.6,
+      -5.6
+     ],
+     "fov": 44
+    },
+    {
+     "at": 1,
+     "pos": [
+      0.6,
+      2.2,
+      2.6
+     ],
+     "mira": [
+      0,
+      2.6,
+      -5.6
+     ],
+     "fov": 42
+    }
+   ],
+   "mus": "menor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "sofia",
+     "p": [
+      -3.9,
+      -4.5
+     ],
+     "mira": 1,
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.2,
+       "pose": "senala",
+       "habla": true
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "¿CUÁNTO TARDA UN HÁBITO?",
+    "barras": [
+     {
+      "l": "EL MITO",
+      "v": 21,
+      "t": "21",
+      "s": 1,
+      "at": 0.5
+     },
+     {
+      "l": "PROMEDIO",
+      "v": 66,
+      "t": "66",
+      "s": 2,
+      "at": 0.3,
+      "hl": true
+     },
+     {
+      "l": "MÁXIMO",
+      "v": 254,
+      "t": "254",
+      "s": 3,
+      "at": 0.5
+     }
+    ],
+    "nota": "Lally y colegas · European Journal of Social Psychology · días hasta volverlo automático"
+   }
+  },
+  {
+   "set": "calle",
+   "say": "Así que si el doce de enero sientes que ya no puedes, no es que seas flojo. Es que apenas vas en el día doce de un camino que, en promedio, dura más de sesenta.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      2.6,
+      1.6,
+      -2.4
+     ],
+     "mira": [
+      1.0,
+      1.6,
+      -9
+     ],
+     "fov": 30
+    },
+    {
+     "at": 1,
+     "pos": [
+      2.0,
+      3.2,
+      2.5
+     ],
+     "mira": [
+      0.6,
+      2.4,
+      -11
+     ],
+     "fov": 36
+    }
+   ],
+   "ambiente": "ciudad",
+   "mus": "mayor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      1.2,
+      -7.6
+     ],
+     "mira": 1,
+     "cara": "reflexion",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "brazos",
+       "cara": "contento"
+      }
+     ]
+    }
+   ],
+   "contador": {
+    "de": 1,
+    "a": 12,
+    "pre": "DÍA ",
+    "suf": " DE 66",
+    "s": 1,
+    "at": 0.2,
+    "dur": 2.5,
+    "l": "APENAS VAS EMPEZANDO",
+    "sinComa": true
+   }
+  },
+  {
+   "set": "aula",
+   "say": "La otra razón está en cómo escribimos la promesa. En Suecia, investigadores de las universidades de Estocolmo y Linköping hicieron el estudio más grande sobre propósitos de Año Nuevo: mil sesenta y seis personas, seguidas durante todo un año.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      6.5,
+      1.7,
+      1.5
+     ],
+     "mira": [
+      2.8,
+      1.3,
+      -2.0
+     ],
+     "fov": 32
+    },
+    {
+     "at": 1,
+     "pos": [
+      3.5,
+      2.3,
+      4.6
+     ],
+     "mira": [
+      -0.5,
+      2.4,
+      -5.6
+     ],
+     "fov": 42
+    }
+   ],
+   "mus": "menor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "sofia",
+     "p": [
+      -3.9,
+      -4.5
+     ],
+     "mira": 1,
+     "cara": "contento",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "pose": "senala",
+       "habla": true
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "brazos",
+       "habla": true
+      }
+     ]
+    },
+    {
+     "id": "beto",
+     "p": [
+      2.8,
+      -2.0
+     ],
+     "mira": -1,
+     "cara": "curioso",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "pose": "piensa"
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "ESTUDIO EN SUECIA",
+    "lineas": [
+     {
+      "t": "1,066 PERSONAS",
+      "s": 0,
+      "at": 0.6,
+      "color": "ambar"
+     },
+     {
+      "t": "SEGUIMIENTO DE UN AÑO",
+      "s": 1,
+      "at": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "set": "aula",
+   "say": "Compararon dos tipos de propósitos. Los de evitar: dejar el refresco, no comer dulces, no gastar. Y los de acercarse a algo: tomar más agua, comer fruta, ahorrar un poco cada semana.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      5,
+      3,
+      5
+     ],
+     "mira": [
+      0,
+      2.4,
+      -5
+     ],
+     "fov": 44
+    },
+    {
+     "at": 1,
+     "pos": [
+      2,
+      2.2,
+      3
+     ],
+     "mira": [
+      -1,
+      2.6,
+      -5.6
+     ],
+     "fov": 40
+    }
+   ],
+   "mus": "menor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "sofia",
+     "p": [
+      -3.9,
+      -4.5
+     ],
+     "mira": 1,
+     "cara": "contento",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.1,
+       "pose": "senala",
+       "habla": true
+      },
+      {
+       "s": 2,
+       "at": 0.1,
+       "pose": "brazos"
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "DOS TIPOS DE PROPÓSITO",
+    "lineas": [
+     {
+      "t": "EVITAR: NO REFRESCO, NO DULCES",
+      "s": 1,
+      "at": 0.2,
+      "color": "rojo"
+     },
+     {
+      "t": "ACERCARSE: AGUA, FRUTA, AHORRO",
+      "s": 2,
+      "at": 0.2,
+      "color": "verde"
+     }
+    ]
+   }
+  },
+  {
+   "set": "aula",
+   "say": "Los que se propusieron acercarse a algo tuvieron éxito en el cincuenta y ocho punto nueve por ciento de los casos. Los que se propusieron evitar algo, en el cuarenta y siete punto uno por ciento. Casi doce puntos de diferencia, solo por cómo lo escribieron.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      0.2,
+      2.1,
+      2.8
+     ],
+     "mira": [
+      0,
+      2.7,
+      -5.7
+     ],
+     "fov": 40
+    },
+    {
+     "at": 1,
+     "pos": [
+      -1.2,
+      2.4,
+      4.8
+     ],
+     "mira": [
+      0,
+      2.6,
+      -5.7
+     ],
+     "fov": 44
+    }
+   ],
+   "mus": "menor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "sofia",
+     "p": [
+      -3.9,
+      -4.5
+     ],
+     "mira": 1,
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "pose": "senala",
+       "habla": true
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "brazos",
+       "habla": true
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "ÉXITO DESPUÉS DE UN AÑO",
+    "barras": [
+     {
+      "l": "ACERCARSE",
+      "v": 58.9,
+      "t": "58.9 %",
+      "s": 0,
+      "at": 0.4,
+      "hl": true
+     },
+     {
+      "l": "EVITAR",
+      "v": 47.1,
+      "t": "47.1 %",
+      "s": 1,
+      "at": 0.3
+     }
+    ],
+    "nota": "Oscarsson, Carlbring, Andersson y Rozental · PLOS ONE, 2020"
+   },
+   "sfx": [
+    {
+     "k": "pop",
+     "s": 0,
+     "at": 0.45,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "set": "ciudad",
+   "say": "Y hay más. Al cumplirse un año, el cincuenta y cinco por ciento de los participantes consideraba que había mantenido su propósito. Los más comunes fueron los de siempre: cuidar la salud física, bajar de peso y comer mejor.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      60,
+      30,
+      60
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "fov": 40
+    },
+    {
+     "at": 1,
+     "pos": [
+      -20,
+      22,
+      50
+     ],
+     "mira": [
+      0,
+      2,
+      0
+     ],
+     "fov": 42
+    }
+   ],
+   "ciudad": {
+    "s": 0,
+    "at": 0.1,
+    "dur": 8
+   },
+   "mus": "menor",
+   "nivel": 0.6,
+   "contador": {
+    "de": 0,
+    "a": 55,
+    "suf": " %",
+    "s": 0,
+    "at": 0.5,
+    "dur": 2.5,
+    "l": "LO MANTUVO DESPUÉS DE UN AÑO"
+   }
+  },
+  {
+   "set": "tienda",
+   "say": "Uno de los autores, Per Carlbring, lo explica así: si quieres dejar los dulces, te va a ir mejor si te prometes comer fruta varias veces al día. Tu cerebro necesita algo que hacer, no solo algo que no hacer.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      3.5,
+      1.6,
+      4.5
+     ],
+     "mira": [
+      -1.5,
+      1.3,
+      0.3
+     ],
+     "fov": 36
+    },
+    {
+     "at": 1,
+     "pos": [
+      0.6,
+      1.45,
+      2.6
+     ],
+     "mira": [
+      -1.6,
+      1.4,
+      0.2
+     ],
+     "fov": 28
+    }
+   ],
+   "ambiente": "interior",
+   "mus": "menor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      -1.4,
+      0.6
+     ],
+     "mira": -1,
+     "cara": "curioso",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.5,
+       "pose": "senala"
+      },
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "piensa",
+       "cara": "reflexion"
+      },
+      {
+       "s": 1,
+       "at": 0.8,
+       "pose": "brazos",
+       "cara": "contento"
+      }
+     ]
+    }
+   ],
+   "precios": [
+    {
+     "t": "DULCES",
+     "x": -2.6,
+     "y": 2.2,
+     "z": -0.8,
+     "s": 0,
+     "at": 0.4,
+     "tam": 0.45,
+     "color": "rojo",
+     "tacha": {
+      "s": 0,
+      "at": 0.75
+     }
+    },
+    {
+     "t": "FRUTA",
+     "x": -2.6,
+     "y": 1.5,
+     "z": -0.8,
+     "s": 0,
+     "at": 0.75,
+     "tam": 0.45,
+     "color": "verde"
+    }
+   ]
+  },
+  {
+   "set": "aula",
+   "say": "Capítulo cuatro. Cómo sí lograrlo.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      5,
+      3,
+      5
+     ],
+     "mira": [
+      0,
+      2.4,
+      -5
+     ],
+     "fov": 44
+    },
+    {
+     "at": 1,
+     "pos": [
+      2,
+      2.2,
+      3
+     ],
+     "mira": [
+      -1,
+      2.6,
+      -5.6
+     ],
+     "fov": 40
+    }
+   ],
+   "tipo": "capitulo",
+   "cap": 4,
+   "cap_titulo": "CÓMO SÍ\nLOGRARLO",
+   "mus": "mayor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "sofia",
+     "p": [
+      -3.9,
+      -4.5
+     ],
+     "mira": 1,
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "pose": "saluda"
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "TRES REGLAS"
+   }
+  },
+  {
+   "set": "aula",
+   "say": "Regla uno: escríbelo en positivo. No digas: voy a dejar el refresco. Di: voy a tomar agua en cada comida. Cambia el no por un sí, y dale a tu cerebro una acción concreta.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -1.5,
+      2.3,
+      4.5
+     ],
+     "mira": [
+      0,
+      2.6,
+      -5.6
+     ],
+     "fov": 44
+    },
+    {
+     "at": 1,
+     "pos": [
+      0.6,
+      2.2,
+      2.6
+     ],
+     "mira": [
+      0,
+      2.6,
+      -5.6
+     ],
+     "fov": 42
+    }
+   ],
+   "mus": "mayor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "sofia",
+     "p": [
+      -3.9,
+      -4.5
+     ],
+     "mira": 1,
+     "cara": "contento",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "pose": "senala",
+       "habla": true
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "brazos",
+       "habla": true
+      }
+     ]
+    },
+    {
+     "id": "beto",
+     "p": [
+      2.8,
+      -2.0
+     ],
+     "mira": -1,
+     "cara": "contento",
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.3,
+       "pose": "brazos"
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "REGLA 1 · EN POSITIVO",
+    "lineas": [
+     {
+      "t": "«VOY A DEJAR EL REFRESCO»",
+      "s": 1,
+      "at": 0.2,
+      "tacha": {
+       "s": 2,
+       "at": 0.1
+      }
+     },
+     {
+      "t": "«VOY A TOMAR AGUA EN CADA COMIDA»",
+      "s": 2,
+      "at": 0.2,
+      "color": "verde"
+     }
+    ]
+   }
+  },
+  {
+   "set": "aula",
+   "say": "Regla dos: que se pueda medir, y que sea realista. Norcross lo dice claro: si no lo puedes medir, no es un buen propósito. Es mejor prometerte ir al gimnasio tres veces por semana que prometerte siete y rendirte en la segunda.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      -6,
+      1.8,
+      3
+     ],
+     "mira": [
+      -3.9,
+      1.4,
+      -4.5
+     ],
+     "fov": 34
+    },
+    {
+     "at": 1,
+     "pos": [
+      0,
+      2.2,
+      3.2
+     ],
+     "mira": [
+      0,
+      2.6,
+      -5.7
+     ],
+     "fov": 42
+    }
+   ],
+   "mus": "mayor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "sofia",
+     "p": [
+      -3.9,
+      -4.5
+     ],
+     "mira": 1,
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "pose": "senala",
+       "habla": true
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "brazos",
+       "habla": true
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "REGLA 2 · MEDIBLE Y REALISTA",
+    "lineas": [
+     {
+      "t": "GIMNASIO 7 DÍAS",
+      "s": 2,
+      "at": 0.6,
+      "tacha": {
+       "s": 2,
+       "at": 0.85
+      }
+     },
+     {
+      "t": "GIMNASIO 3 VECES POR SEMANA",
+      "s": 2,
+      "at": 0.4,
+      "color": "verde"
+     }
+    ]
+   }
+  },
+  {
+   "set": "aula",
+   "say": "Regla tres: planea el día sesenta y seis, no el día uno. Decide desde hoy qué vas a hacer el día que llueva, el día que salgas tarde, el día que no tengas ganas. Porque ese día va a llegar, y es mejor que te encuentre con un plan.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      6.5,
+      1.7,
+      1.5
+     ],
+     "mira": [
+      2.8,
+      1.3,
+      -2.0
+     ],
+     "fov": 32
+    },
+    {
+     "at": 1,
+     "pos": [
+      3.5,
+      2.3,
+      4.6
+     ],
+     "mira": [
+      -0.5,
+      2.4,
+      -5.6
+     ],
+     "fov": 42
+    }
+   ],
+   "mus": "mayor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "sofia",
+     "p": [
+      -3.9,
+      -4.5
+     ],
+     "mira": 1,
+     "cara": "contento",
+     "acc": [
+      {
+       "s": 0,
+       "at": 0.1,
+       "pose": "senala",
+       "habla": true
+      },
+      {
+       "s": 1,
+       "at": 0.2,
+       "pose": "brazos",
+       "habla": true
+      }
+     ]
+    },
+    {
+     "id": "beto",
+     "p": [
+      2.8,
+      -2.0
+     ],
+     "mira": -1,
+     "cara": "reflexion",
+     "acc": [
+      {
+       "s": 1,
+       "at": 0.3,
+       "pose": "piensa"
+      },
+      {
+       "s": 2,
+       "at": 0.4,
+       "pose": "brazos",
+       "cara": "feliz"
+      }
+     ]
+    }
+   ],
+   "pizarra": {
+    "titulo": "REGLA 3 · PLANEA EL DÍA 66",
+    "lineas": [
+     {
+      "t": "SI LLUEVE →",
+      "s": 1,
+      "at": 0.3
+     },
+     {
+      "t": "SI SALGO TARDE →",
+      "s": 1,
+      "at": 0.55
+     },
+     {
+      "t": "SI NO TENGO GANAS →",
+      "s": 1,
+      "at": 0.8,
+      "color": "ambar"
+     }
+    ]
+   }
+  },
+  {
+   "set": "calle",
+   "say": "Y un consejo extra que sale de los datos de Strava: en sus registros, los ciclistas que salen a rodar en grupo recorren el doble de distancia que los que salen solos. Si puedes, busca a alguien que se comprometa contigo. Es más difícil rendirse cuando alguien te está esperando.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      16.5,
+      1.7,
+      1.5
+     ],
+     "mira": [
+      11.5,
+      1.3,
+      -5.5
+     ],
+     "fov": 34
+    },
+    {
+     "at": 1,
+     "pos": [
+      13.8,
+      1.55,
+      -0.5
+     ],
+     "mira": [
+      11.8,
+      1.3,
+      -5.5
+     ],
+     "fov": 30
+    }
+   ],
+   "ambiente": "ciudad",
+   "mus": "mayor",
+   "nivel": 0.6,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      6.0,
+      -5.6
+     ],
+     "mira": 1,
+     "cara": "feliz",
+     "ruta": [
+      {
+       "s": 0,
+       "at": 0.3,
+       "a": [
+        10.0,
+        -5.6
+       ],
+       "dur": 4
+      }
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.3,
+       "pose": "saluda",
+       "cara": "feliz"
+      }
+     ]
+    },
+    {
+     "id": "ana",
+     "p": [
+      14.0,
+      -5.4
+     ],
+     "mira": -1,
+     "cara": "feliz",
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.4,
+       "pose": "saluda",
+       "habla": true
+      },
+      {
+       "s": 3,
+       "at": 0.2,
+       "habla": false,
+       "pose": "brazos"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pasos",
+     "s": 0,
+     "at": 0.3,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "set": "calle",
+   "say": "Y si un día fallas, no esperes al próximo diciembre. Acuérdate del efecto del nuevo comienzo: cada lunes y cada primero de mes son una oportunidad para empezar otra vez. Rendirse un día no es rendirse para siempre.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      6,
+      3.5,
+      -1
+     ],
+     "mira": [
+      0,
+      2.5,
+      -10
+     ],
+     "fov": 40
+    },
+    {
+     "at": 1,
+     "pos": [
+      1.5,
+      1.5,
+      -4.8
+     ],
+     "mira": [
+      -0.5,
+      1.6,
+      -9
+     ],
+     "fov": 32
+    }
+   ],
+   "ambiente": "ciudad",
+   "mus": "mayor",
+   "nivel": 0.65,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      -6,
+      -7.3
+     ],
+     "mira": 1,
+     "cara": "contento",
+     "ruta": [
+      {
+       "s": 0,
+       "at": 0.2,
+       "a": [
+        -0.4,
+        -7.4
+       ],
+       "dur": 4.5
+      }
+     ],
+     "acc": [
+      {
+       "s": 2,
+       "at": 0.2,
+       "pose": "brazos",
+       "cara": "feliz"
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pasos",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.6
+    }
+   ]
+  },
+  {
+   "set": "ciudad",
+   "say": "Los babilonios prometían pagar sus deudas para quedar bien con sus dioses. Hoy la promesa es contigo. Y la ciencia dice algo claro: hacer un propósito, y hacerlo bien, sí cambia tus probabilidades.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      20,
+      16,
+      -30
+     ],
+     "mira": [
+      0,
+      2,
+      0
+     ],
+     "fov": 44
+    },
+    {
+     "at": 1,
+     "pos": [
+      -60,
+      45,
+      70
+     ],
+     "mira": [
+      0,
+      0,
+      0
+     ],
+     "fov": 40
+    }
+   ],
+   "ciudad": {
+    "s": 0,
+    "at": 0.0,
+    "dur": 0.1
+   },
+   "mus": "mayor",
+   "nivel": 0.7
+  },
+  {
+   "set": "calle",
+   "say": "Y tú, ¿cuál es tu propósito para dos mil veintisiete, escrito en positivo? Déjalo en los comentarios. Y si quieres entender cómo tu cerebro decide sin pedirte permiso, mira nuestro video de por qué todo cuesta noventa y nueve pesos.",
+   "cam": [
+    {
+     "at": 0,
+     "pos": [
+      2.6,
+      1.6,
+      -2.4
+     ],
+     "mira": [
+      1.0,
+      1.6,
+      -9
+     ],
+     "fov": 30
+    },
+    {
+     "at": 1,
+     "pos": [
+      2.0,
+      3.2,
+      2.5
+     ],
+     "mira": [
+      0.6,
+      2.4,
+      -11
+     ],
+     "fov": 36
+    }
+   ],
+   "tipo": "cierre",
+   "q": "¿Cuál es tu propósito\npara 2027, en positivo?",
+   "ambiente": "ciudad",
+   "mus": "mayor",
+   "nivel": 0.8,
+   "actores": [
+    {
+     "id": "beto",
+     "p": [
+      1.2,
+      -7.6
+     ],
+     "mira": 1,
+     "cara": "feliz",
+     "pose": "saluda"
+    }
+   ]
+  }
+ ],
+ "youtube": {
+  "titulo": "El día EXACTO en que vas a abandonar tu propósito de Año Nuevo",
+  "intro": "El Día de los que se rinden",
+  "descripcion": "Martes 12 de enero de 2027: según Strava, el día en que más gente abandona su propósito de Año Nuevo. En este documental de Impulso Real vemos de dónde viene la costumbre de prometer cosas en Año Nuevo (Babilonia, hace unos 4,000 años), qué encontró John Norcross al seguir durante seis meses a personas con y sin propósito (46 % contra 4 %), por qué el famoso «21 días para un hábito» es un mito (el estudio de Phillippa Lally encontró un promedio de 66 días) y cómo el estudio sueco más grande sobre propósitos mostró que los de «acercarse» funcionan mejor que los de «evitar» (58.9 % contra 47.1 %). Al final: tres reglas para no rendirte el 12 de enero.\n\nFuentes:\n- Norcross, Mrykalo y Blagys (2002), Journal of Clinical Psychology: https://pubmed.ncbi.nlm.nih.gov/11920693/\n- Oscarsson et al. (2020), PLOS ONE: https://pmc.ncbi.nlm.nih.gov/articles/PMC7725288\n- Dai, Milkman y Riis (2014), Management Science: https://pubsonline.informs.org/doi/10.1287/mnsc.2014.1901\n- Lally et al., UCL: https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit\n- Strava x Runna, Quitter's Day 2027: https://endurance.biz/2026/industry-news/strava-x-runna-data-pinpoints-second-tuesday-of-january-as-quitters-day/\n- Strava (2020), grupos y distancia: https://endurance.biz/2020/industry-news/january-19th-2020-dubbed-quitters-day-by-strava/\n- History.com, historia de los propósitos: https://www.history.com/articles/the-history-of-new-years-resolutions\n\nAnimación ilustrativa con personajes originales; los datos provienen de las fuentes citadas.",
+  "hashtags": [
+   "#AñoNuevo",
+   "#Propósitos2027",
+   "#Hábitos",
+   "#Psicología",
+   "#ImpulsoReal"
+  ],
+  "etiquetas": [
+   "propósitos de año nuevo",
+   "día de los que se rinden",
+   "quitters day",
+   "hábitos",
+   "66 días hábito",
+   "psicología",
+   "motivación",
+   "metas 2027",
+   "impulso real",
+   "documental"
+  ]
+ },
+ "post": "Martes 12 de enero de 2027: según Strava, el día en que más gente abandona su propósito de Año Nuevo. Hoy a las 7 p. m. estrenamos el documental: 4,000 años de promesas, el estudio del 46 % contra 4 % y por qué un hábito no tarda 21 días. ¿Cuál es tu propósito para 2027, escrito en positivo? 👇",
+ "hashtags": [
+  "#AñoNuevo",
+  "#Propósitos2027",
+  "#Hábitos",
+  "#ImpulsoReal"
+ ],
+ "sources": [
+  "https://pubmed.ncbi.nlm.nih.gov/11920693/",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725288",
+  "https://www.weforum.org/stories/2020/12/new-year-resolutions-goals-science",
+  "https://pubsonline.informs.org/doi/fpi/10.1287/mnsc.2014.1901",
+  "https://chibe.upenn.edu/news/why-fresh-starts-like-new-years-resolutions-really-work/",
+  "https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit",
+  "https://bps.org.uk/research-digest/how-form-habit",
+  "https://jamesclear.com/new-habit",
+  "https://endurance.biz/2026/industry-news/strava-x-runna-data-pinpoints-second-tuesday-of-january-as-quitters-day/",
+  "https://www.history.com/articles/the-history-of-new-years-resolutions",
+  "https://www.npr.org/2008/12/26/98738130/how-to-make-new-years-resolutions-stick",
+  "https://endurance.biz/2020/industry-news/january-19th-2020-dubbed-quitters-day-by-strava/"
+ ]
+}
