@@ -1,0 +1,20 @@
+{
+ "id": "2026-12-26-sf4-0700-agenda-boxing-day",
+ "plantilla": "agenda",
+ "liga": "PREMIER LEAGUE · BOXING DAY",
+ "fecha": "SÁBADO 26 DE DICIEMBRE",
+ "items": [
+  {"h": "5:30", "partido": "ASTON VILLA VS LEEDS", "liga": "Premier League"},
+  {"h": "8:00", "partido": "EVERTON VS SUNDERLAND", "liga": "Premier League"},
+  {"h": "8:00", "partido": "FULHAM VS BRIGHTON", "liga": "Premier League"},
+  {"h": "8:00", "partido": "IPSWICH VS BRENTFORD", "liga": "Premier League"},
+  {"h": "8:00", "partido": "TOTTENHAM VS BOURNEMOUTH", "liga": "Premier League"},
+  {"h": "10:30", "partido": "HULL CITY VS LIVERPOOL", "liga": "Premier League"},
+  {"h": "13:00", "partido": "NEWCASTLE VS MANCHESTER CITY", "liga": "Premier League"}
+ ],
+ "fuente": "Fuentes: SI · 101 Great Goals",
+ "actualizado": "26 dic · 6:30 a. m.",
+ "post": "📅 Regresa el Boxing Day: 7 partidos de Premier League hoy (hora de Cd. Juárez).\n\n5:30 Aston Villa vs Leeds\n8:00 Everton vs Sunderland · Fulham vs Brighton · Ipswich vs Brentford · Tottenham vs Bournemouth\n10:30 Hull City vs Liverpool\n13:00 Newcastle vs Manchester City\n\n¿Cuál no te vas a perder: Hull–Liverpool o Newcastle–City?",
+ "hashtags": ["#PremierLeague", "#BoxingDay", "#Liverpool", "#ManCity"],
+ "sources": ["https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule", "https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams/"]
+}
