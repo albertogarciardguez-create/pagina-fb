@@ -1,6 +1,17 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "2912876975763408",
+   "post_id": "325163200942174_1553270523516955",
+   "url": "https://www.facebook.com/325163200942174/videos/2912876975763408",
+   "programado": "2026-12-26 13:00",
+   "via": "windsor",
+   "fecha": "2026-12-26 06:40"
+  }
+ },
  "aviso": "[diorama] AVISO: la voz no salió con el motor elegido; se usó el respaldo (falta la llave de ElevenLabs (ELEVENLABS_API_KEY o ~/.config/senorfutbol/elevenlabs.key)).",
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-26-sf-ciencia-penal.mp4",
- "actualizado": "2026-12-25 09:43"
+ "actualizado": "2026-12-26 06:40",
+ "estado": "completo"
 }

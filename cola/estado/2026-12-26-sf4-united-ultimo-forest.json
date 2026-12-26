@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1764233381928099",
+   "url": "https://www.facebook.com/325163200942174/videos/1764233381928099",
+   "programado": "2026-12-26 14:00",
+   "via": "windsor",
+   "fecha": "2026-12-26 06:40"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-26-sf4-united-ultimo-forest.mp4",
- "actualizado": "2026-12-26 06:25"
+ "actualizado": "2026-12-26 06:40",
+ "estado": "completo"
 }

@@ -4,19 +4,76 @@
  "liga": "PREMIER LEAGUE",
  "titulo": "ASÍ ARRANCA EL BOXING DAY",
  "filas": [
-  {"pos": 1, "t": "ARSENAL", "pj": 16, "pts": 37, "c": "#EF0107", "hl": true},
-  {"pos": 2, "t": "MANCHESTER CITY", "pj": 16, "pts": 31, "c": "#6CABDD"},
-  {"pos": 3, "t": "BRIGHTON", "pj": 16, "pts": 30, "c": "#0057B8"},
-  {"pos": 4, "t": "LIVERPOOL", "pj": 16, "pts": 29, "c": "#C8102E"},
-  {"pos": 5, "t": "LEEDS", "pj": 16, "pts": 27, "c": "#FFCD00"},
-  {"pos": 6, "t": "BRENTFORD", "pj": 16, "pts": 25, "c": "#E30613"},
-  {"pos": 7, "t": "ASTON VILLA", "pj": 16, "pts": 25, "c": "#670E36"},
-  {"pos": 8, "t": "NEWCASTLE", "pj": 16, "pts": 25, "c": "#F2F1EB"}
+  {
+   "pos": 1,
+   "t": "ARSENAL",
+   "pj": 16,
+   "pts": 37,
+   "c": "#EF0107",
+   "hl": true
+  },
+  {
+   "pos": 2,
+   "t": "MANCHESTER CITY",
+   "pj": 16,
+   "pts": 31,
+   "c": "#6CABDD"
+  },
+  {
+   "pos": 3,
+   "t": "BRIGHTON",
+   "pj": 16,
+   "pts": 30,
+   "c": "#0057B8"
+  },
+  {
+   "pos": 4,
+   "t": "LIVERPOOL",
+   "pj": 16,
+   "pts": 29,
+   "c": "#C8102E"
+  },
+  {
+   "pos": 5,
+   "t": "LEEDS",
+   "pj": 16,
+   "pts": 27,
+   "c": "#FFCD00"
+  },
+  {
+   "pos": 6,
+   "t": "BRENTFORD",
+   "pj": 16,
+   "pts": 25,
+   "c": "#E30613"
+  },
+  {
+   "pos": 7,
+   "t": "ASTON VILLA",
+   "pj": 16,
+   "pts": 25,
+   "c": "#670E36"
+  },
+  {
+   "pos": 8,
+   "t": "NEWCASTLE",
+   "pj": 16,
+   "pts": 25,
+   "c": "#F2F1EB"
+  }
  ],
  "pie": "Tabla antes de la jornada 17. Hoy juegan City, Liverpool, Villa, Brighton y Newcastle; Arsenal, mañana.",
  "fuente": "Fuentes: El País (Colombia) · Sport.ua",
  "actualizado": "26 dic · 6:45 a. m.",
- "post": "Arsenal llega al Boxing Day con 6 puntos de ventaja sobre el Manchester City (37 contra 31) y un partido menos de presión: hoy juega el City y el líder, hasta mañana.\n\nTabla antes de la jornada 17:\n1. Arsenal 37\n2. Man City 31\n3. Brighton 30\n4. Liverpool 29\n5. Leeds 27\n6-8. Brentford, Aston Villa y Newcastle 25\n\n¿Le recorta el City a Arsenal hoy en St James' Park?",
- "hashtags": ["#PremierLeague", "#BoxingDay", "#Arsenal", "#ManCity"],
- "sources": ["https://www.elpais.com.co/deportes/arsenal-mantiene-su-diferencia-en-el-liderato-de-la-premier-league-mientras-que-el-manchester-united-no-levanta-cabeza-2100.html", "https://sport.ua/news/936605-tablitsa-apl-posle-16-turov-arsenal-operezhaet-manchester-siti-na-6-ochkov"]
+ "post": "Arsenal llega al Boxing Day con 6 puntos de ventaja sobre el Manchester City (37 contra 31). Hoy juega el City; el líder, hasta mañana.\n\nTabla antes de la jornada 17:\n1. Arsenal 37\n2. Man City 31\n3. Brighton 30\n4. Liverpool 29\n5. Leeds 27\n6-8. Brentford, Aston Villa y Newcastle 25\n\n¿Le recorta el City a Arsenal hoy en St James' Park?",
+ "hashtags": [
+  "#PremierLeague",
+  "#BoxingDay",
+  "#Arsenal",
+  "#ManCity"
+ ],
+ "sources": [
+  "https://www.elpais.com.co/deportes/arsenal-mantiene-su-diferencia-en-el-liderato-de-la-premier-league-mientras-que-el-manchester-united-no-levanta-cabeza-2100.html",
+  "https://sport.ua/news/936605-tablitsa-apl-posle-16-turov-arsenal-operezhaet-manchester-siti-na-6-ochkov"
+ ]
 }
