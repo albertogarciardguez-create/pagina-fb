@@ -1,5 +1,14 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "122277324032101860",
+   "url": "https://www.facebook.com/122277324032101860",
+   "programado": "2026-12-26 16:00",
+   "via": "windsor"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-26-ir-jitomate-inflacion.mp4",
- "actualizado": "2026-12-26 07:37"
+ "actualizado": "2026-12-26 08:05",
+ "estado": "completo"
 }

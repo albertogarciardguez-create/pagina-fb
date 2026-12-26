@@ -1,5 +1,14 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "122277324074101860",
+   "url": "https://www.facebook.com/122277324074101860",
+   "programado": "2026-12-26 19:30",
+   "via": "windsor"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-26-ir-bloop-oceano.mp4",
- "actualizado": "2026-12-26 07:35"
+ "actualizado": "2026-12-26 08:05",
+ "estado": "completo"
 }
