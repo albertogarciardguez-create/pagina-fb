@@ -1,0 +1,60 @@
+{
+ "id": "2026-12-26-sf4-1700-palace-arsenal",
+ "plantilla": "comparativa",
+ "liga": "PREMIER LEAGUE · DOMINGO 12:00",
+ "titulo": "EL LÍDER VISITA AL 18.º",
+ "l": {
+  "t": "CRYSTAL PALACE",
+  "c": "#1B458F"
+ },
+ "r": {
+  "t": "ARSENAL",
+  "c": "#EF0107"
+ },
+ "filas": [
+  {
+   "label": "Lugar en la tabla",
+   "l": "18.º",
+   "r": "1.º",
+   "mejor": "r"
+  },
+  {
+   "label": "Puntos",
+   "l": 12,
+   "r": 37,
+   "mejor": "r"
+  },
+  {
+   "label": "Derrotas",
+   "l": 10,
+   "r": 1,
+   "mejor": "r"
+  },
+  {
+   "label": "Goles a favor",
+   "l": 22,
+   "r": 28,
+   "mejor": "r"
+  },
+  {
+   "label": "Goles en contra",
+   "l": 38,
+   "r": 14,
+   "mejor": "r"
+  }
+ ],
+ "fuente": "Fuentes: Sport.ua · Squawka · AP",
+ "actualizado": "26 dic · 6:45 a. m.",
+ "post": "Mañana a las 12:00 (hora de Cd. Juárez), el líder Arsenal visita a Crystal Palace.\n\nArsenal: 37 puntos y una sola derrota en 16 partidos. Palace: 12 puntos, 18.º lugar y 38 goles recibidos, de los más altos de la liga.\n\n¿Palace le quita puntos al líder o Arsenal sigue sin frenar?",
+ "hashtags": [
+  "#PremierLeague",
+  "#Arsenal",
+  "#CrystalPalace"
+ ],
+ "sources": [
+  "https://sport.ua/news/936605-tablitsa-apl-posle-16-turov-arsenal-operezhaet-manchester-siti-na-6-ochkov",
+  "https://www.squawka.com/us/news/premier-league/match-preview-crystal-palace-vs-arsenal-27-12-26-premier-league/",
+  "https://english.ahram.org.eg/News/586622.aspx",
+  "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "id": "2026-12-26-sf4-1200-newcastle-city",
+ "plantilla": "comparativa",
+ "liga": "PREMIER LEAGUE · HOY 13:00",
+ "titulo": "NEWCASTLE VS CITY: ASÍ LLEGAN",
+ "l": {
+  "t": "NEWCASTLE",
+  "c": "#F2F1EB"
+ },
+ "r": {
+  "t": "MAN CITY",
+  "c": "#6CABDD"
+ },
+ "filas": [
+  {
+   "label": "Lugar en la tabla",
+   "l": "8.º",
+   "r": "2.º",
+   "mejor": "r"
+  },
+  {
+   "label": "Puntos",
+   "l": 25,
+   "r": 31,
+   "mejor": "r"
+  },
+  {
+   "label": "G · E · P",
+   "l": "7-4-5",
+   "r": "9-4-3",
+   "mejor": "r"
+  },
+  {
+   "label": "Goles a favor",
+   "l": 25,
+   "r": 32,
+   "mejor": "r"
+  },
+  {
+   "label": "Goles en contra",
+   "l": 21,
+   "r": 21
+  }
+ ],
+ "fuente": "Fuentes: El País (Colombia) · Sport.ua · mancity.com",
+ "actualizado": "26 dic · 6:45 a. m.",
+ "post": "Newcastle vs Manchester City cierra el Boxing Day a las 13:00 (hora de Cd. Juárez) en St James' Park.\n\nEl City llega 2.º con 31 puntos; Newcastle, 8.º con 25. Los dos han recibido 21 goles en 16 partidos.\n\nSi el City gana, queda a 3 del Arsenal antes de que el líder juegue mañana.\n\n¿Quién se lleva los 3 puntos?",
+ "hashtags": [
+  "#PremierLeague",
+  "#NewcastleCity",
+  "#BoxingDay",
+  "#ManCity"
+ ],
+ "sources": [
+  "https://www.elpais.com.co/deportes/arsenal-mantiene-su-diferencia-en-el-liderato-de-la-premier-league-mientras-que-el-manchester-united-no-levanta-cabeza-2100.html",
+  "https://sport.ua/news/936605-tablitsa-apl-posle-16-turov-arsenal-operezhaet-manchester-siti-na-6-ochkov",
+  "https://www.mancity.com/news/mens/newcastle-v-city-match-preview-pl-26-dec-63933283",
+  "https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams/"
+ ]
+}
