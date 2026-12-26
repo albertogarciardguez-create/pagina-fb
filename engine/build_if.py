@@ -178,7 +178,7 @@ def arte_barras(w, h, o):
         x0 = M + 260; L = bw * abs(it["v"]) / vmax
         d.rounded_rectangle([x0, y + 8, x0 + bw, y + 60], 12, fill=(255, 255, 255, 22))
         d.rounded_rectangle([x0, y + 8, x0 + L, y + 60], 12, fill=NAR if it.get("hl") else "#F5F7FACC")
-        d.text((x0 + L + 18, y + 34), f'{it["v"]:.1f}{o.get("unidad", " %")}'.replace(".", "."), font=F("xb", 40), fill=BLA, anchor="lm")
+        d.text((x0 + L + 18, y + 34), (f'{it["v"]:,}' if isinstance(it["v"], int) else f'{it["v"]:.1f}') + o.get("unidad", " %"), font=F("xb", 40), fill=BLA, anchor="lm")
         y += 108
     if o.get("nota"):
         parrafo(d, o["nota"], M, y + 16, w - 2 * M, F("i", 26), "#C9D3E0", maxl=2)

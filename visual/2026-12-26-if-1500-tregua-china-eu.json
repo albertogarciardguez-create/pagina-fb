@@ -1,0 +1,51 @@
+{
+ "id": "2026-12-26-if-1500-tregua-china-eu",
+ "plantilla": "general",
+ "segmento": "15:00 Economía Global y Frontera",
+ "seccion": "Economía Global",
+ "lugar": "EUA–China",
+ "titulo": "EU y China alargan su <em>tregua comercial</em> hasta julio de 2027",
+ "bajada": "Los aranceles vigentes se mantienen; crece la tensión por los chips de IA.",
+ "arte": {
+  "k": "linea",
+  "titulo": "La tregua de Busan",
+  "puntos": [
+   {
+    "a": "OCT 2025",
+    "t": "Se pacta en Busan, Corea"
+   },
+   {
+    "a": "10 ENE 2027",
+    "t": "Vencía la tregua"
+   },
+   {
+    "a": "10 JUL 2027",
+    "t": "Nuevo vencimiento",
+    "hl": true
+   }
+  ]
+ },
+ "fuente": "Fuente: La Jornada (Reuters) · Euronews",
+ "post": "EU y China alargan su tregua comercial hasta julio de 2027\n\nEstados Unidos y China acordaron extender seis meses la tregua comercial que pactaron en Busan, Corea, en octubre de 2025. Vencía el 10 de enero de 2027 y ahora llega al 10 de julio de 2027. El secretario del Tesoro, Scott Bessent, y el representante comercial Jamieson Greer dijeron que la prórroga «evita perturbaciones innecesarias» a la economía; el Ministerio de Comercio de China confirmó que ambos publicarán sus planes de aplicación.\n\nLos aranceles de importación vigentes se mantienen. Antes de la tregua, Washington había llegado a imponer aranceles de hasta 145 % a productos chinos.\n\nLa prórroga llega con una nueva tensión: el Congreso de EU aprobó una ley que endurece el acceso de China a chips avanzados de IA y a equipo para fabricarlos; Trump no la ha firmado. Según fuentes citadas por Reuters, Pekín analiza restricciones más amplias a sus exportaciones de tierras raras.\n\nPor qué importa en la frontera: las plantas de electrónica y autopartes de Juárez dependen de componentes asiáticos y del mercado de EU, así que cualquier cambio en esta tregua se siente en las cadenas de suministro.\n\n¿Crees que esta tregua ayuda o complica a la maquila mexicana?\n\nFuentes:\nLa Jornada (con Reuters), «Pekín y Washington amplían hasta julio tregua arancelaria» (24 dic): https://www.jornada.com.mx/2026/12/24/economia/016n2eco\nEuronews, «Estados Unidos y China prorrogan su tregua comercial 6 meses» (24 dic): https://es.euronews.com/2026/12/24/estados-unidos-china-prorrogan-tregua-comercial-seis-meses-pese-nueva-tension-chips-ia",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#Aranceles",
+  "#China",
+  "#EstadosUnidos",
+  "#Comercio"
+ ],
+ "sources": [
+  "https://www.jornada.com.mx/2026/12/24/economia/016n2eco?partner=rss",
+  "https://es.euronews.com/2026/12/24/estados-unidos-china-prorrogan-tregua-comercial-seis-meses-pese-nueva-tension-chips-ia"
+ ],
+ "puntaje": {
+  "veracidad": 23,
+  "diseno": 16,
+  "originalidad": 13,
+  "relevancia": 13,
+  "titular": 9,
+  "interaccion": 7,
+  "marca": 5,
+  "total": 86
+ }
+}

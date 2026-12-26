@@ -1,0 +1,50 @@
+{
+ "id": "2026-12-26-if-1830-mision-guadalupe",
+ "plantilla": "historia",
+ "segmento": "18:30 Nuestra Frontera",
+ "seccion": "Nuestra Frontera",
+ "lugar": "Paso del Norte · 1659",
+ "titulo": "1659: la <em>misión</em> con la que empezó Paso del Norte",
+ "bajada": "La construcción original sigue en pie junto a la Catedral de Juárez.",
+ "arte": {
+  "k": "linea",
+  "titulo": "Misión de Nuestra Señora de Guadalupe",
+  "puntos": [
+   {
+    "a": "8 DIC 1659",
+    "t": "Se inaugura con fray García",
+    "hl": true
+   },
+   {
+    "a": "1966–1967",
+    "t": "La restaura Felipe Lacouture"
+   },
+   {
+    "a": "HOY",
+    "t": "Capilla junto a la Catedral"
+   }
+  ]
+ },
+ "fuente": "Fuente: INAH · Wikipedia",
+ "post": "1659: la misión con la que empezó Paso del Norte\n\nAntes de que existiera Ciudad Juárez, a orillas del río Bravo se levantó la Misión de Nuestra Señora de Guadalupe. Según el Instituto Nacional de Antropología e Historia (INAH), fue inaugurada el 8 de diciembre de 1659 con el nombre de Nuestra Señora de Guadalupe del Paso del Río del Norte, por el misionero franciscano fray García. La enciclopedia Wikipedia coincide en que fray García la estableció para los pueblos indígenas que se asentaban en la zona, y en que la construcción original sigue en pie, junto a la Catedral de Juárez.\n\nEl INAH registra que el arquitecto Felipe Lacouture la restauró entre 1966 y 1967.\n\nAlrededor de esa misión creció el poblado de Paso del Norte, que siglos después tomó el nombre de Ciudad Juárez.\n\n¿Ya la visitaste? ¿Qué recuerdo tienes del centro histórico?\n\nFuentes:\nINAH, Lugares, Ciudad Juárez: https://lugares.inah.gob.mx/en/node/6207\nWikipedia, Mission Nuestra Señora de Guadalupe: https://en.wikipedia.org/wiki/Mission_Nuestra_Se%C3%B1ora_de_Guadalupe",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#HistoriaFronteriza",
+  "#CiudadJuárez",
+  "#CentroHistórico"
+ ],
+ "sources": [
+  "https://lugares.inah.gob.mx/en/node/6207",
+  "https://en.wikipedia.org/wiki/Mission_Nuestra_Se%C3%B1ora_de_Guadalupe"
+ ],
+ "puntaje": {
+  "veracidad": 22,
+  "diseno": 15,
+  "originalidad": 13,
+  "relevancia": 15,
+  "titular": 9,
+  "interaccion": 7,
+  "marca": 5,
+  "total": 86
+ }
+}

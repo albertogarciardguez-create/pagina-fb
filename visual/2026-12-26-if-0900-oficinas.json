@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-26-if-0900-oficinas",
+ "plantilla": "servicio",
+ "segmento": "09:00 Frontera al Día",
+ "seccion": "Frontera al Día",
+ "lugar": "Ciudad Juárez",
+ "titulo": "Oficinas municipales reabren el <em>lunes 28</em>; cierran otra vez en Año Nuevo",
+ "bajada": "Calendario de trámites para la última semana del año.",
+ "indicadores": [
+  {
+   "t": "Municipio · reabre",
+   "v": "Lun. 28 dic",
+   "color": "verde"
+  },
+  {
+   "t": "Municipio · cierra",
+   "v": "31 dic y 1 ene",
+   "color": "rojo"
+  },
+  {
+   "t": "Municipio · vuelve",
+   "v": "Lun. 4 ene"
+  },
+  {
+   "t": "Estado · Rentas, 31 dic",
+   "v": "Hasta 12:00"
+  },
+  {
+   "t": "Registro Civil (Estado)",
+   "v": "Guardia"
+  }
+ ],
+ "actualizado": "26 dic · 6:30 a. m.",
+ "fuente": "Fuente: El Bordo · ADN",
+ "post": "Oficinas municipales reabren el lunes 28; cierran otra vez en Año Nuevo\n\nSi tienes un trámite pendiente, este es el calendario de la última semana del año en Ciudad Juárez:\n\nMunicipio: las oficinas administrativas cerraron el 24 y 25 de diciembre y reabren el lunes 28. Vuelven a cerrar el 31 de diciembre y el 1 de enero, y regresan el lunes 4 de enero. Lo informó la Dirección de Recursos Humanos del Municipio, con base en el reglamento interior de condiciones de trabajo; el personal de servicios esenciales sigue en sus horarios (El Bordo).\n\nGobierno del Estado en Juárez: sus oficinas cierran el 25 de diciembre y el 1 de enero. El 31 de diciembre, la Unidad Administrativa Pueblito Mexicano y Recaudación de Rentas atienden solo hasta las 12:00. El Registro Civil tiene guardia para defunciones y matrimonios, y Protección Civil estatal mantiene personal de guardia. Muchos trámites y citas siguen disponibles en línea, incluidos los pagos del Fideicomiso de Puentes Fronterizos (ADN).\n\n¿Qué trámite te falta cerrar antes de que termine el año?\n\nFuentes:\nEl Bordo, «Cierran oficinas municipales por fiestas decembrinas» (22 dic): https://elbordo.com.mx/local/cierran-oficinas-municipales-por-fiestas-decembrinas-20261222-128361.html\nADN, «Anuncia Gobierno del Estado cierre de oficinas en Ciudad Juárez por Navidad y Año Nuevo» (22 dic): https://www.adiario.mx/estado/juarez/anuncia-gobierno-del-estado-cierre-de-oficinas-en-ciudad-juarez-por-navidad-y-ano-nuevo/",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#CiudadJuárez",
+  "#Trámites",
+  "#AñoNuevo"
+ ],
+ "sources": [
+  "https://elbordo.com.mx/local/cierran-oficinas-municipales-por-fiestas-decembrinas-20261222-128361.html",
+  "https://www.adiario.mx/estado/juarez/anuncia-gobierno-del-estado-cierre-de-oficinas-en-ciudad-juarez-por-navidad-y-ano-nuevo/"
+ ],
+ "puntaje": {
+  "veracidad": 22,
+  "diseno": 16,
+  "originalidad": 12,
+  "relevancia": 15,
+  "titular": 9,
+  "interaccion": 6,
+  "marca": 5,
+  "total": 85
+ }
+}

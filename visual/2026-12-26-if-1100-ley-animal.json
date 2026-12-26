@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-26-if-1100-ley-animal",
+ "plantilla": "general",
+ "segmento": "11:00 Política Nacional",
+ "seccion": "Política Nacional",
+ "lugar": "México",
+ "titulo": "Ya es ley: México publica su <em>ley general</em> de bienestar animal",
+ "bajada": "Salió en el Diario Oficial el 22 de diciembre; entra en vigor 60 días después.",
+ "arte": {
+  "k": "linea",
+  "titulo": "Lo que sigue para la nueva ley",
+  "puntos": [
+   {
+    "a": "22 DIC",
+    "t": "Publicada en el DOF",
+    "hl": true
+   },
+   {
+    "a": "60 DÍAS",
+    "t": "Entra en vigor"
+   },
+   {
+    "a": "180 DÍAS",
+    "t": "Reglamento federal"
+   },
+   {
+    "a": "365 DÍAS",
+    "t": "Registro de mascotas y leyes estatales"
+   }
+  ],
+  "nota": "Plazos en días naturales a partir de la publicación."
+ },
+ "fuente": "Fuente: DOF (SIDOF) · Uno TV · Igualdad Animal",
+ "post": "Ya es ley: México publica su ley general de bienestar animal\n\nEl 22 de diciembre se publicó en el Diario Oficial de la Federación el decreto por el que se expide la Ley General en materia de Bienestar, Cuidado y Protección de los Animales, emitido por la Presidencia de la República tras su aprobación en el Congreso de la Unión.\n\nQué cambia, según los resúmenes de Uno TV e Igualdad Animal México:\n• Crea un Registro Nacional de Animales de Compañía, obligatorio y gratuito.\n• Prohíbe abandonar a los animales de compañía y venderlos en tianguis, mercados, vía pública o vehículos.\n• Reconoce a los animales como seres sintientes.\n\nPlazos: la ley entra en vigor 60 días naturales después de su publicación; el Ejecutivo federal tiene 180 días para el reglamento, y hay hasta 365 días para poner en marcha el registro y para que los congresos estatales, incluido el de Chihuahua, armonicen sus leyes.\n\n¿Tu mascota ya está lista para el registro?\n\nFuentes:\nDiario Oficial de la Federación (SIDOF), decreto del 22 de diciembre de 2026: https://sidof.segob.gob.mx/notas/5808619\nUno TV, «México tiene nueva ley de bienestar animal»: https://www.unotv.com/nacional/mexico-nueva-ley-bienestar-animal-cambios-cuidado-proteccion/\nIgualdad Animal México, «Publican en el DOF la Ley General de Protección Animal»: https://igualdadanimal.mx/noticia/2026/12/22/ley-animal-publicada/",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#BienestarAnimal",
+  "#México",
+  "#Chihuahua"
+ ],
+ "sources": [
+  "https://sidof.segob.gob.mx/notas/5808619",
+  "https://www.unotv.com/nacional/mexico-nueva-ley-bienestar-animal-cambios-cuidado-proteccion/",
+  "https://igualdadanimal.mx/noticia/2026/12/22/ley-animal-publicada/"
+ ],
+ "puntaje": {
+  "veracidad": 23,
+  "diseno": 16,
+  "originalidad": 13,
+  "relevancia": 13,
+  "titular": 9,
+  "interaccion": 8,
+  "marca": 5,
+  "total": 87
+ }
+}
