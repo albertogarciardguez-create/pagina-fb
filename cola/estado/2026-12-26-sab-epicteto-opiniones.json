@@ -1,5 +1,14 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1188203743708411",
+   "url": "https://www.facebook.com/1188203743708411",
+   "programado": "2026-12-26 11:00",
+   "via": "windsor"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-26-sab-epicteto-opiniones.mp4",
- "actualizado": "2026-12-26 05:30"
+ "actualizado": "2026-12-26 05:58",
+ "estado": "completo"
 }

@@ -1,5 +1,14 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1498185608445853",
+   "url": "https://www.facebook.com/1498185608445853",
+   "programado": "2026-12-26 07:00",
+   "via": "windsor"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-26-sab-proverbios-fiate.mp4",
- "actualizado": "2026-12-26 05:31"
+ "actualizado": "2026-12-26 05:58",
+ "estado": "completo"
 }

@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "2260570411542980",
+   "url": "https://www.facebook.com/2260570411542980",
+   "programado": "2026-12-26 21:30",
+   "via": "windsor",
+   "nota": "Windsor confirmó la programación; aún no aparecía en la lista de programados al revisar (Facebook seguía procesando el video)"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-26-sab-thoreau-otro-tambor.mp4",
- "actualizado": "2026-12-26 05:31"
+ "actualizado": "2026-12-26 05:58",
+ "estado": "completo"
 }
