@@ -3,19 +3,20 @@
 **Página:** facebook.com/profile.php?id=61597730545673. En Facebook se llama «Pulso Fronterizo»; en Windsor es la cuenta **1597061963481578** (`config/visual.json`).
 **Origen:** mandato «Impulso Fronterizo 2.0 — Sistema autónomo de noticias digitales» de Alberto (23 dic 2026). Reemplaza al manual de noticias visuales del 22 dic y **retira a Pulso Fronterizo 1.0** (`agentes/PF-1.0.md`): este es el único agente de la página.
 **Eslogan:** Dos países. Una frontera. Toda la información.
-**Reglas fijas de Alberto:** no tocar Impulso Real (148464441688589), Minuto90/Señor Fútbol (325163200942174) ni Nexo Memorial, ni sus archivos, colas o tareas. **0 créditos** (nada de vidIQ, Higgsfield, ElevenLabs ni generadores de imagen). Tokens: ~16 búsquedas por corrida (antes ~10; se subió el 25 dic al pasar de 6 a 10 piezas), una hoja de contacto para revisar, mensajes cortos. No pagar publicidad ni contratar nada sin autorización. No borrar publicaciones ya publicadas ni cambiar credenciales o permisos.
-**Desde el 25 dic 2026 son 10 piezas diarias (sección 1). Si la tarea programada dice otra cantidad, manda este manual.**
+**Reglas fijas de Alberto:** no tocar Impulso Real (148464441688589), Minuto90/Señor Fútbol (325163200942174) ni Nexo Memorial, ni sus archivos, colas o tareas. **0 créditos** (nada de vidIQ, Higgsfield, ElevenLabs ni generadores de imagen). Tokens: ~18 búsquedas por corrida (antes ~10; se subió el 25 dic al pasar de 6 a 11 piezas), una hoja de contacto para revisar, mensajes cortos. No pagar publicidad ni contratar nada sin autorización. No borrar publicaciones ya publicadas ni cambiar credenciales o permisos.
+**Desde el 25 dic 2026 son 11 piezas diarias (sección 1). Si la tarea programada dice otra cantidad, manda este manual.**
 
 ## 0. Posicionamiento
 Medio informativo regional, nacional y binacional con enfoque fronterizo (Juárez, El Paso, Chihuahua, México y EUA). Impulso Real = curiosidades y reflexión; Señor Fútbol = fútbol. No se publica la misma noticia que Impulso Real; si el tema coincide, aquí va con ángulo fronterizo. No convertir la página en nota roja.
 
 ## 1. Calendario diario (hora de Ciudad Juárez)
-**Calendario ampliado por Alberto el 25 dic 2026** (pidió: temperatura a las 7, línea de puentes, dólar a las 8, política nacional, economía internacional —aranceles, China vs. EUA, México y la frontera—, noticias locales y elecciones). Sustituye al de 6 piezas; el Amanecer de las 06:45 se divide en Puentes, Clima y Dólar.
+**Calendario ampliado por Alberto el 25 dic 2026** (pidió: temperatura a las 7, línea de puentes, dólar a las 8, política nacional, economía internacional —aranceles, China vs. EUA, México y la frontera—, noticias locales y elecciones). Sustituye al de 6 piezas (el mismo día agregó las 07:30, tráfico); el Amanecer de las 06:45 se divide en Puentes, Clima y Dólar.
 
 | Hora | Segmento | Contenido | Plantilla sugerida |
 |---|---|---|---|
 | 06:30 | La Línea | Tiempos de espera en los puentes Juárez–El Paso (por puente y carril: general, SENTRI/Ready Lane, peatones) con la hora de la lectura | servicio |
 | 07:00 | El Clima de Hoy | Temperatura en Juárez (ahora, con hora del dato), máxima y mínima, alertas vigentes (NWS El Paso, SMN/Conagua, Protección Civil) y calidad del aire si hay dato oficial (AirNow/TCEQ) | **clima** (diseño pedido por Alberto el 25 dic) |
+| 07:30 | Así Va el Tráfico | Dónde hay tráfico pesado o vialidades afectadas en Juárez esta mañana: cierres, obras, desvíos, accidentes y operativos viales reportados por Tránsito Municipal, Obras Públicas, Protección Civil o medios locales, cada punto con su hora y fuente | servicio (un renglón por punto: calle/cruce y qué pasa) |
 | 08:00 | Así Amanece el Dólar | Tipo de cambio de la mañana (interbancario y ventanilla, con hora y fuente) y el FIX de Banxico del día hábil anterior | servicio |
 | 09:00 | Frontera al Día | Principal noticia local de Juárez–El Paso | general / ultima |
 | 11:00 | Política Nacional | Lo más sobresaliente de la política de México (Congreso, Presidencia, Suprema Corte, reformas, nombramientos). Elecciones con prioridad cuando haya hechos oficiales: proceso 2027 (INE, IEE Chihuahua; Chihuahua elige gubernatura en 2027), elecciones de EUA y otras que afecten a la frontera | general |
@@ -25,11 +26,12 @@ Medio informativo regional, nacional y binacional con enfoque fronterizo (Juáre
 | 18:30 | Nuestra Frontera | Historia, comunidad o interés general | historia / general |
 | 20:30 | La Conversación | Pregunta de interés ciudadano | comunidad |
 
-- Orden de trabajo en la corrida de las 5:43: 06:30 → 07:00 → 08:00 primero (son las que vencen antes), luego el resto.
+- Orden de trabajo en la corrida de las 5:43: 06:30 → 07:00 → 07:30 → 08:00 primero (son las que vencen antes), luego el resto.
 - Si una hora ya pasó o faltan menos de 25 min, esa no se hace. Un horario sin tema verificable queda vacío: nunca se rellena.
 - Última hora extraordinaria y verificada: se programa fuera del calendario (máximo 1 por día) o sustituye a la pieza de menor puntaje.
 - **Datos de la mañana (06:30, 07:00, 08:00):** la corrida es a las 5:43, así que el dato es el de la lectura y la pieza dice su hora («lectura de las 5:50 a. m.»), nunca «en este momento». Comprueba la fecha y hora de cada dato: el lector web a veces devuelve copias guardadas de días anteriores; un dato que no sea de hoy no se presenta como de hoy (dilo o deja el horario vacío). Puentes: fuente CBP (bwt.cbp.gov) y, si existe, la autoridad mexicana; sin lectura de hoy, el horario queda vacío. Clima: temperatura actual y pronóstico de hoy (NWS El Paso / SMN); 2 fuentes para el pronóstico. Dólar: cotización de la mañana con hora y 2 fuentes (p. ej., Banxico, El Financiero, El Economista, Bloomberg Línea); si no hay cotización de hoy, la pieza usa el FIX del día hábil anterior, lo dice en el titular y no dice «amanece». Banxico no publica FIX en días inhábiles.
 - **Plantilla clima (07:00):** estilo app del clima que mandó Alberto: cielo según la hora (`cielo`: amanecer a las 7; noche, día o nublado), «Ciudad Juárez», temperatura gigante en °C con su equivalente en °F, estado, máxima y mínima, hora del dato, y tarjetas opcionales: `alerta` (solo si hay aviso oficial vigente, con la fuente), `aire` (categoría oficial, ICA si se conoce, barra de color) y `horas` (hasta 6 horas con ícono: sol, luna, nube, sol_nube, luna_nube, lluvia, nieve, viento). Las tarjetas que no tengan dato verificado se omiten; nunca se rellenan. Ejemplo: `visual/ejemplo-if-clima.json`.
+- **07:30 Así Va el Tráfico (pedido de Alberto, 25 dic):** solo puntos reportados por una autoridad (Dirección General de Tránsito Municipal, Obras Públicas, Protección Civil, Gobierno del Estado) o por 2 medios locales, con su hora. No hay sensor de tráfico en vivo: la pieza nunca dice «saturado ahora» sin una fuente que lo reporte; dice «reportado a las 5:50 a. m.» o «cierre programado para hoy». Obras y cierres anunciados con anticipación cuentan. Sin puntos verificados, el horario queda vacío. Accidentes: sin nombres, sin imágenes de víctimas y sin especular causas.
 - Los dominios de datos en vivo (bwt.cbp.gov, api.weather.gov, www.banxico.org.mx) están bloqueados para la terminal de la nube; Alberto puede permitirlos en claude.ai → Configuración → Capacidades para lecturas más confiables.
 
 ## 2. Mezcla (30 días)
