@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-26-if-0800-dolar",
+ "plantilla": "servicio",
+ "segmento": "08:00 Así Amanece el Dólar",
+ "seccion": "El Dólar",
+ "lugar": "México",
+ "titulo": "Sábado sin FIX: el último dólar oficial quedó en <em>$19.85</em>",
+ "bajada": "Banxico no publica FIX en fin de semana; es el del jueves 24 de diciembre.",
+ "indicadores": [
+  {"t": "FIX Banxico · 24 dic", "v": "$19.8510", "nota": "↓ 5.6 cts", "color": "verde"},
+  {"t": "FIX Banxico · 23 dic", "v": "$19.9072"},
+  {"t": "Venta en bancos · 24 dic", "v": "$20.20–$20.49"},
+  {"t": "Siguiente FIX", "v": "Próximo día hábil"}
+ ],
+ "actualizado": "26 dic · 5:55 a. m.",
+ "fuente": "Fuente: Banxico · La Opinión",
+ "post": "Sábado sin FIX: el último dólar oficial quedó en $19.85\n\nHoy, sábado 26 de diciembre, el Banco de México no publica tipo de cambio FIX: no lo hace en fines de semana ni en días inhábiles (el 25 tampoco hubo). El último FIX es el del jueves 24 de diciembre: 19.8510 pesos por dólar, casi 6 centavos menos que el del día 23 (19.9072).\n\nEn ventanilla, el jueves 24 los bancos vendían el dólar entre 20.20 pesos (Banorte) y 20.49 pesos (Banco Azteca), según la consulta de La Opinión; Afirme lo tenía en 20.40 y Banamex en 20.37. Son precios de ese día: en casas de cambio y sucursales varían, sobre todo en fin de semana.\n\nNo tenemos una cotización de mercado de esta mañana, por eso no la publicamos. El siguiente FIX sale el próximo día hábil.\n\n¿Dónde te conviene más cambiar: casa de cambio, banco o del otro lado?\n\nFuentes:\nBanco de México, tipo de cambio FIX: https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=sp\nLa Opinión, «Precio del dólar hoy en México, 24 de diciembre»: https://laopinion.com/2026/12/24/precio-del-dolar-hoy-en-mexico-24-de-diciembre-asi-cerro-frente-al-peso-y-cuanto-pagan-los-bancos/",
+ "hashtags": ["#ImpulsoFronterizo", "#Dólar", "#TipoDeCambio", "#CiudadJuárez"],
+ "sources": ["https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=sp", "https://laopinion.com/2026/12/24/precio-del-dolar-hoy-en-mexico-24-de-diciembre-asi-cerro-frente-al-peso-y-cuanto-pagan-los-bancos/"],
+ "puntaje": {"veracidad": 23, "diseno": 16, "originalidad": 11, "relevancia": 15, "titular": 9, "interaccion": 7, "marca": 5, "total": 86}
+}
