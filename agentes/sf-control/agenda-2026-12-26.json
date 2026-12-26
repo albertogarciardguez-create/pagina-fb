@@ -1,0 +1,21 @@
+{
+ "fecha": "2026-12-26",
+ "zona": "America/Ciudad_Juarez (MST, UTC-7)",
+ "nota": "Solo hay Premier League hoy entre las competencias prioritarias (LaLiga vuelve el 2 ene; Liga MX Clausura 2027 arranca el 8 ene; Champions en febrero). Fuentes: SI (calendario navideño, 10 sep 2026) y 101 Great Goals (25 dic 2026); Newcastle-City también en mancity.com.",
+ "partidos": [
+  {"hora": "05:30", "local": "Aston Villa", "visita": "Leeds United", "liga": "Premier League", "prioridad": 2, "fuentes": ["https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule", "https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams/"]},
+  {"hora": "08:00", "local": "Everton", "visita": "Sunderland", "liga": "Premier League", "prioridad": 3, "fuentes": ["https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule", "https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams/"]},
+  {"hora": "08:00", "local": "Fulham", "visita": "Brighton", "liga": "Premier League", "prioridad": 3, "fuentes": ["https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule", "https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams/"]},
+  {"hora": "08:00", "local": "Ipswich Town", "visita": "Brentford", "liga": "Premier League", "prioridad": 3, "fuentes": ["https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule", "https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams/"]},
+  {"hora": "08:00", "local": "Tottenham", "visita": "Bournemouth", "liga": "Premier League", "prioridad": 3, "fuentes": ["https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule", "https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams/"]},
+  {"hora": "10:30", "local": "Hull City", "visita": "Liverpool", "liga": "Premier League", "prioridad": 1, "fuentes": ["https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule", "https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams/"]},
+  {"hora": "13:00", "local": "Newcastle", "visita": "Manchester City", "liga": "Premier League", "prioridad": 1, "fuentes": ["https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule", "https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams/", "https://www.mancity.com/news/mens/newcastle-v-city-match-preview-pl-26-dec-63933283"]}
+ ],
+ "manana": [
+  {"hora": "07:00", "local": "Coventry City", "visita": "Chelsea", "liga": "Premier League"},
+  {"hora": "09:30", "local": "Manchester United", "visita": "Nottingham Forest", "liga": "Premier League"},
+  {"hora": "12:00", "local": "Crystal Palace", "visita": "Arsenal", "liga": "Premier League"}
+ ],
+ "corridas_extra": [],
+ "para_la_tarde": "La corrida de 15:37 puede publicar los resultados de Hull-Liverpool (termina ~12:25) y Newcastle-City (termina ~14:55) y, si lo amerita, la tabla actualizada. Ya hay publicadas hoy: 07:00 agenda, 09:00 tabla (antes de la J17), 12:00 cara a cara Newcastle-City, 13:00 Ciencia del penal, 14:00 video Man United último, 17:00 cara a cara Palace-Arsenal."
+}

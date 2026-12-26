@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-26-sf4-united-ultimo-forest",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-26-sf4-united-ultimo-forest.json",
+ "hora": "2026-12-26 14:00",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · video corto deportivo (tema mesa)",
+ "serie": "Actualidad",
+ "tema": "Man United último en Navidad (11 pts en 16) recibe mañana al Forest; frase de Lammens",
+ "objetivo": "alcance",
+ "calidad": {"total": 87, "gancho": 17, "actualidad": 16, "exactitud": 15, "valor_informativo": 13, "conversacion": 9, "visual": 9, "monetizable": 8},
+ "costo": "$0",
+ "experimento": "primer video corto de actualidad de SF 4.0 en horario de 14:00; 33.5 s"
+}

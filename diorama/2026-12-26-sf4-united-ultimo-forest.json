@@ -1,0 +1,237 @@
+{
+ "id": "2026-12-26-sf4-united-ultimo-forest",
+ "titulo": "SF 4.0 · Man United, último en Navidad, recibe al Forest",
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "liga": "PREMIER LEAGUE",
+ "colores": [
+  "#DA291C",
+  "#F2F1EB"
+ ],
+ "nota": "Verificado 26 dic: United 20.º, 11 pts en 16 (AP, Al Jazeera/AFP, Sport.ua, Squawka); 2-5-9 y 21-35 (Sport.ua, Squawka); a 2 de la salvación (AP; Fulham 17.º con 13 en Sport.ua); Forest 13.º invicto en 5 (AP, Al Jazeera), 18 pts y 4-6-6 (Sport.ua, Squawka); frase de Lammens a Sky Sports (Al Jazeera/AFP, Irish News); 9:30 Juárez (SI 16:30 GMT, Squawka 11:30 ET). No se dice cuántas ganó Pochettino (1 fuente).",
+ "scenes": [
+  {
+   "say": "El Manchester United pasa la Navidad en el último lugar de la Premier League.",
+   "mus": "deportivo",
+   "resalta": [
+    "último",
+    "lugar"
+   ],
+   "chip": {
+    "t": "PREMIER LEAGUE · JORNADA 17",
+    "r": 0
+   },
+   "colores": [
+    "#DA291C",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "titular",
+     "t": "MAN UNITED\nÚLTIMO\nEN NAVIDAD",
+     "hl": [
+      1
+     ],
+     "sub": "MAÑANA RECIBE AL FOREST · 9:30 (CD. JUÁREZ)",
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "golpes": [
+    {
+     "r": 0.05
+    }
+   ],
+   "fuente": "Fuentes: AP · Al Jazeera (AFP)"
+  },
+  {
+   "say": "Once puntos en dieciséis partidos: lugar veinte de veinte.",
+   "mus": "deportivo",
+   "resalta": [
+    "once",
+    "veinte"
+   ],
+   "graf": [
+    {
+     "k": "dato",
+     "n": "11",
+     "l": "PUNTOS EN 16 PARTIDOS",
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "fuente": "Fuentes: AP · Al Jazeera (AFP)"
+  },
+  {
+   "say": "Dos victorias, cinco empates y nueve derrotas. Y treinta y cinco goles en contra.",
+   "mus": "deportivo",
+   "resalta": [
+    "nueve",
+    "derrotas"
+   ],
+   "colores": [
+    "#DA291C",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "versus",
+     "l": {
+      "t": "MAN UNITED",
+      "c": "#DA291C"
+     },
+     "r": {
+      "t": "FOREST",
+      "c": "#F2F1EB"
+     },
+     "filas": [
+      {
+       "label": "LUGAR",
+       "l": "20.º",
+       "r": "13.º",
+       "mejor": "r"
+      },
+      {
+       "label": "PUNTOS",
+       "l": 11,
+       "r": 18,
+       "mejor": "r"
+      },
+      {
+       "label": "G · E · P",
+       "l": "2-5-9",
+       "r": "4-6-6",
+       "mejor": "r"
+      },
+      {
+       "label": "GOLES EN CONTRA",
+       "l": 35,
+       "r": 21,
+       "mejor": "r"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: Sport.ua · Squawka"
+  },
+  {
+   "say": "Su portero, Senne Lammens, lo dijo en Sky Sports: el partido más importante de nuestras vidas tiene que ser el siguiente.",
+   "mus": "deportivo",
+   "resalta": [
+    "lammens",
+    "importante",
+    "vidas"
+   ],
+   "chip": {
+    "t": "LO DIJO EN SKY SPORTS",
+    "s": 0,
+    "at": 0
+   },
+   "graf": [
+    {
+     "k": "titular",
+     "t": "«EL PARTIDO MÁS\nIMPORTANTE DE\nNUESTRAS VIDAS»",
+     "hl": [
+      1
+     ],
+     "sub": "SENNE LAMMENS, PORTERO DEL UNITED",
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "fuente": "Fuentes: Al Jazeera (AFP) · Irish News"
+  },
+  {
+   "say": "Está a dos puntos de salir del descenso… y enfrente viene un Forest que no pierde en cinco partidos.",
+   "mus": "deportivo",
+   "resalta": [
+    "dos",
+    "puntos",
+    "cinco"
+   ],
+   "graf": [
+    {
+     "k": "dato",
+     "n": "2",
+     "l": "PUNTOS PARA SALIR DEL DESCENSO",
+     "s": 0,
+     "at": 0.1,
+     "y": 620,
+     "z": 220
+    },
+    {
+     "k": "dato",
+     "n": "5",
+     "l": "PARTIDOS SIN PERDER DEL FOREST",
+     "y": 1080,
+     "z": 220,
+     "s": 1,
+     "at": 0.2
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.1
+    },
+    {
+     "s": 1,
+     "at": 0.2
+    }
+   ],
+   "fuente": "Fuentes: AP · Al Jazeera (AFP)"
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿El United le gana mañana al Forest?",
+   "mus": "deportivo",
+   "q": [
+    "¿EL UNITED LE GANA",
+    "MAÑANA AL FOREST?"
+   ],
+   "opts": [
+    "SÍ, SE LEVANTA",
+    "NO, SIGUE ÚLTIMO"
+   ]
+  }
+ ],
+ "post": "El Manchester United pasa la Navidad en el último lugar de la Premier: 11 puntos en 16 partidos, 9 derrotas y 35 goles en contra.\n\nMañana a las 9:30 (hora de Cd. Juárez) recibe al Nottingham Forest, que no pierde en 5. Su portero, Senne Lammens, lo llamó «el partido más importante de nuestras vidas».\n\n¿El United le gana mañana al Forest?",
+ "hashtags": [
+  "#PremierLeague",
+  "#ManUnited",
+  "#NottinghamForest"
+ ],
+ "redes_textos": {
+  "tiktok": "Man United, último en Navidad 😳 Mañana: «el partido más importante de nuestras vidas» ¿Le gana al Forest? #premierleague #manunited #futbol",
+  "youtube": {
+   "titulo": "Man United, último en Navidad: mañana recibe al Forest #Shorts",
+   "descripcion": "11 puntos en 16 partidos y lugar 20 de 20. Mañana, Forest en Old Trafford.\n#PremierLeague #ManUnited"
+  }
+ },
+ "sources": [
+  "https://english.ahram.org.eg/News/586622.aspx",
+  "https://www.aljazeera.com/sports/2026/12/23/man-uniteds-lammens-says-forest-game-is-most-important-of-our-lives",
+  "https://www.irishnews.com/sport/soccer/man-utd-must-view-forest-game-as-most-important-of-our-lives-senne-lammens-X36YMORKYVAWBGHKV45MRKGF6U/",
+  "https://sport.ua/news/936605-tablitsa-apl-posle-16-turov-arsenal-operezhaet-manchester-siti-na-6-ochkov",
+  "https://www.squawka.com/us/news/premier-league/match-preview-manchester-united-vs-nottingham-forest-27-12-26-premier-league/",
+  "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"
+ ]
+}
