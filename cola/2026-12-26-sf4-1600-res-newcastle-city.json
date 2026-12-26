@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-26-sf4-1600-res-newcastle-city",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-26-sf4-1600-res-newcastle-city.json",
+ "hora": "2026-12-26 16:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen resultado",
+ "serie": "Resultados",
+ "tema": "Newcastle 1-2 Man City (Haaland, Murphy, Doku); City a 3 del Arsenal",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 88,
+  "gancho": 17,
+  "actualidad": 19,
+  "exactitud": 15,
+  "valor_informativo": 14,
+  "conversacion": 9,
+  "visual": 8,
+  "monetizable": 6
+ },
+ "costo": "$0"
+}

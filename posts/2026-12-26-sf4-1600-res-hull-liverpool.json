@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-26-sf4-1600-res-hull-liverpool",
+ "plantilla": "resultado",
+ "liga": "PREMIER LEAGUE · JORNADA 17",
+ "local": "HULL CITY",
+ "visita": "LIVERPOOL",
+ "cl": "#F5A12D",
+ "cv": "#C8102E",
+ "gl": 1,
+ "gv": 1,
+ "estado": "FINAL",
+ "autores": {"l": ["Egan 60'"], "v": ["Mac Allister 45+1'"]},
+ "nota": "Hull sigue <em>invicto en casa</em> y le quita dos puntos al Liverpool",
+ "fuente": "Fuentes: Sky Sports · ESPN · Khel Now",
+ "actualizado": "26 dic · 4:00 p. m.",
+ "post": "FINAL: Hull City 1-1 Liverpool.\n\nMac Allister puso adelante al Liverpool al 45+1' y John Egan empató al 60'. Un empate polémico que mantiene a Hull invicto en casa esta temporada.\n\n¿Liverpool dejó ir dos puntos o Hull se ganó el empate?",
+ "hashtags": ["#PremierLeague", "#Liverpool", "#HullCity"],
+ "sources": [
+  "https://www.skysports.com/football/hull-city-vs-liverpool/8435814897537915232",
+  "https://www.espn.com/soccer/report/_/gameId/401878733",
+  "https://khelnow.com/football/hull-city-liverpool-key-takeaways-premier-league-202612"
+ ]
+}

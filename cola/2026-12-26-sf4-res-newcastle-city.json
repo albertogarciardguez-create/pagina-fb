@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-26-sf4-res-newcastle-city",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-26-sf4-res-newcastle-city.json",
+ "hora": "2026-12-26 18:00",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · video corto deportivo (tema mesa) · resultado",
+ "serie": "Resultados",
+ "tema": "Newcastle 1-2 Man City (Haaland 17', Murphy 41', Doku 44'); City a 3 del Arsenal",
+ "objetivo": "alcance",
+ "calidad": {"total": 88, "gancho": 18, "actualidad": 18, "exactitud": 15, "valor_informativo": 13, "conversacion": 9, "visual": 8, "monetizable": 7},
+ "costo": "$0",
+ "experimento": "primer video de resultado de SF 4.0 (30.9 s), publicado la misma tarde del partido"
+}

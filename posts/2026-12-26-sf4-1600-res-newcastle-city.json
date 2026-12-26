@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-26-sf4-1600-res-newcastle-city",
+ "plantilla": "resultado",
+ "liga": "PREMIER LEAGUE · JORNADA 17",
+ "local": "NEWCASTLE",
+ "visita": "MAN CITY",
+ "cl": "#F2F1EB",
+ "cv": "#6CABDD",
+ "gl": 1,
+ "gv": 2,
+ "estado": "FINAL",
+ "autores": {"l": ["Murphy 41'"], "v": ["Haaland 17'", "Doku 44'"]},
+ "nota": "El City llega a 34 puntos y queda <em>a 3 del Arsenal</em>",
+ "proximo": "Everton vs City · mar 29 dic, 13:15",
+ "fuente": "Fuentes: mancity.com · 101 Great Goals",
+ "actualizado": "26 dic · 4:00 p. m.",
+ "post": "FINAL: Newcastle 1-2 Manchester City.\n\nHaaland abrió al 17', Jacob Murphy empató al 41' tras un error de Donnarumma y Doku dio la victoria al 44'. El City llega a 34 puntos y queda a 3 del líder Arsenal, que tiene un partido menos.\n\nPróximo: Everton vs City, martes 29 a las 13:15 (hora de Cd. Juárez).\n\n¿El City alcanza al Arsenal o ya es tarde?",
+ "hashtags": ["#PremierLeague", "#ManCity", "#Newcastle", "#Haaland"],
+ "sources": [
+  "https://www.mancity.com/news/mens/newcastle-v-city-boxing-day-2026-match-report-63933909",
+  "https://www.101greatgoals.com/football/premier-league/newcastle-man-city-report-result-goals-haaland-doku-donnarumma-maresca/"
+ ]
+}

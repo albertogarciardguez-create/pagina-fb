@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-26-sf4-1600-res-hull-liverpool",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-26-sf4-1600-res-hull-liverpool.json",
+ "hora": "2026-12-26 16:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen resultado",
+ "serie": "Resultados",
+ "tema": "Hull City 1-1 Liverpool (Mac Allister 45+1', Egan 60')",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 86,
+  "gancho": 16,
+  "actualidad": 18,
+  "exactitud": 15,
+  "valor_informativo": 13,
+  "conversacion": 9,
+  "visual": 8,
+  "monetizable": 7
+ },
+ "costo": "$0"
+}
