@@ -1,0 +1,50 @@
+{
+ "id": "2026-12-26-if-0730-trafico",
+ "plantilla": "servicio",
+ "segmento": "07:30 Así Va el Tráfico",
+ "seccion": "Así Va el Tráfico",
+ "lugar": "Ciudad Juárez",
+ "titulo": "Juan Pablo II y Las Torres: <em>cambios viales</em> desde hoy",
+ "bajada": "Operativo temporal por obra, anunciado por Seguridad Vial. Sin fecha de término.",
+ "indicadores": [
+  {
+   "t": "Dónde",
+   "v": "JP II y Villarreal Torres"
+  },
+  {
+   "t": "Circulación",
+   "v": "1 carril por sentido"
+  },
+  {
+   "t": "Tramo de obra",
+   "v": "Contraflujo"
+  },
+  {
+   "t": "Vuelta izquierda",
+   "v": "Retorno en Bermúdez"
+  }
+ ],
+ "actualizado": "26 dic",
+ "fuente": "Fuente: CGSV · Norte Digital · Puente Libre",
+ "post": "Juan Pablo II y Las Torres: cambios viales desde hoy\n\nA partir de hoy, sábado 26 de diciembre, la Coordinación General de Seguridad Vial modifica la circulación en el cruce del bulevar Juan Pablo II y la avenida Francisco Villarreal Torres (Las Torres) por la obra en la zona:\n\nQueda un carril por sentido, con contraflujo sobre Juan Pablo II en el tramo de la obra.\nSi vas de oriente a poniente por Juan Pablo II y quieres dar vuelta a la izquierda hacia Las Torres, tienes que seguir hasta la avenida Antonio J. Bermúdez y retornar.\n\nLa autoridad no dio hora de inicio ni fecha de término; pide seguir los señalamientos de la obra y estar atentos a nuevos cambios. Es un aviso anunciado con anticipación: no tenemos un reporte en vivo del tráfico de esta mañana.\n\n¿Cuánto tiempo extra le calculas a tu ruta por esta zona?\n\nFuentes:\nNorte Digital, «Habrá cruda vial el 26 de diciembre» (24 dic): https://nortedigital.mx/habra-cruda-vial-el-26-de-diciembre-modificaran-circulacion-en-juan-pablo-ii/\nPuente Libre, «Así será el cierre de carriles en Las Torres y Juan Pablo II» (25 dic): https://puentelibre.mx/local/asi-sera-el-cierre-de-carriles-en-las-torres-y-juan-pablo-ii-manana/",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#TráficoJuárez",
+  "#CiudadJuárez",
+  "#Movilidad"
+ ],
+ "sources": [
+  "https://nortedigital.mx/habra-cruda-vial-el-26-de-diciembre-modificaran-circulacion-en-juan-pablo-ii/",
+  "https://puentelibre.mx/local/asi-sera-el-cierre-de-carriles-en-las-torres-y-juan-pablo-ii-manana/"
+ ],
+ "puntaje": {
+  "veracidad": 23,
+  "diseno": 16,
+  "originalidad": 13,
+  "relevancia": 15,
+  "titular": 9,
+  "interaccion": 6,
+  "marca": 5,
+  "total": 87
+ }
+}
