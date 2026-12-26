@@ -609,7 +609,7 @@ def armar_partes(story, out, raw, timing):
 def main():
     path = os.path.abspath(sys.argv[1]); preview = "--preview" in sys.argv; solo_mini = "--miniatura" in sys.argv
     story = json.load(open(path, encoding="utf-8"))
-    if story.get("elenco"):  # personajes y voces fijos de una serie: diorama/personajes/<elenco>.json
+    if isinstance(story.get("elenco"), str):  # personajes y voces fijos de una serie: diorama/personajes/<elenco>.json
         el = json.load(open(os.path.join(ROOT, "diorama", "personajes", story["elenco"] + ".json"), encoding="utf-8"))
         story["elencoDatos"] = el
         story["voces"] = {**{k: p["voz"] for k, p in el["personajes"].items() if p.get("voz")}, **story.get("voces", {})}
