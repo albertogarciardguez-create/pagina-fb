@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-26-if-0630-puentes",
+ "plantilla": "servicio",
+ "segmento": "06:30 La Línea",
+ "seccion": "La Línea",
+ "lugar": "Juárez–El Paso",
+ "titulo": "Paso del Norte, ágil: <em>5 minutos</em> en carril general",
+ "bajada": "Lectura de CBP de las 5:00 a. m. Ysleta, Américas y Stanton sin dato de hoy.",
+ "indicadores": [
+  {"t": "Autos · general (1 carril)", "v": "5 min", "color": "verde"},
+  {"t": "Autos · Ready Lane (3)", "v": "5 min", "color": "verde"},
+  {"t": "Autos · SENTRI (1)", "v": "1 min", "color": "verde"},
+  {"t": "Peatones · general", "v": "1 min", "color": "verde"},
+  {"t": "Peatones · Ready Lane", "v": "1 min", "color": "verde"}
+ ],
+ "actualizado": "26 dic · lectura 5:00 a. m.",
+ "fuente": "Fuente: CBP (bwt.cbp.gov)",
+ "post": "Paso del Norte, ágil: 5 minutos en carril general\n\nEn la lectura de las 5:00 a. m. de hoy, sábado 26 de diciembre, la Oficina de Aduanas y Protección Fronteriza (CBP) reportó en el puente Paso del Norte (Santa Fe) estas esperas para entrar a El Paso:\n\nAutos, carril general: 5 minutos, con 1 carril abierto.\nAutos, Ready Lane: 5 minutos, con 3 carriles abiertos.\nAutos, SENTRI: 1 minuto, con 1 carril abierto.\nPeatones, general: 1 minuto. Peatones, Ready Lane: 1 minuto.\n\nPara Ysleta–Zaragoza, Américas (Córdova) y Stanton no pudimos leer un dato de esta mañana, así que no lo publicamos. Los tiempos cambian rápido después de Navidad: revisa la lectura en vivo antes de salir.\n\n¿Por cuál puente cruzas este fin de semana?\n\nFuentes:\nCBP, tiempos de espera, Paso del Norte: https://bwt.cbp.gov/api/bwtrss/rssbyportnum/HTML/ALL/240202",
+ "hashtags": ["#ImpulsoFronterizo", "#PuentesJuárez", "#CiudadJuárez", "#ElPaso"],
+ "sources": ["https://bwt.cbp.gov/api/bwtrss/rssbyportnum/HTML/ALL/240202"],
+ "puntaje": {"veracidad": 23, "diseno": 16, "originalidad": 12, "relevancia": 15, "titular": 9, "interaccion": 6, "marca": 5, "total": 86}
+}
