@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-27-ir-anticitera",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-27-ir-anticitera.json",
+ "hora": "2026-12-27 19:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Historias que parecen inventadas",
+ "modelo": "A",
+ "tema": "El mecanismo de Anticitera: hallado en 1901, 30 engranes vistos con rayos X, predecía eclipses y marcaba los Juegos Olímpicos",
+ "titulo": "La computadora de hace 2,000 años que salió del mar #Shorts",
+ "texto": "Este bulto verde es una computadora de hace más de 2,000 años.\n\nEn 1901, unos buzos que buscaban esponjas encontraron un naufragio antiguo junto a la isla griega de Anticitera. Entre lo que sacaron venía un bulto de bronce corroído; hoy se conservan 82 fragmentos. Al verlo de cerca tenía dientes de engranes.\n\nCon tomografía de rayos X, un equipo contó 30 engranes (Nature, 2006). Al girarlo, mostraba dónde estaban el Sol y la Luna y las fases de la Luna; imitaba que la Luna va más rápido en unas partes de su órbita con un mecanismo de clavija y ranura; predecía eclipses y marcaba el ciclo de cuatro años de los Juegos Olímpicos (Nature, 2008). Se construyó entre el 150 y el 100 antes de Cristo.\n\n¿Lo sabías: sí o no?\n\nFuentes: Freeth et al., Nature (2006 y 2008); Scientific American. Animación ilustrativa. Voz generada con IA.\n\n#Historia #Ciencia #Misterios",
+ "redes_textos": {
+  "tiktok": "Un bulto de bronce sacado del mar en 1901 resultó ser una computadora de hace más de 2,000 años: 30 engranes, predecía eclipses y marcaba los Juegos Olímpicos. #Historia #Ciencia #Misterios",
+  "youtube": {
+   "titulo": "La computadora de hace 2,000 años que salió del mar #Shorts",
+   "descripcion": "El mecanismo de Anticitera: hallado en 1901 en un naufragio griego, 82 fragmentos y 30 engranes vistos con rayos X. Mostraba el Sol y la Luna, predecía eclipses y marcaba los Juegos Olímpicos.\n\nFuentes: Freeth et al., Nature (2006, 2008); Scientific American. Voz generada con IA.\n\n#Historia #Ciencia #Misterios"
+  }
+ },
+ "gancho": "Este bulto verde… es una computadora de hace más de dos mil años.",
+ "duracion_s": 74,
+ "estilo": "presentador Jorge; bulto corroído → rayos X → engranes de bronce girando; eclipse sin presentador",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 14,
+  "valor": 14,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 90,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "modelo A 74 s en cómic (Paper Cut sin motor); re-gancho 28 s, revelación 48–55 s, «Sígueme» después del 62",
+ "solo_render": true
+}

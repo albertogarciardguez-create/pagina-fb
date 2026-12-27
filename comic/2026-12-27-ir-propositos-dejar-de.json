@@ -1,0 +1,626 @@
+{
+ "id": "2026-12-27-ir-propositos-dejar-de",
+ "titulo": "Si tu propósito empieza con «dejar de», tiene menos probabilidades",
+ "categoria": "Psicología de todos los días",
+ "persona": "ella",
+ "edge_voz": "es-MX-DaliaNeural",
+ "rate": "+10%",
+ "edge_tono": "+0Hz",
+ "cola": 1.2,
+ "hashtags": [
+  "#PropositosDeAñoNuevo",
+  "#Habitos",
+  "#Psicologia"
+ ],
+ "sources": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7725288/",
+  "https://www.su.se/english/news/articles/2022-02-07-how-to-succeed-in-keeping-your-new-years-resolution"
+ ],
+ "nota": "Oscarsson, Carlbring, Andersson y Rozental, PLOS ONE 2020: N=1,066 (1,062 analizados), Suecia; éxito al año: metas de aproximación 58.9 % vs evitación 47.1 %; 55 % de quienes respondieron se consideró exitoso. U. de Estocolmo: ejemplo «comer fruta varias veces al día» en lugar de dejar los dulces. La explicación se presenta como «una explicación», no como causa probada.",
+ "post": "Si tu propósito empieza con «dejar de», tiene menos probabilidades de cumplirse.\n\nUn estudio de la Universidad de Estocolmo (PLOS ONE, 2020) siguió durante un año a 1,066 personas con sus propósitos de año nuevo. De quienes se propusieron hacer algo nuevo, 58.9 % lo seguía cumpliendo al año; de quienes querían dejar o evitar algo, 47.1 %. En total, 55 % de quienes respondieron dijo haberlo cumplido.\n\nUna explicación: «dejar de» no te dice qué hacer en su lugar. Por eso conviene escribirlo como algo que sí vas a hacer: en vez de «dejar los dulces», «comer fruta varias veces al día» (el ejemplo es de los propios investigadores).\n\n¿El tuyo empieza con «hacer» o con «dejar de»?\n\nFuentes: Oscarsson et al., PLOS ONE (2020); Universidad de Estocolmo. Voz generada con IA.\n\n#PropositosDeAñoNuevo #Habitos #Psicologia",
+ "redes_textos": {
+  "tiktok": "Si tu propósito empieza con «dejar de», tiene menos probabilidades de cumplirse: 59 % contra 47 % al año (estudio con 1,066 personas, U. de Estocolmo). Escríbelo con un verbo de hacer. #PropositosDeAñoNuevo #Habitos #Psicologia",
+  "youtube": {
+   "titulo": "Tu propósito de año nuevo falla más si empieza con «dejar de» #Shorts",
+   "descripcion": "Un estudio de la Universidad de Estocolmo siguió un año a 1,066 personas: 58.9 % de quienes se propusieron hacer algo nuevo lo cumplía, contra 47.1 % de quienes querían dejar algo. Cómo reescribir tu propósito.\n\nFuente: Oscarsson et al., PLOS ONE (2020). Voz generada con IA.\n\n#PropositosDeAñoNuevo #Habitos #Psicologia"
+  }
+ },
+ "scenes": [
+  {
+   "say": "Si tu propósito de año nuevo empieza con «dejar de»… tiene menos probabilidades de cumplirse.",
+   "fondo": [
+    "#1D1D1D",
+    "#3A2A20"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.4,
+     "t": "¿Empieza con\n«dejar de»?",
+     "x": 600,
+     "y": -1330,
+     "tam": 104,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    },
+    {
+     "k": "libreta",
+     "r": -0.2,
+     "x": 700,
+     "y": -800,
+     "esc": 0.85,
+     "items": [
+      {
+       "t": "Propósitos 2027",
+       "r": 0,
+       "dur": 0.5,
+       "c": "#17141A"
+      },
+      {
+       "t": "Dejar el celular",
+       "r": 0.3,
+       "dur": 0.8,
+       "tacha": {
+        "p": "menos",
+        "d": 0
+       }
+      },
+      {
+       "t": "Dejar los dulces",
+       "r": 0.9,
+       "dur": 0.8,
+       "tacha": {
+        "p": "cumplirse",
+        "d": 0
+       }
+      }
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "serio",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "menos",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "menos",
+     "d": -0.1
+    }
+   ]
+  },
+  {
+   "say": "Un estudio en Suecia siguió durante un año a más de mil personas.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "SUECIA",
+     "l": "UN AÑO DE SEGUIMIENTO",
+     "x": 700,
+     "y": -1250,
+     "w": 520,
+     "h": 190,
+     "tam": 90,
+     "tl": 24,
+     "c": "#2E4B8F",
+     "r": 0.1
+    },
+    {
+     "k": "numero",
+     "x": 760,
+     "y": -860,
+     "v": 1066,
+     "tam": 170,
+     "l": "PERSONAS",
+     "c": "#FF6D19",
+     "r": 0.6
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "mil",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.2
+    },
+    {
+     "k": "pop",
+     "p": "mil",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Oscarsson et al., PLOS ONE (2020) · U. de Estocolmo"
+  },
+  {
+   "say": "Quienes se propusieron hacer algo nuevo: casi cincuenta y nueve por ciento lo seguía cumpliendo.",
+   "fondo": [
+    "#F2F1EB",
+    "#DDEFE0"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "«HACER ALGO»",
+     "l": "META DE ACERCARSE",
+     "x": 700,
+     "y": -1250,
+     "w": 560,
+     "h": 180,
+     "tam": 80,
+     "tl": 24,
+     "c": "#2E8B57",
+     "r": 0
+    },
+    {
+     "k": "numero",
+     "x": 760,
+     "y": -860,
+     "v": 58.9,
+     "dec": 1,
+     "suf": " %",
+     "tam": 170,
+     "l": "LO CUMPLÍA AL AÑO",
+     "c": "#2E8B57",
+     "p": "cincuenta",
+     "d": -0.3
+    },
+    {
+     "k": "marcax",
+     "x": 930,
+     "y": -1060,
+     "tipo": "ok",
+     "p": "cumpliendo",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "feliz",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "cincuenta",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "cincuenta",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Oscarsson et al., PLOS ONE (2020) · U. de Estocolmo"
+  },
+  {
+   "say": "Quienes querían dejar de hacer algo: cuarenta y siete.",
+   "fondo": [
+    "#F2F1EB",
+    "#F6DAD4"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "«DEJAR DE»",
+     "l": "META DE EVITAR",
+     "x": 700,
+     "y": -1250,
+     "w": 560,
+     "h": 180,
+     "tam": 80,
+     "tl": 24,
+     "c": "#D8392B",
+     "r": 0
+    },
+    {
+     "k": "numero",
+     "x": 760,
+     "y": -860,
+     "v": 47.1,
+     "dec": 1,
+     "suf": " %",
+     "tam": 170,
+     "l": "LO CUMPLÍA AL AÑO",
+     "c": "#D8392B",
+     "r": 0.4
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "cuarenta",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "p": "cuarenta",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Oscarsson et al., PLOS ONE (2020) · U. de Estocolmo"
+  },
+  {
+   "say": "¿Por qué? Una explicación: «dejar de» no te dice qué hacer en su lugar.",
+   "fondo": [
+    "#FFE3C9",
+    "#FFB57F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0,
+     "t": "¿Y en su\nlugar, qué?",
+     "x": 600,
+     "y": -1300,
+     "tam": 104,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    },
+    {
+     "k": "sello",
+     "t": "HUECO",
+     "x": 720,
+     "y": -880,
+     "tam": 110,
+     "c": "#2E4B8F",
+     "p": "lugar",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "p": "lugar",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "golpe",
+     "p": "lugar",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Así que cámbialo. En vez de «dejar los dulces»: «comer fruta varias veces al día».",
+   "fondo": [
+    "#FFF3E2",
+    "#9FCF55"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "libreta",
+     "r": 0,
+     "x": 700,
+     "y": -820,
+     "esc": 0.9,
+     "items": [
+      {
+       "t": "Propósitos 2027",
+       "r": 0,
+       "dur": 0.4,
+       "c": "#17141A"
+      },
+      {
+       "t": "Dejar los dulces",
+       "r": 0.2,
+       "dur": 0.6,
+       "tacha": {
+        "p": "comer",
+        "d": -0.3
+       }
+      },
+      {
+       "t": "Comer fruta\nvarias veces\nal día",
+       "p": "comer",
+       "d": 0,
+       "dur": 1.4,
+       "c": "#2E8B57"
+      }
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "feliz",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "comer",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "comer",
+     "d": 0
+    }
+   ],
+   "fuente": "Ejemplo de los investigadores (U. de Estocolmo)"
+  },
+  {
+   "say": "Y ojo: al año, cincuenta y cinco por ciento dijo haberlo cumplido.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "numero",
+     "x": 800,
+     "y": -1000,
+     "v": 55,
+     "suf": " %",
+     "tam": 180,
+     "l": "DIJO CUMPLIRLO",
+     "c": "#FF6D19",
+     "r": 0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "feliz",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "cincuenta",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "cincuenta",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Oscarsson et al., PLOS ONE (2020) · U. de Estocolmo"
+  },
+  {
+   "say": "Escríbelo con un verbo de hacer. ¿El tuyo empieza con «hacer»… o con «dejar de»?",
+   "fondo": [
+    "#FFE3C9",
+    "#FF6D19"
+   ],
+   "x": 200,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0,
+     "t": "Empieza con\nun verbo.",
+     "x": 600,
+     "y": -1310,
+     "tam": 100,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1
+    },
+    {
+     "k": "marcax",
+     "x": 640,
+     "y": -900,
+     "tipo": "ok",
+     "r": 0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "enfasis",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "tuyo",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "tuyo",
+     "d": 0
+    }
+   ],
+   "marca": true,
+   "rayos": true
+  }
+ ]
+}

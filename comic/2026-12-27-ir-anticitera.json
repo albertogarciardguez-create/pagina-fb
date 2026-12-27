@@ -1,0 +1,880 @@
+{
+ "id": "2026-12-27-ir-anticitera",
+ "titulo": "El mecanismo de Anticitera: una computadora de hace más de 2,000 años",
+ "categoria": "Historias que parecen inventadas",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+8%",
+ "edge_tono": "-6Hz",
+ "cola": 1.4,
+ "hashtags": [
+  "#Historia",
+  "#Ciencia",
+  "#Misterios"
+ ],
+ "sources": [
+  "https://ui.adsabs.harvard.edu/abs/2006Natur.444..587F/abstract",
+  "https://www.cse.buffalo.edu/faculty/rapaport/Papers/Papers.by.Others/ComprHist/freethetal06-antikythera.pdf",
+  "https://www.scientificamerican.com/article/antikythera-mechanism-eclipse-olympics/",
+  "https://www.scientificamerican.com/article/decoding-an-ancient-computer/"
+ ],
+ "nota": "Freeth et al., Nature 444 (30 nov 2006): hallado en 1901 en un naufragio romano cerca de Anticitera; 82 fragmentos (Museo Arqueológico Nacional de Atenas); 30 engranes identificados (27 en el fragmento A); tomografía de rayos X de microfoco (X-Tek); construido 150–100 a. C.; naufragio ~80–60 a. C.; Sol y Luna en el zodíaco, fases lunares, calendario lunisolar, predicción de eclipses (Saros), anomalía lunar de Hiparco con clavija y ranura. Scientific American: buzos de esponjas en 1901; eclipses (dial de 223 divisiones, Saros 18 años) y Juegos Panhelénicos/Olímpicos en ciclo de 4 años (Nature 2008); lo llama computadora antigua. Se evita la fecha exacta del primer engrane visto (1902) y la afirmación de «mil años sin nada parecido» por no estar verificada en lo leído.",
+ "post": "Este bulto verde es una computadora de hace más de 2,000 años.\n\nEn 1901, unos buzos que buscaban esponjas encontraron un naufragio antiguo junto a la isla griega de Anticitera. Entre lo que sacaron venía un bulto de bronce corroído; hoy se conservan 82 fragmentos. Al verlo de cerca tenía dientes de engranes.\n\nCon tomografía de rayos X, un equipo contó 30 engranes (Nature, 2006). Al girarlo, mostraba dónde estaban el Sol y la Luna y las fases de la Luna; imitaba que la Luna va más rápido en unas partes de su órbita con un mecanismo de clavija y ranura; predecía eclipses y marcaba el ciclo de cuatro años de los Juegos Olímpicos (Nature, 2008). Se construyó entre el 150 y el 100 antes de Cristo.\n\n¿Lo sabías: sí o no?\n\nFuentes: Freeth et al., Nature (2006 y 2008); Scientific American. Animación ilustrativa. Voz generada con IA.\n\n#Historia #Ciencia #Misterios",
+ "redes_textos": {
+  "tiktok": "Un bulto de bronce sacado del mar en 1901 resultó ser una computadora de hace más de 2,000 años: 30 engranes, predecía eclipses y marcaba los Juegos Olímpicos. #Historia #Ciencia #Misterios",
+  "youtube": {
+   "titulo": "La computadora de hace 2,000 años que salió del mar #Shorts",
+   "descripcion": "El mecanismo de Anticitera: hallado en 1901 en un naufragio griego, 82 fragmentos y 30 engranes vistos con rayos X. Mostraba el Sol y la Luna, predecía eclipses y marcaba los Juegos Olímpicos.\n\nFuentes: Freeth et al., Nature (2006, 2008); Scientific American. Voz generada con IA.\n\n#Historia #Ciencia #Misterios"
+  }
+ },
+ "scenes": [
+  {
+   "say": "Este bulto verde… es una computadora de hace más de dos mil años.",
+   "fondo": [
+    "#13201A",
+    "#24382C"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.4,
+     "t": "Una computadora\nde hace 2,000 años.",
+     "x": 560,
+     "y": -1330,
+     "tam": 96,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    },
+    {
+     "k": "anticitera",
+     "r": -0.3,
+     "x": 740,
+     "y": -820,
+     "esc": 0.9,
+     "limpio": {
+      "p": "computadora",
+      "d": 0.2
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "serio",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "p": "computadora",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "computadora",
+     "d": -0.1
+    }
+   ],
+   "fuente": "Recreación ilustrativa"
+  },
+  {
+   "say": "En mil novecientos uno, unos buzos que buscaban esponjas encontraron un naufragio antiguo junto a la isla griega de Anticitera.",
+   "fondo": [
+    "#0B1A2E",
+    "#123456"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "mar",
+     "r": 0,
+     "x": 690,
+     "y": -820,
+     "w": 680,
+     "h": 820,
+     "mics": [],
+     "cielo": "#BFE3F2",
+     "t": "ANTICITERA, GRECIA · 1901"
+    },
+    {
+     "k": "anticitera",
+     "p": "naufragio",
+     "d": 0,
+     "x": 720,
+     "y": -560,
+     "esc": 0.32
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "naufragio",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "r": 0.2
+    },
+    {
+     "k": "pop",
+     "p": "naufragio",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Freeth et al., Nature (2006)"
+  },
+  {
+   "say": "Entre lo que sacaron venía este bulto de bronce, corroído y partido. Hoy se conservan ochenta y dos fragmentos.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "anticitera",
+     "r": 0,
+     "x": 700,
+     "y": -1080,
+     "esc": 0.7
+    },
+    {
+     "k": "numero",
+     "x": 740,
+     "y": -640,
+     "v": 82,
+     "tam": 180,
+     "l": "FRAGMENTOS",
+     "c": "#FF6D19",
+     "p": "ochenta",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "ochenta",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "ochenta",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Freeth et al., Nature (2006)"
+  },
+  {
+   "say": "Pero al mirarlo de cerca había algo que no cuadraba: dientes. Engranes.",
+   "fondo": [
+    "#13201A",
+    "#24382C"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "anticitera",
+     "r": 0,
+     "x": 700,
+     "y": -900,
+     "esc": 0.95,
+     "escanea": {
+      "p": "dientes",
+      "d": -0.2
+     }
+    },
+    {
+     "k": "sello",
+     "t": "¿ENGRANES?",
+     "x": 720,
+     "y": -1300,
+     "tam": 90,
+     "c": "#D8392B",
+     "p": "Engranes",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "p": "dientes",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "p": "dientes",
+     "d": 0
+    },
+    {
+     "k": "golpe",
+     "p": "Engranes",
+     "d": 0
+    }
+   ],
+   "fuente": "Recreación ilustrativa"
+  },
+  {
+   "say": "Engranes… en la Grecia antigua. Durante décadas fue un rompecabezas.",
+   "fondo": [
+    "#FFE3C9",
+    "#FFB57F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0,
+     "t": "¿Engranes\nen la Grecia antigua?",
+     "x": 560,
+     "y": -1320,
+     "tam": 90,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    },
+    {
+     "k": "sello",
+     "t": "ROMPECABEZAS",
+     "x": 720,
+     "y": -850,
+     "tam": 80,
+     "c": "#2E4B8F",
+     "p": "rompecabezas",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "encoge",
+     "cara": "duda",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre",
+     "cara": "serio",
+     "yaw": 0.8,
+     "p": "décadas",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ]
+  },
+  {
+   "say": "Pero lo que nadie esperaba estaba adentro. Con tomografía de rayos X, un equipo lo vio por dentro… y contó treinta engranes.",
+   "fondo": [
+    "#0D1A2B",
+    "#1E2A5A"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "anticitera",
+     "r": 0,
+     "x": 700,
+     "y": -1040,
+     "esc": 0.8,
+     "escanea": {
+      "p": "tomografía",
+      "d": 0
+     }
+    },
+    {
+     "k": "numero",
+     "x": 740,
+     "y": -560,
+     "v": 30,
+     "tam": 180,
+     "l": "ENGRANES",
+     "c": "#FF6D19",
+     "p": "treinta",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "treinta",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "treinta",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Freeth et al., Nature (2006)"
+  },
+  {
+   "say": "Era una calculadora del cielo: al girarla, mostraba dónde estaban el Sol y la Luna… y las fases de la Luna.",
+   "fondo": [
+    "#F2F1EB",
+    "#F2D9A0"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "anticitera",
+     "r": 0,
+     "x": 700,
+     "y": -1040,
+     "esc": 0.8,
+     "limpio": {
+      "r": 0
+     },
+     "gira": true
+    },
+    {
+     "k": "cartel",
+     "t": "SOL · LUNA · FASES",
+     "l": "POSICIÓN EN EL CIELO",
+     "x": 700,
+     "y": -580,
+     "w": 600,
+     "h": 170,
+     "tam": 70,
+     "tl": 22,
+     "c": "#2E4B8F",
+     "p": "Sol",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "feliz",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "calculadora",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "Sol",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Freeth et al., Nature (2006)"
+  },
+  {
+   "say": "Hasta imitaba que la Luna a veces va más rápido y a veces más lento, con un truco de clavija y ranura.",
+   "fondo": [
+    "#F2F1EB",
+    "#F2D9A0"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "anticitera",
+     "r": 0,
+     "x": 700,
+     "y": -1040,
+     "esc": 0.8,
+     "limpio": {
+      "r": 0
+     },
+     "gira": true
+    },
+    {
+     "k": "cartel",
+     "t": "CLAVIJA Y RANURA",
+     "l": "LA LUNA NO VA PAREJO",
+     "x": 700,
+     "y": -580,
+     "w": 600,
+     "h": 170,
+     "tam": 70,
+     "tl": 22,
+     "c": "#FF6D19",
+     "p": "clavija",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "sorpresa",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "rápido",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "clavija",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Freeth et al., Nature (2006)"
+  },
+  {
+   "say": "Y lo más increíble: predecía eclipses.",
+   "fondo": [
+    "#05070D",
+    "#0D1A2B"
+   ],
+   "x": -700,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "eclipse",
+     "r": 0,
+     "x": 540,
+     "y": -900,
+     "esc": 1.25,
+     "cubre": {
+      "r": 0.4
+     },
+     "l": "CICLO DE SAROS · 18 AÑOS",
+     "lc": "#FFFFFF"
+    },
+    {
+     "k": "sello",
+     "t": "PREDECÍA\nECLIPSES",
+     "x": 760,
+     "y": -1360,
+     "tam": 80,
+     "c": "#D8392B",
+     "p": "eclipses",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "golpe",
+     "p": "eclipses",
+     "d": 0
+    },
+    {
+     "k": "tambor",
+     "p": "increíble",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Scientific American · Freeth et al., Nature (2006 y 2008)",
+   "gap": 0.7
+  },
+  {
+   "say": "Y marcaba cada cuánto tocaban los Juegos Olímpicos.",
+   "fondo": [
+    "#FFF3E2",
+    "#F8C53A"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "JUEGOS OLÍMPICOS",
+     "l": "CICLO DE 4 AÑOS",
+     "x": 700,
+     "y": -1150,
+     "w": 620,
+     "h": 200,
+     "tam": 78,
+     "tl": 26,
+     "c": "#2E8B57",
+     "r": 0.1
+    },
+    {
+     "k": "numero",
+     "x": 740,
+     "y": -700,
+     "v": 4,
+     "tam": 200,
+     "l": "AÑOS",
+     "c": "#FF6D19",
+     "p": "Olímpicos",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "sorpresa",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "Olímpicos",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "Olímpicos",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Scientific American · Freeth et al., Nature (2008)"
+  },
+  {
+   "say": "Lo hicieron entre el año ciento cincuenta y el cien antes de Cristo. Sin electricidad: solo bronce… y astronomía.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0,
+     "t": "150–100\nantes de Cristo.",
+     "x": 560,
+     "y": -1320,
+     "tam": 100,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    },
+    {
+     "k": "anticitera",
+     "r": 0.2,
+     "x": 700,
+     "y": -800,
+     "esc": 0.75,
+     "limpio": {
+      "r": 0
+     },
+     "gira": true,
+     "l": "SOLO BRONCE"
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "bronce",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "bronce",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Freeth et al., Nature (2006)"
+  },
+  {
+   "say": "Lo que parece magia casi siempre es alguien que entendió algo antes que los demás. Sígueme: cada noche, una historia real que parece inventada.",
+   "fondo": [
+    "#FFE3C9",
+    "#FF6D19"
+   ],
+   "x": 200,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0,
+     "t": "No era magia.\nEra astronomía.",
+     "x": 580,
+     "y": -1320,
+     "tam": 92,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1
+    },
+    {
+     "k": "anticitera",
+     "r": 0.3,
+     "x": 700,
+     "y": -860,
+     "esc": 0.6,
+     "limpio": {
+      "r": 0
+     },
+     "gira": true
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "enfasis",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "Sígueme",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "Sígueme",
+     "d": 0
+    }
+   ],
+   "marca": true,
+   "rayos": true
+  }
+ ]
+}

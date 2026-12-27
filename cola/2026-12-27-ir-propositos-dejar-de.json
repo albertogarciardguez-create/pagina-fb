@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-27-ir-propositos-dejar-de",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-27-ir-propositos-dejar-de.json",
+ "hora": "2026-12-27 12:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Psicología de todos los días",
+ "modelo": "C",
+ "tema": "Propósitos de año nuevo: los de «dejar de» se cumplen menos (58.9 % vs 47.1 %, Oscarsson et al. 2020)",
+ "titulo": "Tu propósito de año nuevo falla más si empieza con «dejar de» #Shorts",
+ "texto": "Si tu propósito empieza con «dejar de», tiene menos probabilidades de cumplirse.\n\nUn estudio de la Universidad de Estocolmo (PLOS ONE, 2020) siguió durante un año a 1,066 personas con sus propósitos de año nuevo. De quienes se propusieron hacer algo nuevo, 58.9 % lo seguía cumpliendo al año; de quienes querían dejar o evitar algo, 47.1 %. En total, 55 % de quienes respondieron dijo haberlo cumplido.\n\nUna explicación: «dejar de» no te dice qué hacer en su lugar. Por eso conviene escribirlo como algo que sí vas a hacer: en vez de «dejar los dulces», «comer fruta varias veces al día» (el ejemplo es de los propios investigadores).\n\n¿El tuyo empieza con «hacer» o con «dejar de»?\n\nFuentes: Oscarsson et al., PLOS ONE (2020); Universidad de Estocolmo. Voz generada con IA.\n\n#PropositosDeAñoNuevo #Habitos #Psicologia",
+ "redes_textos": {
+  "tiktok": "Si tu propósito empieza con «dejar de», tiene menos probabilidades de cumplirse: 59 % contra 47 % al año (estudio con 1,066 personas, U. de Estocolmo). Escríbelo con un verbo de hacer. #PropositosDeAñoNuevo #Habitos #Psicologia",
+  "youtube": {
+   "titulo": "Tu propósito de año nuevo falla más si empieza con «dejar de» #Shorts",
+   "descripcion": "Un estudio de la Universidad de Estocolmo siguió un año a 1,066 personas: 58.9 % de quienes se propusieron hacer algo nuevo lo cumplía, contra 47.1 % de quienes querían dejar algo. Cómo reescribir tu propósito.\n\nFuente: Oscarsson et al., PLOS ONE (2020). Voz generada con IA.\n\n#PropositosDeAñoNuevo #Habitos #Psicologia"
+  }
+ },
+ "gancho": "Si tu propósito de año nuevo empieza con «dejar de»… tiene menos probabilidades de cumplirse.",
+ "duracion_s": 40,
+ "estilo": "presentadora Dalia; libreta con renglones tachados y reescritos, contadores verde/rojo",
+ "costo": "$0 de generación",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 16,
+  "originalidad": 13,
+  "valor": 15,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 89,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "modelo C de 40 s con presentadora; tema de temporada (fin de año)",
+ "solo_render": true
+}

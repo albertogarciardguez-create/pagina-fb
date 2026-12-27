@@ -14,6 +14,7 @@ Escena: say; fondo [papel, banda]; rayos; x (dónde se para, 540 = centro); cam 
   bosque (24 dic): bosque {cae, llega, centro, arriba (vista aérea en abanico), vacio, t, n}.
   espacio (25 dic): webb {plegado, parasol, alas, brilla, t}, galaxia {zoom, l, estrellas}, cohete {sube, carga}.
   océano, compras y mercado (26 dic): mar {w, h, mics, fuente, suena, iceberg {dx, rompe}, calamar, t}, onda {rapido, t, l}, frasco {cuantas, quita {a}, brilla, l, tapa}, verdura {tipo jitomate|calabacita|tomate|papa, p, flecha sube|baja, l}.
+  historia antigua (27 dic): anticitera {escanea, limpio, gira, l} (bulto corroído → rayos X → engranes de bronce que giran), eclipse {cubre, l}; libreta: cada renglón acepta tacha {<tiempo>} (raya roja).
   Sin presentador en una escena: "x": -700 (silencio con la escena clave: "gap" largo).
 Historia: "persona": "ella" = presentadora (úsala con es-MX-DaliaNeural); sin ese campo, el presentador de siempre.
 Tiempo: {"p": "palabra", "n": 2 (segunda vez), "d": ±s} = cuando dice esa palabra · {"r": s} = segundos desde el inicio de la escena.
