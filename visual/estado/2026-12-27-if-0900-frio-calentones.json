@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-27-if-0900-frio-calentones",
+ "archivo": "docs/tarjetas/2026-12-27-if-0900-frio-calentones.jpg",
+ "hora": "2026-12-27 09:00 (Ciudad Juárez)",
+ "utc": "2026-12-27T16:00:00Z",
+ "segmento": "Frontera al Día",
+ "plantilla": "servicio",
+ "origen_imagen": "sin foto (plantilla servicio/clima o arte dibujado en código)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122106352029591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 87,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://rafaganoticias.com/2026/12/26/emite-proteccion-civil-alerta-preventiva-por-bajas-temperaturas-juarez-llegara-a-los-0-grados",
+  "https://www.poetripiados.com/descendera-a-cero-grados-la-temperatura-en-juarez/"
+ ],
+ "error": null
+}
