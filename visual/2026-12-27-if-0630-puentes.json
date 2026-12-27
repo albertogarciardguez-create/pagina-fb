@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-27-if-0630-puentes",
+ "plantilla": "servicio",
+ "segmento": "06:30 La Línea",
+ "seccion": "La Línea",
+ "lugar": "Juárez–El Paso",
+ "titulo": "Paso del Norte, <em>5 minutos</em>; Ysleta Ready, 55",
+ "bajada": "Esperas para entrar a El Paso en autos. Lecturas de CBP publicadas a las 5:45 a. m.",
+ "indicadores": [
+  {"t": "Paso del Norte · general (1)", "v": "5 min", "color": "verde"},
+  {"t": "Américas · general (1)", "v": "30 min", "color": "rojo"},
+  {"t": "Américas · Ready Lane (4)", "v": "25 min", "color": "rojo"},
+  {"t": "Ysleta · Ready Lane (3)", "v": "55 min", "color": "rojo"},
+  {"t": "Ysleta · SENTRI (5)", "v": "5 min", "color": "verde"}
+ ],
+ "actualizado": "27 dic · lectura 5:45 a. m.",
+ "fuente": "Fuente: CBP (bwt.cbp.gov)",
+ "post": "Paso del Norte, 5 minutos; Ysleta Ready Lane, 55\n\nEsto reportó la Oficina de Aduanas y Protección Fronteriza (CBP) en las lecturas publicadas a las 5:45 a. m. de hoy, domingo 27 de diciembre, para entrar a El Paso:\n\nPaso del Norte (Santa Fe): autos general 5 min (1 carril), Ready Lane 3 min, SENTRI 1 min; peatones general 1 min.\nCórdova–Américas: autos general 30 min (1 carril), Ready Lane 25 min (4 carriles); peatones general 5 min.\nYsleta–Zaragoza: autos Ready Lane 55 min (3 carriles), SENTRI 5 min (5 carriles); carril general cerrado; peatones 5 min.\nStanton (Lerdo): solo SENTRI, 1 min.\n\nLos tiempos cambian rápido en el regreso de las fiestas: revisa la lectura en vivo antes de salir.\n\n¿Por cuál puente vas a cruzar hoy?\n\nFuentes:\nCBP, Paso del Norte: https://bwt.cbp.gov/api/bwtrss/rssbyportnum/HTML/ALL/240202\nCBP, Puente de las Américas: https://bwt.cbp.gov/api/bwtrss/rssbyportnum/HTML/ALL/240201\nCBP, Ysleta: https://bwt.cbp.gov/api/bwtrss/rssbyportnum/HTML/ALL/240203\nCBP, Stanton: https://bwt.cbp.gov/api/bwtrss/rssbyportnum/HTML/ALL/240204",
+ "hashtags": ["#ImpulsoFronterizo", "#PuentesJuárez", "#CiudadJuárez", "#ElPaso"],
+ "sources": ["https://bwt.cbp.gov/api/bwtrss/rssbyportnum/HTML/ALL/240202", "https://bwt.cbp.gov/api/bwtrss/rssbyportnum/HTML/ALL/240201", "https://bwt.cbp.gov/api/bwtrss/rssbyportnum/HTML/ALL/240203", "https://bwt.cbp.gov/api/bwtrss/rssbyportnum/HTML/ALL/240204"],
+ "puntaje": {"veracidad": 24, "diseno": 17, "originalidad": 12, "relevancia": 15, "titular": 9, "interaccion": 7, "marca": 5, "total": 89}
+}
