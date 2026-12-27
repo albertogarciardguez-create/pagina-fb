@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-27-sf4-1600-res-palace-arsenal",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-27-sf4-1600-res-palace-arsenal.json",
+ "hora": "2026-12-27 16:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen resultado",
+ "serie": "Resultados",
+ "tema": "Palace 1-1 Arsenal; Arsenal 38, City 34",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 88,
+  "gancho": 17,
+  "actualidad": 19,
+  "exactitud": 15,
+  "valor_informativo": 14,
+  "conversacion": 9,
+  "visual": 8,
+  "monetizable": 6
+ },
+ "costo": "$0"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-27-sf4-1630-res-united-forest",
+ "plantilla": "resultado",
+ "liga": "PREMIER LEAGUE · JORNADA 17",
+ "local": "MAN UNITED",
+ "visita": "NOTT. FOREST",
+ "cl": "#DA291C",
+ "cv": "#F2F1EB",
+ "gl": 2,
+ "gv": 0,
+ "estado": "FINAL",
+ "autores": {
+  "l": [
+   "Tielemans 47'",
+   "Rashford"
+  ],
+  "v": []
+ },
+ "nota": "El United llega a 14 puntos, <em>sale del descenso</em> y ya es 17.º",
+ "fuente": "Fuentes: ESPN · La Razón · beIN Sports",
+ "actualizado": "27 dic · 4:30 p. m.",
+ "post": "FINAL: Manchester United 2-0 Nottingham Forest.\n\nTodo pasó al arranque del segundo tiempo: Tielemans abrió al 47' y Marcus Rashford hizo el segundo minutos después. El United llega a 14 puntos y sale del último lugar: ahora es 17.º, fuera del descenso.\n\n¿Este triunfo cambia la temporada del United?",
+ "hashtags": [
+  "#PremierLeague",
+  "#ManchesterUnited",
+  "#Rashford",
+  "#NottinghamForest"
+ ],
+ "sources": [
+  "https://www.espn.com/soccer/report/_/gameId/401879195",
+  "https://www.razon.com.mx/deportes/2026/12/27/manchester-united-vence-al-nottingham-forest-y-mauricio-pochettino-suma-su-2da-victoria-en-9-juegos/",
+  "https://www.beinsports.com/en-us/soccer/premier-league/articles/all-goals-manchester-united-vs-nottingham-forest-premier-league-2026-12-27"
+ ]
+}

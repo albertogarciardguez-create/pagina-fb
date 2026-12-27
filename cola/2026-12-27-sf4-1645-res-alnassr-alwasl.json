@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-27-sf4-1645-res-alnassr-alwasl",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-27-sf4-1645-res-alnassr-alwasl.json",
+ "hora": "2026-12-27 16:45",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen resultado",
+ "serie": "Resultados",
+ "tema": "Al Nassr 1-2 Al Wasl sin Cristiano (Champions de Asia)",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 86,
+  "gancho": 17,
+  "actualidad": 18,
+  "exactitud": 15,
+  "valor_informativo": 13,
+  "conversacion": 9,
+  "visual": 8,
+  "monetizable": 6
+ },
+ "costo": "$0"
+}
