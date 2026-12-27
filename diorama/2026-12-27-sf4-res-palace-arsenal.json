@@ -1,0 +1,242 @@
+{
+ "id": "2026-12-27-sf4-res-palace-arsenal",
+ "titulo": "SF 4.0 · Palace 1-1 Arsenal: el líder deja dos puntos",
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "liga": "PREMIER LEAGUE",
+ "colores": [
+  "#1B458F",
+  "#EF0107"
+ ],
+ "nota": "Verificado 27 dic: 1-1 final; Havertz 71' (pase de Ødegaard, revisado por el VAR), Disasi 80' de cabeza tras tiro libre de Kamada (cpfc.co.uk, Sky Sports, Futbol Centroamérica, El Folio, Claro Sports); sin expulsiones; Arsenal 9 tiros (Sky + cpfc); Arsenal 38, City 34, ventaja de 4 (Sky 'four points ahead' + El Folio 38-34); Palace penúltimo antes del partido (Football Web Pages 26 dic, 19.º con 12) ; Fulham vs Arsenal mié 30 (NBC + El Folio). Posesión 67 % solo en cpfc: no se usa.",
+ "scenes": [
+  {
+   "say": "¡El Arsenal se deja empatar en Selhurst Park!",
+   "mus": "deportivo",
+   "resalta": [
+    "arsenal",
+    "empatar"
+   ],
+   "chip": {
+    "t": "PREMIER LEAGUE · JORNADA 17",
+    "r": 0
+   },
+   "graf": [
+    {
+     "k": "marcador",
+     "local": "CRYSTAL PALACE",
+     "visita": "ARSENAL",
+     "cl": "#1B458F",
+     "cv": "#EF0107",
+     "gl": 1,
+     "gv": 1,
+     "min": "FINAL",
+     "autores": {
+      "l": [
+       "Disasi 80'"
+      ],
+      "v": [
+       "Havertz 71'"
+      ]
+     },
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "golpes": [
+    {
+     "r": 0.05
+    }
+   ],
+   "fuente": "Fuentes: Palace · Sky Sports"
+  },
+  {
+   "say": "El líder visitaba al Crystal Palace, que llegaba en el penúltimo lugar.",
+   "mus": "deportivo",
+   "resalta": [
+    "líder",
+    "penúltimo"
+   ],
+   "graf": [
+    {
+     "k": "titular",
+     "t": "CRYSTAL PALACE 1\nARSENAL 1",
+     "hl": [
+      1
+     ],
+     "sub": "JORNADA 17 · SELHURST PARK",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuente: Football Web Pages"
+  },
+  {
+   "say": "Kai Havertz abrió el marcador al setenta y uno, con pase de Ødegaard.",
+   "mus": "deportivo",
+   "resalta": [
+    "havertz",
+    "ødegaard"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "LOS GOLES",
+     "items": [
+      {
+       "a": "71'",
+       "t": "HAVERTZ · ARSENAL",
+       "c": "#EF0107"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.2
+    }
+   ],
+   "fuente": "Fuentes: Palace · Sky · Claro Sports"
+  },
+  {
+   "say": "Pero al ochenta, Axel Disasi empató de cabeza, tras un tiro libre de Kamada.",
+   "mus": "deportivo",
+   "resalta": [
+    "disasi",
+    "cabeza"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "LOS GOLES",
+     "items": [
+      {
+       "a": "71'",
+       "t": "HAVERTZ · ARSENAL",
+       "c": "#EF0107"
+      },
+      {
+       "a": "80'",
+       "t": "DISASI · PALACE",
+       "c": "#1B458F"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.3
+    }
+   ],
+   "fuente": "Fuentes: Palace · Sky · Claro Sports"
+  },
+  {
+   "say": "El Arsenal tuvo la pelota, pero solo hizo nueve tiros.",
+   "mus": "deportivo",
+   "resalta": [
+    "nueve",
+    "tiros"
+   ],
+   "graf": [
+    {
+     "k": "dato",
+     "n": "9",
+     "l": "TIROS DEL ARSENAL EN 90 MINUTOS",
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "fuente": "Fuentes: Palace · Sky Sports"
+  },
+  {
+   "say": "Llega a treinta y ocho puntos, y su ventaja sobre el City baja a cuatro.",
+   "mus": "deportivo",
+   "resalta": [
+    "treinta",
+    "cuatro"
+   ],
+   "graf": [
+    {
+     "k": "tabla",
+     "titulo": "ARRIBA DE LA PREMIER",
+     "filas": [
+      {
+       "pos": 1,
+       "t": "ARSENAL · 17 PJ",
+       "pts": 38,
+       "hl": true,
+       "c": "#EF0107"
+      },
+      {
+       "pos": 2,
+       "t": "MAN CITY · 17 PJ",
+       "pts": 34,
+       "c": "#6CABDD"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: Sky Sports · El Folio"
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Al Arsenal le alcanza para ser campeón? ¡Te leo en los comentarios!",
+   "mus": "deportivo",
+   "q": [
+    "¿AL ARSENAL LE ALCANZA",
+    "PARA SER CAMPEÓN?"
+   ],
+   "opts": [
+    "SÍ, ES CAMPEÓN",
+    "NO, LO ALCANZAN"
+   ]
+  }
+ ],
+ "post": "FINAL: Crystal Palace 1-1 Arsenal.\n\nHavertz abrió al 71' con pase de Ødegaard y Disasi empató de cabeza al 80'. El líder llega a 38 puntos y su ventaja sobre el City baja a 4. El miércoles visita al Fulham.\n\n¿Al Arsenal le alcanza para ser campeón?",
+ "hashtags": [
+  "#PremierLeague",
+  "#Arsenal",
+  "#CrystalPalace",
+  "#Havertz"
+ ],
+ "redes_textos": {
+  "tiktok": "Palace 1-1 Arsenal ⚽ Havertz al 71', Disasi empató al 80'. La ventaja sobre el City baja a 4. ¿Le alcanza para ser campeón? #premierleague #arsenal #havertz #futbol",
+  "youtube": {
+   "titulo": "Palace 1-1 Arsenal: el líder deja dos puntos y el City se acerca #Shorts",
+   "descripcion": "Havertz y Disasi en Selhurst Park. Arsenal 38, City 34.\n#PremierLeague #Arsenal"
+  }
+ },
+ "sources": [
+  "https://www.cpfc.co.uk/match/2645357/men/premier-league/2026-27/crystal-palace-vs-arsenal-2026-12-27/",
+  "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606",
+  "https://futbolcentroamerica.com/noticias/crystal-palace-rescato-un-empate-ante-arsenal-con-gol-de-axel-disasi-en-la-premier-league-auE5k7J0M5k2",
+  "https://elfolio.es/crystal-palace-arsenal/",
+  "https://www.clarosports.com/futbol/premier-league/crystal-palace-vs-arsenal-en-vivo-la-premier-league-2026-resultado-y-goles-de-la-jornada-17/",
+  "https://www.nbcsports.com/soccer/live/crystal-palace-vs-arsenal-live-updates-score-goals-highlights-stats-2026-december-27",
+  "https://www.footballwebpages.co.uk/premier-league/20261227"
+ ]
+}
