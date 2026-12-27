@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-27-if-0700-clima",
+ "plantilla": "clima",
+ "segmento": "07:00 El Clima de Hoy",
+ "seccion": "El Clima de Hoy",
+ "lugar": "Juárez–El Paso",
+ "clima": {
+  "cielo": "amanecer",
+  "etiqueta": "Domingo 27 de diciembre",
+  "ciudad": "Ciudad Juárez",
+  "temp": 2,
+  "estado": "Despejado  ·  36 °F",
+  "max": 16,
+  "min": 1,
+  "hora_dato": "6:00 a. m.",
+  "f": false,
+  "horas_titulo": "Pronóstico de Meteored (°C)",
+  "horas": [
+   {"h": "7 am", "t": 2, "i": "sol"},
+   {"h": "9 am", "t": 3, "i": "sol"},
+   {"h": "10 am", "t": 5, "i": "sol"},
+   {"h": "12 pm", "t": 11, "i": "sol"},
+   {"h": "Máx.", "t": 16, "i": "sol"}
+  ]
+ },
+ "titulo": "Domingo <em>despejado</em>: de 2 °C a cerca de 16 °C",
+ "fuente": "Fuente: Meteored · meteoblue",
+ "actualizado": "27 dic · 6:00 a. m.",
+ "post": "Domingo despejado: de 2 °C al amanecer a cerca de 16 °C\n\nA las 6:00 a. m. de hoy, Meteored marcaba 2 °C en Ciudad Juárez, con cielo despejado y una sensación térmica de -3 °C. Su pronóstico para hoy: soleado, con máxima de 16 °C y mínima de 1 °C; hacia el mediodía, alrededor de 11 °C.\n\nEl modelo de meteoblue para El Paso coincide: cielo despejado toda la mañana, sin lluvia, de 35–37 °F (unos 2 °C) al amanecer a 58 °F (unos 14 °C) a la 1 de la tarde. Son pronósticos de modelos; la máxima puede variar uno o dos grados.\n\nEsta mañana no pudimos consultar los avisos oficiales del Servicio Meteorológico Nacional (NWS) de El Paso, por eso no los incluimos.\n\nAbrígate temprano: el frío fuerte es antes de las 9.\n\n¿A qué hora empiezas a sentir que ya calentó el día?\n\nFuentes:\nMeteored, clima en Juárez: https://www.meteored.mx/clima_Juarez-America+Norte-Mexico-Chihuahua--1-70041.html\nmeteoblue, El Paso hoy: https://www.meteoblue.com/en/weather/today/el-paso_united-states_5520993",
+ "hashtags": ["#ImpulsoFronterizo", "#ClimaJuárez", "#CiudadJuárez", "#ElPaso"],
+ "sources": ["https://www.meteored.mx/clima_Juarez-America+Norte-Mexico-Chihuahua--1-70041.html", "https://www.meteoblue.com/en/weather/today/el-paso_united-states_5520993"],
+ "puntaje": {"veracidad": 21, "diseno": 17, "originalidad": 12, "relevancia": 15, "titular": 9, "interaccion": 6, "marca": 5, "total": 85}
+}
