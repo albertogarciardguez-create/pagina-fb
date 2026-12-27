@@ -1,0 +1,253 @@
+{
+ "id": "2026-12-27-sf4-clausura-2027-arranque",
+ "titulo": "SF 4.0 · Clausura 2027: arranca en 12 días; Juárez abre ante Cruz Azul",
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "liga": "LIGA MX · CLAUSURA 2027",
+ "colores": [
+  "#C4F52B",
+  "#F2F1EB"
+ ],
+ "nota": "Verificado 27 dic: J1 8–10 ene (TUDN, Excélsior, Plano Informativo/TV Azteca); Juárez vs Cruz Azul vie 8, 21:00 centro = 20:00 Juárez (Excélsior 21:00 HC/20:00 HL; TV Azteca 21:00). Horas en Juárez = centro −1. Toluca: Excélsior dice vs Querétaro (repetido) y TV Azteca vs Puebla → no se usa. Clásico Joven solo en Excélsior → no se usa. Clásicos Tapatío, Nacional, Regio y Capitalino y fechas de liguilla/final en TUDN y Excélsior.",
+ "scenes": [
+  {
+   "say": "Faltan doce días: el Clausura dos mil veintisiete arranca el viernes ocho de enero.",
+   "mus": "deportivo",
+   "resalta": [
+    "doce",
+    "días"
+   ],
+   "chip": {
+    "t": "LIGA MX · CLAUSURA 2027",
+    "r": 0
+   },
+   "graf": [
+    {
+     "k": "titular",
+     "t": "EL CLAUSURA\nARRANCA EN\n12 DÍAS",
+     "hl": [
+      2
+     ],
+     "sub": "JORNADA 1 · 8, 9 Y 10 DE ENERO",
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "golpes": [
+    {
+     "r": 0.05
+    }
+   ],
+   "fuente": "Fuentes: TUDN · Excélsior"
+  },
+  {
+   "say": "Y los Bravos abren en casa: el FC Juárez recibe a Cruz Azul el viernes, a las ocho de la noche, hora de Juárez.",
+   "mus": "deportivo",
+   "resalta": [
+    "juárez",
+    "cruz",
+    "azul"
+   ],
+   "colores": [
+    "#D2232A",
+    "#0047AB"
+   ],
+   "graf": [
+    {
+     "k": "titular",
+     "t": "JUÁREZ\nVS\nCRUZ AZUL",
+     "hl": [
+      0
+     ],
+     "sub": "VIERNES 8 · 20:00 (CD. JUÁREZ) · ESTADIO OLÍMPICO BENITO JUÁREZ",
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "fuente": "Fuentes: Excélsior · TV Azteca"
+  },
+  {
+   "say": "El viernes también juegan Atlante contra Querétaro y Atlas contra León.",
+   "mus": "deportivo",
+   "resalta": [
+    "viernes"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "VIERNES 8 · HORA CD. JUÁREZ",
+     "items": [
+      {
+       "a": "18:00",
+       "t": "ATLANTE vs QUERÉTARO",
+       "c": "#1F4E9C"
+      },
+      {
+       "a": "20:00",
+       "t": "ATLAS vs LEÓN",
+       "c": "#C8102E"
+      },
+      {
+       "a": "20:00",
+       "t": "JUÁREZ vs CRUZ AZUL",
+       "c": "#D2232A"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: Excélsior · TV Azteca"
+  },
+  {
+   "say": "El sábado: San Luis contra Pumas, Tigres contra Santos, América contra Necaxa… y Tijuana contra Chivas.",
+   "mus": "deportivo",
+   "resalta": [
+    "américa",
+    "chivas"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "SÁBADO 9 · HORA CD. JUÁREZ",
+     "items": [
+      {
+       "a": "16:00",
+       "t": "SAN LUIS vs PUMAS",
+       "c": "#C8102E"
+      },
+      {
+       "a": "18:00",
+       "t": "TIGRES vs SANTOS",
+       "c": "#FDB913"
+      },
+      {
+       "a": "18:00",
+       "t": "AMÉRICA vs NECAXA",
+       "c": "#FFD100"
+      },
+      {
+       "a": "20:00",
+       "t": "TIJUANA vs CHIVAS",
+       "c": "#CD1041"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: Excélsior · TV Azteca"
+  },
+  {
+   "say": "Apunta los clásicos: el Tapatío el veinte de marzo, el Nacional el diez de abril… y el Regio y el Capitalino, el veinticuatro de abril.",
+   "mus": "deportivo",
+   "resalta": [
+    "clásicos",
+    "nacional"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "LOS CLÁSICOS",
+     "items": [
+      {
+       "a": "20 MAR",
+       "t": "CHIVAS vs ATLAS",
+       "c": "#CD1041"
+      },
+      {
+       "a": "10 ABR",
+       "t": "CHIVAS vs AMÉRICA",
+       "c": "#FFD100"
+      },
+      {
+       "a": "24 ABR",
+       "t": "TIGRES vs MONTERREY",
+       "c": "#FDB913"
+      },
+      {
+       "a": "24 ABR",
+       "t": "AMÉRICA vs PUMAS",
+       "c": "#C5A24A"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: TUDN · Excélsior"
+  },
+  {
+   "say": "Y la gran final: ida el veintisiete y vuelta el treinta de mayo.",
+   "mus": "deportivo",
+   "resalta": [
+    "final",
+    "mayo"
+   ],
+   "graf": [
+    {
+     "k": "dato",
+     "n": "30",
+     "l": "DE MAYO · FINAL DE VUELTA",
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "fuente": "Fuentes: TUDN · Excélsior"
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Juárez le gana a Cruz Azul en el debut?",
+   "mus": "deportivo",
+   "q": [
+    "¿JUÁREZ LE GANA A",
+    "CRUZ AZUL EN EL DEBUT?"
+   ],
+   "opts": [
+    "SÍ, EN CASA",
+    "NO, GANA CRUZ AZUL"
+   ]
+  }
+ ],
+ "post": "⚽ Faltan 12 días: el Clausura 2027 de la Liga MX arranca el viernes 8 de enero.\n\nLos Bravos abren en casa: FC Juárez vs Cruz Azul, viernes 8 a las 20:00 (hora de Cd. Juárez), en el Estadio Olímpico Benito Juárez.\n\nClásicos: Tapatío 20 de marzo, Nacional 10 de abril, Regio y Capitalino 24 de abril. Final: 27 y 30 de mayo.\n\n¿Juárez le gana a Cruz Azul en el debut?",
+ "hashtags": [
+  "#LigaMX",
+  "#Clausura2027",
+  "#FCJuárez",
+  "#CruzAzul"
+ ],
+ "redes_textos": {
+  "tiktok": "Faltan 12 días para el Clausura 2027 ⚽ Juárez vs Cruz Azul abre el viernes 8 ¿Quién gana el debut? #ligamx #fcjuarez #cruzazul #clausura2027",
+  "youtube": {
+   "titulo": "Clausura 2027: Juárez vs Cruz Azul abre la Liga MX el 8 de enero #Shorts",
+   "descripcion": "Jornada 1, clásicos y fechas de la final del Clausura 2027.\n#LigaMX #Clausura2027"
+  }
+ },
+ "sources": [
+  "https://www.tudn.com/futbol/liga-mx/calendario-de-partidos-del-clausura-2027-de-liga-mx-fechas-del-nuevo-torneo",
+  "https://www.excelsior.com.mx/deportes/calendario-oficial-clausura-2027-liga-mx-fechas-jornadas",
+  "https://planoinformativo.com/planodeportivo/347777/clausura-2027-calendario-de-la-jornada-1-y-fechas-de-los-clasicos-de-la-liga-mx"
+ ]
+}

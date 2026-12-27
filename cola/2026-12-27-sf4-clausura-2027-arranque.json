@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-27-sf4-clausura-2027-arranque",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-27-sf4-clausura-2027-arranque.json",
+ "hora": "2026-12-27 14:00",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · video corto deportivo (tema mesa)",
+ "serie": "Actualidad",
+ "tema": "Clausura 2027 arranca en 12 días: J1 (Juárez vs Cruz Azul vie 8, 20:00), clásicos y final",
+ "objetivo": "alcance",
+ "calidad": {"total": 86, "gancho": 16, "actualidad": 16, "exactitud": 15, "valor_informativo": 14, "conversacion": 9, "visual": 9, "monetizable": 7},
+ "costo": "$0",
+ "experimento": "primer video SF 4.0 de Liga MX (calendario) con FC Juárez como gancho local; 43.1 s"
+}

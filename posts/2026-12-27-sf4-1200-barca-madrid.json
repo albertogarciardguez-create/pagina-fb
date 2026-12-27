@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-27-sf4-1200-barca-madrid",
+ "plantilla": "comparativa",
+ "liga": "LALIGA · ASÍ CIERRA 2026",
+ "titulo": "EL BARÇA SE VA AL PARÓN CON 8 DE VENTAJA",
+ "l": {"t": "BARCELONA", "c": "#A50044"},
+ "r": {"t": "REAL MADRID", "c": "#F2F1EB"},
+ "filas": [
+  {"label": "Lugar", "l": "1.º", "r": "2.º", "mejor": "l"},
+  {"label": "Puntos", "l": 51, "r": 43, "mejor": "l"},
+  {"label": "Ganados", "l": 17, "r": 14, "mejor": "l"},
+  {"label": "Empates", "l": 0, "r": 1},
+  {"label": "Derrotas", "l": 1, "r": 3, "mejor": "l"}
+ ],
+ "fuente": "Fuentes: FC Barcelona · LiveScore · O Povo · elDiario.es",
+ "actualizado": "27 dic · 6:45 a. m.",
+ "post": "LaLiga cierra 2026: el Barcelona es líder con 51 puntos de 54 posibles (17 ganados y 1 perdido en 18 partidos) y le saca 8 al Real Madrid (14 ganados, 1 empate y 3 derrotas).\n\nEl Barça vuelve el 2 de enero en casa del Espanyol.\n\n¿Al Madrid todavía le alcanza para pelear la Liga?",
+ "hashtags": ["#LaLiga", "#FCBarcelona", "#RealMadrid"],
+ "sources": [
+  "https://www.fcbarcelona.es/es/noticias/4627338/el-campeonato-de-invierno-un-buen-presagio",
+  "https://www.livescore.com/en/news/football/laliga/bara-hit-the-winter-break-eight-points-clear-with-a-club-milestone-in-reach-at-espanyol-sempre-bara/",
+  "https://www.opovo.com.br/noticias/mundo/2026/12/25/amp/barca-embalado-ameaca-real-madrid-com-mais-um-ano-sem-titulos.html",
+  "https://eldiario.es/spin/deportes/laliga-echa-cierre-2026-barcelona-record-real-madrid-ocho-puntos-pelea-descenso-abierta-pm_1_13752548.html"
+ ]
+}

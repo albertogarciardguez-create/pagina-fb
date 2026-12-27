@@ -1,0 +1,24 @@
+{
+ "id": "2026-12-27-sf4-0700-agenda-domingo",
+ "plantilla": "agenda",
+ "liga": "AGENDA · DOMINGO",
+ "fecha": "DOMINGO 27 DE DICIEMBRE",
+ "items": [
+  {"h": "7:00", "partido": "COVENTRY VS CHELSEA", "liga": "Premier League"},
+  {"h": "9:00", "partido": "AL NASSR VS AL WASL", "liga": "Champions de Asia · Cristiano"},
+  {"h": "9:30", "partido": "MAN UNITED VS FOREST", "liga": "Premier League"},
+  {"h": "12:00", "partido": "CRYSTAL PALACE VS ARSENAL", "liga": "Premier League"}
+ ],
+ "fuente": "Fuentes: Chelsea FC · SI · TV Azteca · Khel Now",
+ "actualizado": "27 dic · 6:45 a. m.",
+ "post": "📅 Domingo de fútbol (hora de Cd. Juárez):\n\n7:00 Coventry vs Chelsea (Premier)\n9:00 Al Nassr vs Al Wasl (Champions de Asia), con Cristiano a 8 goles de los 1,000\n9:30 Manchester United vs Nottingham Forest (Premier)\n12:00 Crystal Palace vs Arsenal (Premier)\n\nEl líder Arsenal cierra el día: si gana, se va a 6 puntos del City. ¿Cuál vas a ver?",
+ "hashtags": ["#PremierLeague", "#CristianoRonaldo", "#Arsenal", "#ManUnited"],
+ "sources": [
+  "https://www.chelseafc.com/en/news/article/chelseas-christmas-and-new-year-fixture-schedule-confirmed",
+  "https://www.footballwebpages.co.uk/premier-league/20261227",
+  "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule",
+  "https://www.tvazteca.com/aztecadeportes/futbol-internacional/al-nassr-vs-al-wasl-en-vivo-hora-para-ver-a-cristiano-ronaldo-en-la-liga-de-campeones-de-la-afc/",
+  "https://khelnow.com/football/al-nassr-vs-al-wasl-preview-afc-champions-league-elite-202612",
+  "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup"
+ ]
+}
