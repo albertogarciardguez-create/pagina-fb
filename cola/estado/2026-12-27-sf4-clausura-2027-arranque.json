@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1170148979263902",
+   "url": "https://www.facebook.com/325163200942174/videos/1170148979263902",
+   "programado": "2026-12-27 14:00",
+   "via": "windsor",
+   "fecha": "2026-12-27 06:22"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-27-sf4-clausura-2027-arranque.mp4",
- "actualizado": "2026-12-27 06:19"
+ "actualizado": "2026-12-27 06:22",
+ "estado": "completo"
 }
