@@ -1,0 +1,54 @@
+{
+ "fecha": "2026-12-27",
+ "zona": "America/Ciudad_Juarez (MST, UTC-7)",
+ "nota": "Hoy solo Premier League y la Champions de Asia de Cristiano entre los temas prioritarios (LaLiga vuelve el 2 ene; Liga MX Clausura 2027 arranca el 8 ene; Messi y la MLS en receso). Horas UK: 14:00, 16:30 y 19:00 (Chelsea FC, Football Web Pages; SI). Al Nassr: 19:00 Arabia (Khel Now) = 10:00 centro de México (TV Azteca) = 9:00 Juárez.",
+ "partidos": [
+  {
+   "hora": "07:00",
+   "local": "Coventry City",
+   "visita": "Chelsea",
+   "liga": "Premier League",
+   "prioridad": 2,
+   "fuentes": [
+    "https://www.chelseafc.com/en/news/article/chelseas-christmas-and-new-year-fixture-schedule-confirmed",
+    "https://www.footballwebpages.co.uk/premier-league/20261227"
+   ]
+  },
+  {
+   "hora": "09:00",
+   "local": "Al Nassr",
+   "visita": "Al Wasl",
+   "liga": "AFC Champions League Elite (Cristiano Ronaldo)",
+   "prioridad": 2,
+   "fuentes": [
+    "https://www.tvazteca.com/aztecadeportes/futbol-internacional/al-nassr-vs-al-wasl-en-vivo-hora-para-ver-a-cristiano-ronaldo-en-la-liga-de-campeones-de-la-afc/",
+    "https://khelnow.com/football/al-nassr-vs-al-wasl-preview-afc-champions-league-elite-202612"
+   ]
+  },
+  {
+   "hora": "09:30",
+   "local": "Manchester United",
+   "visita": "Nottingham Forest",
+   "liga": "Premier League",
+   "prioridad": 2,
+   "fuentes": [
+    "https://www.footballwebpages.co.uk/premier-league/20261227",
+    "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"
+   ]
+  },
+  {
+   "hora": "12:00",
+   "local": "Crystal Palace",
+   "visita": "Arsenal",
+   "liga": "Premier League",
+   "prioridad": 1,
+   "fuentes": [
+    "https://www.footballwebpages.co.uk/premier-league/20261227",
+    "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"
+   ]
+  }
+ ],
+ "tabla_antes": "Football Web Pages (26 dic 21:58): Arsenal 37 (16 PJ), City 34 (17), Brighton 33, Liverpool 30 … Palace 19.º 12 (16), United 20.º 11 (16), Chelsea 10.º 23 (16), Forest 13.º 18 (16), Coventry 16.º 16 (16).",
+ "corridas_extra": [],
+ "para_la_tarde": "La corrida de 15:37 puede publicar los resultados de Coventry–Chelsea (~8:55), Al Nassr–Al Wasl (~10:55, ¿gol 993 de Cristiano?), United–Forest (~11:25) y Palace–Arsenal (~13:55; si gana el Arsenal queda a 6 del City). Ya publicadas hoy: 07:00 agenda, 09:00 fichaje Denzell García al Atlas, 12:00 Barça vs Madrid (cierre de LaLiga), 14:00 video Clausura 2027 (Juárez vs Cruz Azul abre). 17:00 libre: sin partidos de noche."
+}
