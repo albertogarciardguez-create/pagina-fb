@@ -1,0 +1,52 @@
+{
+ "serie": "Sabiduría en 15 segundos",
+ "voz": "jorge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "cola": 2.4,
+ "edge_rate": "+4%",
+ "id": "2026-12-27-sab-lamentaciones-cada-manana",
+ "estilo": "biblia",
+ "categoria": "Sabiduría bíblica",
+ "vis": "camino",
+ "escena": "montanas",
+ "clave": "mañana;",
+ "accion": "Nuevas",
+ "etiqueta": "LA BIBLIA · LAMENTACIONES",
+ "referencia": "LAMENTACIONES 3, 22-23 · REINA-VALERA 1909",
+ "gancho_voz": "¿Sientes que este año te consumió?",
+ "frase": "Es por la misericordia de Jehová que no somos consumidos, porque nunca decayeron sus misericordias. Nuevas son cada mañana; grande es tu fidelidad.",
+ "resaltar": [
+  "consumió?",
+  "misericordia",
+  "consumidos,",
+  "Nuevas",
+  "mañana;",
+  "fidelidad."
+ ],
+ "autor": "Lamentaciones 3, 22-23",
+ "obra": "Reina-Valera 1909",
+ "fuente": {
+  "cita": "Lamentaciones 3:22-23, Reina-Valera 1909 (dominio público): «Es por la misericordia de Jehová que no somos consumidos, porque nunca decayeron sus misericordias. Nuevas son cada mañana; grande es tu fidelidad.»",
+  "urls": [
+   "https://www.blueletterbible.org/rvr09/lam/3",
+   "https://bibliaparalela.com/rvr/lamentations/3.htm"
+  ]
+ },
+ "post": "¿Sientes que este año te consumió?\n\n«Es por la misericordia de Jehová que no somos consumidos, porque nunca decayeron sus misericordias. Nuevas son cada mañana; grande es tu fidelidad.» (Lamentaciones 3:22-23, Reina-Valera 1909)\n\nLo escribió alguien que lo había perdido casi todo, y aun así encontró motivo para esperar. Cada mañana es una oportunidad nueva.\n\n¿Qué quieres dejar atrás antes de que empiece el año?",
+ "hashtags": [
+  "#ImpulsoReal",
+  "#SabiduriaDiaria",
+  "#Fe",
+  "#Biblia",
+  "#Esperanza"
+ ],
+ "redes_textos": {
+  "tiktok": "«Nuevas son cada mañana; grande es tu fidelidad.» — Lamentaciones 3:22-23. ¿Qué quieres dejar atrás antes de que empiece el año? #Fe #Biblia #Esperanza #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "Lamentaciones 3:22-23: nuevas son cada mañana #Shorts",
+   "descripcion": "Lamentaciones 3:22-23, Reina-Valera 1909 (dominio público). Voz generada con IA.\n\n#Fe #Biblia #Esperanza #SabiduriaDiaria"
+  }
+ },
+ "cierre": "«Nuevas son cada mañana;\ngrande es tu fidelidad»"
+}

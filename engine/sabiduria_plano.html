@@ -79,8 +79,8 @@ const VIS = {
     if (cl2 > 0) { g.globalAlpha = .12 * cl2; g.fillStyle = C.acento; g.fillRect(mx - 150, y - 220, 300, 400); g.globalAlpha = 1; const p = new Path2D(); p.arc(mx, y - 60, 46 * .95, 0, 6.283); p.moveTo(mx - 90, y + 160); p.bezierCurveTo(mx - 90, y + 40, mx + 90, y + 40, mx + 90, y + 160); traza(p, 800, cl2, C.acento, 5); }
     g.restore();
     const q = ease((t - .6) / .4) * (1 - cl2); if (q > 0) { g.globalAlpha = q; tx('?', mx, y - 62, '700 64px IN', C.acento); g.globalAlpha = 1; }
-    const lb = ease((t - tq) / .5); if (lb > 0) { g.globalAlpha = lb; tx('TÚ', 340, y + 250, '500 26px MO', C.tenue, 'center', 4); g.globalAlpha = 1; }
-    if (cl2 > 0) { g.globalAlpha = cl2; tx('QUIEN ERES', mx, y + 275, '500 26px MO', C.acento, 'center', 4); g.globalAlpha = 1; } },
+    const lb = ease((t - tq) / .5); if (lb > 0) { g.globalAlpha = lb; tx((S.etiquetas || [])[0] || 'TÚ', 340, y + 250, '500 26px MO', C.tenue, 'center', 4); g.globalAlpha = 1; }
+    if (cl2 > 0) { g.globalAlpha = cl2; tx((S.etiquetas || [])[1] || 'QUIEN ERES', mx, y + 275, '500 26px MO', C.acento, 'center', 4); g.globalAlpha = 1; } },
   // cuarto: persona sentada en una silla junto a una ventana; notificaciones naranjas laten a su alrededor y se apagan con la palabra clave (la ventana se enciende)
   cuarto(t) { const y = S.vis_y || 1350, a = ease(t / .7), calma = ease((t - at(S.clave || '') + .1) / .6);
     const pi = new Path2D(); pi.moveTo(200, y); pi.lineTo(880, y); pi.moveTo(260, y); pi.lineTo(260, y - 520); traza(pi, 1300, a, C.tenue, 3);

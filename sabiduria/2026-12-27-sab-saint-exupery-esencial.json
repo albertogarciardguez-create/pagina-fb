@@ -1,0 +1,60 @@
+{
+ "serie": "Sabiduría en 15 segundos",
+ "voz": "jorge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "cola": 3.0,
+ "edge_rate": "+0%",
+ "id": "2026-12-27-sab-saint-exupery-esencial",
+ "estilo": "hud",
+ "categoria": "Reflexión de vida · lo esencial",
+ "vis": "espejo",
+ "clave": "corazón.",
+ "vis_y": 1360,
+ "tam": 70,
+ "hud": {
+  "tr": "SABIDURÍA 010",
+  "bl": "REFLEXIÓN DE VIDA"
+ },
+ "gancho": {
+  "kicker": "EL PRINCIPITO · 1943",
+  "titulo": "¿Qué no estás viendo?",
+  "sub": "lo que importa no se ve"
+ },
+ "gancho_voz": "¿Y si lo importante no se ve?",
+ "frase": "Solo se ve bien con el corazón. Lo esencial es invisible a los ojos.",
+ "resaltar": [
+  "importante",
+  "corazón.",
+  "esencial",
+  "invisible"
+ ],
+ "autor": "Antoine de Saint-Exupéry",
+ "obra": "El principito, cap. XXI · traducción libre",
+ "fuente": {
+  "cita": "Antoine de Saint-Exupéry, Le Petit Prince (1943), capítulo XXI, el secreto del zorro: «Voici mon secret. Il est très simple: on ne voit bien qu'avec le cœur. L'essentiel est invisible pour les yeux.» Traducción libre.",
+  "urls": [
+   "https://www.cmls.polytechnique.fr/perso/tringali/documents/st_exupery_le_petit_prince.pdf",
+   "https://www.cjvlang.com/petitprince/foxsecret/foxsecretall.html"
+  ]
+ },
+ "post": "Solo se ve bien con el corazón. Lo esencial es invisible a los ojos.\n\nEs el secreto que el zorro le regala al principito (Antoine de Saint-Exupéry, El principito, 1943, capítulo XXI). En estos días de fiestas y prisas, lo que más vale casi nunca viene envuelto.\n\n¿Qué es lo esencial para ti este año?",
+ "hashtags": [
+  "#ImpulsoReal",
+  "#SabiduriaDiaria",
+  "#ElPrincipito",
+  "#Reflexion"
+ ],
+ "redes_textos": {
+  "tiktok": "«Solo se ve bien con el corazón. Lo esencial es invisible a los ojos.» — Antoine de Saint-Exupéry, El principito (1943). ¿Qué es lo esencial para ti este año? #ElPrincipito #Reflexion #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "El principito: lo esencial es invisible a los ojos #Shorts",
+   "descripcion": "Antoine de Saint-Exupéry, El principito (1943), capítulo XXI (traducción libre). Voz generada con IA.\n\n#ElPrincipito #Reflexion #SabiduriaDiaria"
+  }
+ },
+ "etiquetas": [
+  "TÚ",
+  "LO ESENCIAL"
+ ],
+ "sub_y": 1720
+}
