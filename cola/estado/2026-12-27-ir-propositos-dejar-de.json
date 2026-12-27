@@ -1,5 +1,14 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "122277418952101860",
+   "url": "https://www.facebook.com/122277418952101860",
+   "programado": "2026-12-27 12:30",
+   "via": "windsor"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-27-ir-propositos-dejar-de.mp4",
- "actualizado": "2026-12-27 07:36"
+ "actualizado": "2026-12-27 08:05",
+ "estado": "completo"
 }

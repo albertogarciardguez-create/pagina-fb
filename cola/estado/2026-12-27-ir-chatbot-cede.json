@@ -1,5 +1,14 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "122277418988101860",
+   "url": "https://www.facebook.com/122277418988101860",
+   "programado": "2026-12-27 16:00",
+   "via": "windsor"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-27-ir-chatbot-cede.mp4",
- "actualizado": "2026-12-27 07:35"
+ "actualizado": "2026-12-27 08:05",
+ "estado": "completo"
 }

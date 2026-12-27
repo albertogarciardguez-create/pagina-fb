@@ -1,5 +1,14 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "122277419018101860",
+   "url": "https://www.facebook.com/122277419018101860",
+   "programado": "2026-12-27 19:30",
+   "via": "windsor"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-27-ir-anticitera.mp4",
- "actualizado": "2026-12-27 07:34"
+ "actualizado": "2026-12-27 08:05",
+ "estado": "completo"
 }
