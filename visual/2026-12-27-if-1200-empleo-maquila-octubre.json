@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-27-if-1200-empleo-maquila-octubre",
+ "plantilla": "economia",
+ "segmento": "12:00 Impulso Económico",
+ "seccion": "Economía y negocios",
+ "lugar": "Ciudad Juárez",
+ "titulo": "Maquila de Juárez suma <em>3,970 empleos</em> en octubre",
+ "bajada": "Llegó a 257 mil 422 trabajadores; aún 2 mil 498 menos que en octubre de 2025.",
+ "arte": {
+  "k": "barras",
+  "titulo": "Personal ocupado en la industria de exportación (miles)",
+  "items": [
+   {
+    "t": "Jul",
+    "v": 250.9
+   },
+   {
+    "t": "Ago",
+    "v": 252.5
+   },
+   {
+    "t": "Sep",
+    "v": 253.5
+   },
+   {
+    "t": "Oct",
+    "v": 257.4,
+    "hl": true
+   }
+  ],
+  "unidad": "",
+  "nota": "Establecimientos IMMEX de Juárez, 2026. Cifras sujetas a revisión."
+ },
+ "fuente": "Fuente: Así Estamos Juárez · INEGI · ADiario",
+ "post": "Maquila de Juárez suma 3,970 empleos en octubre\n\nLa industria manufacturera de exportación (IMMEX) de Ciudad Juárez tuvo 257 mil 422 personas ocupadas en octubre de 2026, 3 mil 970 más que en septiembre (253 mil 452), un aumento mensual de 1.57 %, según el sistema de indicadores Así Estamos Juárez, publicado por ADiario el 26 de diciembre. Es el tercer mes seguido al alza: en julio eran 250 mil 878 y en agosto 252 mil 492. Los establecimientos pasaron de 327 a 329.\n\nContexto: frente a octubre de 2025 (259 mil 920, según el Centro Metropolitano de Información Económica y Empresarial) todavía hay 2 mil 498 empleos menos, cerca de 1 %. Las cifras pueden revisarse. El Diario de Juárez también reportó el 25 de diciembre una «racha positiva» del empleo maquilador. A nivel nacional, el INEGI informó que el empleo IMMEX subió 0.1 % mensual en octubre, con cifras desestacionalizadas.\n\nPor qué importa: la maquila sigue siendo el principal empleador formal de la ciudad; su recuperación de fin de año pesa en el ingreso de miles de familias.\n\n¿Notas más vacantes en las maquilas de tu zona?\n\nFuentes:\nADiario, «Crece 1.57% la ocupación en la industria de exportación de Juárez» (26 dic 2026): https://www.adiario.mx/economia/industria-exportacion-juarez-ocupacion-octubre-2026/\nEl Diario de Juárez, «En racha positiva, empleo maquilador» (25 dic 2026): https://diario.mx/economia/2026/dec/25/en-racha-positiva-empleo-maquilador-1154675.html",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#CiudadJuárez",
+  "#Maquila",
+  "#Empleo"
+ ],
+ "sources": [
+  "https://www.adiario.mx/economia/industria-exportacion-juarez-ocupacion-octubre-2026/",
+  "https://diario.mx/economia/2026/dec/25/en-racha-positiva-empleo-maquilador-1154675.html"
+ ],
+ "puntaje": {
+  "veracidad": 21,
+  "diseno": 17,
+  "originalidad": 13,
+  "relevancia": 15,
+  "titular": 9,
+  "interaccion": 5,
+  "marca": 5,
+  "total": 85
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-27-if-1100-ine-presidencia",
+ "plantilla": "general",
+ "segmento": "11:00 Política Nacional",
+ "seccion": "Política Nacional",
+ "lugar": "México",
+ "titulo": "La presidencia del INE queda <em>pendiente</em> para 2027",
+ "bajada": "La Cámara de Diputados cerró su periodo sin designar a quien sustituya a Guadalupe Taddei.",
+ "arte": {
+  "k": "linea",
+  "titulo": "Presidencia del INE: cómo va",
+  "puntos": [
+   {
+    "a": "26 OCT",
+    "t": "Taddei anuncia su renuncia"
+   },
+   {
+    "a": "10 DIC",
+    "t": "Cierra el periodo sin designación"
+   },
+   {
+    "a": "26 DIC",
+    "t": "Sigue en la agenda pendiente",
+    "hl": true
+   },
+   {
+    "a": "1 FEB",
+    "t": "Arranca nuevo periodo"
+   }
+  ],
+  "nota": "El siguiente periodo ordinario del Congreso inicia el 1 de febrero (Constitución, art. 65)."
+ },
+ "fuente": "Fuente: El Financiero · Infobae",
+ "post": "La presidencia del INE queda pendiente para 2027\n\nLa designación de quien presidirá el Consejo General del Instituto Nacional Electoral (INE) pasará al próximo año. Guadalupe Taddei anunció su renuncia el 26 de octubre, y la Cámara de Diputados cerró su periodo ordinario el 10 de diciembre sin hacer el nombramiento, según Infobae. El 26 de diciembre, El Financiero lo incluyó entre los pendientes del Congreso para 2027 y reportó que, mientras tanto, Blanca Yassahara Cruz García continúa al frente del organismo.\n\nEn la misma lista de pendientes están la iniciativa para limitar el uso de celulares en escuelas de educación básica (aprobada en comisiones del Senado) y la Ley General contra el Feminicidio, enviada por la Presidencia en julio.\n\nPor qué importa en la frontera: el INE organiza la elección federal de 2027, y ese mismo año Chihuahua elige gubernatura. El siguiente periodo ordinario del Congreso empieza el 1 de febrero.\n\n¿Qué esperas de la autoridad electoral rumbo a 2027?\n\nFuentes:\nEl Financiero, «La agenda pendiente del Congreso para 2027» (26 dic 2026): https://www.elfinanciero.com.mx/nacional/2026/12/26/del-relevo-en-el-ine-al-regreso-del-ascenso-en-la-liga-mx-la-agenda-pendiente-del-congreso-para-2027/\nInfobae, «Presidente de la Cámara de Diputados deja abierta la posibilidad para emitir convocatoria del INE» (10 dic 2026): https://www.infobae.com/mexico/2026/12/11/presidente-de-la-camara-de-diputados-deja-abierta-la-posibilidad-para-emitir-convocatoria-del-ine-en-2026/",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#INE",
+  "#Elecciones2027",
+  "#Chihuahua"
+ ],
+ "sources": [
+  "https://www.elfinanciero.com.mx/nacional/2026/12/26/del-relevo-en-el-ine-al-regreso-del-ascenso-en-la-liga-mx-la-agenda-pendiente-del-congreso-para-2027/",
+  "https://www.infobae.com/mexico/2026/12/11/presidente-de-la-camara-de-diputados-deja-abierta-la-posibilidad-para-emitir-convocatoria-del-ine-en-2026/"
+ ],
+ "puntaje": {
+  "veracidad": 22,
+  "diseno": 16,
+  "originalidad": 13,
+  "relevancia": 13,
+  "titular": 9,
+  "interaccion": 7,
+  "marca": 5,
+  "total": 85
+ }
+}

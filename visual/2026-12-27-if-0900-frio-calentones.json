@@ -1,0 +1,51 @@
+{
+ "id": "2026-12-27-if-0900-frio-calentones",
+ "plantilla": "servicio",
+ "segmento": "09:00 Frontera al Día",
+ "seccion": "Frontera al Día",
+ "lugar": "Ciudad Juárez",
+ "titulo": "Alerta preventiva por frío: usa el <em>calentón</em> con ventilación",
+ "bajada": "Protección Civil municipal prevé mínimas cercanas a 0 °C hasta el lunes.",
+ "indicadores": [
+  {
+   "t": "Hoy domingo 27 · mín / máx",
+   "v": "1 / 15 °C"
+  },
+  {
+   "t": "Lunes 28 · mín / máx",
+   "v": "2 / 14 °C"
+  },
+  {
+   "t": "Cuartos con calentón",
+   "v": "Ventilados",
+   "color": "rojo"
+  },
+  {
+   "t": "Emergencias",
+   "v": "911"
+  }
+ ],
+ "actualizado": "Aviso del 26 dic 2026 · PC Juárez",
+ "fuente": "Fuente: Protección Civil Juárez (vía Ráfaga y Poetripiados)",
+ "post": "Alerta preventiva por frío: usa el calentón con ventilación\n\nLa Dirección General de Protección Civil del Municipio de Juárez emitió una alerta preventiva por bajas temperaturas para este fin de semana y el lunes. Su pronóstico: hoy domingo, mínima de 1 °C y máxima de 15 °C; el lunes 28, mínima de 2 °C y máxima de 14 °C, con cielo mayormente despejado.\n\nLas recomendaciones de Protección Civil:\n- Abrígate y evita estar mucho tiempo a la intemperie.\n- Cuida a niñas, niños, personas adultas mayores y mascotas.\n- Mantén ventilados los cuartos donde uses calentón, para evitar intoxicaciones por monóxido de carbono.\n- Sigue los avisos oficiales y reporta emergencias al 911.\n\nEn las noches de frío, el riesgo no es solo la temperatura: un calentón en un cuarto cerrado puede ser peligroso.\n\n¿Ya revisaste que tu calentón y tu casa estén listos para estas noches?\n\nFuentes:\nRáfaga Noticias, «Emite Protección Civil alerta preventiva por bajas temperaturas» (26 dic 2026): https://rafaganoticias.com/2026/12/26/emite-proteccion-civil-alerta-preventiva-por-bajas-temperaturas-juarez-llegara-a-los-0-grados\nPoetripiados, «Descenderá a cero grados la temperatura en Juárez» (26 dic 2026): https://www.poetripiados.com/descendera-a-cero-grados-la-temperatura-en-juarez/",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#CiudadJuárez",
+  "#ProtecciónCivil",
+  "#Frío"
+ ],
+ "sources": [
+  "https://rafaganoticias.com/2026/12/26/emite-proteccion-civil-alerta-preventiva-por-bajas-temperaturas-juarez-llegara-a-los-0-grados",
+  "https://www.poetripiados.com/descendera-a-cero-grados-la-temperatura-en-juarez/"
+ ],
+ "puntaje": {
+  "veracidad": 23,
+  "diseno": 16,
+  "originalidad": 12,
+  "relevancia": 15,
+  "titular": 9,
+  "interaccion": 7,
+  "marca": 5,
+  "total": 87
+ }
+}
