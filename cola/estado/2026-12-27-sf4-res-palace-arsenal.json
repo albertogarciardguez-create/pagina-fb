@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "3815774668588459",
+   "url": "https://www.facebook.com/325163200942174/videos/3815774668588459",
+   "programado": "2026-12-27 17:00",
+   "via": "windsor",
+   "fecha": "2026-12-27 15:46"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-27-sf4-res-palace-arsenal.mp4",
- "actualizado": "2026-12-27 15:44"
+ "actualizado": "2026-12-27 15:46",
+ "estado": "completo"
 }

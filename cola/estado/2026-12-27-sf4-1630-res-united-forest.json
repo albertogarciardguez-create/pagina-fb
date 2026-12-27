@@ -1,6 +1,16 @@
 {
- "redes": {},
- "error_video": "el motor falló (1): Traceback (most recent call last):\n  File \"/home/runner/work/pagina-fb/pagina-fb/engine/build_post.py\", line 534, in <module>\n    construir(sys.argv[1])\n    ~~~~~~~~~^^^^^^^^^^^^^\n  File \"/home/runner/work/pagina-fb/pagina-fb/engine/build_post.py\", line 395, in construir\n    m = MARCA[h[\"pagina\"]]\n              ~^^^^^^^^^^\nKeyError: 'pagina'\n",
- "intentos_video": 1,
- "actualizado": "2026-12-27 15:43"
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1554691316708209",
+   "post_id": "325163200942174_1554691316708209",
+   "url": "https://www.facebook.com/325163200942174_1554691316708209",
+   "programado": "2026-12-27 16:15",
+   "via": "windsor",
+   "fecha": "2026-12-27 15:41",
+   "imagen": "https://raw.githubusercontent.com/albertogarciardguez-create/pagina-fb/main/docs/tarjetas/2026-12-27-sf4-1630-res-united-forest.jpg"
+  }
+ },
+ "estado": "completo",
+ "actualizado": "2026-12-27 15:42"
 }
