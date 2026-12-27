@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1364693389081616",
+   "url": "https://www.facebook.com/1364693389081616",
+   "programado": "2026-12-27 21:30",
+   "via": "windsor",
+   "nota": "Windsor confirmó la programación; aún no aparecía en la lista de programados al revisar (Facebook seguía procesando el video)"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-27-sab-saint-exupery-esencial.mp4",
- "actualizado": "2026-12-27 05:22"
+ "actualizado": "2026-12-27 05:35",
+ "estado": "completo"
 }
