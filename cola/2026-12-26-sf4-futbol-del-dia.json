@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-26-sf4-futbol-del-dia",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-26-sf4-futbol-del-dia.json",
+ "hora": "2026-12-26 22:30",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · El Fútbol del Día (video deportivo, tema mesa)",
+ "serie": "El Fútbol del Día",
+ "tema": "Boxing Day: Newcastle 1-2 City (a 3 del Arsenal), Hull 1-1 Liverpool, Fulham 0-4 Brighton, resto de resultados y agenda del domingo",
+ "objetivo": "alcance",
+ "calidad": {"total": 89, "gancho": 18, "actualidad": 19, "exactitud": 15, "valor_informativo": 14, "conversacion": 9, "visual": 8, "monetizable": 6},
+ "costo": "$0",
+ "experimento": "primer Fútbol del Día con jornada completa (7 resultados); 67.9 s"
+}

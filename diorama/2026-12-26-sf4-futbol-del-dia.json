@@ -1,0 +1,380 @@
+{
+ "id": "2026-12-26-sf4-futbol-del-dia",
+ "titulo": "EL FÚTBOL DEL DÍA · 26 dic: Boxing Day, el City a 3 del Arsenal",
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "liga": "EL FÚTBOL DEL DÍA",
+ "colores": [
+  "#C4F52B",
+  "#6CABDD"
+ ],
+ "nota": "Corrida 21:03 del 26 dic. Los 7 marcadores: footballwebpages.co.uk (26/12/2026) + Bay Area Brief / Naija News / Mozzart (26 dic). Newcastle 1-2 City (Haaland 17', Murphy 41', Doku 44'; City 34, Arsenal 37 con un partido menos): mancity.com + 101 Great Goals. Hull 1-1 Liverpool (Mac Allister 45+1', Egan 60'; 'empate polémico'): Sky Sports + ESPN. Brighton 4-0 en Fulham, doblete de Hinshelwood + Kostoulas + Ayari: Naija News + Mozzart (Bay Area: doblete de Hinshelwood). Sunderland 2-0 en Everton (Angulo, Sadiki): Naija + Mozzart. Tottenham 1-0 Bournemouth, Maddison: Bay Area + Naija + Mozzart (el minuto no coincide, 12 vs 13: no se usa). Villa 2-0 Leeds: el segundo gol fue un pase atrás de Gruev (Bay Area y Naija); el primer goleador solo en Naija: no se nombra. No se usan: racha de 13 sin perder del Villa (una fuente), Aluko primer DT africano (una fuente), posición del Brighton (cambió con el City). Domingo 27, hora del centro de México (Juárez + 1 h): agenda del día (SI y 101 Great Goals).",
+ "scenes": [
+  {
+   "say": "¡Boxing Day de locura! El City gana en Newcastle y queda a tres puntos del Arsenal.",
+   "mus": "deportivo",
+   "resalta": [
+    "boxing",
+    "city",
+    "tres",
+    "arsenal"
+   ],
+   "chip": {
+    "t": "EL FÚTBOL DEL DÍA · 26 DIC",
+    "r": 0
+   },
+   "graf": [
+    {
+     "k": "marcador",
+     "local": "NEWCASTLE",
+     "visita": "MAN CITY",
+     "cl": "#F2F1EB",
+     "cv": "#6CABDD",
+     "gl": 1,
+     "gv": 2,
+     "min": "FINAL",
+     "autores": {
+      "l": [
+       "Murphy 41'"
+      ],
+      "v": [
+       "Haaland 17'",
+       "Doku 44'"
+      ]
+     },
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "golpes": [
+    {
+     "r": 0.05
+    }
+   ],
+   "fuente": "Fuentes: Man City · 101 GG"
+  },
+  {
+   "say": "Haaland abrió el marcador al diecisiete. Murphy empató al cuarenta y uno… y Doku le dio la vuelta al cuarenta y cuatro.",
+   "mus": "deportivo",
+   "resalta": [
+    "haaland",
+    "murphy",
+    "doku"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "LOS GOLES EN ST JAMES' PARK",
+     "items": [
+      {
+       "a": "17'",
+       "t": "HAALAND · CITY",
+       "c": "#6CABDD"
+      },
+      {
+       "a": "41'",
+       "t": "MURPHY · NEWCASTLE",
+       "c": "#F2F1EB"
+      },
+      {
+       "a": "44'",
+       "t": "DOKU · CITY",
+       "c": "#6CABDD"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: Man City · 101 GG"
+  },
+  {
+   "say": "El City llega a treinta y cuatro puntos. El Arsenal tiene treinta y siete… con un partido menos.",
+   "mus": "deportivo",
+   "resalta": [
+    "treinta",
+    "cuatro",
+    "siete"
+   ],
+   "colores": [
+    "#EF0107",
+    "#6CABDD"
+   ],
+   "graf": [
+    {
+     "k": "tabla",
+     "titulo": "ARRIBA DE LA PREMIER",
+     "filas": [
+      {
+       "pos": 1,
+       "t": "ARSENAL · 16 PJ",
+       "pts": 37,
+       "c": "#EF0107"
+      },
+      {
+       "pos": 2,
+       "t": "MAN CITY · 17 PJ",
+       "pts": 34,
+       "hl": true,
+       "c": "#6CABDD"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: Man City · 101 GG"
+  },
+  {
+   "say": "El Liverpool tropezó en casa del Hull: uno a uno.",
+   "mus": "deportivo",
+   "resalta": [
+    "liverpool",
+    "hull",
+    "uno"
+   ],
+   "colores": [
+    "#F5A12D",
+    "#C8102E"
+   ],
+   "chip": {
+    "t": "PREMIER · JORNADA 17",
+    "s": 0,
+    "at": 0
+   },
+   "graf": [
+    {
+     "k": "marcador",
+     "local": "HULL CITY",
+     "visita": "LIVERPOOL",
+     "cl": "#F5A12D",
+     "cv": "#C8102E",
+     "gl": 1,
+     "gv": 1,
+     "min": "FINAL",
+     "autores": {
+      "l": [
+       "Egan 60'"
+      ],
+      "v": [
+       "Mac Allister 45+1'"
+      ]
+     },
+     "ya": true,
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "fuente": "Fuentes: Sky Sports · ESPN"
+  },
+  {
+   "say": "Mac Allister lo adelantó justo antes del descanso, pero Egan empató al sesenta. Un empate polémico.",
+   "mus": "deportivo",
+   "resalta": [
+    "mac",
+    "allister",
+    "egan",
+    "polémico"
+   ],
+   "colores": [
+    "#F5A12D",
+    "#C8102E"
+   ],
+   "graf": [
+    {
+     "k": "titular",
+     "t": "EL HULL FRENA\nAL LIVERPOOL",
+     "hl": [
+      1
+     ],
+     "sub": "MAC ALLISTER 45+1' · EGAN 60'",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: Sky Sports · ESPN"
+  },
+  {
+   "say": "La goleada del día: el Brighton le metió cuatro al Fulham en su casa, con doblete de Hinshelwood.",
+   "mus": "deportivo",
+   "resalta": [
+    "goleada",
+    "cuatro",
+    "hinshelwood"
+   ],
+   "colores": [
+    "#0057B8",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "marcador",
+     "local": "FULHAM",
+     "visita": "BRIGHTON",
+     "cl": "#F2F1EB",
+     "cv": "#0057B8",
+     "gl": 0,
+     "gv": 4,
+     "min": "FINAL",
+     "autores": {
+      "v": [
+       "Hinshelwood (2)",
+       "Kostoulas",
+       "Ayari"
+      ]
+     },
+     "ya": true,
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "fuente": "Fuentes: Naija News · Mozzart"
+  },
+  {
+   "say": "Los demás: Aston Villa dos a cero al Leeds. El Sunderland ganó dos a cero en casa del Everton. El Tottenham le ganó uno a cero al Bournemouth con gol de Maddison. Y Ipswich y Brentford, sin goles.",
+   "mus": "deportivo",
+   "resalta": [
+    "villa",
+    "sunderland",
+    "maddison"
+   ],
+   "colores": [
+    "#670E36",
+    "#132257"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "LOS DEMÁS RESULTADOS",
+     "items": [
+      {
+       "a": "2-0",
+       "t": "ASTON VILLA vs LEEDS",
+       "c": "#95BFE5"
+      },
+      {
+       "a": "0-2",
+       "t": "EVERTON vs SUNDERLAND",
+       "c": "#EB172B"
+      },
+      {
+       "a": "1-0",
+       "t": "TOTTENHAM vs BOURNEMOUTH",
+       "c": "#F2F1EB"
+      },
+      {
+       "a": "0-0",
+       "t": "IPSWICH vs BRENTFORD"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: FWP · Naija · Mozzart"
+  },
+  {
+   "say": "Y mañana, tres más: el Chelsea visita al Coventry, el United recibe al Forest… y el líder Arsenal va a casa del Crystal Palace.",
+   "mus": "deportivo",
+   "resalta": [
+    "chelsea",
+    "united",
+    "arsenal"
+   ],
+   "colores": [
+    "#EF0107",
+    "#034694"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "DOMINGO 27 · HORA CDMX",
+     "items": [
+      {
+       "a": "08:00",
+       "t": "COVENTRY vs CHELSEA",
+       "c": "#034694"
+      },
+      {
+       "a": "10:30",
+       "t": "MAN UTD vs FOREST",
+       "c": "#DA291C"
+      },
+      {
+       "a": "13:00",
+       "t": "CRYSTAL PALACE vs ARSENAL",
+       "c": "#EF0107"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: SI · 101 Great Goals"
+  },
+  {
+   "tipo": "cierre",
+   "say": "Si el Arsenal gana mañana, se va a seis puntos. ¿Quién se queda con la Premier: el Arsenal o el City? ¡Te leo en los comentarios!",
+   "mus": "deportivo",
+   "q": [
+    "¿QUIÉN GANA LA PREMIER:",
+    "ARSENAL O CITY?"
+   ],
+   "opts": [
+    "ARSENAL",
+    "MAN CITY"
+   ]
+  }
+ ],
+ "post": "⚽ EL FÚTBOL DEL DÍA · Boxing Day en la Premier\n\nNewcastle 1-2 Man City (Haaland 17', Murphy 41', Doku 44'): el City llega a 34 puntos, a 3 del Arsenal, que tiene un partido menos.\nHull 1-1 Liverpool (Mac Allister 45+1', Egan 60'): empate polémico.\nFulham 0-4 Brighton: doblete de Hinshelwood.\nAston Villa 2-0 Leeds · Everton 0-2 Sunderland · Tottenham 1-0 Bournemouth (Maddison) · Ipswich 0-0 Brentford.\n\nMañana (hora del centro de México): 08:00 Coventry vs Chelsea · 10:30 Man Utd vs Forest · 13:00 Crystal Palace vs Arsenal.\n\n¿Quién se queda con la Premier: Arsenal o City? 👇",
+ "hashtags": [
+  "#PremierLeague",
+  "#BoxingDay",
+  "#ManCity",
+  "#Liverpool",
+  "#Arsenal"
+ ],
+ "sources": [
+  "https://www.mancity.com/news/mens/newcastle-v-city-boxing-day-2026-match-report-63933909",
+  "https://www.101greatgoals.com/football/premier-league/newcastle-man-city-report-result-goals-haaland-doku-donnarumma-maresca/",
+  "https://www.skysports.com/football/hull-city-vs-liverpool/8435814897537915232",
+  "https://www.espn.com/soccer/report/_/gameId/401878733",
+  "https://www.footballwebpages.co.uk/premier-league/20261226",
+  "https://thebayareabrief.com/articles/boxing-day-premier-league-aston-villa-beat-leeds-2-0-spurs-brighton-sunderland-dec-26-2026",
+  "https://www.naijanews.com/2026/12/26/premier-league-boxing-day-results-villa-brighton-spurs-win-aluko-makes-history/",
+  "https://www.mozzartsport.co.ke/football/news/epl-boxing-day-wrap-spurs-edge-bournemouth-as-brighton-run-riot/71577",
+  "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule",
+  "https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams/"
+ ],
+ "redes_textos": {
+  "facebook": "⚽ EL FÚTBOL DEL DÍA · Boxing Day en la Premier\n\nNewcastle 1-2 Man City (Haaland 17', Murphy 41', Doku 44'): el City llega a 34 puntos, a 3 del Arsenal, que tiene un partido menos.\nHull 1-1 Liverpool (Mac Allister 45+1', Egan 60'): empate polémico.\nFulham 0-4 Brighton: doblete de Hinshelwood.\nAston Villa 2-0 Leeds · Everton 0-2 Sunderland · Tottenham 1-0 Bournemouth (Maddison) · Ipswich 0-0 Brentford.\n\nMañana (hora del centro de México): 08:00 Coventry vs Chelsea · 10:30 Man Utd vs Forest · 13:00 Crystal Palace vs Arsenal.\n\n¿Quién se queda con la Premier: Arsenal o City? 👇\n\n#PremierLeague #BoxingDay #ManCity #Liverpool #Arsenal",
+  "youtube": {
+   "titulo": "Boxing Day: el City gana en Newcastle y queda a 3 del Arsenal; el Liverpool tropieza #Shorts",
+   "descripcion": "Todos los resultados del Boxing Day en la Premier y los partidos del domingo.\n¿Quién gana la Premier: Arsenal o City?\n#PremierLeague #BoxingDay #ManCity"
+  },
+  "tiktok": "Boxing Day: el City gana 1-2 en Newcastle y queda a 3 del Arsenal; el Liverpool empata 1-1 con el Hull y el Brighton golea 0-4 al Fulham. Mañana juega el Arsenal. ¿Quién gana la Premier: Arsenal o City? #premierleague #boxingday #mancity #liverpool #futbol"
+ }
+}
