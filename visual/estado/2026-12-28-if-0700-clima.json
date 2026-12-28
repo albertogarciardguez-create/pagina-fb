@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-28-if-0700-clima",
+ "archivo": "docs/tarjetas/2026-12-28-if-0700-clima.jpg",
+ "hora": "2026-12-28 07:00 (Ciudad Juárez)",
+ "utc": "2026-12-28T14:00:00Z",
+ "segmento": "El Clima de Hoy",
+ "plantilla": "clima",
+ "origen_imagen": "sin foto (plantilla servicio/clima o arte dibujado en código)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122106730959591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 85,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://www.meteored.com.ar/tiempo-en_Juarez-America+Norte-Mexico-Chihuahua--1-70041.html",
+  "https://www.meteoblue.com/en/weather/today/el-paso_united-states_5520993"
+ ],
+ "error": null
+}

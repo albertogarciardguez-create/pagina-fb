@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-28-if-0800-dolar",
+ "archivo": "docs/tarjetas/2026-12-28-if-0800-dolar.jpg",
+ "hora": "2026-12-28 08:00 (Ciudad Juárez)",
+ "utc": "2026-12-28T15:00:00Z",
+ "segmento": "Así Amanece el Dólar",
+ "plantilla": "servicio",
+ "origen_imagen": "sin foto (plantilla servicio/clima o arte dibujado en código)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122106731325591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 88,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://www.infobae.com/mexico/2026/12/28/dolar-hoy-en-mexico-cotizacion-de-apertura-del-28-de-diciembre/",
+  "https://tribuna.com.mx/mexico/2026/12/28/precio-del-dolar-hoy-lunes-28-de-diciembre-en-mexico-tipo-de-cambio-actual_740118/"
+ ],
+ "error": null
+}

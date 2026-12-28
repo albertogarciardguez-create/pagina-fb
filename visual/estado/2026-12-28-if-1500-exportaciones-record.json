@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-28-if-1500-exportaciones-record",
+ "archivo": "docs/tarjetas/2026-12-28-if-1500-exportaciones-record.jpg",
+ "hora": "2026-12-28 15:00 (Ciudad Juárez)",
+ "utc": "2026-12-28T22:00:00Z",
+ "segmento": "Economía Global y Frontera",
+ "plantilla": "economia",
+ "origen_imagen": "sin foto (plantilla servicio/clima o arte dibujado en código)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122106732417591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 88,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://expansion.mx/economia/2026/12/23/mexico-logra-su-mayor-superavit-comercial-en-seis-anos",
+  "https://www.swissinfo.ch/spa/m%c3%a9xico-acumula-super%c3%a1vit-comercial-de-10%2e810-millones-de-d%c3%b3lares-entre-enero-y-noviembre/92589438",
+  "https://infobae.com/mexico/2026/12/27/mexico-septimo-exportador-mundial-la-tecnologia-impulsa-su-salto-en-2026"
+ ],
+ "error": null
+}
