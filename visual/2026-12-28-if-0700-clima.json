@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-28-if-0700-clima",
+ "plantilla": "clima",
+ "segmento": "07:00 El Clima de Hoy",
+ "seccion": "El Clima de Hoy",
+ "lugar": "Juárez–El Paso",
+ "clima": {
+  "cielo": "amanecer",
+  "etiqueta": "Lunes 28 de diciembre",
+  "ciudad": "Ciudad Juárez",
+  "temp": 2,
+  "estado": "Despejado  ·  36 °F",
+  "max": 15,
+  "min": 1,
+  "hora_dato": "6:00 a. m.",
+  "f": false
+ },
+ "titulo": "Lunes <em>despejado</em>: de 2 °C a cerca de 15 °C",
+ "fuente": "Fuente: Meteored · meteoblue",
+ "actualizado": "28 dic · 6:00 a. m.",
+ "post": "Lunes despejado: de 2 °C al amanecer a cerca de 15 °C\n\nEn su lectura de las 6:00 a. m. de hoy, Meteored marcaba 2 °C en Ciudad Juárez, con cielo despejado y una sensación térmica de -1 °C. Su pronóstico para hoy, lunes 28 de diciembre: máxima de 15 °C y mínima de 1 °C.\n\nEl modelo de meteoblue para El Paso va en la misma línea: cielo despejado, 0 % de probabilidad de lluvia y alrededor de 58 °F (unos 14 °C) a la 1 de la tarde, con viento ligero del este-sureste. Son pronósticos de modelos; la máxima puede variar uno o dos grados.\n\nEsta mañana no pudimos consultar los avisos oficiales del Servicio Meteorológico Nacional (NWS) de El Paso, por eso no los incluimos.\n\nSi vas a hacer fila en el puente temprano, lleva chamarra: el sol sale cerca de las 7:00 a. m.\n\n¿A qué hora sales hoy de tu casa?\n\nFuentes:\nMeteored, tiempo en Juárez: https://www.meteored.com.ar/tiempo-en_Juarez-America+Norte-Mexico-Chihuahua--1-70041.html\nmeteoblue, El Paso hoy: https://www.meteoblue.com/en/weather/today/el-paso_united-states_5520993",
+ "hashtags": ["#ImpulsoFronterizo", "#ClimaJuárez", "#CiudadJuárez", "#ElPaso"],
+ "sources": ["https://www.meteored.com.ar/tiempo-en_Juarez-America+Norte-Mexico-Chihuahua--1-70041.html", "https://www.meteoblue.com/en/weather/today/el-paso_united-states_5520993"],
+ "puntaje": {"veracidad": 21, "diseno": 17, "originalidad": 12, "relevancia": 15, "titular": 9, "interaccion": 6, "marca": 5, "total": 85}
+}
