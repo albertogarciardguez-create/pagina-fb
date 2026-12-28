@@ -1,5 +1,14 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "122277514526101860",
+   "url": "https://www.facebook.com/122277514526101860",
+   "programado": "2026-12-28 12:30",
+   "via": "windsor"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-28-ir-lampara-epicteto.mp4",
- "actualizado": "2026-12-28 07:44"
+ "actualizado": "2026-12-28 08:15",
+ "estado": "completo"
 }

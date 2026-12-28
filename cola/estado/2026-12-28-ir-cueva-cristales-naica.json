@@ -1,5 +1,14 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "122277514610101860",
+   "url": "https://www.facebook.com/122277514610101860",
+   "programado": "2026-12-28 19:30",
+   "via": "windsor"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-28-ir-cueva-cristales-naica.mp4",
- "actualizado": "2026-12-28 07:41"
+ "actualizado": "2026-12-28 08:15",
+ "estado": "completo"
 }
