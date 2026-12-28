@@ -1,0 +1,37 @@
+{
+ "id": "2026-12-28-if-2030-espera-puentes",
+ "plantilla": "comunidad",
+ "segmento": "20:30 La Conversación",
+ "seccion": "La Conversación",
+ "lugar": "Juárez–El Paso",
+ "titulo": "¿Cuánto has <em>esperado</em> en el puente estas fiestas?",
+ "bajada": "Esta mañana CBP marcaba hasta 95 minutos en Paso del Norte. Cuéntanos tu cruce.",
+ "arte": {
+  "k": "puente",
+  "izq": "JUÁREZ",
+  "der": "EL PASO"
+ },
+ "fuente": "Dato: CBP, lectura de las 5:40 a. m. del 28 dic",
+ "post": "¿Cuánto has esperado en el puente estas fiestas?\n\nEsta mañana, en las lecturas que CBP publicó a las 5:40 a. m., la fila general de autos en Paso del Norte marcaba 95 minutos, el Puente de las Américas 72 y la Ready Lane de Ysleta 90.\n\nQueremos saber cómo te fue a ti: ¿por qué puente cruzaste, a qué hora y cuánto tardaste? ¿Tienes algún truco para que la espera se haga más corta?\n\nTus respuestas nos ayudan a contar mejor cómo se vive la línea en el regreso de las fiestas.\n\nFuente del dato:\nCBP, Paso del Norte: https://bwt.cbp.gov/api/bwtrss/rssbyportnum/HTML/ALL/240202",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#PuentesJuárez",
+  "#CiudadJuárez",
+  "#ElPaso"
+ ],
+ "sources": [
+  "https://bwt.cbp.gov/api/bwtrss/rssbyportnum/HTML/ALL/240202",
+  "https://bwt.cbp.gov/api/bwtrss/rssbyportnum/HTML/ALL/240201",
+  "https://bwt.cbp.gov/api/bwtrss/rssbyportnum/HTML/ALL/240203"
+ ],
+ "puntaje": {
+  "veracidad": 25,
+  "diseno": 15,
+  "originalidad": 12,
+  "relevancia": 15,
+  "titular": 9,
+  "interaccion": 10,
+  "marca": 5,
+  "total": 91
+ }
+}
