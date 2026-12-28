@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "939708585898436",
+   "url": "https://www.facebook.com/325163200942174/videos/939708585898436",
+   "programado": "2026-12-28 14:00",
+   "via": "windsor",
+   "fecha": "2026-12-28 06:28"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-28-sf4-cristiano-992-al-hilal.mp4",
- "actualizado": "2026-12-28 06:24"
+ "actualizado": "2026-12-28 06:28",
+ "estado": "completo"
 }
