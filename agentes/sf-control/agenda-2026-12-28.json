@@ -1,0 +1,57 @@
+{
+ "fecha": "2026-12-28",
+ "zona": "America/Ciudad_Juarez (MST, UTC-7)",
+ "nota": "Lunes sin partidos de los 8 temas: Premier sin jornada el 28 (SI y Football Web Pages); LaLiga vuelve el 2 ene; Liga MX el 8 ene; Al Nassr juega el 1 ene vs Al Hilal (The Week, Bolavip); Champions en febrero; Messi/MLS en receso; PSG sin partido hoy. Próximos con hora (Juárez = GMT−7): mar 29 Tottenham–Brighton 12:30, Hull–Leeds 12:30, Everton–Man City 13:15; mié 30 Fulham–Arsenal, United–Sunderland, Coventry–Brentford, Palace–Bournemouth, Newcastle–Forest 12:30, Villa–Liverpool e Ipswich–Chelsea 13:15 (SI + Football Web Pages). Tabla (Sky, 27 dic 20:37): Arsenal 38, City 34, Brighton 33, Liverpool 30 (17 PJ).",
+ "partidos": [],
+ "corrida_extra": null,
+ "proximos": [
+  {
+   "fecha": "2026-12-29",
+   "hora": "13:15",
+   "local": "Everton",
+   "visita": "Manchester City",
+   "liga": "Premier League",
+   "prioridad": 1,
+   "fuentes": [
+    "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule",
+    "https://www.footballwebpages.co.uk/premier-league/20261229"
+   ]
+  },
+  {
+   "fecha": "2026-12-29",
+   "hora": "12:30",
+   "local": "Tottenham",
+   "visita": "Brighton",
+   "liga": "Premier League",
+   "prioridad": 2,
+   "fuentes": [
+    "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule",
+    "https://www.footballwebpages.co.uk/premier-league/20261229"
+   ]
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "12:30",
+   "local": "Fulham",
+   "visita": "Arsenal",
+   "liga": "Premier League",
+   "prioridad": 1,
+   "fuentes": [
+    "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule",
+    "https://www.footballwebpages.co.uk/premier-league/20261230"
+   ]
+  },
+  {
+   "fecha": "2026-12-30",
+   "hora": "13:15",
+   "local": "Aston Villa",
+   "visita": "Liverpool",
+   "liga": "Premier League",
+   "prioridad": 1,
+   "fuentes": [
+    "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule",
+    "https://www.footballwebpages.co.uk/premier-league/20261230"
+   ]
+  }
+ ]
+}

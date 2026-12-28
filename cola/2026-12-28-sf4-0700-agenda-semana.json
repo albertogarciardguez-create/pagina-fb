@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-28-sf4-0700-agenda-semana",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-28-sf4-0700-agenda-semana.json",
+ "hora": "2026-12-28 07:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen agenda",
+ "serie": "Agenda",
+ "tema": "Hoy sin partidos de los 8 temas: lo que viene 29 dic–8 ene (Premier y Juárez–Cruz Azul)",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 85,
+  "gancho": 15,
+  "actualidad": 17,
+  "exactitud": 15,
+  "valor_informativo": 14,
+  "conversacion": 8,
+  "visual": 9,
+  "monetizable": 7
+ },
+ "costo": "$0"
+}

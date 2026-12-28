@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-28-sf4-0900-araujo-rayados",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-28-sf4-0900-araujo-rayados.json",
+ "hora": "2026-12-28 09:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen fichaje",
+ "serie": "Fichajes",
+ "tema": "OFICIAL: Julián Araujo (ex Barça) llega a Rayados a préstamo del Bournemouth",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 87,
+  "gancho": 17,
+  "actualidad": 18,
+  "exactitud": 15,
+  "valor_informativo": 13,
+  "conversacion": 9,
+  "visual": 8,
+  "monetizable": 7
+ },
+ "costo": "$0"
+}

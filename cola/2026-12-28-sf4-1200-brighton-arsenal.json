@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-28-sf4-1200-brighton-arsenal",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-28-sf4-1200-brighton-arsenal.json",
+ "hora": "2026-12-28 12:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen comparativa",
+ "serie": "Estadísticas",
+ "tema": "Brighton: mejor ataque (36) y mejor defensa (11) de la Premier y es 3.º; Arsenal líder con 38",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 87,
+  "gancho": 18,
+  "actualidad": 16,
+  "exactitud": 15,
+  "valor_informativo": 14,
+  "conversacion": 9,
+  "visual": 8,
+  "monetizable": 7
+ },
+ "costo": "$0"
+}
