@@ -61,6 +61,8 @@ jobs:
       PF_IG_ID: ${{ secrets.PF_IG_ID }}
       PF_YT_REFRESH: ${{ secrets.PF_YT_REFRESH }}
       PF_TIKTOK_REFRESH: ${{ secrets.PF_TIKTOK_REFRESH }}
+      NX_FB_PAGE_ID: ${{ secrets.NX_FB_PAGE_ID }}
+      NX_FB_TOKEN: ${{ secrets.NX_FB_TOKEN }}
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       TIKTOK_CLIENT_KEY: ${{ secrets.TIKTOK_CLIENT_KEY }}

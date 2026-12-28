@@ -20,6 +20,13 @@ from redes import GRAPH, ErrorRed, http  # noqa: E402
 
 TZ = ZoneInfo("America/Ciudad_Juarez")
 DIR = os.path.join(ROOT, "cola", "metricas")
+# Páginas medidas: (prefijo de secretos, nombre en cola/*.json, nombre para mostrar).
+# Nexo (NX) se mide solo si existen los secretos NX_FB_PAGE_ID y NX_FB_TOKEN.
+PAGINAS = (("SF", "senorfutbol", "Señor Fútbol"), ("IR", "impulsoreal", "Impulso Real"),
+           ("PF", "pulsofronterizo", "Impulso Fronterizo"), ("NX", "nexomemorial", "Nexo Memorial"))
+PREF = {pag: pref for pref, pag, _ in PAGINAS}
+PREF.update({"impulsofronterizo": "PF", "nexo": "NX"})  # alias: misma página
+NOMBRE = {pag: nom for _, pag, nom in PAGINAS}
 PESOS = {"seguidores": 10, "compartidos": 2, "comentarios": 2, "guardados": 1, "reacciones": 0.5}
 VISTAS_POR_PUNTO = 25  # cada 25 reproducciones = 1 punto (vistas y seguidores son lo que lleva a monetizar)
 # Meta retiró post_impressions_unique (v25, jun 2026); "views" (post_media_view) es la métrica que muestra el panel.
@@ -140,7 +147,7 @@ def puntaje(m):
 def seguidores(hoy):
     path = os.path.join(DIR, "seguidores.json")
     hist = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
-    for pref, nombre in (("SF", "senorfutbol"), ("IR", "impulsoreal")):
+    for pref, nombre, _ in PAGINAS:
         tok = env(f"{pref}_FB_TOKEN")
         if not tok:
             continue
@@ -153,7 +160,7 @@ def seguidores(hoy):
                 fila["instagram"] = http("GET", f"{GRAPH}/{env(pref + '_IG_ID')}?fields=followers_count&access_token={_q(tok)}").get("followers_count")
         except ErrorRed as e:
             fila["error"] = str(e)[:200]
-    for pref, nombre in (("SF", "senorfutbol"), ("IR", "impulsoreal")):
+    for pref, nombre, _ in PAGINAS:
         cid, sec, ref = env("YT_CLIENT_ID"), env("YT_CLIENT_SECRET"), env(f"{pref}_YT_REFRESH")
         if not (cid and sec and ref):
             continue
@@ -180,7 +187,7 @@ def main():
         if not os.path.exists(cola):
             continue
         item, est = json.load(open(cola, encoding="utf-8")), json.load(open(f, encoding="utf-8"))
-        pref = {"senorfutbol": "SF", "impulsoreal": "IR"}.get(item.get("pagina"))
+        pref = PREF.get(item.get("pagina"))
         hora = datetime.strptime(item["hora"], "%Y-%m-%d %H:%M").replace(tzinfo=TZ)
         dias = (ahora - hora).total_seconds() / 86400
         if dias < 0.5 or dias > 14 or not pref:
@@ -234,11 +241,11 @@ def _tabla(grupos, titulo):
 def resumen(pubs, hist):
     out = [f"# Indicadores — actualizado {datetime.now(TZ):%Y-%m-%d %H:%M}",
            "Puntaje = 10×seguidores nuevos + reproducciones/25 + 2×compartidos + 2×comentarios + guardados + 0.5×reacciones (FB+IG+YT)."]
-    for pag in ("senorfutbol", "impulsoreal"):
+    for _, pag, _ in PAGINAS:
         ps = {k: v for k, v in pubs.items() if v["pagina"] == pag}
         if not ps:
             continue
-        out.append(f"\n## {'Señor Fútbol' if pag == 'senorfutbol' else 'Impulso Real'}")
+        out.append(f"\n## {NOMBRE[pag]}")
         fmt, hora, dia = {}, {}, {}
         for v in ps.values():
             fmt.setdefault(v["formato"] or "?", []).append(v.get("puntaje", 0))
@@ -257,7 +264,7 @@ def resumen(pubs, hist):
     hace7 = (datetime.now(TZ).timestamp() - 7 * 86400)
     out.append(f"\n## Candidatas a promoción ({'ACTIVO' if cfg.get('activo') else 'apagado: $0, solo sugerencia'})")
     out += ["| Página | Publicación | Puntaje | Por qué |", "|---|---|---|---|"]
-    for pag in ("senorfutbol", "impulsoreal"):
+    for _, pag, _ in PAGINAS:
         ps = [(k, v) for k, v in pubs.items() if v["pagina"] == pag and
               datetime.strptime(v["hora"], "%Y-%m-%d %H:%M").replace(tzinfo=TZ).timestamp() >= hace7]
         for k, v in sorted(ps, key=lambda x: -x[1].get("puntaje", 0))[:cfg.get("por_semana", 2)]:
@@ -267,10 +274,13 @@ def resumen(pubs, hist):
     out += camino(pubs, hist)
     dias = sorted(hist)[-8:]
     if dias:
-        out += ["\n## Seguidores (últimos días)", "| Día | SF FB | SF IG | IR FB | IR IG |", "|---|---|---|---|---|"]
+        cols = [(pref, pag) for pref, pag, _ in PAGINAS if any(pag in hist[d] for d in dias)]
+        out += ["\n## Seguidores (últimos días)",
+                "| Día | " + " | ".join(f"{pr} FB | {pr} IG" for pr, _ in cols) + " |",
+                "|---|" + "---|---|" * len(cols)]
         for d in dias:
             g = lambda p, r: hist[d].get(p, {}).get(r, "–")
-            out.append(f"| {d} | {g('senorfutbol', 'facebook')} | {g('senorfutbol', 'instagram')} | {g('impulsoreal', 'facebook')} | {g('impulsoreal', 'instagram')} |")
+            out.append(f"| {d} | " + " | ".join(f"{g(pag, 'facebook')} | {g(pag, 'instagram')}" for _, pag in cols) + " |")
     open(os.path.join(DIR, "RESUMEN.md"), "w", encoding="utf-8").write("\n".join(out) + "\n")
 
 
@@ -291,7 +301,9 @@ def camino(pubs, hist):
         return f"{min(100, 100 * a / b):.0f} %" if b else "–"
     yt, tt, fb = metas["youtube"], metas["tiktok"], metas["facebook"]
     out = ["\n## Camino a monetizar", "| Página | Meta | Actual | Avance |", "|---|---|---|---|"]
-    for pag, nom in (("senorfutbol", "SF"), ("impulsoreal", "IR")):
+    for nom, pag, _ in PAGINAS:
+        if pag not in ult:
+            continue
         a = ult.get(pag, {})
         fbs = a.get("facebook") or 0
         hito = next((h for h in fb["seguidores_hito"] if h > fbs), fb["seguidores_hito"][-1])
