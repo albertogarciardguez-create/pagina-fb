@@ -41,6 +41,9 @@ Guía completa: **`agentes/SF-4.0.md`**. Resumen: se suspenden la mascota, el De
 - Nunca pongas tokens ni llaves en el repositorio, en la hoja ni en mensajes. Los secretos viven solo en GitHub.
 - Clona con `git clone --depth 30 https://github.com/albertogarciardguez-create/pagina-fb ~/pagina-fb` (tiempo de espera generoso) y corre `bash setup.sh` antes de generar.
 
+## 🟣 IMPULSO REAL · ESTRATEGIA EDITORIAL 27 DIC 2026 (pedido de Alberto: «agrega este prompt para los videos siguientes») — manda sobre lo de IR que choque
+Guía completa y texto original: **`agentes/IR-ESTRATEGIA-2026-12-27.md`**. Resumen: 8 series (Palabras que dejan huella, El mundo también tiene buenas noticias, Sabiduría de los estoicos, Historias que cambian tu manera de pensar, Impulso Saludable, Fe que transforma, El porqué de las cosas y potenciar lo ganador), **dentro de los 3 reels diarios del agente** (decisión de Alberto), 70 % formatos probados / 30 % series nuevas, ajuste semanal con datos reales. No se elimina nada que funcione; Sabiduría en 15 segundos sigue igual con su tarea.
+
 ## 🟠 ACTUALIZACIÓN AUDIOVISUAL · IR · retro del Panel (21 dic 2026, pedido de Alberto: «tómalo en cuenta y toma acción inmediata»)
 Panel de Facebook de Impulso Real, últimos 30 días (21 nov – 20 dic): 12,658 visualizaciones (−19 %), 4,864 reproducciones de 3 s (+8 %), **52 reproducciones de 1 minuto (−89 %)**, 1 d 6 h de reproducción (+1 %). Reels = 99.6 % de las visualizaciones; **no seguidores = 99.5 %**.
 Lectura: el 3 s sube, pero casi nadie llega al minuto, porque desde el 16 dic todos los videos duran 44–58 s: **no pueden sumar reproducciones de 1 minuto**. Y casi todo el alcance es de gente que no nos sigue: conseguimos vistas, no seguidores.
