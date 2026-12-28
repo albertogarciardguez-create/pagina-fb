@@ -1,0 +1,58 @@
+{
+ "serie": "Sabiduría en 15 segundos",
+ "voz": "jorge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "cola": 3.0,
+ "edge_rate": "+2%",
+ "id": "2026-12-28-sab-frankl-libertad",
+ "estilo": "hud",
+ "categoria": "Reflexión de vida · actitud",
+ "vis": "puerta",
+ "clave": "actitud",
+ "vis_y": 1480,
+ "tam": 62,
+ "hud": {
+  "tr": "SABIDURÍA 012",
+  "bl": "REFLEXIÓN DE VIDA"
+ },
+ "gancho": {
+  "kicker": "VIKTOR FRANKL · 1946",
+  "titulo": "Lo que nadie te quita",
+  "sub": "tu última libertad"
+ },
+ "gancho_voz": "¿Crees que ya no puedes elegir nada?",
+ "frase": "Al hombre se le puede arrebatar todo, salvo una cosa: la última de las libertades humanas, elegir su actitud ante cualquier circunstancia.",
+ "resaltar": [
+  "elegir",
+  "todo,",
+  "libertades",
+  "actitud"
+ ],
+ "autor": "Viktor Frankl",
+ "obra": "El hombre en busca de sentido · traducción libre",
+ "fuente": {
+  "cita": "Viktor E. Frankl, El hombre en busca de sentido (1946; ed. en inglés Man's Search for Meaning, Beacon Press): «Everything can be taken from a man but one thing: the last of the human freedoms—to choose one's attitude in any given set of circumstances, to choose one's own way.» Traducción libre.",
+  "urls": [
+   "https://www.pbs.org/wgbh/questionofgod/voices/frankl.html",
+   "https://www.themarginalian.org/2013/03/26/viktor-frankl-mans-search-for-meaning/"
+  ]
+ },
+ "post": "Al hombre se le puede arrebatar todo, salvo una cosa: la última de las libertades humanas, elegir su actitud ante cualquier circunstancia.\n\nLo escribió Viktor Frankl, psiquiatra que sobrevivió a los campos de concentración, en El hombre en busca de sentido. Hay días en que no controlas lo que pasa, pero sí cómo lo enfrentas.\n\n¿En qué momento necesitabas escuchar esto?",
+ "hashtags": [
+  "#ImpulsoReal",
+  "#SabiduriaDiaria",
+  "#ViktorFrankl",
+  "#Reflexion"
+ ],
+ "redes_textos": {
+  "tiktok": "«Al hombre se le puede arrebatar todo, salvo una cosa: la última de las libertades humanas, elegir su actitud.» — Viktor Frankl, El hombre en busca de sentido. ¿En qué momento necesitabas escuchar esto? #ViktorFrankl #Reflexion #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "Viktor Frankl: la libertad que nadie te quita #Shorts",
+   "descripcion": "Viktor E. Frankl, El hombre en busca de sentido (traducción libre). Voz generada con IA.\n\n#ViktorFrankl #Reflexion #SabiduriaDiaria"
+  }
+ },
+ "sub_y": 900,
+ "seguir_y": 1785,
+ "fig_dy": 180
+}

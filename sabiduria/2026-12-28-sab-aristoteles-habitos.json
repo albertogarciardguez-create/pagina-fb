@@ -1,0 +1,69 @@
+{
+ "serie": "Sabiduría en 15 segundos",
+ "voz": "jorge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "cola": 3.0,
+ "edge_rate": "+2%",
+ "id": "2026-12-28-sab-aristoteles-habitos",
+ "estilo": "hud",
+ "categoria": "Filosofía",
+ "vis": "escalera",
+ "clave": "valientes,",
+ "peldanos": [
+  "justos",
+  "moderados,",
+  "valientes,"
+ ],
+ "etiquetas": [
+  "JUSTICIA",
+  "MODERACIÓN",
+  "VALENTÍA"
+ ],
+ "hud": {
+  "tr": "SABIDURÍA 011",
+  "bl": "FILOSOFÍA"
+ },
+ "gancho": {
+  "kicker": "ARISTÓTELES · ÉTICA",
+  "titulo": "¿Esperas estar listo?",
+  "sub": "la virtud se practica"
+ },
+ "gancho_voz": "¿Esperas sentirte valiente para empezar?",
+ "frase": "Nos volvemos justos haciendo actos justos; moderados, haciendo actos moderados; valientes, haciendo actos valientes.",
+ "resaltar": [
+  "valiente",
+  "justos",
+  "justos;",
+  "moderados,",
+  "moderados;",
+  "valientes,",
+  "valientes."
+ ],
+ "autor": "Aristóteles",
+ "obra": "Ética a Nicómaco II, 1 · traducción libre",
+ "fuente": {
+  "cita": "Aristóteles, Ética a Nicómaco, libro II, cap. 1 (1103a-b). Trad. W. D. Ross: «So too we become just by doing just acts, temperate by doing temperate acts, brave by doing brave acts.» Trad. F. H. Peters: «And so by doing just acts we become just, and by doing acts of temperance and courage we become temperate and courageous.» Traducción libre al español.",
+  "urls": [
+   "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
+   "https://standardebooks.org/ebooks/aristotle/nicomachean-ethics/f-h-peters/text/book-2"
+  ]
+ },
+ "post": "Nos volvemos justos haciendo actos justos; moderados, haciendo actos moderados; valientes, haciendo actos valientes.\n\nLo escribió Aristóteles en la Ética a Nicómaco (libro II, capítulo 1). La valentía no llega antes de actuar: se construye actuando, un escalón a la vez.\n\n¿Qué hábito quieres empezar a practicar esta semana?",
+ "hashtags": [
+  "#ImpulsoReal",
+  "#SabiduriaDiaria",
+  "#Aristoteles",
+  "#Habitos"
+ ],
+ "redes_textos": {
+  "tiktok": "«Nos volvemos justos haciendo actos justos; moderados, haciendo actos moderados; valientes, haciendo actos valientes.» — Aristóteles, Ética a Nicómaco II, 1. ¿Qué hábito quieres empezar a practicar esta semana? #Aristoteles #Habitos #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "Aristóteles: la valentía se practica #Shorts",
+   "descripcion": "Aristóteles, Ética a Nicómaco, libro II, capítulo 1 (traducción libre a partir de W. D. Ross y F. H. Peters). Voz generada con IA.\n\n#Aristoteles #Habitos #SabiduriaDiaria"
+  }
+ },
+ "sub_y": 1720,
+ "tam": 70,
+ "vis_y": 1580
+}
