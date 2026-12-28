@@ -1,0 +1,27 @@
+{
+ "id": "2026-12-28-sf4-1200-brighton-arsenal",
+ "plantilla": "comparativa",
+ "liga": "PREMIER LEAGUE · J17",
+ "titulo": "MEJOR ATAQUE Y MEJOR DEFENSA… Y ES TERCERO",
+ "l": {"t": "BRIGHTON", "c": "#0057B8"},
+ "r": {"t": "ARSENAL", "c": "#EF0107"},
+ "filas": [
+  {"label": "Lugar", "l": "3.º", "r": "1.º", "mejor": "r"},
+  {"label": "Puntos", "l": 33, "r": 38, "mejor": "r"},
+  {"label": "Goles a favor", "l": 36, "r": 29, "mejor": "l"},
+  {"label": "Goles en contra", "l": 11, "r": 15, "mejor": "l"},
+  {"label": "Diferencia", "l": "+25", "r": "+14", "mejor": "l"}
+ ],
+ "fuente": "Fuentes: Sky Sports · Statz · Sports Mole · Nacionale",
+ "actualizado": "28 dic · 6:40 a. m.",
+ "post": "Brighton tiene el ataque más goleador de la Premier (36 goles) y la defensa menos goleada (11)… y aun así es tercero, a 5 puntos del líder Arsenal, tras 17 partidos.\n\nArsenal: 38 puntos, 29 a favor y 15 en contra. Brighton: 33 puntos, 36 a favor y 11 en contra.\n\n¿Brighton puede pelear la Premier o se le va a acabar la gasolina?",
+ "hashtags": ["#PremierLeague", "#Brighton", "#Arsenal"],
+ "sources": [
+  "https://www.skysports.com/football/crystal-palace-vs-arsenal/table/7008379296317574232",
+  "https://statz.ai/competitions/premier-league/stats/defending",
+  "https://statz.ai/statz-leaders/teams/premier-league/attacking",
+  "https://www.sportsmole.co.uk:443/football/premier-league/best-attack.html",
+  "https://standingstoday.com/premier-league/table/",
+  "https://www.nacionale.com/en/articles/who-is-top-of-prem-table-arsenal-four-points-clear-man-utd-out-of-bottom-three"
+ ]
+}
