@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-27-sf4-futbol-del-dia",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-27-sf4-futbol-del-dia.json",
+ "hora": "2026-12-27 22:00",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · El Fútbol del Día (video deportivo, tema mesa)",
+ "serie": "El Fútbol del Día",
+ "tema": "Palace 1-1 Arsenal (City a 4), triplete de João Pedro, United sale del descenso, Al Nassr cae sin Cristiano, Denzell García al Atlas y lo que viene",
+ "objetivo": "alcance",
+ "calidad": {"total": 88, "gancho": 18, "actualidad": 18, "exactitud": 15, "valor_informativo": 15, "conversacion": 9, "visual": 8, "monetizable": 5},
+ "costo": "$0",
+ "experimento": "Fútbol del Día con Premier + Cristiano + Liga MX y agenda sin horas; 66.9 s"
+}

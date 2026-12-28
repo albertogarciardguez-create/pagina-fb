@@ -1,0 +1,396 @@
+{
+ "id": "2026-12-27-sf4-futbol-del-dia",
+ "titulo": "EL FÚTBOL DEL DÍA · 27 dic: el Arsenal empata y el City queda a 4",
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "liga": "EL FÚTBOL DEL DÍA",
+ "colores": [
+  "#C4F52B",
+  "#EF0107"
+ ],
+ "nota": "Corrida 21:03 del 27 dic. Reúne lo verificado en la tarde con 2+ fuentes (ver control del día): Palace 1-1 Arsenal (Havertz 71', Disasi 80'; Arsenal 38 y City 34: Sky + El Folio; Arsenal 17 PJ tras jugar con 16, City 17 PJ: Football Web Pages 26 dic). Coventry 1-3 Chelsea, triplete de João Pedro y Mason-Clark (Sky + En Cancha; minutos no coinciden: sin minutos). United 2-0 Forest, Tielemans 47' y Rashford sin minuto (ESPN, La Razón, beIN); United 14, 17.º. Al Nassr 1-2 Al Wasl sin Cristiano (EFE/Fox Deportes + DSN). Denzell García oficial al Atlas, 121 partidos de liga (TUDN + Excélsior). Clausura 2027: Juárez vs Cruz Azul vie 8 ene (TUDN, Excélsior, TV Azteca). Próximos: Everton vs City mar 29 (SI + SportsCafe), Fulham vs Arsenal mié 30 (SI + NBC), Aston Villa vs Liverpool mié 30 (SI + Fox Sports). Solo días, sin horas.",
+ "scenes": [
+  {
+   "say": "¡El líder tropieza! El Arsenal empata en casa del Palace y el City queda a cuatro puntos.",
+   "mus": "deportivo",
+   "resalta": [
+    "tropieza",
+    "arsenal",
+    "cuatro"
+   ],
+   "chip": {
+    "t": "EL FÚTBOL DEL DÍA · 27 DIC",
+    "r": 0
+   },
+   "graf": [
+    {
+     "k": "marcador",
+     "local": "CRYSTAL PALACE",
+     "visita": "ARSENAL",
+     "cl": "#1B458F",
+     "cv": "#EF0107",
+     "gl": 1,
+     "gv": 1,
+     "min": "FINAL",
+     "autores": {
+      "l": [
+       "Disasi 80'"
+      ],
+      "v": [
+       "Havertz 71'"
+      ]
+     },
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "golpes": [
+    {
+     "r": 0.05
+    }
+   ],
+   "fuente": "Fuentes: Palace · Sky Sports"
+  },
+  {
+   "say": "Havertz abrió el marcador al setenta y uno. Pero Disasi empató de cabeza al ochenta.",
+   "mus": "deportivo",
+   "resalta": [
+    "havertz",
+    "disasi",
+    "cabeza"
+   ],
+   "colores": [
+    "#1B458F",
+    "#EF0107"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "LOS GOLES EN SELHURST PARK",
+     "items": [
+      {
+       "a": "71'",
+       "t": "HAVERTZ · ARSENAL",
+       "c": "#EF0107"
+      },
+      {
+       "a": "80'",
+       "t": "DISASI · PALACE",
+       "c": "#1B458F"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: Palace · Sky Sports"
+  },
+  {
+   "say": "El Arsenal llega a treinta y ocho puntos. El City tiene treinta y cuatro, con los mismos partidos.",
+   "mus": "deportivo",
+   "resalta": [
+    "treinta",
+    "ocho",
+    "cuatro"
+   ],
+   "colores": [
+    "#EF0107",
+    "#6CABDD"
+   ],
+   "graf": [
+    {
+     "k": "tabla",
+     "titulo": "ARRIBA DE LA PREMIER",
+     "filas": [
+      {
+       "pos": 1,
+       "t": "ARSENAL · 17 PJ",
+       "pts": 38,
+       "hl": true,
+       "c": "#EF0107"
+      },
+      {
+       "pos": 2,
+       "t": "MAN CITY · 17 PJ",
+       "pts": 34,
+       "c": "#6CABDD"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: Sky Sports · El Folio"
+  },
+  {
+   "say": "La figura del día: João Pedro. Triplete para que el Chelsea ganara tres a uno en Coventry.",
+   "mus": "deportivo",
+   "resalta": [
+    "joão",
+    "pedro",
+    "triplete"
+   ],
+   "colores": [
+    "#59CBE8",
+    "#034694"
+   ],
+   "chip": {
+    "t": "PREMIER · JORNADA 17",
+    "s": 0,
+    "at": 0
+   },
+   "graf": [
+    {
+     "k": "marcador",
+     "local": "COVENTRY",
+     "visita": "CHELSEA",
+     "cl": "#59CBE8",
+     "cv": "#034694",
+     "gl": 1,
+     "gv": 3,
+     "min": "FINAL",
+     "autores": {
+      "l": [
+       "Mason-Clark"
+      ],
+      "v": [
+       "João Pedro (3)"
+      ]
+     },
+     "ya": true,
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "fuente": "Fuentes: Sky Sports · En Cancha"
+  },
+  {
+   "say": "Y respira el United: dos a cero al Forest, con goles de Tielemans y Rashford. Sale del descenso.",
+   "mus": "deportivo",
+   "resalta": [
+    "united",
+    "tielemans",
+    "rashford",
+    "descenso"
+   ],
+   "colores": [
+    "#DA291C",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "marcador",
+     "local": "MAN UNITED",
+     "visita": "NOTT. FOREST",
+     "cl": "#DA291C",
+     "cv": "#F2F1EB",
+     "gl": 2,
+     "gv": 0,
+     "min": "FINAL",
+     "autores": {
+      "l": [
+       "Tielemans 47'",
+       "Rashford"
+      ],
+      "v": []
+     },
+     "ya": true,
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "fuente": "Fuentes: ESPN · La Razón · beIN"
+  },
+  {
+   "say": "En Asia, sin Cristiano, el Al Nassr perdió uno a dos contra el Al Wasl en la Champions.",
+   "mus": "deportivo",
+   "resalta": [
+    "cristiano",
+    "perdió"
+   ],
+   "colores": [
+    "#FFD100",
+    "#F2F1EB"
+   ],
+   "chip": {
+    "t": "CHAMPIONS DE ASIA",
+    "s": 0,
+    "at": 0
+   },
+   "graf": [
+    {
+     "k": "marcador",
+     "local": "AL NASSR",
+     "visita": "AL WASL",
+     "cl": "#FFD100",
+     "cv": "#F2F1EB",
+     "gl": 1,
+     "gv": 2,
+     "min": "FINAL",
+     "autores": {
+      "l": [
+       "Maran 90+3'"
+      ],
+      "v": [
+       "Serginho 18'",
+       "Taremi 66'"
+      ]
+     },
+     "ya": true,
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: EFE · DSN"
+  },
+  {
+   "say": "En la Liga MX, ya es oficial: Denzell García deja al FC Juárez y se va al Atlas, después de ciento veintiún partidos con los Bravos.",
+   "mus": "deportivo",
+   "resalta": [
+    "oficial",
+    "denzell",
+    "atlas"
+   ],
+   "colores": [
+    "#D2232A",
+    "#C8102E"
+   ],
+   "chip": {
+    "t": "LIGA MX · OFICIAL",
+    "s": 0,
+    "at": 0
+   },
+   "graf": [
+    {
+     "k": "titular",
+     "t": "DENZELL GARCÍA\nAL ATLAS",
+     "hl": [
+      1
+     ],
+     "sub": "121 PARTIDOS DE LIGA CON EL FC JUÁREZ",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: TUDN · Excélsior"
+  },
+  {
+   "say": "Lo que viene: el City visita al Everton el martes. El miércoles, Fulham contra Arsenal y Aston Villa contra Liverpool. Y el ocho de enero arranca el Clausura con Juárez contra Cruz Azul.",
+   "mus": "deportivo",
+   "resalta": [
+    "city",
+    "arsenal",
+    "liverpool",
+    "juárez"
+   ],
+   "colores": [
+    "#EF0107",
+    "#6CABDD"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "LO QUE VIENE",
+     "items": [
+      {
+       "a": "MAR 29",
+       "t": "EVERTON vs MAN CITY",
+       "c": "#6CABDD"
+      },
+      {
+       "a": "MIÉ 30",
+       "t": "FULHAM vs ARSENAL",
+       "c": "#EF0107"
+      },
+      {
+       "a": "MIÉ 30",
+       "t": "ASTON VILLA vs LIVERPOOL",
+       "c": "#C8102E"
+      },
+      {
+       "a": "8 ENE",
+       "t": "JUÁREZ vs CRUZ AZUL",
+       "c": "#D2232A"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: SI · NBC · TUDN"
+  },
+  {
+   "tipo": "cierre",
+   "say": "El City se acerca. ¿El Arsenal aguanta y es campeón, o se lo alcanzan? ¡Te leo en los comentarios!",
+   "mus": "deportivo",
+   "q": [
+    "¿EL ARSENAL AGUANTA",
+    "LA PRESIÓN DEL CITY?"
+   ],
+   "opts": [
+    "SÍ, CAMPEÓN",
+    "LO ALCANZAN"
+   ]
+  }
+ ],
+ "post": "⚽ EL FÚTBOL DEL DÍA · domingo 27 de diciembre\n\nCrystal Palace 1-1 Arsenal (Havertz 71', Disasi 80'): el líder llega a 38 puntos y el City, con 34, queda a 4.\nCoventry 1-3 Chelsea: triplete de João Pedro.\nMan United 2-0 Nottingham Forest (Tielemans 47', Rashford): el United sale del descenso.\nAl Nassr 1-2 Al Wasl, sin Cristiano, en la Champions de Asia.\nLiga MX: es oficial, Denzell García deja al FC Juárez y va al Atlas tras 121 partidos de liga.\n\nLo que viene: Everton vs Man City (mar 29) · Fulham vs Arsenal y Aston Villa vs Liverpool (mié 30) · Juárez vs Cruz Azul abre el Clausura 2027 (vie 8 de enero).\n\n¿El Arsenal aguanta la presión del City? 👇",
+ "hashtags": [
+  "#PremierLeague",
+  "#Arsenal",
+  "#Chelsea",
+  "#LigaMX",
+  "#FCJuárez"
+ ],
+ "sources": [
+  "https://www.cpfc.co.uk/match/2645357/men/premier-league/2026-27/crystal-palace-vs-arsenal-2026-12-27/",
+  "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606",
+  "https://elfolio.es/crystal-palace-arsenal/",
+  "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605",
+  "https://www.encancha.cl/internacional/2026/12/27/en-vivo-coventry-city-vs-chelsea-por-premier-league-minuto-a-minuto-330354.html",
+  "https://www.espn.com/soccer/report/_/gameId/401879195",
+  "https://www.razon.com.mx/deportes/2026/12/27/manchester-united-vence-al-nottingham-forest-y-mauricio-pochettino-suma-su-2da-victoria-en-9-juegos/",
+  "https://www.beinsports.com/en-us/soccer/premier-league/articles/all-goals-manchester-united-vs-nottingham-forest-premier-league-2026-12-27",
+  "https://www.foxdeportes.com/saudi-pro-league/nota/sin-cristiano-ronaldo-al-nassr-cayo-en-la-champions-league-asiatica",
+  "https://dsn.pe/al-nassr-cayo-1-2-ante-al-wasl-sin-cristiano-ronaldo-y-desaprovecho-la-oportunidad-de-clasificar-a-octavos-de-la-champions-de-asia/",
+  "https://www.tudn.com/futbol/liga-mx/denzell-garcia-oficialmente-nuevo-jugador-del-atlas-procedente-de-juarez-liga-mx",
+  "https://www.excelsior.com.mx/deportes/denzell-garcia-ficha-con-atlas-acuerdo-historico-con-bravos-juarez",
+  "https://www.tudn.com/futbol/liga-mx/calendario-de-partidos-del-clausura-2027-de-liga-mx-fechas-del-nuevo-torneo",
+  "https://www.excelsior.com.mx/deportes/calendario-oficial-clausura-2027-liga-mx-fechas-jornadas",
+  "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule",
+  "https://www.nbcsports.com/soccer/live/crystal-palace-vs-arsenal-live-updates-score-goals-highlights-stats-2026-december-27",
+  "https://sportscafe.in/football/live/england/premier-league/eve-vs-mci-7066066/match-details",
+  "https://www.foxsports.com/soccer/premier-league-aston-villa-vs-liverpool-dec-30-2026-game-boxscore-891236",
+  "https://www.footballwebpages.co.uk/premier-league/20261226"
+ ],
+ "redes_textos": {
+  "youtube": {
+   "titulo": "El Arsenal empata con el Palace y el City queda a 4; triplete de João Pedro #Shorts",
+   "descripcion": "Todos los resultados del domingo en la Premier, Cristiano y la Liga MX, y lo que viene.\n¿El Arsenal aguanta la presión del City?\n#PremierLeague #Arsenal #Chelsea"
+  },
+  "tiktok": "El Arsenal empata 1-1 con el Palace y el City queda a 4. Triplete de João Pedro en el 1-3 del Chelsea, el United sale del descenso y el Al Nassr cae sin Cristiano. ¿El Arsenal aguanta la presión del City? #premierleague #arsenal #chelsea #ligamx #futbol",
+  "facebook": "⚽ EL FÚTBOL DEL DÍA · domingo 27 de diciembre\n\nCrystal Palace 1-1 Arsenal (Havertz 71', Disasi 80'): el líder llega a 38 puntos y el City, con 34, queda a 4.\nCoventry 1-3 Chelsea: triplete de João Pedro.\nMan United 2-0 Nottingham Forest (Tielemans 47', Rashford): el United sale del descenso.\nAl Nassr 1-2 Al Wasl, sin Cristiano, en la Champions de Asia.\nLiga MX: es oficial, Denzell García deja al FC Juárez y va al Atlas tras 121 partidos de liga.\n\nLo que viene: Everton vs Man City (mar 29) · Fulham vs Arsenal y Aston Villa vs Liverpool (mié 30) · Juárez vs Cruz Azul abre el Clausura 2027 (vie 8 de enero).\n\n¿El Arsenal aguanta la presión del City? 👇\n\n#PremierLeague #Arsenal #Chelsea #LigaMX #FCJuárez"
+ }
+}
