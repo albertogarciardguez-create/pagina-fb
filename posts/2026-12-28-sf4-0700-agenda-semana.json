@@ -1,0 +1,60 @@
+{
+ "id": "2026-12-28-sf4-0700-agenda-semana",
+ "plantilla": "agenda",
+ "liga": "AGENDA · SEMANA",
+ "fecha": "LO QUE VIENE · 29 DIC AL 8 ENE",
+ "items": [
+  {
+   "h": "MAR 12:30",
+   "partido": "TOTTENHAM VS BRIGHTON",
+   "liga": "Premier League"
+  },
+  {
+   "h": "MAR 13:15",
+   "partido": "EVERTON VS MAN CITY",
+   "liga": "Premier League · el 2.º, a 4 del líder"
+  },
+  {
+   "h": "MIÉ 12:30",
+   "partido": "FULHAM VS ARSENAL",
+   "liga": "Premier League · el líder"
+  },
+  {
+   "h": "MIÉ 12:30",
+   "partido": "MAN UNITED VS SUNDERLAND",
+   "liga": "Premier League"
+  },
+  {
+   "h": "MIÉ 13:15",
+   "partido": "ASTON VILLA VS LIVERPOOL",
+   "liga": "Premier League"
+  },
+  {
+   "h": "MIÉ 13:15",
+   "partido": "IPSWICH VS CHELSEA",
+   "liga": "Premier League"
+  },
+  {
+   "h": "8 ENE 20:00",
+   "partido": "FC JUÁREZ VS CRUZ AZUL",
+   "liga": "Liga MX · abre el Clausura 2027"
+  }
+ ],
+ "fuente": "Fuentes: SI · Football Web Pages · TUDN · Excélsior",
+ "actualizado": "28 dic · 6:40 a. m.",
+ "post": "📅 Hoy lunes no juega ninguno de los grandes. Esto es lo que viene (hora de Cd. Juárez):\n\nMar 29 · 12:30 Tottenham vs Brighton\nMar 29 · 13:15 Everton vs Manchester City\nMié 30 · 12:30 Fulham vs Arsenal\nMié 30 · 12:30 Manchester United vs Sunderland\nMié 30 · 13:15 Aston Villa vs Liverpool\nMié 30 · 13:15 Ipswich vs Chelsea\nVie 8 ene · 20:00 FC Juárez vs Cruz Azul (arranca el Clausura 2027)\n\nArsenal (38) le saca 4 al City (34). ¿Quién llega líder al 2027?",
+ "hashtags": [
+  "#PremierLeague",
+  "#Arsenal",
+  "#ManCity",
+  "#LigaMX",
+  "#FCJuárez"
+ ],
+ "sources": [
+  "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule",
+  "https://www.footballwebpages.co.uk/premier-league/20261229",
+  "https://www.footballwebpages.co.uk/premier-league/20261230",
+  "https://www.tudn.com/futbol/liga-mx/calendario-de-partidos-del-clausura-2027-de-liga-mx-fechas-del-nuevo-torneo",
+  "https://www.excelsior.com.mx/deportes/calendario-oficial-clausura-2027-liga-mx-fechas-jornadas"
+ ]
+}
