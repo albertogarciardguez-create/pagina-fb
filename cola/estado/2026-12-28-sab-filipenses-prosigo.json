@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1189936106859783",
+   "url": "https://www.facebook.com/1189936106859783",
+   "programado": "2026-12-28 07:00",
+   "via": "windsor",
+   "post_id": "148464441688589_122277502838101860"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-28-sab-filipenses-prosigo.mp4",
- "actualizado": "2026-12-28 05:24"
+ "actualizado": "2026-12-28 05:40",
+ "estado": "completo"
 }
