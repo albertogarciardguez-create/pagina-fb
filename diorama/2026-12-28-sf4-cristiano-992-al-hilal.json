@@ -1,0 +1,204 @@
+{
+ "id": "2026-12-28-sf4-cristiano-992-al-hilal",
+ "titulo": "SF 4.0 · Cristiano sigue en 992: su próximo intento es el clásico contra Al Hilal (1 ene)",
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "liga": "CRISTIANO RONALDO · AL NASSR",
+ "colores": [
+  "#FDB913",
+  "#1E4FB0"
+ ],
+ "nota": "Verificado 28 dic: 992 goles con el gol de la final de la Supercopa saudí del 23 dic (Al Jazeera, The Week, TV Azteca). Ausente en Al Nassr 1-2 Al Wasl del 27 dic (EFE/Fox Deportes y DSN, control del 27). Próximos: 1 ene vs Al Hilal (Liga), 7 ene en Al Fateh (Liga), 12 ene vs Al Kholood (Copa del Rey, octavos) — The Week y Bolavip coinciden. Hora del 1 ene solo en The Week → no se usa. El motivo de la ausencia (descanso, reportado por un periodista en X) no se usa.",
+ "scenes": [
+  {
+   "say": "Cristiano sigue en novecientos noventa y dos goles… y su próximo intento es el clásico contra Al Hilal.",
+   "mus": "deportivo",
+   "resalta": [
+    "novecientos",
+    "noventa",
+    "dos",
+    "hilal"
+   ],
+   "chip": {
+    "t": "CRISTIANO · CAMINO AL 1,000",
+    "r": 0
+   },
+   "graf": [
+    {
+     "k": "titular",
+     "t": "CRISTIANO\nSIGUE EN\n992",
+     "hl": [
+      2
+     ],
+     "sub": "A 8 GOLES DE LOS 1,000",
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "golpes": [
+    {
+     "r": 0.05
+    }
+   ],
+   "fuente": "Fuentes: Al Jazeera · The Week"
+  },
+  {
+   "say": "El veintitrés de diciembre marcó en la final de la Supercopa saudí… y Al Nassr fue campeón.",
+   "mus": "deportivo",
+   "resalta": [
+    "supercopa",
+    "campeón"
+   ],
+   "graf": [
+    {
+     "k": "dato",
+     "n": "992",
+     "l": "GOLES EN SU CARRERA",
+     "cuenta": true,
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "fuente": "Fuentes: Al Jazeera · The Week"
+  },
+  {
+   "say": "Ayer no jugó, y Al Nassr perdió uno a dos con Al Wasl en la Champions de Asia.",
+   "mus": "deportivo",
+   "resalta": [
+    "no",
+    "jugó",
+    "perdió"
+   ],
+   "colores": [
+    "#FDB913",
+    "#2B2B2B"
+   ],
+   "graf": [
+    {
+     "k": "marcador",
+     "local": "AL NASSR",
+     "visita": "AL WASL",
+     "cl": "#FDB913",
+     "cv": "#2B2B2B",
+     "gl": 1,
+     "gv": 2,
+     "min": "FINAL",
+     "ya": true,
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: EFE · DSN"
+  },
+  {
+   "say": "Lo que viene: Al Hilal el uno de enero, Al Fateh el siete y Al Kholood el doce.",
+   "mus": "deportivo",
+   "resalta": [
+    "hilal",
+    "fateh",
+    "kholood"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "LO QUE VIENE PARA AL NASSR",
+     "items": [
+      {
+       "a": "1 ENE",
+       "t": "AL NASSR vs AL HILAL · LIGA",
+       "c": "#1E4FB0"
+      },
+      {
+       "a": "7 ENE",
+       "t": "AL FATEH vs AL NASSR · LIGA",
+       "c": "#1F7A3A"
+      },
+      {
+       "a": "12 ENE",
+       "t": "AL NASSR vs AL KHOLOOD · COPA",
+       "c": "#FDB913"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: The Week · Bolavip"
+  },
+  {
+   "say": "Le faltan ocho. Y el uno de enero va contra Al Hilal, el clásico de Riad.",
+   "mus": "deportivo",
+   "resalta": [
+    "ocho",
+    "clásico"
+   ],
+   "graf": [
+    {
+     "k": "dato",
+     "n": "8",
+     "l": "GOLES PARA LLEGAR A 1,000",
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "fuente": "Fuentes: The Week · Bolavip"
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Cristiano llega al gol mil antes de que termine enero?",
+   "mus": "deportivo",
+   "q": [
+    "¿LLEGA AL GOL 1,000",
+    "ANTES DE FEBRERO?"
+   ],
+   "opts": [
+    "SÍ, EN ENERO",
+    "NO, TARDA MÁS"
+   ]
+  }
+ ],
+ "post": "Cristiano Ronaldo sigue en 992 goles: le faltan 8 para los 1,000.\n\nMarcó el 992 en la final de la Supercopa de Arabia (23 dic). Ayer no jugó y Al Nassr perdió 1-2 con Al Wasl en la Champions de Asia.\n\nLo que viene: Al Hilal (1 ene, liga), Al Fateh (7 ene, liga) y Al Kholood (12 ene, Copa del Rey).\n\n¿Llega al gol 1,000 antes de febrero?",
+ "hashtags": [
+  "#CristianoRonaldo",
+  "#CR7",
+  "#AlNassr",
+  "#AlHilal"
+ ],
+ "redes_textos": {
+  "tiktok": "Cristiano sigue en 992 ⚽ Le faltan 8 y el 1 de enero va contra Al Hilal. ¿Llega a los 1,000 en enero? #cristianoronaldo #cr7 #alnassr #futbol",
+  "youtube": {
+   "titulo": "Cristiano a 8 de los 1,000: lo que viene para Al Nassr #Shorts",
+   "descripcion": "992 goles, la derrota sin él ante Al Wasl y sus próximos 3 partidos.\n#CristianoRonaldo #AlNassr"
+  }
+ },
+ "sources": [
+  "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup",
+  "https://www.tvazteca.com/aztecadeportes/futbol-internacional/cristiano-ronaldo-conquista-la-supercopa-de-arabia-con-el-al-nassr-y-se-acerca-a-los-mil-goles-en-su-carrera/?outputType=amp",
+  "https://www.theweek.in/news/sports/2026/12/24/cristiano-ronaldo-score-his-1000th-career-goal-al-nassr-fixtures-date-venue-ist.html",
+  "https://bolavip.com/en/soccer/cristiano-ronaldo-might-not-play-again-until-2027-with-ange-postecoglous-plan-for-al-nassr-star-revealed",
+  "https://www.foxdeportes.com/saudi-pro-league/nota/sin-cristiano-ronaldo-al-nassr-cayo-en-la-champions-league-asiatica",
+  "https://dsn.pe/al-nassr-cayo-1-2-ante-al-wasl-sin-cristiano-ronaldo-y-desaprovecho-la-oportunidad-de-clasificar-a-octavos-de-la-champions-de-asia/"
+ ]
+}

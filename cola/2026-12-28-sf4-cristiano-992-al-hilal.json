@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-28-sf4-cristiano-992-al-hilal",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-28-sf4-cristiano-992-al-hilal.json",
+ "hora": "2026-12-28 14:00",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · video corto deportivo (tema mesa)",
+ "serie": "Actualidad",
+ "tema": "Cristiano sigue en 992; sin él Al Nassr perdió con Al Wasl; próximos: Al Hilal 1 ene, Al Fateh 7, Al Kholood 12",
+ "objetivo": "alcance",
+ "calidad": {"total": 86, "gancho": 17, "actualidad": 16, "exactitud": 15, "valor_informativo": 13, "conversacion": 9, "visual": 9, "monetizable": 7},
+ "costo": "$0"
+}
