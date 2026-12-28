@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-28-ir-perro-entre-muros",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-28-ir-perro-entre-muros.json",
+ "hora": "2026-12-28 16:00",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "El mundo también tiene buenas noticias",
+ "modelo": "noticia positiva",
+ "tema": "Erechim (Brasil), 25 dic: bomberos abren un hueco de 80 cm desde adentro de la casa y en 20 min sacan a un perro atorado entre pared y muro",
+ "titulo": "Abrieron una pared para salvar a un perro en Navidad #Shorts",
+ "texto": "En plena Navidad, unos bomberos abrieron un hueco en la pared de una casa para salvar a un perro.\n\nPasó el 25 de diciembre en Erechim, Rio Grande do Sul (Brasil). El perro quedó atorado en un espacio angosto entre la pared de la casa y el muro, con piedras de los cimientos apretándole la espalda. Los vecinos llamaron a los bomberos. Con permiso de la familia, trabajaron desde adentro: con taladro y martillo abrieron un hueco de unos 80 cm. En unos 20 minutos salió, solo con raspones en las patas.\n\nUna pared se arregla. ¿Qué has tenido que romper para salvar algo que te importaba?\n\nFuentes: Rádio Itatiaia (25 dic 2026); Infobae (27 dic 2026). Recreación ilustrativa. Voz generada con IA.\n\n#BuenasNoticias #Rescate #Perros #ImpulsoReal",
+ "redes_textos": {
+  "tiktok": "Navidad en Erechim, Brasil: un perro quedó atorado entre la pared de su casa y el muro. Los bomberos abrieron un hueco de 80 cm desde adentro y en 20 minutos salió, solo con raspones. ¿Qué has tenido que romper para salvar algo que te importaba? #BuenasNoticias #Rescate #Perros #ImpulsoReal",
+  "youtube": {
+   "titulo": "Abrieron una pared para salvar a un perro en Navidad #Shorts",
+   "descripcion": "25 de diciembre de 2026, Erechim (Brasil): un perro quedó atorado entre la pared de la casa y el muro. Con permiso de la familia, los bomberos abrieron un hueco de unos 80 cm desde adentro; en unos 20 minutos salió con raspones leves.\n\nFuentes: Rádio Itatiaia; Infobae. Recreación ilustrativa. Voz generada con IA.\n\n#BuenasNoticias #Rescate #Perros"
+  }
+ },
+ "gancho": "En plena Navidad, unos bomberos abrieron un hueco en una pared… para salvar a un perro.",
+ "duracion_s": 37,
+ "estilo": "presentador Jorge; vista desde arriba de pared y muro, taladro, hueco y perro que sale moviendo la cola",
+ "costo": "$0 de generación (voz edge)",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 16,
+  "originalidad": 13,
+  "valor": 13,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 87,
+  "evaluador": "autoevaluación del agente"
+ },
+ "auditoria": "visual (revision.png), narrativa, ortográfica, factual (fuentes en comic/<id>.json → nota) y de derechos (todo dibujado en código, sin fotos ni clips; recreación rotulada): OK",
+ "experimento": "primera «buena noticia» en el horario de las 16:00 (estructura hecho → qué pasó → acción → resultado → reflexión)",
+ "solo_render": true
+}

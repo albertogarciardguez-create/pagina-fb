@@ -1,0 +1,552 @@
+{
+ "id": "2026-12-28-ir-perro-entre-muros",
+ "titulo": "Bomberos abrieron una pared para salvar a un perro atorado en Navidad",
+ "categoria": "El mundo también tiene buenas noticias",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+6%",
+ "edge_tono": "+0Hz",
+ "cola": 1.3,
+ "hashtags": [
+  "#BuenasNoticias",
+  "#Rescate",
+  "#Perros",
+  "#ImpulsoReal"
+ ],
+ "sources": [
+  "https://www.itatiaia.com.br/brasil/sul/rs/cachorro-preso-entre-muro-e-parede-e-resgatado-por-bombeiros-no-rio-grande-do-sul-veja/",
+  "https://www.infobae.com/virales/2026/12/27/bomberos-perforaron-una-pared-para-rescatar-a-un-perro-atrapado-entre-dos-muros-en-navidad/"
+ ],
+ "nota": "Itatiaia (25 dic 2026, 19:11): Erechim, norte de Rio Grande do Sul; rua Eduardo Machiavelli, Parque dos Imigrantes; viernes 25 dic; perro atrapado entre la pared de la casa y el muro; vecinos llamaron a los bomberos; perforaron la pared con taladro y martillo; ~20 min; salió solo con raspones en las patas; Cuerpo de Bomberos Militar de RS. Infobae (27 dic): con permiso de los dueños trabajaron desde adentro de la casa en vez de escarbar en el hueco; hueco de ~80 cm; piedras de los cimientos le apretaban la parte baja de la espalda; sin lesiones graves. No se sabe cuánto tiempo estuvo atrapado ni cómo entró: no se dice.",
+ "post": "En plena Navidad, unos bomberos abrieron un hueco en la pared de una casa para salvar a un perro.\n\nPasó el 25 de diciembre en Erechim, Rio Grande do Sul (Brasil). El perro quedó atorado en un espacio angosto entre la pared de la casa y el muro, con piedras de los cimientos apretándole la espalda. Los vecinos llamaron a los bomberos. Con permiso de la familia, trabajaron desde adentro: con taladro y martillo abrieron un hueco de unos 80 cm. En unos 20 minutos salió, solo con raspones en las patas.\n\nUna pared se arregla. ¿Qué has tenido que romper para salvar algo que te importaba?\n\nFuentes: Rádio Itatiaia (25 dic 2026); Infobae (27 dic 2026). Recreación ilustrativa. Voz generada con IA.",
+ "redes_textos": {
+  "tiktok": "Navidad en Erechim, Brasil: un perro quedó atorado entre la pared de su casa y el muro. Los bomberos abrieron un hueco de 80 cm desde adentro y en 20 minutos salió, solo con raspones. ¿Qué has tenido que romper para salvar algo que te importaba? #BuenasNoticias #Rescate #Perros #ImpulsoReal",
+  "youtube": {
+   "titulo": "Abrieron una pared para salvar a un perro en Navidad #Shorts",
+   "descripcion": "25 de diciembre de 2026, Erechim (Brasil): un perro quedó atorado entre la pared de la casa y el muro. Con permiso de la familia, los bomberos abrieron un hueco de unos 80 cm desde adentro; en unos 20 minutos salió con raspones leves.\n\nFuentes: Rádio Itatiaia; Infobae. Recreación ilustrativa. Voz generada con IA.\n\n#BuenasNoticias #Rescate #Perros"
+  }
+ },
+ "scenes": [
+  {
+   "say": "En plena Navidad, unos bomberos abrieron un hueco en una pared… para salvar a un perro.",
+   "fondo": [
+    "#1C2430",
+    "#2E4B8F"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "Abrieron una pared\npara salvarlo.",
+     "x": 560,
+     "y": -1330,
+     "tam": 92,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    },
+    {
+     "k": "muros",
+     "r": -0.3,
+     "x": 720,
+     "y": -800,
+     "esc": 0.72,
+     "perfora": {
+      "p": "hueco",
+      "d": -0.1
+     },
+     "t": "VISTA DESDE ARRIBA"
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "perro",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "perro",
+     "d": 0
+    }
+   ],
+   "fuente": "Recreación ilustrativa · Erechim, Brasil · 25 dic 2026"
+  },
+  {
+   "say": "Fue el veinticinco de diciembre en Erechim, Brasil. El perro quedó atorado entre la pared de su casa y el muro.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "ERECHIM, BRASIL",
+     "l": "25 DE DICIEMBRE DE 2026",
+     "x": 700,
+     "y": -1300,
+     "w": 600,
+     "h": 170,
+     "tam": 70,
+     "tl": 24,
+     "c": "#2E4B8F",
+     "r": 0
+    },
+    {
+     "k": "muros",
+     "r": 0,
+     "x": 720,
+     "y": -720,
+     "esc": 0.66
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "preocupado",
+     "yaw": 0.8,
+     "p": "atorado",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "r": 0.1
+    },
+    {
+     "k": "tick",
+     "p": "atorado",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Rádio Itatiaia (25 dic) · Infobae (27 dic)"
+  },
+  {
+   "say": "No podía salir, y unas piedras le apretaban la espalda.",
+   "fondo": [
+    "#2A2230",
+    "#4A3B52"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "muros",
+     "r": 0,
+     "x": 720,
+     "y": -800,
+     "esc": 0.75
+    },
+    {
+     "k": "sello",
+     "t": "ATORADO",
+     "x": 740,
+     "y": -1360,
+     "tam": 92,
+     "c": "#D8392B",
+     "p": "salir",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "para",
+     "cara": "preocupado",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "serio",
+     "yaw": 0.8,
+     "p": "piedras",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "golpe",
+     "p": "salir",
+     "d": 0.1
+    }
+   ],
+   "fuente": "Fuente: Rádio Itatiaia (25 dic) · Infobae (27 dic)"
+  },
+  {
+   "say": "Con permiso de la familia, los bomberos no escarbaron afuera: trabajaron desde adentro de la casa.",
+   "fondo": [
+    "#F4EAD5",
+    "#D8392B"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "pasos",
+     "x": 720,
+     "y": -1260,
+     "w": 580,
+     "items": [
+      {
+       "t": "BOMBEROS",
+       "l": "LLAMADOS POR VECINOS",
+       "p": "bomberos",
+       "d": -0.2
+      },
+      {
+       "t": "PERMISO",
+       "l": "DE LA FAMILIA",
+       "p": "permiso",
+       "d": -0.2
+      },
+      {
+       "t": "DESDE ADENTRO",
+       "l": "DE LA CASA",
+       "p": "adentro",
+       "d": -0.2
+      }
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "adentro",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "permiso",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "bomberos",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "adentro",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Rádio Itatiaia (25 dic) · Infobae (27 dic)"
+  },
+  {
+   "say": "Con taladro y martillo, abrieron un hueco de unos ochenta centímetros.",
+   "fondo": [
+    "#1C2430",
+    "#2E4B8F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "muros",
+     "r": 0,
+     "x": 720,
+     "y": -1020,
+     "esc": 0.66,
+     "perfora": {
+      "p": "taladro",
+      "d": 0
+     }
+    },
+    {
+     "k": "numero",
+     "x": 740,
+     "y": -520,
+     "v": 80,
+     "tam": 160,
+     "l": "CENTÍMETROS",
+     "c": "#FF6D19",
+     "p": "ochenta",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "hueco",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "p": "taladro",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "ochenta",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Rádio Itatiaia (25 dic) · Infobae (27 dic)"
+  },
+  {
+   "say": "En unos veinte minutos, el perro salió. Solo con raspones en las patas.",
+   "fondo": [
+    "#FFF3E2",
+    "#F8C53A"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "muros",
+     "r": 0,
+     "x": 720,
+     "y": -1020,
+     "esc": 0.66,
+     "perfora": {
+      "r": -3
+     },
+     "sale": {
+      "p": "salió",
+      "d": -0.4
+     }
+    },
+    {
+     "k": "numero",
+     "x": 740,
+     "y": -520,
+     "v": 20,
+     "tam": 160,
+     "l": "MINUTOS",
+     "c": "#2E8B57",
+     "p": "veinte",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "salió",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "veinte",
+     "d": 0
+    },
+    {
+     "k": "campana",
+     "p": "salió",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Rádio Itatiaia (25 dic) · Infobae (27 dic)"
+  },
+  {
+   "say": "Una pared se arregla. A veces, cuidar lo que importa cuesta romper algo.",
+   "fondo": [
+    "#FFE3C9",
+    "#FF6D19"
+   ],
+   "x": 200,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "Una pared\nse arregla.",
+     "x": 560,
+     "y": -1330,
+     "tam": 92,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1
+    },
+    {
+     "k": "muros",
+     "r": 0,
+     "x": 720,
+     "y": -760,
+     "esc": 0.6,
+     "perfora": {
+      "r": -3
+     },
+     "sale": {
+      "r": -2
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "camara",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "importa",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "importa",
+     "d": 0
+    }
+   ],
+   "marca": true,
+   "rayos": true
+  }
+ ]
+}

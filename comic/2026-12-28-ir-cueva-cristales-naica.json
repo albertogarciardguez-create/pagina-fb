@@ -1,0 +1,924 @@
+{
+ "id": "2026-12-28-ir-cueva-cristales-naica",
+ "titulo": "La cueva de los cristales de Naica: gigantes que tardaron cerca de un millón de años",
+ "categoria": "Historias que parecen inventadas",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+10%",
+ "edge_tono": "-6Hz",
+ "cola": 1.4,
+ "hashtags": [
+  "#Ciencia",
+  "#Chihuahua",
+  "#Misterios",
+  "#ImpulsoReal"
+ ],
+ "sources": [
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3179101 (Van Driessche et al., PNAS 2011, «Ultraslow growth rates of giant gypsum crystals»)",
+  "https://phys.org/news/2011-09-slowest-crystal-growth.html",
+  "https://daily.jstor.org/exploring-mexicos-otherworldly-cave-of-crystals/",
+  "https://www.nationalgeographic.com/science/article/crystal-caves-mine-microbes-mexico-boston-aaas-aliens-science",
+  "https://www.sciencenews.org/article/microbes-survived-inside-giant-cave-crystals-50000-years"
+ ],
+ "nota": "PNAS 2011: cristales de yeso de hasta 11 m de largo y 1 m de grueso; crecimiento medido 1.4×10⁻⁵ nm/s a 55 °C; ~0.99 millones de años para 1 m de grueso a 55 °C (≈ medio millón a 56 °C). Phys.org: ~una milmillonésima de metro al día; equipo de España y Japón; de los más lentos medidos. JSTOR Daily: hallada en 2000 por mineros que perforaban un túnel tras bombear el agua; 58 °C; humedad extrema; visitas limitadas con equipo de enfriamiento; la mina dejó de operar y se permitió que se volviera a inundar (2017). NatGeo / Science News (feb 2017): Penelope Boston (Instituto de Astrobiología de la NASA) anunció microbios de 10,000–50,000 años dentro de inclusiones de líquido, reavivados en el laboratorio; sin publicar en revista al momento del anuncio → sello SIN CONFIRMAR.",
+ "post": "Bajo el desierto de Chihuahua hay cristales tan largos como un autobús.\n\nEn el año 2000, mineros de Naica perforaban un túnel y abrieron una cueva llena de vigas de yeso: las más grandes miden 11 m de largo y 1 m de grueso. Adentro hacía unos 58 °C con una humedad altísima; los científicos entraban poco tiempo y con trajes de enfriamiento.\n\nUn equipo de España y Japón midió su crecimiento: cerca de una milmillonésima de metro al día. Para llegar a un metro de grueso, un cristal pudo tardar cerca de un millón de años (PNAS, 2011).\n\nEn 2017, una científica de la NASA anunció microbios de 10,000 a 50,000 años atrapados en burbujas de los cristales, reavivados en laboratorio; lo dijo antes de publicarlo en una revista, así que va con cautela. Hoy la cueva está otra vez bajo el agua.\n\n¿Lo sabías: sí o no?\n\nFuentes: Van Driessche et al., PNAS (2011); JSTOR Daily; National Geographic; Science News. Recreación ilustrativa. Voz generada con IA.",
+ "redes_textos": {
+  "tiktok": "En Naica, Chihuahua, hay cristales de 11 metros que tardaron cerca de un millón de años en crecer. Adentro hacía 58 °C. Y en 2017 se anunció algo todavía más raro dentro de ellos. ¿Lo sabías? #Ciencia #Chihuahua #Misterios #ImpulsoReal",
+  "youtube": {
+   "titulo": "Cristales de 11 metros bajo Chihuahua #Shorts",
+   "descripcion": "La Cueva de los Cristales de Naica: hallada en 2000 por mineros, vigas de yeso de hasta 11 m, 58 °C adentro y un crecimiento tan lento que un metro de grueso pudo tardar cerca de un millón de años (PNAS 2011). En 2017 se anunciaron microbios de 10,000–50,000 años dentro de los cristales (sin publicar al momento). Hoy está inundada.\n\nFuentes: PNAS (2011); JSTOR Daily; National Geographic; Science News. Voz generada con IA.\n\n#Ciencia #Chihuahua #Misterios"
+  }
+ },
+ "scenes": [
+  {
+   "say": "Bajo el desierto de Chihuahua hay cristales… tan largos como un autobús.",
+   "fondo": [
+    "#1B1410",
+    "#3B2A22"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "Cristales del tamaño\nde un autobús.",
+     "x": 560,
+     "y": -1330,
+     "tam": 92,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    },
+    {
+     "k": "cueva",
+     "r": -0.3,
+     "x": 720,
+     "y": -800,
+     "w": 600,
+     "h": 720,
+     "crece": {
+      "r": 0
+     },
+     "minero": true
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "p": "autobús",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "autobús",
+     "d": 0
+    }
+   ],
+   "fuente": "Recreación ilustrativa · Naica, Chihuahua"
+  },
+  {
+   "say": "En el año dos mil, mineros de Naica abrieron un túnel… y encontraron una cueva que nadie había visto.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "NAICA, CHIHUAHUA",
+     "l": "AÑO 2000",
+     "x": 700,
+     "y": -1300,
+     "w": 600,
+     "h": 170,
+     "tam": 70,
+     "tl": 26,
+     "c": "#2E4B8F",
+     "r": 0
+    },
+    {
+     "k": "cueva",
+     "r": 0,
+     "x": 720,
+     "y": -720,
+     "w": 560,
+     "h": 640,
+     "crece": {
+      "p": "cueva",
+      "d": -0.4
+     },
+     "minero": true
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "cueva",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "r": 0.1
+    },
+    {
+     "k": "tambor",
+     "p": "cueva",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: JSTOR Daily · National Geographic"
+  },
+  {
+   "say": "Adentro: vigas de yeso de hasta once metros de largo y un metro de grueso.",
+   "fondo": [
+    "#1B1410",
+    "#3B2A22"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cueva",
+     "r": 0,
+     "x": 720,
+     "y": -1080,
+     "w": 560,
+     "h": 600,
+     "minero": true
+    },
+    {
+     "k": "numero",
+     "x": 740,
+     "y": -560,
+     "v": 11,
+     "tam": 170,
+     "l": "METROS DE LARGO",
+     "c": "#FF6D19",
+     "p": "once",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "once",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "once",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Van Driessche et al., PNAS (2011)"
+  },
+  {
+   "say": "Pero adentro hacía unos cincuenta y ocho grados, con una humedad altísima. Los científicos entraban poco tiempo, con trajes de enfriamiento.",
+   "fondo": [
+    "#3A140E",
+    "#8A2A16"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "cueva",
+     "r": 0,
+     "x": 720,
+     "y": -900,
+     "w": 560,
+     "h": 640,
+     "minero": true,
+     "temp": "58 °C"
+    },
+    {
+     "k": "sello",
+     "t": "PELIGRO",
+     "x": 740,
+     "y": -1340,
+     "tam": 92,
+     "c": "#D8392B",
+     "p": "cincuenta",
+     "d": -0.1
+    },
+    {
+     "k": "cartel",
+     "t": "TRAJES DE ENFRIAMIENTO",
+     "l": "VISITAS CORTAS",
+     "x": 720,
+     "y": -430,
+     "w": 620,
+     "h": 150,
+     "tam": 52,
+     "tl": 24,
+     "c": "#1F7A7C",
+     "p": "trajes",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "para",
+     "cara": "preocupado",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "serio",
+     "yaw": 0.8,
+     "p": "cincuenta",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "golpe",
+     "p": "cincuenta",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "trajes",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: JSTOR Daily · National Geographic"
+  },
+  {
+   "say": "Y aquí viene lo raro: ¿cuánto tardaron en crecer?",
+   "fondo": [
+    "#FFE3C9",
+    "#FFB57F"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "¿Cuánto tardaron\nen crecer?",
+     "x": 560,
+     "y": -1320,
+     "tam": 96,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    },
+    {
+     "k": "cueva",
+     "r": 0,
+     "x": 720,
+     "y": -780,
+     "w": 520,
+     "h": 600,
+     "crece": {
+      "r": 0.2
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "picaro",
+     "yaw": 0.8,
+     "p": "crecer",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "crecer",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Un equipo de España y Japón lo midió: cerca de una milmillonésima de metro al día. De lo más lento jamás medido.",
+   "fondo": [
+    "#F2F1EB",
+    "#F2D9A0"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "0.000000001 m",
+     "l": "POR DÍA · APROX.",
+     "x": 720,
+     "y": -1150,
+     "w": 640,
+     "h": 200,
+     "tam": 72,
+     "tl": 28,
+     "c": "#FF6D19",
+     "p": "milmillonésima",
+     "d": -0.3
+    },
+    {
+     "k": "sello",
+     "t": "DE LOS MÁS\nLENTOS MEDIDOS",
+     "x": 720,
+     "y": -700,
+     "tam": 64,
+     "c": "#2E4B8F",
+     "p": "lento",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "milmillonésima",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "milmillonésima",
+     "d": 0
+    },
+    {
+     "k": "golpe",
+     "p": "lento",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Van Driessche et al., PNAS (2011) · phys.org"
+  },
+  {
+   "say": "Para llegar a un metro de grueso, un cristal pudo tardar cerca de un millón de años.",
+   "fondo": [
+    "#0D1A2B",
+    "#1E2A5A"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "≈ 1,000,000\nde años",
+     "x": 560,
+     "y": -1200,
+     "tam": 110,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1,
+     "p": "millón",
+     "d": -0.3
+    },
+    {
+     "k": "cartel",
+     "t": "≈ 1 MILLÓN DE AÑOS",
+     "l": "PARA 1 METRO DE GRUESO",
+     "x": 720,
+     "y": -650,
+     "w": 620,
+     "h": 180,
+     "tam": 62,
+     "tl": 26,
+     "c": "#2E4B8F",
+     "p": "años",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "millón",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "p": "millón",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Van Driessche et al., PNAS (2011)"
+  },
+  {
+   "say": "Crecieron bajo agua caliente. La mina la bombeó… y la cueva quedó al aire.",
+   "fondo": [
+    "#1B1410",
+    "#3B2A22"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cueva",
+     "r": 0,
+     "x": 720,
+     "y": -820,
+     "w": 560,
+     "h": 660,
+     "minero": true
+    },
+    {
+     "k": "sello",
+     "t": "AGUA\nBOMBEADA",
+     "x": 740,
+     "y": -1350,
+     "tam": 72,
+     "c": "#2E4B8F",
+     "p": "bombeó",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "bombeó",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "bombeó",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: JSTOR Daily · National Geographic"
+  },
+  {
+   "say": "Y lo más extraño: dentro de burbujas de agua atrapada, una científica de la NASA dijo haber hallado microbios de diez mil a cincuenta mil años… y despertarlos.",
+   "fondo": [
+    "#06140C",
+    "#12301E"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "cristal",
+     "r": 0,
+     "x": 720,
+     "y": -900,
+     "esc": 1.0,
+     "despierta": {
+      "p": "despertarlos",
+      "d": -0.3
+     },
+     "l": "BURBUJA ATRAPADA"
+    },
+    {
+     "k": "cartel",
+     "t": "10,000 – 50,000 AÑOS",
+     "l": "EDAD ESTIMADA",
+     "x": 700,
+     "y": -1380,
+     "w": 620,
+     "h": 160,
+     "tam": 58,
+     "tl": 24,
+     "c": "#2E8B57",
+     "p": "diez",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "piensa",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "microbios",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tambor",
+     "p": "microbios",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "diez",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: National Geographic · Science News (2017)",
+   "gap": 0.4
+  },
+  {
+   "say": "Ojo: lo anunció en dos mil diecisiete, antes de publicarlo en una revista. Por eso, con cautela.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cristal",
+     "r": 0,
+     "x": 720,
+     "y": -950,
+     "esc": 0.8,
+     "despierta": {
+      "r": 0
+     }
+    },
+    {
+     "k": "sello",
+     "t": "SIN\nCONFIRMAR",
+     "x": 740,
+     "y": -470,
+     "tam": 90,
+     "c": "#D8392B",
+     "p": "revista",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "para",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "serio",
+     "yaw": 0.8,
+     "p": "cautela",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "golpe",
+     "p": "revista",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Science News (feb. 2017)"
+  },
+  {
+   "say": "Hoy nadie puede entrar: cuando dejaron de bombear, la cueva se volvió a inundar.",
+   "fondo": [
+    "#0B1A2E",
+    "#123456"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cueva",
+     "r": 0,
+     "x": 720,
+     "y": -820,
+     "w": 560,
+     "h": 660,
+     "inunda": {
+      "p": "inundar",
+      "d": -0.6
+     }
+    },
+    {
+     "k": "sello",
+     "t": "OTRA VEZ\nBAJO EL AGUA",
+     "x": 740,
+     "y": -1360,
+     "tam": 70,
+     "c": "#2E4B8F",
+     "p": "inundar",
+     "d": 0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "preocupado",
+     "yaw": 0.8,
+     "p": "inundar",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "pop",
+     "p": "inundar",
+     "d": 0.2
+    }
+   ],
+   "fuente": "Fuente: National Geographic (2017)"
+  },
+  {
+   "say": "Lo más increíble del planeta a veces está a unas horas de casa. Sígueme: cada noche, una historia real que parece inventada.",
+   "fondo": [
+    "#FFE3C9",
+    "#FF6D19"
+   ],
+   "x": 200,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "Bajo Chihuahua\nhay gigantes.",
+     "x": 560,
+     "y": -1330,
+     "tam": 92,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1
+    },
+    {
+     "k": "cueva",
+     "r": 0.2,
+     "x": 720,
+     "y": -760,
+     "w": 520,
+     "h": 600,
+     "minero": true
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "Sígueme",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "Sígueme",
+     "d": 0
+    }
+   ],
+   "marca": true,
+   "rayos": true
+  }
+ ]
+}

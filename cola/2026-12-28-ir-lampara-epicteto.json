@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-28-ir-lampara-epicteto",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-28-ir-lampara-epicteto.json",
+ "hora": "2026-12-28 12:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Sabiduría de los estoicos",
+ "modelo": "estoico (maestro–discípulo)",
+ "tema": "La lámpara de hierro robada a Epicteto (Disertaciones I, 18 y I, 29), los 3,000 dracmas por su lámpara de barro (Luciano) y Enquiridión 1",
+ "titulo": "Le robaron la lámpara a Epicteto y esto respondió #Shorts",
+ "texto": "Una noche le robaron la lámpara a Epicteto. Su respuesta todavía sirve.\n\nEpicteto había sido esclavo; ya libre, enseñaba filosofía en Nicópolis, Grecia. Tenía una lámpara de hierro junto al altar de su casa. Oyó un ruido, bajó corriendo y ya no estaba. Lo que dijo, en paráfrasis: «Mañana encontraré una de barro: uno solo pierde lo que tiene» (Disertaciones I, 18). Y del ladrón: por una lámpara aceptó volverse ladrón; ese fue su precio (I, 29).\n\nLo curioso: tiempo después, alguien pagó 3,000 dracmas por su lámpara de barro (lo cuenta Luciano).\n\nLa idea de fondo es la primera línea del Enquiridión: unas cosas dependen de nosotros y otras no.\n\n¿Qué te quitaron que todavía te quita la paz?\n\nAdaptación con fuentes: Epicteto, Disertaciones I, 18 y I, 29; Enquiridión 1; Luciano. El diálogo del alumno es recreación. Animación ilustrativa. Voz generada con IA.\n\n#Estoicismo #Epicteto #Filosofia #ImpulsoReal",
+ "redes_textos": {
+  "tiktok": "Le robaron la lámpara a Epicteto y su respuesta fue: «mañana encontraré una de barro; uno solo pierde lo que tiene». La historia (Disertaciones I, 18) y cómo usarla hoy. ¿Qué te quitaron que todavía te quita la paz? #Estoicismo #Epicteto #Filosofia #ImpulsoReal",
+  "youtube": {
+   "titulo": "Le robaron la lámpara a Epicteto y esto respondió #Shorts",
+   "descripcion": "Epicteto, que había sido esclavo, perdió su lámpara de hierro una noche. Su respuesta (Disertaciones I, 18 y I, 29) resume el estoicismo: unas cosas dependen de ti y otras no (Enquiridión 1). Y una ironía: después alguien pagó 3,000 dracmas por su lámpara de barro (Luciano).\n\nAdaptación con fuentes; el diálogo del alumno es recreación. Voz generada con IA.\n\n#Estoicismo #Epicteto #Filosofia"
+  }
+ },
+ "gancho": "Una noche le robaron la lámpara a Epicteto… y su respuesta todavía te sirve.",
+ "duracion_s": 59,
+ "estilo": "presentador Jorge (tono −10 Hz) + escenas de época sin presentador: maestro y alumno griegos, lámpara robada por una mano de sombra",
+ "costo": "$0 de generación (voz edge)",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 16,
+  "originalidad": 15,
+  "valor": 15,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 91,
+  "evaluador": "autoevaluación del agente"
+ },
+ "auditoria": "visual (revision.png), narrativa, ortográfica, factual (fuentes en comic/<id>.json → nota) y de derechos (todo dibujado en código, sin fotos ni clips; recreación rotulada): OK",
+ "experimento": "serie nueva (lunes estoicos): historia maestro–alumno en cómic con utilería nueva (filosofo, lampara)",
+ "solo_render": true
+}

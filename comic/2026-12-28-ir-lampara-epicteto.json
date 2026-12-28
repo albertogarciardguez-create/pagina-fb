@@ -1,0 +1,841 @@
+{
+ "id": "2026-12-28-ir-lampara-epicteto",
+ "titulo": "La lámpara de Epicteto: lo que no depende de ti",
+ "categoria": "Sabiduría de los estoicos",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+6%",
+ "edge_tono": "-10Hz",
+ "cola": 1.4,
+ "hashtags": [
+  "#Estoicismo",
+  "#Epicteto",
+  "#Filosofia",
+  "#ImpulsoReal"
+ ],
+ "sources": [
+  "https://www.gutenberg.org/ebooks/10661 (Epicteto, Disertaciones, trad. G. Long: I, 18 «No hay que enojarse con los errores de otros» e I, 29 «Sobre la constancia»)",
+  "https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0062.tlg028.perseus-eng2:11-15/text (Luciano, Contra un ignorante que compraba muchos libros, 13: 3,000 dracmas por la lámpara de barro de Epicteto)",
+  "https://en.wikisource.org/wiki/Encheiridion_of_Epictetus_(George_Long) (Enquiridión, 1)",
+  "https://www.worldhistory.org/Epictetus/ (nació esclavo; enseñó en Nicópolis tras el destierro de los filósofos en el 89 d. C.)"
+ ],
+ "nota": "Disertaciones I, 18: tenía una lámpara de hierro junto a sus dioses domésticos; oyó ruido en la puerta, bajó y ya se la habían llevado; reflexionó que el ladrón no hizo nada extraño; «mañana encontrarás una de barro; uno solo pierde lo que tiene». I, 29: el ladrón fue mejor que él en estar despierto; por una lámpara se volvió ladrón e infiel, y eso le pareció ventajoso. Luciano (Adv. indoctum 13): alguien pagó 3,000 dracmas por la lámpara de barro de Epicteto. El alumno y su pregunta son de la adaptación (rotulado). Frases de Epicteto en paráfrasis, rotuladas «adaptación».",
+ "post": "Una noche le robaron la lámpara a Epicteto. Su respuesta todavía sirve.\n\nEpicteto había sido esclavo; ya libre, enseñaba filosofía en Nicópolis, Grecia. Tenía una lámpara de hierro junto al altar de su casa. Oyó un ruido, bajó corriendo y ya no estaba. Lo que dijo, en paráfrasis: «Mañana encontraré una de barro: uno solo pierde lo que tiene» (Disertaciones I, 18). Y del ladrón: por una lámpara aceptó volverse ladrón; ese fue su precio (I, 29).\n\nLo curioso: tiempo después, alguien pagó 3,000 dracmas por su lámpara de barro (lo cuenta Luciano).\n\nLa idea de fondo es la primera línea del Enquiridión: unas cosas dependen de nosotros y otras no.\n\n¿Qué te quitaron que todavía te quita la paz?\n\nAdaptación con fuentes: Epicteto, Disertaciones I, 18 y I, 29; Enquiridión 1; Luciano. El diálogo del alumno es recreación. Animación ilustrativa. Voz generada con IA.",
+ "redes_textos": {
+  "tiktok": "Le robaron la lámpara a Epicteto y su respuesta fue: «mañana encontraré una de barro; uno solo pierde lo que tiene». La historia (Disertaciones I, 18) y cómo usarla hoy. ¿Qué te quitaron que todavía te quita la paz? #Estoicismo #Epicteto #Filosofia #ImpulsoReal",
+  "youtube": {
+   "titulo": "Le robaron la lámpara a Epicteto y esto respondió #Shorts",
+   "descripcion": "Epicteto, que había sido esclavo, perdió su lámpara de hierro una noche. Su respuesta (Disertaciones I, 18 y I, 29) resume el estoicismo: unas cosas dependen de ti y otras no (Enquiridión 1). Y una ironía: después alguien pagó 3,000 dracmas por su lámpara de barro (Luciano).\n\nAdaptación con fuentes; el diálogo del alumno es recreación. Voz generada con IA.\n\n#Estoicismo #Epicteto #Filosofia"
+  }
+ },
+ "scenes": [
+  {
+   "say": "Una noche le robaron la lámpara a Epicteto… y su respuesta todavía te sirve.",
+   "fondo": [
+    "#1A1420",
+    "#2B2233"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "Le robaron\nla lámpara.",
+     "x": 560,
+     "y": -1330,
+     "tam": 92,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    },
+    {
+     "k": "lampara",
+     "r": -0.3,
+     "x": 720,
+     "y": -540,
+     "esc": 0.95,
+     "roba": {
+      "p": "robaron",
+      "d": 0.1
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "p": "robaron",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "robaron",
+     "d": 0.1
+    }
+   ],
+   "fuente": "Adaptación · Epicteto, Disertaciones I, 18"
+  },
+  {
+   "say": "Epicteto fue esclavo. Ya libre, enseñaba filosofía en Grecia.",
+   "fondo": [
+    "#F3E4CD",
+    "#D6A64B"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "banco",
+     "r": 0,
+     "x": 760,
+     "y": -330,
+     "esc": 0.62,
+     "t": "ESCUELA",
+     "simb": ""
+    },
+    {
+     "k": "filosofo",
+     "r": 0.1,
+     "x": 760,
+     "y": -60,
+     "esc": 0.95,
+     "explica": {
+      "p": "enseñaba",
+      "d": 0
+     },
+     "espejo": true
+    },
+    {
+     "k": "cartel",
+     "t": "NICÓPOLIS",
+     "l": "GRECIA · HACE CASI 2,000 AÑOS",
+     "x": 700,
+     "y": -1250,
+     "w": 560,
+     "h": 180,
+     "tam": 80,
+     "tl": 24,
+     "c": "#2E4B8F",
+     "p": "Grecia",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "esclavo",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "pop",
+     "p": "Grecia",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: World History Encyclopedia"
+  },
+  {
+   "say": "Tenía una lámpara de hierro junto al altar. Una noche oyó un ruido, bajó… y ya no estaba.",
+   "fondo": [
+    "#1A1420",
+    "#2B2233"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "lampara",
+     "r": 0,
+     "x": 720,
+     "y": -560,
+     "esc": 1.0,
+     "roba": {
+      "p": "ruido",
+      "d": 0.3
+     }
+    },
+    {
+     "k": "sello",
+     "t": "¡YA NO\nESTABA!",
+     "x": 740,
+     "y": -1300,
+     "tam": 84,
+     "c": "#D8392B",
+     "p": "estaba",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.6,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "preocupado",
+     "yaw": 0.8,
+     "p": "estaba",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "tick",
+     "p": "ruido",
+     "d": 0
+    },
+    {
+     "k": "golpe",
+     "p": "estaba",
+     "d": 0
+    }
+   ],
+   "fuente": "Adaptación · Epicteto, Disertaciones I, 18"
+  },
+  {
+   "say": "Su alumno le preguntó: «¿No le da coraje?»",
+   "fondo": [
+    "#F3E4CD",
+    "#D6A64B"
+   ],
+   "x": -700,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.2,
+     "t": "«Maestro, ¿no le\nda coraje?»",
+     "x": 560,
+     "y": -1360,
+     "tam": 86,
+     "rot": -0.03,
+     "c": "#2E4B8F",
+     "linea": 1
+    },
+    {
+     "k": "banco",
+     "r": 0,
+     "x": 540,
+     "y": -300,
+     "esc": 0.75,
+     "t": "ESCUELA",
+     "simb": ""
+    },
+    {
+     "k": "filosofo",
+     "r": 0,
+     "x": 330,
+     "y": -40,
+     "esc": 0.95,
+     "tipo": "joven",
+     "explica": {
+      "p": "coraje",
+      "d": -0.5
+     },
+     "habla": {
+      "p": "No",
+      "d": -0.1,
+      "dur": 1.6
+     }
+    },
+    {
+     "k": "filosofo",
+     "r": 0,
+     "x": 780,
+     "y": -40,
+     "esc": 1.0,
+     "espejo": true
+    }
+   ],
+   "gestos": [],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1.0
+    },
+    {
+     "x": 540,
+     "y": 930,
+     "z": 1.05,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Recreación · el diálogo es de la adaptación"
+  },
+  {
+   "say": "Epicteto respondió, más o menos así: «Mañana encontraré una de barro. Uno solo pierde lo que tiene.»",
+   "fondo": [
+    "#F3E4CD",
+    "#D6A64B"
+   ],
+   "x": -700,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "«Uno solo pierde\nlo que tiene.»",
+     "x": 560,
+     "y": -1360,
+     "tam": 86,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    },
+    {
+     "k": "filosofo",
+     "r": 0,
+     "x": 330,
+     "y": -40,
+     "esc": 0.95,
+     "tipo": "joven"
+    },
+    {
+     "k": "filosofo",
+     "r": 0,
+     "x": 780,
+     "y": -40,
+     "esc": 1.0,
+     "espejo": true,
+     "explica": {
+      "p": "Mañana",
+      "d": 0
+     },
+     "habla": {
+      "p": "Mañana",
+      "d": -0.1,
+      "dur": 4.5
+     }
+    },
+    {
+     "k": "lampara",
+     "x": 560,
+     "y": -380,
+     "esc": 0.55,
+     "altar": false,
+     "tipo": "barro",
+     "p": "barro",
+     "d": -0.2,
+     "llega": {
+      "p": "barro",
+      "d": -0.2
+     }
+    }
+   ],
+   "gestos": [],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1.0
+    },
+    {
+     "x": 540,
+     "y": 930,
+     "z": 1.05,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "barro",
+     "d": 0
+    },
+    {
+     "k": "tambor",
+     "p": "pierde",
+     "d": 0
+    }
+   ],
+   "fuente": "Adaptación · Epicteto, Disertaciones I, 18"
+  },
+  {
+   "say": "Y del ladrón dijo: por una lámpara, ese hombre aceptó volverse ladrón. Ese fue su precio.",
+   "fondo": [
+    "#FFE3C9",
+    "#FFB57F"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "Por una lámpara\nse volvió ladrón.",
+     "x": 560,
+     "y": -1330,
+     "tam": 92,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    },
+    {
+     "k": "lampara",
+     "r": 0,
+     "x": 720,
+     "y": -700,
+     "esc": 0.7,
+     "altar": false
+    },
+    {
+     "k": "sello",
+     "t": "SU PRECIO",
+     "x": 740,
+     "y": -520,
+     "tam": 90,
+     "c": "#D8392B",
+     "p": "precio",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "precio",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "golpe",
+     "p": "precio",
+     "d": 0
+    }
+   ],
+   "fuente": "Adaptación · Epicteto, Disertaciones I, 29"
+  },
+  {
+   "say": "Lo irónico: tiempo después, alguien pagó tres mil dracmas por su lámpara de barro.",
+   "fondo": [
+    "#F2F1EB",
+    "#F2D9A0"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "lampara",
+     "r": 0,
+     "x": 720,
+     "y": -1000,
+     "esc": 0.8,
+     "tipo": "barro"
+    },
+    {
+     "k": "cartel",
+     "t": "3,000",
+     "l": "DRACMAS POR LA LÁMPARA DE BARRO",
+     "x": 720,
+     "y": -560,
+     "w": 600,
+     "h": 220,
+     "tam": 130,
+     "tl": 24,
+     "c": "#FF6D19",
+     "p": "tres",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "dracmas",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "tres",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Luciano, Contra un ignorante que compraba libros, 13"
+  },
+  {
+   "say": "Su idea central: unas cosas dependen de ti y otras no. La lámpara no dependía de él. Su paz, sí.",
+   "fondo": [
+    "#F4EAD5",
+    "#FF6B00"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.2,
+     "t": "Unas cosas dependen\nde ti. Otras no.",
+     "x": 560,
+     "y": -1400,
+     "tam": 76,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1,
+     "hasta": {
+      "p": "lámpara",
+      "d": -0.3
+     }
+    },
+    {
+     "k": "cartel",
+     "t": "NO DEPENDE DE TI",
+     "l": "LA LÁMPARA",
+     "x": 720,
+     "y": -1150,
+     "w": 600,
+     "h": 190,
+     "tam": 66,
+     "tl": 30,
+     "c": "#D8392B",
+     "p": "lámpara",
+     "d": -0.2
+    },
+    {
+     "k": "cartel",
+     "t": "DEPENDE DE TI",
+     "l": "TU PAZ",
+     "x": 720,
+     "y": -760,
+     "w": 600,
+     "h": 190,
+     "tam": 66,
+     "tl": 30,
+     "c": "#2E8B57",
+     "p": "paz",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "paz",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "lámpara",
+     "d": 0
+    },
+    {
+     "k": "tambor",
+     "p": "paz",
+     "d": 0
+    }
+   ],
+   "fuente": "Epicteto, Enquiridión, 1"
+  },
+  {
+   "say": "Si hoy pierdes algo, un lugar, un cliente, una oportunidad, pregúntate: ¿dependía de mí? Y cuida lo que sí: quién eres después.",
+   "fondo": [
+    "#F4EAD5",
+    "#F8C53A"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "pasos",
+     "x": 720,
+     "y": -1260,
+     "w": 560,
+     "esc": 1,
+     "items": [
+      {
+       "t": "UN LUGAR",
+       "l": "",
+       "p": "lugar",
+       "d": -0.2
+      },
+      {
+       "t": "UN CLIENTE",
+       "l": "",
+       "p": "cliente",
+       "d": -0.2
+      },
+      {
+       "t": "UNA OPORTUNIDAD",
+       "l": "",
+       "p": "oportunidad",
+       "d": -0.2
+      }
+     ]
+    },
+    {
+     "k": "sello",
+     "t": "¿DEPENDÍA\nDE MÍ?",
+     "x": 720,
+     "y": -560,
+     "tam": 76,
+     "c": "#2E4B8F",
+     "p": "dependía",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "después",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "lugar",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "cliente",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "oportunidad",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Sígueme: cada lunes, un estoico para la vida real.",
+   "fondo": [
+    "#FFE3C9",
+    "#FF6D19"
+   ],
+   "x": 200,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "Lo que pierdes no\nes lo que eres.",
+     "x": 560,
+     "y": -1330,
+     "tam": 92,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1
+    },
+    {
+     "k": "lampara",
+     "r": 0.2,
+     "x": 720,
+     "y": -560,
+     "esc": 0.85,
+     "tipo": "barro"
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "Sígueme",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.07,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "Sígueme",
+     "d": 0
+    }
+   ],
+   "marca": true,
+   "rayos": true
+  }
+ ]
+}
