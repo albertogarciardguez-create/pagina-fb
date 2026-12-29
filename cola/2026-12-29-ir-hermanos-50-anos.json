@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-29-ir-hermanos-50-anos",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-29-ir-hermanos-50-anos.json",
+ "hora": "2026-12-29 16:00",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "El mundo también tiene buenas noticias",
+ "modelo": "noticia positiva",
+ "tema": "Nebraska: Allen Vasquez y Tim Neumann, separados más de 50 años; su último post de Navidad los reunió (enero) y el 25 dic pasaron su primera Navidad juntos",
+ "titulo": "Separados 50 años: su último post los volvió a juntar en Navidad #Shorts",
+ "texto": "Durante más de 50 años, dos hermanos no supieron nada uno del otro. Esta Navidad la pasaron juntos.\n\nTim Neumann tenía seis meses cuando lo separaron de su familia. Su hermano mayor, Allen Vasquez, supo que tenía hermanos a los 10 u 11 años y lo buscó durante años. Cada Navidad publicaba en Facebook el mismo deseo: verlo en persona. La Navidad pasada lo publicó por última vez, decidido a rendirse si nadie respondía. Entonces le escribió la antigua hermana de acogida de Tim; compararon fotos y coincidían. Se conocieron en enero y este 25 de diciembre celebraron su primera Navidad juntos en más de cinco décadas. Tim lo llama «un milagro de Navidad».\n\nA veces lo que buscas está a un último intento. ¿Tú habrías seguido buscando?\n\nFuentes: KOLN 10/11 NOW, Lincoln, Nebraska (25 dic 2026); Times of India. Recreación ilustrativa. Voz generada con IA.\n\n#BuenasNoticias #Reencuentro #Familia #ImpulsoReal",
+ "redes_textos": {
+  "tiktok": "Separados más de 50 años. Su último post de Navidad funcionó: este 25 de diciembre la pasaron juntos. ¿Tú habrías seguido buscando? #BuenasNoticias #Reencuentro #Familia",
+  "youtube": {
+   "titulo": "Separados 50 años: su último post los volvió a juntar en Navidad #Shorts",
+   "descripcion": "Nebraska, EE. UU.: Allen Vasquez buscó por décadas a su hermano Tim Neumann. Su último deseo de Navidad en Facebook lo llevó a él; se conocieron en enero y este 25 de diciembre de 2026 pasaron su primera Navidad juntos.\n\nFuentes: KOLN 10/11 NOW; Times of India. Recreación ilustrativa. Voz generada con IA.\n\n#BuenasNoticias #Reencuentro #Familia"
+  }
+ },
+ "gancho": "Más de cincuenta años sin saber uno del otro. Esta Navidad… la pasaron juntos.",
+ "duracion_s": 45,
+ "estilo": "presentador Jorge; árbol, celular con mensajes (recreación), libreta, dos personas genéricas con marcos",
+ "costo": "$0 de generación (voz edge)",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 16,
+  "originalidad": 13,
+  "valor": 13,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 87,
+  "evaluador": "autoevaluación del agente"
+ },
+ "auditoria": "visual (revision.png), narrativa, ortográfica, factual (fuentes en comic/<id>.json → nota) y de derechos (todo dibujado en código, sin fotos ni clips; recreación rotulada): OK",
+ "experimento": "buena noticia de reencuentro (no animal) tras la del perro de ayer",
+ "solo_render": true
+}

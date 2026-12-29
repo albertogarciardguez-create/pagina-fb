@@ -1,0 +1,702 @@
+{
+ "id": "2026-12-29-ir-hermanos-50-anos",
+ "titulo": "Dos hermanos separados por más de 50 años pasan su primera Navidad juntos",
+ "categoria": "El mundo también tiene buenas noticias",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+12%",
+ "edge_tono": "-2Hz",
+ "cola": 1.3,
+ "hashtags": [
+  "#BuenasNoticias",
+  "#Reencuentro",
+  "#Familia",
+  "#ImpulsoReal"
+ ],
+ "sources": [
+  "https://www.1011now.com/2026/12/26/nebraska-brothers-celebrate-first-christmas-together-more-than-50-years/",
+  "https://www.inkl.com/news/mans-final-facebook-post-helps-him-find-brother-missing-for-over-50-years"
+ ],
+ "nota": "KOLN 10/11 NOW (Lincoln, Nebraska; 25 dic 2026, 22:38 CST): Allen Vasquez y Tim Neumann, separados de niños; Tim tenía 6 meses; Allen supo de sus hermanos a los 10–11 años; su hermana lo encontró de adolescentes y buscaron años al menor; cada Navidad Allen publicaba en Facebook su deseo; la Navidad anterior lo publicó por última vez y planeaba rendirse; le escribió Erica, antigua hermana de acogida de Tim; compararon fotos; Tim recibió una carta el lunes después de Navidad; se reunieron en enero, más de 50 años después; se parecen, hablan igual y tienen la misma protuberancia en el brazo que su hermana; 25 dic 2026: primera Navidad juntos en más de cinco décadas; Tim: «a Christmas miracle». Times of India (vía inkl) confirma los mismos hechos. No se dice cómo ni por qué los separaron: no se dice. Los textos del celular son recreación (no citas).",
+ "post": "Durante más de 50 años, dos hermanos no supieron nada uno del otro. Esta Navidad la pasaron juntos.\n\nTim Neumann tenía seis meses cuando lo separaron de su familia. Su hermano mayor, Allen Vasquez, supo que tenía hermanos a los 10 u 11 años y lo buscó durante años. Cada Navidad publicaba en Facebook el mismo deseo: verlo en persona. La Navidad pasada lo publicó por última vez, decidido a rendirse si nadie respondía. Entonces le escribió la antigua hermana de acogida de Tim; compararon fotos y coincidían. Se conocieron en enero y este 25 de diciembre celebraron su primera Navidad juntos en más de cinco décadas. Tim lo llama «un milagro de Navidad».\n\nA veces lo que buscas está a un último intento. ¿Tú habrías seguido buscando?\n\nFuentes: KOLN 10/11 NOW, Lincoln, Nebraska (25 dic 2026); Times of India. Recreación ilustrativa. Voz generada con IA.",
+ "redes_textos": {
+  "tiktok": "Separados más de 50 años. Su último post de Navidad funcionó: este 25 de diciembre la pasaron juntos. ¿Tú habrías seguido buscando? #BuenasNoticias #Reencuentro #Familia",
+  "youtube": {
+   "titulo": "Separados 50 años: su último post los volvió a juntar en Navidad #Shorts",
+   "descripcion": "Nebraska, EE. UU.: Allen Vasquez buscó por décadas a su hermano Tim Neumann. Su último deseo de Navidad en Facebook lo llevó a él; se conocieron en enero y este 25 de diciembre de 2026 pasaron su primera Navidad juntos.\n\nFuentes: KOLN 10/11 NOW; Times of India. Recreación ilustrativa. Voz generada con IA.\n\n#BuenasNoticias #Reencuentro #Familia"
+  }
+ },
+ "scenes": [
+  {
+   "say": "Más de cincuenta años sin saber uno del otro. Esta Navidad… la pasaron juntos.",
+   "fondo": [
+    "#1C2430",
+    "#2E4B8F"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "50 años después,\njuntos en Navidad.",
+     "x": 560,
+     "y": -1330,
+     "tam": 92,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    },
+    {
+     "k": "arbol",
+     "id": "a",
+     "x": 880,
+     "esc": 0.8,
+     "r": 0.2,
+     "deco": [
+      {
+       "k": "luces",
+       "r": 0.5,
+       "paso": 3,
+       "off": 1
+      }
+     ]
+    },
+    {
+     "k": "gente",
+     "x": 600,
+     "y": -250,
+     "cuantos": 2,
+     "sep": 190,
+     "esc": 1.0,
+     "r": 0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "juntos",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "juntos",
+     "d": 0
+    }
+   ],
+   "fuente": "Recreación ilustrativa · Nebraska, EE. UU. · 25 dic 2026"
+  },
+  {
+   "say": "Nebraska, Estados Unidos. Tim tenía seis meses cuando lo separaron de su familia.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "NEBRASKA",
+     "l": "ESTADOS UNIDOS",
+     "x": 720,
+     "y": -1280,
+     "w": 520,
+     "h": 170,
+     "tam": 76,
+     "tl": 26,
+     "c": "#2E4B8F",
+     "r": 0
+    },
+    {
+     "k": "numero",
+     "v": 6,
+     "x": 740,
+     "y": -820,
+     "tam": 260,
+     "l": "MESES TENÍA TIM",
+     "p": "seis",
+     "d": -0.2,
+     "dur": 0.15
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "preocupado",
+     "yaw": 0.8,
+     "p": "seis",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1.0
+    },
+    {
+     "x": 620,
+     "y": 880,
+     "z": 1.12,
+     "dur": 3.5
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: KOLN 10/11 NOW (25 dic) · Times of India"
+  },
+  {
+   "say": "Su hermano mayor, Allen, lo buscó durante años.",
+   "fondo": [
+    "#2A2230",
+    "#4A3B52"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "libreta",
+     "x": 725,
+     "y": -760,
+     "esc": 1.0,
+     "r": 0,
+     "items": [
+      {
+       "t": "Busco a mi\nhermano menor",
+       "tam": 52,
+       "dur": 1.1,
+       "p": "buscó",
+       "d": -0.3
+      }
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "serio",
+     "yaw": 0.8,
+     "p": "buscó",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.08,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: KOLN 10/11 NOW (25 dic) · Times of India"
+  },
+  {
+   "say": "Cada Navidad publicaba en redes el mismo deseo: verlo en persona.",
+   "fondo": [
+    "#0D1A2B",
+    "#1E2A5A"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "telefono",
+     "id": "t",
+     "x": 775,
+     "y": -660,
+     "esc": 1.15,
+     "r": 0.1,
+     "cab": "DESEO DE NAVIDAD",
+     "msj": [
+      {
+       "t": "Quiero conocer\na mi hermano",
+       "yo": true,
+       "p": "deseo",
+       "d": -0.2,
+       "tam": 34
+      }
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "p": "deseo",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Recreación ilustrativa · KOLN 10/11 NOW (25 dic) · Times of India"
+  },
+  {
+   "say": "El año pasado lo publicó por última vez. Si nadie respondía, se rendiría.",
+   "fondo": [
+    "#2A1C1E",
+    "#5A2A24"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "telefono",
+     "id": "t",
+     "x": 775,
+     "y": -660,
+     "esc": 1.15,
+     "r": 0,
+     "cab": "ÚLTIMO INTENTO",
+     "msj": [
+      {
+       "t": "Quiero conocer\na mi hermano",
+       "yo": true,
+       "r": 0,
+       "tam": 34
+      }
+     ]
+    },
+    {
+     "k": "sello",
+     "t": "ÚLTIMA VEZ",
+     "x": 740,
+     "y": -1300,
+     "tam": 90,
+     "c": "#D8392B",
+     "p": "última",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "para",
+     "cara": "preocupado",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "preocupado",
+     "yaw": 0.8,
+     "p": "rendiría",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1.0
+    },
+    {
+     "x": 620,
+     "y": 880,
+     "z": 1.12,
+     "dur": 3.5
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: KOLN 10/11 NOW (25 dic) · Times of India"
+  },
+  {
+   "say": "Y le escribió la antigua hermana de acogida de Tim. Compararon fotos… coincidían.",
+   "fondo": [
+    "#FFE3C9",
+    "#FFB57F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "telefono",
+     "id": "t",
+     "x": 775,
+     "y": -660,
+     "esc": 1.15,
+     "r": 0,
+     "cab": "MENSAJE NUEVO",
+     "msj": [
+      {
+       "t": "Quiero conocer\na mi hermano",
+       "yo": true,
+       "r": 0,
+       "tam": 34
+      },
+      {
+       "t": "Creo que sé\ndónde está",
+       "p": "escribió",
+       "d": -0.1,
+       "tam": 36
+      },
+      {
+       "t": "¡Coinciden!",
+       "p": "coincidían",
+       "d": -0.1,
+       "tam": 40,
+       "c": "#2E9E5F"
+      }
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "coincidían",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.08,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "escribió",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "coincidían",
+     "d": 0
+    }
+   ],
+   "fuente": "Recreación ilustrativa · KOLN 10/11 NOW (25 dic) · Times of India"
+  },
+  {
+   "say": "En enero se vieron por fin. Hasta tienen la misma marca en el brazo.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "gente",
+     "x": 720,
+     "y": -250,
+     "cuantos": 2,
+     "sep": 200,
+     "esc": 1.25,
+     "r": 0,
+     "marcos": {
+      "p": "marca",
+      "d": -0.1
+     }
+    },
+    {
+     "k": "cartel",
+     "t": "ENERO",
+     "l": "EL PRIMER ABRAZO",
+     "x": 720,
+     "y": -1250,
+     "w": 440,
+     "h": 170,
+     "tam": 80,
+     "tl": 26,
+     "c": "#FF6B00",
+     "r": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "marca",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: KOLN 10/11 NOW (25 dic) · Times of India"
+  },
+  {
+   "say": "Este veinticinco de diciembre pasaron su primera Navidad juntos. Tim lo llamó un milagro.",
+   "fondo": [
+    "#0D1A2B",
+    "#1E2A5A"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "arbol",
+     "id": "a",
+     "x": 880,
+     "esc": 0.85,
+     "r": 0,
+     "deco": [
+      {
+       "k": "luces",
+       "r": 0.3,
+       "paso": 3,
+       "off": 1
+      },
+      {
+       "k": "esferas",
+       "r": 0.6,
+       "paso": 3,
+       "off": 0
+      }
+     ]
+    },
+    {
+     "k": "gente",
+     "x": 600,
+     "y": -250,
+     "cuantos": 2,
+     "sep": 190,
+     "esc": 1.0,
+     "r": 0.2
+    },
+    {
+     "k": "sello",
+     "t": "PRIMERA NAVIDAD\nJUNTOS",
+     "x": 700,
+     "y": -1280,
+     "tam": 76,
+     "c": "#2E9E5F",
+     "p": "primera",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "milagro",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1.0
+    },
+    {
+     "x": 620,
+     "y": 880,
+     "z": 1.12,
+     "dur": 3.5
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: KOLN 10/11 NOW (25 dic) · Times of India"
+  },
+  {
+   "say": "A veces lo que buscas está a un último intento. ¿Tú habrías seguido buscando?",
+   "fondo": [
+    "#FFE3C9",
+    "#FF6D19"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "50 años después,\njuntos en Navidad.",
+     "x": 560,
+     "y": -1330,
+     "tam": 92,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1
+    },
+    {
+     "k": "gente",
+     "x": 720,
+     "y": -250,
+     "cuantos": 2,
+     "sep": 200,
+     "esc": 1.1,
+     "r": 0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "buscando",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.08,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "intento",
+     "d": 0
+    }
+   ],
+   "marca": true,
+   "rayos": true
+  }
+ ]
+}

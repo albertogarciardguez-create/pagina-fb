@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-29-ir-hombre-sin-memoria",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-29-ir-hombre-sin-memoria.json",
+ "hora": "2026-12-29 19:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Historias que parecen inventadas",
+ "modelo": "A minidocumental (cómic en lugar de Paper Cut)",
+ "tema": "Henry Molaison (H. M.): 1953, sin recuerdos nuevos; aprendió el dibujo en espejo sin recordarlo; cerebro en 2,401 rebanadas en vivo",
+ "titulo": "Henry Molaison: el hombre que no volvió a crear un recuerdo #Shorts",
+ "texto": "Tras una operación, este hombre no volvió a crear un solo recuerdo nuevo.\n\nEn 1953, Henry Molaison tenía 27 años y convulsiones muy frecuentes. Como no encontraban su origen, el cirujano le quitó el hipocampo de los dos lados del cerebro. Desde entonces podía platicar con normalidad, pero no formaba recuerdos nuevos.\n\nLo extraño: le pidieron trazar una estrella mirándola solo en un espejo. Cada vez le salía mejor, y cada vez creía que nunca lo había hecho. Su mano aprendía aunque él no lo recordara: no tenemos una sola memoria, sino varias.\n\nLa investigadora Suzanne Corkin lo estudió desde 1962; él creía que había sido su compañera de la prepa. Murió en 2008 y un año después su cerebro, que él donó, se cortó en 2,401 rebanadas en una transmisión en vivo vista más de 3 millones de veces.\n\n¿Qué recuerdo tuyo no cambiarías por nada?\n\nFuentes: MIT News (2013); MIT Brain and Cognitive Sciences; NBC News. Recreación ilustrativa. Voz generada con IA.\n\n#Historias #Memoria #Ciencia #ImpulsoReal",
+ "redes_textos": {
+  "tiktok": "1953: una cirugía le borró la capacidad de crear recuerdos nuevos. Su mano aprendía igual. ¿Qué recuerdo tuyo no cambiarías por nada? #Historias #Memoria #Ciencia",
+  "youtube": {
+   "titulo": "Henry Molaison: el hombre que no volvió a crear un recuerdo #Shorts",
+   "descripcion": "En 1953, una cirugía le quitó el hipocampo a Henry Molaison y ya no formó recuerdos nuevos. Aun así, aprendió a trazar una estrella en un espejo sin recordar haberlo practicado: así se entendió que tenemos varias memorias.\n\nFuentes: MIT News; MIT BCS; NBC News. Recreación ilustrativa. Voz generada con IA.\n\n#Memoria #Ciencia #Historias"
+  }
+ },
+ "gancho": "Tras una operación, este hombre no volvió a crear… un solo recuerdo nuevo.",
+ "duracion_s": 75,
+ "estilo": "presentador Jorge; cerebro con hipocampos que se apagan, prueba del espejo que mejora por intento, libreta de memorias, cerebro en rebanadas, nota «Lo que sea útil»",
+ "costo": "$0 de generación (voz edge)",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 15,
+  "valor": 15,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 92,
+  "evaluador": "autoevaluación del agente"
+ },
+ "auditoria": "visual (revision.png), narrativa, ortográfica, factual (fuentes en comic/<id>.json → nota) y de derechos (todo dibujado en código, sin fotos ni clips; recreación rotulada): OK",
+ "experimento": "re-gancho a los 25 s y revelación a los 50–60 s (2,401 rebanadas); props nuevos espejo/hipocampo/rebanadas",
+ "solo_render": true
+}

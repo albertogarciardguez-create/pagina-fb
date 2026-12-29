@@ -16,6 +16,7 @@ Escena: say; fondo [papel, banda]; rayos; x (dónde se para, 540 = centro); cam 
   océano, compras y mercado (26 dic): mar {w, h, mics, fuente, suena, iceberg {dx, rompe}, calamar, t}, onda {rapido, t, l}, frasco {cuantas, quita {a}, brilla, l, tapa}, verdura {tipo jitomate|calabacita|tomate|papa, p, flecha sube|baja, l}.
   historia antigua (27 dic): anticitera {escanea, limpio, gira, l} (bulto corroído → rayos X → engranes de bronce que giran), eclipse {cubre, l}; libreta: cada renglón acepta tacha {<tiempo>} (raya roja).
   estoicos, rescate y cuevas (28 dic): filosofo {tipo maestro|joven, espejo, explica, habla {<tiempo>, dur}, c}, lampara {tipo hierro|barro, altar, roba, llega}, muros {perfora, sale, t} (vista desde arriba), cueva {w, h, crece, inunda, minero, temp, t}, cristal {despierta, l}; banco acepta simb "" (sin moneda).
+  memoria y mirada (29 dic): espejo {mejora {<tiempo>}, dur, cuenta, l} (dibujo en espejo: la estrella sale cada vez más limpia), hipocampo {quita {<tiempo>}, t} (cerebro desde arriba), rebanadas {corta {<tiempo>}, n, t}, camiseta {c, brilla {<tiempo>}, t} (cara de caricatura genérica); gente acepta solo [índices] (marcos solo a esos).
   Sin presentador en una escena: "x": -700 (silencio con la escena clave: "gap" largo).
 Historia: "persona": "ella" = presentadora (úsala con es-MX-DaliaNeural); sin ese campo, el presentador de siempre.
 Tiempo: {"p": "palabra", "n": 2 (segunda vez), "d": ±s} = cuando dice esa palabra · {"r": s} = segundos desde el inicio de la escena.

@@ -1,0 +1,842 @@
+{
+ "id": "2026-12-29-ir-hombre-sin-memoria",
+ "titulo": "El hombre que no volvió a crear un recuerdo nuevo (y lo que enseñó)",
+ "categoria": "Historias que parecen inventadas",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+12%",
+ "edge_tono": "-6Hz",
+ "cola": 1.0,
+ "hashtags": [
+  "#Historias",
+  "#Memoria",
+  "#Ciencia",
+  "#ImpulsoReal"
+ ],
+ "sources": [
+  "https://news.mit.edu/2013/suzanne-corkin-permanent-present-tense-0514.html",
+  "https://bcs.mit.edu/news/unforgettable-life",
+  "https://www.nbcnews.com/id/wbna54204433"
+ ],
+ "nota": "MIT News (14 may 2013): cirugía en 1953 por convulsiones epilépticas frecuentes; el cirujano no localizó el origen y le quitó el hipocampo de ambos lados; memoria de corto plazo intacta, no formaba recuerdos nuevos; mejoró poco a poco trazando una estrella en espejo sin recordar intentos previos (memoria no declarativa intacta); Corkin lo conoció en 1962; murió el 2 dic 2008 a los 82; en 1992 donó su cerebro; un año después de morir se cortó en 2,401 rebanadas, transmisión en vivo vista más de 3 millones de veces. MIT BCS: Milner hizo la primera evaluación en 1955; él creía que Corkin había sido compañera de la preparatoria (high school); entrevista de radio de 1992: «Whatever is beneficial» (traducción libre: «lo que sea útil»). NBC News: 27 años, 1953, cirujano William Scoville, 2,401 rebanadas de 0.7 mm dirigidas por Jacopo Annese (Nature Communications). Prueba del espejo con Brenda Milner: así la describen sus estudios clásicos (Milner, 1962). Nada de consejos de salud.",
+ "post": "Tras una operación, este hombre no volvió a crear un solo recuerdo nuevo.\n\nEn 1953, Henry Molaison tenía 27 años y convulsiones muy frecuentes. Como no encontraban su origen, el cirujano le quitó el hipocampo de los dos lados del cerebro. Desde entonces podía platicar con normalidad, pero no formaba recuerdos nuevos.\n\nLo extraño: le pidieron trazar una estrella mirándola solo en un espejo. Cada vez le salía mejor, y cada vez creía que nunca lo había hecho. Su mano aprendía aunque él no lo recordara: no tenemos una sola memoria, sino varias.\n\nLa investigadora Suzanne Corkin lo estudió desde 1962; él creía que había sido su compañera de la prepa. Murió en 2008 y un año después su cerebro, que él donó, se cortó en 2,401 rebanadas en una transmisión en vivo vista más de 3 millones de veces.\n\n¿Qué recuerdo tuyo no cambiarías por nada?\n\nFuentes: MIT News (2013); MIT Brain and Cognitive Sciences; NBC News. Recreación ilustrativa. Voz generada con IA.",
+ "redes_textos": {
+  "tiktok": "1953: una cirugía le borró la capacidad de crear recuerdos nuevos. Su mano aprendía igual. ¿Qué recuerdo tuyo no cambiarías por nada? #Historias #Memoria #Ciencia",
+  "youtube": {
+   "titulo": "Henry Molaison: el hombre que no volvió a crear un recuerdo #Shorts",
+   "descripcion": "En 1953, una cirugía le quitó el hipocampo a Henry Molaison y ya no formó recuerdos nuevos. Aun así, aprendió a trazar una estrella en un espejo sin recordar haberlo practicado: así se entendió que tenemos varias memorias.\n\nFuentes: MIT News; MIT BCS; NBC News. Recreación ilustrativa. Voz generada con IA.\n\n#Memoria #Ciencia #Historias"
+  }
+ },
+ "scenes": [
+  {
+   "say": "Tras una operación, este hombre no volvió a crear… un solo recuerdo nuevo.",
+   "fondo": [
+    "#1B1410",
+    "#3B2A22"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "No volvió a crear\nun recuerdo nuevo.",
+     "x": 560,
+     "y": -1330,
+     "tam": 92,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    },
+    {
+     "k": "bucle",
+     "x": 720,
+     "y": -820,
+     "rad": 235,
+     "t": "HOY",
+     "tam": 110,
+     "r": 0.1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "nuevo",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "nuevo",
+     "d": 0
+    }
+   ],
+   "fuente": "Recreación ilustrativa · historia real"
+  },
+  {
+   "say": "Henry Molaison. Mil novecientos cincuenta y tres. Veintisiete años y convulsiones muy frecuentes.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "1953",
+     "l": "HENRY MOLAISON · 27 AÑOS",
+     "x": 720,
+     "y": -1270,
+     "w": 560,
+     "h": 200,
+     "tam": 120,
+     "tl": 28,
+     "c": "#2E4B8F",
+     "r": 0.2
+    },
+    {
+     "k": "numero",
+     "v": 27,
+     "x": 740,
+     "y": -820,
+     "tam": 260,
+     "l": "AÑOS",
+     "p": "veintisiete",
+     "d": -0.2,
+     "dur": 0.15
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "serio",
+     "yaw": 0.8,
+     "p": "convulsiones",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1.0
+    },
+    {
+     "x": 620,
+     "y": 880,
+     "z": 1.12,
+     "dur": 3.5
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: MIT News (2013) · NBC News"
+  },
+  {
+   "say": "No hallaban su origen, así que el cirujano le quitó parte del cerebro de los dos lados: el hipocampo.",
+   "fondo": [
+    "#2A2230",
+    "#4A3B52"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "hipocampo",
+     "x": 720,
+     "y": -860,
+     "esc": 0.85,
+     "r": 0,
+     "quita": {
+      "p": "hipocampo",
+      "d": -0.2
+     },
+     "t": "ILUSTRACIÓN SIMPLIFICADA"
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "preocupado",
+     "yaw": 0.8,
+     "p": "hipocampo",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.08,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: MIT News (2013)"
+  },
+  {
+   "say": "Al despertar podía platicar contigo… pero en cuanto te ibas, ya no recordaba haberte conocido. Vivía en un presente permanente.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "gente",
+     "x": 740,
+     "y": -250,
+     "cuantos": 1,
+     "esc": 1.3,
+     "r": 0,
+     "hasta": {
+      "p": "ibas",
+      "d": 0
+     }
+    },
+    {
+     "k": "sello",
+     "t": "¿Y TÚ\nQUIÉN ERES?",
+     "x": 740,
+     "y": -1050,
+     "tam": 90,
+     "c": "#D8392B",
+     "p": "ibas",
+     "d": 0.1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "duda",
+     "yaw": 0.8,
+     "p": "recordaba",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: MIT News (2013)"
+  },
+  {
+   "say": "Pero lo más extraño no fue lo que olvidó… sino lo que aprendió sin saberlo.",
+   "fondo": [
+    "#FFE3C9",
+    "#FFB57F"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "sello",
+     "t": "¿APRENDER\nSIN RECORDAR?",
+     "x": 740,
+     "y": -1000,
+     "tam": 90,
+     "c": "#2E4B8F",
+     "r": 0.15
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_arriba",
+     "cara": "picaro",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "camara",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "aprendió",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1.0
+    },
+    {
+     "x": 620,
+     "y": 880,
+     "z": 1.12,
+     "dur": 3.5
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tick",
+     "p": "sin",
+     "n": 1,
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Una psicóloga, Brenda Milner, le pidió trazar una estrella… viéndola solo en un espejo.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "espejo",
+     "x": 730,
+     "y": -800,
+     "esc": 0.8,
+     "r": 0,
+     "cuenta": true
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "espejo",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.08,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: MIT News (2013) · Corkin, MIT"
+  },
+  {
+   "say": "Cada vez le salía mejor… y cada vez decía que nunca lo había hecho.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "espejo",
+     "x": 730,
+     "y": -800,
+     "esc": 0.8,
+     "r": 0,
+     "cuenta": true,
+     "mejora": {
+      "r": 0
+     },
+     "dur": 4
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "nunca",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "mejor",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: MIT News (2013)"
+  },
+  {
+   "say": "Su mano aprendía aunque él no lo recordara. No tenemos una sola memoria… sino varias.",
+   "fondo": [
+    "#0D1A2B",
+    "#1E2A5A"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "libreta",
+     "x": 725,
+     "y": -760,
+     "esc": 1.0,
+     "r": 0,
+     "items": [
+      {
+       "t": "Recordar datos\ny momentos",
+       "tam": 50,
+       "dur": 1.0,
+       "r": 0.3
+      },
+      {
+       "t": "Aprender a hacer\n(sin acordarte)",
+       "tam": 50,
+       "dur": 1.0,
+       "c": "#2E9E5F",
+       "p": "varias",
+       "d": -0.2
+      }
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "varias",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1.0
+    },
+    {
+     "x": 620,
+     "y": 880,
+     "z": 1.12,
+     "dur": 3.5
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: MIT News (2013)"
+  },
+  {
+   "say": "Suzanne Corkin lo estudió desde mil novecientos sesenta y dos. Él creía que había sido su compañera de la prepa.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "gente",
+     "x": 740,
+     "y": -250,
+     "cuantos": 2,
+     "sep": 200,
+     "esc": 1.2,
+     "r": 0,
+     "marcos": {
+      "p": "compañera",
+      "d": -0.1
+     },
+     "solo": [
+      1
+     ]
+    },
+    {
+     "k": "cartel",
+     "t": "1962",
+     "l": "SUZANNE CORKIN, MIT",
+     "x": 720,
+     "y": -1270,
+     "w": 500,
+     "h": 190,
+     "tam": 110,
+     "tl": 26,
+     "c": "#FF6B00",
+     "p": "mil",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "picaro",
+     "yaw": 0.8,
+     "p": "prepa",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.08,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: MIT Brain and Cognitive Sciences"
+  },
+  {
+   "say": "Murió en dos mil ocho. Un año después, su cerebro, que él donó, se cortó en dos mil cuatrocientas una rebanadas… en una transmisión en vivo que se vio más de tres millones de veces.",
+   "fondo": [
+    "#06140C",
+    "#12301E"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "rebanadas",
+     "x": 740,
+     "y": -760,
+     "esc": 0.68,
+     "t": "CEREBRO DONADO",
+     "r": 0,
+     "corta": {
+      "p": "cortó",
+      "d": 0
+     },
+     "n": 24
+    },
+    {
+     "k": "numero",
+     "v": 2401,
+     "x": 720,
+     "y": -1250,
+     "tam": 200,
+     "l": "REBANADAS",
+     "p": "cuatrocientas",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "para",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "p": "cortó",
+     "d": 0
+    },
+    {
+     "g": "abre",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "p": "millones",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "millones",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: MIT News (2013) · NBC News"
+  },
+  {
+   "say": "Años antes le preguntaron qué haría mañana. Contestó: lo que sea útil.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "nota",
+     "r": 0,
+     "x": 720,
+     "y": -1000,
+     "t": "«Lo que\nsea útil».",
+     "firma": "— Henry, 1992",
+     "w": 560,
+     "h": 320,
+     "tam": 56,
+     "rot": -0.05,
+     "escribe": {
+      "p": "preguntaron",
+      "d": 0,
+      "dur": 1.2
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "útil",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 540,
+     "y": 960,
+     "z": 1.0
+    },
+    {
+     "x": 620,
+     "y": 880,
+     "z": 1.12,
+     "dur": 3.5
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: MIT Brain and Cognitive Sciences (entrevista de 1992, trad.)"
+  },
+  {
+   "say": "Un hombre que no podía recordar nos enseñó cómo recordamos todos. Sígueme: cada noche, una historia real que parece inventada.",
+   "fondo": [
+    "#FFE3C9",
+    "#FF6D19"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "No volvió a crear\nun recuerdo nuevo.",
+     "x": 560,
+     "y": -1330,
+     "tam": 92,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1
+    },
+    {
+     "k": "espejo",
+     "x": 740,
+     "y": -760,
+     "esc": 0.6,
+     "r": 0.2,
+     "mejora": {
+      "r": 0
+     },
+     "dur": 0.1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "Sígueme",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 590,
+     "y": 905,
+     "z": 1.08,
+     "dur": 3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "Sígueme",
+     "d": 0
+    }
+   ],
+   "marca": true,
+   "rayos": true
+  }
+ ]
+}

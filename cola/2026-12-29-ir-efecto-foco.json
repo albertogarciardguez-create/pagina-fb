@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-29-ir-efecto-foco",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-29-ir-efecto-foco.json",
+ "hora": "2026-12-29 12:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Psicología de todos los días",
+ "modelo": "psicología cotidiana (probado)",
+ "tema": "Efecto foco: Cornell (Gilovich et al., 2000) — con una playera vergonzosa creían que el 46 % los notó; fue el 23 %",
+ "titulo": "¿Todos te miran? Un experimento de Cornell dice que no #Shorts",
+ "texto": "¿Sientes que todos se fijaron en tu error? Casi seguro, no.\n\nEn la Universidad de Cornell pusieron a estudiantes una playera vergonzosa y los mandaron a un salón lleno de compañeros. Calculaban que casi la mitad se había fijado (46 %); en realidad la notó el 23 %. Y si esperaban 15 minutos antes de responder, ya se sentían menos observados.\n\nLos psicólogos lo llaman «efecto foco»: sobreestimamos cuánto nos miran los demás, porque cada quien anda pendiente de sí mismo.\n\n¿A ti te ha pasado?\n\nFuentes: Gilovich, Medvec y Savitsky, Journal of Personality and Social Psychology 78(2), 2000; Deseret News/AP (1996); Psychology Today. Recreación ilustrativa. Voz generada con IA.\n\n#Psicología #EfectoFoco #Autoestima #ImpulsoReal",
+ "redes_textos": {
+  "tiktok": "Cornell: con una playera vergonzosa creían que el 46 % los notó. Fue el 23 %. Es el efecto foco. ¿A ti te ha pasado? #Psicología #EfectoFoco #Autoestima",
+  "youtube": {
+   "titulo": "¿Todos te miran? Un experimento de Cornell dice que no #Shorts",
+   "descripcion": "Estudiantes con una playera vergonzosa creían que casi la mitad (46 %) la había notado; en realidad, el 23 %. Es el efecto foco (Gilovich, Medvec y Savitsky, 2000).\n\nRecreación ilustrativa. Voz generada con IA.\n\n#Psicología #EfectoFoco #Autoestima"
+  }
+ },
+ "gancho": "¿Sientes que todos vieron tu error? Casi seguro… no.",
+ "duracion_s": 45,
+ "estilo": "presentadora Dalia; playera con caricatura genérica, reflector, barras 46 % vs 23 %, salón de compañeros con marcos",
+ "costo": "$0 de generación (voz edge)",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 16,
+  "originalidad": 13,
+  "valor": 14,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 88,
+  "evaluador": "autoevaluación del agente"
+ },
+ "auditoria": "visual (revision.png), narrativa, ortográfica, factual (fuentes en comic/<id>.json → nota) y de derechos (todo dibujado en código, sin fotos ni clips; recreación rotulada): OK",
+ "experimento": "primera pieza de psicología en martes «probado» con presentadora; cierre ligado a fin de año",
+ "solo_render": true
+}
