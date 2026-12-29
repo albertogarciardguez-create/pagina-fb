@@ -1,0 +1,74 @@
+{
+ "id": "2026-12-29-if-0700-clima",
+ "plantilla": "clima",
+ "segmento": "07:00 El Clima de Hoy",
+ "seccion": "El Clima de Hoy",
+ "lugar": "Juárez–El Paso",
+ "clima": {
+  "cielo": "amanecer",
+  "etiqueta": "Martes 29 de diciembre · pronóstico",
+  "ciudad": "Ciudad Juárez",
+  "temp": 16,
+  "estado": "Máxima de hoy · nubes y claros",
+  "max": 16,
+  "min": 4,
+  "f": true,
+  "horas_titulo": "Pronóstico por hora (°C) · Meteored",
+  "horas": [
+   {
+    "h": "7 am",
+    "t": 4,
+    "i": "sol_nube"
+   },
+   {
+    "h": "10 am",
+    "t": 7,
+    "i": "sol_nube"
+   },
+   {
+    "h": "12 pm",
+    "t": 10,
+    "i": "nube"
+   },
+   {
+    "h": "2 pm",
+    "t": 13,
+    "i": "sol"
+   },
+   {
+    "h": "4 pm",
+    "t": 15,
+    "i": "nube"
+   },
+   {
+    "h": "6 pm",
+    "t": 13,
+    "i": "sol"
+   }
+  ]
+ },
+ "titulo": "Martes de 4 °C al amanecer y <em>16 °C</em> de máxima",
+ "fuente": "Fuente: Meteored · WeatherBug",
+ "actualizado": "29 dic · 5:55 a. m.",
+ "post": "Martes de 4 °C al amanecer y 16 °C de máxima\n\nEl pronóstico de Meteored para Ciudad Juárez hoy, martes 29 de diciembre: máxima de 16 °C y mínima de 4 °C, con nubes y claros. Por la mañana, entre 4 y 5 °C de 7 a 9; al mediodía, cerca de 10 °C, y la máxima llega entre las 3 y las 5 de la tarde. Probabilidad de lluvia de 0 a 10 %, viento del este de 10 a 27 km/h, con las rachas más fuertes cerca del mediodía.\n\nWeatherBug pronostica para El Paso algo muy parecido: máxima de 60 °F (unos 16 °C), mínima de 38 °F (unos 3 °C), mayormente soleado y viento del sureste de 5 a 10 mph.\n\nSon pronósticos de modelos, no lecturas en vivo: esta mañana no pudimos consultar una medición oficial de la temperatura actual ni los avisos del Servicio Meteorológico Nacional (NWS) de El Paso, por eso no los incluimos. La sensación térmica temprano puede rondar los 0 °C.\n\nSi vas a hacer fila temprano en el puente, lleva chamarra; por la tarde, el día se compone.\n\n¿Ya sacaste la chamarra gruesa o todavía aguantas con sudadera?\n\nFuentes:\nMeteored, Ciudad Juárez hoy: https://www.meteored.mx/ciudad-juarez/hoy\nWeatherBug, El Paso 10 días: https://www.weatherbug.com/markdown/weather-forecast/10-day-weather/el-paso-tx-79925",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#ClimaJuárez",
+  "#CiudadJuárez",
+  "#ElPaso"
+ ],
+ "sources": [
+  "https://www.meteored.mx/ciudad-juarez/hoy",
+  "https://www.weatherbug.com/markdown/weather-forecast/10-day-weather/el-paso-tx-79925"
+ ],
+ "puntaje": {
+  "veracidad": 21,
+  "diseno": 17,
+  "originalidad": 12,
+  "relevancia": 15,
+  "titular": 9,
+  "interaccion": 6,
+  "marca": 5,
+  "total": 85
+ }
+}
