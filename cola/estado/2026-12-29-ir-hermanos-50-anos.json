@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "148464441688589_122277610292101860",
+   "video_id": "1018672064245405",
+   "url": "https://www.facebook.com/148464441688589/posts/122277610292101860",
+   "programado": "2026-12-29 16:00",
+   "via": "windsor"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-29-ir-hermanos-50-anos.mp4",
- "actualizado": "2026-12-29 07:41"
+ "actualizado": "2026-12-29 08:05",
+ "estado": "completo"
 }

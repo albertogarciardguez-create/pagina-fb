@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "148464441688589_122277610250101860",
+   "video_id": "1667126514374245",
+   "url": "https://www.facebook.com/148464441688589/posts/122277610250101860",
+   "programado": "2026-12-29 12:30",
+   "via": "windsor"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-29-ir-efecto-foco.mp4",
- "actualizado": "2026-12-29 07:39"
+ "actualizado": "2026-12-29 08:05",
+ "estado": "completo"
 }
