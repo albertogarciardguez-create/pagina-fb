@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-29-sf4-0700-agenda-martes",
+ "plantilla": "agenda",
+ "liga": "AGENDA · HOY",
+ "fecha": "MARTES 29 DE DICIEMBRE",
+ "items": [
+  {"h": "12:30", "partido": "TOTTENHAM VS BRIGHTON", "liga": "Premier League · el Brighton es 3.º (33)"},
+  {"h": "12:30", "partido": "HULL CITY VS LEEDS", "liga": "Premier League"},
+  {"h": "13:15", "partido": "EVERTON VS MAN CITY", "liga": "Premier League · el City (34) persigue al Arsenal (38)"},
+  {"h": "MIÉ 12:30", "partido": "FULHAM VS ARSENAL", "liga": "Premier League · mañana responde el líder"}
+ ],
+ "fuente": "Fuentes: Football Web Pages · Man City · GSM Global News",
+ "actualizado": "29 dic · 6:35 a. m.",
+ "post": "📅 Hoy martes vuelve la Premier (hora de Cd. Juárez):\n\n12:30 Tottenham vs Brighton\n12:30 Hull City vs Leeds\n13:15 Everton vs Manchester City\n\nEl City (34) puede quedar a un punto del Arsenal (38), que juega mañana a las 12:30 en casa del Fulham.\n\n¿El City gana en Everton y se pone a uno?",
+ "hashtags": ["#PremierLeague", "#ManCity", "#Everton", "#Tottenham", "#Brighton"],
+ "sources": [
+  "https://www.footballwebpages.co.uk/premier-league/20261229",
+  "https://www.mancity.com/news/mens/city-new-year-and-christmas-fixtures-63924639",
+  "https://gsmglobalnews.com/article/d20261229-bfre8.html",
+  "https://www.sportsmole.co.uk/football/everton/title-race/preview/everton-vs-man-city-prediction-team-news-lineups_611903.html"
+ ]
+}

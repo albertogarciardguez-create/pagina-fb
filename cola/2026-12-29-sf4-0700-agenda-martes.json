@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-29-sf4-0700-agenda-martes",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-29-sf4-0700-agenda-martes.json",
+ "hora": "2026-12-29 07:00",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen agenda",
+ "serie": "Agenda",
+ "tema": "Martes de Premier: Tottenham–Brighton y Hull–Leeds 12:30, Everton–City 13:15; mañana Fulham–Arsenal",
+ "objetivo": "alcance",
+ "calidad": {"total": 86, "gancho": 16, "actualidad": 18, "exactitud": 15, "valor_informativo": 14, "conversacion": 7, "visual": 9, "monetizable": 7},
+ "costo": "$0"
+}
