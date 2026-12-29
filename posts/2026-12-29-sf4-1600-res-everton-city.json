@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-29-sf4-1600-res-everton-city",
+ "plantilla": "resultado",
+ "liga": "PREMIER LEAGUE · JORNADA 18",
+ "local": "EVERTON",
+ "visita": "MAN CITY",
+ "cl": "#003399",
+ "cv": "#6CABDD",
+ "gl": 0,
+ "gv": 0,
+ "estado": "FINAL",
+ "autores": {
+  "l": [],
+  "v": []
+ },
+ "nota": "El Arsenal mañana visita al Fulham: el City se queda en 35, <em>a 3 del líder</em>",
+ "proximo": "Man City vs Tottenham · dom 3 ene · 9:30 a. m.",
+ "fuente": "Fuentes: El Tiempo · 101 Great Goals · CityXtra · mancity.com",
+ "actualizado": "29 dic · 4:00 p. m.",
+ "post": "FINAL: Everton 0-0 Manchester City.\n\nSin goles en el Hill Dickinson. Gerónimo Rulli, en su debut en la Premier, sostuvo al City con atajadas clave y el travesaño le salvó un remate de Dewsbury-Hall. Haaland no pudo marcar.\n\nEl City llega a 35 puntos y queda a 3 del líder Arsenal, que mañana visita al Fulham.\n\nPróximo: Man City vs Tottenham, domingo 3 de enero, 9:30 a. m. (Cd. Juárez).\n\n¿Este empate le cuesta la Premier al City?",
+ "hashtags": [
+  "#PremierLeague",
+  "#ManCity",
+  "#Everton",
+  "#Haaland"
+ ],
+ "sources": [
+  "https://www.eltiempo.com/deportes/futbol-internacional/manchester-city-cierra-el-ano-con-amargo-empate-contra-everton-en-la-premier-league-3612621",
+  "https://www.101greatgoals.com/match-reports/everton-0-0-manchester-city-report-result-goals/",
+  "https://cityxtra.co.uk/match-coverage/match-report-player-ratings-everton-0-0-manchester-city-premier-league",
+  "https://www.mancity.com/news/mens/city-new-year-and-christmas-fixtures-63924639"
+ ]
+}

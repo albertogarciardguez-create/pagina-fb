@@ -1,0 +1,205 @@
+{
+ "id": "2026-12-29-sf4-res-everton-city",
+ "titulo": "SF 4.0 · Everton 0-0 City: el City se atora y queda a 3 del Arsenal",
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "liga": "PREMIER LEAGUE",
+ "colores": [
+  "#003399",
+  "#6CABDD"
+ ],
+ "nota": "Verificado 29 dic 15:50: 0-0 final, sin expulsiones (El Tiempo, 101 Great Goals, CityXtra). Rulli debut en Premier (las tres). Travesaño en remate/centro de Dewsbury-Hall (101GG y CityXtra; El Tiempo: el larguero repelió un disparo que superó a Rulli). City 34 antes (agenda: Sports Mole + Vavel) +1 = 35; El Tiempo: a tres del Arsenal (38). Haaland 16 (control de la mañana: Sports Mole + ESPN) y no marcó. Brighton 34 (1-1 Spurs, ESPN + beIN), Leeds 30 y 4.º (5-0 Hull, AP + theScore), Liverpool 30 (17 PJ). Próximo: City vs Tottenham dom 3 ene 16:30 UK = 9:30 Juárez (mancity.com; beIN: Spurs vs City este fin de semana). Estadísticas de tiros/atajadas solo en 101GG: no se usan.",
+ "scenes": [
+  {
+   "say": "¡El City se atoró en Liverpool! Cero a cero contra el Everton.",
+   "mus": "deportivo",
+   "resalta": [
+    "city",
+    "cero",
+    "everton"
+   ],
+   "chip": {
+    "t": "PREMIER LEAGUE · JORNADA 18",
+    "r": 0
+   },
+   "graf": [
+    {
+     "k": "marcador",
+     "local": "EVERTON",
+     "visita": "MAN CITY",
+     "cl": "#003399",
+     "cv": "#6CABDD",
+     "gl": 0,
+     "gv": 0,
+     "min": "FINAL",
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "golpes": [
+    {
+     "r": 0.05
+    }
+   ],
+   "fuente": "Fuentes: El Tiempo · 101 GG · CityXtra"
+  },
+  {
+   "say": "El City llegaba a cuatro puntos del líder y necesitaba ganar en el Hill Dickinson.",
+   "mus": "deportivo",
+   "resalta": [
+    "cuatro",
+    "líder"
+   ],
+   "graf": [
+    {
+     "k": "titular",
+     "t": "EVERTON 0\nMAN CITY 0",
+     "hl": [
+      1
+     ],
+     "sub": "HILL DICKINSON · 29 DIC",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: El Tiempo · 101 GG · CityXtra"
+  },
+  {
+   "say": "Gerónimo Rulli debutó en la Premier y sostuvo al City con atajadas clave.",
+   "mus": "deportivo",
+   "resalta": [
+    "rulli",
+    "debutó"
+   ],
+   "graf": [
+    {
+     "k": "titular",
+     "t": "RULLI\nDEBUTA Y SALVA",
+     "hl": [
+      0
+     ],
+     "sub": "PORTERO DEL CITY · PRIMER PARTIDO EN PREMIER",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: El Tiempo · 101 GG · CityXtra"
+  },
+  {
+   "say": "Y el travesaño le salvó un remate a Dewsbury-Hall. Haaland se quedó en dieciséis goles.",
+   "mus": "deportivo",
+   "resalta": [
+    "travesaño",
+    "haaland",
+    "dieciséis"
+   ],
+   "graf": [
+    {
+     "k": "dato",
+     "n": "16",
+     "l": "GOLES DE HAALAND: HOY NO SUMÓ",
+     "s": 0,
+     "at": 0.45
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.45
+    }
+   ],
+   "fuente": "Fuentes: 101 GG · CityXtra · ESPN"
+  },
+  {
+   "say": "El City llega a treinta y cinco, a tres del Arsenal, que mañana visita al Fulham y puede irse a seis.",
+   "mus": "deportivo",
+   "resalta": [
+    "treinta",
+    "cinco",
+    "tres",
+    "seis"
+   ],
+   "graf": [
+    {
+     "k": "tabla",
+     "titulo": "ARRIBA DE LA PREMIER",
+     "filas": [
+      {
+       "pos": 1,
+       "t": "ARSENAL · 17 PJ",
+       "pts": 38,
+       "c": "#EF0107"
+      },
+      {
+       "pos": 2,
+       "t": "MAN CITY · 18 PJ",
+       "pts": 35,
+       "hl": true,
+       "c": "#6CABDD"
+      },
+      {
+       "pos": 3,
+       "t": "BRIGHTON · 18 PJ",
+       "pts": 34,
+       "c": "#0057B8"
+      },
+      {
+       "pos": 4,
+       "t": "LEEDS · 18 PJ",
+       "pts": 30,
+       "c": "#F2F1EB"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: El Tiempo · AP · ESPN"
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Este empate le cuesta la Premier al City? ¡Te leo en los comentarios!",
+   "mus": "deportivo",
+   "q": [
+    "¿ESTE EMPATE LE CUESTA",
+    "LA PREMIER AL CITY?"
+   ],
+   "opts": [
+    "SÍ, SE LE VA",
+    "NO, AÚN LLEGA"
+   ]
+  }
+ ],
+ "post": "FINAL: Everton 0-0 Manchester City.\n\nGerónimo Rulli debutó en la Premier y sostuvo al City; el travesaño le salvó un remate a Dewsbury-Hall y Haaland se quedó sin gol. El City llega a 35 puntos, a 3 del Arsenal, que mañana visita al Fulham.\n\nPróximo: Man City vs Tottenham, domingo 3 de enero, 9:30 a. m.\n\n¿Este empate le cuesta la Premier al City?",
+ "hashtags": [
+  "#PremierLeague",
+  "#ManCity",
+  "#Everton",
+  "#Haaland"
+ ],
+ "redes_textos": {
+  "tiktok": "Everton 0-0 City ⚽ Rulli debuta y salva, el travesaño ayuda y Haaland no marca. El City queda a 3 del Arsenal. ¿Le cuesta la Premier? #premierleague #mancity #everton #haaland #futbol",
+  "youtube": {
+   "titulo": "Everton 0-0 City: el City se atora y queda a 3 del Arsenal #Shorts",
+   "descripcion": "Jornada 18 en el Hill Dickinson. Rulli debuta en la Premier. #PremierLeague #ManCity"
+  }
+ },
+ "sources": [
+  "https://www.eltiempo.com/deportes/futbol-internacional/manchester-city-cierra-el-ano-con-amargo-empate-contra-everton-en-la-premier-league-3612621",
+  "https://www.101greatgoals.com/match-reports/everton-0-0-manchester-city-report-result-goals/",
+  "https://cityxtra.co.uk/match-coverage/match-report-player-ratings-everton-0-0-manchester-city-premier-league",
+  "https://www.mancity.com/news/mens/city-new-year-and-christmas-fixtures-63924639",
+  "https://www.wsls.com/sports/2026/12/29/high-flying-leeds-up-to-fourth-in-the-premier-league-with-5-0-rout-of-hull/",
+  "https://www.espn.com/soccer/match/_/gameId/401879186?lang=es"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": "2026-12-29-sf4-1600-res-spurs-brighton",
+ "plantilla": "resultado",
+ "liga": "PREMIER LEAGUE · JORNADA 18",
+ "local": "TOTTENHAM",
+ "visita": "BRIGHTON",
+ "cl": "#F2F1EB",
+ "cv": "#0057B8",
+ "gl": 1,
+ "gv": 1,
+ "estado": "FINAL",
+ "autores": {
+  "l": [
+   "Marmoush 4'"
+  ],
+  "v": [
+   "Kostoulas 33'"
+  ]
+ },
+ "nota": "Brighton suma 34 y <em>no pudo acercarse</em> al líder Arsenal (38)",
+ "proximo": "Man City vs Tottenham · dom 3 ene",
+ "fuente": "Fuentes: ESPN · beIN Sports · AP · theScore",
+ "actualizado": "29 dic · 4:00 p. m.",
+ "post": "FINAL: Tottenham 1-1 Brighton.\n\nOmar Marmoush abrió al minuto 4 y Charalampos Kostoulas empató al 33', tras un tiro libre de Pascal Gross. Es su décimo gol de la temporada.\n\nBrighton llega a 34 puntos y no pudo recortarle al líder Arsenal (38). El Tottenham visita al Manchester City el domingo.\n\n¿Brighton puede pelear el título?",
+ "hashtags": [
+  "#PremierLeague",
+  "#Tottenham",
+  "#Brighton",
+  "#Kostoulas"
+ ],
+ "sources": [
+  "https://www.espn.com/soccer/match/_/gameId/401879186?lang=es",
+  "https://www.beinsports.com/en-us/soccer/premier-league/articles/tottenham-1-1-brighton-kostoulas-denies-de-zerbi-victory-over-former-side-2026-12-29",
+  "https://www.wsls.com/sports/2026/12/29/high-flying-leeds-up-to-fourth-in-the-premier-league-with-5-0-rout-of-hull/",
+  "https://www.thescore.com/epl/news/3695577/brighton-held-to-draw-with-spurs-leeds-thrash-hull-to-go-4-th"
+ ]
+}
