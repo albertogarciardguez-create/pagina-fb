@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-29-if-1200-campo-norte-banxico",
+ "plantilla": "economia",
+ "segmento": "12:00 Impulso Económico",
+ "seccion": "Economía y Negocios",
+ "lugar": "Región norte",
+ "titulo": "El campo del norte, el que <em>más creció</em>: 9.2 %",
+ "bajada": "Agropecuario, jul–sep 2026 (desestacionalizado). La manufactura del norte apenas avanzó 0.1 %.",
+ "arte": {
+  "k": "barras",
+  "titulo": "Agropecuario por región · 3T 2026 vs. 2T (%)",
+  "items": [
+   {
+    "t": "Norte",
+    "v": 9.2,
+    "hl": true
+   },
+   {
+    "t": "Centro",
+    "v": 2.5
+   },
+   {
+    "t": "Centro norte",
+    "v": 2.1
+   },
+   {
+    "t": "Sur",
+    "v": -0.9
+   }
+  ],
+  "unidad": " %"
+ },
+ "fuente": "Fuente: Banxico, Economías Regionales",
+ "post": "El campo del norte, el que más creció: 9.2 % en el tercer trimestre\n\nEl sector agropecuario de la región norte —Baja California, Chihuahua, Coahuila, Nuevo León, Sonora y Tamaulipas— creció 9.2 % entre julio y septiembre de 2026 frente al trimestre anterior, el mayor avance del país, según el Reporte sobre las Economías Regionales del Banco de México, publicado el 10 de diciembre. En el centro creció 2.5 %, en el centro norte 2.1 % y en el sur cayó 0.9 % (cifras con ajuste estacional).\n\nLa actividad económica total del norte avanzó 0.8 % en el trimestre (0.9 % a nivel nacional). La otra cara: la manufactura del norte apenas creció 0.1 %, después de 2.6 % en el segundo trimestre; Banxico señala que la actividad manufacturera se habría debilitado en el norte y el centro norte.\n\nPara lo que viene, los directivos consultados en el norte reportaron mejores expectativas de demanda y de contratación. Entre los riesgos, Banxico menciona el deterioro de la seguridad pública, la incertidumbre sobre la política comercial de Estados Unidos y los fenómenos meteorológicos adversos.\n\nPara Juárez, donde la maquila manda, el dato de la manufactura es el que hay que seguir en 2027.\n\n¿En tu trabajo se sintió frenón o repunte este año?\n\nFuentes:\nBanco de México, Reporte sobre las Economías Regionales julio–septiembre 2026: https://www.banxico.org.mx/publicaciones-y-prensa/reportes-sobre-las-economias-regionales/%7BC06CB4B2-363C-BFAC-DBE5-6041BDB31C0E%7D.pdf\nTiempo.com.mx, 29 de diciembre: https://www.tiempo.com.mx/local/encabeza-region-norte-crecimiento-sector-agropecuario-pais-diciembre-2026/",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#Economía",
+  "#Chihuahua",
+  "#Banxico"
+ ],
+ "sources": [
+  "https://www.banxico.org.mx/publicaciones-y-prensa/reportes-sobre-las-economias-regionales/%7BC06CB4B2-363C-BFAC-DBE5-6041BDB31C0E%7D.pdf",
+  "https://www.tiempo.com.mx/local/encabeza-region-norte-crecimiento-sector-agropecuario-pais-diciembre-2026/"
+ ],
+ "puntaje": {
+  "veracidad": 24,
+  "diseno": 16,
+  "originalidad": 13,
+  "relevancia": 13,
+  "titular": 9,
+  "interaccion": 7,
+  "marca": 5,
+  "total": 87
+ }
+}

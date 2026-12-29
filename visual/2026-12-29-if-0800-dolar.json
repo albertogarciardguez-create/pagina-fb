@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-29-if-0800-dolar",
+ "plantilla": "servicio",
+ "segmento": "08:00 Así Amanece el Dólar",
+ "seccion": "Así Amanece el Dólar",
+ "lugar": "México",
+ "titulo": "El dólar amanece <em>estable</em> en $19.89",
+ "bajada": "Cotización interbancaria de la mañana; en bancos se vende arriba de $20.",
+ "indicadores": [
+  {
+   "t": "Interbancario · 5:16 a. m. (Dow Jones)",
+   "v": "$19.89",
+   "nota": "↑ 0.01 %"
+  },
+  {
+   "t": "FIX Banxico · lunes 28 dic",
+   "v": "$19.92"
+  },
+  {
+   "t": "Venta en ventanilla · Banorte",
+   "v": "$20.20"
+  },
+  {
+   "t": "Venta en ventanilla · BBVA",
+   "v": "$20.27"
+  },
+  {
+   "t": "Venta en ventanilla · Banamex",
+   "v": "$20.37"
+  }
+ ],
+ "actualizado": "29 dic · 5:16 a. m.",
+ "fuente": "Fuentes: Infobae · Tribuna",
+ "post": "El dólar amanece estable en $19.89\n\nEl peso abre el martes casi sin cambios. A las 7:16 a. m. hora del Este (5:16 a. m. en Juárez), el dólar promediaba 19.89 pesos en el mercado interbancario, apenas 0.01 % arriba del cierre previo, según datos de Dow Jones citados por Infobae. Tribuna reportaba 19.8826 en su corte de la madrugada, 0.06 % arriba del cierre anterior de 19.87.\n\nReferencia oficial: el FIX que el Banco de México fijó ayer, lunes 28 de diciembre, fue de 19.9152 pesos. El FIX de hoy se publica después del mediodía.\n\nEn ventanilla, el dólar sigue arriba de 20 pesos a la venta: Banorte 20.20, BBVA México 20.27, Banamex 20.37 y Santander 20.55, según la tabla de Tribuna de esta mañana. A la compra, de 18.65 a 19.26 según el banco.\n\nSi vas a cambiar dólares en Juárez, compara antes: entre la compra y la venta puede haber más de un peso de diferencia.\n\n¿Te conviene más cambiar en banco o en casa de cambio?\n\nFuentes:\nInfobae, apertura del 29 de diciembre: https://www.infobae.com/mexico/2026/12/29/dolar-hoy-en-mexico-cotizacion-de-apertura-del-29-de-diciembre/\nTribuna, tipo de cambio del 29 de diciembre: https://tribuna.com.mx/politica-y-economia/2026/12/29/cual-es-el-precio-del-dolar-en-mexico-hoy-29-de-diciembre-consulta-el-tipo-de-cambio_740443/",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#Dólar",
+  "#TipoDeCambio",
+  "#CiudadJuárez"
+ ],
+ "sources": [
+  "https://www.infobae.com/mexico/2026/12/29/dolar-hoy-en-mexico-cotizacion-de-apertura-del-29-de-diciembre/",
+  "https://tribuna.com.mx/politica-y-economia/2026/12/29/cual-es-el-precio-del-dolar-en-mexico-hoy-29-de-diciembre-consulta-el-tipo-de-cambio_740443/"
+ ],
+ "puntaje": {
+  "veracidad": 23,
+  "diseno": 17,
+  "originalidad": 12,
+  "relevancia": 15,
+  "titular": 9,
+  "interaccion": 7,
+  "marca": 5,
+  "total": 88
+ }
+}
