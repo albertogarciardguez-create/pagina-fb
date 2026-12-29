@@ -1,0 +1,63 @@
+{
+ "id": "2026-12-29-sf4-1200-everton-city",
+ "plantilla": "comparativa",
+ "liga": "PREMIER · HOY 13:15",
+ "titulo": "HAALAND: 16 GOLES. TODO EL EVERTON: 18",
+ "l": {
+  "t": "EVERTON",
+  "c": "#003399"
+ },
+ "r": {
+  "t": "MAN CITY",
+  "c": "#6CABDD"
+ },
+ "filas": [
+  {
+   "label": "Lugar",
+   "l": "14.º",
+   "r": "2.º",
+   "mejor": "r"
+  },
+  {
+   "label": "Puntos",
+   "l": 18,
+   "r": 34,
+   "mejor": "r"
+  },
+  {
+   "label": "Goles a favor",
+   "l": 18,
+   "r": 34,
+   "mejor": "r"
+  },
+  {
+   "label": "Goles en contra",
+   "l": 25,
+   "r": 22,
+   "mejor": "r"
+  },
+  {
+   "label": "Goles: Barry vs Haaland",
+   "l": 7,
+   "r": 16,
+   "mejor": "r"
+  }
+ ],
+ "fuente": "Fuentes: Sports Mole · Vavel · ESPN",
+ "actualizado": "29 dic · 7:00 a. m.",
+ "post": "Erling Haaland lleva 16 goles en la Premier. Todo el Everton suma 18.\n\nHoy a las 13:15 (hora de Cd. Juárez) el City visita al Everton: 2.º contra 14.º, 34 puntos contra 18. Si gana, queda a un punto del Arsenal (38).\n\nEl Everton llega con 7 partidos de liga sin ganar, pero tiene a Thierno Barry (7 goles).\n\n¿Haaland le mete gol al Everton hoy?",
+ "hashtags": [
+  "#PremierLeague",
+  "#ManCity",
+  "#Everton",
+  "#Haaland"
+ ],
+ "sources": [
+  "https://www.sportsmole.co.uk/football/premier-league/",
+  "https://www.vavel.com/en/data/premier-league/standings/",
+  "https://www.espn.com/soccer/stats/_/league/ENG.1/view/scoring",
+  "https://www.sportsmole.co.uk/football/everton/title-race/preview/everton-vs-man-city-prediction-team-news-lineups_611903.html",
+  "https://dave.sport/news/the-daily-2026-12-29/",
+  "https://gsmglobalnews.com/article/d20261229-bfre8.html"
+ ]
+}

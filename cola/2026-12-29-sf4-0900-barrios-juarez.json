@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-29-sf4-0900-barrios-juarez",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-29-sf4-0900-barrios-juarez.json",
+ "hora": "2026-12-29 09:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen fichaje",
+ "serie": "Fichajes",
+ "tema": "OFICIAL: FC Juárez ficha al uruguayo Germán Barrios (22, ex Defensor Sporting), 3 temporadas",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 87,
+  "gancho": 16,
+  "actualidad": 18,
+  "exactitud": 15,
+  "valor_informativo": 14,
+  "conversacion": 8,
+  "visual": 9,
+  "monetizable": 7
+ },
+ "costo": "$0"
+}
