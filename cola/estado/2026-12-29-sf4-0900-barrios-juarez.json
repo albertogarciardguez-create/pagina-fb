@@ -1,6 +1,16 @@
 {
- "redes": {},
- "error_video": "el motor falló (1): Traceback (most recent call last):\n  File \"/home/runner/work/pagina-fb/pagina-fb/engine/build_post.py\", line 534, in <module>\n    construir(sys.argv[1])\n    ~~~~~~~~~^^^^^^^^^^^^^\n  File \"/home/runner/work/pagina-fb/pagina-fb/engine/build_post.py\", line 395, in construir\n    m = MARCA[h[\"pagina\"]]\n              ~^^^^^^^^^^\nKeyError: 'pagina'\n",
- "intentos_video": 1,
- "actualizado": "2026-12-29 06:19"
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1556311469879527",
+   "post_id": "325163200942174_1556311469879527",
+   "url": "https://www.facebook.com/325163200942174_1556311469879527",
+   "programado": "2026-12-29 09:00",
+   "via": "windsor",
+   "fecha": "2026-12-29 06:25",
+   "imagen": "https://raw.githubusercontent.com/albertogarciardguez-create/pagina-fb/main/docs/tarjetas/2026-12-29-sf4-0900-barrios-juarez.jpg"
+  }
+ },
+ "estado": "completo",
+ "actualizado": "2026-12-29 06:25"
 }

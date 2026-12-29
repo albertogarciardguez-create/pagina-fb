@@ -1,0 +1,22 @@
+{
+ "fecha": "2026-12-29",
+ "zona": "America/Ciudad_Juarez (MST, UTC-7)",
+ "nota": "Martes de Premier (J18, primera parte). Horas UK − 7 = Juárez. Tabla tras J17 (Sports Mole + Vavel): Arsenal 38, City 34, Brighton 33, Liverpool 30, Villa 28, Leeds 27, ... Everton 14.º 18, United 17.º 14, Fulham 18.º 13 (todos con 17 PJ). LaLiga vuelve el 2 ene; Al Nassr–Al Hilal 1 ene; Liga MX 8 ene; Messi/MLS en receso; Champions en enero/febrero. Nada de PSG hoy.",
+ "partidos": [
+  {"hora": "12:30", "local": "Tottenham", "visita": "Brighton", "liga": "Premier League", "prioridad": 2, "fuentes": ["https://www.footballwebpages.co.uk/premier-league/20261229", "https://gsmglobalnews.com/article/d20261229-bfre8.html"]},
+  {"hora": "12:30", "local": "Hull City", "visita": "Leeds United", "liga": "Premier League", "prioridad": 3, "fuentes": ["https://www.footballwebpages.co.uk/premier-league/20261229", "https://gsmglobalnews.com/article/d20261229-bfre8.html"]},
+  {"hora": "13:15", "local": "Everton", "visita": "Manchester City", "liga": "Premier League", "prioridad": 1, "fuentes": ["https://www.mancity.com/news/mens/city-new-year-and-christmas-fixtures-63924639", "https://www.footballwebpages.co.uk/premier-league/20261229", "https://gsmglobalnews.com/article/d20261229-bfre8.html"]}
+ ],
+ "corrida_extra": null,
+ "proximos": [
+  {"fecha": "2026-12-30", "hora": "12:30", "local": "Fulham", "visita": "Arsenal", "liga": "Premier League", "prioridad": 1, "fuentes": ["https://www.footballwebpages.co.uk/premier-league/20261230", "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html"]},
+  {"fecha": "2026-12-30", "hora": "12:30", "local": "Manchester United", "visita": "Sunderland", "liga": "Premier League", "prioridad": 2, "fuentes": ["https://www.footballwebpages.co.uk/premier-league/20261230", "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"]},
+  {"fecha": "2026-12-30", "hora": "12:30", "local": "Newcastle", "visita": "Nottingham Forest", "liga": "Premier League", "prioridad": 3, "fuentes": ["https://www.footballwebpages.co.uk/premier-league/20261230"]},
+  {"fecha": "2026-12-30", "hora": "12:30", "local": "Coventry", "visita": "Brentford", "liga": "Premier League", "prioridad": 3, "fuentes": ["https://www.footballwebpages.co.uk/premier-league/20261230"]},
+  {"fecha": "2026-12-30", "hora": "12:30", "local": "Crystal Palace", "visita": "Bournemouth", "liga": "Premier League", "prioridad": 3, "fuentes": ["https://www.footballwebpages.co.uk/premier-league/20261230"]},
+  {"fecha": "2026-12-30", "hora": "13:15", "local": "Aston Villa", "visita": "Liverpool", "liga": "Premier League", "prioridad": 1, "fuentes": ["https://www.footballwebpages.co.uk/premier-league/20261230", "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"]},
+  {"fecha": "2026-12-30", "hora": "13:15", "local": "Ipswich", "visita": "Chelsea", "liga": "Premier League", "prioridad": 2, "fuentes": ["https://www.footballwebpages.co.uk/premier-league/20261230", "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"]},
+  {"fecha": "2027-01-01", "hora": null, "local": "Al Nassr", "visita": "Al Hilal", "liga": "Saudi Pro League (Cristiano)", "prioridad": 1, "fuentes": ["https://www.theweek.in/news/sports/2026/12/24/cristiano-ronaldo-score-his-1000th-career-goal-al-nassr-fixtures-date-venue-ist.html"]},
+  {"fecha": "2027-01-08", "hora": "20:00", "local": "FC Juárez", "visita": "Cruz Azul", "liga": "Liga MX · Clausura 2027 J1", "prioridad": 1, "fuentes": ["https://www.tudn.com/futbol/liga-mx/calendario-de-partidos-del-clausura-2027-de-liga-mx-fechas-del-nuevo-torneo", "https://www.excelsior.com.mx/deportes/calendario-oficial-clausura-2027-liga-mx-fechas-jornadas"]}
+ ]
+}
