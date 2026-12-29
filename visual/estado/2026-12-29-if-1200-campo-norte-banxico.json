@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-29-if-1200-campo-norte-banxico",
+ "archivo": "docs/tarjetas/2026-12-29-if-1200-campo-norte-banxico.jpg",
+ "hora": "2026-12-29 12:00 (Ciudad Juárez)",
+ "utc": "2026-12-29T19:00:00Z",
+ "segmento": "Economía y Negocios",
+ "plantilla": "economia",
+ "origen_imagen": "sin foto (plantilla servicio/clima o arte dibujado en código)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122107165377591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 87,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://www.banxico.org.mx/publicaciones-y-prensa/reportes-sobre-las-economias-regionales/%7BC06CB4B2-363C-BFAC-DBE5-6041BDB31C0E%7D.pdf",
+  "https://www.tiempo.com.mx/local/encabeza-region-norte-crecimiento-sector-agropecuario-pais-diciembre-2026/"
+ ],
+ "error": null
+}

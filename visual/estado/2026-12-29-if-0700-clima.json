@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-29-if-0700-clima",
+ "archivo": "docs/tarjetas/2026-12-29-if-0700-clima.jpg",
+ "hora": "2026-12-29 07:00 (Ciudad Juárez)",
+ "utc": "2026-12-29T14:00:00Z",
+ "segmento": "El Clima de Hoy",
+ "plantilla": "clima",
+ "origen_imagen": "sin foto (plantilla servicio/clima o arte dibujado en código)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122107162797591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 85,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://www.meteored.mx/ciudad-juarez/hoy",
+  "https://www.weatherbug.com/markdown/weather-forecast/10-day-weather/el-paso-tx-79925"
+ ],
+ "error": null
+}

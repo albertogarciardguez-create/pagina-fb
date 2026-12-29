@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-29-if-0800-dolar",
+ "archivo": "docs/tarjetas/2026-12-29-if-0800-dolar.jpg",
+ "hora": "2026-12-29 08:00 (Ciudad Juárez)",
+ "utc": "2026-12-29T15:00:00Z",
+ "segmento": "Así Amanece el Dólar",
+ "plantilla": "servicio",
+ "origen_imagen": "sin foto (plantilla servicio/clima o arte dibujado en código)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122107165311591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 88,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://www.infobae.com/mexico/2026/12/29/dolar-hoy-en-mexico-cotizacion-de-apertura-del-29-de-diciembre/",
+  "https://tribuna.com.mx/politica-y-economia/2026/12/29/cual-es-el-precio-del-dolar-en-mexico-hoy-29-de-diciembre-consulta-el-tipo-de-cambio_740443/"
+ ],
+ "error": null
+}
