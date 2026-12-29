@@ -1,0 +1,510 @@
+{
+ "id": "ysi-ep01-meteorito",
+ "formato": "horizontal",
+ "plantilla": "ysi",
+ "marca": "impulso",
+ "serie": "Episodio 1 · Cae un meteorito",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "speed": 0.96,
+ "pausaFrase": 0.45,
+ "pausaEscena": 1.1,
+ "inicio": 0.6,
+ "cola": 1.2,
+ "cc": {
+  "sesenta y seis millones": "66 millones",
+  "doscientos kilómetros": "200 kilómetros",
+  "tres de cada cuatro": "3 de cada 4",
+  "trece de abril de dos mil veintinueve": "13 de abril de 2029",
+  "treinta y dos mil kilómetros": "32,000 kilómetros",
+  "dos mil veintidós": "2022",
+  "treinta y dos minutos": "32 minutos",
+  "cincuenta mil": "50,000",
+  "cien toneladas": "100 toneladas",
+  "dos mil trece": "2013",
+  "Quince de febrero": "15 de febrero",
+  "nueve con veinte": "9:20",
+  "veinte metros": "20 metros",
+  "setenta mil kilómetros": "70,000 kilómetros",
+  "veinte kilómetros": "20 kilómetros",
+  "veinte a treinta": "20 a 30",
+  "siete mil": "7,000",
+  "mil quinientas": "1,500",
+  "trescientos cuarenta metros": "340 metros",
+  "dos mil cuatro": "2004",
+  "dos mil veintinueve": "2029",
+  "trece de abril": "13 de abril",
+  "cien años": "100 años",
+  "ochocientos setenta y tres": "873",
+  "ciento cuarenta metros": "140 metros",
+  "once mil": "11,000",
+  "catorce mil": "14,000",
+  "dos mil veintisiete": "2027",
+  "diez años": "10 años",
+  "seis pisos": "6 pisos",
+  "seis ciudades": "6 ciudades",
+  "un kilómetro": "1 kilómetro",
+  "unos cincuenta.": "unos 50.",
+  "cien kilómetros": "100 kilómetros",
+  "unas veinte personas": "unas 20 personas"
+ },
+ "scenes": [
+  {
+   "vis": "selva",
+   "say": "Hace sesenta y seis millones de años, una roca del tamaño del monte Everest venía directo hacia aquí. Hacia Yucatán.",
+   "chip": "YUCATÁN · HACE 66 MILLONES DE AÑOS",
+   "cap": {
+    "n": 1,
+    "t": "EL DÍA QUE CAYÓ DEL CIELO"
+   },
+   "mus": "foso",
+   "nivel": 0.7,
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "vis": "cara",
+   "say": "Imagina que hoy, mientras ves este video, alguien en un observatorio encuentra una roca así en su pantalla. ¿Qué pasaría? ¿Cuánto tiempo tendríamos? ¿Y qué podríamos hacer? En este episodio lo vamos a ver con datos reales: lo que ya pasó, lo que viene en dos mil veintinueve, y cómo la humanidad está aprendiendo a defenderse.",
+   "frase": "¿Y SI PASARA HOY?",
+   "pal": "noche",
+   "mus": "foso",
+   "nivel": 0.5
+  },
+  {
+   "vis": "cifra",
+   "say": "Volvamos a Yucatán. Los dinosaurios llevaban millones de años dominando el planeta. No tenían telescopios. No tenían forma de saber que el cielo estaba a punto de cambiar.",
+   "fondo": "selva",
+   "lia": true,
+   "fuego": 30,
+   "disco": true,
+   "pal": "rojo",
+   "mus": "foso",
+   "nivel": 0.6
+  },
+  {
+   "vis": "impacto",
+   "say": "El golpe fue tan fuerte que dejó un cráter de unos doscientos kilómetros. Y tres de cada cuatro especies desaparecieron para siempre.",
+   "tiembla": true,
+   "chip": "CRÁTER DE CHICXULUB",
+   "mus": "foso",
+   "nivel": 0.8,
+   "sfx": [
+    {
+     "k": "trueno",
+     "s": 0,
+     "at": 0.0,
+     "g": 1.0
+    }
+   ]
+  },
+  {
+   "vis": "cifra",
+   "say": "Ese cráter todavía existe. Está enterrado bajo la península de Yucatán y el Golfo de México, y se llama Chicxulub.",
+   "big": "200 KM",
+   "sub": "CRÁTER DE CHICXULUB",
+   "bigAt": [
+    0,
+    0.1
+   ],
+   "pal": "ambar",
+   "fondo": "monte"
+  },
+  {
+   "vis": "cara",
+   "say": "Pero piensa en esto: los pequeños mamíferos sobrevivieron. Se escondían, comían lo que podían, y resistieron. Ese día terrible también fue, de alguna forma, el principio de nuestra historia.",
+   "frase": "¿Y NOSOTROS?",
+   "pal": "ambar"
+  },
+  {
+   "vis": "cifra",
+   "say": "Y no es el único golpe. En Arizona, a unas horas de aquí, hay un cráter de más de un kilómetro de ancho. Lo hizo una roca que cayó hace unos cincuenta mil años.",
+   "big": "50,000 AÑOS",
+   "sub": "CRÁTER DEL METEORO · ARIZONA",
+   "chip": "ARIZONA, ESTADOS UNIDOS",
+   "pal": "ambar",
+   "fondo": "monte",
+   "lia": true
+  },
+  {
+   "vis": "cifra",
+   "say": "De hecho, todos los días caen sobre la Tierra unas cien toneladas de polvo y granitos del espacio. Casi todo se quema en la atmósfera sin que nadie lo note. El problema no son los granitos. El problema son las rocas grandes.",
+   "big": "100 TONELADAS",
+   "sub": "DE POLVO ESPACIAL CAEN CADA DÍA",
+   "pal": "violeta",
+   "fondo": "tierra",
+   "fuego": 40
+  },
+  {
+   "vis": "ciudad",
+   "say": "Quince de febrero de dos mil trece. Una mañana de invierno en Cheliábinsk, una ciudad de Rusia con más de un millón de habitantes. La gente va al trabajo. Los niños van a la escuela.",
+   "fase": "calma",
+   "chip": "CHELIÁBINSK, RUSIA · 15 FEB 2013",
+   "cap": {
+    "n": 2,
+    "t": "EL AVISO DE CHELIÁBINSK"
+   },
+   "mus": "foso",
+   "nivel": 0.5
+  },
+  {
+   "vis": "ciudad",
+   "say": "A las nueve con veinte, aparece una luz en el cielo. Una luz más brillante que el Sol. Nadie la vio venir. Ningún telescopio la detectó, porque llegó desde la dirección del Sol.",
+   "fase": "luz",
+   "chip": "9:20 A. M.",
+   "mus": "foso",
+   "nivel": 0.7,
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.9
+    }
+   ]
+  },
+  {
+   "vis": "cifra",
+   "say": "Era una roca de unos veinte metros, como un edificio de seis pisos. Y entró a la atmósfera a casi setenta mil kilómetros por hora.",
+   "big": "20 METROS",
+   "sub": "COMO UN EDIFICIO DE SEIS PISOS",
+   "bigAt": [
+    0,
+    0.15
+   ],
+   "pal": "ambar",
+   "fondo": "nada",
+   "fuego": 50,
+   "disco": true
+  },
+  {
+   "vis": "ciudad",
+   "say": "Explotó en el aire, a más de veinte kilómetros de altura, con la energía de veinte a treinta bombas como la de Hiroshima.",
+   "fase": "explota",
+   "boomAt": [
+    0,
+    0.15
+   ],
+   "tiembla": true,
+   "mus": "foso",
+   "nivel": 0.9,
+   "sfx": [
+    {
+     "k": "trueno",
+     "s": 0,
+     "at": 0.15,
+     "g": 1.0
+    }
+   ]
+  },
+  {
+   "vis": "cifra",
+   "say": "El destello fue tan intenso que se vio a cien kilómetros de distancia. Y unas veinte personas reportaron quemaduras como de sol. En pleno invierno ruso.",
+   "big": "+ BRILLANTE",
+   "sub": "QUE EL SOL",
+   "bigAt": [
+    0,
+    0.1
+   ],
+   "pal": "ambar",
+   "fondo": "nada",
+   "disco": true,
+   "fuego": 20
+  },
+  {
+   "vis": "cara",
+   "say": "Ahora dime, ¿qué haces tú si ves una luz así? Exacto. Lo mismo que hizo casi todo el mundo: correr a la ventana para ver qué pasaba.",
+   "frase": "¿QUÉ HARÍAS TÚ?",
+   "pal": "ambar"
+  },
+  {
+   "vis": "ciudad",
+   "say": "Y ese fue el error. Segundos después llegó la onda de choque. Reventó ventanas en seis ciudades, y más de siete mil edificios resultaron dañados.",
+   "fase": "vidrio",
+   "tiembla": true,
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.3,
+     "g": 1.0
+    }
+   ]
+  },
+  {
+   "vis": "cifra",
+   "say": "Unas mil quinientas personas tuvieron que buscar atención médica, casi todas por los vidrios rotos. Por suerte, no hubo muertos.",
+   "big": "1,500",
+   "sub": "HERIDOS · CASI TODOS POR VIDRIOS",
+   "bigAt": [
+    0,
+    0.1
+   ],
+   "pal": "rojo",
+   "fondo": "monte"
+  },
+  {
+   "vis": "radar",
+   "say": "Y aquí viene lo más inquietante. Ese mismo día, los astrónomos estaban vigilando otro asteroide que iba a pasar cerca de la Tierra. Pasó sin problema. La roca que sí llegó era otra. Y nadie la esperaba.",
+   "big": "OTRA ROCA",
+   "sub": "LA QUE NADIE ESTABA VIGILANDO",
+   "bigAt": [
+    3,
+    0.1
+   ],
+   "rojo": true,
+   "mus": "foso",
+   "nivel": 0.6
+  },
+  {
+   "vis": "cara",
+   "say": "Cheliábinsk fue una advertencia. Una roca pequeña, que nadie vio, bastó para herir a mil quinientas personas. ¿Y si hubiera sido más grande?",
+   "frase": "¿Y SI FUERA\nMÁS GRANDE?",
+   "fraseAt": [
+    2,
+    0.0
+   ],
+   "pal": "rojo"
+  },
+  {
+   "vis": "apophis",
+   "say": "Ahora hablemos de una roca que sí tiene nombre, y fecha. Se llama Apophis, como el dios egipcio del caos. Mide unos trescientos cuarenta metros: más que tres canchas de fútbol en fila.",
+   "chips": [
+    "APOPHIS",
+    "≈ 340 METROS"
+   ],
+   "big": "",
+   "cap": {
+    "n": 3,
+    "t": "APOPHIS, 2029"
+   },
+   "chip": "ASTEROIDE 99942 APOPHIS",
+   "mus": "foso",
+   "nivel": 0.6
+  },
+  {
+   "vis": "radar",
+   "say": "Cuando lo descubrieron, en dos mil cuatro, los primeros cálculos encendieron las alarmas: había una pequeña posibilidad de que chocara con la Tierra en dos mil veintinueve.",
+   "big": "2004",
+   "sub": "LAS PRIMERAS ALARMAS",
+   "bigAt": [
+    0,
+    0.2
+   ],
+   "rojo": true
+  },
+  {
+   "vis": "apophis",
+   "say": "Los astrónomos lo siguieron durante años, con telescopios y radares. Y ya saben exactamente lo que va a pasar: el trece de abril de dos mil veintinueve, Apophis va a pasar a unos treinta y dos mil kilómetros de la superficie.",
+   "chips": [
+    "13 DE ABRIL DE 2029",
+    "APOPHIS · ≈ 340 M"
+   ],
+   "bigAt": [
+    1,
+    0.5
+   ]
+  },
+  {
+   "vis": "cifra",
+   "say": "Para que te des una idea: eso es más cerca que muchos de los satélites que nos dan televisión y pronóstico del clima. Una roca enorme pasando entre nosotros y esos satélites.",
+   "big": "32,000 KM",
+   "sub": "MÁS CERCA QUE MUCHOS SATÉLITES",
+   "bigAt": [
+    0,
+    0.1
+   ],
+   "pal": "teal",
+   "fondo": "tierra"
+  },
+  {
+   "vis": "cifra",
+   "say": "Y se va a poder ver a simple vista, como un puntito de luz moviéndose en el cielo, desde algunas partes del mundo.",
+   "fondo": "monte",
+   "lia": true,
+   "pal": "teal",
+   "big": "A SIMPLE VISTA",
+   "sub": "DESDE ALGUNAS PARTES DEL MUNDO",
+   "bigAt": [
+    0,
+    0.4
+   ]
+  },
+  {
+   "vis": "cara",
+   "say": "La pregunta obvia: ¿y si se equivocan? Aquí está la buena noticia. Con todas esas observaciones, la NASA descartó el impacto. Apophis no chocará con la Tierra, ni en dos mil veintinueve ni en por lo menos los próximos cien años.",
+   "frase": "¿Y SI SE\nEQUIVOCAN?",
+   "pal": "teal"
+  },
+  {
+   "vis": "dart",
+   "say": "Durante millones de años, la Tierra no tuvo ninguna defensa. Pero en dos mil veintidós, eso cambió.",
+   "big": "2022",
+   "sub": "LA PRIMERA DEFENSA",
+   "cap": {
+    "n": 4,
+    "t": "CÓMO NOS DEFENDEMOS"
+   },
+   "chip": "MISIÓN DART · NASA",
+   "mus": "foso",
+   "nivel": 0.6
+  },
+  {
+   "vis": "dart",
+   "say": "La NASA lanzó una nave llamada DART contra Dimorphos, una pequeña luna que gira alrededor de otro asteroide. No para destruirla, sino para empujarla. Y funcionó: su vuelta se acortó treinta y dos minutos.",
+   "chip": "MISIÓN DART · 2022",
+   "mus": "mayor",
+   "nivel": 0.6,
+   "sfx": [
+    {
+     "k": "trueno",
+     "s": 1,
+     "at": 0.55,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "vis": "cara",
+   "say": "Por primera vez en la historia, la humanidad movió un objeto del espacio a propósito. Es como un balón que cambia de rumbo con un toque: si lo tocas a tiempo, no necesitas un golpe enorme.",
+   "frase": "LA PRIMERA VEZ",
+   "pal": "violeta",
+   "mus": "mayor",
+   "nivel": 0.5
+  },
+  {
+   "vis": "radar",
+   "say": "Pero para desviar una roca, primero hay que encontrarla. Y aquí está la parte buena: de los asteroides de más de un kilómetro, los que podrían acabar con la civilización, ya se encontraron ochocientos setenta y tres. Se calcula que faltan unos cincuenta.",
+   "big": "873",
+   "sub": "DE MÁS DE 1 KM YA ENCONTRADOS",
+   "bigAt": [
+    2,
+    0.5
+   ],
+   "chips": [
+    "DATOS NASA · DIC 2025"
+   ]
+  },
+  {
+   "vis": "radar",
+   "say": "La parte mala: los de ciento cuarenta metros o más. Una roca así podría arrasar una ciudad entera. Ya se encontraron más de once mil, pero se calcula que todavía faltan unos catorce mil.",
+   "big": "14,000",
+   "sub": "DE MÁS DE 140 M SIN ENCONTRAR",
+   "bigAt": [
+    2,
+    0.4
+   ],
+   "rojo": true,
+   "chips": [
+    "DATOS NASA · DIC 2025"
+   ]
+  },
+  {
+   "vis": "cifra",
+   "say": "Para encontrarlos, la NASA prepara un telescopio espacial llamado NEO Surveyor, que despegaría no antes de septiembre de dos mil veintisiete. Buscará con luz infrarroja, incluso las rocas oscuras que se esconden en el brillo del Sol. Justo como la de Cheliábinsk.",
+   "big": "2027",
+   "sub": "NEO SURVEYOR · TELESCOPIO ESPACIAL",
+   "bigAt": [
+    0,
+    0.4
+   ],
+   "pal": "violeta",
+   "fondo": "tierra"
+  },
+  {
+   "vis": "cara",
+   "say": "Entonces, volvamos a la pregunta del principio. Si mañana cayera otro, ¿sobreviviríamos?",
+   "frase": "¿SOBREVIVIRÍAMOS?",
+   "pal": "rojo",
+   "mus": "foso",
+   "nivel": 0.6
+  },
+  {
+   "vis": "cifra",
+   "say": "Depende del tamaño. Una roca pequeña se quema en el aire, y casi nunca la notamos. Una como la de Cheliábinsk rompe ventanas. Una de ciento cuarenta metros puede borrar una ciudad. Y una de varios kilómetros, como la de Yucatán, cambia el planeta entero.",
+   "fondo": "nada",
+   "disco": true,
+   "fuego": 60,
+   "pal": "rojo",
+   "bigs": [
+    {
+     "s": 1,
+     "t": "PEQUEÑA",
+     "sub": "SE QUEMA EN EL AIRE"
+    },
+    {
+     "s": 2,
+     "t": "20 M",
+     "sub": "ROMPE VENTANAS"
+    },
+    {
+     "s": 3,
+     "t": "140 M",
+     "sub": "PUEDE BORRAR UNA CIUDAD"
+    },
+    {
+     "s": 4,
+     "t": "KILÓMETROS",
+     "sub": "CAMBIA EL PLANETA ENTERO"
+    }
+   ]
+  },
+  {
+   "vis": "cifra",
+   "say": "La diferencia con los dinosaurios es que nosotros sí miramos al cielo. Tenemos telescopios, tenemos radares, y ya sabemos empujar un asteroide. Si encontramos la roca con años de anticipación, tenemos una oportunidad real.",
+   "fondo": "selva",
+   "lia": true,
+   "pal": "ambar",
+   "big": "AÑOS DE AVISO",
+   "sub": "NUESTRA MEJOR DEFENSA",
+   "bigAt": [
+    3,
+    0.2
+   ],
+   "mus": "mayor",
+   "nivel": 0.6
+  },
+  {
+   "vis": "pregunta",
+   "say": "Así que la próxima vez que veas una estrella fugaz, acuérdate: es un granito de polvo que se quemó allá arriba. Y hay gente vigilando el cielo todas las noches, para que el siguiente gran golpe nunca nos tome por sorpresa.",
+   "frase": "MIRA ARRIBA",
+   "mus": "mayor",
+   "nivel": 0.5
+  },
+  {
+   "vis": "cierre",
+   "say": "Ahora te pregunto a ti: si supieras que una roca va a caer en diez años, ¿qué harías? Te leo en los comentarios. Y dime qué ¿Y si…? quieres para el próximo episodio: Chernóbil, Marte, los dinosaurios o la inteligencia artificial.",
+   "tipo": "cierre",
+   "chip": "¿Y SI…? · EPISODIO 1",
+   "mus": "foso",
+   "nivel": 0.6
+  }
+ ],
+ "post": "¿Y si mañana cayera otro meteorito como el de Yucatán? Piloto de la serie «¿Y SI…?» de Impulso Real.",
+ "hashtags": [
+  "#YSi",
+  "#Apophis",
+  "#Chicxulub",
+  "#ImpulsoReal"
+ ],
+ "sources": [
+  "https://science.nasa.gov/solar-system/asteroids/apophis-facts/",
+  "https://www.smithsonianmag.com/smart-news/in-2022-nasa-intentionally-slammed-a-spacecraft-into-an-asteroid-new-images-reveal-the-collision-created-a-stadium-size-crater-180989955/",
+  "https://www.livescience.com/space/asteroids/science-history-dart-humanitys-first-ever-asteroid-deflection-mission-punches-a-space-rock-in-the-face-sept-26-2022",
+  "https://www.jpl.nasa.gov/news/additional-details-on-the-large-feb-15-fireball-over-russia/",
+  "https://www.esa.int/ESA_Multimedia/Images/2018/06/Chelyabinsk_asteroid",
+  "https://www.planetary.org/articles/what-was-the-chelyabinsk-meteor-event",
+  "https://earthsky.org/space/chelyabinsk-meteor-exploded-over-russia-feb-15-2013/",
+  "https://science.nasa.gov/science-research/planetary-science/planetary-defense/near-Earth-asteroids/",
+  "https://www.jpl.nasa.gov/missions/near-earth-object-surveyor",
+  "https://www.planetary.org/space-missions/neosm",
+  "https://www.smithsonianmag.com/air-space-magazine/nasas-most-important-mission-finally-track-180978093",
+  "https://www.universetoday.com/articles/happy-1st-anniversary-chelyabinsk-the-fireball-that-woke-up-the-world"
+ ]
+}

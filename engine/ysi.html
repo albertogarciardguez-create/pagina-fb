@@ -112,11 +112,50 @@ const VIS = {
     _s = 40; g.fillStyle = p[0]; g.beginPath(); g.moveTo(0, H); for (let x = 0; x <= W; x += 40) g.lineTo(x, H - BAR - 120 - k * 300 * (0.6 + 0.4 * Math.sin(x * 0.01 + t)) - rnd() * 40); g.lineTo(W, H); g.fill();
     g.drawImage(SELVA2, -300, H - BAR - 300); lineasVelocidad(t, 0.6 * (1 - k), p[3]);
     if (fl > 0) { g.fillStyle = `rgba(255,248,230,${fl})`; g.fillRect(0, 0, W, H); }
-    g.save(); g.fillStyle = 'rgba(0,0,0,' + 0.55 * ss((t - tEsc(i, 1, 0.1)) / 0.6) + ')'; g.fillRect(0, 0, W, H); g.restore(); cifra('3 DE 4', 'ESPECIES DESAPARECIERON', W * 0.5, H * 0.46, ss((t - tEsc(i, 1, 0.2)) / 0.6), p[2]); },
+    g.save(); g.fillStyle = 'rgba(0,0,0,' + 0.55 * ss((t - tEsc(i, 1, 0.1)) / 0.6) + ')'; g.fillRect(0, 0, W, H); g.restore(); cifra(S.scenes[i].big || '3 DE 4', S.scenes[i].sub || 'ESPECIES DESAPARECIERON', W * 0.5, H * 0.46, ss((t - tEsc(i, 1, 0.2)) / 0.6), p[2]); },
   pregunta(i, t, u) { const p = PAL.noche; cielo(p); g.globalAlpha = 0.8 + 0.2 * Math.sin(t * 3); g.drawImage(ESTRELLAS, -u * 40, 0); g.globalAlpha = 1;
     const x = W * 0.68 - u * 90, y = H * 0.32; disco(x, y, 6, p[2], '#ffffff', 6);
     g.drawImage(MONTE, -200 - u * 120, H - BAR - 520); liaCara(g, W * 0.25, H * 0.6, 820 + u * 70, t, p, 1, 0);
-    g.save(); g.globalAlpha = ss((t - tEsc(i, 0, 0.35)) / 0.8); g.textAlign = 'center'; g.font = '150px BB'; g.fillStyle = '#fff'; g.shadowColor = p[2]; g.shadowBlur = 40; g.fillText('¿Y SI CAYERA OTRO?', W * 0.68, H * 0.52); g.restore(); },
+    g.save(); g.globalAlpha = ss((t - tEsc(i, 0, 0.35)) / 0.8); g.textAlign = 'center'; g.font = '150px BB'; g.fillStyle = '#fff'; g.shadowColor = p[2]; g.shadowBlur = 40; g.fillText(S.scenes[i].frase || '¿Y SI CAYERA OTRO?', W * 0.68, H * 0.52); g.restore(); },
+  cara(i, t, u) { const sc = S.scenes[i], p = PAL[sc.pal || 'noche']; cielo(p); g.drawImage(ESTRELLAS, -u * 40, 0); lluviaFuego(t, p, 14, 0.35, 120, 31 + i, 180);
+    g.drawImage(MONTE, -200 - u * 120, H - BAR - 520); liaCara(g, W * 0.25, H * 0.6, 820 + u * 70, t, p, 1, 0);
+    g.save(); g.globalAlpha = ss((t - tEsc(i, ...(sc.fraseAt || [0, 0.15]))) / 0.8); g.textAlign = 'center'; g.font = '140px BB'; g.fillStyle = '#fff'; g.shadowColor = p[2]; g.shadowBlur = 40;
+    (sc.frase || '').split('\n').forEach((l, k, a) => g.fillText(l, W * 0.68, H * 0.52 + (k - (a.length - 1) / 2) * 140)); g.restore(); },
+  cifra(i, t, u) { const sc = S.scenes[i], p = PAL[sc.pal || 'rojo'], z = 1 + u * 0.05; cielo(p); g.save(); g.translate(W / 2, H / 2); g.scale(z, z); g.translate(-W / 2, -H / 2);
+    if (sc.fondo !== 'tierra') g.drawImage(ESTRELLAS, -u * 50, 0);
+    if (sc.disco) disco(sc.big || sc.bigs ? W * 0.8 : W * 0.5, H * 0.5, 300, p[2], p[3], 1.9);
+    if (sc.fuego) lluviaFuego(t, p, sc.fuego, 0.35, 160, 11 + i);
+    if (sc.fondo === 'selva') { g.drawImage(SELVA1, -200 - u * 60, H - BAR - 430); g.drawImage(SELVA2, -300 - u * 160, H - BAR - 360); }
+    else if (sc.fondo === 'tierra') { const cx = W * 0.5, cy = H + 1500; const gr = g.createRadialGradient(cx, cy, 1650, cx, cy, 1800); gr.addColorStop(0, p[1]); gr.addColorStop(0.9, p[2]); gr.addColorStop(1, p[2] + '00'); g.fillStyle = gr; g.beginPath(); g.arc(cx, cy, 1800, 0, 6.283); g.fill(); g.fillStyle = '#04080c'; g.beginPath(); g.arc(cx, cy, 1650, 0, 6.283); g.fill(); g.drawImage(ESTRELLAS, -u * 30, -H * 0.55); }
+    else if (sc.fondo !== 'nada') g.drawImage(MONTE, -300 - u * 140, H - BAR - 560);
+    if (sc.lia) lia(g, W * 0.3, H - BAR - (sc.fondo === 'selva' ? 120 : 150), 120, '#0c0102', '#ff7a25', t, 1, 1, p[3]);
+    g.restore(); if (sc.bigs) { const st = (T.scenes[i] || {}).sents || []; let si = -1; st.forEach((s, k) => { if (t >= s.start) si = k; }); const b = [...sc.bigs].reverse().find(b => b.s <= si);
+      if (b) { const k = ss((t - st[b.s].start) / 0.5); g.save(); g.fillStyle = 'rgba(0,0,0,' + 0.35 * k + ')'; g.fillRect(0, 0, W, H); g.restore(); cifra(b.t, b.sub || '', W * 0.42, H * 0.46, k, p[3]); } }
+    if (sc.big) { const k = ss((t - tEsc(i, ...(sc.bigAt || [0, 0.25]))) / 0.6); g.save(); g.fillStyle = 'rgba(0,0,0,' + 0.35 * k + ')'; g.fillRect(0, 0, W, H); g.restore(); cifra(sc.big, sc.sub || '', W * (sc.lia ? 0.62 : 0.5), H * 0.46, k, p[3]); }
+    (sc.chips || []).forEach((c, k) => chip(c, 90, BAR + 60 + k * 70, ss((t - tEsc(i, 0, 0.1 + k * 0.3)) / 0.5), p[2])); },
+  ciudad(i, t, u) { const sc = S.scenes[i], p = PAL[sc.pal || 'ambar'], f = sc.fase || 'calma'; cielo(f === 'calma' ? PAL.teal : p); g.drawImage(ESTRELLAS, 0, -H * 0.3);
+    const tb = tEsc(i, ...(sc.boomAt || [0, 0.35])); let fl = 0;
+    if (f === 'luz' || f === 'explota') { const k = f === 'luz' ? ss(u * 1.1) : 1, x = lerp(W * 1.15, W * 0.38, k), y = lerp(BAR + 30, H * 0.3, k);
+      g.save(); g.globalCompositeOperation = 'lighter'; const gr = g.createLinearGradient(x, y, x + 900, y - 260); gr.addColorStop(0, '#fff'); gr.addColorStop(0.2, p[3]); gr.addColorStop(1, p[2] + '00'); g.strokeStyle = gr; g.lineWidth = 30 + k * 30; g.beginPath(); g.moveTo(x, y); g.lineTo(x + 900, y - 260); g.stroke();
+      disco(x, y, 30 + k * 60, p[3], '#ffffff', 4); g.restore(); if (f === 'explota' && t > tb) { const q = t - tb; fl = Math.max(0, 1 - q / 1.4); g.save(); g.globalCompositeOperation = 'lighter'; disco(x, y, 80 + q * 420, p[2], '#fff8e0', 2.2); g.restore();
+        g.save(); g.strokeStyle = p[3]; g.globalAlpha = Math.max(0, 1 - q / 4); g.lineWidth = 6; g.beginPath(); g.arc(x, y, q * 700, 0, 6.283); g.stroke(); g.restore(); } }
+    _s = 900; g.fillStyle = '#04060a'; let x0 = -40 - u * 50; const ventanas = []; while (x0 < W + 40) { const w = 70 + rnd() * 120, h = 120 + rnd() * 330; g.fillRect(x0, H - BAR - h, w, h + 5);
+      for (let wy = H - BAR - h + 20; wy < H - BAR - 20; wy += 34) for (let wx = x0 + 12; wx < x0 + w - 18; wx += 26) if (rnd() < 0.45) ventanas.push([wx, wy]); x0 += w + 6 + rnd() * 20; }
+    g.fillStyle = f === 'calma' ? '#ffd27a' : p[3]; g.globalAlpha = f === 'vidrio' ? 0.35 : 0.85; ventanas.forEach(([a, b]) => g.fillRect(a, b, 12, 16)); g.globalAlpha = 1;
+    if (f === 'calma') lia(g, W * 0.7, H - BAR - 40, 70, '#04060a', '#ff7a25', t, 1, 1, '#d9fbff');
+    if (f === 'vidrio') { _s = 300; g.save(); for (let k = 0; k < 120; k++) { const sx = rnd() * W, v = 300 + rnd() * 600, d = rnd() * 1.5, q = t - cuts[i] - d; if (q < 0) continue; const sy = BAR + q * v + rnd() * 200; if (sy > H) continue;
+        g.save(); g.translate(sx + Math.sin(q * 3 + k) * 30, sy); g.rotate(q * (rnd() * 6 - 3)); g.fillStyle = 'rgba(217,251,255,' + (0.4 + rnd() * 0.5) + ')'; const s = 6 + rnd() * 18; g.beginPath(); g.moveTo(0, -s); g.lineTo(s * 0.6, s * 0.7); g.lineTo(-s * 0.7, s * 0.4); g.fill(); g.restore(); } g.restore(); lineasVelocidad(t, Math.max(0, 0.6 - u), p[3]); }
+    if (fl > 0) { g.fillStyle = `rgba(255,250,235,${fl})`; g.fillRect(0, 0, W, H); }
+    if (sc.big) { const k = ss((t - tEsc(i, ...(sc.bigAt || [0, 0.4]))) / 0.6); g.save(); g.fillStyle = 'rgba(0,0,0,' + 0.4 * k + ')'; g.fillRect(0, 0, W, H); g.restore(); cifra(sc.big, sc.sub || '', W * 0.5, H * 0.44, k, p[3]); }
+    (sc.chips || []).forEach((c, k) => chip(c, 90, BAR + 60 + k * 70, ss((t - tEsc(i, 0, 0.1 + k * 0.3)) / 0.5), PAL.teal[2])); },
+  radar(i, t, u) { const sc = S.scenes[i], p = PAL[sc.pal || 'teal']; cielo(['#010609', '#03141c', '#052430']); g.drawImage(ESTRELLAS, -u * 30, 0);
+    const cx = W * 0.3, cy = H * 0.52, R = 300; g.save(); g.strokeStyle = p[2] + '55'; g.lineWidth = 2; for (let r = 1; r <= 4; r++) { g.beginPath(); g.arc(cx, cy, R * r / 4, 0, 6.283); g.stroke(); }
+    g.beginPath(); g.moveTo(cx - R, cy); g.lineTo(cx + R, cy); g.moveTo(cx, cy - R); g.lineTo(cx, cy + R); g.stroke();
+    const a = t * 1.6; g.globalCompositeOperation = 'lighter'; const gr = g.createConicGradient ? g.createConicGradient(a - 0.8, cx, cy) : null; if (gr) { gr.addColorStop(0, p[2] + '00'); gr.addColorStop(0.12, p[2] + '66'); gr.addColorStop(0.13, p[2] + '00'); g.fillStyle = gr; g.beginPath(); g.arc(cx, cy, R, 0, 6.283); g.fill(); }
+    _s = 40 + i; const n = Math.floor(10 + u * 140); for (let k = 0; k < n; k++) { const ang = rnd() * 6.283, rr = 30 + rnd() * (R - 40), x = cx + Math.cos(ang) * rr, y = cy + Math.sin(ang) * rr; g.fillStyle = k % 17 === 0 ? PAL.rojo[2] : p[3]; g.fillRect(x - 2.5, y - 2.5, 5, 5); } g.restore();
+    disco(cx, cy, 8, p[2], '#fff', 3);
+    if (sc.big) cifra(sc.big, sc.sub || '', W * 0.68, H * 0.46, ss((t - tEsc(i, ...(sc.bigAt || [0, 0.4]))) / 0.6), sc.rojo ? PAL.rojo[3] : p[3]);
+    (sc.chips || []).forEach((c, k) => chip(c, 90, BAR + 60 + k * 70, ss((t - tEsc(i, 0, 0.1 + k * 0.3)) / 0.5), p[2])); },
   apophis(i, t, u) { const p = PAL.teal; cielo(['#010609', '#03141c', '#052430']); g.drawImage(ESTRELLAS, 0, 0);
     const cx = W * 0.5, cy = H + 1330 - u * 40; g.save(); const gr = g.createRadialGradient(cx, cy, 1500, cx, cy, 1680); gr.addColorStop(0, p[1]); gr.addColorStop(0.92, p[2]); gr.addColorStop(1, p[2] + '00'); g.fillStyle = gr; g.beginPath(); g.arc(cx, cy, 1680, 0, 6.283); g.fill();
     g.fillStyle = '#031016'; g.beginPath(); g.arc(cx, cy, 1500, 0, 6.283); g.fill(); g.restore();
@@ -125,8 +164,8 @@ const VIS = {
     const k = ss((t - cuts[i]) / (fin(i) - cuts[i])), ax = lerp(-150, W + 150, k), ay = H * 0.46 + Math.sin(k * Math.PI) * 70;
     g.save(); g.globalCompositeOperation = 'lighter'; const tr = g.createLinearGradient(ax, ay, ax - 700, ay - 80); tr.addColorStop(0, p[3]); tr.addColorStop(1, p[2] + '00'); g.strokeStyle = tr; g.lineWidth = 10; g.beginPath(); g.moveTo(ax, ay); g.lineTo(ax - 700, ay - 80); g.stroke(); g.restore();
     g.fillStyle = '#0b2a33'; g.strokeStyle = p[3]; g.lineWidth = 3; g.beginPath(); g.ellipse(ax, ay, 34, 20, 0.4, 0, 6.283); g.fill(); g.stroke();
-    chip('13 DE ABRIL DE 2029', 90, BAR + 60, ss((t - tEsc(i, 0, 0.1)) / 0.5), p[2]); chip('APOPHIS · ≈ 340 M', 90, BAR + 130, ss((t - tEsc(i, 0, 0.45)) / 0.5), p[2]);
-    cifra('32,000 KM', 'MÁS CERCA QUE MUCHOS SATÉLITES', W * 0.72, H * 0.4, ss((t - tEsc(i, 0, 0.62)) / 0.6), p[3]); },
+    const sa = S.scenes[i]; chip((sa.chips || [])[0] || '13 DE ABRIL DE 2029', 90, BAR + 60, ss((t - tEsc(i, 0, 0.1)) / 0.5), p[2]); chip((sa.chips || [])[1] || 'APOPHIS · ≈ 340 M', 90, BAR + 130, ss((t - tEsc(i, 0, 0.45)) / 0.5), p[2]);
+    if (sa.big !== '') cifra(sa.big || '32,000 KM', sa.sub || 'MÁS CERCA QUE MUCHOS SATÉLITES', W * 0.72, H * 0.4, ss((t - tEsc(i, ...(sa.bigAt || [0, 0.62]))) / 0.6), p[3]); },
   dart(i, t, u) { const p = PAL.violeta; cielo(['#05020b', '#12062a', '#24104a']); g.drawImage(ESTRELLAS, -u * 60, 0);
     const cx = W * 0.55, cy = H * 0.52, hit = tEsc(i, 1, 0.55), k = cl((t - hit) / 2.5), R = lerp(330, 260, ss(k));
     g.save(); g.strokeStyle = p[2] + 'aa'; g.lineWidth = 2; g.setLineDash([10, 12]); g.beginPath(); g.ellipse(cx, cy, R, R * 0.38, -0.2, 0, 6.283); g.stroke(); g.restore();
@@ -134,7 +173,7 @@ const VIS = {
     const ang = t * 0.9, mx = cx + Math.cos(ang) * R, my = cy + Math.sin(ang) * R * 0.38 - Math.cos(ang) * R * 0.07; g.fillStyle = '#2a1250'; g.beginPath(); g.arc(mx, my, 32, 0, 6.283); g.fill(); g.stroke();
     const t0 = tEsc(i, 1, 0.05); if (t > t0 && t < hit) { const q = (t - t0) / (hit - t0), sx = lerp(-100, mx, q), sy = lerp(BAR + 40, my, q); g.save(); g.globalCompositeOperation = 'lighter'; g.strokeStyle = p[3]; g.lineWidth = 4; g.beginPath(); g.moveTo(sx, sy); g.lineTo(sx - 260, sy - 110); g.stroke(); disco(sx, sy, 6, p[2], '#fff', 4); g.restore(); }
     if (t >= hit && t < hit + 1.2) { const f = 1 - (t - hit) / 1.2; disco(mx, my, 40 + (1 - f) * 160, p[2], '#ffffff', 1.6); lineasVelocidad(t, f * 0.7, p[3]); }
-    cifra('−32 MIN', 'CAMBIÓ LA ÓRBITA DE DIMORPHOS · 2022', W * 0.24, H * 0.42, ss((t - hit - 0.4) / 0.6), p[3]); },
+    if (S.scenes[i].big !== '') cifra(S.scenes[i].big || '−32 MIN', S.scenes[i].sub || 'CAMBIÓ LA ÓRBITA DE DIMORPHOS · 2022', W * 0.24, H * 0.42, ss((t - hit - 0.4) / 0.6), p[3]); },
   cierre(i, t, u) { const p = PAL.rojo, z = 1.06 - u * 0.06; cielo(p); g.save(); g.translate(W / 2, H / 2); g.scale(z, z); g.translate(-W / 2, -H / 2);
     disco(W * 0.5, H * 0.5, 300, p[2], p[3], 2.0); lluviaFuego(t, p, 60, 0.35, 220, 23); g.drawImage(MONTE, -300, H - BAR - 640); lia(g, W * 0.5, H - BAR - 128, 175, '#0c0102', '#ff7a25', t, 1, 1.3, '#ffb08a'); g.restore();
     const a = ss((t - tEsc(i, 0, 0.2)) / 0.8); g.save(); g.globalAlpha = a; g.textAlign = 'center'; g.font = '190px BB'; g.fillStyle = '#fff'; g.shadowColor = '#000'; g.shadowBlur = 30; g.fillText('¿Y SI…?', W / 2, H * 0.36);
