@@ -1,0 +1,237 @@
+{
+ "id": "2026-12-29-sf4-fulham-arsenal-lider",
+ "titulo": "SF 4.0 · El líder Arsenal visita al Fulham, el equipo que menos gana en la Premier (mié 30, 12:30)",
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "liga": "PREMIER LEAGUE · JORNADA 18",
+ "colores": [
+  "#EF0107",
+  "#F2F1EB"
+ ],
+ "nota": "Verificado 29 dic 07:20: Fulham–Arsenal mié 30, 19:30 UK = 12:30 Juárez (Football Web Pages, Sports Mole, GSM). Tabla tras J17 (Sports Mole + Vavel): Arsenal 1.º 38 pts 11-5-1 GF29 GC15; Fulham 18.º 13 pts 2-7-8 GF15 GC27; City 34, Brighton 33, Liverpool 30. Fulham: 2 triunfos = el que menos gana (Palace e Ipswich 3, Coventry 5; United 3). Saka: fuera desde el 21 oct (cuádriceps), posible regreso el 30 dic, Arteta dijo que va adelantado (Sports Mole); Dave.Sport: 'Saka targeting a Fulham return' → se dice 'podría volver'. Último del Arsenal: 1-1 en Palace (27 dic, control). Saka: 'no juega desde el 21 oct' (Sports Mole: out since October 21).",
+ "scenes": [
+  {
+   "say": "Mañana el líder visita… al equipo que menos gana en la Premier.",
+   "mus": "deportivo",
+   "resalta": [
+    "líder",
+    "menos",
+    "gana"
+   ],
+   "chip": {
+    "t": "MIÉRCOLES 30 · 12:30",
+    "r": 0
+   },
+   "graf": [
+    {
+     "k": "titular",
+     "t": "FULHAM\nVS\nARSENAL",
+     "hl": [
+      2
+     ],
+     "sub": "MIÉ 30 · 12:30 (CD. JUÁREZ)",
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "golpes": [
+    {
+     "r": 0.05
+    }
+   ],
+   "fuente": "Fuente: Football Web Pages"
+  },
+  {
+   "say": "El Arsenal es líder con treinta y ocho puntos: solo una derrota en diecisiete partidos.",
+   "mus": "deportivo",
+   "resalta": [
+    "líder",
+    "treinta",
+    "ocho",
+    "un"
+   ],
+   "graf": [
+    {
+     "k": "dato",
+     "n": "38",
+     "l": "PUNTOS · 1 DERROTA EN 17",
+     "cuenta": true,
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "fuente": "Fuentes: Sports Mole · Vavel"
+  },
+  {
+   "say": "El Fulham apenas ha ganado dos partidos… y es decimoctavo, en zona de descenso.",
+   "mus": "deportivo",
+   "resalta": [
+    "dos",
+    "descenso"
+   ],
+   "colores": [
+    "#F2F1EB",
+    "#EF0107"
+   ],
+   "graf": [
+    {
+     "k": "versus",
+     "l": {
+      "t": "FULHAM",
+      "c": "#F2F1EB"
+     },
+     "r": {
+      "t": "ARSENAL",
+      "c": "#EF0107"
+     },
+     "filas": [
+      {
+       "label": "LUGAR",
+       "l": "18.º",
+       "r": "1.º",
+       "mejor": "r"
+      },
+      {
+       "label": "PUNTOS",
+       "l": "13",
+       "r": "38",
+       "mejor": "r"
+      },
+      {
+       "label": "TRIUNFOS",
+       "l": "2",
+       "r": "11",
+       "mejor": "r"
+      },
+      {
+       "label": "GOLES EN CONTRA",
+       "l": "27",
+       "r": "15",
+       "mejor": "r"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: Sports Mole · Vavel"
+  },
+  {
+   "say": "Y ojo: podría volver Bukayo Saka, que no juega desde el veintiuno de octubre.",
+   "mus": "deportivo",
+   "resalta": [
+    "saka",
+    "volver"
+   ],
+   "graf": [
+    {
+     "k": "titular",
+     "t": "¿VUELVE\nSAKA?",
+     "hl": [
+      1
+     ],
+     "sub": "FUERA DESDE EL 21 DE OCTUBRE",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: Sports Mole · Dave.Sport"
+  },
+  {
+   "say": "Hoy el City visita al Everton: si gana, el Arsenal llega con solo un punto de ventaja.",
+   "mus": "deportivo",
+   "resalta": [
+    "city",
+    "un",
+    "punto"
+   ],
+   "graf": [
+    {
+     "k": "tabla",
+     "titulo": "PREMIER · ARRIBA",
+     "filas": [
+      {
+       "pos": 1,
+       "t": "ARSENAL",
+       "pts": 38,
+       "hl": true,
+       "c": "#EF0107"
+      },
+      {
+       "pos": 2,
+       "t": "MAN CITY",
+       "pts": 34,
+       "c": "#6CABDD"
+      },
+      {
+       "pos": 3,
+       "t": "BRIGHTON",
+       "pts": 33,
+       "c": "#0057B8"
+      },
+      {
+       "pos": 4,
+       "t": "LIVERPOOL",
+       "pts": 30,
+       "c": "#C8102E"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: Sports Mole · Vavel"
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿El Fulham le quita puntos al líder, o el Arsenal sigue firme?",
+   "mus": "deportivo",
+   "q": [
+    "¿EL FULHAM LE QUITA",
+    "PUNTOS AL LÍDER?"
+   ],
+   "opts": [
+    "SÍ, LE QUITA PUNTOS",
+    "GANA EL ARSENAL"
+   ]
+  }
+ ],
+ "post": "Mañana a las 12:30 (hora de Cd. Juárez) el líder Arsenal visita al Fulham, el equipo que menos gana en la Premier: 2 triunfos en 17 partidos, 18.º lugar y en zona de descenso.\n\nArsenal: 38 puntos y una sola derrota. Y podría volver Bukayo Saka, fuera desde el 21 de octubre.\n\nHoy el City (34) visita al Everton: si gana, el Arsenal llega con un punto de ventaja.\n\n¿El Fulham le quita puntos al líder?",
+ "hashtags": [
+  "#PremierLeague",
+  "#Arsenal",
+  "#Fulham",
+  "#Saka"
+ ],
+ "redes_textos": {
+  "tiktok": "El líder visita al que menos gana 👀 Fulham (2 triunfos) vs Arsenal (38 pts), mié 30 a las 12:30. ¿Le quita puntos? #arsenal #premierleague #saka #futbol",
+  "youtube": {
+   "titulo": "Fulham vs Arsenal: el líder contra el que menos gana #Shorts",
+   "descripcion": "Arsenal 38 pts y 1 derrota; Fulham 2 triunfos en 17. ¿Vuelve Saka?\n#Arsenal #PremierLeague"
+  }
+ },
+ "sources": [
+  "https://www.footballwebpages.co.uk/premier-league/20261230",
+  "https://www.sportsmole.co.uk/football/premier-league/",
+  "https://www.vavel.com/en/data/premier-league/standings/",
+  "https://www.sportsmole.co.uk/football/arsenal/injury-news/injuries-and-suspensions/saka-recovery-update-arsenal-injury-suspension-list-vs-fulham_611924.html",
+  "https://dave.sport/news/the-daily-2026-12-29/",
+  "https://gsmglobalnews.com/article/d20261229-bfre8.html"
+ ]
+}

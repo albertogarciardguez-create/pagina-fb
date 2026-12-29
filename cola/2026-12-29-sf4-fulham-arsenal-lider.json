@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-29-sf4-fulham-arsenal-lider",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-29-sf4-fulham-arsenal-lider.json",
+ "hora": "2026-12-29 14:00",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · video corto deportivo (tema mesa)",
+ "serie": "Actualidad",
+ "tema": "Fulham (18.º, 2 triunfos) vs Arsenal (líder, 38) mié 30 12:30; podría volver Saka; el City juega hoy",
+ "objetivo": "alcance",
+ "calidad": {"total": 86, "gancho": 17, "actualidad": 17, "exactitud": 15, "valor_informativo": 13, "conversacion": 9, "visual": 9, "monetizable": 6},
+ "costo": "$0"
+}
