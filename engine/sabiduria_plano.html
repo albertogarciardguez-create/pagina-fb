@@ -113,6 +113,17 @@ const VIS = {
       if (e > 0) { g.save(); g.globalAlpha = e; g.strokeStyle = C.acento; g.lineWidth = 9; g.lineCap = 'round'; g.beginPath(); g.moveTo(x0 + i * w, top); g.lineTo(x0 + i * w + w * e, top); g.stroke(); g.restore(); px = lerp(px, cx, e); py = lerp(py, top - 18, e) - 70 * Math.sin(Math.PI * e); }
       const et = (S.etiquetas || [])[i]; if (et && lb > 0) { g.globalAlpha = lb; tx(et, cx, top + 50, '500 24px MO', e > .5 ? C.acento : C.tenue, 'center', 3); g.globalAlpha = 1; } }
     const ap = ease((t - .4) / .4); if (ap > 0) { g.globalAlpha = ap; g.fillStyle = C.acento; g.beginPath(); g.arc(px, py, 14, 0, 6.283); g.fill(); g.globalAlpha = 1; } },
+  // huellas: un caminante avanza y deja huellas naranjas; delante no hay camino (punteado con «?»); en la palabra clave las huellas se encienden como el camino
+  huellas(t) { const y = S.vis_y || 1460, a = ease(t / .6), hecho = ease((t - at(S.clave || '') + .1) / .6), x0 = 200, x1 = 800;
+    const su = new Path2D(); su.moveTo(150, y + 60); su.lineTo(930, y + 60); traza(su, 780, a, C.tenue, 3);
+    const av = cl((t - .2) / Math.max(1, fv - .2)), xw = lerp(x0, x1, av * av * (3 - 2 * av) * .5 + av * .5), fin = ease((t - fv) / .4), L = lerp(.38 * Math.sin(t * 5.2), .22, fin), s = 1.15;
+    for (let k = 0, x = x0 + 20; x < xw - 40; k++, x += 56) { const ap = ease((xw - 40 - x) / 40); g.save(); g.globalAlpha = ap * (.65 + .35 * hecho); g.fillStyle = C.acento; g.beginPath(); g.ellipse(x, y + (k % 2 ? 44 : 28), 15, 7, 0, 0, 6.283); g.fill(); g.restore(); }
+    const fr = ease((t - .5) / .5) * (1 - hecho * .7); if (fr > 0) { g.save(); g.globalAlpha = fr; g.setLineDash([10, 16]); g.strokeStyle = C.tenue; g.lineWidth = 3; g.beginPath(); g.moveTo(xw + 50, y + 36); g.lineTo(940, y + 36); g.stroke(); g.restore(); g.globalAlpha = fr; tx('?', 905, y - 30, '700 64px IN', C.tenue); g.globalAlpha = 1; }
+    g.save(); g.globalAlpha = a; g.strokeStyle = C.linea; g.lineWidth = 5; g.lineCap = g.lineJoin = 'round'; const hy = y - 78 * s; g.beginPath(); g.arc(xw, y - 200 * s, 26 * s, 0, 6.283);
+    g.moveTo(xw, y - 172 * s); g.lineTo(xw, hy); g.moveTo(xw, hy); g.lineTo(xw + Math.sin(L) * 80 * s, y - (1 - Math.cos(L)) * 10 * s); g.moveTo(xw, hy); g.lineTo(xw - Math.sin(L) * 80 * s, y - (1 - Math.cos(L)) * 10 * s);
+    g.moveTo(xw, y - 150 * s); g.lineTo(xw - Math.sin(L) * 62 * s, y - 92 * s); g.moveTo(xw, y - 150 * s); g.lineTo(xw + Math.sin(L) * 62 * s, y - 92 * s); g.stroke(); g.restore();
+    const lb = ease((t - tq) / .5); if (lb > 0) { g.globalAlpha = lb; tx((S.etiquetas || [])[0] || 'TUS HUELLAS', 330, y + 120, '500 26px MO', hecho > .5 ? C.acento : C.tenue, 'center', 4); g.globalAlpha = 1; }
+    if (hecho > 0) { g.globalAlpha = hecho; tx((S.etiquetas || [])[1] || '= TU CAMINO', 760, y + 120, '500 26px MO', C.acento, 'center', 4); g.globalAlpha = 1; } },
   // Josué con su bastón frente a montañas; el sol abre sus rayos cuando se dice «contigo»
   camino(t) { const y = S.vis_y || 980, k = 1.15, sol = ease((t - at(S.clave || 'contigo') + .3) / .8);
     g.save(); g.translate(540, y); g.scale(k, k);

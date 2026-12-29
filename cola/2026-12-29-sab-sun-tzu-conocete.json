@@ -1,0 +1,27 @@
+{
+ "id": "2026-12-29-sab-sun-tzu-conocete",
+ "pagina": "impulsoreal",
+ "motor": "sabiduria",
+ "historia": "sabiduria/2026-12-29-sab-sun-tzu-conocete.json",
+ "hora": "2026-12-29 11:00",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Sabiduría en 15 segundos",
+ "serie": "Sabiduría en 15 segundos",
+ "tema": "Sun Tzu · Si conoces al enemigo y te conoces a ti mismo, no tienes que temer el resultado de cien batallas.",
+ "titulo": "Sun Tzu: conócete y no temerás cien batallas #Shorts",
+ "texto": "Si conoces al enemigo y te conoces a ti mismo, no tienes que temer el resultado de cien batallas.\n\nLo escribió Sun Tzu en El arte de la guerra (capítulo III). Muchas veces el reto no es tan grande como parece; lo que falta es mirarlo de frente y conocer tus propias fuerzas y debilidades.\n\n¿Qué batalla estás enfrentando sin conocerla del todo?\n\n#ImpulsoReal #SabiduriaDiaria #SunTzu #Estrategia",
+ "redes_textos": {
+  "tiktok": "«Si conoces al enemigo y te conoces a ti mismo, no tienes que temer el resultado de cien batallas.» — Sun Tzu, El arte de la guerra III, 18. ¿Qué batalla estás enfrentando sin conocerla del todo? #SunTzu #Estrategia #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "Sun Tzu: conócete y no temerás cien batallas #Shorts",
+   "descripcion": "Sun Tzu, El arte de la guerra, capítulo III, 18 (traducción libre a partir de Lionel Giles). Voz generada con IA.\n\n#SunTzu #Estrategia #SabiduriaDiaria"
+  }
+ },
+ "costo": "$0",
+ "solo_render": true
+}

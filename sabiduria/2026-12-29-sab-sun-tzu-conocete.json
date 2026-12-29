@@ -1,0 +1,60 @@
+{
+ "serie": "Sabiduría en 15 segundos",
+ "voz": "jorge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "cola": 3.0,
+ "edge_rate": "+2%",
+ "id": "2026-12-29-sab-sun-tzu-conocete",
+ "estilo": "hud",
+ "categoria": "Sabiduría oriental",
+ "vis": "balanza",
+ "clave": "mismo,",
+ "etiquetas": [
+  "EL RETO",
+  "TÚ MISMO"
+ ],
+ "hud": {
+  "tr": "SABIDURÍA 013",
+  "bl": "SABIDURÍA ORIENTAL"
+ },
+ "gancho": {
+  "kicker": "SUN TZU · EL ARTE DE LA GUERRA",
+  "titulo": "¿Contra qué peleas?",
+  "sub": "conócete primero"
+ },
+ "gancho_voz": "¿Sabes de verdad contra qué estás peleando?",
+ "frase": "Si conoces al enemigo y te conoces a ti mismo, no tienes que temer el resultado de cien batallas.",
+ "resaltar": [
+  "verdad",
+  "enemigo",
+  "mismo,",
+  "temer",
+  "batallas."
+ ],
+ "autor": "Sun Tzu",
+ "obra": "El arte de la guerra III, 18 · traducción libre",
+ "fuente": {
+  "cita": "Sun Tzu, El arte de la guerra, cap. III («Attack by Stratagem»), 18. Trad. Lionel Giles (1910): «Hence the saying: If you know the enemy and know yourself, you need not fear the result of a hundred battles.» Traducción libre al español.",
+  "urls": [
+   "https://www.gutenberg.org/cache/epub/132/pg132.txt",
+   "https://gutenberg.org/files/17405/17405-h/17405-h.htm"
+  ]
+ },
+ "post": "Si conoces al enemigo y te conoces a ti mismo, no tienes que temer el resultado de cien batallas.\n\nLo escribió Sun Tzu en El arte de la guerra (capítulo III). Muchas veces el reto no es tan grande como parece; lo que falta es mirarlo de frente y conocer tus propias fuerzas y debilidades.\n\n¿Qué batalla estás enfrentando sin conocerla del todo?",
+ "hashtags": [
+  "#ImpulsoReal",
+  "#SabiduriaDiaria",
+  "#SunTzu",
+  "#Estrategia"
+ ],
+ "redes_textos": {
+  "tiktok": "«Si conoces al enemigo y te conoces a ti mismo, no tienes que temer el resultado de cien batallas.» — Sun Tzu, El arte de la guerra III, 18. ¿Qué batalla estás enfrentando sin conocerla del todo? #SunTzu #Estrategia #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "Sun Tzu: conócete y no temerás cien batallas #Shorts",
+   "descripcion": "Sun Tzu, El arte de la guerra, capítulo III, 18 (traducción libre a partir de Lionel Giles). Voz generada con IA.\n\n#SunTzu #Estrategia #SabiduriaDiaria"
+  }
+ },
+ "tam": 74,
+ "vis_y": 1330
+}

@@ -1,0 +1,51 @@
+{
+ "serie": "Sabiduría en 15 segundos",
+ "voz": "jorge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "cola": 2.4,
+ "edge_rate": "+4%",
+ "id": "2026-12-29-sab-salmo-alzare-ojos",
+ "estilo": "biblia",
+ "categoria": "Sabiduría bíblica",
+ "vis": "camino",
+ "escena": "montanas",
+ "clave": "Jehová,",
+ "accion": "Alzaré",
+ "etiqueta": "LA BIBLIA · SALMOS",
+ "referencia": "SALMO 121, 1-2 · REINA-VALERA 1909",
+ "gancho_voz": "¿De dónde sacas fuerzas cuando ya no puedes?",
+ "frase": "Alzaré mis ojos á los montes, de donde vendrá mi socorro. Mi socorro viene de Jehová, que hizo los cielos y la tierra.",
+ "resaltar": [
+  "fuerzas",
+  "Alzaré",
+  "montes,",
+  "socorro.",
+  "Jehová,"
+ ],
+ "autor": "Salmo 121, 1-2",
+ "obra": "Reina-Valera 1909",
+ "fuente": {
+  "cita": "Salmo 121:1-2, Reina-Valera 1909 (dominio público): «Cántico gradual. ALZARÉ mis ojos á los montes, De donde vendrá mi socorro. Mi socorro viene de Jehová, Que hizo los cielos y la tierra.»",
+  "urls": [
+   "https://www.blueletterbible.org/rvr09/psa/121",
+   "https://www.bibliaparalela.com/psalms/121-1.htm"
+  ]
+ },
+ "post": "¿De dónde sacas fuerzas cuando ya no puedes?\n\n«Alzaré mis ojos á los montes, de donde vendrá mi socorro. Mi socorro viene de Jehová, que hizo los cielos y la tierra.» (Salmo 121:1-2, Reina-Valera 1909)\n\nEra un cántico para el camino: los peregrinos lo cantaban mientras subían a Jerusalén. Cuando el cansancio pesa, levantar la mirada también es avanzar.\n\n¿En qué momento necesitabas escuchar esto?",
+ "hashtags": [
+  "#ImpulsoReal",
+  "#SabiduriaDiaria",
+  "#Fe",
+  "#Biblia",
+  "#Salmos"
+ ],
+ "redes_textos": {
+  "tiktok": "«Alzaré mis ojos á los montes, de donde vendrá mi socorro. Mi socorro viene de Jehová.» — Salmo 121:1-2. ¿En qué momento necesitabas escuchar esto? #Fe #Biblia #Salmos #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "Salmo 121: de dónde viene tu socorro #Shorts",
+   "descripcion": "Salmo 121:1-2, Reina-Valera 1909 (dominio público). Voz generada con IA.\n\n#Fe #Biblia #Salmos #SabiduriaDiaria"
+  }
+ },
+ "cierre": "«Mi socorro viene\nde Jehová»"
+}

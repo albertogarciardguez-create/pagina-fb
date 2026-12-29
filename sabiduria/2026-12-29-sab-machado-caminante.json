@@ -1,0 +1,54 @@
+{
+ "serie": "Sabiduría en 15 segundos",
+ "voz": "jorge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "cola": 3.0,
+ "edge_rate": "+2%",
+ "id": "2026-12-29-sab-machado-caminante",
+ "estilo": "hud",
+ "categoria": "Reflexión de vida · camino",
+ "vis": "huellas",
+ "clave": "andar.",
+ "hud": {
+  "tr": "SABIDURÍA 014",
+  "bl": "REFLEXIÓN DE VIDA"
+ },
+ "gancho": {
+  "kicker": "ANTONIO MACHADO · 1912",
+  "titulo": "¿No ves el camino?",
+  "sub": "se hace al andar"
+ },
+ "gancho_voz": "¿Sientes que no sabes hacia dónde vas?",
+ "frase": "Caminante, son tus huellas el camino, y nada más; caminante, no hay camino, se hace camino al andar.",
+ "resaltar": [
+  "vas?",
+  "huellas",
+  "camino,",
+  "andar."
+ ],
+ "autor": "Antonio Machado",
+ "obra": "Proverbios y cantares XXIX · Campos de Castilla",
+ "fuente": {
+  "cita": "Antonio Machado, Campos de Castilla (1912), «Proverbios y cantares», XXIX: «Caminante, son tus huellas / el camino, y nada más; / caminante, no hay camino, / se hace camino al andar.» Texto original.",
+  "urls": [
+   "https://poesiaparallevar.catedu.es/wp-content/uploads/sites/311/2025/11/PPLL2526_02D_Antonio-Machado-Proverbios-y-cantares-XXIX.pdf",
+   "https://dick.wursten.be/machado_caminante.html"
+  ]
+ },
+ "post": "Caminante, son tus huellas el camino, y nada más; caminante, no hay camino, se hace camino al andar.\n\nLo escribió Antonio Machado en Campos de Castilla (1912). Nadie te va a entregar el camino trazado para el año que viene: se va haciendo con cada paso que te atreves a dar.\n\n¿Qué paso vas a dar aunque todavía no veas todo el camino?",
+ "hashtags": [
+  "#ImpulsoReal",
+  "#SabiduriaDiaria",
+  "#AntonioMachado",
+  "#Reflexion"
+ ],
+ "redes_textos": {
+  "tiktok": "«Caminante, no hay camino, se hace camino al andar.» — Antonio Machado, Campos de Castilla (1912). ¿Qué paso vas a dar aunque todavía no veas todo el camino? #AntonioMachado #Reflexion #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "Antonio Machado: se hace camino al andar #Shorts",
+   "descripcion": "Antonio Machado, Campos de Castilla (1912), «Proverbios y cantares» XXIX. Voz generada con IA.\n\n#AntonioMachado #Reflexion #SabiduriaDiaria"
+  }
+ },
+ "tam": 74
+}
