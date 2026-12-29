@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1123067164097028",
+   "url": "https://www.facebook.com/325163200942174/videos/1123067164097028",
+   "programado": "2026-12-29 14:00",
+   "via": "windsor",
+   "fecha": "2026-12-29 06:45"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-29-sf4-fulham-arsenal-lider.mp4",
- "actualizado": "2026-12-29 06:33"
+ "actualizado": "2026-12-29 06:45",
+ "estado": "completo"
 }
