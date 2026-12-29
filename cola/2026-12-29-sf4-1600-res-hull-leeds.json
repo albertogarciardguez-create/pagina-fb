@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-29-sf4-1600-res-hull-leeds",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-29-sf4-1600-res-hull-leeds.json",
+ "hora": "2026-12-29 16:25",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen resultado",
+ "serie": "Resultados",
+ "tema": "Hull 0-5 Leeds; Leeds 4.º con 30",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 86,
+  "gancho": 17,
+  "actualidad": 20,
+  "exactitud": 14,
+  "valor_informativo": 13,
+  "conversacion": 8,
+  "visual": 8,
+  "monetizable": 6
+ },
+ "costo": "$0"
+}

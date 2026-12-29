@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-29-sf4-1600-res-everton-city",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-29-sf4-1600-res-everton-city.json",
+ "hora": "2026-12-29 15:46",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen resultado",
+ "serie": "Resultados",
+ "tema": "Everton 0-0 City; City 35, a 3 del Arsenal",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 88,
+  "gancho": 17,
+  "actualidad": 20,
+  "exactitud": 15,
+  "valor_informativo": 13,
+  "conversacion": 9,
+  "visual": 8,
+  "monetizable": 6
+ },
+ "costo": "$0"
+}
