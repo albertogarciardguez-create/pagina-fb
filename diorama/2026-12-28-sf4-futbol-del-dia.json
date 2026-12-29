@@ -1,0 +1,364 @@
+{
+ "id": "2026-12-28-sf4-futbol-del-dia",
+ "titulo": "EL FÚTBOL DEL DÍA · 28 dic: Mbappé, el mejor del mundo en los Globe Soccer",
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "liga": "EL FÚTBOL DEL DÍA",
+ "colores": [
+  "#C4F52B",
+  "#004170"
+ ],
+ "nota": "Corrida 21:03 del 28 dic (lunes sin partidos de los 8 temas). Globe Soccer Awards 2026, 17.ª edición, Atlantis The Palm, Dubái, lunes 28 dic: ganadores confirmados en Goal + Sporting Tribune + El Diario de Hoy (elsalvador.com). Mbappé mejor jugador, mejor delantero y goleador de LaLiga (Goal: 'three honours'). PSG: mejor club, Luis Enrique, Vitinha, Hakimi y Al-Khelaifi = 5 (las 3 listas). Cristiano 'The Greatest' (Sporting Tribune + El Diario de Hoy). Lamine Yamal MVP 2025-26, Cubarsí revelación (Sporting Tribune + El Diario de Hoy). Güler premio Maradona y Raya mejor portero (las 3). Tabla: Arsenal 38, City 34, Brighton 33 (Sky 27 dic + control de la mañana). Agenda 29 dic, hora de Juárez = GMT-7: Spurs-Brighton y Hull-Leeds 12:30, Everton-City 13:15 (SI + Football Web Pages; Dave.Sport confirma Spurs-Brighton 19:30 GMT).",
+ "scenes": [
+  {
+   "say": "¡Mbappé, el mejor jugador del mundo! Así lo eligieron esta noche los Globe Soccer, en Dubái.",
+   "mus": "deportivo",
+   "resalta": [
+    "mbappé",
+    "mejor",
+    "mundo"
+   ],
+   "chip": {
+    "t": "EL FÚTBOL DEL DÍA · 28 DIC",
+    "r": 0
+   },
+   "colores": [
+    "#F2F1EB",
+    "#C4F52B"
+   ],
+   "graf": [
+    {
+     "k": "titular",
+     "t": "MBAPPÉ\nEL MEJOR\nDEL MUNDO",
+     "hl": [
+      1,
+      2
+     ],
+     "sub": "GLOBE SOCCER AWARDS 2026 · DUBÁI",
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "golpes": [
+    {
+     "r": 0.05
+    }
+   ],
+   "fuente": "Fuentes: Goal · Sporting Tribune"
+  },
+  {
+   "say": "El francés del Real Madrid se llevó tres premios: mejor jugador, mejor delantero y goleador de LaLiga.",
+   "mus": "deportivo",
+   "resalta": [
+    "tres",
+    "premios",
+    "goleador"
+   ],
+   "colores": [
+    "#F2F1EB",
+    "#C4F52B"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "LA NOCHE DE MBAPPÉ",
+     "items": [
+      {
+       "a": "1",
+       "t": "MEJOR JUGADOR",
+       "c": "#C4F52B"
+      },
+      {
+       "a": "2",
+       "t": "MEJOR DELANTERO",
+       "c": "#C4F52B"
+      },
+      {
+       "a": "3",
+       "t": "GOLEADOR DE LALIGA",
+       "c": "#C4F52B"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: Goal · El Diario de Hoy"
+  },
+  {
+   "say": "Pero el gran ganador fue el PSG: ¡cinco premios! Mejor club, Luis Enrique, Vitinha, Hakimi y su presidente.",
+   "mus": "deportivo",
+   "resalta": [
+    "psg",
+    "cinco",
+    "luis",
+    "enrique"
+   ],
+   "colores": [
+    "#004170",
+    "#DA291C"
+   ],
+   "chip": {
+    "t": "PSG ARRASA",
+    "s": 0,
+    "at": 0
+   },
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "LOS 5 PREMIOS DEL PSG",
+     "items": [
+      {
+       "a": "CLUB",
+       "t": "PARIS SAINT-GERMAIN",
+       "c": "#DA291C"
+      },
+      {
+       "a": "DT",
+       "t": "LUIS ENRIQUE",
+       "c": "#DA291C"
+      },
+      {
+       "a": "MED",
+       "t": "VITINHA",
+       "c": "#DA291C"
+      },
+      {
+       "a": "DEF",
+       "t": "HAKIMI",
+       "c": "#DA291C"
+      },
+      {
+       "a": "PRES",
+       "t": "AL-KHELAIFI",
+       "c": "#DA291C"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "fuente": "Fuentes: Goal · Sporting Tribune"
+  },
+  {
+   "say": "¿Y Cristiano? Se llevó el premio The Greatest: el más grande.",
+   "mus": "deportivo",
+   "resalta": [
+    "cristiano",
+    "greatest",
+    "grande"
+   ],
+   "colores": [
+    "#FFD100",
+    "#1E3A8A"
+   ],
+   "graf": [
+    {
+     "k": "titular",
+     "t": "CRISTIANO\n«THE GREATEST»",
+     "hl": [
+      1
+     ],
+     "sub": "PREMIO DE LOS GLOBE SOCCER 2026",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.15
+    }
+   ],
+   "fuente": "Fuentes: S. Tribune · Diario de Hoy"
+  },
+  {
+   "say": "Del Barça, Lamine Yamal fue el más valioso de la temporada y Cubarsí, la revelación. Del Madrid, Güler: premio Maradona.",
+   "mus": "deportivo",
+   "resalta": [
+    "lamine",
+    "cubarsí",
+    "güler",
+    "maradona"
+   ],
+   "colores": [
+    "#A50044",
+    "#004D98"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "MÁS PREMIOS",
+     "items": [
+      {
+       "a": "BAR",
+       "t": "MVP · LAMINE YAMAL",
+       "c": "#A50044"
+      },
+      {
+       "a": "BAR",
+       "t": "REVELACIÓN · CUBARSÍ",
+       "c": "#004D98"
+      },
+      {
+       "a": "RMA",
+       "t": "P. MARADONA · GÜLER",
+       "c": "#F2F1EB"
+      },
+      {
+       "a": "ARS",
+       "t": "MEJOR PORTERO · RAYA",
+       "c": "#EF0107"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: S. Tribune · Diario de Hoy"
+  },
+  {
+   "say": "Y mañana vuelve la Premier. El City está a cuatro del Arsenal: si le gana al Everton, queda a uno.",
+   "mus": "deportivo",
+   "resalta": [
+    "premier",
+    "cuatro",
+    "uno"
+   ],
+   "colores": [
+    "#6CABDD",
+    "#EF0107"
+   ],
+   "chip": {
+    "t": "PREMIER LEAGUE",
+    "s": 0,
+    "at": 0
+   },
+   "graf": [
+    {
+     "k": "tabla",
+     "titulo": "ARRIBA DE LA PREMIER",
+     "filas": [
+      {
+       "pos": 1,
+       "t": "ARSENAL",
+       "pts": 38,
+       "hl": true,
+       "c": "#EF0107"
+      },
+      {
+       "pos": 2,
+       "t": "MAN CITY",
+       "pts": 34,
+       "c": "#6CABDD"
+      },
+      {
+       "pos": 3,
+       "t": "BRIGHTON",
+       "pts": 33,
+       "c": "#0057B8"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: Sky Sports · El Folio"
+  },
+  {
+   "say": "A las doce y media, Tottenham contra Brighton y Hull contra Leeds. Y a la una y cuarto, Everton contra el City.",
+   "mus": "deportivo",
+   "resalta": [
+    "brighton",
+    "city",
+    "juárez"
+   ],
+   "colores": [
+    "#6CABDD",
+    "#0057B8"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "MARTES 29 · HORA DE JUÁREZ",
+     "items": [
+      {
+       "a": "12:30",
+       "t": "TOTTENHAM vs BRIGHTON",
+       "c": "#0057B8"
+      },
+      {
+       "a": "12:30",
+       "t": "HULL vs LEEDS",
+       "c": "#FFCD00"
+      },
+      {
+       "a": "13:15",
+       "t": "EVERTON vs MAN CITY",
+       "c": "#6CABDD"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: SI · Football Web Pages"
+  },
+  {
+   "tipo": "cierre",
+   "say": "Tú qué dices: ¿Mbappé merecía ser el mejor del mundo, o era para otro? ¡Te leo en los comentarios!",
+   "mus": "deportivo",
+   "q": [
+    "¿MBAPPÉ MERECÍA SER",
+    "EL MEJOR DEL MUNDO?"
+   ],
+   "opts": [
+    "SÍ, MERECIDO",
+    "ERA PARA OTRO"
+   ]
+  }
+ ],
+ "post": "⚽ EL FÚTBOL DEL DÍA · lunes 28 de diciembre\n\nGlobe Soccer Awards 2026 (Dubái): Kylian Mbappé, mejor jugador del mundo. También se llevó mejor delantero y goleador de LaLiga.\nEl PSG arrasó con 5 premios: mejor club, Luis Enrique (DT), Vitinha (medio), Hakimi (defensa) y Al-Khelaifi (presidente).\nCristiano Ronaldo recibió el premio «The Greatest».\nLamine Yamal, el más valioso de la temporada; Cubarsí, la revelación; Arda Güler, premio Maradona; David Raya (Arsenal), mejor portero.\n\nMañana en la Premier (hora de Juárez): Tottenham vs Brighton y Hull vs Leeds 12:30 · Everton vs Man City 13:15. El City está a 4 del Arsenal (38-34).\n\n¿Mbappé merecía ser el mejor del mundo? 👇",
+ "hashtags": [
+  "#Mbappé",
+  "#PSG",
+  "#CristianoRonaldo",
+  "#GlobeSoccerAwards",
+  "#PremierLeague"
+ ],
+ "sources": [
+  "https://www.goal.com/en/news/mbappe-s-night-globe-soccer-awards-2026-winners-announced/bltdf7abf1b8b292e1e",
+  "https://sportingtribune.com/full-list-of-winners-at-the-2026-globe-soccer-awards/",
+  "https://www.elsalvador.com/deportes/futbol/mbappe-psg-globe-soccer-awards/1310788/2026/",
+  "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606",
+  "https://elfolio.es/crystal-palace-arsenal/",
+  "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule",
+  "https://www.footballwebpages.co.uk/premier-league/20261229",
+  "https://dave.sport/news/premier-league-news-today-28-december-2026/"
+ ],
+ "redes_textos": {
+  "youtube": {
+   "titulo": "Mbappé, el mejor del mundo en los Globe Soccer; el PSG gana 5 premios y Cristiano «The Greatest» #Shorts",
+   "descripcion": "Todos los premios de los Globe Soccer Awards 2026 y lo que viene mañana en la Premier.\n¿Mbappé merecía ser el mejor del mundo?\n#Mbappé #PSG #CristianoRonaldo"
+  },
+  "tiktok": "Mbappé, mejor jugador del mundo en los Globe Soccer 2026. El PSG se lleva 5 premios, Cristiano recibe «The Greatest» y Lamine Yamal es el más valioso de la temporada. ¿Mbappé lo merecía? #mbappe #psg #cristianoronaldo #globesoccer #futbol",
+  "facebook": "⚽ EL FÚTBOL DEL DÍA · lunes 28 de diciembre\n\nGlobe Soccer Awards 2026 (Dubái): Kylian Mbappé, mejor jugador del mundo. También se llevó mejor delantero y goleador de LaLiga.\nEl PSG arrasó con 5 premios: mejor club, Luis Enrique (DT), Vitinha (medio), Hakimi (defensa) y Al-Khelaifi (presidente).\nCristiano Ronaldo recibió el premio «The Greatest».\nLamine Yamal, el más valioso de la temporada; Cubarsí, la revelación; Arda Güler, premio Maradona; David Raya (Arsenal), mejor portero.\n\nMañana en la Premier (hora de Juárez): Tottenham vs Brighton y Hull vs Leeds 12:30 · Everton vs Man City 13:15. El City está a 4 del Arsenal (38-34).\n\n¿Mbappé merecía ser el mejor del mundo? 👇\n\n#Mbappé #PSG #CristianoRonaldo #GlobeSoccerAwards #PremierLeague"
+ }
+}
