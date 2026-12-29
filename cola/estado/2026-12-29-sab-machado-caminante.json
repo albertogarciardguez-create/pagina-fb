@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1841346926919833",
+   "url": "https://www.facebook.com/1841346926919833",
+   "programado": "2026-12-29 21:30",
+   "via": "windsor",
+   "nota": "Windsor confirmó la programación; aún no aparecía en la lista de programados al revisar (Facebook seguía procesando el video)"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-29-sab-machado-caminante.mp4",
- "actualizado": "2026-12-29 05:18"
+ "actualizado": "2026-12-29 05:25",
+ "estado": "completo"
 }
