@@ -363,7 +363,7 @@ def mezcla(story, out, raw, timing):
             add("whoosh", cuts[i] - 0.12, 0.8)
         elif i > 0 and story.get("plantilla") == "toon":
             add("whoosh", cuts[i] - 0.12, 0.35)
-        elif i > 0 and story.get("plantilla") == "cine25d":
+        elif i > 0 and story.get("plantilla") in ("cine25d", "ysi"):
             add("whoosh", cuts[i] - 0.2, 0.45)
         elif i > 0 and story.get("plantilla") != "cine":
             add("papel", cuts[i] - 0.05, 0.8)

@@ -1,0 +1,118 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:BB;src:url(fonts/BebasNeue-Regular.ttf)}
+@font-face{font-family:MS;src:url(fonts/Montserrat-SemiBold.ttf)}
+@font-face{font-family:MB;src:url(fonts/Montserrat-ExtraBold.ttf)}
+html,body{margin:0;background:#000}</style></head><body><canvas id="cv" width="1920" height="1080"></canvas><script>
+// «¿Y SI…?» — Impulso Real. Cine de un color: cada toma es un monocromo con un acento, formato cinemascope 2.39:1,
+// capas en paralaje, siluetas, un disco celeste gigante y una figura pequeña con bufanda naranja (Lía). Todo en Canvas 2D.
+const S = window.STORY, T = window.TIMING, W = 1920, H = 1080, cv = document.getElementById('cv'), g = cv.getContext('2d');
+const BAR = Math.round((H - W / 2.39) / 2);                   // franjas negras del cinemascope
+const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), lerp = (a, b, k) => a + (b - a) * k, ss = x => { x = cl(x); return x * x * (3 - 2 * x); };
+let _s = 1; const rnd = () => (_s = (_s * 16807) % 2147483647) / 2147483647;
+const cuts = T.cuts, total = T.total;
+const escAt = t => { let i = 0; for (let k = 0; k < cuts.length; k++) if (t >= cuts[k]) i = k; return i; };
+const tEsc = (i, s = 0, at = 0) => { const st = (T.scenes[i] || {}).sents || []; if (!st.length) return cuts[i]; const e = st[Math.min(s, st.length - 1)]; return e.start + at * (e.end - e.start); };
+const fin = i => i + 1 < cuts.length ? cuts[i + 1] : total;
+function capa(w, h, fn) { const c = document.createElement('canvas'); c.width = w; c.height = h; fn(c.getContext('2d'), w, h); return c; }
+const PAL = { rojo: ['#1a0406', '#7a0d12', '#e2361f', '#ffb08a'], ambar: ['#160a02', '#6b2c06', '#f08a1c', '#ffe2a8'], teal: ['#020c12', '#0a3a4a', '#25c6d6', '#d9fbff'],
+  violeta: ['#0b0416', '#3a1466', '#b04cff', '#f1d9ff'], noche: ['#03060f', '#0d1a3a', '#4f7bd9', '#e9f0ff'] };
+// ---------- siluetas pre-dibujadas ----------
+function selva(c, w, h, col, seed, alto) { _s = seed; c.fillStyle = col; c.beginPath(); c.moveTo(0, h);
+  for (let x = 0; x <= w; x += 18) c.lineTo(x, h - alto * (0.55 + 0.45 * Math.sin(x * 0.004 + seed) ** 2) - rnd() * alto * 0.25); c.lineTo(w, h); c.fill();
+  for (let k = 0; k < 40; k++) { const x = rnd() * w, y = h - alto * (0.6 + rnd() * 0.5), r = 30 + rnd() * 70; c.beginPath(); c.ellipse(x, y, r * 1.4, r, 0, 0, 6.283); c.fill(); }
+  for (let k = 0; k < 14; k++) { const x = rnd() * w, y = h - alto * (0.9 + rnd() * 0.5); c.fillRect(x - 4, y, 8, h - y); for (let f = 0; f < 6; f++) { c.save(); c.translate(x, y); c.rotate(-1.2 + f * 0.48); c.beginPath(); c.ellipse(55, 0, 60, 9, 0, 0, 6.283); c.fill(); c.restore(); } } }
+function piramide(c, x, y, s, col) { c.fillStyle = col; for (let k = 0; k < 6; k++) c.fillRect(x - s * (1 - k * 0.15), y - (k + 1) * s * 0.17, s * 2 * (1 - k * 0.15), s * 0.17 + 1);
+  c.fillRect(x - s * 0.16, y - s * 1.2, s * 0.32, s * 0.2); c.fillRect(x - s * 0.07, y - s * 1.02, s * 0.14, s * 1.02); }
+function lia(c, x, y, h, col, bufanda, t, mira = 1, viento = 1) {  // figura de pie, de espaldas, con bufanda al viento
+  c.save(); c.translate(x, y); c.scale(mira * h / 100, h / 100); c.fillStyle = col;
+  c.beginPath(); c.moveTo(-10, 0); c.lineTo(-8, -42); c.lineTo(-17, -46); c.quadraticCurveTo(-20, -78, 0, -80); c.quadraticCurveTo(20, -78, 17, -46); c.lineTo(8, -42); c.lineTo(10, 0); c.lineTo(3, 0); c.lineTo(0, -30); c.lineTo(-3, 0); c.fill();
+  c.beginPath(); c.arc(0, -90, 11, 0, 6.283); c.fill();
+  c.fillStyle = bufanda; c.beginPath(); c.moveTo(-9, -78); c.lineTo(9, -78); c.lineTo(9, -73); c.lineTo(-9, -73); c.fill();
+  c.beginPath(); c.moveTo(-6, -77); for (let k = 0; k <= 8; k++) c.lineTo(-6 - k * 7 * viento, -76 + Math.sin(t * 7 + k * 0.9) * (2 + k * 0.9) + k * 0.6); for (let k = 8; k >= 0; k--) c.lineTo(-6 - k * 7 * viento, -70 + Math.sin(t * 7 + k * 0.9) * (2 + k * 0.9) + k * 0.6); c.fill();
+  c.restore(); }
+// textura de grano reutilizable
+const GRANO = capa(512, 512, (c, w, h) => { const d = c.createImageData(w, h); for (let k = 0; k < d.data.length; k += 4) { const v = Math.random() * 255; d.data[k] = d.data[k + 1] = d.data[k + 2] = v; d.data[k + 3] = 26; } c.putImageData(d, 0, 0); });
+function disco(x, y, r, c0, c1, glow) { const gr = g.createRadialGradient(x, y, r * 0.2, x, y, r * glow); gr.addColorStop(0, c1); gr.addColorStop(r / (r * glow), c1); gr.addColorStop(Math.min(0.99, r / (r * glow) + 0.02), c0 + 'cc'); gr.addColorStop(1, c0 + '00');
+  g.fillStyle = gr; g.beginPath(); g.arc(x, y, r * glow, 0, 6.283); g.fill(); }
+function cielo(p) { const gr = g.createLinearGradient(0, BAR, 0, H - BAR); gr.addColorStop(0, p[0]); gr.addColorStop(0.65, p[1]); gr.addColorStop(1, p[2]); g.fillStyle = gr; g.fillRect(0, 0, W, H); }
+function lluviaFuego(t, p, n, ang, vel, seed, largo = 260) {  // estelas que caen (el motivo de la serie)
+  _s = seed; g.save(); g.globalCompositeOperation = 'lighter';
+  for (let k = 0; k < n; k++) { const x0 = rnd() * W * 1.4 - W * 0.2, ph = rnd(), sp = vel * (0.6 + rnd() * 0.8), L = largo * (0.4 + rnd());
+    const u = ((t * sp / 1000 + ph) % 1), x = x0 + Math.sin(ang) * u * 1400, y = -200 + u * 1500;
+    const gr = g.createLinearGradient(x, y, x - Math.sin(ang) * L, y - Math.cos(ang) * L); gr.addColorStop(0, p[3]); gr.addColorStop(1, p[2] + '00');
+    g.strokeStyle = gr; g.lineWidth = 1.5 + rnd() * 3; g.beginPath(); g.moveTo(x, y); g.lineTo(x - Math.sin(ang) * L, y - Math.cos(ang) * L); g.stroke(); }
+  g.restore(); }
+function lineasVelocidad(t, a, col) { if (a <= 0) return; _s = 5 + Math.floor(t * 24); g.save(); g.globalAlpha = a; g.strokeStyle = col;
+  for (let k = 0; k < 70; k++) { const an = rnd() * 6.283, r0 = 260 + rnd() * 300, r1 = r0 + 300 + rnd() * 700; g.lineWidth = 1 + rnd() * 3; g.beginPath(); g.moveTo(W / 2 + Math.cos(an) * r0, H / 2 + Math.sin(an) * r0); g.lineTo(W / 2 + Math.cos(an) * r1, H / 2 + Math.sin(an) * r1); g.stroke(); }
+  g.restore(); }
+function chip(txt, x, y, a, col) { if (a <= 0) return; g.save(); g.globalAlpha = a; g.font = '600 30px MS'; const w = g.measureText(txt).width + 44;
+  g.fillStyle = 'rgba(0,0,0,.55)'; g.fillRect(x, y, w, 52); g.fillStyle = col; g.fillRect(x, y, 6, 52); g.fillStyle = '#fff'; g.textBaseline = 'middle'; g.fillText(txt, x + 24, y + 27); g.restore(); }
+function cifra(txt, sub, x, y, a, col) { if (a <= 0) return; g.save(); g.globalAlpha = a; g.textAlign = 'center'; g.font = '200px BB'; g.fillStyle = col; g.shadowColor = col; g.shadowBlur = 30; g.fillText(txt, x, y);
+  g.shadowBlur = 0; g.font = '600 30px MS'; g.fillStyle = '#fff'; g.fillText(sub, x, y + 52); g.restore(); }
+// ---------- capas fijas ----------
+const SELVA1 = capa(2400, 500, (c, w, h) => selva(c, w, h, '#2a0508', 3, 230)), SELVA2 = capa(2600, 600, (c, w, h) => selva(c, w, h, '#0c0102', 9, 330));
+const MONTE = capa(2400, 700, (c, w, h) => { c.fillStyle = '#05080f'; c.beginPath(); c.moveTo(0, h); for (let x = 0; x <= w; x += 30) c.lineTo(x, h - 160 - 120 * Math.abs(Math.sin(x * 0.0021)) - 40 * Math.sin(x * 0.013)); c.lineTo(w, h); c.fill(); });
+const ESTRELLAS = capa(W, H, (c, w, h) => { _s = 77; for (let k = 0; k < 900; k++) { c.fillStyle = `rgba(255,255,255,${0.2 + rnd() * 0.8})`; const r = rnd() < 0.05 ? 2.2 : 1; c.fillRect(rnd() * w, rnd() * h, r, r); } });
+// ---------- tomas ----------
+const VIS = {
+  selva(i, t, u) { const p = PAL.rojo, z = 1 + u * 0.06; cielo(p); g.save(); g.translate(W / 2, H / 2); g.scale(z, z); g.translate(-W / 2, -H / 2);
+    disco(W * 0.62, H * 0.55, 330, p[2], p[3], 1.9); lluviaFuego(t, p, 46, 0.35, 160, 11);
+    g.drawImage(SELVA1, -200 - u * 60, H - BAR - 430); piramide(g, W * 0.36, H - BAR - 210, 200, '#1a0305'); lia(g, W * 0.36, H - BAR - 448, 46, '#120204', '#ff7a25', t, 1, 1);
+    g.drawImage(SELVA2, -300 - u * 160, H - BAR - 360); g.restore();
+    const a0 = tEsc(i, 1, 0.1); if (t > a0) { const k = cl((t - a0) / 2.2); g.save(); g.globalCompositeOperation = 'lighter'; const x = lerp(W * 1.1, W * 0.5, k), y = lerp(BAR - 80, H * 0.62, k);
+      const gr = g.createLinearGradient(x, y, x + 520, y - 380); gr.addColorStop(0, '#fff'); gr.addColorStop(0.15, p[3]); gr.addColorStop(1, p[2] + '00'); g.strokeStyle = gr; g.lineWidth = 22; g.beginPath(); g.moveTo(x, y); g.lineTo(x + 520, y - 380); g.stroke();
+      disco(x, y, 18, p[3], '#ffffff', 4); g.restore(); } },
+  impacto(i, t, u) { const p = PAL.ambar, k = cl((t - cuts[i]) / 3.5); cielo(p); const fl = 1 - ss((t - cuts[i]) / 0.7);
+    disco(W * 0.5, H - BAR - 60, 120 + k * 380, p[2], p[3], 1.7);
+    g.save(); g.globalAlpha = 0.9; for (let r = 0; r < 4; r++) { const rr = (k * 1400 + r * 160) % 1600; g.strokeStyle = p[3]; g.lineWidth = 8 - r; g.beginPath(); g.ellipse(W / 2, H - BAR - 40, rr, rr * 0.12, 0, Math.PI, 0); g.stroke(); } g.restore();
+    _s = 40; g.fillStyle = p[0]; g.beginPath(); g.moveTo(0, H); for (let x = 0; x <= W; x += 40) g.lineTo(x, H - BAR - 120 - k * 300 * (0.6 + 0.4 * Math.sin(x * 0.01 + t)) - rnd() * 40); g.lineTo(W, H); g.fill();
+    g.drawImage(SELVA2, -300, H - BAR - 300); lineasVelocidad(t, 0.6 * (1 - k), p[3]);
+    if (fl > 0) { g.fillStyle = `rgba(255,248,230,${fl})`; g.fillRect(0, 0, W, H); }
+    g.save(); g.fillStyle = 'rgba(0,0,0,' + 0.55 * ss((t - tEsc(i, 1, 0.1)) / 0.6) + ')'; g.fillRect(0, 0, W, H); g.restore(); cifra('3 DE 4', 'ESPECIES DESAPARECIERON', W * 0.5, H * 0.46, ss((t - tEsc(i, 1, 0.2)) / 0.6), p[2]); },
+  pregunta(i, t, u) { const p = PAL.noche; cielo(p); g.globalAlpha = 0.8 + 0.2 * Math.sin(t * 3); g.drawImage(ESTRELLAS, -u * 40, 0); g.globalAlpha = 1;
+    const x = W * 0.68 - u * 90, y = H * 0.32; disco(x, y, 6, p[2], '#ffffff', 6);
+    g.drawImage(MONTE, -200 - u * 120, H - BAR - 520); lia(g, W * 0.18 + u * 30, H - BAR - 150, 230, '#020308', '#ff7a25', t, -1, 1.2);
+    g.save(); g.globalAlpha = ss((t - tEsc(i, 0, 0.35)) / 0.8); g.textAlign = 'center'; g.font = '150px BB'; g.fillStyle = '#fff'; g.shadowColor = p[2]; g.shadowBlur = 40; g.fillText('¿Y SI CAYERA OTRO?', W * 0.6, H * 0.52); g.restore(); },
+  apophis(i, t, u) { const p = PAL.teal; cielo(['#010609', '#03141c', '#052430']); g.drawImage(ESTRELLAS, 0, 0);
+    const cx = W * 0.5, cy = H + 1330 - u * 40; g.save(); const gr = g.createRadialGradient(cx, cy, 1500, cx, cy, 1680); gr.addColorStop(0, p[1]); gr.addColorStop(0.92, p[2]); gr.addColorStop(1, p[2] + '00'); g.fillStyle = gr; g.beginPath(); g.arc(cx, cy, 1680, 0, 6.283); g.fill();
+    g.fillStyle = '#031016'; g.beginPath(); g.arc(cx, cy, 1500, 0, 6.283); g.fill(); g.restore();
+    g.save(); g.strokeStyle = p[2] + '88'; g.setLineDash([6, 14]); g.lineWidth = 2; g.beginPath(); g.ellipse(cx, cy, 1760, 1760, 0, Math.PI * 1.25, Math.PI * 1.75); g.stroke(); g.setLineDash([]);
+    _s = 8; for (let k = 0; k < 14; k++) { const a = Math.PI * 1.25 + (k / 14) * Math.PI * 0.5 + t * 0.01; g.fillStyle = '#d9fbff'; g.fillRect(cx + Math.cos(a) * 1760 - 3, cy + Math.sin(a) * 1760 - 3, 6, 6); } g.restore();
+    const k = ss((t - cuts[i]) / (fin(i) - cuts[i])), ax = lerp(-150, W + 150, k), ay = H * 0.46 + Math.sin(k * Math.PI) * 70;
+    g.save(); g.globalCompositeOperation = 'lighter'; const tr = g.createLinearGradient(ax, ay, ax - 700, ay - 80); tr.addColorStop(0, p[3]); tr.addColorStop(1, p[2] + '00'); g.strokeStyle = tr; g.lineWidth = 10; g.beginPath(); g.moveTo(ax, ay); g.lineTo(ax - 700, ay - 80); g.stroke(); g.restore();
+    g.fillStyle = '#0b2a33'; g.strokeStyle = p[3]; g.lineWidth = 3; g.beginPath(); g.ellipse(ax, ay, 34, 20, 0.4, 0, 6.283); g.fill(); g.stroke();
+    chip('13 DE ABRIL DE 2029', 90, BAR + 60, ss((t - tEsc(i, 0, 0.1)) / 0.5), p[2]); chip('APOPHIS · ≈ 340 M', 90, BAR + 130, ss((t - tEsc(i, 0, 0.45)) / 0.5), p[2]);
+    cifra('32,000 KM', 'MÁS CERCA QUE MUCHOS SATÉLITES', W * 0.72, H * 0.4, ss((t - tEsc(i, 0, 0.62)) / 0.6), p[3]); },
+  dart(i, t, u) { const p = PAL.violeta; cielo(['#05020b', '#12062a', '#24104a']); g.drawImage(ESTRELLAS, -u * 60, 0);
+    const cx = W * 0.55, cy = H * 0.52, hit = tEsc(i, 1, 0.55), k = cl((t - hit) / 2.5), R = lerp(330, 260, ss(k));
+    g.save(); g.strokeStyle = p[2] + 'aa'; g.lineWidth = 2; g.setLineDash([10, 12]); g.beginPath(); g.ellipse(cx, cy, R, R * 0.38, -0.2, 0, 6.283); g.stroke(); g.restore();
+    disco(cx, cy, 120, p[1], '#2a1050', 1.25); g.fillStyle = '#1b0a34'; g.beginPath(); g.arc(cx, cy, 120, 0, 6.283); g.fill(); g.strokeStyle = p[2]; g.lineWidth = 3; g.stroke();
+    const ang = t * 0.9, mx = cx + Math.cos(ang) * R, my = cy + Math.sin(ang) * R * 0.38 - Math.cos(ang) * R * 0.07; g.fillStyle = '#2a1250'; g.beginPath(); g.arc(mx, my, 32, 0, 6.283); g.fill(); g.stroke();
+    const t0 = tEsc(i, 1, 0.05); if (t > t0 && t < hit) { const q = (t - t0) / (hit - t0), sx = lerp(-100, mx, q), sy = lerp(BAR + 40, my, q); g.save(); g.globalCompositeOperation = 'lighter'; g.strokeStyle = p[3]; g.lineWidth = 4; g.beginPath(); g.moveTo(sx, sy); g.lineTo(sx - 260, sy - 110); g.stroke(); disco(sx, sy, 6, p[2], '#fff', 4); g.restore(); }
+    if (t >= hit && t < hit + 1.2) { const f = 1 - (t - hit) / 1.2; disco(mx, my, 40 + (1 - f) * 160, p[2], '#ffffff', 1.6); lineasVelocidad(t, f * 0.7, p[3]); }
+    cifra('−32 MIN', 'CAMBIÓ LA ÓRBITA DE DIMORPHOS · 2022', W * 0.24, H * 0.42, ss((t - hit - 0.4) / 0.6), p[3]); },
+  cierre(i, t, u) { const p = PAL.rojo, z = 1.06 - u * 0.06; cielo(p); g.save(); g.translate(W / 2, H / 2); g.scale(z, z); g.translate(-W / 2, -H / 2);
+    disco(W * 0.5, H * 0.5, 300, p[2], p[3], 2.0); lluviaFuego(t, p, 60, 0.35, 220, 23); g.drawImage(MONTE, -300, H - BAR - 640); lia(g, W * 0.5, H - BAR - 128, 120, '#0c0102', '#ff7a25', t, 1, 1.3); g.restore();
+    const a = ss((t - tEsc(i, 0, 0.2)) / 0.8); g.save(); g.globalAlpha = a; g.textAlign = 'center'; g.font = '190px BB'; g.fillStyle = '#fff'; g.shadowColor = '#000'; g.shadowBlur = 30; g.fillText('¿Y SI…?', W / 2, H * 0.36);
+    g.font = '600 34px MS'; g.fillText((S.serie || 'CAE UN METEORITO').toUpperCase(), W / 2, H * 0.36 + 60); g.restore(); },
+};
+// ---------- subtítulos discretos (estilo cine) ----------
+function subtitulo(t, i) { const st = (T.scenes[i] || {}).sents || []; const se = st.find(s => t >= s.start - 0.05 && t <= s.end + 0.25); if (!se) return;
+  let txt = se.text; (S.cc ? Object.entries(S.cc) : []).forEach(([a, b]) => txt = txt.split(a).join(b));
+  const words = txt.split(' '), chunks = []; let cur = ''; for (const w of words) { if ((cur + ' ' + w).trim().length > 46 && cur) { chunks.push(cur); cur = w; } else cur = (cur + ' ' + w).trim(); } if (cur) chunks.push(cur);
+  const k = Math.min(chunks.length - 1, Math.floor((t - se.start) / Math.max(0.01, se.end - se.start) * chunks.length));
+  g.save(); g.font = '600 34px MS'; g.textAlign = 'center'; g.fillStyle = '#fff'; g.shadowColor = '#000'; g.shadowBlur = 8; g.fillText(chunks[Math.max(0, k)], W / 2, H - BAR - 46); g.restore(); }
+function render(t) { t = Math.max(0, Math.min(total - 0.001, t)); const i = escAt(t), sc = S.scenes[i], u = (t - cuts[i]) / Math.max(0.1, fin(i) - cuts[i]);
+  g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = '#000'; g.fillRect(0, 0, W, H);
+  const sh = sc.tiembla ? Math.max(0, 1 - (t - cuts[i]) / 1.2) * 14 : 0; g.translate((Math.random() - 0.5) * sh, (Math.random() - 0.5) * sh);
+  (VIS[sc.vis] || VIS.selva)(i, t, u); g.restore();
+  g.globalAlpha = 1; g.drawImage(GRANO, (t * 997) % 512 - 512, (t * 613) % 512 - 512, W + 1024, H + 1024);
+  const vi = g.createRadialGradient(W / 2, H / 2, H * 0.4, W / 2, H / 2, W * 0.62); vi.addColorStop(0, 'rgba(0,0,0,0)'); vi.addColorStop(1, 'rgba(0,0,0,.55)'); g.fillStyle = vi; g.fillRect(0, 0, W, H);
+  let neg = 0; for (let k = 1; k < cuts.length; k++) neg = Math.max(neg, 1 - ss(Math.abs(t - cuts[k]) / 0.16)); neg = Math.max(neg, 1 - ss(t / 0.6), 1 - ss((total - t) / 0.8));
+  if (neg > 0) { g.fillStyle = `rgba(0,0,0,${neg})`; g.fillRect(0, 0, W, H); }
+  g.fillStyle = '#000'; g.fillRect(0, 0, W, BAR); g.fillRect(0, H - BAR, W, BAR);
+  subtitulo(t, i);
+  g.save(); g.font = '600 20px MS'; g.fillStyle = 'rgba(255,255,255,.55)'; g.fillText('IMPULSO REAL · ¿Y SI…?', 40, BAR - 18); g.textAlign = 'right'; g.fillText(sc.chip || 'RECREACIÓN ILUSTRATIVA', W - 40, BAR - 18); g.restore(); }
+window.render = render; window.frame = t => { render(t); return cv.toDataURL('image/jpeg', 0.9).split(',')[1]; };
+document.fonts.load('150px BB').then(() => document.fonts.load('600 30px MS')).then(() => { render(0.7); window.READY = true; });
+</script></body></html>
