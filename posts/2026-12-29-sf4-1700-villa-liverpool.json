@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-29-sf4-1700-villa-liverpool",
+ "plantilla": "comparativa",
+ "liga": "PREMIER · MIÉ 13:15",
+ "titulo": "VILLA VS LIVERPOOL: DOS PUNTOS LOS SEPARAN",
+ "l": {"t": "ASTON VILLA", "c": "#670E36"},
+ "r": {"t": "LIVERPOOL", "c": "#C8102E"},
+ "filas": [
+  {"label": "Puntos", "l": 28, "r": 30, "mejor": "r"},
+  {"label": "Derrotas", "l": 3, "r": 3},
+  {"label": "Goles a favor", "l": 31, "r": 24, "mejor": "l"},
+  {"label": "Goles en contra", "l": 23, "r": 17, "mejor": "r"},
+  {"label": "Goles: Jackson vs Isak", "l": 10, "r": 7, "mejor": "l"}
+ ],
+ "fuente": "Fuentes: Sports Mole · Vavel · ESPN",
+ "actualizado": "29 dic · 6:20 a. m. (antes de la J18)",
+ "post": "Mañana a las 13:15 (hora de Cd. Juárez): Aston Villa vs Liverpool, dos de los que pelean los puestos de Champions.\n\nLiverpool llega con 30 puntos y Villa con 28, los dos con solo 3 derrotas en 17 partidos. Villa mete más (31 goles contra 24); Liverpool recibe menos (17 contra 23).\n\nNicolas Jackson lleva 10 goles con el Villa; Alexander Isak, 7 con el Liverpool.\n\n¿Quién gana en Villa Park?",
+ "hashtags": ["#PremierLeague", "#Liverpool", "#AstonVilla"],
+ "sources": [
+  "https://www.footballwebpages.co.uk/premier-league/20261230",
+  "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule",
+  "https://www.sportsmole.co.uk/football/premier-league/",
+  "https://www.vavel.com/en/data/premier-league/standings/",
+  "https://www.espn.com/soccer/stats/_/league/ENG.1/view/scoring"
+ ]
+}

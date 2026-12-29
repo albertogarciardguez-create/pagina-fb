@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-29-sf4-1700-villa-liverpool",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-29-sf4-1700-villa-liverpool.json",
+ "hora": "2026-12-29 17:00",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen comparativa (previa)",
+ "serie": "Previa",
+ "tema": "Previa Villa (28) vs Liverpool (30), mié 30 13:15: Villa mete más, Liverpool recibe menos; Jackson 10 vs Isak 7",
+ "objetivo": "alcance",
+ "calidad": {"total": 85, "gancho": 15, "actualidad": 17, "exactitud": 15, "valor_informativo": 14, "conversacion": 8, "visual": 9, "monetizable": 7},
+ "costo": "$0"
+}
