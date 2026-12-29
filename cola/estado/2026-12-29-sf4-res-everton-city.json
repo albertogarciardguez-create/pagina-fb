@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1886665739033461",
+   "url": "https://www.facebook.com/325163200942174/videos/1886665739033461",
+   "programado": "2026-12-29 16:45",
+   "via": "windsor",
+   "fecha": "2026-12-29 15:55"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-29-sf4-res-everton-city.mp4",
- "actualizado": "2026-12-29 15:48"
+ "actualizado": "2026-12-29 15:55",
+ "estado": "completo"
 }
