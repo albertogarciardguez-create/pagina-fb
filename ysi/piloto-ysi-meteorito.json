@@ -1,14 +1,128 @@
-{"id":"piloto-ysi-meteorito","formato":"horizontal","plantilla":"ysi","marca":"impulso","serie":"Cae un meteorito",
- "tts":"edge","edge_voz":"es-MX-JorgeNeural","edge_tono":"-4Hz","speed":0.96,"pausaFrase":0.45,"pausaEscena":0.4,"inicio":0.6,"cola":1.2,
- "cc":{"sesenta y seis millones":"66 millones","doscientos kilómetros":"200 kilómetros","tres de cada cuatro":"3 de cada 4","trece de abril de dos mil veintinueve":"13 de abril de 2029","treinta y dos mil kilómetros":"32,000 kilómetros","dos mil veintidós":"2022","treinta y dos minutos":"32 minutos"},
- "scenes":[
-  {"vis":"selva","chip":"YUCATÁN · HACE 66 MILLONES DE AÑOS","say":"Hace sesenta y seis millones de años, una roca del tamaño del monte Everest venía directo hacia aquí. Hacia Yucatán.","mus":"foso","nivel":0.7,"sfx":[{"k":"whoosh","s":1,"at":0.1,"g":0.8}]},
-  {"vis":"impacto","tiembla":true,"chip":"CRÁTER DE CHICXULUB","say":"Dejó un cráter de unos doscientos kilómetros. Y tres de cada cuatro especies desaparecieron para siempre.","mus":"foso","nivel":0.8,"sfx":[{"k":"trueno","s":0,"at":0.0,"g":1.0},{"k":"tambor","s":0,"at":0.02,"g":0.9}]},
-  {"vis":"pregunta","chip":"HOY","say":"Ahora, la pregunta incómoda. ¿Qué pasaría si mañana cayera otro?","mus":"menor","nivel":0.6},
-  {"vis":"apophis","chip":"ASTEROIDE APOPHIS","say":"El trece de abril de dos mil veintinueve, el asteroide Apophis pasará a unos treinta y dos mil kilómetros de la Tierra. Más cerca que muchos satélites.","mus":"menor","nivel":0.6,"sfx":[{"k":"whoosh","s":0,"at":0.2,"g":0.6}]},
-  {"vis":"dart","chip":"MISIÓN DART · NASA","say":"Tranquilo: la NASA dice que no va a chocar. Y en dos mil veintidós estrelló una nave contra otro asteroide, y le cambió la órbita treinta y dos minutos.","mus":"mayor","nivel":0.6,"sfx":[{"k":"tambor","s":1,"at":0.55,"g":0.8}]},
-  {"vis":"cierre","tipo":"cierre","chip":"PRÓXIMAMENTE","say":"Entonces, ¿sobreviviríamos? ¿Tú qué harías si supieras la fecha exacta?","mus":"mayor","nivel":0.75}
+{
+ "id": "piloto-ysi-meteorito",
+ "formato": "horizontal",
+ "plantilla": "ysi",
+ "marca": "impulso",
+ "serie": "Cae un meteorito",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "speed": 0.96,
+ "pausaFrase": 0.45,
+ "pausaEscena": 0.4,
+ "inicio": 0.6,
+ "cola": 1.2,
+ "cc": {
+  "sesenta y seis millones": "66 millones",
+  "doscientos kilómetros": "200 kilómetros",
+  "tres de cada cuatro": "3 de cada 4",
+  "trece de abril de dos mil veintinueve": "13 de abril de 2029",
+  "treinta y dos mil kilómetros": "32,000 kilómetros",
+  "dos mil veintidós": "2022",
+  "treinta y dos minutos": "32 minutos"
+ },
+ "scenes": [
+  {
+   "vis": "selva",
+   "chip": "YUCATÁN · HACE 66 MILLONES DE AÑOS",
+   "say": "Hace sesenta y seis millones de años, una roca del tamaño del monte Everest venía directo hacia aquí. Hacia Yucatán.",
+   "mus": "foso",
+   "nivel": 0.7,
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 1,
+     "at": 0.1,
+     "g": 0.8
+    }
+   ],
+   "cap": {
+    "n": 1,
+    "t": "EL DÍA QUE CAYÓ DEL CIELO"
+   }
+  },
+  {
+   "vis": "impacto",
+   "tiembla": true,
+   "chip": "CRÁTER DE CHICXULUB",
+   "say": "Dejó un cráter de unos doscientos kilómetros. Y tres de cada cuatro especies desaparecieron para siempre.",
+   "mus": "foso",
+   "nivel": 0.8,
+   "sfx": [
+    {
+     "k": "trueno",
+     "s": 0,
+     "at": 0.0,
+     "g": 1.0
+    },
+    {
+     "k": "tambor",
+     "s": 0,
+     "at": 0.02,
+     "g": 0.9
+    }
+   ]
+  },
+  {
+   "vis": "pregunta",
+   "chip": "HOY",
+   "say": "Ahora, la pregunta incómoda. ¿Qué pasaría si mañana cayera otro?",
+   "mus": "menor",
+   "nivel": 0.6
+  },
+  {
+   "vis": "apophis",
+   "chip": "ASTEROIDE APOPHIS",
+   "say": "El trece de abril de dos mil veintinueve, el asteroide Apophis pasará a unos treinta y dos mil kilómetros de la Tierra. Más cerca que muchos satélites.",
+   "mus": "menor",
+   "nivel": 0.6,
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.6
+    }
+   ],
+   "cap": {
+    "n": 2,
+    "t": "APOPHIS, 2029"
+   }
+  },
+  {
+   "vis": "dart",
+   "chip": "MISIÓN DART · NASA",
+   "say": "Tranquilo: la NASA dice que no va a chocar. Y en dos mil veintidós estrelló una nave contra otro asteroide, y le cambió la órbita treinta y dos minutos.",
+   "mus": "mayor",
+   "nivel": 0.6,
+   "sfx": [
+    {
+     "k": "tambor",
+     "s": 1,
+     "at": 0.55,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "vis": "cierre",
+   "tipo": "cierre",
+   "chip": "PRÓXIMAMENTE",
+   "say": "Entonces, ¿sobreviviríamos? ¿Tú qué harías si supieras la fecha exacta?",
+   "mus": "mayor",
+   "nivel": 0.75
+  }
  ],
- "post":"¿Y si mañana cayera otro meteorito como el de Yucatán? Piloto de la serie «¿Y SI…?» de Impulso Real.",
- "hashtags":["#YSi","#Apophis","#Chicxulub","#ImpulsoReal"],
- "sources":["https://science.nasa.gov/solar-system/asteroids/apophis-facts/","https://www.smithsonianmag.com/smart-news/in-2022-nasa-intentionally-slammed-a-spacecraft-into-an-asteroid-new-images-reveal-the-collision-created-a-stadium-size-crater-180989955/","https://www.livescience.com/space/asteroids/science-history-dart-humanitys-first-ever-asteroid-deflection-mission-punches-a-space-rock-in-the-face-sept-26-2022"]}
+ "post": "¿Y si mañana cayera otro meteorito como el de Yucatán? Piloto de la serie «¿Y SI…?» de Impulso Real.",
+ "hashtags": [
+  "#YSi",
+  "#Apophis",
+  "#Chicxulub",
+  "#ImpulsoReal"
+ ],
+ "sources": [
+  "https://science.nasa.gov/solar-system/asteroids/apophis-facts/",
+  "https://www.smithsonianmag.com/smart-news/in-2022-nasa-intentionally-slammed-a-spacecraft-into-an-asteroid-new-images-reveal-the-collision-created-a-stadium-size-crater-180989955/",
+  "https://www.livescience.com/space/asteroids/science-history-dart-humanitys-first-ever-asteroid-deflection-mission-punches-a-space-rock-in-the-face-sept-26-2022"
+ ]
+}

@@ -23,13 +23,57 @@ function selva(c, w, h, col, seed, alto) { _s = seed; c.fillStyle = col; c.begin
   for (let k = 0; k < 14; k++) { const x = rnd() * w, y = h - alto * (0.9 + rnd() * 0.5); c.fillRect(x - 4, y, 8, h - y); for (let f = 0; f < 6; f++) { c.save(); c.translate(x, y); c.rotate(-1.2 + f * 0.48); c.beginPath(); c.ellipse(55, 0, 60, 9, 0, 0, 6.283); c.fill(); c.restore(); } } }
 function piramide(c, x, y, s, col) { c.fillStyle = col; for (let k = 0; k < 6; k++) c.fillRect(x - s * (1 - k * 0.15), y - (k + 1) * s * 0.17, s * 2 * (1 - k * 0.15), s * 0.17 + 1);
   c.fillRect(x - s * 0.16, y - s * 1.2, s * 0.32, s * 0.2); c.fillRect(x - s * 0.07, y - s * 1.02, s * 0.14, s * 1.02); }
-function lia(c, x, y, h, col, bufanda, t, mira = 1, viento = 1) {  // figura de pie, de espaldas, con bufanda al viento
-  c.save(); c.translate(x, y); c.scale(mira * h / 100, h / 100); c.fillStyle = col;
-  c.beginPath(); c.moveTo(-10, 0); c.lineTo(-8, -42); c.lineTo(-17, -46); c.quadraticCurveTo(-20, -78, 0, -80); c.quadraticCurveTo(20, -78, 17, -46); c.lineTo(8, -42); c.lineTo(10, 0); c.lineTo(3, 0); c.lineTo(0, -30); c.lineTo(-3, 0); c.fill();
-  c.beginPath(); c.arc(0, -90, 11, 0, 6.283); c.fill();
-  c.fillStyle = bufanda; c.beginPath(); c.moveTo(-9, -78); c.lineTo(9, -78); c.lineTo(9, -73); c.lineTo(-9, -73); c.fill();
-  c.beginPath(); c.moveTo(-6, -77); for (let k = 0; k <= 8; k++) c.lineTo(-6 - k * 7 * viento, -76 + Math.sin(t * 7 + k * 0.9) * (2 + k * 0.9) + k * 0.6); for (let k = 8; k >= 0; k--) c.lineTo(-6 - k * 7 * viento, -70 + Math.sin(t * 7 + k * 0.9) * (2 + k * 0.9) + k * 0.6); c.fill();
+function lia(c, x, y, h, col, bufanda, t, mira = 1, viento = 1, rim = null) {  // Lía de cuerpo entero (silueta anime con luz de contorno)
+  c.save(); c.translate(x, y); c.scale(mira * h / 100, h / 100);
+  const cuerpo = () => { c.beginPath(); c.moveTo(-6, 0); c.lineTo(-5.5, -36); c.lineTo(-12, -40); c.quadraticCurveTo(-15, -56, -11, -66); c.lineTo(-8, -71); c.lineTo(8, -71); c.lineTo(11, -66); c.quadraticCurveTo(15, -56, 12, -40); c.lineTo(5.5, -36); c.lineTo(6, 0); c.lineTo(2, 0); c.lineTo(0.5, -30); c.lineTo(-0.5, -30); c.lineTo(-2, 0); c.closePath();
+    // cabeza con pelo en picos (estilo anime)
+    c.moveTo(-9, -80); c.quadraticCurveTo(-10, -93, 0, -94); c.quadraticCurveTo(10, -93, 9, -80); c.lineTo(11, -74); c.lineTo(7, -77); c.lineTo(6, -72); c.lineTo(2, -76); c.lineTo(0, -72); c.lineTo(-3, -76); c.lineTo(-6, -71); c.lineTo(-8, -77); c.lineTo(-12, -73); c.closePath();
+    for (let k = 0; k < 4; k++) { const a = -0.9 + k * 0.5 + Math.sin(t * 3 + k) * 0.06 * viento; c.moveTo(-2 + k * 2, -92); c.lineTo(-2 + k * 2 + Math.cos(a - 1.57) * 9, -92 + Math.sin(a - 1.57) * 9); c.lineTo(1 + k * 2, -91); } };
+  if (rim) { c.save(); c.translate(-1.2, -0.6); c.fillStyle = rim; cuerpo(); c.fill(); c.restore(); }
+  c.fillStyle = col; cuerpo(); c.fill();
+  c.fillStyle = bufanda; c.beginPath(); c.moveTo(-8, -72); c.lineTo(8, -72); c.lineTo(8, -67); c.lineTo(-8, -67); c.fill();
+  c.beginPath(); c.moveTo(-6, -71); for (let k = 0; k <= 9; k++) c.lineTo(-6 - k * 7 * viento, -70 + Math.sin(t * 7 + k * 0.9) * (2 + k * 0.9) + k * 0.6); for (let k = 9; k >= 0; k--) c.lineTo(-6 - k * 7 * viento, -65 + Math.sin(t * 7 + k * 0.9) * (2 + k * 0.9) + k * 0.6); c.fill();
   c.restore(); }
+function liaCara(c, x, y, s, t, p, mira = 1, habla = 0) {  // primer plano anime: ojos grandes que reflejan el cielo
+  c.save(); c.translate(x, y); c.scale(mira * s / 1000, s / 1000);
+  const PELO = '#2b2758', PIEL = '#f2cdb8', SOMBRA = '#cf9e8e', sw = Math.sin(t * 2.2) * 10;
+  // pelo de atrás
+  c.fillStyle = PELO; c.beginPath(); c.moveTo(-250, -160); c.quadraticCurveTo(-300, 120, -230 + sw, 330); c.lineTo(-150, 210); c.lineTo(-120 + sw, 380); c.lineTo(-40, 240); c.lineTo(60, 260); c.lineTo(150 + sw, 380); c.lineTo(170, 220); c.lineTo(250 + sw, 320); c.quadraticCurveTo(300, 100, 250, -160); c.quadraticCurveTo(0, -420, -250, -160); c.fill();
+  // cuello, chamarra y bufanda
+  c.fillStyle = SOMBRA; c.fillRect(-55, 170, 110, 150); c.fillStyle = '#1c2340'; c.beginPath(); c.moveTo(-330, 520); c.quadraticCurveTo(-260, 300, -60, 290); c.lineTo(60, 290); c.quadraticCurveTo(260, 300, 330, 520); c.fill();
+  c.fillStyle = '#ff7a25'; c.beginPath(); c.moveTo(-150, 330); c.quadraticCurveTo(0, 250, 150, 330); c.lineTo(160, 400); c.quadraticCurveTo(0, 330, -160, 400); c.fill();
+  c.beginPath(); c.moveTo(110, 360); for (let k = 0; k <= 6; k++) c.lineTo(110 + k * 55, 380 + Math.sin(t * 6 + k) * (8 + k * 6)); for (let k = 6; k >= 0; k--) c.lineTo(110 + k * 55, 440 + Math.sin(t * 6 + k) * (8 + k * 6)); c.fill();
+  // cara
+  c.fillStyle = PIEL; c.beginPath(); c.moveTo(-190, -120); c.quadraticCurveTo(-200, 90, -110, 180); c.quadraticCurveTo(-40, 250, 0, 262); c.quadraticCurveTo(40, 250, 110, 180); c.quadraticCurveTo(200, 90, 190, -120); c.quadraticCurveTo(0, -260, -190, -120); c.fill();
+  c.fillStyle = SOMBRA; c.beginPath(); c.moveTo(60, -200); c.quadraticCurveTo(200, -130, 190, -120); c.quadraticCurveTo(200, 90, 110, 180); c.quadraticCurveTo(40, 250, 0, 262); c.quadraticCurveTo(110, 120, 120, -40); c.fill();
+  // rubor
+  c.strokeStyle = '#e8828a'; c.lineWidth = 5; for (const sx of [-1, 1]) for (let k = 0; k < 3; k++) { c.beginPath(); c.moveTo(sx * 95 + k * 14 - 20, 95); c.lineTo(sx * 95 + k * 14 - 10, 80); c.stroke(); }
+  // ojos grandes
+  const parp = (t % 4.3) < 0.12 ? 0.1 : 1;
+  for (const sx of [-1, 1]) { const ex = sx * 88, ey = 10; c.save(); c.translate(ex, ey); c.scale(1, parp);
+    c.fillStyle = '#fff'; c.beginPath(); c.moveTo(-62, 0); c.quadraticCurveTo(-50, -48, 4, -52); c.quadraticCurveTo(56, -50, 64, -6); c.quadraticCurveTo(40, 46, 0, 48); c.quadraticCurveTo(-46, 44, -62, 0); c.fill();
+    const ig = c.createLinearGradient(0, -55, 0, 55); ig.addColorStop(0, '#120a1e'); ig.addColorStop(0.55, p[1]); ig.addColorStop(1, p[3]);
+    c.fillStyle = ig; c.beginPath(); c.ellipse(6, 2, 38, 50, 0, 0, 6.283); c.fill(); c.fillStyle = '#0a0612'; c.beginPath(); c.ellipse(6, 4, 15, 22, 0, 0, 6.283); c.fill();
+    c.fillStyle = '#fff'; c.beginPath(); c.ellipse(-8, -18, 12, 15, 0, 0, 6.283); c.fill(); c.beginPath(); c.arc(22, 24, 6, 0, 6.283); c.fill();
+    c.strokeStyle = p[3]; c.lineWidth = 3; c.beginPath(); c.moveTo(-18 + (t * 9) % 40, 28); c.lineTo(-4 + (t * 9) % 40, 18); c.stroke();  // estela reflejada
+    c.strokeStyle = '#120a1e'; c.lineWidth = 12; c.lineCap = 'round'; c.beginPath(); c.moveTo(-66, 4); c.quadraticCurveTo(-52, -54, 6, -56); c.quadraticCurveTo(58, -54, 70, -12); c.stroke();
+    c.lineWidth = 6; c.beginPath(); c.moveTo(64, -12); c.lineTo(80, -26); c.stroke(); c.restore();
+    c.strokeStyle = PELO; c.lineWidth = 7; c.beginPath(); c.moveTo(ex - 50, -78); c.quadraticCurveTo(ex, -96 - (habla ? 4 : 0), ex + 50, -84); c.stroke(); }
+  c.strokeStyle = SOMBRA; c.lineWidth = 5; c.beginPath(); c.moveTo(4, 95); c.lineTo(12, 120); c.stroke();
+  c.strokeStyle = '#7a3a3a'; c.lineWidth = 5; c.beginPath(); c.moveTo(-26, 175); c.quadraticCurveTo(0, 180 + habla * 14, 24, 172); c.stroke();
+  // flequillo en picos con brillo
+  c.fillStyle = PELO; c.beginPath(); c.moveTo(-215, -40); c.quadraticCurveTo(-240, -300, 0, -300); c.quadraticCurveTo(240, -300, 215, -40);
+  const picos = [[180, -10], [150, -110], [120, 30], [70, -120], [30, -40], [-10, -130], [-50, -30], [-90, -120], [-130, 10], [-160, -100], [-200, 40]];
+  for (const [px, py] of picos) c.lineTo(px + Math.sin(t * 2.5 + px) * 4, py); c.fill();
+  c.beginPath(); c.moveTo(-205, -60); c.quadraticCurveTo(-245 + sw, 120, -190 + sw, 240); c.lineTo(-170, 40); c.fill(); c.beginPath(); c.moveTo(205, -60); c.quadraticCurveTo(245 + sw, 120, 190 + sw, 240); c.lineTo(170, 40); c.fill();
+  c.strokeStyle = '#6f6ab8'; c.lineWidth = 12; c.beginPath(); c.arc(0, -120, 160, Math.PI * 1.18, Math.PI * 1.42); c.stroke(); c.beginPath(); c.arc(0, -120, 160, Math.PI * 1.58, Math.PI * 1.82); c.stroke();
+  c.strokeStyle = p[3]; c.lineWidth = 4; c.globalAlpha = 0.45; c.beginPath(); c.moveTo(250, -160); c.quadraticCurveTo(300, 100, 250 + sw, 320); c.stroke(); c.beginPath(); c.arc(0, -40, 262, -1.45, -0.35); c.stroke(); c.globalAlpha = 1;
+  c.restore(); }
+function capCard(t, i, sc) { const cp = sc.cap; if (!cp) return; const k = (t - cuts[i]) / 3.2; if (k < 0 || k > 1) return; const a = ss(k / 0.15) * (1 - ss((k - 0.8) / 0.2));
+  g.save(); g.globalAlpha = a; g.fillStyle = 'rgba(0,0,0,.55)'; g.fillRect(0, BAR, W, H - 2 * BAR); g.textAlign = 'left';
+  g.font = '260px BB'; g.fillStyle = '#ff7a25'; g.fillText(String(cp.n).padStart(2, '0'), 150 + (1 - a) * -60, H * 0.62);
+  g.fillStyle = '#fff'; g.fillRect(470, H * 0.38, 6, 230); g.font = '600 30px MS'; g.fillText('CAPÍTULO ' + cp.n, 510, H * 0.44); g.font = '110px BB'; g.fillText(cp.t, 510, H * 0.56); g.restore(); }
+
 // textura de grano reutilizable
 const GRANO = capa(512, 512, (c, w, h) => { const d = c.createImageData(w, h); for (let k = 0; k < d.data.length; k += 4) { const v = Math.random() * 255; d.data[k] = d.data[k + 1] = d.data[k + 2] = v; d.data[k + 3] = 26; } c.putImageData(d, 0, 0); });
 function disco(x, y, r, c0, c1, glow) { const gr = g.createRadialGradient(x, y, r * 0.2, x, y, r * glow); gr.addColorStop(0, c1); gr.addColorStop(r / (r * glow), c1); gr.addColorStop(Math.min(0.99, r / (r * glow) + 0.02), c0 + 'cc'); gr.addColorStop(1, c0 + '00');
@@ -57,7 +101,7 @@ const ESTRELLAS = capa(W, H, (c, w, h) => { _s = 77; for (let k = 0; k < 900; k+
 const VIS = {
   selva(i, t, u) { const p = PAL.rojo, z = 1 + u * 0.06; cielo(p); g.save(); g.translate(W / 2, H / 2); g.scale(z, z); g.translate(-W / 2, -H / 2);
     disco(W * 0.62, H * 0.55, 330, p[2], p[3], 1.9); lluviaFuego(t, p, 46, 0.35, 160, 11);
-    g.drawImage(SELVA1, -200 - u * 60, H - BAR - 430); piramide(g, W * 0.36, H - BAR - 210, 200, '#1a0305'); lia(g, W * 0.36, H - BAR - 448, 46, '#120204', '#ff7a25', t, 1, 1);
+    g.drawImage(SELVA1, -200 - u * 60, H - BAR - 430); piramide(g, W * 0.36, H - BAR - 210, 200, '#1a0305'); lia(g, W * 0.36, H - BAR - 448, 46, '#120204', '#ff7a25', t, 1, 1, '#ffb08a');
     g.drawImage(SELVA2, -300 - u * 160, H - BAR - 360); g.restore();
     const a0 = tEsc(i, 1, 0.1); if (t > a0) { const k = cl((t - a0) / 2.2); g.save(); g.globalCompositeOperation = 'lighter'; const x = lerp(W * 1.1, W * 0.5, k), y = lerp(BAR - 80, H * 0.62, k);
       const gr = g.createLinearGradient(x, y, x + 520, y - 380); gr.addColorStop(0, '#fff'); gr.addColorStop(0.15, p[3]); gr.addColorStop(1, p[2] + '00'); g.strokeStyle = gr; g.lineWidth = 22; g.beginPath(); g.moveTo(x, y); g.lineTo(x + 520, y - 380); g.stroke();
@@ -71,8 +115,8 @@ const VIS = {
     g.save(); g.fillStyle = 'rgba(0,0,0,' + 0.55 * ss((t - tEsc(i, 1, 0.1)) / 0.6) + ')'; g.fillRect(0, 0, W, H); g.restore(); cifra('3 DE 4', 'ESPECIES DESAPARECIERON', W * 0.5, H * 0.46, ss((t - tEsc(i, 1, 0.2)) / 0.6), p[2]); },
   pregunta(i, t, u) { const p = PAL.noche; cielo(p); g.globalAlpha = 0.8 + 0.2 * Math.sin(t * 3); g.drawImage(ESTRELLAS, -u * 40, 0); g.globalAlpha = 1;
     const x = W * 0.68 - u * 90, y = H * 0.32; disco(x, y, 6, p[2], '#ffffff', 6);
-    g.drawImage(MONTE, -200 - u * 120, H - BAR - 520); lia(g, W * 0.18 + u * 30, H - BAR - 150, 230, '#020308', '#ff7a25', t, -1, 1.2);
-    g.save(); g.globalAlpha = ss((t - tEsc(i, 0, 0.35)) / 0.8); g.textAlign = 'center'; g.font = '150px BB'; g.fillStyle = '#fff'; g.shadowColor = p[2]; g.shadowBlur = 40; g.fillText('¿Y SI CAYERA OTRO?', W * 0.6, H * 0.52); g.restore(); },
+    g.drawImage(MONTE, -200 - u * 120, H - BAR - 520); liaCara(g, W * 0.25, H * 0.6, 820 + u * 70, t, p, 1, 0);
+    g.save(); g.globalAlpha = ss((t - tEsc(i, 0, 0.35)) / 0.8); g.textAlign = 'center'; g.font = '150px BB'; g.fillStyle = '#fff'; g.shadowColor = p[2]; g.shadowBlur = 40; g.fillText('¿Y SI CAYERA OTRO?', W * 0.68, H * 0.52); g.restore(); },
   apophis(i, t, u) { const p = PAL.teal; cielo(['#010609', '#03141c', '#052430']); g.drawImage(ESTRELLAS, 0, 0);
     const cx = W * 0.5, cy = H + 1330 - u * 40; g.save(); const gr = g.createRadialGradient(cx, cy, 1500, cx, cy, 1680); gr.addColorStop(0, p[1]); gr.addColorStop(0.92, p[2]); gr.addColorStop(1, p[2] + '00'); g.fillStyle = gr; g.beginPath(); g.arc(cx, cy, 1680, 0, 6.283); g.fill();
     g.fillStyle = '#031016'; g.beginPath(); g.arc(cx, cy, 1500, 0, 6.283); g.fill(); g.restore();
@@ -92,7 +136,7 @@ const VIS = {
     if (t >= hit && t < hit + 1.2) { const f = 1 - (t - hit) / 1.2; disco(mx, my, 40 + (1 - f) * 160, p[2], '#ffffff', 1.6); lineasVelocidad(t, f * 0.7, p[3]); }
     cifra('−32 MIN', 'CAMBIÓ LA ÓRBITA DE DIMORPHOS · 2022', W * 0.24, H * 0.42, ss((t - hit - 0.4) / 0.6), p[3]); },
   cierre(i, t, u) { const p = PAL.rojo, z = 1.06 - u * 0.06; cielo(p); g.save(); g.translate(W / 2, H / 2); g.scale(z, z); g.translate(-W / 2, -H / 2);
-    disco(W * 0.5, H * 0.5, 300, p[2], p[3], 2.0); lluviaFuego(t, p, 60, 0.35, 220, 23); g.drawImage(MONTE, -300, H - BAR - 640); lia(g, W * 0.5, H - BAR - 128, 120, '#0c0102', '#ff7a25', t, 1, 1.3); g.restore();
+    disco(W * 0.5, H * 0.5, 300, p[2], p[3], 2.0); lluviaFuego(t, p, 60, 0.35, 220, 23); g.drawImage(MONTE, -300, H - BAR - 640); lia(g, W * 0.5, H - BAR - 128, 175, '#0c0102', '#ff7a25', t, 1, 1.3, '#ffb08a'); g.restore();
     const a = ss((t - tEsc(i, 0, 0.2)) / 0.8); g.save(); g.globalAlpha = a; g.textAlign = 'center'; g.font = '190px BB'; g.fillStyle = '#fff'; g.shadowColor = '#000'; g.shadowBlur = 30; g.fillText('¿Y SI…?', W / 2, H * 0.36);
     g.font = '600 34px MS'; g.fillText((S.serie || 'CAE UN METEORITO').toUpperCase(), W / 2, H * 0.36 + 60); g.restore(); },
 };
@@ -111,7 +155,7 @@ function render(t) { t = Math.max(0, Math.min(total - 0.001, t)); const i = escA
   let neg = 0; for (let k = 1; k < cuts.length; k++) neg = Math.max(neg, 1 - ss(Math.abs(t - cuts[k]) / 0.16)); neg = Math.max(neg, 1 - ss(t / 0.6), 1 - ss((total - t) / 0.8));
   if (neg > 0) { g.fillStyle = `rgba(0,0,0,${neg})`; g.fillRect(0, 0, W, H); }
   g.fillStyle = '#000'; g.fillRect(0, 0, W, BAR); g.fillRect(0, H - BAR, W, BAR);
-  subtitulo(t, i);
+  capCard(t, i, sc); subtitulo(t, i);
   g.save(); g.font = '600 20px MS'; g.fillStyle = 'rgba(255,255,255,.55)'; g.fillText('IMPULSO REAL · ¿Y SI…?', 40, BAR - 18); g.textAlign = 'right'; g.fillText(sc.chip || 'RECREACIÓN ILUSTRATIVA', W - 40, BAR - 18); g.restore(); }
 window.render = render; window.frame = t => { render(t); return cv.toDataURL('image/jpeg', 0.9).split(',')[1]; };
 document.fonts.load('150px BB').then(() => document.fonts.load('600 30px MS')).then(() => { render(0.7); window.READY = true; });
