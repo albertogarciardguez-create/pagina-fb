@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1653413332691174",
+   "url": "https://www.facebook.com/325163200942174/videos/1653413332691174",
+   "programado": "2026-12-30 14:00",
+   "via": "windsor",
+   "fecha": "2026-12-30 06:45"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-30-sf4-messi-2026-numeros.mp4",
- "actualizado": "2026-12-30 06:38"
+ "actualizado": "2026-12-30 06:45",
+ "estado": "completo"
 }

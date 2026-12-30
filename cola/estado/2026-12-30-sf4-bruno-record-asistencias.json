@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1084632091315189",
+   "url": "https://www.facebook.com/325163200942174/videos/1084632091315189",
+   "programado": "2026-12-30 12:00",
+   "via": "windsor",
+   "fecha": "2026-12-30 06:45"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-30-sf4-bruno-record-asistencias.mp4",
- "actualizado": "2026-12-30 06:35"
+ "actualizado": "2026-12-30 06:45",
+ "estado": "completo"
 }
