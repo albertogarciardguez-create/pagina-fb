@@ -26,7 +26,7 @@ Impulso Real deja de ser una página de reflexión, fe y motivación con 2 reels
 | 12:30 | **Reel 1** · educativo, 25–45 s | Lo que Nadie te Explica, Así Funciona, Psicología Cotidiana, Mitos y Realidades | retención |
 | 15:30 | Imagen · economía o negocios (comparación, cifra oficial, «cuánto te cuesta») | Tu Dinero, El Negocio Detrás | guardados y comentarios |
 | 18:30 | **Reel 2** · investigación o explicación, 45–90 s (domingo: video largo) | El Negocio Detrás, Detrás de las Grandes Marcas, Tu Dinero | tiempo de reproducción |
-| 20:30 | **Reel 3** · historia humana o emotiva, 45–90 s (Edgardo con respaldo edge) | Historias que Dejan Huella | seguidores |
+| 20:30 | **Reel 3** · historia humana o emotiva, 45–90 s (Dylan Arony con respaldo edge) | Historias que Dejan Huella | seguidores |
 
 - Antes las publicaciones eran a las 12:00 y 20:00; ahora pasan a 12:30 y 20:30. Instagram y TikTok van a la misma hora que Facebook. YouTube Shorts y TikTok solo llevan los reels; las imágenes van con `"redes": ["facebook"]`.
 - Las 6 piezas del día no pueden repetir tema ni competir entre sí. La noticia de las 07:30 puede tener su explicación a las 18:30, pero con otro ángulo.

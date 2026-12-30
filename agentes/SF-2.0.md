@@ -82,4 +82,4 @@ Materiales en `agentes/sf-control/focus-groups.md`. El agente no puede reclutar 
 
 ## Lo que sigue igual
 
-Plantilla 2D «personas» para los reels, juegos semanales con su escena, voces (edge Jorge; Edgardo con respaldo en la estrella L-M-V), lista de retención, reglas de textos de YouTube, `cola/` + push a `main`, link de descarga y textos de TikTok/Shorts en el mensaje final.
+Plantilla 2D «personas» para los reels, juegos semanales con su escena, voces (edge Jorge; Dylan Arony con respaldo en la estrella L-M-V), lista de retención, reglas de textos de YouTube, `cola/` + push a `main`, link de descarga y textos de TikTok/Shorts en el mensaje final.

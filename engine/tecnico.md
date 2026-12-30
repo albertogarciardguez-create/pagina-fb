@@ -5,7 +5,7 @@ Línea **adicional** de Señor Fútbol e Impulso Real pedida por Alberto el 24 d
 ## Arquitectura (por qué así)
 - **Three.js r149** (ya está en `engine/vendor/three.min.js`, licencia MIT) dentro de `engine/tecnico.html`, renderizado cuadro por cuadro con Playwright por `engine/build_diorama.py` (`"plantilla": "tecnico"`). Voz, alineación de frases, subtítulos, música, efectos, portada (`gancho`) y MP4 salen del mismo flujo que los demás reels.
 - Se descartaron Blender y Remotion porque no están instalados en la nube ni en GitHub Actions y no añaden nada que este flujo no haga. React Three Fiber tampoco: es Three.js con otra envoltura.
-- Costo: **$0** en render (≈ 0.3 s por cuadro en la nube; 66 s de video ≈ 10 min). La voz final usa ElevenLabs (Edgardo) en GitHub con respaldo edge; cuenta para el tope de 45 videos al mes.
+- Costo: **$0** en render (≈ 0.3 s por cuadro en la nube; 66 s de video ≈ 10 min). La voz final usa ElevenLabs (Dylan Arony) en GitHub con respaldo edge; cuenta para el tope de 45 videos al mes.
 - Todo es función del tiempo: cualquier cuadro se puede renderizar suelto para revisar.
 
 ## Estilo (lo que la hace distinta)
