@@ -1,0 +1,177 @@
+{
+ "id": "muestra-cabrita-3-impostor",
+ "tema": "psicología",
+ "titulo": "EL SÍNDROME DEL IMPOSTOR",
+ "filas": [
+  {
+   "alto": 1,
+   "paneles": [
+    {
+     "personajes": [
+      {
+       "k": "cabra",
+       "x": 0.3,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "feliz",
+       "brazos": "celebra",
+       "mira": 1,
+       "tono": "cafe",
+       "acc": [
+        "banda"
+       ]
+      },
+      {
+       "k": "cabra",
+       "x": 0.73,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "sorpresa",
+       "mira": -1,
+       "tono": "blanca",
+       "acc": [
+        "campana"
+       ]
+      }
+     ],
+     "globos": [
+      {
+       "t": "¡Eres la mejor de tu equipo!",
+       "x": 0.5,
+       "y": 0.15,
+       "w": 0.86,
+       "de": 0,
+       "tam": 40
+      }
+     ]
+    },
+    {
+     "personajes": [
+      {
+       "k": "cabra",
+       "x": 0.28,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "plano",
+       "mira": 1,
+       "tono": "cafe",
+       "acc": [
+        "banda"
+       ]
+      },
+      {
+       "k": "cabra",
+       "x": 0.72,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "plano",
+       "mira": -1,
+       "tono": "blanca",
+       "acc": [
+        "campana"
+       ]
+      }
+     ],
+     "globos": [
+      {
+       "t": "Eso diría alguien que no sabe que soy un fraude.",
+       "x": 0.5,
+       "y": 0.16,
+       "w": 0.88,
+       "de": 1,
+       "tam": 38
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "alto": 1,
+   "paneles": [
+    {
+     "personajes": [
+      {
+       "k": "cabra",
+       "x": 0.3,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "feliz",
+       "brazos": "hombros",
+       "mira": 1,
+       "tono": "cafe",
+       "acc": [
+        "banda"
+       ]
+      },
+      {
+       "k": "cabra",
+       "x": 0.73,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "plano",
+       "mira": -1,
+       "tono": "blanca",
+       "acc": [
+        "campana"
+       ]
+      }
+     ],
+     "globos": [
+      {
+       "t": "Te lo digo porque te conozco.",
+       "x": 0.5,
+       "y": 0.15,
+       "w": 0.86,
+       "de": 0,
+       "tam": 40
+      }
+     ]
+    },
+    {
+     "personajes": [
+      {
+       "k": "cabra",
+       "x": 0.28,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "sorpresa",
+       "mira": 1,
+       "tono": "cafe",
+       "acc": [
+        "banda"
+       ]
+      },
+      {
+       "k": "cabra",
+       "x": 0.72,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "harto",
+       "mira": -1,
+       "tono": "blanca",
+       "acc": [
+        "campana"
+       ]
+      }
+     ],
+     "globos": [
+      {
+       "t": "Entonces tú también eres un fraude.",
+       "x": 0.5,
+       "y": 0.15,
+       "w": 0.88,
+       "de": 1,
+       "tam": 40
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "post": "El síndrome del impostor: cuando te elogian, en lugar de creerlo, desconfías de quien te elogia.\n\n¿Te ha pasado?",
+ "hashtags": [
+  "#Psicología",
+  "#Humor",
+  "#ImpulsoReal"
+ ]
+}

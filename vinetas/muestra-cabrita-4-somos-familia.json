@@ -1,0 +1,109 @@
+{
+ "id": "muestra-cabrita-4-somos-familia",
+ "tema": "trabajo",
+ "titulo": "LA JUNTA DE FIN DE AÑO",
+ "filas": [
+  {
+   "alto": 1,
+   "paneles": [
+    {
+     "personajes": [
+      {
+       "k": "cabra",
+       "x": 0.27,
+       "y": 0.93,
+       "esc": 0.95,
+       "cara": "feliz",
+       "brazos": "arriba",
+       "mira": 1,
+       "tono": "gris",
+       "acc": [
+        "corbata",
+        "lentes"
+       ]
+      },
+      {
+       "k": "cabra",
+       "x": 0.74,
+       "y": 0.93,
+       "esc": 0.95,
+       "cara": "plano",
+       "mira": -1,
+       "tono": "blanca",
+       "acc": [
+        "campana",
+        "cafe"
+       ]
+      }
+     ],
+     "globos": [
+      {
+       "t": "Recuerden: en esta empresa somos una familia.",
+       "x": 0.38,
+       "y": 0.17,
+       "w": 0.6,
+       "de": 0,
+       "tam": 46
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "alto": 1.05,
+   "paneles": [
+    {
+     "ancho": 1,
+     "personajes": [
+      {
+       "k": "cabra",
+       "x": 0.5,
+       "y": 0.93,
+       "esc": 0.8,
+       "cara": "plano",
+       "tono": "blanca",
+       "acc": [
+        "campana",
+        "cafe"
+       ]
+      }
+     ]
+    },
+    {
+     "ancho": 1.15,
+     "personajes": [
+      {
+       "k": "cabra",
+       "x": 0.5,
+       "y": 0.93,
+       "esc": 0.8,
+       "cara": "harto",
+       "mira": -1,
+       "tono": "blanca",
+       "acc": [
+        "campana",
+        "cafe"
+       ]
+      }
+     ],
+     "globos": [
+      {
+       "t": "Con razón nadie habla de dinero en la mesa.",
+       "x": 0.5,
+       "y": 0.16,
+       "w": 0.86,
+       "de": 0,
+       "tam": 44
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "post": "«Aquí somos una familia». La Cabrita ya entendió por qué el aguinaldo nunca se platica en la cena.\n\n¿Te lo han dicho en tu trabajo?",
+ "hashtags": [
+  "#Trabajo",
+  "#Humor",
+  "#ImpulsoReal"
+ ]
+}

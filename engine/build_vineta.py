@@ -1,22 +1,24 @@
 #!/usr/bin/env python3
-"""Viñetas de Don Nopal (Impulso Real): imagen 1080×1350 con 1–4 cuadros, globos y remate irónico. $0, sin IA de imagen.
+"""Viñetas de La Cabrita (Impulso Real): imagen 1080×1350 con 1–4 cuadros, globos y remate irónico. $0, sin IA de imagen.
 
   python3 engine/build_vineta.py vinetas/<id>.json      # salida/<id>/<id>.jpg + post.txt
 
-Personajes originales (29 dic 2026, pedido de Alberto): Don Nopal (nopal en maceta de barro: no se puede mover,
-sarcástico y estoico a su pesar) y La Tuna (tuna optimista, coach de superación personal). Ningún parecido con
-personajes de otras tiras: nada de pollos, notas adhesivas ni firmas imitadas.
+Personaje original (30 dic 2026, pedido de Alberto: «cambia los personajes por una cabrita»): La Cabrita
+(k "cabra", tono "blanca", acc ["campana"]: cencerro naranja), sarcástica y estoica a su pesar; los demás papeles
+los hacen cabras de otro tono: coach "cafe" con acc ["banda"], jefe "gris" con ["corbata", "lentes"].
+Ningún parecido con personajes de otras tiras: nada de pollos, notas adhesivas ni firmas imitadas.
+(Don Nopal y La Tuna, del 29 dic, quedan en la plantilla solo como respaldo.)
 
 Esquema (vinetas/<id>.json):
-  {"id": "...", "titulo": "LA DICOTOMÍA DEL CONTROL" (opcional, caja arriba), "tamTitulo": 64, "pie": "Don Nopal",
+  {"id": "...", "titulo": "LA DICOTOMÍA DEL CONTROL" (opcional, caja arriba), "tamTitulo": 64, "pie": "La Cabrita",
    "filas": [{"alto": 1, "paneles": [{"ancho": 1, "fondo": "#FFFDF7", "piso": 0.93 | false,
-       "personajes": [{"k": "nopal" | "tuna", "x": 0–1, "y": 0–1 (apoyo), "esc": 1, "mira": -1 | 0 | 1,
+       "personajes": [{"k": "cabra" | "nopal" | "tuna", "tono": blanca | cafe | gris | negra, "x": 0–1, "y": 0–1 (apoyo), "esc": 1, "mira": -1 | 0 | 1,
                        "cara": plano | harto | feliz | sorpresa | triste | dormido,
                        "brazos": abajo | arriba | celebra | cruzados | senala | hombros, "inclina": -1…1 (solo nopal),
-                       "acc": ["corbata", "lentes", "cafe" (nopal) | "banda", "silbato", "corbata" (tuna)]}],
+                       "acc": ["campana", "banda", "corbata", "lentes", "cafe"]}],
        "globos": [{"t": "texto", "x", "y" (centro, 0–1), "w" (0–1), "de": índice del personaje | "a": [x, y], "tipo": habla | piensa, "tam": 46}],
        "textos": [{"t": "__Paso 1:__ texto *naranja*", "x", "y", "w", "tam", "al": left | center}],
-       "props": [{"k": escritorio {t, laptop} | despertador {suena} | cama | letrero {t, w, h, tam} | calendario {mes, dia}, "x", "y", "esc"}]}]}],
+       "props": [{"k": escritorio {t, laptop} | despertador {suena} | cama | letrero {t, w, h, tam} | calendario {mes, dia} | cobija {w, h} (con "frente": true se dibuja encima del personaje), "x", "y", "esc"}]}]}],
    "post": "...", "hashtags": [...], "tema": "estoicos | superación | psicología | trabajo | vida diaria"}
 Texto: __subrayado__ y *naranja*. Coordenadas relativas al cuadro. Una idea por viñeta; el remate en el último cuadro.
 """

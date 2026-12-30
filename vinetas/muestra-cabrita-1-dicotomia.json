@@ -1,0 +1,164 @@
+{
+ "id": "muestra-cabrita-1-dicotomia",
+ "tema": "estoicos",
+ "titulo": "LA DICOTOMÍA DEL CONTROL",
+ "filas": [
+  {
+   "alto": 1,
+   "paneles": [
+    {
+     "personajes": [
+      {
+       "k": "cabra",
+       "x": 0.27,
+       "y": 0.93,
+       "esc": 0.95,
+       "cara": "feliz",
+       "brazos": "arriba",
+       "mira": 1,
+       "tono": "cafe",
+       "acc": [
+        "banda"
+       ]
+      },
+      {
+       "k": "cabra",
+       "x": 0.73,
+       "y": 0.93,
+       "esc": 0.95,
+       "cara": "plano",
+       "mira": -1,
+       "tono": "blanca",
+       "acc": [
+        "campana"
+       ]
+      }
+     ],
+     "globos": [
+      {
+       "t": "¡Epicteto dice que solo te preocupes por lo que depende de ti!",
+       "x": 0.34,
+       "y": 0.17,
+       "w": 0.6,
+       "de": 0,
+       "tam": 44
+      },
+      {
+       "t": "Perfecto.",
+       "x": 0.83,
+       "y": 0.2,
+       "w": 0.28,
+       "de": 1,
+       "tam": 46
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "alto": 1.05,
+   "paneles": [
+    {
+     "personajes": [
+      {
+       "k": "cabra",
+       "x": 0.3,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "feliz",
+       "brazos": "hombros",
+       "mira": 1,
+       "tono": "cafe",
+       "acc": [
+        "banda"
+       ]
+      },
+      {
+       "k": "cabra",
+       "x": 0.72,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "plano",
+       "mira": -1,
+       "tono": "blanca",
+       "acc": [
+        "campana"
+       ]
+      }
+     ],
+     "globos": [
+      {
+       "t": "¿Y qué depende de ti?",
+       "x": 0.36,
+       "y": 0.13,
+       "w": 0.66,
+       "de": 0,
+       "tam": 40
+      },
+      {
+       "t": "Mi actitud.",
+       "x": 0.66,
+       "y": 0.36,
+       "w": 0.56,
+       "de": 1,
+       "tam": 40
+      }
+     ]
+    },
+    {
+     "personajes": [
+      {
+       "k": "cabra",
+       "x": 0.3,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "plano",
+       "mira": 1,
+       "tono": "cafe",
+       "acc": [
+        "banda"
+       ]
+      },
+      {
+       "k": "cabra",
+       "x": 0.72,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "harto",
+       "brazos": "hombros",
+       "mira": -1,
+       "tono": "blanca",
+       "acc": [
+        "campana"
+       ]
+      }
+     ],
+     "globos": [
+      {
+       "t": "¿Y cómo va?",
+       "x": 0.34,
+       "y": 0.13,
+       "w": 0.56,
+       "de": 0,
+       "tam": 40
+      },
+      {
+       "t": "Fuera de control.",
+       "x": 0.62,
+       "y": 0.36,
+       "w": 0.66,
+       "de": 1,
+       "tam": 40
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "post": "Epicteto separaba lo que depende de nosotros de lo que no (Enquiridión, 1). La Cabrita lo entendió… a medias.\n\n¿A ti qué te cuesta más soltar?",
+ "hashtags": [
+  "#Estoicismo",
+  "#Humor",
+  "#ImpulsoReal"
+ ]
+}

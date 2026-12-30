@@ -1,0 +1,65 @@
+{
+ "id": "muestra-cabrita-2-rutina-5am",
+ "tema": "superación personal",
+ "titulo": "MI RUTINA DE LAS 5 A. M.",
+ "filas": [
+  {
+   "alto": 1,
+   "paneles": [
+    {
+     "textos": [
+      {
+       "t": "__5:00__ Despertar con propósito.\n\n__5:01__ Apagar la alarma con propósito.\n\n__7:48__ Correr con propósito.\n\n*(al trabajo)*",
+       "x": 0.07,
+       "y": 0.07,
+       "w": 0.55,
+       "tam": 56
+      }
+     ],
+     "props": [
+      {
+       "k": "cama",
+       "x": 0.7,
+       "y": 0.95,
+       "esc": 0.95
+      },
+      {
+       "k": "despertador",
+       "x": 0.88,
+       "y": 0.42,
+       "esc": 1.0,
+       "suena": true
+      },
+      {
+       "k": "cobija",
+       "x": 0.7,
+       "y": 0.905,
+       "w": 0.5,
+       "h": 0.12,
+       "frente": true
+      }
+     ],
+     "personajes": [
+      {
+       "k": "cabra",
+       "x": 0.62,
+       "y": 0.9,
+       "esc": 0.85,
+       "cara": "dormido",
+       "tono": "blanca",
+       "acc": [
+        "campana"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "post": "Todos tenemos una rutina de las 5 de la mañana. Algunos la cumplimos a las 7:48.\n\n¿Tú a qué hora te levantas de verdad?",
+ "hashtags": [
+  "#Humor",
+  "#Productividad",
+  "#ImpulsoReal"
+ ]
+}
