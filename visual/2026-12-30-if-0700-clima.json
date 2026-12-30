@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-30-if-0700-clima",
+ "plantilla": "clima",
+ "segmento": "07:00 El Clima de Hoy",
+ "seccion": "El Clima de Hoy",
+ "lugar": "Juárez–El Paso",
+ "clima": {
+  "cielo": "amanecer",
+  "etiqueta": "Miércoles 30 de diciembre · pronóstico",
+  "ciudad": "Ciudad Juárez",
+  "temp": 17,
+  "estado": "Máxima de hoy · más nubes por la tarde",
+  "max": 17,
+  "min": 4,
+  "f": true,
+  "alerta": {
+   "titulo": "Aviso preventivo",
+   "t": "Por bajas temperaturas, del 29 al 31 de diciembre.",
+   "fuente": "Protección Civil Municipal de Juárez"
+  }
+ },
+ "titulo": "Miércoles de 4 °C al amanecer y <em>17 °C</em> de máxima",
+ "fuente": "Fuente: Protección Civil Juárez · NWS El Paso",
+ "actualizado": "30 dic · 6:05 a. m.",
+ "post": "Miércoles de 4 °C al amanecer y 17 °C de máxima\n\nProtección Civil Municipal de Juárez pronostica para hoy, miércoles 30 de diciembre, una mínima de 4 °C y una máxima de 17 °C, con un aumento gradual de la nubosidad. Del lado de El Paso, el Servicio Meteorológico Nacional de EUA (NWS) prevé una máxima cercana a 16 °C, cielo soleado y viento ligero del oeste; a las 12:51 a. m. el aeropuerto de El Paso marcaba 3 °C.\n\nSigue vigente el aviso preventivo por bajas temperaturas que Protección Civil emitió para el 29, 30 y 31 de diciembre. Recomienda abrigarse, evitar cambios bruscos de temperatura, cuidar a niñas, niños y personas mayores, usar calentones con seguridad, ventilar la casa y no usar anafres ni braseros en espacios cerrados por el riesgo de intoxicación por monóxido de carbono.\n\nPara el fin de semana, el NWS anticipa lluvias y rachas de viento el sábado.\n\n¿Ya revisaste que tu calentón esté en buen estado?\n\nFuentes:\nProtección Civil Municipal, vía Notiregión (29 dic): https://www.notiregion.com/2026/12/29/emite-proteccion-civil-aviso-preventivo-por-bajas-temperaturas-en-ciudad-juarez-2/\nNWS El Paso, pronóstico: https://forecast.weather.gov/MapClick.php?lat=31.8589&lon=-106.4405&FcstType=text&unit=1&lg=en",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#ClimaJuárez",
+  "#CiudadJuárez",
+  "#ElPaso"
+ ],
+ "sources": [
+  "https://www.notiregion.com/2026/12/29/emite-proteccion-civil-aviso-preventivo-por-bajas-temperaturas-en-ciudad-juarez-2/",
+  "https://forecast.weather.gov/MapClick.php?lat=31.8589&lon=-106.4405&FcstType=text&unit=1&lg=en"
+ ],
+ "puntaje": {
+  "veracidad": 22,
+  "diseno": 17,
+  "originalidad": 12,
+  "relevancia": 15,
+  "titular": 9,
+  "interaccion": 6,
+  "marca": 5,
+  "total": 86
+ }
+}

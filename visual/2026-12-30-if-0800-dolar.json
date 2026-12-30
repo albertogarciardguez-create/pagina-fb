@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-30-if-0800-dolar",
+ "plantilla": "servicio",
+ "segmento": "08:00 Así Amanece el Dólar",
+ "seccion": "Así Amanece el Dólar",
+ "lugar": "México",
+ "titulo": "El peso abre <em>a la baja</em>; FIX del martes, $19.89",
+ "bajada": "Cotizaciones de la madrugada; en bancos el dólar se vende arriba de $20.",
+ "indicadores": [
+  {
+   "t": "FIX Banxico · martes 29 dic",
+   "v": "$19.89"
+  },
+  {
+   "t": "Interbancario · madrugada (Tribuna)",
+   "v": "$19.95",
+   "nota": "↑ 0.33 %",
+   "color": "rojo"
+  },
+  {
+   "t": "Venta en ventanilla · BBVA",
+   "v": "$20.19"
+  },
+  {
+   "t": "Venta en ventanilla · Banamex",
+   "v": "$20.42"
+  },
+  {
+   "t": "Venta en ventanilla · Banorte",
+   "v": "$20.80"
+  }
+ ],
+ "actualizado": "30 dic · madrugada",
+ "fuente": "Fuentes: Banxico vía Tribuna · N+",
+ "post": "El peso abre a la baja; FIX del martes, $19.89\n\nEl peso empieza el miércoles 30 de diciembre con ligera debilidad. En la madrugada, Tribuna reportaba el dólar en 19.9460 pesos en el mercado interbancario, 0.33 % arriba del cierre previo de 19.88. N+ reportaba 19.9031 pesos, una depreciación del peso de 0.17 %. Las dos cotizaciones son de la madrugada y pueden cambiar al abrir los mercados.\n\nReferencia oficial: el FIX que el Banco de México fijó el martes 29 de diciembre fue de 19.8885 pesos; es el que se usa hoy para pagos en dólares. El FIX de hoy se publica después del mediodía.\n\nEn ventanilla, el dólar se vende arriba de 20 pesos: BBVA México 20.19, Banamex 20.42 y Banorte 20.80, según la tabla de Tribuna. A la compra, de 18.80 a 19.31 según el banco.\n\nSi vas a cambiar dólares en Juárez, compara antes: entre la compra y la venta puede haber más de un peso de diferencia.\n\n¿Dónde te conviene más cambiar tus dólares?\n\nFuentes:\nTribuna, tipo de cambio del 30 de diciembre: https://tribuna.com.mx/politica-y-economia/2026/12/30/precio-del-dolar-hoy-miercoles-30-de-diciembre-de-2026-cual-es-el-tipo-de-cambio-en-mexico_740805/\nN+, tipo de cambio del 30 de diciembre: https://www.nmas.com.mx/economia/dolar/peso-vuelve-a-caer-asi-es-el-tipo-de-cambio-frente-al-dolar-este-miercoles-30-diciembre-2026/",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#Dólar",
+  "#TipoDeCambio",
+  "#CiudadJuárez"
+ ],
+ "sources": [
+  "https://tribuna.com.mx/politica-y-economia/2026/12/30/precio-del-dolar-hoy-miercoles-30-de-diciembre-de-2026-cual-es-el-tipo-de-cambio-en-mexico_740805/",
+  "https://www.nmas.com.mx/economia/dolar/peso-vuelve-a-caer-asi-es-el-tipo-de-cambio-frente-al-dolar-este-miercoles-30-diciembre-2026/"
+ ],
+ "puntaje": {
+  "veracidad": 22,
+  "diseno": 17,
+  "originalidad": 12,
+  "relevancia": 15,
+  "titular": 9,
+  "interaccion": 7,
+  "marca": 5,
+  "total": 87
+ }
+}
