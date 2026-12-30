@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "2233250604221255",
+   "url": "https://www.facebook.com/325163200942174/videos/2233250604221255",
+   "programado": "2026-12-30 17:30",
+   "via": "windsor",
+   "fecha": "2026-12-30 15:50"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-30-sf4-villa-liverpool-remontada.mp4",
- "actualizado": "2026-12-30 15:45"
+ "actualizado": "2026-12-30 15:50",
+ "estado": "completo"
 }
