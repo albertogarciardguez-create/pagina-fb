@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-29-sf-serie-2000-debate-refuerzos",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-29-sf-serie-2000-debate-refuerzos.json",
+ "hora": "2026-12-29 20:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF Series · El Debate (imagen)",
+ "serie": "El Debate",
+ "tema": "¿Mejor refuerzo del Clausura 2027 hasta hoy? Araujo (Rayados), Ramón Juárez (Atlas), Barrios (FC Juárez)",
+ "objetivo": "interacción",
+ "calidad": {
+  "total": 86,
+  "gancho": 17,
+  "actualidad": 16,
+  "exactitud": 15,
+  "valor_informativo": 13,
+  "conversacion": 10,
+  "visual": 9,
+  "monetizable": 6
+ },
+ "costo": "$0"
+}

@@ -13,6 +13,15 @@ Plantillas ("plantilla"):
   destacado                         {nombre, equipo, c, stats [{n, l}] (máx. 3), oficial: true|false, partido}
   comparativa                       {l {t, c}, r {t, c}, filas [{label, l, r, mejor: "l"|"r"}] (máx. 5), titulo}
   agenda                            {fecha, items [{h, partido, liga}] (máx. 7)}
+  — Series de Señor Fútbol (29 dic 2026, agentes/SF-SERIES.md) —
+  debate                            {pregunta (<em>), opciones [{t, arg, c}] (2–3; arg = argumento con dato verificado)}
+  sentencia                         {frase (<em>; opinión editorial), contexto (hechos verificados)}   sello OPINIÓN automático
+  var                               {partido, minuto, jugada, decision, regla (texto de la regla IFAB), veredicto (opinión)}
+  portada                           {fecha, principal {titulo (<em>), bajada}, secundarias [{tag, t}] (máx. 4)}
+  humor                             {arriba, abajo (<em>), contexto (el hecho real, verificado)}       sin burlas a personas
+  once_aficion = alineacion con etiqueta «EL ONCE DE LA AFICIÓN» (lineas, formacion, equipo = "SEÑOR FÚTBOL", dt opcional)
+  etiqueta (opcional) cambia la etiqueta blanca (p. ej. «MARCADOR FINAL», «CARA A CARA», «MERCADO CALIENTE»).
+  sello (opcional, cualquier plantilla): "CONFIRMADO" | "RUMOR" | "OPINIÓN" → sello arriba a la derecha.
 Comunes: id, liga (chip), fuente (obligatoria si hay datos), actualizado ("26 dic · 1:45 p. m."), post, hashtags, sources.
 Identidad SF: negro #0B0D10, verde lima #C4F52B, blanco cálido #F2F1EB, rojo #FF3B30 solo para ÚLTIMA HORA/EN VIVO.
 Bebas Neue en titulares y números; Montserrat/Inter en textos. Colores de los clubes solo como barras o bloques: nunca escudos ni logos.
@@ -25,7 +34,9 @@ W, H, M = 1080, 1350, 64
 NEG, LIMA, BL, ROJO, GRIS, PANEL = "#0B0D10", "#C4F52B", "#F2F1EB", "#FF3B30", "#8C929C", "#161A20"
 FT = {"bb": "BebasNeue-Regular.ttf", "xb": "Montserrat-ExtraBold.ttf", "b": "Montserrat-SemiBold.ttf", "i": "Inter-Regular.otf", "is": "Inter-SemiBold.otf"}
 ETQ = {"resultado": "RESULTADO FINAL", "medio_tiempo": "MEDIO TIEMPO", "gol": "¡GOL!", "ultima": "ÚLTIMA HORA", "fichaje": "FICHAJE",
-       "alineacion": "ALINEACIÓN OFICIAL", "tabla": "TABLA", "destacado": "JUGADOR DESTACADO", "comparativa": "CARA A CARA", "agenda": "AGENDA DEL DÍA"}
+       "alineacion": "ALINEACIÓN OFICIAL", "tabla": "TABLA", "destacado": "JUGADOR DESTACADO", "comparativa": "CARA A CARA", "agenda": "AGENDA DEL DÍA",
+       "debate": "EL DEBATE", "sentencia": "LA SENTENCIA DEL DÍA", "var": "EL VAR DE SEÑOR FÚTBOL", "portada": "LA PORTADA DEL DÍA",
+       "humor": "HUMOR DE LA JORNADA", "once_aficion": "EL ONCE DE LA AFICIÓN"}
 
 
 def F(k, s):
@@ -166,7 +177,7 @@ def alineacion(im, d, h):
     x0, y0, x1, y1 = M, 300, W - M, 1170
     d.rounded_rectangle([x0, y0, x1, y1], 24, fill="#12351F"); d.rounded_rectangle([x0, y0, x1, y1], 24, outline=(255, 255, 255), width=3)
     d.line([(x0, y0 + 40), (x1, y0 + 40)], fill=(255, 255, 255, 60), width=1)
-    d.rectangle([W / 2 - 200, y1 - 150, W / 2 + 200, y1], outline=(255, 255, 255), width=3); d.ellipse([W / 2 - 110, y0 - 110, W / 2 + 110, y0 + 110], outline=(255, 255, 255), width=3)
+    d.rectangle([W / 2 - 200, y1 - 150, W / 2 + 200, y1], outline=(255, 255, 255), width=3); ym = (y0 + y1) / 2; d.line([(x0, ym), (x1, ym)], fill=(255, 255, 255), width=2); d.ellipse([W / 2 - 100, ym - 100, W / 2 + 100, ym + 100], outline=(255, 255, 255), width=3)
     ls = h["lineas"]; n = len(ls); c = h.get("c", LIMA)
     for k, ln in enumerate(ls):
         y = y1 - 90 - k * (y1 - y0 - 160) / max(1, n - 1)
@@ -174,9 +185,9 @@ def alineacion(im, d, h):
             x = x0 + (x1 - x0) * (j + 1) / (len(ln) + 1)
             d.ellipse([x - 30, y - 30, x + 30, y + 30], fill=c, outline=NEG, width=4)
             ctext(d, nom, x, y + 56, fit(d, nom, "xb", 26, (x1 - x0) / (len(ln) + 1) - 6), BL)
-    d.text((M, 250), f"{h['equipo']} · {h.get('formacion', '')}", font=F("bb", 56), fill=BL, anchor="lm")
+    d.text((M, 262), f"{h['equipo']} · {h.get('formacion', '')}", font=F("bb", 50), fill=BL, anchor="lm")
     if h.get("dt"):
-        d.text((W - M, 250), "DT: " + h["dt"], font=F("is", 28), fill=GRIS, anchor="rm")
+        d.text((W - M, 262), "DT: " + h["dt"], font=F("is", 28), fill=GRIS, anchor="rm")
 
 
 def tabla(im, d, h):
@@ -235,14 +246,101 @@ def agenda(im, d, h):
     d.text((M, y + 14), "Hora de Ciudad Juárez", font=F("is", 26), fill=GRIS)
 
 
+def bloque_texto(d, s, x, y, f, c, maxw, maxl=4, lh=None):
+    lh = lh or int(f.size * 1.4)
+    for ln in envolver(d, s, f, maxw)[:maxl]:
+        d.text((x, y), ln, font=f, fill=c); y += lh
+    return y
+
+
+def debate(im, d, h):
+    y = titular(d, h["pregunta"], M, 270, W - 2 * M, 104, 60, 3) + 30
+    ops = h["opciones"][:3]; n = len(ops); alto = (H - 150 - y - 20 * (n - 1)) / n; alto = min(alto, 280)
+    for k, o in enumerate(ops):
+        c = o.get("c", LIMA); y1 = y + alto
+        d.rounded_rectangle([M, y, W - M, y1], 22, fill=PANEL); d.rounded_rectangle([M, y, M + 16, y1], 8, fill=c)
+        letra = "ABC"[k]; d.ellipse([M + 44, y + 30, M + 124, y + 110], fill=c); ctext(d, letra, M + 84, y + 72, F("bb", 64), NEG)
+        d.text((M + 150, y + 70), o["t"], font=fit(d, o["t"], "bb", 66, W - 2 * M - 190), fill=BL, anchor="lm")
+        if o.get("arg"):
+            bloque_texto(d, o["arg"], M + 150, y + 112, F("is", 28), GRIS, W - 2 * M - 190, max(1, int((alto - 118) // 38)), 38)
+        y = y1 + 20
+
+
+def sentencia(im, d, h):
+    d.text((M - 6, 250), "\u201c", font=F("bb", 260), fill=LIMA)
+    y = titular(d, h["frase"], M, 470, W - 2 * M, 120, 64, 5) + 30
+    d.rectangle([M, y, M + 140, y + 10], fill=LIMA); y += 50
+    if h.get("contexto"):
+        bloque_texto(d, h["contexto"], M, y, F("is", 34), BL, W - 2 * M, 5, 48)
+
+
+def var(im, d, h):
+    f = F("xb", 30); t = (h.get("partido", "") + ("  ·  " + h["minuto"] if h.get("minuto") else "")).upper()
+    d.text((M, 262), t, font=fit(d, t, "xb", 30, W - 2 * M), fill=GRIS, anchor="lm")
+    y = titular(d, h["jugada"], M, 300, W - 2 * M, 84, 52, 3) + 24
+    for lab, txt, c in (("LA DECISIÓN", h.get("decision"), BL), ("LO QUE DICE LA REGLA", h.get("regla"), BL), ("NUESTRO VEREDICTO · OPINIÓN", h.get("veredicto"), LIMA)):
+        if not txt:
+            continue
+        ls = envolver(d, txt, F("is", 32), W - 2 * M - 60)[:4]; alto = 76 + 44 * len(ls)
+        d.rounded_rectangle([M, y, W - M, y + alto], 18, fill=PANEL); d.text((M + 30, y + 22), lab, font=F("xb", 24), fill=c)
+        yy = y + 62
+        for ln in ls:
+            d.text((M + 30, yy), ln, font=F("is", 32), fill=BL); yy += 44
+        y += alto + 18
+
+
+def portada(im, d, h):
+    if h.get("fecha"):
+        d.text((M, 262), h["fecha"].upper(), font=F("xb", 30), fill=GRIS, anchor="lm")
+    pr = h["principal"]; y = titular(d, pr["titulo"], M, 300, W - 2 * M, 124, 70, 3) + 10
+    if pr.get("bajada"):
+        y = bloque_texto(d, pr["bajada"], M, y, F("is", 34), BL, W - 2 * M, 3, 46) + 10
+    sec = h.get("secundarias", [])[:4]
+    if sec:
+        n = len(sec); alto = min(150, (H - 130 - y - 16 * n) / n)
+        for it in sec:
+            d.rounded_rectangle([M, y, W - M, y + alto], 16, fill=PANEL)
+            tag = it.get("tag", ""); ft = F("xb", 24); wt = tw(d, tag, ft) + 30 if tag else 0
+            if tag:
+                d.rounded_rectangle([M + 24, y + alto / 2 - 22, M + 24 + wt, y + alto / 2 + 22], 8, fill=LIMA); ctext(d, tag, M + 24 + wt / 2, y + alto / 2, ft, NEG)
+            ls = envolver(d, it["t"], F("b", 32), W - 2 * M - wt - 70)[:2]; yy = y + alto / 2 - (len(ls) - 1) * 21
+            for ln in ls:
+                d.text((M + 48 + wt, yy), ln, font=F("b", 32), fill=BL, anchor="lm"); yy += 42
+            y += alto + 16
+
+
+def humor(im, d, h):
+    ls = envolver(d, h["arriba"], F("xb", 50), W - 2 * M - 80)[:4]; y1 = 270 + 70 + 66 * len(ls)
+    d.rounded_rectangle([M, 270, W - M, y1], 26, fill=PANEL)
+    y = 300
+    for ln in ls:
+        ctext(d, ln, W / 2, y + 40, F("xb", 50), BL); y += 66
+    y = titular(d, h["abajo"], M, y1 + 50, W - 2 * M, 120, 64, 4) + 20
+    if h.get("contexto"):
+        f = F("is", 28); t = "El dato real: " + h["contexto"]
+        bloque_texto(d, t, M, max(y, H - 290), f, GRIS, W - 2 * M, 3, 40)
+
+
+def sello(d, h):
+    t = h["sello"].upper(); c = {"CONFIRMADO": LIMA, "RUMOR": "#FFB020"}.get(t, BL)
+    f = F("xb", 28); w = tw(d, t, f) + 44; x1 = W - M; y = 150
+    d.rounded_rectangle([x1 - w, y, x1, y + 58], 10, outline=c, width=4); ctext(d, t, x1 - w / 2, y + 29, f, c)
+
+
 PL = {"resultado": marcador, "medio_tiempo": marcador, "gol": marcador, "ultima": ultima, "fichaje": fichaje, "alineacion": alineacion,
-      "tabla": tabla, "destacado": destacado, "comparativa": comparativa, "agenda": agenda}
+      "tabla": tabla, "destacado": destacado, "comparativa": comparativa, "agenda": agenda,
+      "debate": debate, "sentencia": sentencia, "var": var, "portada": portada, "humor": humor, "once_aficion": alineacion}
 
 
 def construir(h, out):
     pl = h["plantilla"]; im = fondo(h); d = ImageDraw.Draw(im)
     cabecera(d, h, h.get("etiqueta") or ETQ[pl], rojo=pl in ("ultima", "gol") or "VIVO" in (h.get("estado") or ""))
-    PL[pl](im, d, h); pie(d, h); im.save(out, quality=93)
+    PL[pl](im, d, h)
+    if pl in ("sentencia",) and not h.get("sello"):
+        h["sello"] = "OPINIÓN"
+    if h.get("sello"):
+        sello(d, h)
+    pie(d, h); im.save(out, quality=93)
 
 
 def main():

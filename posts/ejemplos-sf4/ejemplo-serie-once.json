@@ -1,0 +1,31 @@
+{
+ "plantilla": "once_aficion",
+ "liga": "EJEMPLO",
+ "equipo": "SEÑOR FÚTBOL",
+ "formacion": "4-3-3",
+ "c": "#C4F52B",
+ "lineas": [
+  [
+   "PORTERO"
+  ],
+  [
+   "LD",
+   "DFC",
+   "DFC",
+   "LI"
+  ],
+  [
+   "MC",
+   "MC",
+   "MC"
+  ],
+  [
+   "ED",
+   "DC",
+   "EI"
+  ]
+ ],
+ "dt": "LA AFICIÓN",
+ "fuente": "Votación en comentarios",
+ "id": "ejemplo-serie-once"
+}

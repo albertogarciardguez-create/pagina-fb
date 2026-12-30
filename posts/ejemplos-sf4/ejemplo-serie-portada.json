@@ -1,0 +1,25 @@
+{
+ "plantilla": "portada",
+ "liga": "EJEMPLO",
+ "fecha": "Miércoles 30 de diciembre",
+ "principal": {
+  "titulo": "TITULAR PRINCIPAL DEL DÍA CON <em>LA PALABRA CLAVE</em>",
+  "bajada": "Bajada con el dato verificado que explica el titular en una o dos líneas."
+ },
+ "secundarias": [
+  {
+   "tag": "PREMIER",
+   "t": "Segundo titular del día con su dato"
+  },
+  {
+   "tag": "LIGA MX",
+   "t": "Tercer titular del día"
+  },
+  {
+   "tag": "MERCADO",
+   "t": "Cuarto titular: fichaje confirmado"
+  }
+ ],
+ "fuente": "Fuentes: (las de cada nota)",
+ "id": "ejemplo-serie-portada"
+}

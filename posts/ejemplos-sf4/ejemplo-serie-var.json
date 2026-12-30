@@ -1,0 +1,12 @@
+{
+ "plantilla": "var",
+ "liga": "EJEMPLO",
+ "partido": "EQUIPO A VS EQUIPO B",
+ "minuto": "78'",
+ "jugada": "¿PENAL POR <em>MANO</em> DEL DEFENSA?",
+ "decision": "El árbitro marcó penal después de revisar el VAR.",
+ "regla": "Regla 12 (IFAB): es infracción si la mano agranda el cuerpo de forma antinatural.",
+ "veredicto": "Bien marcado: el brazo estaba separado del cuerpo. (Ejemplo de redacción.)",
+ "fuente": "Fuente: IFAB · Reglas de Juego",
+ "id": "ejemplo-serie-var"
+}

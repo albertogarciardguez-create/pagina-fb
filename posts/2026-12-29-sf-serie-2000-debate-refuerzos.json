@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-29-sf-serie-2000-debate-refuerzos",
+ "plantilla": "debate",
+ "serie": "El Debate de Señor Fútbol",
+ "etiqueta": "EL DEBATE DE SEÑOR FÚTBOL",
+ "liga": "LIGA MX · CLAUSURA 2027",
+ "colores": [
+  "#1B3C87",
+  "#C8102E"
+ ],
+ "pregunta": "¿EL MEJOR <em>REFUERZO</em> DEL CLAUSURA 2027… HASTA HOY?",
+ "opciones": [
+  {
+   "t": "JULIÁN ARAUJO · RAYADOS",
+   "arg": "Lateral, ex Barcelona. Llega a préstamo desde el Bournemouth de la Premier.",
+   "c": "#1B3C87"
+  },
+  {
+   "t": "RAMÓN JUÁREZ · ATLAS",
+   "arg": "Defensa. Deja al América para reforzar al Atlas.",
+   "c": "#C8102E"
+  },
+  {
+   "t": "GERMÁN BARRIOS · FC JUÁREZ",
+   "arg": "Mediocampista uruguayo de 22 años, del Defensor Sporting.",
+   "c": "#C4F52B"
+  }
+ ],
+ "fuente": "Fuentes: Excélsior · Infobae · TUDN · Mediotiempo",
+ "actualizado": "29 dic · 5:40 p. m.",
+ "post": "El Debate de Señor Fútbol 🔥 ¿Cuál es el mejor refuerzo del Clausura 2027… hasta hoy?\n\nA) Julián Araujo (Rayados): lateral ex Barcelona, llega a préstamo desde el Bournemouth.\nB) Ramón Juárez (Atlas): defensa, deja al América.\nC) Germán Barrios (FC Juárez): mediocampista uruguayo de 22 años, del Defensor Sporting.\n\nTodos ya son oficiales. El torneo arranca el 8 de enero. ¿A, B o C… o tienes otro?",
+ "hashtags": [
+  "#LigaMX",
+  "#Clausura2027",
+  "#Rayados",
+  "#Atlas",
+  "#FCJuárez"
+ ],
+ "sources": [
+  "https://www.excelsior.com.mx/deportes/julian-araujo-es-nuevo-jugador-rayados-detalles-llegada-desde-bournemouth",
+  "https://www.infobae.com/mexico/deportes/2026/12/27/rayados-presenta-a-julian-araujo-como-su-nuevo-refuerzo-para-el-clausura-2027-las-condiciones-de-su-prestamo/",
+  "https://www.tudn.com/futbol/liga-mx/atlas-hace-oficial-a-ramon-juarez-como-refuerzo-para-la-liga-mx-clausura-2027",
+  "https://www.elsiglodetorreon.com.mx/noticia/2026/ramon-juarez-dice-adios-al-america-reforzara-al-atlas-para-el-clausura-2027.html",
+  "https://planoinformativo.com/planodeportivo/348485/fc-juarez-anuncia-al-uruguayo-german-barrios-como-refuerzo-para-el-clausura-2027",
+  "https://www.tudn.com/futbol/liga-mx/un-nuevo-refuerzo-se-suma-filas-del-fc-juarez-para-clausura-2027-de-la-liga-mx"
+ ]
+}
