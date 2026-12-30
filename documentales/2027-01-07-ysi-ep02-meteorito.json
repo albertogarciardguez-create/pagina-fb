@@ -1,0 +1,545 @@
+{
+ "id": "2027-01-07-ysi-ep02-meteorito",
+ "formato": "horizontal",
+ "plantilla": "ysi",
+ "marca": "impulso",
+ "serie": "Cae un meteorito · Parte 2 de 4",
+ "tts": "elevenlabs",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "pausaFrase": 0.3,
+ "pausaEscena": 0.6,
+ "inicio": 0.6,
+ "cola": 1.2,
+ "cc": {
+  "Veintisiete de diciembre de dos mil veinticuatro": "27 de diciembre de 2024",
+  "dos mil veinticuatro Y R cuatro": "2024 YR4",
+  "uno punto dos por ciento": "1.2%",
+  "veintidós de diciembre de dos mil treinta y dos": "22 de diciembre de 2032",
+  "siete de febrero": "7 de febrero",
+  "dos punto tres": "2.3",
+  "dieciocho de febrero": "18 de febrero",
+  "tres punto uno por ciento": "3.1%",
+  "treinta y dos": "32",
+  "del cero al diez": "del 0 al 10",
+  "Diez por ciento": "10%",
+  "Cincuenta": "50",
+  "Noventa": "90",
+  "dos en cien mil": "2 en 100,000",
+  "dos mil veintiuno P D C": "2021 PDC",
+  "dos mil veintiuno": "2021",
+  "diecinueve de abril": "19 de abril",
+  "seis meses": "6 meses",
+  "dos de mayo": "2 de mayo",
+  "veinte de octubre": "20 de octubre",
+  "cien kilómetros": "100 kilómetros",
+  "Cien kilómetros": "100 kilómetros",
+  "dos mil veinticuatro": "2024",
+  "setenta y dos por ciento": "72%",
+  "catorce años": "14 años",
+  "casi cien": "casi 100",
+  "siete meses": "7 meses",
+  "Siete meses": "7 meses",
+  "parte tres": "Parte 3",
+  "cuatro partes": "4 partes",
+  "Cuatro cosas": "4 cosas",
+  "cuatro cosas": "4 cosas",
+  "una hora": "1 hora",
+  "uno por ciento": "1%",
+  "dos mil trece": "2013",
+  "cada dos años": "cada 2 años",
+  "siete años": "7 años"
+ },
+ "scenes": [
+  {
+   "vis": "radar",
+   "say": "Veintisiete de diciembre de dos mil veinticuatro. Un telescopio en Chile detecta una roca nueva que se acerca a la Tierra. Nadie imaginaba que, en unas semanas, se iba a convertir en el asteroide más peligroso jamás registrado.",
+   "cap": {
+    "n": 1,
+    "t": "LA ALERTA QUE SÍ PASÓ"
+   },
+   "chip": "PARTE 2 DE 4",
+   "big": "27 DIC 2024",
+   "sub": "UNA ROCA NUEVA",
+   "bigAt": [
+    0,
+    0.3
+   ],
+   "rojo": true,
+   "mus": "foso",
+   "nivel": 0.7,
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "vis": "cara",
+   "say": "En la primera parte vimos lo que pasó con los dinosaurios, con Cheliábinsk, y lo que viene con Apophis. Hoy la pregunta es otra. ¿Qué pasaría si un día las noticias anunciaran que viene uno? ¿Qué haría el mundo? ¿Qué haría tu ciudad? Y lo vamos a ver con algo que casi nadie conoce: los simulacros que la NASA hace en serio.",
+   "frase": "¿Y SI LO\nANUNCIARAN?",
+   "pal": "rojo"
+  },
+  {
+   "vis": "radar",
+   "say": "A esa roca la bautizaron dos mil veinticuatro Y R cuatro. La detectó el sistema ATLAS, que vigila el cielo buscando justo esto: rocas que podrían caer.",
+   "big": "2024 YR4",
+   "sub": "DETECTADO POR ATLAS · CHILE",
+   "bigAt": [
+    0,
+    0.4
+   ]
+  },
+  {
+   "vis": "cifra",
+   "say": "En enero, los cálculos le daban uno punto dos por ciento de probabilidad de chocar con la Tierra el veintidós de diciembre de dos mil treinta y dos. El siete de febrero, subió a dos punto tres. Y el dieciocho de febrero llegó a tres punto uno por ciento.",
+   "bigs": [
+    {
+     "s": 0,
+     "t": "1.2%",
+     "sub": "ENERO 2025"
+    },
+    {
+     "s": 1,
+     "t": "2.3%",
+     "sub": "7 DE FEBRERO"
+    },
+    {
+     "s": 2,
+     "t": "3.1%",
+     "sub": "18 DE FEBRERO"
+    }
+   ],
+   "chips": [
+    "POSIBLE IMPACTO: 22 DIC 2032"
+   ],
+   "pal": "rojo",
+   "fondo": "tierra",
+   "fuego": 20
+  },
+  {
+   "vis": "cifra",
+   "say": "Fue la probabilidad más alta que la NASA había registrado para una roca de ese tamaño. Más o menos una oportunidad entre treinta y dos. Y en la escala de Turín, que mide el peligro de los asteroides del cero al diez, llegó a tres.",
+   "big": "1 EN 32",
+   "sub": "RÉCORD PARA UNA ROCA DE SU TAMAÑO",
+   "bigAt": [
+    1,
+    0.0
+   ],
+   "pal": "rojo",
+   "fondo": "nada",
+   "disco": true
+  },
+  {
+   "vis": "radar",
+   "say": "Cuando una probabilidad así pasa del uno por ciento, se enciende una alerta entre los observatorios del mundo, y todos los telescopios que pueden voltean a verla. La NASA incluso planeó apuntar hacia ella el telescopio espacial James Webb, para medir su tamaño.",
+   "big": "ALERTA",
+   "sub": "TODOS LOS TELESCOPIOS VOLTEAN",
+   "bigAt": [
+    0,
+    0.5
+   ],
+   "rojo": true,
+   "chips": [
+    "MÁS DE 1% = ALERTA"
+   ]
+  },
+  {
+   "vis": "cara",
+   "say": "Ahora imagina que ese número, en lugar de bajar, hubiera seguido subiendo. Diez por ciento. Cincuenta. Noventa. ¿Qué harías tú?",
+   "frase": "¿Y SI SEGUÍA\nSUBIENDO?",
+   "pal": "rojo",
+   "mus": "foso",
+   "nivel": 0.8
+  },
+  {
+   "vis": "radar",
+   "say": "Por suerte, pasó lo que casi siempre pasa. Con más observaciones, la órbita se afinó y la probabilidad se desplomó. Para finales de febrero, la NASA la había bajado a menos de dos en cien mil. Prácticamente cero.",
+   "big": "≈ 0%",
+   "sub": "FINALES DE FEBRERO DE 2025",
+   "bigAt": [
+    2,
+    0.3
+   ],
+   "mus": "mayor",
+   "nivel": 0.5
+  },
+  {
+   "vis": "apophis",
+   "say": "Eso sí, todavía quedó una pequeña posibilidad de que esa roca choque contra la Luna, el veintidós de diciembre de dos mil treinta y dos. Así que esta historia todavía no termina.",
+   "chips": [
+    "2024 YR4",
+    "¿LA LUNA? · 22 DIC 2032"
+   ],
+   "big": ""
+  },
+  {
+   "vis": "cara",
+   "say": "Y antes de seguir: esta es una serie de cuatro partes. En la tercera vamos a ver qué te pasaría a ti, minuto a minuto. Si no te la quieres perder, suscríbete y activa la campanita.",
+   "frase": "SUSCRÍBETE",
+   "pal": "ambar"
+  },
+  {
+   "vis": "radar",
+   "say": "Ahora viene lo interesante. Cada cierto tiempo, la NASA y la Agencia Espacial Europea juegan a que el peor día ya llegó. Inventan un asteroide que no existe, y ensayan, paso a paso, qué harían.",
+   "cap": {
+    "n": 2,
+    "t": "EL SIMULACRO DE LOS 6 MESES"
+   },
+   "chip": "SIMULACRO · ASTEROIDE FICTICIO",
+   "big": "SIMULACRO",
+   "sub": "EL ASTEROIDE NO EXISTE",
+   "bigAt": [
+    1,
+    0.3
+   ],
+   "mus": "foso",
+   "nivel": 0.6
+  },
+  {
+   "vis": "cifra",
+   "say": "En dos mil veintiuno inventaron uno y lo llamaron dos mil veintiuno P D C. Lo descubren el diecinueve de abril. Y los primeros cálculos dicen que podría chocar en apenas seis meses.",
+   "big": "6 MESES",
+   "sub": "DEL DESCUBRIMIENTO AL IMPACTO",
+   "bigAt": [
+    2,
+    0.2
+   ],
+   "pal": "ambar",
+   "fondo": "monte",
+   "chips": [
+    "SIMULACRO 2021"
+   ]
+  },
+  {
+   "vis": "radar",
+   "say": "Y en el simulacro aparece un detalle escalofriante. Al revisar fotos viejas del mismo telescopio, encuentran que esa roca ya salía en imágenes de siete años antes. Estaba ahí. Solo que nadie la había notado. Es como si la respuesta hubiera estado guardada en un cajón todo ese tiempo.",
+   "big": "7 AÑOS ANTES",
+   "sub": "YA SALÍA EN FOTOS VIEJAS",
+   "bigAt": [
+    2,
+    0.0
+   ],
+   "rojo": true,
+   "chips": [
+    "SIMULACRO 2021"
+   ]
+  },
+  {
+   "vis": "cifra",
+   "say": "Para el dos de mayo ya no había duda. Iba a chocar, en algún punto entre Europa y el norte de África.",
+   "big": "100%",
+   "sub": "EUROPA O EL NORTE DE ÁFRICA",
+   "bigAt": [
+    1,
+    0.1
+   ],
+   "pal": "rojo",
+   "fondo": "tierra",
+   "fuego": 40
+  },
+  {
+   "vis": "dart",
+   "say": "Entonces viene la pregunta obvia: ¿mandamos una nave, como DART, para empujarlo? La respuesta de los expertos fue dura. Con solo seis meses, ninguna misión se podía preparar y lanzar a tiempo.",
+   "big": "IMPOSIBLE",
+   "sub": "NINGUNA NAVE LLEGABA A TIEMPO",
+   "chip": "SIMULACRO 2021"
+  },
+  {
+   "vis": "cifra",
+   "say": "Incluso se habló de la opción de película: una explosión nuclear para desviarla o romperla. Pero tampoco daba tiempo. No había forma de tenerla lista.",
+   "big": "NUCLEAR",
+   "sub": "TAMPOCO DABA TIEMPO",
+   "bigAt": [
+    0,
+    0.4
+   ],
+   "pal": "rojo",
+   "fondo": "nada",
+   "disco": true,
+   "fuego": 30
+  },
+  {
+   "vis": "cara",
+   "say": "¿Y entonces qué queda? Lo único que queda cuando no puedes mover la roca: quitarte de su camino.",
+   "frase": "QUÍTATE DEL\nCAMINO",
+   "pal": "rojo"
+  },
+  {
+   "vis": "ciudad",
+   "say": "En el simulacro, la roca cae el veinte de octubre cerca de la frontera entre Chequia y Alemania, y destruye una región de unos cien kilómetros de ancho.",
+   "fase": "explota",
+   "boomAt": [
+    0,
+    0.45
+   ],
+   "tiembla": true,
+   "chip": "20 OCT · SIMULACRO",
+   "sfx": [
+    {
+     "k": "trueno",
+     "s": 0,
+     "at": 0.45,
+     "g": 1.0
+    }
+   ]
+  },
+  {
+   "vis": "cifra",
+   "say": "Cien kilómetros. Para que te des una idea, es más o menos lo que recorres en una hora por carretera.",
+   "big": "100 KM",
+   "sub": "LA ZONA DEL SIMULACRO",
+   "bigAt": [
+    0,
+    0.1
+   ],
+   "pal": "ambar",
+   "fondo": "monte"
+  },
+  {
+   "vis": "radar",
+   "say": "La lección fue clarísima. Lo que nos salva no es una nave. Es el tiempo. Mientras antes encontremos la roca, más opciones tenemos.",
+   "big": "TIEMPO",
+   "sub": "NUESTRA MEJOR ARMA",
+   "bigAt": [
+    2,
+    0.1
+   ]
+  },
+  {
+   "vis": "apophis",
+   "say": "En dos mil veinticuatro hicieron otro simulacro, ahora con mucho más tiempo. Un asteroide recién descubierto, con setenta y dos por ciento de probabilidad de chocar con la Tierra, en unos catorce años.",
+   "chips": [
+    "72% DE PROBABILIDAD",
+    "IMPACTO EN ~14 AÑOS"
+   ],
+   "big": "72%",
+   "sub": "SIMULACRO 2024",
+   "bigAt": [
+    1,
+    0.4
+   ],
+   "cap": {
+    "n": 3,
+    "t": "EL SIMULACRO DE LOS 14 AÑOS"
+   },
+   "mus": "foso",
+   "nivel": 0.6
+  },
+  {
+   "vis": "cifra",
+   "say": "Este tipo de ensayos los hacen la NASA y FEMA, la agencia de emergencias de Estados Unidos, desde dos mil trece, más o menos cada dos años. Y en este, los modelos decían que, si la roca caía, podía devastar desde una región hasta un país entero.",
+   "bigs": [
+    {
+     "s": 0,
+     "t": "DESDE 2013",
+     "sub": "NASA + FEMA"
+    },
+    {
+     "s": 1,
+     "t": "UN PAÍS",
+     "sub": "EL DAÑO POSIBLE EN EL SIMULACRO"
+    }
+   ],
+   "pal": "ambar",
+   "fondo": "tierra"
+  },
+  {
+   "vis": "cifra",
+   "say": "Se reunieron casi cien representantes de agencias del gobierno de Estados Unidos y, por primera vez, expertos de otros países.",
+   "big": "~100",
+   "sub": "EXPERTOS ALREDEDOR DE LA MESA",
+   "bigAt": [
+    0,
+    0.3
+   ],
+   "pal": "teal",
+   "fondo": "nada"
+  },
+  {
+   "vis": "cifra",
+   "say": "Y le pusieron una trampa: la roca se escondía detrás del Sol, así que durante siete meses nadie la podía observar. Siete meses sin saber nada nuevo.",
+   "big": "7 MESES",
+   "sub": "ESCONDIDA DETRÁS DEL SOL",
+   "bigAt": [
+    0,
+    0.6
+   ],
+   "pal": "ambar",
+   "fondo": "nada",
+   "disco": true
+  },
+  {
+   "vis": "radar",
+   "say": "¿Y qué descubrieron? Cuatro cosas incómodas. Que no estamos listos para lanzar rápido una misión. Que poner de acuerdo los mensajes de todos los países no es fácil. Que no hay planes de desastre definidos para un impacto. Y que, con catorce años por delante y tanta incertidumbre, decidir es dificilísimo.",
+   "rojo": true,
+   "big": "",
+   "chips": [
+    "CONCLUSIONES DEL SIMULACRO"
+   ]
+  },
+  {
+   "vis": "cifra",
+   "say": "Repasa la lista: misiones, mensajes, planes y decisiones. Ninguna de esas cuatro cosas depende de la roca. Todas dependen de nosotros.",
+   "bigs": [
+    {
+     "s": 0,
+     "t": "4 FALLAS",
+     "sub": "MISIONES · MENSAJES · PLANES · DECISIONES"
+    },
+    {
+     "s": 2,
+     "t": "NOSOTROS",
+     "sub": "EL PUNTO DÉBIL"
+    }
+   ],
+   "pal": "rojo",
+   "fondo": "nada"
+  },
+  {
+   "vis": "cara",
+   "say": "Fíjate en los mensajes. Porque el problema no sería solo la roca. Sería lo que pasa con la gente cuando se entera.",
+   "frase": "¿Y LA GENTE?",
+   "pal": "violeta"
+  },
+  {
+   "vis": "ciudad",
+   "say": "Así que hagamos nuestro propio simulacro. Esto ya no son datos de la NASA: es lo que podríamos imaginar en cualquier ciudad. En la tuya. Martes en la mañana. Tu celular vibra.",
+   "fase": "calma",
+   "cap": {
+    "n": 4,
+    "t": "TU CIUDAD, EL DÍA DEL ANUNCIO"
+   },
+   "chip": "RECREACIÓN · ESCENARIO IMAGINARIO",
+   "mus": "foso",
+   "nivel": 0.6
+  },
+  {
+   "vis": "cifra",
+   "say": "La noticia: una roca tiene una probabilidad alta de caer en esta región dentro de unos meses. En minutos, los grupos de WhatsApp explotan. Aparecen mapas falsos, videos falsos y fechas falsas.",
+   "big": "ALERTA",
+   "sub": "Y MILES DE NOTICIAS FALSAS",
+   "bigAt": [
+    1,
+    0.2
+   ],
+   "pal": "rojo",
+   "fondo": "tierra"
+  },
+  {
+   "vis": "ciudad",
+   "say": "Al mediodía, el gobierno da una conferencia. Hay mapas, hay porcentajes y hay palabras que nadie entiende. Y en la calle, cada quien entiende lo que quiere: unos se ríen, otros empacan, y otros no salen de su casa.",
+   "fase": "calma",
+   "big": "CONFERENCIA",
+   "sub": "MAPAS, PORCENTAJES Y MIEDO",
+   "bigAt": [
+    1,
+    0.0
+   ]
+  },
+  {
+   "vis": "ciudad",
+   "say": "Lo primero que se llena son las gasolineras y los supermercados. La gente compra agua, comida y pilas. No porque todavía sirva de algo, sino por miedo.",
+   "fase": "calma",
+   "big": "FILAS",
+   "sub": "GASOLINERAS Y SUPERMERCADOS",
+   "bigAt": [
+    0,
+    0.3
+   ]
+  },
+  {
+   "vis": "radar",
+   "say": "En las oficinas y en las escuelas, la misma pregunta: ¿seguimos con nuestra vida o nos vamos? Y aquí está lo interesante. Los mismos simulacros advierten que uno de los puntos más débiles es la comunicación. El enemigo número uno no sería la roca. Sería la confusión.",
+   "big": "CONFUSIÓN",
+   "sub": "EL ENEMIGO NÚMERO UNO",
+   "bigAt": [
+    3,
+    0.2
+   ],
+   "rojo": true
+  },
+  {
+   "vis": "cifra",
+   "say": "En la escuela de tus hijos mandan un comunicado. En tu trabajo, el jefe junta a todos. Y esa noche, en la cena, la conversación es una sola: ¿y si nos toca a nosotros?",
+   "big": "¿Y SI NOS TOCA?",
+   "sub": "LA PREGUNTA DE TODAS LAS CASAS",
+   "bigAt": [
+    2,
+    0.3
+   ],
+   "pal": "violeta",
+   "fondo": "monte"
+  },
+  {
+   "vis": "radar",
+   "say": "Y mientras la gente discute, allá arriba los telescopios hacen lo único que importa: seguir midiendo. Porque cada noche de observaciones afina la órbita, y cada dato nuevo puede cambiarlo todo. Así fue con Apophis. Así fue con dos mil veinticuatro Y R cuatro.",
+   "big": "MEDIR",
+   "sub": "CADA NOCHE CUENTA",
+   "bigAt": [
+    1,
+    0.3
+   ]
+  },
+  {
+   "vis": "cara",
+   "say": "Ahora, la buena noticia que casi nadie cuenta. Según la NASA, un impacto grande es posiblemente el único desastre natural que podemos ver venir con años de anticipación, y evitar.",
+   "frase": "SE PUEDE\nEVITAR",
+   "pal": "teal",
+   "mus": "mayor",
+   "nivel": 0.5
+  },
+  {
+   "vis": "dart",
+   "say": "Con años de aviso, se puede mandar una nave a empujar la roca, como DART. Con meses, se puede evacuar. Con días, se puede avisar. El único escenario sin opciones es el que nadie vio venir.",
+   "big": "",
+   "chip": "AÑOS · MESES · DÍAS",
+   "mus": "mayor",
+   "nivel": 0.5
+  },
+  {
+   "vis": "pregunta",
+   "say": "En la parte tres vamos a lo más personal. Si una roca cayera cerca de ti, ¿qué te pasaría? En tu casa, en tu cuerpo, minuto a minuto, según qué tan lejos estés. Sale el próximo jueves.",
+   "frase": "PARTE 3:\nTÚ",
+   "mus": "foso",
+   "nivel": 0.6
+  },
+  {
+   "vis": "cierre",
+   "say": "Y mientras tanto: si mañana anunciaran que viene una roca, ¿qué harías tú primero? Te leo en los comentarios. Si te gustó, compártelo con alguien a quien le encanten estos temas. Suscríbete, y nos vemos en la parte tres.",
+   "tipo": "cierre",
+   "chip": "¿Y SI…? · PARTE 2 DE 4",
+   "mus": "foso",
+   "nivel": 0.6
+  }
+ ],
+ "post": "¿Y si mañana cayera otro meteorito como el de Yucatán? Piloto de la serie «¿Y SI…?» de Impulso Real.",
+ "hashtags": [
+  "#YSi",
+  "#Apophis",
+  "#Chicxulub",
+  "#ImpulsoReal"
+ ],
+ "sources": [
+  "https://blogs.nasa.gov/planetarydefense/2025/02",
+  "https://www.astronomy.com/science/asteroid-2024-yr4s-odds-of-hitting-earth-just-got-a-lot-smaller/",
+  "https://www.washingtontimes.com/news/2025/feb/25/asteroid-2024-yr4-nearly-zero-shot-hitting-earth-could-hit-moon-says/",
+  "https://www.news4jax.com/tech/2025/02/25/asteroid-2024-yr4-is-no-longer-a-threat-to-earth-scientists-say/",
+  "https://www.yahoo.com/news/asteroid-2024-yr4-chances-colliding-215534115.html",
+  "https://www.esa.int/Safety_Security/Lessons_learnt_from_simulated_strike",
+  "https://ntrs.nasa.gov/api/citations/20210016853/downloads/SBAG-PDC21ImpactExercise_1676.pdf",
+  "https://www.nasa.gov/news-release/nasa-partners-conduct-fifth-asteroid-impact-exercise-release-summary",
+  "https://cneos.jpl.nasa.gov/pd/cs/ttx24/TTX5_quicklook_report.pdf",
+  "https://www.npr.org/2024/06/21/nx-s1-5013508/asteroid-hit-earth-nasa-simulation-emergency-response"
+ ],
+ "tts_respaldo": "edge",
+ "hook": [
+  "¿Y SI ANUNCIARAN",
+  "QUE VIENE UNO?"
+ ],
+ "voz": "Dylan Arony (ElevenLabs)",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/29b3e9fd63584d4c8b371c3cf279dd9b/content_generation/WOI5tAaJcvFw6ohXAzAT/aWZFji7kHUPtsEEtCaaH/content.mp3?Expires=1798743600&KeyName=assets-cdn-key-1&Signature=Xv5im_6wrN3e6tAzFb2B72WOfWw="
+}

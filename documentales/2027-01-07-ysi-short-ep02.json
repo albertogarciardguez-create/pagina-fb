@@ -1,0 +1,99 @@
+{
+ "id": "2027-01-07-ysi-short-ep02",
+ "formato": "vertical",
+ "plantilla": "ysi",
+ "marca": "impulso",
+ "serie": "Episodio completo en el canal",
+ "tts": "elevenlabs",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "pausaFrase": 0.2,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.2,
+ "cc": {
+  "dos mil veinticuatro": "2024",
+  "tres punto uno por ciento": "3.1%",
+  "seis meses": "6 meses",
+  "parte dos": "Parte 2",
+  "a uno, a dos": "a 1%, a 2%"
+ },
+ "scenes": [
+  {
+   "vis": "radar",
+   "say": "En diciembre de dos mil veinticuatro, un telescopio en Chile encontró una roca rumbo a la Tierra.",
+   "big": "2024 YR4",
+   "sub": "RUMBO A LA TIERRA",
+   "bigAt": [
+    0,
+    0.5
+   ],
+   "rojo": true,
+   "mus": "foso",
+   "nivel": 0.8
+  },
+  {
+   "vis": "cifra",
+   "say": "Su probabilidad de chocar subió a uno, a dos, y llegó a tres punto uno por ciento. Un récord.",
+   "bigs": [
+    {
+     "s": 0,
+     "t": "3.1%",
+     "sub": "PROBABILIDAD DE IMPACTO"
+    },
+    {
+     "s": 1,
+     "t": "RÉCORD",
+     "sub": "PARA UNA ROCA DE SU TAMAÑO"
+    }
+   ],
+   "pal": "rojo",
+   "fondo": "tierra",
+   "fuego": 30
+  },
+  {
+   "vis": "dart",
+   "say": "La NASA hace simulacros: con solo seis meses de aviso, ninguna nave llega a tiempo.",
+   "big": "6 MESES",
+   "sub": "NINGUNA NAVE LLEGA A TIEMPO",
+   "tiembla": true
+  },
+  {
+   "vis": "cara",
+   "frase": "¿TÚ QUÉ\nHARÍAS?",
+   "pal": "rojo",
+   "say": "Si mañana lo anunciaran, ¿qué harías tú? La parte dos completa ya está en el canal.",
+   "mus": "mayor",
+   "nivel": 0.6
+  },
+  {
+   "vis": "cierre",
+   "tipo": "cierre",
+   "say": "Te leo en los comentarios.",
+   "chip": "¿Y SI…? · PARTE 2 DE 4"
+  }
+ ],
+ "post": "¿Y si mañana cayera otro meteorito como el de Yucatán? Piloto de la serie «¿Y SI…?» de Impulso Real.",
+ "hashtags": [
+  "#YSi",
+  "#Apophis",
+  "#Chicxulub",
+  "#ImpulsoReal"
+ ],
+ "sources": [
+  "https://science.nasa.gov/solar-system/asteroids/apophis-facts/",
+  "https://www.smithsonianmag.com/smart-news/in-2022-nasa-intentionally-slammed-a-spacecraft-into-an-asteroid-new-images-reveal-the-collision-created-a-stadium-size-crater-180989955/",
+  "https://www.livescience.com/space/asteroids/science-history-dart-humanitys-first-ever-asteroid-deflection-mission-punches-a-space-rock-in-the-face-sept-26-2022"
+ ],
+ "tts_respaldo": "edge",
+ "hook": [
+  "¿Y SI ANUNCIARAN",
+  "QUE VIENE UNO?"
+ ],
+ "titulo": [
+  "¿Y SI…? · PARTE 2",
+  "EL DÍA DEL ANUNCIO"
+ ],
+ "voz": "Dylan Arony (ElevenLabs)",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/29b3e9fd63584d4c8b371c3cf279dd9b/content_generation/TztX2NqhV0CeeCjTMwPL/6vWeird2xJXz15AGBv1C/content.mp3?Expires=1798743600&KeyName=assets-cdn-key-1&Signature=yTzVaEo_OTKr68xUg6NM0mQlWdI="
+}
