@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-30-if-0800-dolar",
+ "archivo": "docs/tarjetas/2026-12-30-if-0800-dolar.jpg",
+ "hora": "2026-12-30 08:00 (Ciudad Juárez)",
+ "utc": "2026-12-30T15:00:00Z",
+ "segmento": "Así Amanece el Dólar",
+ "plantilla": "servicio",
+ "origen_imagen": "sin foto (plantilla servicio/clima o arte dibujado en código)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122107533405591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 87,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://tribuna.com.mx/politica-y-economia/2026/12/30/precio-del-dolar-hoy-miercoles-30-de-diciembre-de-2026-cual-es-el-tipo-de-cambio-en-mexico_740805/",
+  "https://www.nmas.com.mx/economia/dolar/peso-vuelve-a-caer-asi-es-el-tipo-de-cambio-frente-al-dolar-este-miercoles-30-diciembre-2026/"
+ ],
+ "error": null
+}

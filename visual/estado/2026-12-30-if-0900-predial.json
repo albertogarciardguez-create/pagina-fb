@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-30-if-0900-predial",
+ "archivo": "docs/tarjetas/2026-12-30-if-0900-predial.jpg",
+ "hora": "2026-12-30 09:00 (Ciudad Juárez)",
+ "utc": "2026-12-30T16:00:00Z",
+ "segmento": "Frontera al Día",
+ "plantilla": "servicio",
+ "origen_imagen": "sin foto (plantilla servicio/clima o arte dibujado en código)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122107534293591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 89,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://www.adiario.mx/estado/juarez/concluye-el-31-de-diciembre-descuento-del-100-por-ciento-en-recargos-del-predial-en-juarez/",
+  "https://www.tierrafuerte.mx/archivos/93755",
+  "https://segundoasegundo.com/atencion-limitada-en-oficinas-municipales-de-juarez-por-fin-de-ano/"
+ ],
+ "error": null
+}
