@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-30-sf4-0700-agenda-miercoles",
+ "plantilla": "agenda",
+ "liga": "AGENDA · HOY",
+ "etiqueta": "LA JORNADA DE HOY",
+ "fecha": "MIÉRCOLES 30 DE DICIEMBRE",
+ "items": [
+  {"h": "12:30", "partido": "FULHAM VS ARSENAL", "liga": "Premier League · el líder (38) le saca 3 al City"},
+  {"h": "12:30", "partido": "MAN UNITED VS SUNDERLAND", "liga": "Premier League"},
+  {"h": "12:30", "partido": "NEWCASTLE VS NOTTINGHAM FOREST", "liga": "Premier League"},
+  {"h": "12:30", "partido": "CRYSTAL PALACE VS BOURNEMOUTH", "liga": "Premier League"},
+  {"h": "12:30", "partido": "COVENTRY VS BRENTFORD", "liga": "Premier League"},
+  {"h": "13:15", "partido": "ASTON VILLA VS LIVERPOOL", "liga": "Premier League · Villa 28 · Liverpool 30"},
+  {"h": "13:15", "partido": "IPSWICH VS CHELSEA", "liga": "Premier League"}
+ ],
+ "fuente": "Fuentes: Football Web Pages · Sports Illustrated",
+ "actualizado": "30 dic · 6:30 a. m.",
+ "post": "📅 Miércoles de Premier: cierra la jornada 18 (hora de Cd. Juárez)\n\n12:30 Fulham vs Arsenal\n12:30 Man United vs Sunderland\n12:30 Newcastle vs Nottingham Forest\n12:30 Crystal Palace vs Bournemouth\n12:30 Coventry vs Brentford\n13:15 Aston Villa vs Liverpool\n13:15 Ipswich vs Chelsea\n\nEl Arsenal (38) visita al Fulham con 3 puntos de ventaja sobre el City, que ayer empató en Everton.\n\n¿El Arsenal vuelve a sacar 6 de ventaja o el Fulham le pega un susto?",
+ "hashtags": ["#PremierLeague", "#Arsenal", "#Liverpool", "#ManUnited", "#Chelsea"],
+ "sources": [
+  "https://www.footballwebpages.co.uk/20261230",
+  "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule",
+  "https://www.sportsmole.co.uk/football/everton/title-race/preview/everton-vs-man-city-prediction-team-news-lineups_611903.html"
+ ]
+}
