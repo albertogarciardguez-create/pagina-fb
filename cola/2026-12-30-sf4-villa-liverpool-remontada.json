@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-30-sf4-villa-liverpool-remontada",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-30-sf4-villa-liverpool-remontada.json",
+ "hora": "2026-12-30 17:30",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF 4.0 · video corto deportivo (tema mesa) · resultado",
+ "serie": "Resultados",
+ "tema": "Aston Villa 2-5 Liverpool: roja a Mings (40') y cinco goles seguidos; Liverpool 4.º con 33",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 90,
+  "gancho": 19,
+  "actualidad": 19,
+  "exactitud": 14,
+  "valor_informativo": 14,
+  "conversacion": 9,
+  "visual": 9,
+  "monetizable": 6
+ },
+ "costo": "$0"
+}
