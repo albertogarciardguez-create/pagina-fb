@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-30-sf-serie-1100-humor-vuelve-ligamx",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-30-sf-serie-1100-humor-vuelve-ligamx.json",
+ "hora": "2026-12-30 11:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF Series · Humor de la jornada (imagen)",
+ "serie": "Humor de la jornada",
+ "tema": "«Año nuevo, vida nueva» / 8 de enero: mismo equipo, mismo sufrimiento (arranque del Clausura 2027)",
+ "objetivo": "interacción",
+ "calidad": {
+  "total": 85,
+  "gancho": 17,
+  "actualidad": 15,
+  "exactitud": 15,
+  "valor_informativo": 11,
+  "conversacion": 10,
+  "visual": 9,
+  "monetizable": 8
+ },
+ "costo": "$0"
+}

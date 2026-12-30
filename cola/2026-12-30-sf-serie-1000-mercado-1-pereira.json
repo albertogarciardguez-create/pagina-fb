@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-30-sf-serie-1000-mercado-1-pereira",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-30-sf-serie-1000-mercado-1-pereira.json",
+ "hora": "2026-12-30 10:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF Series · Mercado caliente (carrusel)",
+ "serie": "Mercado caliente",
+ "tema": "Carrusel 3: Ronald Pereira a Necaxa (CONFIRMADO); Merentiel–Tigres y Miramón–Rayados (RUMOR)",
+ "objetivo": "interacción",
+ "calidad": {
+  "total": 87,
+  "gancho": 17,
+  "actualidad": 17,
+  "exactitud": 15,
+  "valor_informativo": 14,
+  "conversacion": 9,
+  "visual": 9,
+  "monetizable": 6
+ },
+ "costo": "$0"
+}

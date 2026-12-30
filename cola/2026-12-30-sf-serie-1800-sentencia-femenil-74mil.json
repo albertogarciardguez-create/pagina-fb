@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-30-sf-serie-1800-sentencia-femenil-74mil",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-30-sf-serie-1800-sentencia-femenil-74mil.json",
+ "hora": "2026-12-30 18:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF Series · La sentencia del día (imagen)",
+ "serie": "La sentencia del día",
+ "tema": "74 mil en una final femenil: esto ya no es una promesa (América bicampeón, 7-5 a Rayadas, 74,095 récord)",
+ "objetivo": "interacción",
+ "calidad": {
+  "total": 86,
+  "gancho": 18,
+  "actualidad": 14,
+  "exactitud": 15,
+  "valor_informativo": 13,
+  "conversacion": 10,
+  "visual": 9,
+  "monetizable": 7
+ },
+ "costo": "$0"
+}

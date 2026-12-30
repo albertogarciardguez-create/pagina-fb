@@ -1,0 +1,220 @@
+{
+ "id": "2026-12-30-sf-serie-2000-debate-corona",
+ "titulo": "SF Series · El Debate: ¿Quién le quita la corona a Cruz Azul en el Clausura 2027?",
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "liga": "EL DEBATE DE SEÑOR FÚTBOL",
+ "colores": [
+  "#1E3A8A",
+  "#C4F52B"
+ ],
+ "nota": "Verificado 30 dic 07:40. Cruz Azul bicampeón, estrella 11, 46 años sin bicampeonato (Uno TV + Publimetro + Excélsior). Final: global 3-3 ante Chivas, 5-4 en penales (Uno TV + Publimetro). Semifinal: Toluca ganó la ida 2-1, Cruz Azul 2-0 en la vuelta, 3-2 global (Telemundo + Publimetro). J1: FC Juárez vs Cruz Azul vie 8 ene, 21:00 centro = 20:00 Juárez (Plano Informativo + Infobae + agenda TUDN/Excélsior). No usado: Toluca bicampeón 2025 (una fuente en esta corrida).",
+ "scenes": [
+  {
+   "say": "Cruz Azul es bicampeón… y en nueve días arranca el Clausura. ¿Quién le quita la corona?",
+   "mus": "deportivo",
+   "resalta": [
+    "bicampeón",
+    "corona"
+   ],
+   "chip": {
+    "t": "EL DEBATE",
+    "r": 0
+   },
+   "graf": [
+    {
+     "k": "titular",
+     "t": "¿QUIÉN LE QUITA\nLA CORONA A\nCRUZ AZUL?",
+     "hl": [
+      2
+     ],
+     "sub": "CLAUSURA 2027 · ARRANCA EL 8 DE ENERO",
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "golpes": [
+    {
+     "r": 0.05
+    }
+   ],
+   "fuente": "Fuente: Uno TV"
+  },
+  {
+   "say": "La Máquina ganó su primer bicampeonato en cuarenta y seis años… y ya suma once estrellas.",
+   "mus": "deportivo",
+   "resalta": [
+    "cuarenta",
+    "seis",
+    "once"
+   ],
+   "colores": [
+    "#1E3A8A",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "dato",
+     "n": "11",
+     "l": "ESTRELLAS DE CRUZ AZUL\nBICAMPEÓN 2026",
+     "cuenta": true,
+     "c": "#3B6FD8",
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "fuente": "Fuente: Publimetro"
+  },
+  {
+   "say": "Opción A: Chivas. En la final le empató tres a tres el global… y perdió cinco a cuatro en penales.",
+   "mus": "deportivo",
+   "resalta": [
+    "chivas",
+    "penales"
+   ],
+   "colores": [
+    "#CD1F2D",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "A · CHIVAS",
+     "items": [
+      {
+       "a": "3-3",
+       "t": "GLOBAL DE LA FINAL",
+       "c": "#CD1F2D"
+      },
+      {
+       "a": "4-5",
+       "t": "EN PENALES",
+       "c": "#CD1F2D"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuente: Uno TV"
+  },
+  {
+   "say": "Opción B: Toluca. En semifinales le ganó la ida dos a uno… pero Cruz Azul remontó y lo eliminó tres a dos en el global.",
+   "mus": "deportivo",
+   "resalta": [
+    "toluca",
+    "remontó"
+   ],
+   "colores": [
+    "#D0021B",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "B · TOLUCA",
+     "items": [
+      {
+       "a": "2-1",
+       "t": "GANÓ LA IDA",
+       "c": "#D0021B"
+      },
+      {
+       "a": "2-3",
+       "t": "GLOBAL DE LA SEMIFINAL",
+       "c": "#D0021B"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuente: Telemundo"
+  },
+  {
+   "say": "Y la primera prueba es aquí: el FC Juárez recibe a Cruz Azul el viernes ocho de enero, a las ocho de la noche, hora de Juárez.",
+   "mus": "deportivo",
+   "resalta": [
+    "juárez",
+    "ocho"
+   ],
+   "colores": [
+    "#C4F52B",
+    "#1E3A8A"
+   ],
+   "graf": [
+    {
+     "k": "titular",
+     "t": "VIE 8 ENE · 8 P. M.\nJUÁREZ VS\nCRUZ AZUL",
+     "hl": [
+      1
+     ],
+     "sub": "JORNADA 1 · HORA DE CD. JUÁREZ",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.3
+    }
+   ],
+   "fuente": "Fuente: Infobae"
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Quién le quita la corona a Cruz Azul: Chivas, Toluca… o los Bravos? ¡Te leo en los comentarios!",
+   "mus": "deportivo",
+   "q": [
+    "¿QUIÉN LE QUITA",
+    "LA CORONA?"
+   ],
+   "opts": [
+    "CHIVAS",
+    "TOLUCA"
+   ]
+  }
+ ],
+ "post": "El Debate de Señor Fútbol 🔥 Cruz Azul es bicampeón (estrella 11, su primer bicampeonato en 46 años). ¿Quién le quita la corona en el Clausura 2027?\n\nA) Chivas: le empató 3-3 el global de la final y perdió 5-4 en penales.\nB) Toluca: en semifinales le ganó la ida 2-1, pero cayó 3-2 en el global.\n\nLa primera prueba: FC Juárez vs Cruz Azul, viernes 8 de enero, 8:00 p. m. (hora de Juárez).\n\n¿A, B… o los Bravos?",
+ "hashtags": [
+  "#LigaMX",
+  "#Clausura2027",
+  "#CruzAzul",
+  "#Chivas",
+  "#Toluca",
+  "#FCJuárez"
+ ],
+ "redes_textos": {
+  "tiktok": "Cruz Azul es bicampeón. ¿Quién le quita la corona en el Clausura 2027: Chivas, Toluca… o los Bravos? 🔥 #ligamx #cruzazul #chivas #toluca #fcjuarez",
+  "youtube": {
+   "titulo": "¿Quién le quita la corona a Cruz Azul? #Shorts",
+   "descripcion": "Chivas perdió la final en penales; Toluca cayó en semifinales. El Clausura 2027 arranca el 8 de enero.\n#LigaMX #CruzAzul"
+  }
+ },
+ "sources": [
+  "https://www.unotv.com/deportes/cruz-azul-hace-historia-la-maquina-vence-a-chivas-y-rompe-46-anos-sin-bicampeonato/",
+  "https://www.publimetro.com.mx/deportes/2026/12/14/cruz-azul-alcanza-la-estrella-11-y-firma-un-bicampeonato-que-espero-46-anos/",
+  "https://www.excelsior.com.mx/deportes/historico-cruz-azul-corona-apertura-2026-y-es-bicampeon-futbol-mexicano",
+  "https://www.telemundo.com/deportes/liga-mx/cruz-azul-va-por-el-bicampeonato-remontan-al-toluca-y-aseguran-lugar-e-rcna613049",
+  "https://www.publimetro.com.mx/deportes/2026/12/06/cruz-azul-esta-en-la-final-la-maquina-remonta-ante-toluca-y-suena-con-el-bicampeonato/",
+  "https://planoinformativo.com/planodeportivo/348329/la-espera-termina-asi-arranca-el-clausura-2027-de-la-liga-mx",
+  "https://infobae.com/mexico/2026/12/21/juarez-vs-cruz-azul-bravos-sorprende-con-los-precios-para-la-jornada-1-del-clausura-2027"
+ ]
+}

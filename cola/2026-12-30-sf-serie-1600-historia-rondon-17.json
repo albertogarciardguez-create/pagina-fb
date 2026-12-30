@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-30-sf-serie-1600-historia-rondon-17",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-30-sf-serie-1600-historia-rondon-17.json",
+ "hora": "2026-12-30 16:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF Series · Historia y curiosidades (imagen)",
+ "serie": "Historia y curiosidades",
+ "tema": "Rondón, 17 goles en el Apertura 2026: cifra que no se veía desde Tito Villa (Apertura 2009)",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 86,
+  "gancho": 18,
+  "actualidad": 14,
+  "exactitud": 15,
+  "valor_informativo": 14,
+  "conversacion": 9,
+  "visual": 9,
+  "monetizable": 7
+ },
+ "costo": "$0"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-30-sf-serie-2000-debate-corona",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-30-sf-serie-2000-debate-corona.json",
+ "hora": "2026-12-30 20:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF Series · El Debate (reel)",
+ "serie": "El Debate",
+ "tema": "¿Quién le quita la corona a Cruz Azul? Chivas (3-3, 4-5 penales) o Toluca (2-1 ida, 2-3 global); J1 Juárez vs Cruz Azul",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 87,
+  "gancho": 17,
+  "actualidad": 15,
+  "exactitud": 15,
+  "valor_informativo": 13,
+  "conversacion": 10,
+  "visual": 9,
+  "monetizable": 8
+ },
+ "costo": "$0"
+}
