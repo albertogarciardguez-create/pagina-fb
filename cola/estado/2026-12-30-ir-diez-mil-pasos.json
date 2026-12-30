@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "148464441688589_122277714788101860",
+   "video_id": "1737470914643159",
+   "url": "https://www.facebook.com/148464441688589/posts/122277714788101860",
+   "programado": "2026-12-30 12:30",
+   "via": "windsor"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-30-ir-diez-mil-pasos.mp4",
- "actualizado": "2026-12-30 07:48"
+ "actualizado": "2026-12-30 08:35",
+ "estado": "completo"
 }

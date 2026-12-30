@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "148464441688589_122277714818101860",
+   "video_id": "954287684345993",
+   "url": "https://www.facebook.com/148464441688589/posts/122277714818101860",
+   "programado": "2026-12-30 16:00",
+   "via": "windsor"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-30-ir-hits-para-ninos.mp4",
- "actualizado": "2026-12-30 07:51"
+ "actualizado": "2026-12-30 08:35",
+ "estado": "completo"
 }
