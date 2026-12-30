@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-29-if-presentate",
+ "plantilla": "general",
+ "segmento": "Preséntate (objetivo del panel profesional)",
+ "seccion": "Quiénes somos",
+ "lugar": "Juárez–El Paso",
+ "titulo": "Dos países. Una frontera. <em>Toda la información.</em>",
+ "bajada": "Puentes, clima, dólar, economía y lo que pasa en Juárez y El Paso, cada día y con fuente.",
+ "arte": {"k": "puente", "izq": "CIUDAD JUÁREZ", "der": "EL PASO"},
+ "fuente": "Impulso Fronterizo",
+ "post": "Somos Impulso Fronterizo: dos países, una frontera, toda la información.\n\nCada día publicamos lo que necesitas para moverte en Juárez y El Paso:\n\n6:30 a. m. · La Línea: tiempos de espera en los puentes, con la lectura de CBP.\n7:00 a. m. · El Clima de Hoy.\n8:00 a. m. · Así Amanece el Dólar.\nDurante el día: noticias de Juárez y El Paso, política nacional, economía, empleo y maquila, y la economía global que toca a la frontera.\n8:30 p. m. · La Conversación: una pregunta para platicar entre vecinos.\n\nNuestras reglas: cada dato lleva su hora y su fuente con enlace, separamos hechos de opiniones y, si algo no se puede verificar, no lo publicamos. Si nos equivocamos, lo corregimos a la vista.\n\n¿Qué información de la frontera te gustaría encontrar aquí cada mañana?",
+ "hashtags": ["#ImpulsoFronterizo", "#CiudadJuárez", "#ElPaso", "#Frontera"],
+ "sources": [],
+ "puntaje": {"veracidad": 25, "diseno": 17, "originalidad": 13, "relevancia": 15, "titular": 9, "interaccion": 8, "marca": 5, "total": 92}
+}
