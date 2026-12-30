@@ -98,3 +98,8 @@ Seguidores nuevos · alcance · reproducciones · comentarios · reacciones · c
 - Personas alcanzadas por día: 564 (24 dic), 776 (23 dic), 846 (22 dic), 10,777 (21 dic, por los dos picos), 1,454 (20 dic).
 - Seguidores: 1,624 (25 dic). +10 en la última semana.
 - El domingo 27 dic el agente completa la línea base de 30 días (26 nov–25 dic) con Windsor.
+
+## 11. Metas semanales del Panel profesional (captura de Alberto, 29 dic: «tómalos en cuenta para las acciones»)
+Semana 27 dic–2 ene: **41 publicaciones públicas (2/41) · 12 reels (2/12)** · 1 reel y 1 publicación con enlace de afiliación (0/1; faltan los enlaces de Mercado Libre de Alberto en `config/ligas.json`) · 5 seguidores ✅. Ritmo hasta el sábado: **≈9 publicaciones y 2–3 videos de SF al día**, siempre ≥ 85 y sin relleno. Detalle y avance: `agentes/AGENTES.md` → «Objetivos semanales del Panel profesional».
+- **El Panel no cuadra con lo publicado por Windsor** (≈19 piezas del 27 al 29 dic contra 2 y 2). Prueba de una variable desde el 29 dic en la noche: **El Fútbol del Día se publica con `facebook_organic_create_reel` al momento, dentro de 21:30–23:00** (los Reels no se pueden programar; si falla, `create_video_post` como siempre y se anota). Los demás videos siguen con `create_video_post` hasta ver si el contador del Panel sube con esas piezas.
+- Cada corrida anota en su control lo publicado en la semana contra la última captura del Panel.
