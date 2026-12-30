@@ -1,6 +1,7 @@
 # Señor Fútbol 4.0 — Reestructuración estratégica (aprobada por Alberto el 25 dic 2026)
 
 > **Manda sobre todo lo anterior de Señor Fútbol** (SF 3.0, mascota presentadora, Deportivo La Cuota, PLAN 8 DIC en lo que toca a SF).
+> **Capa adicional desde el 29 dic 2026: `agentes/SF-SERIES.md`** (10 series permanentes y 8 publicaciones extra al día, con su propia tarea programada). No cambia nada de esta guía; las series usan las plantillas nuevas de `build_sf4.py` (debate, sentencia, var, portada, humor, once_aficion) y el humor tipográfico original sí está permitido ahí (sin mascota).
 > Filosofía: **informar rápido, diseñar excepcionalmente y publicar cuando el aficionado está buscando información.**
 > Prueba de **30 días: del 26 dic 2026 al 24 ene 2027.** Lo publicado antes no se borra: es la referencia para medir.
 

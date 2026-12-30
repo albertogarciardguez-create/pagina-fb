@@ -1,6 +1,6 @@
 # Fábrica de reels — Señor Fútbol
 
-> **Señor Fútbol 4.0 (desde el 26 dic 2026):** sin mascota ni personajes; noticias, resultados y estadísticas con `engine/build_sf4.py` (gráficas) y la plantilla `deportivo` (video). Guía: `agentes/SF-4.0.md`; manda sobre lo de SF que sigue.
+> **Señor Fútbol 4.0 (desde el 26 dic 2026):** sin mascota ni personajes; noticias, resultados y estadísticas con `engine/build_sf4.py` (gráficas) y la plantilla `deportivo` (video). Guía: `agentes/SF-4.0.md`; manda sobre lo de SF que sigue. **Capa adicional (29 dic): `agentes/SF-SERIES.md`** — 10 series permanentes y 8 publicaciones extra al día.
 >
 > **Agentes de redes:** si te lanzó una tarea programada de “Agentes de redes” (planeador, agente Señor Fútbol o agente Impulso Real), sigue **`agentes/AGENTES.md`**: solo se produce lo que Alberto autorizó en la hoja de temario, y la publicación la hace GitHub Actions a partir de `cola/*.json`. Cuentas y secretos: `agentes/CONFIGURAR.md`.
 
