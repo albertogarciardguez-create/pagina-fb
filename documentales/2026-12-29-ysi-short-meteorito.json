@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-29-ysi-short-meteorito",
+ "formato": "vertical",
+ "plantilla": "ysi",
+ "marca": "impulso",
+ "serie": "Episodio completo en el canal",
+ "tts": "elevenlabs",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "pausaFrase": 0.2,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.2,
+ "cc": {
+  "sesenta y seis millones": "66 millones",
+  "doscientos kilómetros": "200 kilómetros",
+  "tres de cada cuatro": "3 de cada 4",
+  "trece de abril de dos mil veintinueve": "13 de abril de 2029",
+  "treinta y dos mil kilómetros": "32,000 kilómetros",
+  "dos mil veintidós": "2022",
+  "treinta y dos minutos": "32 minutos",
+  "dos mil trece": "2013",
+  "veinte metros": "20 metros",
+  "Mil quinientas": "1,500",
+  "viernes trece": "viernes 13"
+ },
+ "scenes": [
+  {
+   "vis": "selva",
+   "say": "Hace sesenta y seis millones de años, una roca del tamaño del monte Everest cayó en Yucatán.",
+   "mus": "foso",
+   "nivel": 0.8,
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.9
+    }
+   ]
+  },
+  {
+   "vis": "impacto",
+   "tiembla": true,
+   "say": "Dejó un cráter de unos doscientos kilómetros. Y tres de cada cuatro especies desaparecieron.",
+   "mus": "foso",
+   "nivel": 0.9,
+   "sfx": [
+    {
+     "k": "trueno",
+     "s": 0,
+     "at": 0.0,
+     "g": 1.0
+    }
+   ]
+  },
+  {
+   "vis": "ciudad",
+   "fase": "explota",
+   "boomAt": [
+    0,
+    0.55
+   ],
+   "tiembla": true,
+   "say": "En dos mil trece, una de apenas veinte metros explotó sobre Rusia. Nadie la vio venir. Mil quinientas personas resultaron heridas.",
+   "sfx": [
+    {
+     "k": "trueno",
+     "s": 0,
+     "at": 0.55,
+     "g": 1.0
+    }
+   ]
+  },
+  {
+   "vis": "apophis",
+   "chips": [
+    "VIERNES 13 · ABRIL 2029",
+    "APOPHIS · ≈ 340 M"
+   ],
+   "bigAt": [
+    0,
+    0.55
+   ],
+   "say": "Y el viernes trece de abril de dos mil veintinueve, Apophis pasará más cerca que muchos satélites."
+  },
+  {
+   "vis": "cara",
+   "frase": "¿TÚ QUÉ\nHARÍAS?",
+   "pal": "rojo",
+   "say": "¿Qué harías tú si supieras la fecha exacta? El episodio completo ya está en el canal.",
+   "mus": "mayor",
+   "nivel": 0.6
+  },
+  {
+   "vis": "cierre",
+   "tipo": "cierre",
+   "say": "Te leo en los comentarios.",
+   "chip": "¿Y SI…? · EPISODIO 1"
+  }
+ ],
+ "post": "¿Y si mañana cayera otro meteorito como el de Yucatán? Piloto de la serie «¿Y SI…?» de Impulso Real.",
+ "hashtags": [
+  "#YSi",
+  "#Apophis",
+  "#Chicxulub",
+  "#ImpulsoReal"
+ ],
+ "sources": [
+  "https://science.nasa.gov/solar-system/asteroids/apophis-facts/",
+  "https://www.smithsonianmag.com/smart-news/in-2022-nasa-intentionally-slammed-a-spacecraft-into-an-asteroid-new-images-reveal-the-collision-created-a-stadium-size-crater-180989955/",
+  "https://www.livescience.com/space/asteroids/science-history-dart-humanitys-first-ever-asteroid-deflection-mission-punches-a-space-rock-in-the-face-sept-26-2022"
+ ],
+ "tts_respaldo": "edge",
+ "hook": [
+  "¿Y SI MAÑANA",
+  "CAE UN METEORITO?"
+ ],
+ "titulo": [
+  "¿Y SI…?",
+  "CAE UN METEORITO"
+ ]
+}

@@ -5,8 +5,10 @@
 html,body{margin:0;background:#000}</style></head><body><canvas id="cv" width="1920" height="1080"></canvas><script>
 // «¿Y SI…?» — Impulso Real. Cine de un color: cada toma es un monocromo con un acento, formato cinemascope 2.39:1,
 // capas en paralaje, siluetas, un disco celeste gigante y una figura pequeña con bufanda naranja (Lía). Todo en Canvas 2D.
-const S = window.STORY, T = window.TIMING, W = 1920, H = 1080, cv = document.getElementById('cv'), g = cv.getContext('2d');
-const BAR = Math.round((H - W / 2.39) / 2);                   // franjas negras del cinemascope
+const S = window.STORY, T = window.TIMING, V = S.formato === 'vertical', W = V ? 1080 : 1920, H = V ? 1920 : 1080, FS = V ? 0.62 : 1, cv = document.getElementById('cv'), g = cv.getContext('2d');
+cv.width = W; cv.height = H;
+if (FS !== 1) { const fd = Object.getOwnPropertyDescriptor(CanvasRenderingContext2D.prototype, 'font'); Object.defineProperty(g, 'font', { get() { return fd.get.call(this); }, set(v) { fd.set.call(this, String(v).replace(/(\d+(?:\.\d+)?)px/, (m, n) => (n * FS).toFixed(1) + 'px')); } }); }
+const BAR = V ? 190 : Math.round((H - W / 2.39) / 2);                   // franjas negras del cinemascope
 const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), lerp = (a, b, k) => a + (b - a) * k, ss = x => { x = cl(x); return x * x * (3 - 2 * x); };
 let _s = 1; const rnd = () => (_s = (_s * 16807) % 2147483647) / 2147483647;
 const cuts = T.cuts, total = T.total;
@@ -23,7 +25,7 @@ function selva(c, w, h, col, seed, alto) { _s = seed; c.fillStyle = col; c.begin
   for (let k = 0; k < 14; k++) { const x = rnd() * w, y = h - alto * (0.9 + rnd() * 0.5); c.fillRect(x - 4, y, 8, h - y); for (let f = 0; f < 6; f++) { c.save(); c.translate(x, y); c.rotate(-1.2 + f * 0.48); c.beginPath(); c.ellipse(55, 0, 60, 9, 0, 0, 6.283); c.fill(); c.restore(); } } }
 function piramide(c, x, y, s, col) { c.fillStyle = col; for (let k = 0; k < 6; k++) c.fillRect(x - s * (1 - k * 0.15), y - (k + 1) * s * 0.17, s * 2 * (1 - k * 0.15), s * 0.17 + 1);
   c.fillRect(x - s * 0.16, y - s * 1.2, s * 0.32, s * 0.2); c.fillRect(x - s * 0.07, y - s * 1.02, s * 0.14, s * 1.02); }
-function lia(c, x, y, h, col, bufanda, t, mira = 1, viento = 1, rim = null) {  // Lía de cuerpo entero (silueta anime con luz de contorno)
+function lia(c, x, y, h, col, bufanda, t, mira = 1, viento = 1, rim = null) { return;  // Lía de cuerpo entero (silueta anime con luz de contorno)
   c.save(); c.translate(x, y); c.scale(mira * h / 100, h / 100);
   const cuerpo = () => { c.beginPath(); c.moveTo(-6, 0); c.lineTo(-5.5, -36); c.lineTo(-12, -40); c.quadraticCurveTo(-15, -56, -11, -66); c.lineTo(-8, -71); c.lineTo(8, -71); c.lineTo(11, -66); c.quadraticCurveTo(15, -56, 12, -40); c.lineTo(5.5, -36); c.lineTo(6, 0); c.lineTo(2, 0); c.lineTo(0.5, -30); c.lineTo(-0.5, -30); c.lineTo(-2, 0); c.closePath();
     // cabeza con pelo en picos (estilo anime)
@@ -34,7 +36,7 @@ function lia(c, x, y, h, col, bufanda, t, mira = 1, viento = 1, rim = null) {  /
   c.fillStyle = bufanda; c.beginPath(); c.moveTo(-8, -72); c.lineTo(8, -72); c.lineTo(8, -67); c.lineTo(-8, -67); c.fill();
   c.beginPath(); c.moveTo(-6, -71); for (let k = 0; k <= 9; k++) c.lineTo(-6 - k * 7 * viento, -70 + Math.sin(t * 7 + k * 0.9) * (2 + k * 0.9) + k * 0.6); for (let k = 9; k >= 0; k--) c.lineTo(-6 - k * 7 * viento, -65 + Math.sin(t * 7 + k * 0.9) * (2 + k * 0.9) + k * 0.6); c.fill();
   c.restore(); }
-function liaCara(c, x, y, s, t, p, mira = 1, habla = 0) {  // primer plano anime: ojos grandes que reflejan el cielo
+function liaCara(c, x, y, s, t, p, mira = 1, habla = 0) { return;  // primer plano anime: ojos grandes que reflejan el cielo
   c.save(); c.translate(x, y); c.scale(mira * s / 1000, s / 1000);
   const PELO = '#2b2758', PIEL = '#f2cdb8', SOMBRA = '#cf9e8e', sw = Math.sin(t * 2.2) * 10;
   // pelo de atrás
@@ -69,7 +71,7 @@ function liaCara(c, x, y, s, t, p, mira = 1, habla = 0) {  // primer plano anime
   c.strokeStyle = '#6f6ab8'; c.lineWidth = 12; c.beginPath(); c.arc(0, -120, 160, Math.PI * 1.18, Math.PI * 1.42); c.stroke(); c.beginPath(); c.arc(0, -120, 160, Math.PI * 1.58, Math.PI * 1.82); c.stroke();
   c.strokeStyle = p[3]; c.lineWidth = 4; c.globalAlpha = 0.45; c.beginPath(); c.moveTo(250, -160); c.quadraticCurveTo(300, 100, 250 + sw, 320); c.stroke(); c.beginPath(); c.arc(0, -40, 262, -1.45, -0.35); c.stroke(); c.globalAlpha = 1;
   c.restore(); }
-function capCard(t, i, sc) { const cp = sc.cap; if (!cp) return; const k = (t - cuts[i]) / 3.2; if (k < 0 || k > 1) return; const a = ss(k / 0.15) * (1 - ss((k - 0.8) / 0.2));
+function capCard(t, i, sc) { const cp = sc.cap; if (!cp) return; const k = (t - cuts[i] - (i === 0 && S.hook ? 2.8 : 0)) / 3.2; if (k < 0 || k > 1) return; const a = ss(k / 0.15) * (1 - ss((k - 0.8) / 0.2));
   g.save(); g.globalAlpha = a; g.fillStyle = 'rgba(0,0,0,.55)'; g.fillRect(0, BAR, W, H - 2 * BAR); g.textAlign = 'left';
   g.font = '260px BB'; g.fillStyle = '#ff7a25'; g.fillText(String(cp.n).padStart(2, '0'), 150 + (1 - a) * -60, H * 0.62);
   g.fillStyle = '#fff'; g.fillRect(470, H * 0.38, 6, 230); g.font = '600 30px MS'; g.fillText('CAPÍTULO ' + cp.n, 510, H * 0.44); g.font = '110px BB'; g.fillText(cp.t, 510, H * 0.56); g.restore(); }
@@ -91,7 +93,7 @@ function lineasVelocidad(t, a, col) { if (a <= 0) return; _s = 5 + Math.floor(t 
   g.restore(); }
 function chip(txt, x, y, a, col) { if (a <= 0) return; g.save(); g.globalAlpha = a; g.font = '600 30px MS'; const w = g.measureText(txt).width + 44;
   g.fillStyle = 'rgba(0,0,0,.55)'; g.fillRect(x, y, w, 52); g.fillStyle = col; g.fillRect(x, y, 6, 52); g.fillStyle = '#fff'; g.textBaseline = 'middle'; g.fillText(txt, x + 24, y + 27); g.restore(); }
-function cifra(txt, sub, x, y, a, col) { if (a <= 0) return; g.save(); g.globalAlpha = a; g.textAlign = 'center'; g.font = '200px BB'; g.fillStyle = col; g.shadowColor = col; g.shadowBlur = 30; g.fillText(txt, x, y);
+function cifra(txt, sub, x, y, a, col) { if (a <= 0) return; if (V) x = W / 2; g.save(); g.globalAlpha = a; g.textAlign = 'center'; g.font = (V ? 330 : 200) + 'px BB'; g.fillStyle = col; g.shadowColor = col; g.shadowBlur = 30; g.fillText(txt, x, y);
   g.shadowBlur = 0; g.font = '600 30px MS'; g.fillStyle = '#fff'; g.fillText(sub, x, y + 52); g.restore(); }
 // ---------- capas fijas ----------
 const SELVA1 = capa(2400, 500, (c, w, h) => selva(c, w, h, '#2a0508', 3, 230)), SELVA2 = capa(2600, 600, (c, w, h) => selva(c, w, h, '#0c0102', 9, 330));
@@ -116,11 +118,11 @@ const VIS = {
   pregunta(i, t, u) { const p = PAL.noche; cielo(p); g.globalAlpha = 0.8 + 0.2 * Math.sin(t * 3); g.drawImage(ESTRELLAS, -u * 40, 0); g.globalAlpha = 1;
     const x = W * 0.68 - u * 90, y = H * 0.32; disco(x, y, 6, p[2], '#ffffff', 6);
     g.drawImage(MONTE, -200 - u * 120, H - BAR - 520); liaCara(g, W * 0.25, H * 0.6, 820 + u * 70, t, p, 1, 0);
-    g.save(); g.globalAlpha = ss((t - tEsc(i, 0, 0.35)) / 0.8); g.textAlign = 'center'; g.font = '150px BB'; g.fillStyle = '#fff'; g.shadowColor = p[2]; g.shadowBlur = 40; g.fillText(S.scenes[i].frase || '¿Y SI CAYERA OTRO?', W * 0.68, H * 0.52); g.restore(); },
+    g.save(); g.globalAlpha = ss((t - tEsc(i, 0, 0.35)) / 0.8); g.textAlign = 'center'; g.font = '150px BB'; g.fillStyle = '#fff'; g.shadowColor = p[2]; g.shadowBlur = 40; g.fillText(S.scenes[i].frase || '¿Y SI CAYERA OTRO?', W * 0.5, H * 0.5); g.restore(); },
   cara(i, t, u) { const sc = S.scenes[i], p = PAL[sc.pal || 'noche']; cielo(p); g.drawImage(ESTRELLAS, -u * 40, 0); lluviaFuego(t, p, 14, 0.35, 120, 31 + i, 180);
     g.drawImage(MONTE, -200 - u * 120, H - BAR - 520); liaCara(g, W * 0.25, H * 0.6, 820 + u * 70, t, p, 1, 0);
-    g.save(); g.globalAlpha = ss((t - tEsc(i, ...(sc.fraseAt || [0, 0.15]))) / 0.8); g.textAlign = 'center'; g.font = '140px BB'; g.fillStyle = '#fff'; g.shadowColor = p[2]; g.shadowBlur = 40;
-    (sc.frase || '').split('\n').forEach((l, k, a) => g.fillText(l, W * 0.68, H * 0.52 + (k - (a.length - 1) / 2) * 140)); g.restore(); },
+    g.save(); g.globalAlpha = ss((t - tEsc(i, ...(sc.fraseAt || [0, 0.15]))) / 0.8); g.textAlign = 'center'; g.font = '190px BB'; g.fillStyle = '#fff'; g.shadowColor = p[2]; g.shadowBlur = 50; const sz = 190 * FS;
+    (sc.frase || '').split('\n').forEach((l, k, a) => g.fillText(l, W * 0.5, H * 0.46 + (k - (a.length - 1) / 2) * sz)); g.restore(); },
   cifra(i, t, u) { const sc = S.scenes[i], p = PAL[sc.pal || 'rojo'], z = 1 + u * 0.05; cielo(p); g.save(); g.translate(W / 2, H / 2); g.scale(z, z); g.translate(-W / 2, -H / 2);
     if (sc.fondo !== 'tierra') g.drawImage(ESTRELLAS, -u * 50, 0);
     if (sc.disco) disco(sc.big || sc.bigs ? W * 0.8 : W * 0.5, H * 0.5, 300, p[2], p[3], 1.9);
@@ -137,7 +139,7 @@ const VIS = {
     const tb = tEsc(i, ...(sc.boomAt || [0, 0.35])); let fl = 0;
     if (f === 'luz' || f === 'explota') { const k = f === 'luz' ? ss(u * 1.1) : 1, x = lerp(W * 1.15, W * 0.38, k), y = lerp(BAR + 30, H * 0.3, k);
       g.save(); g.globalCompositeOperation = 'lighter'; const gr = g.createLinearGradient(x, y, x + 900, y - 260); gr.addColorStop(0, '#fff'); gr.addColorStop(0.2, p[3]); gr.addColorStop(1, p[2] + '00'); g.strokeStyle = gr; g.lineWidth = 30 + k * 30; g.beginPath(); g.moveTo(x, y); g.lineTo(x + 900, y - 260); g.stroke();
-      disco(x, y, 30 + k * 60, p[3], '#ffffff', 4); g.restore(); if (f === 'explota' && t > tb) { const q = t - tb; fl = Math.max(0, 1 - q / 1.4); g.save(); g.globalCompositeOperation = 'lighter'; disco(x, y, 80 + q * 420, p[2], '#fff8e0', 2.2); g.restore();
+      disco(x, y, 30 + k * 60, p[3], '#ffffff', 4); g.restore(); if (f === 'explota' && t > tb) { const q = t - tb; fl = Math.max(0, 1 - q / 1.2) * 0.85; if (q < 2.2) { g.save(); g.globalAlpha = 1 - q / 2.2; g.globalCompositeOperation = 'lighter'; disco(x, y, 80 + q * 260, p[2], '#fff8e0', 2.0); g.restore(); }
         g.save(); g.strokeStyle = p[3]; g.globalAlpha = Math.max(0, 1 - q / 4); g.lineWidth = 6; g.beginPath(); g.arc(x, y, q * 700, 0, 6.283); g.stroke(); g.restore(); } }
     _s = 900; g.fillStyle = '#04060a'; let x0 = -40 - u * 50; const ventanas = []; while (x0 < W + 40) { const w = 70 + rnd() * 120, h = 120 + rnd() * 330; g.fillRect(x0, H - BAR - h, w, h + 5);
       for (let wy = H - BAR - h + 20; wy < H - BAR - 20; wy += 34) for (let wx = x0 + 12; wx < x0 + w - 18; wx += 26) if (rnd() < 0.45) ventanas.push([wx, wy]); x0 += w + 6 + rnd() * 20; }
@@ -149,12 +151,12 @@ const VIS = {
     if (sc.big) { const k = ss((t - tEsc(i, ...(sc.bigAt || [0, 0.4]))) / 0.6); g.save(); g.fillStyle = 'rgba(0,0,0,' + 0.4 * k + ')'; g.fillRect(0, 0, W, H); g.restore(); cifra(sc.big, sc.sub || '', W * 0.5, H * 0.44, k, p[3]); }
     (sc.chips || []).forEach((c, k) => chip(c, 90, BAR + 60 + k * 70, ss((t - tEsc(i, 0, 0.1 + k * 0.3)) / 0.5), PAL.teal[2])); },
   radar(i, t, u) { const sc = S.scenes[i], p = PAL[sc.pal || 'teal']; cielo(['#010609', '#03141c', '#052430']); g.drawImage(ESTRELLAS, -u * 30, 0);
-    const cx = W * 0.3, cy = H * 0.52, R = 300; g.save(); g.strokeStyle = p[2] + '55'; g.lineWidth = 2; for (let r = 1; r <= 4; r++) { g.beginPath(); g.arc(cx, cy, R * r / 4, 0, 6.283); g.stroke(); }
+    const cx = V ? W * 0.5 : W * 0.3, cy = V ? H * 0.36 : H * 0.52, R = 300; g.save(); g.strokeStyle = p[2] + '55'; g.lineWidth = 2; for (let r = 1; r <= 4; r++) { g.beginPath(); g.arc(cx, cy, R * r / 4, 0, 6.283); g.stroke(); }
     g.beginPath(); g.moveTo(cx - R, cy); g.lineTo(cx + R, cy); g.moveTo(cx, cy - R); g.lineTo(cx, cy + R); g.stroke();
     const a = t * 1.6; g.globalCompositeOperation = 'lighter'; const gr = g.createConicGradient ? g.createConicGradient(a - 0.8, cx, cy) : null; if (gr) { gr.addColorStop(0, p[2] + '00'); gr.addColorStop(0.12, p[2] + '66'); gr.addColorStop(0.13, p[2] + '00'); g.fillStyle = gr; g.beginPath(); g.arc(cx, cy, R, 0, 6.283); g.fill(); }
     _s = 40 + i; const n = Math.floor(10 + u * 140); for (let k = 0; k < n; k++) { const ang = rnd() * 6.283, rr = 30 + rnd() * (R - 40), x = cx + Math.cos(ang) * rr, y = cy + Math.sin(ang) * rr; g.fillStyle = k % 17 === 0 ? PAL.rojo[2] : p[3]; g.fillRect(x - 2.5, y - 2.5, 5, 5); } g.restore();
     disco(cx, cy, 8, p[2], '#fff', 3);
-    if (sc.big) cifra(sc.big, sc.sub || '', W * 0.68, H * 0.46, ss((t - tEsc(i, ...(sc.bigAt || [0, 0.4]))) / 0.6), sc.rojo ? PAL.rojo[3] : p[3]);
+    if (sc.big) cifra(sc.big, sc.sub || '', W * 0.68, V ? H * 0.64 : H * 0.46, ss((t - tEsc(i, ...(sc.bigAt || [0, 0.4]))) / 0.6), sc.rojo ? PAL.rojo[3] : p[3]);
     (sc.chips || []).forEach((c, k) => chip(c, 90, BAR + 60 + k * 70, ss((t - tEsc(i, 0, 0.1 + k * 0.3)) / 0.5), p[2])); },
   apophis(i, t, u) { const p = PAL.teal; cielo(['#010609', '#03141c', '#052430']); g.drawImage(ESTRELLAS, 0, 0);
     const cx = W * 0.5, cy = H + 1330 - u * 40; g.save(); const gr = g.createRadialGradient(cx, cy, 1500, cx, cy, 1680); gr.addColorStop(0, p[1]); gr.addColorStop(0.92, p[2]); gr.addColorStop(1, p[2] + '00'); g.fillStyle = gr; g.beginPath(); g.arc(cx, cy, 1680, 0, 6.283); g.fill();
@@ -180,22 +182,36 @@ const VIS = {
     g.font = '600 34px MS'; g.fillText((S.serie || 'CAE UN METEORITO').toUpperCase(), W / 2, H * 0.36 + 60); g.restore(); },
 };
 // ---------- subtítulos discretos (estilo cine) ----------
-function subtitulo(t, i) { const st = (T.scenes[i] || {}).sents || []; const se = st.find(s => t >= s.start - 0.05 && t <= s.end + 0.25); if (!se) return;
+function subtitulo(t, i) { const st = (T.scenes[i] || {}).sents || []; const se = st.find(s => t >= s.start - 0.05 && t <= s.end + 0.2); if (!se) return;
   let txt = se.text; (S.cc ? Object.entries(S.cc) : []).forEach(([a, b]) => txt = txt.split(a).join(b));
-  const words = txt.split(' '), chunks = []; let cur = ''; for (const w of words) { if ((cur + ' ' + w).trim().length > 46 && cur) { chunks.push(cur); cur = w; } else cur = (cur + ' ' + w).trim(); } if (cur) chunks.push(cur);
-  const k = Math.min(chunks.length - 1, Math.floor((t - se.start) / Math.max(0.01, se.end - se.start) * chunks.length));
-  g.save(); g.font = '600 34px MS'; g.textAlign = 'center'; g.fillStyle = '#fff'; g.shadowColor = '#000'; g.shadowBlur = 8; g.fillText(chunks[Math.max(0, k)], W / 2, H - BAR - 46); g.restore(); }
+  const ws = txt.toUpperCase().split(/\s+/).filter(Boolean), ch = []; let cur = [];
+  for (const w of ws) { if (cur.length && (cur.length >= 3 || (cur.join(' ') + ' ' + w).length > 20)) { ch.push(cur); cur = []; } cur.push(w); } if (cur.length) ch.push(cur);
+  const tot = ws.join(' ').length + ch.length, dur = Math.max(0.3, se.end - se.start); let acc = 0, ci = 0, wi = 0, q = (t - se.start) / dur * tot;
+  for (let k = 0; k < ch.length; k++) { const L = ch[k].join(' ').length + 1; if (q < acc + L || k === ch.length - 1) { ci = k; let a2 = acc; for (let j = 0; j < ch[k].length; j++) { a2 += ch[k][j].length + 1; if (q < a2) { wi = j; break; } wi = j; } break; } acc += L; }
+  const c = ch[ci], y = V ? H * 0.8 : H - BAR - 64; g.save(); g.font = (V ? 150 : 92) + 'px BB'; g.textBaseline = 'alphabetic'; g.lineJoin = 'round';
+  const sp = g.measureText(' ').width, wd = c.map(w => g.measureText(w).width), tw = wd.reduce((a, b) => a + b, 0) + sp * (c.length - 1); let x = W / 2 - tw / 2;
+  const ws0 = st.indexOf(se); c.forEach((w, j) => { const on = j === wi, pop = on ? 1 + 0.14 * (1 - ss(((t - se.start) / dur * tot % 6) / 2)) : 1;
+    g.save(); g.translate(x + wd[j] / 2, y); g.scale(pop, pop); g.textAlign = 'center'; g.strokeStyle = '#000'; g.lineWidth = 12 * FS; g.strokeText(w, 0, 0); g.fillStyle = on ? '#FF6A3D' : '#fff'; g.fillText(w, 0, 0); g.restore(); x += wd[j] + sp; });
+  g.restore(); }
+function gancho(t) { if (!S.hook || t > 3.0) return; const a = ss(t / 0.25) * (1 - ss((t - 2.6) / 0.4)); g.save(); g.globalAlpha = a; g.fillStyle = 'rgba(0,0,0,.5)'; g.fillRect(0, BAR, W, H - 2 * BAR);
+  g.textAlign = 'center'; g.font = (V ? 210 : 170) + 'px BB'; const sz = (V ? 210 : 170) * FS, k = 1 + 0.08 * (1 - ss(t / 0.5));
+  g.translate(W / 2, H * 0.47); g.scale(k, k); S.hook.forEach((l, j) => { g.fillStyle = j ? '#FF6A3D' : '#fff'; g.shadowColor = '#000'; g.shadowBlur = 30; g.fillText(l, 0, (j - (S.hook.length - 1) / 2) * sz * 1.02 + sz * 0.35); }); g.restore(); }
 function render(t) { t = Math.max(0, Math.min(total - 0.001, t)); const i = escAt(t), sc = S.scenes[i], u = (t - cuts[i]) / Math.max(0.1, fin(i) - cuts[i]);
   g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = '#000'; g.fillRect(0, 0, W, H);
   const sh = sc.tiembla ? Math.max(0, 1 - (t - cuts[i]) / 1.2) * 14 : 0; g.translate((Math.random() - 0.5) * sh, (Math.random() - 0.5) * sh);
+  { const st = (T.scenes[i] || {}).sents || []; let si = 0; st.forEach((e, k) => { if (t >= e.start - 0.05) si = k; }); const t0 = st[si] ? st[si].start : cuts[i], kk = ss((t - t0) / 0.35);
+    const Z = [1, 1.05, 1.025, 1.06], O = [0, -20, 15, -10], zp = si ? Z[(si - 1) % 4] : Z[0], op = si ? O[(si - 1) % 4] : O[0], z = lerp(zp, Z[si % 4], kk) + 0.025 * (1 - ss((t - t0) / 0.3)) * (si ? 1 : 0), ox = lerp(op, O[si % 4], kk);
+    g.translate(W / 2 + ox, H / 2); g.scale(z, z); g.translate(-W / 2, -H / 2); }
   (VIS[sc.vis] || VIS.selva)(i, t, u); g.restore();
   g.globalAlpha = 1; g.drawImage(GRANO, (t * 997) % 512 - 512, (t * 613) % 512 - 512, W + 1024, H + 1024);
   const vi = g.createRadialGradient(W / 2, H / 2, H * 0.4, W / 2, H / 2, W * 0.62); vi.addColorStop(0, 'rgba(0,0,0,0)'); vi.addColorStop(1, 'rgba(0,0,0,.55)'); g.fillStyle = vi; g.fillRect(0, 0, W, H);
   let neg = 0; for (let k = 1; k < cuts.length; k++) neg = Math.max(neg, 1 - ss(Math.abs(t - cuts[k]) / 0.16)); neg = Math.max(neg, 1 - ss(t / 0.6), 1 - ss((total - t) / 0.8));
   if (neg > 0) { g.fillStyle = `rgba(0,0,0,${neg})`; g.fillRect(0, 0, W, H); }
   g.fillStyle = '#000'; g.fillRect(0, 0, W, BAR); g.fillRect(0, H - BAR, W, BAR);
-  capCard(t, i, sc); subtitulo(t, i);
-  g.save(); g.font = '600 20px MS'; g.fillStyle = 'rgba(255,255,255,.55)'; g.fillText('IMPULSO REAL · ¿Y SI…?', 40, BAR - 18); g.textAlign = 'right'; g.fillText(sc.chip || 'RECREACIÓN ILUSTRATIVA', W - 40, BAR - 18); g.restore(); }
+  capCard(t, i, sc); subtitulo(t, i); gancho(t);
+  g.fillStyle = '#FF6A3D'; g.fillRect(0, BAR - 4, W * t / total, 4);
+  if (V && S.titulo) { g.save(); g.textAlign = 'center'; g.font = '120px BB'; g.fillStyle = '#fff'; S.titulo.forEach((l, j) => { g.fillStyle = j ? '#FF6A3D' : '#fff'; g.fillText(l, W / 2, 80 + j * 74); }); g.restore(); }
+  g.save(); g.font = '600 20px MS'; g.fillStyle = 'rgba(255,255,255,.55)'; if (!V) g.fillText('IMPULSO REAL · ¿Y SI…?', 40, BAR - 18); g.textAlign = 'right'; if (!V) g.fillText(sc.chip || 'RECREACIÓN ILUSTRATIVA', W - 40, BAR - 18); else { g.textAlign = 'center'; g.fillText(sc.chip || 'RECREACIÓN ILUSTRATIVA', W / 2, H - BAR + 40); } g.restore(); }
 window.render = render; window.frame = t => { render(t); return cv.toDataURL('image/jpeg', 0.9).split(',')[1]; };
 document.fonts.load('150px BB').then(() => document.fonts.load('600 30px MS')).then(() => { render(0.7); window.READY = true; });
 </script></body></html>
