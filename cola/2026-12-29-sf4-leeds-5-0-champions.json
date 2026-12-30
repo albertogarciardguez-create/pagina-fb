@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-29-sf4-leeds-5-0-champions",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-29-sf4-leeds-5-0-champions.json",
+ "hora": "2026-12-29 19:00",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · video corto deportivo (tema mesa) · reel extra",
+ "serie": "Resultados",
+ "tema": "Hull 0-5 Leeds: Calvert-Lewin, Justin, Elvedi y doblete de Stach; Leeds 4.º con 30; mañana Villa–Liverpool",
+ "objetivo": "alcance",
+ "calidad": {"total": 87, "gancho": 18, "actualidad": 18, "exactitud": 15, "valor_informativo": 13, "conversacion": 9, "visual": 9, "monetizable": 5},
+ "costo": "$0"
+}

@@ -1,0 +1,231 @@
+{
+ "id": "2026-12-29-sf4-leeds-5-0-champions",
+ "titulo": "SF 4.0 · Hull 0-5 Leeds: el Leeds se mete en zona de Champions",
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "liga": "PREMIER LEAGUE · JORNADA 18",
+ "colores": [
+  "#F2F1EB",
+  "#FFCD00"
+ ],
+ "nota": "Reel extra (pedido de Alberto 29 dic: «agrega reels adicionales si se requiere»; Panel: reels 99.2 % de las visualizaciones, mejor duración 30–45 s). Datos verificados por la corrida de la tarde (AP y theScore) y releídos en AP 17:10: Hull 0-5 Leeds; Calvert-Lewin 5' (p), Justin y Elvedi antes del descanso (3-0 al medio), Stach 80' y 87'; Leeds 30 y 4.º, a 8 del Arsenal. Liverpool 30 con 17 PJ (Sports Mole + Vavel), juega mañana en Villa. Minutos de Justin y Elvedi solo en theScore → «antes del descanso».",
+ "scenes": [
+  {
+   "say": "¡Cinco a cero! El Leeds goleó al Hull… y ya está en zona de Champions.",
+   "mus": "deportivo",
+   "resalta": [
+    "cinco",
+    "cero",
+    "champions"
+   ],
+   "chip": {
+    "t": "FINAL · JORNADA 18",
+    "r": 0
+   },
+   "graf": [
+    {
+     "k": "marcador",
+     "local": "HULL CITY",
+     "visita": "LEEDS",
+     "cl": "#F5A12D",
+     "cv": "#FFCD00",
+     "gl": 0,
+     "gv": 5,
+     "min": "FINAL",
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "golpes": [
+    {
+     "r": 0.05
+    }
+   ],
+   "fuente": "Fuentes: AP · theScore"
+  },
+  {
+   "say": "Calvert-Lewin abrió de penal al minuto cinco… y Justin y Elvedi pusieron el tres a cero antes del descanso.",
+   "mus": "deportivo",
+   "resalta": [
+    "penal",
+    "tres",
+    "cero"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "LOS GOLES DEL LEEDS",
+     "items": [
+      {
+       "a": "5'",
+       "t": "CALVERT-LEWIN (PENAL)",
+       "c": "#FFCD00"
+      },
+      {
+       "a": "1T",
+       "t": "JAMES JUSTIN",
+       "c": "#FFCD00"
+      },
+      {
+       "a": "1T",
+       "t": "NICO ELVEDI",
+       "c": "#FFCD00"
+      },
+      {
+       "a": "80'",
+       "t": "ANTON STACH",
+       "c": "#FFCD00"
+      },
+      {
+       "a": "87'",
+       "t": "ANTON STACH",
+       "c": "#FFCD00"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: AP · theScore"
+  },
+  {
+   "say": "Y en el segundo tiempo, Anton Stach metió dos: al ochenta y al ochenta y siete.",
+   "mus": "deportivo",
+   "resalta": [
+    "stach",
+    "dos"
+   ],
+   "graf": [
+    {
+     "k": "dato",
+     "n": "2",
+     "l": "GOLES DE STACH · 80' Y 87'",
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "fuente": "Fuentes: AP · theScore"
+  },
+  {
+   "say": "El Leeds llega a treinta puntos y sube al cuarto lugar, a ocho del líder.",
+   "mus": "deportivo",
+   "resalta": [
+    "treinta",
+    "cuarto"
+   ],
+   "graf": [
+    {
+     "k": "tabla",
+     "titulo": "PREMIER · ARRIBA",
+     "filas": [
+      {
+       "pos": 1,
+       "t": "ARSENAL",
+       "pts": 38,
+       "c": "#EF0107"
+      },
+      {
+       "pos": 2,
+       "t": "MAN CITY",
+       "pts": 35,
+       "c": "#6CABDD"
+      },
+      {
+       "pos": 3,
+       "t": "BRIGHTON",
+       "pts": 34,
+       "c": "#0057B8"
+      },
+      {
+       "pos": 4,
+       "t": "LEEDS",
+       "pts": 30,
+       "hl": true,
+       "c": "#FFCD00"
+      },
+      {
+       "pos": 5,
+       "t": "LIVERPOOL",
+       "pts": 30,
+       "c": "#C8102E"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: AP · Sports Mole"
+  },
+  {
+   "say": "Pero ojo: mañana el Liverpool visita al Aston Villa. Si gana, le quita el cuarto lugar.",
+   "mus": "deportivo",
+   "resalta": [
+    "liverpool",
+    "cuarto"
+   ],
+   "graf": [
+    {
+     "k": "titular",
+     "t": "MAÑANA\nVILLA VS\nLIVERPOOL",
+     "hl": [
+      2
+     ],
+     "sub": "MIÉ 30 · 13:15 (CD. JUÁREZ)",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuente: Football Web Pages"
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿El Leeds termina la temporada en Champions?",
+   "mus": "deportivo",
+   "q": [
+    "¿EL LEEDS TERMINA",
+    "EN CHAMPIONS?"
+   ],
+   "opts": [
+    "SÍ, SE QUEDA ARRIBA",
+    "NO, SE CAE"
+   ]
+  }
+ ],
+ "post": "FINAL: Hull City 0-5 Leeds United.\n\nCalvert-Lewin de penal al 5', James Justin y Nico Elvedi antes del descanso, y doblete de Anton Stach al 80' y 87'.\n\nEl Leeds llega a 30 puntos y sube al 4.º lugar, a 8 del líder Arsenal. Mañana el Liverpool (30) visita al Aston Villa: si gana, le quita el lugar.\n\n¿El Leeds termina la temporada en Champions?",
+ "hashtags": [
+  "#PremierLeague",
+  "#Leeds",
+  "#LeedsUnited",
+  "#CalvertLewin"
+ ],
+ "redes_textos": {
+  "tiktok": "Hull 0-5 Leeds 😳 El Leeds ya es 4.º en la Premier. ¿Termina en Champions? #leeds #premierleague #futbol #calvertlewin",
+  "youtube": {
+   "titulo": "Hull 0-5 Leeds: el Leeds se mete en zona de Champions #Shorts",
+   "descripcion": "Calvert-Lewin, Justin, Elvedi y doblete de Stach. Leeds 4.º con 30 puntos.\n#Leeds #PremierLeague"
+  }
+ },
+ "sources": [
+  "https://www.wsls.com/sports/2026/12/29/high-flying-leeds-up-to-fourth-in-the-premier-league-with-5-0-rout-of-hull/",
+  "https://www.thescore.com/epl/news/3695577/brighton-held-to-draw-with-spurs-leeds-thrash-hull-to-go-4-th",
+  "https://www.thescore.com/epl/event/98438",
+  "https://www.sportsmole.co.uk/football/premier-league/",
+  "https://www.footballwebpages.co.uk/premier-league/20261230"
+ ]
+}
