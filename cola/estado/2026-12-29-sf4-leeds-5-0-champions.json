@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "2268103560410810",
+   "url": "https://www.facebook.com/325163200942174/videos/2268103560410810",
+   "programado": "2026-12-29 19:00",
+   "via": "windsor",
+   "fecha": "2026-12-29 17:16"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-29-sf4-leeds-5-0-champions.mp4",
- "actualizado": "2026-12-29 17:12"
+ "actualizado": "2026-12-29 17:16",
+ "estado": "completo"
 }
