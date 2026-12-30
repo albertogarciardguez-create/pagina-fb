@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-30-sf4-bruno-record-asistencias",
+ "titulo": "SF 4.0 · Bruno Fernandes, a una asistencia del récord de Özil en un año natural (hoy United–Sunderland 12:30)",
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "liga": "PREMIER LEAGUE · JORNADA 18",
+ "colores": ["#DA291C", "#F2F1EB"],
+ "nota": "Verificado 30 dic 06:40: Bruno Fernandes 19 asistencias de Premier en 2026 (año natural); récord Özil 20 (Arsenal, 2015); Henry 19 (2003); De Bruyne 18 (2017) — Sports Mole (act. 29 dic), Goal y Khel Now (act. 29 dic). United 17.º, a un punto del descenso (Sports Mole; Goal: subió a 17.º tras ganar 2-0 al Forest; tabla J17 Sports Mole + Vavel: United 14, Fulham 18.º 13). United–Sunderland hoy 19:30 GMT = 12:30 Juárez en Old Trafford (Football Web Pages, SI, Sports Mole). Último partido del United en 2026: SI (siguiente: Brighton–United sáb 2 ene) y Football Web Pages (sin partidos el 31 dic).",
+ "scenes": [
+  {
+   "say": "¡Bruno Fernandes está a una asistencia de un récord de la Premier!",
+   "mus": "deportivo",
+   "resalta": ["bruno", "récord"],
+   "chip": {"t": "HOY · 12:30", "r": 0},
+   "graf": [{"k": "titular", "t": "BRUNO\nA UNA DEL\nRÉCORD", "hl": [2], "sub": "ASISTENCIAS EN UN AÑO NATURAL", "ya": true, "r": 0}],
+   "golpes": [{"r": 0.05}],
+   "fuente": "Fuentes: Sports Mole · Goal"
+  },
+  {
+   "say": "Lleva diecinueve asistencias en la Premier en este dos mil veintiséis.",
+   "mus": "deportivo",
+   "resalta": ["diecinueve", "asistencias"],
+   "graf": [{"k": "dato", "n": "19", "l": "ASISTENCIAS EN PREMIER · 2026", "cuenta": true, "s": 0, "at": 0.1}],
+   "golpes": [{"s": 0, "at": 0.1}],
+   "fuente": "Fuentes: Sports Mole · Goal · Khel Now"
+  },
+  {
+   "say": "El récord es de Mesut Özil: veinte, con el Arsenal en dos mil quince. A Thierry Henry ya lo alcanzó.",
+   "mus": "deportivo",
+   "resalta": ["özil", "veinte", "henry"],
+   "graf": [{"k": "barras", "titulo": "MÁS ASISTENCIAS EN UN AÑO", "items": [
+      {"t": "ÖZIL · 2015", "v": 20, "c": "#EF0107"},
+      {"t": "BRUNO · 2026", "v": 19, "c": "#DA291C"},
+      {"t": "HENRY · 2003", "v": 19, "c": "#9C824A"},
+      {"t": "DE BRUYNE · 2017", "v": 18, "c": "#6CABDD"}
+     ], "s": 0, "at": 0}],
+   "fuente": "Fuentes: Goal · Khel Now"
+  },
+  {
+   "say": "Hoy, a las doce y media, el United recibe al Sunderland en Old Trafford… y es su último partido del año.",
+   "mus": "deportivo",
+   "resalta": ["hoy", "último", "año"],
+   "graf": [{"k": "titular", "t": "UNITED\nVS\nSUNDERLAND", "hl": [0], "sub": "HOY 12:30 (CD. JUÁREZ) · OLD TRAFFORD", "s": 0, "at": 0}],
+   "fuente": "Fuentes: Football Web Pages · SI"
+  },
+  {
+   "say": "Con una asistencia iguala a Özil. Con dos, el récord es suyo.",
+   "mus": "deportivo",
+   "resalta": ["iguala", "récord", "suyo"],
+   "graf": [{"k": "lista", "titulo": "LO QUE NECESITA HOY", "items": [
+      {"a": "1", "t": "IGUALA A ÖZIL (20)"},
+      {"a": "2", "t": "EL RÉCORD ES SUYO (21)", "c": "#DA291C"}
+     ], "s": 0, "at": 0}],
+   "golpes": [{"s": 1, "at": 0.2}],
+   "fuente": "Fuentes: Goal · Khel Now"
+  },
+  {
+   "say": "Y el United lo necesita: es decimoséptimo, a un punto del descenso.",
+   "mus": "deportivo",
+   "resalta": ["decimoséptimo", "descenso"],
+   "graf": [{"k": "dato", "n": "17.º", "l": "A UN PUNTO DEL DESCENSO", "s": 0, "at": 0.1}],
+   "fuente": "Fuentes: Sports Mole · Goal"
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Bruno rompe el récord hoy, o se queda en diecinueve?",
+   "mus": "deportivo",
+   "q": ["¿BRUNO ROMPE", "EL RÉCORD HOY?"],
+   "opts": ["SÍ, HOY LO ROMPE", "SE QUEDA EN 19"]
+  }
+ ],
+ "post": "Bruno Fernandes está a una asistencia de igualar un récord de la Premier.\n\nLleva 19 asistencias en 2026. El récord en un año natural es de Mesut Özil: 20 con el Arsenal en 2015. A Thierry Henry (19 en 2003) ya lo alcanzó.\n\nHoy a las 12:30 (hora de Cd. Juárez) el United recibe al Sunderland en Old Trafford, su último partido del año. Con 1 asistencia iguala a Özil; con 2, el récord es suyo. Y el United es 17.º, a un punto del descenso.\n\n¿Bruno rompe el récord hoy?",
+ "hashtags": ["#PremierLeague", "#ManUnited", "#BrunoFernandes", "#Sunderland"],
+ "redes_textos": {
+  "tiktok": "Bruno Fernandes: 19 asistencias en 2026, a una del récord de Özil (20 en 2015) 👀 Hoy United vs Sunderland, su último partido del año. ¿Lo rompe? #manunited #brunofernandes #premierleague #futbol",
+  "youtube": {
+   "titulo": "Bruno Fernandes, a una asistencia del récord de Özil #Shorts",
+   "descripcion": "19 asistencias en 2026; Özil hizo 20 en 2015. Hoy United vs Sunderland, último partido del año.\n#ManUnited #PremierLeague"
+  }
+ },
+ "sources": [
+  "https://www.sportsmole.co.uk/football/man-utd/relegation-battle/preview/man-utd-vs-sunderland-prediction-team-news-lineups_611977.html",
+  "https://www.goal.com/en/news/bruno-fernandes-closes-in-on-the-impossible-as-manchester-united-legends-pay-the-price/bltcd30aa2f5fc461de",
+  "https://khelnow.com/football/players-with-most-premier-league-assists-calendar-year",
+  "https://www.footballwebpages.co.uk/20261230",
+  "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"
+ ]
+}

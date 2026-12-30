@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-30-sf4-bruno-record-asistencias",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-30-sf4-bruno-record-asistencias.json",
+ "hora": "2026-12-30 12:00",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · video corto deportivo (tema mesa)",
+ "serie": "Estadística",
+ "tema": "Bruno Fernandes 19 asistencias en 2026, a una del récord de Özil (20, 2015); hoy United–Sunderland 12:30, último partido del año; United 17.º",
+ "objetivo": "alcance",
+ "calidad": {"total": 89, "gancho": 18, "actualidad": 19, "exactitud": 15, "valor_informativo": 13, "conversacion": 9, "visual": 9, "monetizable": 6},
+ "costo": "$0"
+}
