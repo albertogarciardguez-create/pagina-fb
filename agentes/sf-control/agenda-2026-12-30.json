@@ -1,0 +1,27 @@
+{
+ "fecha": "2026-12-30",
+ "zona": "America/Ciudad_Juarez (MST, UTC-7)",
+ "nota": "Miércoles de Premier (cierre de la J18). GMT − 7 = Juárez. Tabla tras J17 + martes: Arsenal 38, City 35, Brighton 34, Leeds 30 (4.º), Liverpool 30, Villa 28; United 17.º (a 1 del descenso). Bruno Fernandes 19 asistencias en 2026 (récord año natural Özil 20). Sin partidos de LaLiga, Champions, Liga MX, PSG, Messi ni Cristiano hoy. Liga MX arranca el 8 ene.",
+ "partidos": [
+  {"hora": "12:30", "local": "Fulham", "visita": "Arsenal", "liga": "Premier League", "prioridad": 1, "fuentes": ["https://www.footballwebpages.co.uk/20261230", "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"]},
+  {"hora": "12:30", "local": "Manchester United", "visita": "Sunderland", "liga": "Premier League", "prioridad": 1, "fuentes": ["https://www.footballwebpages.co.uk/20261230", "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"]},
+  {"hora": "12:30", "local": "Newcastle", "visita": "Nottingham Forest", "liga": "Premier League", "prioridad": 3, "fuentes": ["https://www.footballwebpages.co.uk/20261230", "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"]},
+  {"hora": "12:30", "local": "Crystal Palace", "visita": "Bournemouth", "liga": "Premier League", "prioridad": 3, "fuentes": ["https://www.footballwebpages.co.uk/20261230", "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"]},
+  {"hora": "12:30", "local": "Coventry", "visita": "Brentford", "liga": "Premier League", "prioridad": 3, "fuentes": ["https://www.footballwebpages.co.uk/20261230", "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"]},
+  {"hora": "13:15", "local": "Aston Villa", "visita": "Liverpool", "liga": "Premier League", "prioridad": 1, "fuentes": ["https://www.footballwebpages.co.uk/20261230", "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"]},
+  {"hora": "13:15", "local": "Ipswich", "visita": "Chelsea", "liga": "Premier League", "prioridad": 2, "fuentes": ["https://www.footballwebpages.co.uk/20261230", "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"]}
+ ],
+ "corrida_extra": null,
+ "proximos": [
+  {"fecha": "2027-01-01", "hora": "09:30", "local": "Al Nassr", "visita": "Al Hilal", "liga": "Saudi Pro League (Cristiano, 992)", "prioridad": 1, "fuentes": ["https://worldsoccertalk.com/news/cristiano-ronaldo-learns-new-kick-off-times-for-three-2027-al-nassr-saudi-pro-league-fixtures-after-seeing-al-fayha-clash-brought-forward/", "https://bolavip.com/en/amp/soccer/cristiano-ronaldo-al-nassr-to-finish-2026-behind-al-hilal-but-can-catch-them-on-new-years-day"]},
+  {"fecha": "2027-01-01", "hora": "13:00", "local": "Leeds", "visita": "Everton", "liga": "Premier League", "prioridad": 3, "fuentes": ["https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"]},
+  {"fecha": "2027-01-02", "hora": "05:30", "local": "Brighton", "visita": "Manchester United", "liga": "Premier League", "prioridad": 2, "fuentes": ["https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule", "https://www.footballwebpages.co.uk/20270102"]},
+  {"fecha": "2027-01-02", "hora": "08:00", "local": "Arsenal", "visita": "Ipswich", "liga": "Premier League", "prioridad": 2, "fuentes": ["https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule", "https://www.footballwebpages.co.uk/20270102"]},
+  {"fecha": "2027-01-02", "hora": "08:00", "local": "Liverpool", "visita": "Coventry", "liga": "Premier League", "prioridad": 2, "fuentes": ["https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule", "https://www.footballwebpages.co.uk/20270102"]},
+  {"fecha": "2027-01-02", "hora": "10:30", "local": "Bournemouth", "visita": "Aston Villa", "liga": "Premier League", "prioridad": 3, "fuentes": ["https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule", "https://www.footballwebpages.co.uk/20270102"]},
+  {"fecha": "2027-01-02", "hora": "13:00", "local": "Espanyol", "visita": "Barcelona", "liga": "LaLiga J18", "prioridad": 1, "fuentes": ["https://okdiario.com/deportes/que-no-hay-jornada-este-fin-semana-liga-cuando-vuelve-competicion-que-partidos-jugaran-21465440", "https://www.espn.com.mx/futbol/espana/nota/_/id/17682638/espanyol-vs-barcelona-laliga-2026-2027-equipo-fecha-hora-y-tv-en-vivo"]},
+  {"fecha": "2027-01-03", "hora": "08:15", "local": "Real Madrid", "visita": "Getafe", "liga": "LaLiga J18", "prioridad": 1, "fuentes": ["https://okdiario.com/deportes/que-no-hay-jornada-este-fin-semana-liga-cuando-vuelve-competicion-que-partidos-jugaran-21465440", "https://www.espn.com.mx/futbol/espana/nota/_/id/17683628/real-madrid-vs-getafe-laliga-2026-2027-equipo-fecha-hora-y-tv-en-vivo"]},
+  {"fecha": "2027-01-03", "hora": "09:30", "local": "Manchester City", "visita": "Tottenham", "liga": "Premier League", "prioridad": 1, "fuentes": ["https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule", "https://www.mancity.com/news/mens/city-new-year-and-christmas-fixtures-63924639"]},
+  {"fecha": "2027-01-08", "hora": "20:00", "local": "FC Juárez", "visita": "Cruz Azul", "liga": "Liga MX · Clausura 2027 J1", "prioridad": 1, "fuentes": ["https://www.tudn.com/futbol/liga-mx/calendario-de-partidos-del-clausura-2027-de-liga-mx-fechas-del-nuevo-torneo", "https://www.excelsior.com.mx/deportes/calendario-oficial-clausura-2027-liga-mx-fechas-jornadas"]}
+ ]
+}
