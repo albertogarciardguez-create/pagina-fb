@@ -1,6 +1,18 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "30467136096212257",
+   "post_id": "325163200942174_1556961063147901",
+   "url": "https://www.facebook.com/reel/30467136096212257",
+   "programado": "2026-12-29 21:31 (reel al momento)",
+   "via": "windsor",
+   "metodo": "facebook_organic_create_reel",
+   "fecha": "2026-12-29 21:31"
+  }
+ },
  "aviso": "[diorama] AVISO: la voz no salió con el motor elegido; se usó el respaldo (falta la llave de ElevenLabs (ELEVENLABS_API_KEY o ~/.config/senorfutbol/elevenlabs.key)).",
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-29-sf4-futbol-del-dia.mp4",
- "actualizado": "2026-12-29 21:10"
+ "actualizado": "2026-12-29 21:32",
+ "estado": "completo"
 }
