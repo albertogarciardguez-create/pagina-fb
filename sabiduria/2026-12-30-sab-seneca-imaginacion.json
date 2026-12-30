@@ -1,0 +1,60 @@
+{
+ "serie": "Sabiduría en 15 segundos",
+ "voz": "jorge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "cola": 3.0,
+ "edge_rate": "+4%",
+ "id": "2026-12-30-sab-seneca-imaginacion",
+ "estilo": "hud",
+ "categoria": "Estoicismo",
+ "vis": "sombra",
+ "clave": "realidad.",
+ "etiquetas": [
+  "LO QUE IMAGINAS",
+  "LO QUE ES"
+ ],
+ "hud": {
+  "tr": "SABIDURÍA 015",
+  "bl": "ESTOICISMO"
+ },
+ "gancho": {
+  "kicker": "SÉNECA · CARTAS A LUCILIO",
+  "titulo": "¿Es real tu miedo?",
+  "sub": "o solo lo imaginas"
+ },
+ "gancho_voz": "¿Cuánto has sufrido por algo que nunca pasó?",
+ "frase": "Hay más cosas que nos asustan que cosas que nos aplastan; sufrimos más a menudo en la imaginación que en la realidad.",
+ "resaltar": [
+  "nunca",
+  "asustan",
+  "aplastan;",
+  "imaginación",
+  "realidad."
+ ],
+ "autor": "Séneca",
+ "obra": "Cartas a Lucilio XIII, 4 · traducción libre",
+ "fuente": {
+  "cita": "Séneca, Epístolas morales a Lucilio, carta XIII, 4: «Plura sunt, Lucili, quae nos terrent quam quae premunt; saepius opinione quam re laboramus.» Trad. R. M. Gummere: «There are more things, Lucilius, likely to frighten us than there are to crush us; we suffer more often in imagination than in reality.» Traducción libre al español.",
+  "urls": [
+   "https://monadnock.net/seneca/13.html",
+   "https://fr.wikisource.org/wiki/Lettres_%C3%A0_Lucilius/Lettre_13"
+  ]
+ },
+ "post": "Hay más cosas que nos asustan que cosas que nos aplastan; sufrimos más a menudo en la imaginación que en la realidad.\n\nSéneca se lo escribió a su amigo Lucilio hace casi dos mil años. La mayoría de lo que tememos nunca llega a pasar, pero lo sufrimos igual, una y otra vez, en la cabeza.\n\n¿Qué miedo estás cargando que todavía no ha pasado?",
+ "hashtags": [
+  "#ImpulsoReal",
+  "#SabiduriaDiaria",
+  "#Seneca",
+  "#Estoicismo"
+ ],
+ "redes_textos": {
+  "tiktok": "«Sufrimos más a menudo en la imaginación que en la realidad.» — Séneca, Cartas a Lucilio XIII. ¿Qué miedo estás cargando que todavía no ha pasado? #Seneca #Estoicismo #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "Séneca: sufres más en tu imaginación #Shorts",
+   "descripcion": "Séneca, Cartas a Lucilio, carta XIII, 4 (traducción libre a partir del latín y de R. M. Gummere). Voz generada con IA.\n\n#Seneca #Estoicismo #SabiduriaDiaria"
+  }
+ },
+ "tam": 74,
+ "sub_y": 1640
+}

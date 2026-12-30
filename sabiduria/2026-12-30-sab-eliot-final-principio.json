@@ -1,0 +1,59 @@
+{
+ "serie": "Sabiduría en 15 segundos",
+ "voz": "jorge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "cola": 3.0,
+ "edge_rate": "+2%",
+ "id": "2026-12-30-sab-eliot-final-principio",
+ "estilo": "hud",
+ "categoria": "Reflexión de vida · comienzos",
+ "vis": "puerta",
+ "clave": "partimos.",
+ "hud": {
+  "tr": "SABIDURÍA 016",
+  "bl": "REFLEXIÓN DE VIDA"
+ },
+ "gancho": {
+  "kicker": "T. S. ELIOT · 1942",
+  "titulo": "¿Se acaba el año?",
+  "sub": "también empieza otro"
+ },
+ "gancho_voz": "¿Sientes que este año fallaste?",
+ "frase": "Lo que llamamos principio es a menudo el final. Y hacer un final es hacer un principio. El final es de donde partimos.",
+ "resaltar": [
+  "fallaste?",
+  "principio",
+  "final.",
+  "principio.",
+  "partimos."
+ ],
+ "autor": "T. S. Eliot",
+ "obra": "Little Gidding V · Cuatro cuartetos · traducción libre",
+ "fuente": {
+  "cita": "T. S. Eliot, «Little Gidding» (1942), parte V, en Cuatro cuartetos: «What we call the beginning is often the end / And to make an end is to make a beginning. / The end is where we start from.» Traducción libre al español.",
+  "urls": [
+   "https://columbia.edu/itc/history/winter/w3206/edit/tseliotlittlegidding.html",
+   "https://www.gresham.ac.uk/sites/default/files/13oct15BelindaJack.pdf"
+  ]
+ },
+ "post": "Lo que llamamos principio es a menudo el final. Y hacer un final es hacer un principio. El final es de donde partimos.\n\nLo escribió T. S. Eliot en «Little Gidding» (1942). Cerrar un año con pendientes no te deja atrás: lo que terminas hoy es justo el lugar desde donde vuelves a empezar.\n\n¿Qué vas a terminar este año para poder empezar de nuevo?",
+ "hashtags": [
+  "#ImpulsoReal",
+  "#SabiduriaDiaria",
+  "#TSEliot",
+  "#AñoNuevo"
+ ],
+ "redes_textos": {
+  "tiktok": "«Hacer un final es hacer un principio. El final es de donde partimos.» — T. S. Eliot, Little Gidding (1942). ¿Qué vas a terminar este año para poder empezar de nuevo? #TSEliot #AñoNuevo #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "T. S. Eliot: el final es de donde partimos #Shorts",
+   "descripcion": "T. S. Eliot, «Little Gidding» (1942), parte V, Cuatro cuartetos (traducción libre). Voz generada con IA.\n\n#TSEliot #AñoNuevo #SabiduriaDiaria"
+  }
+ },
+ "tam": 66,
+ "vis_y": 1450,
+ "fig_dy": 170,
+ "seguir_y": 1770,
+ "sub_y": 905
+}

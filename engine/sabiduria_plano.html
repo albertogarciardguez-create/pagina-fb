@@ -124,6 +124,22 @@ const VIS = {
     g.moveTo(xw, y - 150 * s); g.lineTo(xw - Math.sin(L) * 62 * s, y - 92 * s); g.moveTo(xw, y - 150 * s); g.lineTo(xw + Math.sin(L) * 62 * s, y - 92 * s); g.stroke(); g.restore();
     const lb = ease((t - tq) / .5); if (lb > 0) { g.globalAlpha = lb; tx((S.etiquetas || [])[0] || 'TUS HUELLAS', 330, y + 120, '500 26px MO', hecho > .5 ? C.acento : C.tenue, 'center', 4); g.globalAlpha = 1; }
     if (hecho > 0) { g.globalAlpha = hecho; tx((S.etiquetas || [])[1] || '= TU CAMINO', 760, y + 120, '500 26px MO', C.acento, 'center', 4); g.globalAlpha = 1; } },
+  // sombra: una persona frente a una sombra enorme que tiembla (lo que imagina); en la palabra clave la sombra se encoge hasta ser una piedrita (lo que es)
+  sombra(t) { const y = S.vis_y || 1500, a = ease(t / .6), re = ease((t - at(S.clave || '') + .1) / .8), R = S.radio || 200, cx = 700;
+    const su = new Path2D(); su.moveTo(150, y); su.lineTo(930, y); traza(su, 780, a, C.tenue, 3);
+    const sh = (1 - re) * Math.sin(t * 31) * 2.5, s = 1.15, x = 300 + sh, L = .18 * (1 - re);
+    g.save(); g.globalAlpha = ease((t - .1) / .5); g.strokeStyle = C.linea; g.lineWidth = 5; g.lineCap = g.lineJoin = 'round'; g.beginPath(); g.arc(x, y - 200 * s, 26 * s, 0, 6.283);
+    g.moveTo(x, y - 172 * s); g.lineTo(x, y - 78 * s); g.lineTo(x + 30 * s, y); g.moveTo(x, y - 78 * s); g.lineTo(x - 30 * s, y);
+    g.moveTo(x, y - 150 * s); g.lineTo(x - 48 * s, y - 100 * s - 40 * L * s); g.moveTo(x, y - 150 * s); g.lineTo(x + 48 * s, y - 100 * s - 40 * L * s); g.stroke(); g.restore();
+    const k = lerp(1, .17, re), ry = lerp(1, .62, re), ap = ease((t - .25) / .6), n = 40, p = new Path2D();
+    for (let i = 0; i <= n; i++) { const q = i / n * 6.283, w = (1 - re) * (.13 * Math.sin(q * 5 + t * 3.2) + .07 * Math.sin(q * 9 - t * 4.1)) + (1 - re) * .06 * Math.sin(t * 6), r = R * k * (1 + w);
+      const px = cx + Math.cos(q) * r, py = y - R * k * ry - Math.sin(q) * r * ry; i ? p.lineTo(px, py) : p.moveTo(px, py); }
+    if (ap > 0) { g.save(); g.globalAlpha = ap * lerp(.1, 1, re); g.fillStyle = C.acento; g.fill(p); g.globalAlpha = ap; g.strokeStyle = C.acento; g.lineWidth = 5; g.lineJoin = 'round';
+      if (re < 1) { g.setLineDash([16, 12]); g.lineDashOffset = -t * 40; } g.stroke(p); g.restore();
+      const ojos = ap * (1 - re); if (ojos > 0) { g.save(); g.globalAlpha = ojos; g.fillStyle = C.acento; const ey = y - R * 1.15, bl = Math.abs(Math.sin(t * 1.3)) > .97 ? .2 : 1; [-60, 60].forEach(d => { g.beginPath(); g.ellipse(cx + d, ey, 22, 12 * bl, d < 0 ? .25 : -.25, 0, 6.283); g.fill(); }); g.restore(); } }
+    const lb = ease((t - tq) / .5); if (lb > 0) { g.globalAlpha = lb; tx('TÚ', 300, y + 60, '500 26px MO', C.tenue, 'center', 4);
+      g.globalAlpha = lb * (1 - re); tx((S.etiquetas || [])[0] || 'LO QUE IMAGINAS', cx, y + 60, '500 26px MO', C.tenue, 'center', 4);
+      g.globalAlpha = re; tx((S.etiquetas || [])[1] || 'LO QUE ES', cx, y + 60, '500 26px MO', C.acento, 'center', 4); g.globalAlpha = 1; } },
   // Josué con su bastón frente a montañas; el sol abre sus rayos cuando se dice «contigo»
   camino(t) { const y = S.vis_y || 980, k = 1.15, sol = ease((t - at(S.clave || 'contigo') + .3) / .8);
     g.save(); g.translate(540, y); g.scale(k, k);
