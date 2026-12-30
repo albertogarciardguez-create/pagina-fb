@@ -1,0 +1,666 @@
+{
+ "id": "2026-12-30-ir-hits-para-ninos",
+ "titulo": "Cada hit, una ayuda: los 149 hits que se volvieron terapia para niños",
+ "categoria": "El mundo también tiene buenas noticias",
+ "serie": "El mundo también tiene buenas noticias",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+6%",
+ "edge_tono": "+0Hz",
+ "cola": 1.3,
+ "hashtags": [
+  "#BuenasNoticias",
+  "#Béisbol",
+  "#Solidaridad",
+  "#ImpulsoReal"
+ ],
+ "sources": [
+  "https://www.newsis.com/view/NISX20261228_0003925458",
+  "https://sports.khan.co.kr/article/202612280931003",
+  "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/"
+ ],
+ "nota": "Newsis (28 dic 2026): 100,000 wones por hit de la temporada regular 2026, 149 hits, +10,000,000 wones extra = 24,900,000 wones a la Fundación Purme (embajador desde 2020), para rehabilitación de niños con discapacidad; dona desde 2019 (8.º año); acumulado 159.9 M wones. Kyunghyang Sports (28 dic): 2490만원, 'transmitir el cariño de los aficionados'. GNN (29 dic) lo confirma. Personaje genérico sin parecido; sin logos de equipos.",
+ "post": "Cada hit que conectó este año se volvió ayuda para niños.\n\nEl beisbolista coreano Lee Jung-hoo prometió dar 100,000 wones por cada hit de la temporada regular 2026 para la rehabilitación de niños con discapacidad. Cerró con 149 hits y le sumó 10 millones de wones más: en total, 24.9 millones de wones para la Fundación Purme, en Seúl (anunciado el 28 de diciembre). Lleva ocho años seguidos donando y dijo que así devuelve el cariño que recibe de la afición.\n\n¿Tú qué cosa pequeña repetirías para ayudar a alguien?\n\nFuentes: Newsis y Kyunghyang Sports (28 dic 2026); Good News Network (29 dic 2026). Recreación ilustrativa. Voz generada con IA.",
+ "redes_textos": {
+  "tiktok": "Prometió 100,000 wones por cada hit para niños en rehabilitación. Dio 149 hits… y donó más. ¿Qué repetirías tú? #BuenasNoticias #Béisbol #Solidaridad",
+  "youtube": {
+   "titulo": "Cada hit de Lee Jung-hoo se volvió ayuda para niños #Shorts",
+   "descripcion": "Lee Jung-hoo prometió 100,000 wones por cada hit de 2026 para la rehabilitación de niños con discapacidad: 149 hits y 10 millones extra, 24.9 millones de wones a la Fundación Purme (28 dic 2026).\n\n#BuenasNoticias #Béisbol #Solidaridad"
+  }
+ },
+ "scenes": [
+  {
+   "say": "Cada hit que conectó este año… se volvió ayuda para niños.",
+   "fondo": [
+    "#14202B",
+    "#1F3B6B"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "Cada hit,\nuna ayuda.",
+     "x": 560,
+     "y": -1330,
+     "tam": 100,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    },
+    {
+     "k": "pelota",
+     "x": 720,
+     "y": -760,
+     "esc": 1.0,
+     "r": 0.1,
+     "vuela": {
+      "p": "conectó",
+      "d": 0.1
+     },
+     "golpe": "¡HIT!"
+    },
+    {
+     "k": "corazon",
+     "x": 740,
+     "y": -640,
+     "esc": 0.8,
+     "p": "niños",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "niños",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "pop",
+     "p": "conectó",
+     "d": 0.1
+    }
+   ],
+   "fuente": "Seúl, Corea del Sur · 28 dic 2026"
+  },
+  {
+   "say": "Es Lee Jung-hoo, beisbolista coreano de Grandes Ligas. Antes de la temporada prometió algo:",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "LEE JUNG-HOO",
+     "l": "BEISBOLISTA · COREA DEL SUR",
+     "x": 700,
+     "y": -1250,
+     "w": 520,
+     "h": 180,
+     "tam": 80,
+     "tl": 26,
+     "c": "#2E4B8F",
+     "r": 0
+    },
+    {
+     "k": "pelota",
+     "x": 740,
+     "y": -720,
+     "esc": 0.9,
+     "r": 0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "prometió",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Recreación ilustrativa · Fuente: Newsis y Kyunghyang Sports (28 dic 2026)"
+  },
+  {
+   "say": "por cada hit, cien mil wones para la rehabilitación de niños con discapacidad.",
+   "fondo": [
+    "#FFE3C9",
+    "#FFB57F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "1 HIT = 100,000",
+     "l": "WONES PARA REHABILITACIÓN INFANTIL",
+     "x": 700,
+     "y": -1220,
+     "w": 560,
+     "h": 180,
+     "tam": 76,
+     "tl": 24,
+     "c": "#2E9E5F",
+     "r": 0
+    },
+    {
+     "k": "sobre",
+     "x": 740,
+     "y": -700,
+     "esc": 0.9,
+     "t": "REHABILITACIÓN",
+     "r": 0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "rehabilitación",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: Newsis y Kyunghyang Sports (28 dic 2026)"
+  },
+  {
+   "say": "Cerró la temporada con ciento cuarenta y nueve hits.",
+   "fondo": [
+    "#E3ECF7",
+    "#2E4B8F"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "numero",
+     "x": 720,
+     "y": -900,
+     "v": 149,
+     "l": "HITS EN 2026",
+     "r": 0.1,
+     "dur": 1.4
+    },
+    {
+     "k": "pelota",
+     "x": 740,
+     "y": -420,
+     "esc": 0.6,
+     "r": 0.2,
+     "vuela": {
+      "p": "hits",
+      "d": 0
+     },
+     "golpe": "¡CRAC!"
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "nueve",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "hits",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Newsis y Kyunghyang Sports (28 dic 2026)"
+  },
+  {
+   "say": "Y no se quedó ahí: le sumó diez millones de wones más.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "sello",
+     "t": "+10 MILLONES\nDE WONES",
+     "x": 720,
+     "y": -1000,
+     "tam": 92,
+     "c": "#D8392B",
+     "p": "diez",
+     "d": -0.1
+    },
+    {
+     "k": "alcancia",
+     "x": 740,
+     "y": -560,
+     "esc": 0.85,
+     "r": 0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "para",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "diez",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: Newsis y Kyunghyang Sports (28 dic 2026)"
+  },
+  {
+   "say": "En total, veinticuatro millones novecientos mil wones para la Fundación Purme, en Seúl.",
+   "fondo": [
+    "#FFE3C9",
+    "#FFB57F"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "numero",
+     "x": 700,
+     "y": -1000,
+     "v": 24.9,
+     "dec": 1,
+     "suf": " M",
+     "tam": 190,
+     "l": "WONES DONADOS",
+     "r": 0.1,
+     "dur": 1.6
+    },
+    {
+     "k": "cartel",
+     "t": "FUNDACIÓN PURME",
+     "l": "SEÚL · REHABILITACIÓN DE NIÑOS",
+     "x": 700,
+     "y": -520,
+     "w": 540,
+     "h": 170,
+     "tam": 66,
+     "tl": 24,
+     "c": "#FF6B00",
+     "p": "Fundación",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "Purme",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "pop",
+     "p": "Purme",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Newsis y Kyunghyang Sports (28 dic 2026)"
+  },
+  {
+   "say": "Ya son ocho años seguidos. Dijo que así les devuelve el cariño que recibe de la afición.",
+   "fondo": [
+    "#E3ECF7",
+    "#2E4B8F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "corazon",
+     "x": 740,
+     "y": -1000,
+     "esc": 1.0,
+     "t": "8 AÑOS",
+     "tam": 60,
+     "r": 0
+    },
+    {
+     "k": "gente",
+     "x": 720,
+     "y": -250,
+     "cuantos": 4,
+     "sep": 175,
+     "esc": 1.0,
+     "p": "afición",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "afición",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: Newsis y Kyunghyang Sports (28 dic 2026)"
+  },
+  {
+   "say": "Ayudar no siempre es un gran gesto: a veces es algo pequeño… repetido muchas veces.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.2,
+     "t": "Algo pequeño,\nrepetido.",
+     "x": 560,
+     "y": -1300,
+     "tam": 92,
+     "rot": -0.03,
+     "c": "#2E4B8F",
+     "linea": 1
+    },
+    {
+     "k": "huellas",
+     "x": 520,
+     "y": -330,
+     "dx": 120,
+     "dy": -70,
+     "n": 7,
+     "cada": 0.3,
+     "esc": 0.8,
+     "r": 2.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "piensa",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "repetido",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ]
+  },
+  {
+   "say": "Sígueme: aquí también hay buenas noticias.",
+   "fondo": [
+    "#FFE3C9",
+    "#FF6D19"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "El mundo también\ntiene buenas noticias.",
+     "x": 560,
+     "y": -1330,
+     "tam": 78,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1
+    },
+    {
+     "k": "corazon",
+     "x": 740,
+     "y": -760,
+     "esc": 0.9,
+     "r": 0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "buenas",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "Sígueme",
+     "d": 0
+    }
+   ],
+   "marca": true,
+   "rayos": true
+  }
+ ]
+}

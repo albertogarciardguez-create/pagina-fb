@@ -1,0 +1,1091 @@
+{
+ "id": "2026-12-30-ir-error-ano-2000",
+ "titulo": "El error del año 2000… y el que viene en 2038",
+ "categoria": "Historias que parecen inventadas",
+ "serie": "Historias que parecen inventadas",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+8%",
+ "edge_tono": "-2Hz",
+ "cola": 1.4,
+ "hashtags": [
+  "#Historias",
+  "#Tecnología",
+  "#Y2K",
+  "#ImpulsoReal"
+ ],
+ "sources": [
+  "https://ebsco.com/research-starters/computer-science/y2k-crisis",
+  "https://theconversation.com/if-you-think-the-millennium-bug-was-a-hoax-here-comes-a-history-lesson-129042",
+  "https://www.computerworld.com/article/2522197/y2k--the-good--the-bad-and-the-crazy.html",
+  "https://www.computerworld.com/article/1372130/y2k-glitch-a-black-eye-for-naval-observatory.html",
+  "https://www.upi.com/amp/Archives/2000/01/01/Spy-satellite-had-glitch/8122946702800/",
+  "https://hackaday.com/2025/07/22/the-epochalypse-y2k-but-38-years-later",
+  "https://www.kaspersky.co.uk/blog/mitigating-y2k38-vulnerability-in-organization/29969/"
+ ],
+ "nota": "Dos dígitos para ahorrar memoria (The Conversation; EBSCO: COBOL/tarjetas perforadas). Riesgos temidos: intereses mal calculados, red eléctrica, hospitales (The Conversation). Costo mundial: ~300 mil M USD (The Conversation, sin atribuir; Computerworld: IDC 308 mil M; EBSCO da 500–600 mil M: se dice 'se calcula unos 300 mil millones'). Fallas: USNO mostró '19100' unos 45 min (Computerworld 1 ene 2000; EBSCO); estación en tierra sin procesar inteligencia de un satélite de reconocimiento 2–3 h (UPI, Hamre; EBSCO). Debate exagerado vs. funcionó (Computerworld; EBSCO). 2038: 2,147,483,647 s desde 1 ene 1970 → 03:14:07 UTC 19 ene 2038 → salta a 13 dic 1901; solución 64 bits (Hackaday 2025; Kaspersky). 'Hace 27 años' = 31 dic 1999 → 30 dic 2026.",
+ "post": "Hace 27 años, el mundo gastó una fortuna para que en Año Nuevo no pasara nada.\n\nPara ahorrar memoria, muchas computadoras guardaban el año con dos dígitos: 1999 era «99». Al llegar el 2000 quedaba «00», y una máquina podía leerlo como 1900. Empresas y gobiernos revisaron código viejo durante años; se estima que en el mundo se gastaron unos 300 mil millones de dólares. La medianoche pasó con fallas menores: la página de la hora oficial de la Marina de EE. UU. marcó «19100» y una estación en tierra no pudo procesar datos de un satélite espía por unas horas. Hasta hoy se discute si fue exagerado o si salió bien porque se arregló a tiempo.\n\nY viene otro: el 19 de enero de 2038, a las 03:14:07 (hora universal), los sistemas de 32 bits que cuentan los segundos desde 1970 se quedan sin números y pueden saltar al 13 de diciembre de 1901. La solución (64 bits) ya existe.\n\n¿Crees que lo arreglaremos a tiempo?\n\nFuentes: EBSCO Research Starters (Y2K); The Conversation (Nir Oren, U. de Aberdeen, 2019); Computerworld (IDC, 2009; USNO, 1 ene 2000); UPI (1 ene 2000); Hackaday (2025); Kaspersky. Recreación ilustrativa. Voz generada con IA.",
+ "redes_textos": {
+  "tiktok": "En el 2000 el mundo gastó una fortuna para que no pasara nada. Y en 2038 viene otro error de fecha. ¿Lo arreglaremos a tiempo? #Y2K #Tecnología #Historias",
+  "youtube": {
+   "titulo": "El error del año 2000… y el que viene en 2038 #Shorts",
+   "descripcion": "Las computadoras guardaban el año con dos dígitos y el 00 podía leerse como 1900. Se gastaron unos 300 mil millones de dólares y casi nada falló. Pero el 19 de enero de 2038 viene otro límite: los relojes de 32 bits.\n\n#Y2K #Tecnología #Historias"
+  }
+ },
+ "scenes": [
+  {
+   "say": "Hace veintisiete años, el mundo gastó una fortuna… para que en Año Nuevo no pasara nada.",
+   "fondo": [
+    "#14202B",
+    "#1F3B6B"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "El error\ndel año 2000",
+     "x": 560,
+     "y": -1330,
+     "tam": 104,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    },
+    {
+     "k": "despertador",
+     "x": 740,
+     "y": -820,
+     "esc": 0.95,
+     "t": "23:59",
+     "t2": "00:00",
+     "ap": " ",
+     "cambia": {
+      "p": "nada",
+      "d": -0.2
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_der",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "picaro",
+     "yaw": 0.8,
+     "p": "nada",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tick",
+     "p": "nada",
+     "d": -0.2
+    }
+   ],
+   "fuente": "31 de diciembre de 1999"
+  },
+  {
+   "say": "Para ahorrar memoria, muchas computadoras guardaban el año con dos números: noventa y nueve.",
+   "fondo": [
+    "#0E1A14",
+    "#1E4D33"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "crt",
+     "x": 740,
+     "y": -860,
+     "esc": 0.85,
+     "lineas": [
+      "FECHA:",
+      "31/12/99"
+     ],
+     "tam": 64,
+     "il": 90,
+     "r": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "noventa",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: EBSCO Research Starters · The Conversation (U. de Aberdeen, 2019)"
+  },
+  {
+   "say": "En el dos mil quedaba cero cero, y podía leerse como mil novecientos.",
+   "fondo": [
+    "#0E1A14",
+    "#1E4D33"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "crt",
+     "x": 740,
+     "y": -860,
+     "esc": 0.85,
+     "lineas": [
+      "FECHA:",
+      "31/12/99"
+     ],
+     "lineas2": [
+      "FECHA:",
+      "01/01/00",
+      "AÑO = 1900"
+     ],
+     "tam": 60,
+     "il": 80,
+     "alerta": true,
+     "cambia": {
+      "p": "cero",
+      "d": 0
+     },
+     "r": 0
+    },
+    {
+     "k": "sello",
+     "t": "¿1900?",
+     "x": 720,
+     "y": -380,
+     "tam": 100,
+     "c": "#D8392B",
+     "p": "novecientos",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "preocupado",
+     "yaw": 0.8,
+     "p": "novecientos",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "novecientos",
+     "d": -0.2
+    }
+   ],
+   "fuente": "Fuente: EBSCO Research Starters · The Conversation (U. de Aberdeen, 2019)"
+  },
+  {
+   "say": "Se temían fallas en bancos, hospitales y redes eléctricas.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "libreta",
+     "x": 740,
+     "y": -860,
+     "esc": 0.85,
+     "items": [
+      {
+       "t": "Bancos",
+       "p": "bancos",
+       "d": 0
+      },
+      {
+       "t": "Hospitales",
+       "p": "hospitales",
+       "d": 0
+      },
+      {
+       "t": "Redes eléctricas",
+       "p": "redes",
+       "d": 0
+      }
+     ],
+     "r": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "piensa",
+     "cara": "preocupado",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "serio",
+     "yaw": 0.8,
+     "p": "hospitales",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: EBSCO Research Starters · The Conversation (U. de Aberdeen, 2019)"
+  },
+  {
+   "say": "Empresas y gobiernos revisaron código viejo, línea por línea.",
+   "fondo": [
+    "#FFE3C9",
+    "#FFB57F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "impreso",
+     "x": 740,
+     "y": -820,
+     "esc": 0.8,
+     "r": 0
+    },
+    {
+     "k": "cartel",
+     "t": "LÍNEA POR LÍNEA",
+     "l": "CÓDIGO DE LOS AÑOS 60 Y 70",
+     "x": 700,
+     "y": -1320,
+     "w": 520,
+     "h": 160,
+     "tam": 66,
+     "tl": 24,
+     "c": "#2E4B8F",
+     "r": 0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "línea",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: EBSCO Research Starters · The Conversation (U. de Aberdeen, 2019)"
+  },
+  {
+   "say": "Costo estimado en el mundo: unos trescientos mil millones de dólares.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "numero",
+     "x": 700,
+     "y": -1000,
+     "v": 300,
+     "pre": "$",
+     "suf": " MIL M",
+     "l": "DÓLARES · ESTIMADO",
+     "r": 0.6,
+     "dur": 1.6,
+     "tam": 140
+    },
+    {
+     "k": "sello",
+     "t": "¿VALIÓ LA PENA?",
+     "x": 720,
+     "y": -460,
+     "tam": 80,
+     "c": "#D8392B",
+     "p": "dólares",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "trescientos",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "trescientos",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Computerworld (IDC) · The Conversation"
+  },
+  {
+   "say": "Llegó la medianoche… y casi no pasó nada.",
+   "fondo": [
+    "#14202B",
+    "#1F3B6B"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "despertador",
+     "x": 740,
+     "y": -860,
+     "esc": 1.0,
+     "t": "23:59",
+     "t2": "00:00",
+     "ap": " ",
+     "cambia": {
+      "p": "medianoche",
+      "d": 0
+     }
+    },
+    {
+     "k": "marcax",
+     "tipo": "ok",
+     "x": 740,
+     "y": -480,
+     "p": "nada",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "nada",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "pop",
+     "p": "nada",
+     "d": -0.3
+    }
+   ],
+   "fuente": "1 de enero de 2000"
+  },
+  {
+   "say": "Hubo detalles: la hora oficial de la Marina de Estados Unidos marcó el año diecinueve mil cien.",
+   "fondo": [
+    "#0E1A14",
+    "#1E4D33"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "crt",
+     "x": 740,
+     "y": -860,
+     "esc": 0.85,
+     "lineas": [
+      "USNO · HORA",
+      "1 ENE 19100"
+     ],
+     "tam": 58,
+     "il": 90,
+     "r": 0
+    },
+    {
+     "k": "sello",
+     "t": "19100",
+     "x": 720,
+     "y": -380,
+     "tam": 104,
+     "c": "#D8392B",
+     "p": "diecinueve",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_der",
+     "cara": "picaro",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "picaro",
+     "yaw": 0.8,
+     "p": "cien",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: Computerworld (1 ene 2000) · EBSCO"
+  },
+  {
+   "say": "Y una estación no pudo procesar, por horas, los datos de un satélite espía.",
+   "fondo": [
+    "#14202B",
+    "#1F3B6B"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "estacion",
+     "x": 760,
+     "y": -1050,
+     "esc": 0.8,
+     "r": 0
+    },
+    {
+     "k": "radiotel",
+     "x": 740,
+     "y": -450,
+     "esc": 0.6,
+     "r": 0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_arriba",
+     "cara": "serio",
+     "yaw": 0.8,
+     "p": "satélite",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: UPI (1 ene 2000) · EBSCO"
+  },
+  {
+   "say": "¿Fue exagerado, o salió bien porque se arregló a tiempo?",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "¿EXAGERADO?",
+     "l": "",
+     "x": 700,
+     "y": -1220,
+     "w": 460,
+     "h": 150,
+     "tam": 76,
+     "tl": 20,
+     "c": "#9A9186",
+     "r": 0
+    },
+    {
+     "k": "cartel",
+     "t": "¿O FUNCIONÓ?",
+     "l": "",
+     "x": 700,
+     "y": -880,
+     "w": 460,
+     "h": 150,
+     "tam": 76,
+     "tl": 20,
+     "c": "#2E9E5F",
+     "p": "salió",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre",
+     "cara": "duda",
+     "yaw": 0.8,
+     "p": "arregló",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: Computerworld (IDC) · The Conversation"
+  },
+  {
+   "say": "Pero lo que casi nadie sabe: viene otro. El diecinueve de enero de dos mil treinta y ocho, a las tres catorce, hora universal,",
+   "fondo": [
+    "#2A1416",
+    "#6B1F24"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "dia",
+     "x": 740,
+     "y": -1040,
+     "esc": 0.85,
+     "mes": "ENERO 2038",
+     "de": "18",
+     "a": "19",
+     "cambia": {
+      "p": "diecinueve",
+      "d": 0
+     }
+    },
+    {
+     "k": "despertador",
+     "x": 740,
+     "y": -520,
+     "esc": 0.8,
+     "t": "3:14",
+     "ap": "UTC",
+     "p": "tres",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "camara",
+     "cara": "serio",
+     "yaw": 0.8,
+     "p": "catorce",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "otro",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Hackaday (2025) · Kaspersky"
+  },
+  {
+   "say": "los sistemas de treinta y dos bits que cuentan segundos desde mil novecientos setenta se quedan sin números,",
+   "fondo": [
+    "#2A1416",
+    "#6B1F24"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "binario",
+     "x": 720,
+     "y": -950,
+     "esc": 0.55,
+     "llena": {
+      "r": 0.3
+     },
+     "dur": 4.5,
+     "t": "SEGUNDOS DESDE 1970"
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "bits",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: Hackaday (2025) · Kaspersky"
+  },
+  {
+   "say": "y su reloj puede saltar a mil novecientos uno.",
+   "fondo": [
+    "#2A1416",
+    "#6B1F24"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "binario",
+     "x": 720,
+     "y": -950,
+     "esc": 0.55,
+     "llena": {
+      "r": -6
+     },
+     "dur": 1,
+     "salta": {
+      "p": "saltar",
+      "d": 0
+     },
+     "t": "SEGUNDOS DESDE 1970",
+     "t2": "13 DIC 1901"
+    }
+   ],
+   "gestos": [
+    {
+     "g": "para",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "preocupado",
+     "yaw": 0.8,
+     "p": "uno",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "saltar",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Hackaday (2025) · Kaspersky"
+  },
+  {
+   "say": "La solución ya existe: sesenta y cuatro bits. ¿Se cambiará todo a tiempo?",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "64 BITS",
+     "l": "LA SOLUCIÓN QUE YA EXISTE",
+     "x": 700,
+     "y": -1220,
+     "w": 460,
+     "h": 170,
+     "tam": 90,
+     "tl": 24,
+     "c": "#2E9E5F",
+     "r": 0.1
+    },
+    {
+     "k": "despertador",
+     "x": 740,
+     "y": -680,
+     "esc": 0.8,
+     "t": "2038",
+     "ap": " ",
+     "p": "cambiará",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "camara",
+     "cara": "serio",
+     "yaw": 0.8,
+     "p": "tiempo",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: Hackaday (2025) · Kaspersky"
+  },
+  {
+   "say": "Sígueme: cada noche, una historia real que parece inventada.",
+   "fondo": [
+    "#FFE3C9",
+    "#FF6D19"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "Historias reales\nque parecen inventadas.",
+     "x": 560,
+     "y": -1330,
+     "tam": 78,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1
+    },
+    {
+     "k": "crt",
+     "x": 740,
+     "y": -780,
+     "esc": 0.7,
+     "lineas": [
+      "2000 ✓",
+      "2038 ?"
+     ],
+     "tam": 70,
+     "il": 100,
+     "r": 0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "historia",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "Sígueme",
+     "d": 0
+    }
+   ],
+   "marca": true,
+   "rayos": true
+  }
+ ]
+}

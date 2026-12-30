@@ -1,0 +1,698 @@
+{
+ "id": "2026-12-30-ir-diez-mil-pasos",
+ "titulo": "¿Diez mil pasos al día? El número salió de un anuncio",
+ "categoria": "Impulso Saludable",
+ "serie": "Impulso Saludable",
+ "persona": "ella",
+ "edge_voz": "es-MX-DaliaNeural",
+ "rate": "+14%",
+ "edge_tono": "+0Hz",
+ "cola": 1.3,
+ "hashtags": [
+  "#ImpulsoSaludable",
+  "#Caminar",
+  "#Salud",
+  "#ImpulsoReal"
+ ],
+ "sources": [
+  "https://www.sydney.edu.au/news-opinion/news/2025/07/24/rethink-the-10000-a-day-step-goal-study-suggests.html",
+  "https://www.eurekalert.org/news-releases/1092159",
+  "https://www.japantimes.co.jp/life/2021/07/18/lifestyle/do-we-need-10000-steps-per-day",
+  "https://www.hsph.harvard.edu/news/hsph-in-the-news/10000-steps-not-magic-fitness-number/",
+  "https://www.paho.org/es/noticias/26-11-2020-cada-movimiento-cuenta-para-mejorar-salud-dice-oms"
+ ],
+ "nota": "Ding et al., 'Daily steps and health outcomes in adults: a systematic review and dose-response meta-analysis', The Lancet Public Health, 23 jul 2025 (57 estudios 2014–2025): 7,000 vs 2,000 pasos → 47 % menos riesgo de muerte por cualquier causa, casi igual que 10,000 (Universidad de Sídney y EurekAlert). Origen de 10,000: fabricante de relojes japonés tras los Olímpicos de 1964, nombre traducido como 'medidor de 10,000 pasos' (Japan Times 2021); estrategia de mercadotecnia de los 60 (Harvard Chan). OMS 2020: 150–300 min/semana de actividad aeróbica moderada para adultos (OPS). Se dice 'se asoció' y 'no es garantía'; sin consejos de tratamiento.",
+ "post": "¿Diez mil pasos al día? Ese número no salió de un laboratorio.\n\nEn Japón, después de los Olímpicos de 1964, un fabricante de relojes vendió un podómetro cuyo nombre se traducía como «medidor de 10,000 pasos». Era una meta fácil de recordar, no el resultado de un estudio.\n\nEn 2025, una revisión de 57 estudios (The Lancet Public Health) encontró que, comparado con 2,000 pasos, caminar 7,000 al día se asoció con 47 % menos riesgo de morir durante el seguimiento, casi lo mismo que con 10,000. Es una asociación, no una garantía. La OMS recomienda a los adultos de 150 a 300 minutos de actividad moderada por semana. Si tienes una condición de salud, consulta a tu médico.\n\n¿Cuántos pasos das al día?\n\nFuentes: Ding et al., The Lancet Public Health (2025); Universidad de Sídney; Japan Times; Harvard T.H. Chan School of Public Health; OMS/OPS. Contenido informativo, no sustituye la consulta médica. Voz generada con IA.",
+ "redes_textos": {
+  "tiktok": "Los 10,000 pasos salieron de un podómetro japonés de los 60. Un estudio de 2025: 7,000 ya dan casi lo mismo. ¿Cuántos das tú? #Caminar #Salud #ImpulsoSaludable",
+  "youtube": {
+   "titulo": "¿10,000 pasos al día? El número salió de un anuncio #Shorts",
+   "descripcion": "El famoso 10,000 viene de un podómetro japonés de los años 60. Una revisión de 57 estudios (The Lancet Public Health, 2025) asoció 7,000 pasos con 47 % menos riesgo de muerte frente a 2,000, casi igual que 10,000. Asociación, no garantía; consulta a tu médico.\n\n#Caminar #Salud #ImpulsoSaludable"
+  }
+ },
+ "scenes": [
+  {
+   "say": "¿Diez mil pasos al día? Ese número… salió de un anuncio.",
+   "fondo": [
+    "#14202B",
+    "#1F4E5F"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "10,000 pasos:\n¿ciencia o anuncio?",
+     "x": 560,
+     "y": -1330,
+     "tam": 92,
+     "rot": -0.03,
+     "c": "#FF6D19",
+     "linea": 1
+    },
+    {
+     "k": "podometro",
+     "tipo": "reloj",
+     "x": 760,
+     "y": -760,
+     "esc": 0.9,
+     "de": 9200,
+     "a": 10000,
+     "dur": 2.2,
+     "r": 0.2
+    },
+    {
+     "k": "sello",
+     "t": "¿UN ANUNCIO?",
+     "x": 700,
+     "y": -420,
+     "tam": 80,
+     "c": "#D8392B",
+     "p": "anuncio",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_der",
+     "cara": "duda",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "picaro",
+     "yaw": 0.8,
+     "p": "anuncio",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "pop",
+     "p": "anuncio",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Tras los Olímpicos de Tokio, en mil novecientos sesenta y cuatro, una relojera japonesa vendió un podómetro…",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "JAPÓN · 1964",
+     "l": "DESPUÉS DE LOS OLÍMPICOS",
+     "x": 700,
+     "y": -1300,
+     "w": 480,
+     "h": 170,
+     "tam": 70,
+     "tl": 26,
+     "c": "#D8392B",
+     "r": 0
+    },
+    {
+     "k": "podometro",
+     "x": 740,
+     "y": -760,
+     "esc": 1.0,
+     "de": 0,
+     "a": 0,
+     "dur": 0.1,
+     "r": 0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "podómetro",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: Japan Times (2021) · Harvard T.H. Chan School of Public Health"
+  },
+  {
+   "say": "llamado «medidor de diez mil pasos». No salió de un estudio.",
+   "fondo": [
+    "#FFE3C9",
+    "#FFB57F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "podometro",
+     "x": 740,
+     "y": -860,
+     "esc": 1.1,
+     "de": 0,
+     "a": 10000,
+     "dur": 2.4,
+     "l": "«10,000 PASOS»",
+     "r": 0,
+     "cuenta": {
+      "p": "medidor",
+      "d": 0
+     }
+    },
+    {
+     "k": "marcax",
+     "tipo": "no",
+     "x": 620,
+     "y": -330,
+     "p": "estudio",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "diez",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: Japan Times (2021) · Harvard T.H. Chan School of Public Health"
+  },
+  {
+   "say": "En dos mil veinticinco, cincuenta y siete estudios lo pusieron a prueba.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "57 ESTUDIOS",
+     "l": "THE LANCET PUBLIC HEALTH · 2025",
+     "x": 700,
+     "y": -1250,
+     "w": 520,
+     "h": 180,
+     "tam": 80,
+     "tl": 24,
+     "c": "#2E9E5F",
+     "r": 0
+    },
+    {
+     "k": "libreta",
+     "x": 740,
+     "y": -700,
+     "esc": 0.8,
+     "items": [
+      {
+       "t": "Pasos al día",
+       "r": 0.4
+      },
+      {
+       "t": "Salud a futuro",
+       "r": 1.2
+      }
+     ],
+     "r": 0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "prueba",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: Ding et al., The Lancet Public Health (2025) · Universidad de Sídney"
+  },
+  {
+   "say": "Contra dos mil pasos, caminar siete mil al día se asoció con cuarenta y siete por ciento menos riesgo de morir.",
+   "fondo": [
+    "#E6F3E8",
+    "#2E9E5F"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "2,000 PASOS",
+     "l": "AL DÍA",
+     "x": 700,
+     "y": -1240,
+     "w": 460,
+     "h": 170,
+     "tam": 76,
+     "tl": 28,
+     "c": "#9A9186",
+     "r": 0.1
+    },
+    {
+     "k": "cartel",
+     "t": "7,000 PASOS",
+     "l": "AL DÍA",
+     "x": 700,
+     "y": -900,
+     "w": 460,
+     "h": 170,
+     "tam": 76,
+     "tl": 28,
+     "c": "#2E9E5F",
+     "p": "siete",
+     "d": -0.2
+    },
+    {
+     "k": "sello",
+     "t": "−47 % RIESGO",
+     "x": 700,
+     "y": -520,
+     "tam": 86,
+     "c": "#D8392B",
+     "p": "cuarenta",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "cuarenta",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "cuarenta",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Ding et al., The Lancet Public Health (2025) · Universidad de Sídney"
+  },
+  {
+   "say": "¿Y con diez mil? El beneficio fue casi el mismo.",
+   "fondo": [
+    "#FFE3C9",
+    "#FFB57F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "podometro",
+     "tipo": "reloj",
+     "x": 620,
+     "y": -860,
+     "esc": 0.8,
+     "de": 7000,
+     "a": 10000,
+     "dur": 1.5,
+     "r": 0
+    },
+    {
+     "k": "sello",
+     "t": "CASI IGUAL",
+     "x": 720,
+     "y": -420,
+     "tam": 92,
+     "c": "#2E9E5F",
+     "p": "mismo",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "piensa",
+     "cara": "picaro",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "mismo",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: Ding et al., The Lancet Public Health (2025) · Universidad de Sídney"
+  },
+  {
+   "say": "Ojo: es asociación, no garantía. La OMS recomienda de ciento cincuenta a trescientos minutos de actividad moderada por semana.",
+   "fondo": [
+    "#F2F1EB",
+    "#E8E3D6"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "150–300 MIN",
+     "l": "POR SEMANA · OMS (ADULTOS)",
+     "x": 700,
+     "y": -1180,
+     "w": 520,
+     "h": 180,
+     "tam": 84,
+     "tl": 26,
+     "c": "#2E4B8F",
+     "p": "OMS",
+     "d": -0.2
+    },
+    {
+     "k": "huellas",
+     "x": 520,
+     "y": -300,
+     "dx": 120,
+     "dy": -60,
+     "n": 6,
+     "cada": 0.4,
+     "esc": 0.8,
+     "r": 0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "para",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "p": "recomienda",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: OMS/OPS, directrices de actividad física (2020) · Lancet Public Health (2025)"
+  },
+  {
+   "say": "Si tienes algún padecimiento, pregunta a tu médico cuánto caminar.",
+   "fondo": [
+    "#FFE3C9",
+    "#FFB57F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "marcax",
+     "tipo": "ok",
+     "x": 760,
+     "y": -900,
+     "r": 0.2
+    },
+    {
+     "k": "sello",
+     "t": "PREGUNTA A\nTU MÉDICO",
+     "x": 740,
+     "y": -520,
+     "tam": 80,
+     "c": "#2E4B8F",
+     "p": "médico",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "pecho",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "p": "médico",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ]
+  },
+  {
+   "say": "Para enero: no persigas diez mil. Siete mil ya cuentan. ¿Cuántos pasos das al día?",
+   "fondo": [
+    "#FFE3C9",
+    "#FF6D19"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "Siete mil\nya cuentan.",
+     "x": 560,
+     "y": -1330,
+     "tam": 96,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1
+    },
+    {
+     "k": "podometro",
+     "tipo": "reloj",
+     "x": 760,
+     "y": -760,
+     "esc": 0.85,
+     "de": 0,
+     "a": 7000,
+     "dur": 2.0,
+     "r": 0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "cuántos",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "Siete",
+     "d": 0
+    }
+   ],
+   "marca": true,
+   "rayos": true
+  }
+ ]
+}

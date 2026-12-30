@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-30-ir-hits-para-ninos",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-30-ir-hits-para-ninos.json",
+ "hora": "2026-12-30 16:00",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "El mundo también tiene buenas noticias",
+ "modelo": "Buenas noticias",
+ "tema": "Lee Jung-hoo (MLB, Corea): 100,000 wones por hit para rehabilitación infantil; 149 hits + 10 M extra = 24.9 M wones a la Fundación Purme (28 dic 2026); 8.º año",
+ "titulo": "Cada hit de Lee Jung-hoo se volvió ayuda para niños #Shorts",
+ "texto": "Cada hit que conectó este año se volvió ayuda para niños.\n\nEl beisbolista coreano Lee Jung-hoo prometió dar 100,000 wones por cada hit de la temporada regular 2026 para la rehabilitación de niños con discapacidad. Cerró con 149 hits y le sumó 10 millones de wones más: en total, 24.9 millones de wones para la Fundación Purme, en Seúl (anunciado el 28 de diciembre). Lleva ocho años seguidos donando y dijo que así devuelve el cariño que recibe de la afición.\n\n¿Tú qué cosa pequeña repetirías para ayudar a alguien?\n\nFuentes: Newsis y Kyunghyang Sports (28 dic 2026); Good News Network (29 dic 2026). Recreación ilustrativa. Voz generada con IA.\n\n#BuenasNoticias #Béisbol #Solidaridad #ImpulsoReal",
+ "redes_textos": {
+  "tiktok": "Prometió 100,000 wones por cada hit para niños en rehabilitación. Dio 149 hits… y donó más. ¿Qué repetirías tú? #BuenasNoticias #Béisbol #Solidaridad",
+  "youtube": {
+   "titulo": "Cada hit de Lee Jung-hoo se volvió ayuda para niños #Shorts",
+   "descripcion": "Lee Jung-hoo prometió 100,000 wones por cada hit de 2026 para la rehabilitación de niños con discapacidad: 149 hits y 10 millones extra, 24.9 millones de wones a la Fundación Purme (28 dic 2026).\n\n#BuenasNoticias #Béisbol #Solidaridad"
+  }
+ },
+ "gancho": "Cada hit que conectó este año… se volvió ayuda para niños.",
+ "duracion_s": 42.4,
+ "estilo": "presentador Jorge; pelota de béisbol que sale volando, sobre, alcancía, contador 149 y 24.9 M, corazón que late, niños genéricos; sin logos ni parecido",
+ "costo": "$0 de generación (voz edge)",
+ "calidad": {
+  "gancho": 17,
+  "retencion": 16,
+  "originalidad": 13,
+  "valor": 13,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 86,
+  "evaluador": "autoevaluación del agente"
+ },
+ "auditoria": "visual (revision.png revisada; se corrigieron cifras cortadas, etiquetas tapadas y barras engañosas), narrativa, ortográfica, factual (fuentes en comic/<id>.json → nota) y de derechos (todo dibujado en código, sin fotos, clips ni logos; recreación rotulada): OK",
+ "solo_render": true
+}

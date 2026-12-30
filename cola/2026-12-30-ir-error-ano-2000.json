@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-30-ir-error-ano-2000",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-30-ir-error-ano-2000.json",
+ "hora": "2026-12-30 19:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Historias que parecen inventadas",
+ "modelo": "A · minidocumental (en lugar de Paper Cut)",
+ "tema": "El error del año 2000: años de dos dígitos, ~300 mil M USD, USNO marcó «19100», estación sin procesar datos de un satélite espía; revelación: 19 ene 2038 03:14:07 UTC, 32 bits saltan a 13 dic 1901",
+ "titulo": "El error del año 2000… y el que viene en 2038 #Shorts",
+ "texto": "Hace 27 años, el mundo gastó una fortuna para que en Año Nuevo no pasara nada.\n\nPara ahorrar memoria, muchas computadoras guardaban el año con dos dígitos: 1999 era «99». Al llegar el 2000 quedaba «00», y una máquina podía leerlo como 1900. Empresas y gobiernos revisaron código viejo durante años; se estima que en el mundo se gastaron unos 300 mil millones de dólares. La medianoche pasó con fallas menores: la página de la hora oficial de la Marina de EE. UU. marcó «19100» y una estación en tierra no pudo procesar datos de un satélite espía por unas horas. Hasta hoy se discute si fue exagerado o si salió bien porque se arregló a tiempo.\n\nY viene otro: el 19 de enero de 2038, a las 03:14:07 (hora universal), los sistemas de 32 bits que cuentan los segundos desde 1970 se quedan sin números y pueden saltar al 13 de diciembre de 1901. La solución (64 bits) ya existe.\n\n¿Crees que lo arreglaremos a tiempo?\n\nFuentes: EBSCO Research Starters (Y2K); The Conversation (Nir Oren, U. de Aberdeen, 2019); Computerworld (IDC, 2009; USNO, 1 ene 2000); UPI (1 ene 2000); Hackaday (2025); Kaspersky. Recreación ilustrativa. Voz generada con IA.\n\n#Historias #Tecnología #Y2K #ImpulsoReal",
+ "redes_textos": {
+  "tiktok": "En el 2000 el mundo gastó una fortuna para que no pasara nada. Y en 2038 viene otro error de fecha. ¿Lo arreglaremos a tiempo? #Y2K #Tecnología #Historias",
+  "youtube": {
+   "titulo": "El error del año 2000… y el que viene en 2038 #Shorts",
+   "descripcion": "Las computadoras guardaban el año con dos dígitos y el 00 podía leerse como 1900. Se gastaron unos 300 mil millones de dólares y casi nada falló. Pero el 19 de enero de 2038 viene otro límite: los relojes de 32 bits.\n\n#Y2K #Tecnología #Historias"
+  }
+ },
+ "gancho": "Hace veintisiete años, el mundo gastó una fortuna… para que en Año Nuevo no pasara nada.",
+ "duracion_s": 70.3,
+ "estilo": "presentador Jorge; reloj 23:59→00:00, computadora CRT de fósforo verde que cambia a 1900, impreso de código, calendario 2038, contador binario de 32 casillas que se desborda",
+ "costo": "$0 de generación (voz edge)",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 14,
+  "valor": 15,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 91,
+  "evaluador": "autoevaluación del agente"
+ },
+ "auditoria": "visual (revision.png revisada; se corrigieron cifras cortadas, etiquetas tapadas y barras engañosas), narrativa, ortográfica, factual (fuentes en comic/<id>.json → nota) y de derechos (todo dibujado en código, sin fotos, clips ni logos; recreación rotulada): OK",
+ "solo_render": true
+}

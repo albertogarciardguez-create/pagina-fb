@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-30-ir-diez-mil-pasos",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-30-ir-diez-mil-pasos.json",
+ "hora": "2026-12-30 12:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Impulso Saludable",
+ "modelo": "Impulso Saludable (serie nueva, miércoles)",
+ "tema": "¿10,000 pasos? Origen: podómetro japonés tras los Olímpicos de 1964; Lancet Public Health 2025 (57 estudios): 7,000 vs 2,000 pasos = −47 % riesgo de muerte, casi igual que 10,000; OMS 150–300 min/semana",
+ "titulo": "¿10,000 pasos al día? El número salió de un anuncio #Shorts",
+ "texto": "¿Diez mil pasos al día? Ese número no salió de un laboratorio.\n\nEn Japón, después de los Olímpicos de 1964, un fabricante de relojes vendió un podómetro cuyo nombre se traducía como «medidor de 10,000 pasos». Era una meta fácil de recordar, no el resultado de un estudio.\n\nEn 2025, una revisión de 57 estudios (The Lancet Public Health) encontró que, comparado con 2,000 pasos, caminar 7,000 al día se asoció con 47 % menos riesgo de morir durante el seguimiento, casi lo mismo que con 10,000. Es una asociación, no una garantía. La OMS recomienda a los adultos de 150 a 300 minutos de actividad moderada por semana. Si tienes una condición de salud, consulta a tu médico.\n\n¿Cuántos pasos das al día?\n\nFuentes: Ding et al., The Lancet Public Health (2025); Universidad de Sídney; Japan Times; Harvard T.H. Chan School of Public Health; OMS/OPS. Contenido informativo, no sustituye la consulta médica. Voz generada con IA.\n\n#ImpulsoSaludable #Caminar #Salud #ImpulsoReal",
+ "redes_textos": {
+  "tiktok": "Los 10,000 pasos salieron de un podómetro japonés de los 60. Un estudio de 2025: 7,000 ya dan casi lo mismo. ¿Cuántos das tú? #Caminar #Salud #ImpulsoSaludable",
+  "youtube": {
+   "titulo": "¿10,000 pasos al día? El número salió de un anuncio #Shorts",
+   "descripcion": "El famoso 10,000 viene de un podómetro japonés de los años 60. Una revisión de 57 estudios (The Lancet Public Health, 2025) asoció 7,000 pasos con 47 % menos riesgo de muerte frente a 2,000, casi igual que 10,000. Asociación, no garantía; consulta a tu médico.\n\n#Caminar #Salud #ImpulsoSaludable"
+  }
+ },
+ "gancho": "¿Diez mil pasos al día? Ese número… salió de un anuncio.",
+ "duracion_s": 46.6,
+ "estilo": "presentadora Dalia; podómetro retro que cuenta hasta 10,000, reloj de pasos, huellas, carteles 2,000 vs 7,000, sello −47 %",
+ "costo": "$0 de generación (voz edge)",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 16,
+  "originalidad": 14,
+  "valor": 15,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 90,
+  "evaluador": "autoevaluación del agente"
+ },
+ "auditoria": "visual (revision.png revisada; se corrigieron cifras cortadas, etiquetas tapadas y barras engañosas), narrativa, ortográfica, factual (fuentes en comic/<id>.json → nota) y de derechos (todo dibujado en código, sin fotos, clips ni logos; recreación rotulada): OK",
+ "solo_render": true
+}
