@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-30-sf4-1600-res-ipswich-chelsea",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-30-sf4-1600-res-ipswich-chelsea.json",
+ "hora": "2026-12-30 16:45",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen resultado",
+ "serie": "Resultados",
+ "tema": "Ipswich 0-4 Chelsea; doblete de Caicedo",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 85,
+  "gancho": 16,
+  "actualidad": 20,
+  "exactitud": 14,
+  "valor_informativo": 13,
+  "conversacion": 8,
+  "visual": 8,
+  "monetizable": 6
+ },
+ "costo": "$0"
+}

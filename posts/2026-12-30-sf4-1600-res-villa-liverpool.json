@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-30-sf4-1600-res-villa-liverpool",
+ "plantilla": "resultado",
+ "liga": "PREMIER LEAGUE · JORNADA 18",
+ "estado": "FINAL",
+ "actualizado": "30 dic · 4:00 p. m.",
+ "local": "ASTON VILLA",
+ "visita": "LIVERPOOL",
+ "cl": "#95BFE5",
+ "cv": "#C8102E",
+ "gl": 2,
+ "gv": 5,
+ "autores": {
+  "l": [
+   "Torres 21' · McGinn 26' (p)"
+  ],
+  "v": [
+   "Nyoni 45+8' · Mac Allister 62'",
+   "Chiesa 71' · Koumas 87' · Wirtz 89'"
+  ]
+ },
+ "nota": "Roja a Mings (40'). Liverpool llega a 33 y es <em>4.º, a 2 del City</em>",
+ "proximo": "Liverpool vs Coventry · sáb 2 ene, 08:00",
+ "fuente": "Fuentes: 101 Great Goals · EPL Index · Dave",
+ "post": "FINAL: Aston Villa 2-5 Liverpool. ¡Remontada!\n\nEl Villa iba 2-0 (Pau Torres 21', McGinn de penal 26'). Al 40', roja directa a Tyrone Mings tras revisión del VAR… y el Liverpool metió cinco: Nyoni (45+8'), Mac Allister (62'), Chiesa (71'), Koumas (87') y Wirtz (89').\n\nEl Liverpool llega a 33 puntos y se mete 4.º, a 2 del City. El sábado recibe al Coventry (08:00, hora de Juárez).\n\n¿Fue justa la roja a Mings?",
+ "hashtags": [
+  "#PremierLeague",
+  "#Liverpool",
+  "#AstonVilla",
+  "#Wirtz"
+ ],
+ "sources": [
+  "https://www.101greatgoals.com/match-reports/aston-villa-2-5-liverpool-report-result-goals/",
+  "https://eplindex.com/154555/aston-villa-2-5-liverpool-reds-stage-remarkable-comeback-in-seven-goal-thriller.html",
+  "https://dave.sport/news/aston-villa-vs-liverpool-match-report/",
+  "https://www.vavel.com/en-us/soccer/2026/12/30/1285472-aston-villa-vs-liverpool-live-latest-score-goals-and-premier-league-updates.html"
+ ]
+}

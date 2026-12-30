@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-30-sf4-1600-res-united-sunderland",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-30-sf4-1600-res-united-sunderland.json",
+ "hora": "2026-12-30 16:35",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen resultado",
+ "serie": "Resultados",
+ "tema": "United 2-0 Sunderland; Bruno cierra 2026 con 19 asistencias",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 86,
+  "gancho": 17,
+  "actualidad": 20,
+  "exactitud": 13,
+  "valor_informativo": 14,
+  "conversacion": 8,
+  "visual": 8,
+  "monetizable": 6
+ },
+ "costo": "$0"
+}

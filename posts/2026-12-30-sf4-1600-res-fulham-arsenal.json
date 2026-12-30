@@ -1,0 +1,37 @@
+{
+ "id": "2026-12-30-sf4-1600-res-fulham-arsenal",
+ "plantilla": "resultado",
+ "liga": "PREMIER LEAGUE · JORNADA 18",
+ "estado": "FINAL",
+ "actualizado": "30 dic · 4:00 p. m.",
+ "local": "FULHAM",
+ "visita": "ARSENAL",
+ "cl": "#F2F1EB",
+ "cv": "#EF0107",
+ "gl": 1,
+ "gv": 2,
+ "autores": {
+  "l": [
+   "Bassey 12'"
+  ],
+  "v": [
+   "Hincapié 20' · Tzolis (1T)"
+  ]
+ },
+ "nota": "Arsenal remonta, llega a 41 y <em>le saca 6 al City</em>",
+ "proximo": "Arsenal vs Ipswich · sáb 2 ene, 08:00",
+ "fuente": "Fuentes: Arseblog · The Analyst · ESPN",
+ "post": "FINAL: Fulham 1-2 Arsenal.\n\nCalvin Bassey adelantó al Fulham al 12', Piero Hincapié empató al 20' y Christos Tzolis le dio la vuelta antes del descanso.\n\nEl líder cierra 2026 con 41 puntos y seis de ventaja sobre el City. El sábado recibe al Ipswich (08:00, hora de Juárez).\n\n¿Ya nadie alcanza al Arsenal?",
+ "hashtags": [
+  "#PremierLeague",
+  "#Arsenal",
+  "#Fulham",
+  "#Tzolis"
+ ],
+ "sources": [
+  "https://arseblog.news/2026/12/report-fulham-1-2-arsenal-inc-goals/",
+  "https://theanalyst.com/articles/fulham-vs-arsenal-stats-premier-league-12-2026",
+  "https://www.espn.com/futbol/partido/_/juegoId/401879191/arsenal-fulham",
+  "https://sports.yahoo.com/soccer/articles/match-report-arsenal-end-2026-213400970.html"
+ ]
+}

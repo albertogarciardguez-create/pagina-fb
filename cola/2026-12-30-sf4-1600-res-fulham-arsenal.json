@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-30-sf4-1600-res-fulham-arsenal",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-30-sf4-1600-res-fulham-arsenal.json",
+ "hora": "2026-12-30 16:25",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen resultado",
+ "serie": "Resultados",
+ "tema": "Fulham 1-2 Arsenal; Arsenal 41, +6 sobre el City",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 87,
+  "gancho": 17,
+  "actualidad": 20,
+  "exactitud": 14,
+  "valor_informativo": 14,
+  "conversacion": 8,
+  "visual": 8,
+  "monetizable": 6
+ },
+ "costo": "$0"
+}

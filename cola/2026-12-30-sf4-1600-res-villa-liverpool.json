@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-30-sf4-1600-res-villa-liverpool",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-30-sf4-1600-res-villa-liverpool.json",
+ "hora": "2026-12-30 16:15",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen resultado",
+ "serie": "Resultados",
+ "tema": "Villa 2-5 Liverpool; roja a Mings; Liverpool 4.º con 33",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 89,
+  "gancho": 19,
+  "actualidad": 20,
+  "exactitud": 14,
+  "valor_informativo": 14,
+  "conversacion": 9,
+  "visual": 8,
+  "monetizable": 5
+ },
+ "costo": "$0"
+}
