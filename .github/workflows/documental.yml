@@ -50,7 +50,10 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
           python3 -m pip install --break-system-packages -q numpy scipy soundfile edge-tts pillow kokoro-onnx playwright
           python3 -m playwright install --with-deps chromium >/dev/null
-          for h in $(echo "$HISTORIAS" | jq -r '.[]'); do python3 engine/build_diorama.py "documentales/$h.json" --preview; done
+          for h in $(echo "$HISTORIAS" | jq -r '.[]'); do
+            U=$(jq -r '.audio_url // empty' "documentales/$h.json")
+            if [ -n "$U" ]; then mkdir -p diorama/audio && curl -sfL -o "diorama/audio/$h.mp3" "$U" && echo "voz externa: $h"; fi
+            python3 engine/build_diorama.py "documentales/$h.json" --preview; done
       - uses: actions/upload-artifact@v4
         if: steps.l.outputs.historias != '[]'
         with: { name: voz, path: "salida/", retention-days: 3 }
