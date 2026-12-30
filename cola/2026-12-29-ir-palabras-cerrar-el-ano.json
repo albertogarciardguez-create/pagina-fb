@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-29-ir-palabras-cerrar-el-ano",
+ "pagina": "impulsoreal",
+ "motor": "post",
+ "historia": "posts/2026-12-29-ir-palabras-cerrar-el-ano.json",
+ "hora": "2026-12-29 18:30",
+ "redes": [
+  "facebook"
+ ],
+ "formato": "IR · Gráfica",
+ "serie": "Palabras que dejan huella",
+ "tema": "Frase original: «Cerrar el año no es olvidarlo: es quedarte con lo que te enseñó.»",
+ "texto": "Cerrar el año no es olvidarlo: es quedarte con lo que te enseñó.\n\nLo que dolió también cuenta. A veces fue la lección que necesitabas para no volver al mismo lugar.\n\n¿Qué te enseñó este año?\n\n#Reflexión #FinDeAño #ImpulsoReal",
+ "imagen": "https://raw.githubusercontent.com/albertogarciardguez-create/pagina-fb/main/docs/tarjetas/2026-12-29-ir-palabras-cerrar-el-ano.jpg",
+ "costo": "$0",
+ "calidad": {
+  "gancho": 17,
+  "retencion": 16,
+  "originalidad": 14,
+  "valor": 13,
+  "interaccion": 10,
+  "audiovisual": 8,
+  "monetizable": 8,
+  "total": 86,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "objetivos del Panel semana 27 dic – 2 ene (44 publicaciones): gráfica extra a las 18:30",
+ "solo_render": true
+}
