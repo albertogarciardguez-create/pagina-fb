@@ -62,8 +62,9 @@
    "fb_programado": "2026-12-30T02:00:00Z",
    "yt": "9V78ozo0M1s (programado 2026-12-30T02:00:00Z, miniatura puesta)",
    "short_fb": "Reel publicado 2026-12-30 (post 148464441688589_122277667358101860)",
-   "short_yt": "subir 30 dic, publicar 2026-12-30T20:00:00Z (send_later)",
-   "youtube_txt": "ysi/ysi-ep01-youtube.txt"
+   "short_yt": "NO subido: Windsor ahora limita a 1 subida por semana (se reinicia lunes 00:00 PT). Archivo v2 listo en la rama videos: ysi/ysi-short-meteorito.mp4",
+   "youtube_txt": "ysi/ysi-ep01-youtube.txt",
+   "v2": "Ep v2 (ElevenLabs Edgardo, sin personaje, 5:56) en videos: ysi/ysi-ep01-meteorito-v2.mp4; pendiente decisión de Alberto si reemplaza al v1"
   }
  }
 }
