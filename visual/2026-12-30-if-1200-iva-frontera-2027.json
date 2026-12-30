@@ -1,0 +1,56 @@
+{
+ "id": "2026-12-30-if-1200-iva-frontera-2027",
+ "plantilla": "economia",
+ "segmento": "12:00 Impulso Económico",
+ "seccion": "Economía y Negocios",
+ "lugar": "Frontera norte",
+ "titulo": "El IVA de <em>8 %</em> sigue en la frontera todo 2027",
+ "bajada": "Decreto del DOF del 28 de diciembre; incluye a Juárez.",
+ "arte": {
+  "k": "barras",
+  "titulo": "Tasas con el decreto (ISR: empresas)",
+  "items": [
+   {
+    "t": "IVA general",
+    "v": 16
+   },
+   {
+    "t": "IVA frontera",
+    "v": 8,
+    "hl": true
+   },
+   {
+    "t": "ISR general",
+    "v": 30
+   },
+   {
+    "t": "ISR frontera",
+    "v": 20,
+    "hl": true
+   }
+  ],
+  "unidad": " %"
+ },
+ "fuente": "Fuentes: DOF vía ADN · El Imparcial",
+ "post": "El IVA de 8 % sigue en la frontera todo 2027\n\nEl decreto publicado en la edición vespertina del Diario Oficial de la Federación del lunes 28 de diciembre prorroga hasta el 31 de diciembre de 2027 los estímulos fiscales de las regiones fronterizas norte y sur.\n\nQué se mantiene:\n• IVA efectivo de 8 % (un crédito equivalente a la mitad de la tasa general de 16 %) en las operaciones que cumplan el decreto.\n• Crédito de ISR equivalente a una tercera parte del impuesto; para personas morales equivale a una tasa efectiva de 20 % en lugar de 30 %.\n• Estímulos del IEPS a combustibles en la franja fronteriza.\n\nEn Chihuahua incluye a Juárez, Janos, Ascensión, Guadalupe, Práxedis G. Guerrero, Coyame del Sotol, Ojinaga y Manuel Benavides. Los beneficios no son automáticos: cada contribuyente debe cumplir los requisitos fiscales y administrativos. El decreto no los vuelve permanentes.\n\nPor qué importa: el IVA de 8 % mantiene los precios de la frontera más cerca de los de El Paso y es un apoyo para comercios y empresas de Juárez.\n\n¿Notas la diferencia del IVA de 8 % en tus compras?\n\nFuentes:\nADN (29 dic): https://www.adiario.mx/economia/estimulos-fiscales-2027-frontera-iva-isr/\nEl Imparcial (29 dic): https://www.elimparcial.com/tij/tijuana/2026/12/29/iva-del-8-y-estimulos-al-isr-continuaran-vigentes-en-la-frontera-durante-2027/",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#IVA",
+  "#FronteraNorte",
+  "#CiudadJuárez"
+ ],
+ "sources": [
+  "https://www.adiario.mx/economia/estimulos-fiscales-2027-frontera-iva-isr/",
+  "https://www.elimparcial.com/tij/tijuana/2026/12/29/iva-del-8-y-estimulos-al-isr-continuaran-vigentes-en-la-frontera-durante-2027/"
+ ],
+ "puntaje": {
+  "veracidad": 23,
+  "diseno": 17,
+  "originalidad": 12,
+  "relevancia": 15,
+  "titular": 9,
+  "interaccion": 8,
+  "marca": 5,
+  "total": 89
+ }
+}

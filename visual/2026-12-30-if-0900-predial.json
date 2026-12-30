@@ -1,0 +1,57 @@
+{
+ "id": "2026-12-30-if-0900-predial",
+ "plantilla": "servicio",
+ "segmento": "09:00 Frontera al Día",
+ "seccion": "Frontera al Día",
+ "lugar": "Ciudad Juárez",
+ "titulo": "Predial sin recargos: hoy, <em>último día</em> en cajas municipales",
+ "bajada": "El descuento sigue vigente en línea hasta el jueves 31.",
+ "indicadores": [
+  {
+   "t": "Descuento en recargos del predial",
+   "v": "100 %",
+   "color": "verde"
+  },
+  {
+   "t": "Pago en cajas municipales",
+   "v": "Hoy 30 dic",
+   "color": "rojo"
+  },
+  {
+   "t": "Pago en línea",
+   "v": "Jue 31 dic"
+  },
+  {
+   "t": "Oficinas cerradas",
+   "v": "31 dic y 1 ene"
+  },
+  {
+   "t": "Regreso de oficinas",
+   "v": "Lun 4 ene"
+  }
+ ],
+ "actualizado": "30 dic · 6:00 a. m.",
+ "fuente": "Fuente: Municipio de Juárez",
+ "post": "Predial sin recargos: hoy, último día en cajas municipales\n\nSi tienes adeudo de predial en Juárez, hoy miércoles 30 de diciembre es el último día para pagarlo en persona con el 100 % de descuento en recargos. La directora de Ingresos del Municipio, Blanca Dolores Romero Aguilar, informó que las cajas municipales atienden hasta hoy porque las oficinas administrativas cierran por Año Nuevo; el pago en línea sigue disponible hasta mañana jueves 31 de diciembre, último día del programa.\n\nEl Gobierno Municipal informó además que las oficinas administrativas suspenden labores el jueves 31 de diciembre y el viernes 1 de enero, y retoman actividades normales el lunes 4 de enero de 2027. Los servicios operativos y de emergencia siguen funcionando.\n\nPor qué importa: el descuento permite empezar 2027 sin recargos acumulados en el predial.\n\n¿Ya pagaste tu predial de este año?\n\nFuentes:\nADN, Dirección de Ingresos (29 dic): https://www.adiario.mx/estado/juarez/concluye-el-31-de-diciembre-descuento-del-100-por-ciento-en-recargos-del-predial-en-juarez/\nTierra Fuerte (30 dic): https://www.tierrafuerte.mx/archivos/93755\nSegundo a Segundo, oficinas municipales: https://segundoasegundo.com/atencion-limitada-en-oficinas-municipales-de-juarez-por-fin-de-ano/",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#CiudadJuárez",
+  "#Predial",
+  "#Juárez"
+ ],
+ "sources": [
+  "https://www.adiario.mx/estado/juarez/concluye-el-31-de-diciembre-descuento-del-100-por-ciento-en-recargos-del-predial-en-juarez/",
+  "https://www.tierrafuerte.mx/archivos/93755",
+  "https://segundoasegundo.com/atencion-limitada-en-oficinas-municipales-de-juarez-por-fin-de-ano/"
+ ],
+ "puntaje": {
+  "veracidad": 23,
+  "diseno": 17,
+  "originalidad": 12,
+  "relevancia": 15,
+  "titular": 9,
+  "interaccion": 8,
+  "marca": 5,
+  "total": 89
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-30-if-2030-mejor-2026",
+ "plantilla": "comunidad",
+ "segmento": "20:30 La Conversación",
+ "seccion": "La Conversación",
+ "lugar": "Juárez–El Paso",
+ "titulo": "¿Qué fue lo <em>mejor</em> de tu 2026 en la frontera?",
+ "arte": {
+  "k": "papel_picado"
+ },
+ "post": "¿Qué fue lo mejor de tu 2026 en la frontera?\n\nA un día de cerrar el año, queremos leer las buenas noticias de Juárez y El Paso: un logro, un reencuentro, un trabajo nuevo, un negocio que abrió o un lugar que descubriste.\n\nCuéntanos en una frase qué te deja este 2026.",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#CiudadJuárez",
+  "#ElPaso",
+  "#Adiós2026"
+ ],
+ "sources": [],
+ "puntaje": {
+  "veracidad": 24,
+  "diseno": 16,
+  "originalidad": 12,
+  "relevancia": 15,
+  "titular": 9,
+  "interaccion": 9,
+  "marca": 5,
+  "total": 90
+ }
+}

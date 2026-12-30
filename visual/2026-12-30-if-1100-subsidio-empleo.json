@@ -1,0 +1,48 @@
+{
+ "id": "2026-12-30-if-1100-subsidio-empleo",
+ "plantilla": "general",
+ "segmento": "11:00 Política Nacional",
+ "seccion": "Política Nacional",
+ "lugar": "México",
+ "titulo": "Sube el <em>subsidio al empleo</em> desde enero de 2027",
+ "bajada": "Decreto publicado en el DOF el 28 de diciembre.",
+ "arte": {
+  "k": "barras",
+  "titulo": "Tope de sueldo mensual para recibirlo (pesos)",
+  "items": [
+   {
+    "t": "2026",
+    "v": 11493
+   },
+   {
+    "t": "2027",
+    "v": 12699,
+    "hl": true
+   }
+  ],
+  "unidad": "",
+  "nota": "Fuente: decreto del DOF, 28 dic 2026"
+ },
+ "fuente": "Fuentes: DOF vía Infobae · JCR Asesoría",
+ "post": "Sube el subsidio al empleo desde enero de 2027\n\nEl Gobierno federal publicó en el Diario Oficial de la Federación del lunes 28 de diciembre un decreto que modifica el subsidio para el empleo, el apoyo que reduce el ISR que se retiene a quienes ganan menos.\n\nQué cambia, según el decreto:\n• El subsidio pasa de 15.02 % a 17.13 % de la UMA mensual. En enero de 2027 se calcula con 17.82 % de la UMA de 2026, porque la nueva UMA entra en vigor el 1 de febrero.\n• Lo reciben quienes ganen hasta 12,699.39 pesos al mes (antes, 11,492.66).\n• El monto que señala el decreto es de 635.38 pesos mensuales.\n\nPor qué importa en la frontera: buena parte de los trabajadores de la industria y el comercio de Juárez está en ese rango de sueldo; el ajuste se verá en la nómina desde enero.\n\nFuentes:\nInfobae (30 dic): https://www.infobae.com/mexico/2026/12/30/gobierno-de-sheinbaum-ajusta-el-subsidio-al-empleo-a-63538-pesos-mensuales-desde-enero-de-2027/\nJCR Asesoría, resumen de los decretos del DOF (29 dic): https://asesoria-sistemas.com/2026/12/29/decretos-del-subsidio-para-el-empleo-2027-y-estimulos-fiscales-en-zonas-fronterizas/",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#SubsidioAlEmpleo",
+  "#ISR",
+  "#Nómina"
+ ],
+ "sources": [
+  "https://www.infobae.com/mexico/2026/12/30/gobierno-de-sheinbaum-ajusta-el-subsidio-al-empleo-a-63538-pesos-mensuales-desde-enero-de-2027/",
+  "https://asesoria-sistemas.com/2026/12/29/decretos-del-subsidio-para-el-empleo-2027-y-estimulos-fiscales-en-zonas-fronterizas/"
+ ],
+ "puntaje": {
+  "veracidad": 22,
+  "diseno": 17,
+  "originalidad": 12,
+  "relevancia": 13,
+  "titular": 9,
+  "interaccion": 8,
+  "marca": 5,
+  "total": 86
+ }
+}
