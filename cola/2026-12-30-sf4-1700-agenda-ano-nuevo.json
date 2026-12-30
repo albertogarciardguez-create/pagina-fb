@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-30-sf4-1700-agenda-ano-nuevo",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-30-sf4-1700-agenda-ano-nuevo.json",
+ "hora": "2026-12-30 17:00",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen agenda",
+ "serie": "Agenda",
+ "tema": "Agenda 1–3 ene: Al Nassr–Al Hilal (Cristiano a 8 de 1,000), Premier, Espanyol–Barça y Madrid–Getafe",
+ "objetivo": "alcance",
+ "calidad": {"total": 85, "gancho": 16, "actualidad": 16, "exactitud": 15, "valor_informativo": 15, "conversacion": 7, "visual": 9, "monetizable": 7},
+ "costo": "$0"
+}

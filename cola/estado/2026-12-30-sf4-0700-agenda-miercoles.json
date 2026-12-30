@@ -1,6 +1,14 @@
 {
- "redes": {},
- "error_video": "el motor falló (1): Traceback (most recent call last):\n  File \"/home/runner/work/pagina-fb/pagina-fb/engine/build_post.py\", line 534, in <module>\n    construir(sys.argv[1])\n    ~~~~~~~~~^^^^^^^^^^^^^\n  File \"/home/runner/work/pagina-fb/pagina-fb/engine/build_post.py\", line 395, in construir\n    m = MARCA[h[\"pagina\"]]\n              ~^^^^^^^^^^\nKeyError: 'pagina'\n",
- "intentos_video": 1,
- "actualizado": "2026-12-30 06:14"
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1557337516443589",
+   "programado": "2026-12-30 07:00",
+   "via": "windsor",
+   "fecha": "2026-12-30 06:28",
+   "imagen": "https://raw.githubusercontent.com/albertogarciardguez-create/pagina-fb/main/docs/tarjetas/2026-12-30-sf4-0700-agenda-miercoles.jpg"
+  }
+ },
+ "estado": "completo",
+ "actualizado": "2026-12-30 06:28"
 }

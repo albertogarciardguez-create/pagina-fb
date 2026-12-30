@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-30-sf4-0900-cowell-atlas",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-30-sf4-0900-cowell-atlas.json",
+ "hora": "2026-12-30 09:00",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen fichaje",
+ "serie": "Fichaje",
+ "tema": "OFICIAL: el ex Chivas Cade Cowell (23, NY Red Bulls) llega al Atlas; dorsal 7, tercer refuerzo",
+ "objetivo": "conversación",
+ "calidad": {"total": 87, "gancho": 17, "actualidad": 19, "exactitud": 15, "valor_informativo": 13, "conversacion": 9, "visual": 8, "monetizable": 6},
+ "costo": "$0"
+}

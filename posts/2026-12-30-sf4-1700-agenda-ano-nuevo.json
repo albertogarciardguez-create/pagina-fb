@@ -1,0 +1,31 @@
+{
+ "id": "2026-12-30-sf4-1700-agenda-ano-nuevo",
+ "plantilla": "agenda",
+ "liga": "AGENDA · 1 AL 3 DE ENERO",
+ "etiqueta": "ARRANCA 2027",
+ "fecha": "EL FÚTBOL QUE VIENE",
+ "items": [
+  {"h": "VIE 09:30", "partido": "AL NASSR VS AL HILAL", "liga": "Liga saudí · Cristiano, a 8 goles de los 1,000"},
+  {"h": "SÁB 05:30", "partido": "BRIGHTON VS MAN UNITED", "liga": "Premier League"},
+  {"h": "SÁB 08:00", "partido": "ARSENAL VS IPSWICH", "liga": "Premier League"},
+  {"h": "SÁB 08:00", "partido": "LIVERPOOL VS COVENTRY", "liga": "Premier League"},
+  {"h": "SÁB 13:00", "partido": "ESPANYOL VS BARCELONA", "liga": "LaLiga · vuelve el líder: derbi catalán"},
+  {"h": "DOM 08:15", "partido": "REAL MADRID VS GETAFE", "liga": "LaLiga · en el Bernabéu"},
+  {"h": "DOM 09:30", "partido": "MAN CITY VS TOTTENHAM", "liga": "Premier League"}
+ ],
+ "fuente": "Fuentes: SI · FWP · ESPN · Okdiario · WST",
+ "actualizado": "30 dic · 7:30 a. m.",
+ "post": "📅 Así arranca 2027 (hora de Cd. Juárez):\n\nVie 1 · 09:30 Al Nassr vs Al Hilal (Cristiano está a 8 goles de los 1,000)\nSáb 2 · 05:30 Brighton vs Man United\nSáb 2 · 08:00 Arsenal vs Ipswich\nSáb 2 · 08:00 Liverpool vs Coventry\nSáb 2 · 13:00 Espanyol vs Barcelona\nDom 3 · 08:15 Real Madrid vs Getafe\nDom 3 · 09:30 Man City vs Tottenham\n\nVuelve LaLiga con el Barça líder y el derbi catalán; Cristiano abre el año con el clásico de Riad.\n\n¿Qué partido no te pierdes el primer fin de semana del año?",
+ "hashtags": ["#Cristiano", "#LaLiga", "#PremierLeague", "#RealMadrid", "#Barcelona"],
+ "sources": [
+  "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule",
+  "https://www.footballwebpages.co.uk/20270102",
+  "https://www.espn.com.mx/futbol/espana/nota/_/id/17682638/espanyol-vs-barcelona-laliga-2026-2027-equipo-fecha-hora-y-tv-en-vivo",
+  "https://www.espn.com.mx/futbol/espana/nota/_/id/17683628/real-madrid-vs-getafe-laliga-2026-2027-equipo-fecha-hora-y-tv-en-vivo",
+  "https://okdiario.com/deportes/que-no-hay-jornada-este-fin-semana-liga-cuando-vuelve-competicion-que-partidos-jugaran-21465440",
+  "https://worldsoccertalk.com/news/cristiano-ronaldo-learns-new-kick-off-times-for-three-2027-al-nassr-saudi-pro-league-fixtures-after-seeing-al-fayha-clash-brought-forward/",
+  "https://bolavip.com/en/amp/soccer/cristiano-ronaldo-al-nassr-to-finish-2026-behind-al-hilal-but-can-catch-them-on-new-years-day",
+  "https://www.khaleejtimes.com/sports/football/mbappe-ronaldo-shine-globe-soccer-awards-dubai",
+  "https://www.mancity.com/news/mens/city-new-year-and-christmas-fixtures-63924639"
+ ]
+}
