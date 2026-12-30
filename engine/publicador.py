@@ -33,8 +33,9 @@ MOTORES = {"reel": "engine/build.py", "diorama": "engine/build_diorama.py", "ani
            "presentador": "engine/presentador.py",  # Alberto a cámara (lipsync); el agente sube el MP4 al release antes
            "plastilina": "engine/build_plastilina.py",  # documental 3D de IR; plastilina.yml deja el MP4 en el release antes
            "comic": "engine/build_comic.py",  # presentador ilustrado de IR (2D, lip sync)
-           "sabiduria": "engine/build_sabiduria.py"}  # IR · Sabiduría en 15 segundos (frase + ElevenLabs, 23 dic 2026)
-FOTOS = ("post", "visual", "if")  # motores que producen una foto (JPG), no un video
+           "sabiduria": "engine/build_sabiduria.py",  # IR · Sabiduría en 15 segundos (frase + ElevenLabs, 23 dic 2026)
+           "vineta": "engine/build_vineta.py"}  # IR · viñetas de La Cabrita (foto 1080×1350, 30 dic 2026)
+FOTOS = ("post", "visual", "if", "vineta")  # motores que producen una foto (JPG), no un video
 PREF = {"senorfutbol": "SF", "impulsoreal": "IR", "pulsofronterizo": "PF",
         "impulsofronterizo": "PF"}  # misma página de Facebook («Pulso Fronterizo»): secretos PF_
 ESPERAN_HORA = {"instagram": 5 * 60, "tiktok": 30 * 60}  # se mandan hasta (hora - margen); FB y YouTube se programan desde ya

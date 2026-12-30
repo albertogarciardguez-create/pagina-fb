@@ -1,0 +1,29 @@
+{
+ "id": "2026-12-30-ir-cabrita-impostor",
+ "pagina": "impulsoreal",
+ "motor": "vineta",
+ "historia": "vinetas/2026-12-30-ir-cabrita-impostor.json",
+ "hora": "2026-12-30 18:30",
+ "redes": [
+  "facebook"
+ ],
+ "formato": "IR · Viñeta",
+ "serie": "La Cabrita",
+ "tema": "Síndrome del impostor: «Te lo digo porque te conozco» — «Entonces tú también eres un fraude»",
+ "texto": "El síndrome del impostor: cuando te elogian, en lugar de creerlo, desconfías de quien te elogia.\n\n¿Te ha pasado?\n\n#Psicología #Humor #ImpulsoReal",
+ "imagen": "https://raw.githubusercontent.com/albertogarciardguez-create/pagina-fb/main/docs/tarjetas/2026-12-30-ir-cabrita-impostor.jpg",
+ "costo": "$0",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 16,
+  "originalidad": 15,
+  "valor": 12,
+  "interaccion": 10,
+  "audiovisual": 9,
+  "monetizable": 8,
+  "total": 88,
+  "evaluador": "autoevaluación del agente"
+ },
+ "experimento": "primera viñeta de La Cabrita (serie nueva, 1 al día a las 18:30)",
+ "solo_render": true
+}
