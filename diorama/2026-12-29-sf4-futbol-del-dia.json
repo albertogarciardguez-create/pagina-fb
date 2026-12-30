@@ -1,0 +1,134 @@
+{
+ "id": "2026-12-29-sf4-futbol-del-dia",
+ "titulo": "EL FÚTBOL DEL DÍA · 29 dic: el City se atora en Everton y el Leeds golea",
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "liga": "EL FÚTBOL DEL DÍA",
+ "colores": ["#C4F52B", "#6CABDD"],
+ "nota": "Corrida 21:03 del 29 dic. Ningún partido de los 8 temas terminó después de la corrida de las 15:37 (los tres de la Premier acabaron ~15:10). Resultados verificados a las 15:50 con 2+ fuentes de hoy: Everton 0-0 City (El Tiempo, 101 Great Goals, CityXtra; Rulli debuta; City 35, a 3 del Arsenal; Haaland 16 sin marcar), Tottenham 1-1 Brighton (Marmoush 4', Kostoulas 33'; ESPN, beIN, AP, theScore), Hull 0-5 Leeds (Calvert-Lewin 5' p, Justin, Elvedi, Stach 80' y 87'; AP y theScore; Leeds 4.º con 30). Sin expulsiones. Tabla: Arsenal 38, City 35, Brighton 34, Leeds 30 (4.º, AP), Liverpool 30 con 17 PJ. FC Juárez–Barrios oficial 28 dic (Mediotiempo + TUDN). Cristiano 992 y Al Hilal el 1 ene (Al Jazeera, TV Azteca, The Week, Bolavip). Agenda mié 30 hora de Juárez: Fulham–Arsenal y Man United–Sunderland 12:30, Villa–Liverpool e Ipswich–Chelsea 13:15 (Football Web Pages + SI).",
+ "scenes": [
+  {
+   "say": "¡El City se atoró! Cero a cero en la cancha del Everton… y el Arsenal sigue de líder.",
+   "mus": "deportivo",
+   "resalta": ["city", "atoró", "arsenal"],
+   "chip": {"t": "EL FÚTBOL DEL DÍA · 29 DIC", "r": 0},
+   "colores": ["#003399", "#6CABDD"],
+   "graf": [{"k": "marcador", "local": "EVERTON", "visita": "MAN CITY", "cl": "#003399", "cv": "#6CABDD", "gl": 0, "gv": 0, "min": "FINAL", "ya": true, "r": 0}],
+   "golpes": [{"r": 0.05}],
+   "fuente": "Fuentes: El Tiempo · 101 Great Goals"
+  },
+  {
+   "say": "Gerónimo Rulli debutó en la Premier y sostuvo al City. Haaland no marcó: se quedó en dieciséis goles.",
+   "mus": "deportivo",
+   "resalta": ["rulli", "debutó", "haaland", "dieciséis"],
+   "colores": ["#6CABDD", "#F2F1EB"],
+   "graf": [{"k": "titular", "t": "RULLI DEBUTA\nHAALAND, EN 16", "hl": [0], "sub": "EVERTON 0-0 MAN CITY · JORNADA 18", "s": 0, "at": 0}],
+   "fuente": "Fuentes: CityXtra · El Tiempo"
+  },
+  {
+   "say": "La goleada fue del Leeds: ¡cinco a cero al Hull! Y doblete de Anton Stach.",
+   "mus": "deportivo",
+   "resalta": ["leeds", "cinco", "stach"],
+   "chip": {"t": "GOLEADA", "s": 0, "at": 0},
+   "colores": ["#FFCD00", "#1D428A"],
+   "graf": [{"k": "marcador", "local": "HULL CITY", "visita": "LEEDS", "cl": "#F5A12D", "cv": "#FFCD00", "gl": 0, "gv": 5, "min": "FINAL", "autores": {"v": ["Stach (2)", "Calvert-Lewin (p)", "Justin", "Elvedi"]}, "s": 0, "at": 0}],
+   "golpes": [{"s": 0, "at": 0.2}],
+   "fuente": "Fuentes: AP · theScore"
+  },
+  {
+   "say": "En Londres, Tottenham y Brighton empataron a uno: Marmoush abrió y Kostoulas empató.",
+   "mus": "deportivo",
+   "resalta": ["empataron", "marmoush", "kostoulas"],
+   "colores": ["#F2F1EB", "#0057B8"],
+   "graf": [{"k": "marcador", "local": "TOTTENHAM", "visita": "BRIGHTON", "cl": "#F2F1EB", "cv": "#0057B8", "gl": 0, "gv": 0, "min": "FINAL", "goles": [{"lado": "l", "s": 0, "at": 0.55}, {"lado": "v", "s": 0, "at": 0.85}], "autores": {"l": ["Marmoush 4'"], "v": ["Kostoulas 33'"]}, "s": 0, "at": 0}],
+   "fuente": "Fuentes: ESPN · beIN Sports"
+  },
+  {
+   "say": "Así queda arriba: Arsenal treinta y ocho, City treinta y cinco, Brighton treinta y cuatro… y el Leeds se mete cuarto.",
+   "mus": "deportivo",
+   "resalta": ["arsenal", "city", "leeds", "cuarto"],
+   "chip": {"t": "PREMIER LEAGUE", "s": 0, "at": 0},
+   "colores": ["#EF0107", "#6CABDD"],
+   "graf": [{"k": "tabla", "titulo": "ARRIBA DE LA PREMIER", "filas": [
+     {"pos": 1, "t": "ARSENAL", "pts": 38, "hl": true, "c": "#EF0107"},
+     {"pos": 2, "t": "MAN CITY", "pts": 35, "c": "#6CABDD"},
+     {"pos": 3, "t": "BRIGHTON", "pts": 34, "c": "#0057B8"},
+     {"pos": 4, "t": "LEEDS", "pts": 30, "hl": true, "c": "#FFCD00"},
+     {"pos": 5, "t": "LIVERPOOL", "pts": 30, "c": "#C8102E"}
+    ], "s": 0, "at": 0}],
+   "fuente": "Fuentes: AP · El Tiempo"
+  },
+  {
+   "say": "En la Liga MX, el FC Juárez hizo oficial al uruguayo Germán Barrios, de veintidós años.",
+   "mus": "deportivo",
+   "resalta": ["juárez", "barrios"],
+   "chip": {"t": "OFICIAL", "s": 0, "at": 0},
+   "colores": ["#00A651", "#E4002B"],
+   "graf": [{"k": "titular", "t": "FC JUÁREZ\nFICHA A BARRIOS", "hl": [1], "sub": "URUGUAYO · 22 AÑOS · EX DEFENSOR SPORTING", "s": 0, "at": 0}],
+   "fuente": "Fuentes: Mediotiempo · TUDN"
+  },
+  {
+   "say": "Y Cristiano sigue en novecientos noventa y dos goles: su próximo intento es el viernes uno de enero, contra el Al Hilal.",
+   "mus": "deportivo",
+   "resalta": ["cristiano", "novecientos", "hilal"],
+   "colores": ["#FFD100", "#1E3A8A"],
+   "graf": [{"k": "dato", "n": 992, "l": "GOLES DE CRISTIANO · LE FALTAN 8", "cuenta": true, "s": 0, "at": 0}],
+   "golpes": [{"s": 0, "at": 0.3}],
+   "fuente": "Fuentes: Al Jazeera · The Week"
+  },
+  {
+   "say": "Mañana, a las doce y media, Fulham contra Arsenal y United contra Sunderland. A la una y cuarto, Villa contra Liverpool.",
+   "mus": "deportivo",
+   "resalta": ["arsenal", "liverpool"],
+   "colores": ["#EF0107", "#C8102E"],
+   "graf": [{"k": "lista", "titulo": "MIÉRCOLES 30 · HORA DE JUÁREZ", "items": [
+     {"a": "12:30", "t": "FULHAM vs ARSENAL", "c": "#EF0107"},
+     {"a": "12:30", "t": "MAN UNITED vs SUNDERLAND", "c": "#DA291C"},
+     {"a": "13:15", "t": "ASTON VILLA vs LIVERPOOL", "c": "#C8102E"},
+     {"a": "13:15", "t": "IPSWICH vs CHELSEA", "c": "#034694"}
+    ], "s": 0, "at": 0}],
+   "fuente": "Fuentes: Football Web Pages · SI"
+  },
+  {
+   "tipo": "cierre",
+   "say": "Tú qué dices: ¿quién se lleva la Premier, el Arsenal o el City? ¡Te leo en los comentarios!",
+   "mus": "deportivo",
+   "q": ["¿QUIÉN SE LLEVA", "LA PREMIER?"],
+   "opts": ["ARSENAL", "MAN CITY"]
+  }
+ ],
+ "post": "⚽ EL FÚTBOL DEL DÍA · martes 29 de diciembre\n\nPremier League, jornada 18:\n• Everton 0-0 Man City: Gerónimo Rulli debutó en la Premier; Haaland se quedó en 16 goles.\n• Hull 0-5 Leeds: Calvert-Lewin (penal), Justin, Elvedi y doblete de Anton Stach.\n• Tottenham 1-1 Brighton: Marmoush 4' y Kostoulas 33'.\n\nArriba: Arsenal 38 · City 35 · Brighton 34 · Leeds 30 (4.º) · Liverpool 30.\n\nLiga MX: el FC Juárez hizo oficial al uruguayo Germán Barrios (22 años, ex Defensor Sporting).\nCristiano sigue en 992 goles; el viernes 1 de enero juega contra el Al Hilal.\n\nMañana (hora de Juárez): Fulham vs Arsenal y Man United vs Sunderland 12:30 · Aston Villa vs Liverpool e Ipswich vs Chelsea 13:15.\n\n¿Quién se lleva la Premier: Arsenal o City? 👇",
+ "hashtags": ["#PremierLeague", "#ManCity", "#Arsenal", "#Leeds", "#FCJuárez"],
+ "sources": [
+  "https://www.eltiempo.com/deportes/futbol-internacional/manchester-city-cierra-el-ano-con-amargo-empate-contra-everton-en-la-premier-league-3612621",
+  "https://www.101greatgoals.com/match-reports/everton-0-0-manchester-city-report-result-goals/",
+  "https://cityxtra.co.uk/match-coverage/match-report-player-ratings-everton-0-0-manchester-city-premier-league",
+  "https://www.wsls.com/sports/2026/12/29/high-flying-leeds-up-to-fourth-in-the-premier-league-with-5-0-rout-of-hull/",
+  "https://www.thescore.com/epl/news/3695577/brighton-held-to-draw-with-spurs-leeds-thrash-hull-to-go-4-th",
+  "https://www.espn.com/soccer/match/_/gameId/401879186?lang=es",
+  "https://www.beinsports.com/en-us/soccer/premier-league/articles/tottenham-1-1-brighton-kostoulas-denies-de-zerbi-victory-over-former-side-2026-12-29",
+  "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup",
+  "https://www.theweek.in/news/sports/2026/12/24/cristiano-ronaldo-score-his-1000th-career-goal-al-nassr-fixtures-date-venue-ist.html",
+  "https://www.footballwebpages.co.uk/premier-league/20261230",
+  "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule"
+ ],
+ "redes_textos": {
+  "youtube": {
+   "titulo": "El City se atora en Everton, el Leeds golea 5-0 y el Arsenal sigue líder · El Fútbol del Día #Shorts",
+   "descripcion": "Everton 0-0 City, Hull 0-5 Leeds y Tottenham 1-1 Brighton; la tabla, el fichaje de FC Juárez, Cristiano en 992 y los partidos de mañana.\n¿Quién se lleva la Premier?\n#PremierLeague #ManCity #Arsenal"
+  },
+  "tiktok": "El City empata 0-0 con el Everton y queda a 3 del Arsenal. El Leeds golea 5-0 al Hull y se mete cuarto. FC Juárez ficha a Germán Barrios y Cristiano sigue en 992. ¿Quién se lleva la Premier? #premierleague #mancity #arsenal #leeds #futbol",
+  "facebook": "⚽ EL FÚTBOL DEL DÍA · martes 29 de diciembre\n\nPremier League, jornada 18:\n• Everton 0-0 Man City: Gerónimo Rulli debutó en la Premier; Haaland se quedó en 16 goles.\n• Hull 0-5 Leeds: Calvert-Lewin (penal), Justin, Elvedi y doblete de Anton Stach.\n• Tottenham 1-1 Brighton: Marmoush 4' y Kostoulas 33'.\n\nArriba: Arsenal 38 · City 35 · Brighton 34 · Leeds 30 (4.º) · Liverpool 30.\n\nLiga MX: el FC Juárez hizo oficial al uruguayo Germán Barrios (22 años, ex Defensor Sporting).\nCristiano sigue en 992 goles; el viernes 1 de enero juega contra el Al Hilal.\n\nMañana (hora de Juárez): Fulham vs Arsenal y Man United vs Sunderland 12:30 · Aston Villa vs Liverpool e Ipswich vs Chelsea 13:15.\n\n¿Quién se lleva la Premier: Arsenal o City? 👇\n\n#PremierLeague #ManCity #Arsenal #Leeds #FCJuárez"
+ }
+}
