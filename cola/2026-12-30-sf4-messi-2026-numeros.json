@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-30-sf4-messi-2026-numeros",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-30-sf4-messi-2026-numeros.json",
+ "hora": "2026-12-30 14:00",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · video corto deportivo (tema mesa)",
+ "serie": "Actualidad",
+ "tema": "El 2026 de Messi: 41 goles en 50 partidos, 30 con Inter Miami, 8 en el Mundial (final perdida con España) y adiós a Argentina (208 PJ, 126 goles); 2027 sigue en Miami",
+ "objetivo": "alcance",
+ "calidad": {"total": 86, "gancho": 17, "actualidad": 15, "exactitud": 15, "valor_informativo": 14, "conversacion": 9, "visual": 9, "monetizable": 7},
+ "costo": "$0"
+}

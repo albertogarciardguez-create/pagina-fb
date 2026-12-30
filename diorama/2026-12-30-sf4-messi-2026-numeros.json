@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-30-sf4-messi-2026-numeros",
+ "titulo": "SF 4.0 · El 2026 de Messi en números: 41 goles, la final del Mundial y el adiós a Argentina",
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "liga": "MESSI · BALANCE 2026",
+ "colores": ["#F7B5CD", "#75AADB"],
+ "nota": "Verificado 30 dic 07:00. 2026 (año natural): 50 partidos, 41 goles, 21 asistencias (442 Perfil 15 dic + World Soccer Talk 30 nov). Inter Miami: 38 partidos, 30 goles (ESPN 25 dic: 16+22 partidos, 13+17 goles; 442). Campeones Cup ganada a Cruz Azul (ESPN + 442, 2-0). Mundial 2026: 8 goles (ESPN, 442, WST), final perdida 1-0 con España en tiempo extra (ESPN + 442). Selección: 208 partidos y 126 goles (ESPN + 442); retiro internacional. 2027 sigue en Inter Miami (Khaleej Times, beIN, NST 8 dic). No usado: fallecimiento de su padre (sensible), MVP MLS (una sola fuente en esta corrida), amistoso con River 19 ene (una fuente).",
+ "scenes": [
+  {
+   "say": "Messi cierra su dos mil veintiséis con cuarenta y un goles… a los treinta y nueve años.",
+   "mus": "deportivo",
+   "resalta": ["messi", "cuarenta", "uno"],
+   "chip": {"t": "EL AÑO DE MESSI", "r": 0},
+   "graf": [{"k": "dato", "n": "41", "l": "GOLES DE MESSI EN 2026", "ya": true, "r": 0}],
+   "golpes": [{"r": 0.05}],
+   "fuente": "Fuentes: 442 Perfil · WST"
+  },
+  {
+   "say": "Fueron cincuenta partidos, con cuarenta y un goles y veintiuna asistencias.",
+   "mus": "deportivo",
+   "resalta": ["cincuenta", "veintiuna"],
+   "graf": [{"k": "lista", "titulo": "MESSI · 2026", "items": [
+      {"a": "50", "t": "PARTIDOS"},
+      {"a": "41", "t": "GOLES"},
+      {"a": "21", "t": "ASISTENCIAS"}
+     ], "s": 0, "at": 0}],
+   "fuente": "Fuentes: 442 Perfil · WST"
+  },
+  {
+   "say": "Con el Inter Miami metió treinta goles en treinta y ocho partidos… y le ganó la Campeones Cup al Cruz Azul.",
+   "mus": "deportivo",
+   "resalta": ["treinta", "cruz", "azul"],
+   "colores": ["#F7B5CD", "#231F20"],
+   "graf": [{"k": "dato", "n": "30", "l": "GOLES CON INTER MIAMI\nEN 38 PARTIDOS", "cuenta": true, "c": "#F7B5CD", "s": 0, "at": 0.1}],
+   "golpes": [{"s": 0, "at": 0.1}],
+   "fuente": "Fuentes: ESPN · 442 Perfil"
+  },
+  {
+   "say": "En el Mundial anotó ocho goles y llegó a la final… pero la perdió uno a cero con España, en tiempo extra.",
+   "mus": "deportivo",
+   "resalta": ["ocho", "final", "españa"],
+   "colores": ["#75AADB", "#C60B1E"],
+   "graf": [{"k": "titular", "t": "MUNDIAL 2026\n8 GOLES", "hl": [1], "sub": "FINAL: ESPAÑA 1-0 ARGENTINA (TIEMPO EXTRA)", "s": 0, "at": 0}],
+   "fuente": "Fuentes: ESPN · 442 Perfil"
+  },
+  {
+   "say": "Y se despidió de la Selección: doscientos ocho partidos y ciento veintiséis goles con Argentina.",
+   "mus": "deportivo",
+   "resalta": ["despidió", "ciento", "veintiséis"],
+   "colores": ["#75AADB", "#F2F1EB"],
+   "graf": [{"k": "lista", "titulo": "SU ADIÓS A ARGENTINA", "items": [
+      {"a": "208", "t": "PARTIDOS", "c": "#75AADB"},
+      {"a": "126", "t": "GOLES", "c": "#75AADB"}
+     ], "s": 0, "at": 0}],
+   "golpes": [{"s": 0, "at": 0.5}],
+   "fuente": "Fuentes: ESPN · 442 Perfil"
+  },
+  {
+   "say": "En dos mil veintisiete seguirá jugando con el Inter Miami.",
+   "mus": "deportivo",
+   "resalta": ["seguirá", "miami"],
+   "graf": [{"k": "titular", "t": "2027:\nSIGUE EN\nINTER MIAMI", "hl": [2], "sub": "«AÑO A AÑO», DIJO MESSI", "s": 0, "at": 0}],
+   "fuente": "Fuentes: Khaleej Times · beIN Sports"
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Qué te quedas del dos mil veintiséis de Messi: sus ocho goles en el Mundial, o su despedida de Argentina?",
+   "mus": "deportivo",
+   "q": ["¿QUÉ TE QUEDAS DEL", "2026 DE MESSI?"],
+   "opts": ["SUS 8 GOLES EN EL MUNDIAL", "SU ADIÓS A ARGENTINA"]
+  }
+ ],
+ "post": "Así cerró Lionel Messi su 2026 👇\n\n⚽ 50 partidos, 41 goles y 21 asistencias, a los 39 años.\n🩷 Inter Miami: 30 goles en 38 partidos y la Campeones Cup ganada al Cruz Azul.\n🌎 Mundial: 8 goles y subcampeón (España ganó la final 1-0 en tiempo extra).\n🇦🇷 Se despidió de la Selección con 208 partidos y 126 goles.\n\nEn 2027 sigue en el Inter Miami.\n\n¿Qué te quedas del 2026 de Messi: sus 8 goles en el Mundial o su adiós a Argentina?",
+ "hashtags": ["#Messi", "#InterMiami", "#Argentina", "#Mundial2026"],
+ "redes_textos": {
+  "tiktok": "El 2026 de Messi: 41 goles en 50 partidos a los 39 años, 8 en el Mundial y el adiós a Argentina (208 PJ, 126 goles) 🐐 ¿Qué te quedas? #messi #intermiami #argentina #futbol",
+  "youtube": {
+   "titulo": "El 2026 de Messi en números: 41 goles a los 39 años #Shorts",
+   "descripcion": "50 partidos, 41 goles, 21 asistencias; 8 goles en el Mundial y su despedida de Argentina.\n#Messi #InterMiami"
+  }
+ },
+ "sources": [
+  "https://442.perfil.com/noticias/futbol/lionel-messi-inoxidable-la-despedida-los-numeros-records-y-titulos-que-marcaron-su-2026.phtml",
+  "https://www.espn.com.mx/futbol/mundial/nota/_/id/17642582/messi-2026-adios-seleccion-irregularidad-inter-miami",
+  "https://worldsoccertalk.com/news/lionel-messi-closes-2026-with-41-goals-despite-inter-miamis-mls-heartbreak-when-will-he-play-again/",
+  "https://www.khaleejtimes.com/football/lionel-messi-will-play-for-inter-miami-2027",
+  "https://www.beinsports.com/en-au/football/articles-video/messi-to-play-on-for-inter-miami-in-2027-2026-12-08"
+ ]
+}
