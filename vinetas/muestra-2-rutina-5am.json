@@ -1,0 +1,7 @@
+{"id": "muestra-2-rutina-5am", "tema": "superación personal", "titulo": "MI RUTINA DE LAS 5 A. M.",
+ "filas": [{"alto": 1, "paneles": [{
+   "textos": [{"t": "__5:00__ Despertar con propósito.\n\n__5:01__ Apagar la alarma con propósito.\n\n__7:48__ Correr con propósito.\n\n*(al trabajo)*", "x": 0.07, "y": 0.07, "w": 0.55, "tam": 56}],
+   "props": [{"k": "despertador", "x": 0.86, "y": 0.6, "esc": 1.0, "suena": true}],
+   "personajes": [{"k": "nopal", "x": 0.72, "y": 0.95, "esc": 0.95, "cara": "dormido", "inclina": 0.6}]}]}],
+ "post": "Todos tenemos una rutina de las 5 de la mañana. Algunos la cumplimos a las 7:48.\n\n¿Tú a qué hora te levantas de verdad?",
+ "hashtags": ["#Humor", "#Productividad", "#ImpulsoReal"]}
