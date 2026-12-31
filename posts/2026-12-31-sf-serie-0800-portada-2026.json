@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-31-sf-serie-0800-portada-2026",
+ "plantilla": "portada",
+ "serie": "La portada del día",
+ "etiqueta": "LA PORTADA DEL 2026",
+ "liga": "RESUMEN DEL AÑO",
+ "actualizado": "31 dic · 7:30 a. m.",
+ "fecha": "Jueves 31 de diciembre de 2026",
+ "principal": {
+  "titulo": "ESPAÑA, <em>CAMPEONA DEL MUNDO</em>",
+  "bajada": "1-0 a Argentina en la final, con gol de Ferran Torres en el tiempo extra. Es su segunda estrella."
+ },
+ "secundarias": [
+  {"tag": "CHAMPIONS", "t": "PSG, bicampeón: 1-1 con el Arsenal y ganó en penales"},
+  {"tag": "LIGA MX", "t": "Cruz Azul ganó los dos torneos: la 10.ª ante Pumas y la 11.ª ante Chivas"},
+  {"tag": "FEMENIL", "t": "América, bicampeón ante 74,095 aficionados: récord de la Liga MX Femenil"}
+ ],
+ "fuente": "Fuentes: Excélsior · N+ · ESPN · Euronews · ADN40 · Uno TV",
+ "post": "La portada del 2026 📰 Así se escribió el año del fútbol:\n\n🏆 España, campeona del mundo: 1-0 a Argentina en la final, gol de Ferran Torres en el tiempo extra. Segunda estrella.\n⭐ Champions: el PSG, bicampeón; 1-1 con el Arsenal en Budapest y ganó en penales.\n🇲🇽 Liga MX: Cruz Azul ganó los dos torneos del año, la décima ante Pumas y la once ante Chivas.\n💜 Femenil: América, bicampeón ante 74,095 aficionados, récord de la Liga MX Femenil.\n\n¿Cuál fue para ti el momento del año en el fútbol?",
+ "hashtags": ["#Fútbol2026", "#España", "#LigaMX", "#Champions"],
+ "sources": [
+  "https://www.excelsior.com.mx/deportes/espana-campeon-mundial-2026-ferran-torres",
+  "https://www.nmas.com.mx/deportes/espana-es-campeon-del-mundo-2026-tras-vencer-a-argentina-en-tiempo-extra/",
+  "https://www.tudn.com/mundial-2026/espana-vs-argentina/espana-vs-argentina-goles-resultado-y-resumen-del-partido-de-la-final-del-mundial-2026",
+  "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/16765643/psg-vencio-en-penales-a-arsenal-y-se-corono-bicampeon-de-la-champions",
+  "https://es.euronews.com/2026/05/31/el-paris-saint-germain-gana-la-champions-league-en-los-penaltis-ante-el-arsenal",
+  "https://www.adn40.mx/deportes/2026-05-24/tenemos-campeon-cruz-azul-se-corona-en-el-clausura-2026-de-la-liga-mx/",
+  "https://www.razon.com.mx/deportes/2026/05/24/cuantos-titulos-de-liga-mx-tiene-cruz-azul-tras-ganar-la-final-del-clausura-2026/",
+  "https://www.unotv.com/deportes/cruz-azul-hace-historia-la-maquina-vence-a-chivas-y-rompe-46-anos-sin-bicampeonato/",
+  "https://www.publimetro.com.mx/deportes/2026/12/14/cruz-azul-alcanza-la-estrella-11-y-firma-un-bicampeonato-que-espero-46-anos/",
+  "https://vanguardia.com.mx/deportes/futbol/america-vence-a-rayadas-y-conquista-el-bicampeonato-de-la-liga-mx-femenil-ante-74-mil-aficionados-LJ25685824",
+  "https://www.nmas.com.mx/deportes/america-bicampeonas-cuarta-estrella-apertura-2026-scarlett-camberos-hoy-22-diciembre-2026-rayadas-monterrey-record-asistencia/"
+ ]
+}
