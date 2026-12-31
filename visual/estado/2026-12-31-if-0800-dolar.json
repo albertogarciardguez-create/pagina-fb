@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-31-if-0800-dolar",
+ "archivo": "docs/tarjetas/2026-12-31-if-0800-dolar.jpg",
+ "hora": "2026-12-31 08:00 (Ciudad Juárez)",
+ "utc": "2026-12-31T15:00:00Z",
+ "segmento": "Así Amanece el Dólar",
+ "plantilla": "servicio",
+ "origen_imagen": "sin foto (plantilla servicio/clima o arte dibujado en código)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122107863297591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 87,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://tribuna.com.mx/politica-y-economia/2026/12/31/precio-del-dolar-en-mexico-hoy-jueves-31-de-diciembre-tipo-de-cambio-actual_741144/",
+  "https://esnoticia.mx/2026/12/amanece-el-peso-al-filo-de-las-20-unidades-por-dolar-banxico-fija-el-tipo-de-cambio-oficial-este-30-de-diciembre/"
+ ],
+ "error": null
+}

@@ -1,0 +1,24 @@
+{
+ "id": "2026-12-31-if-0900-cierres-ano-nuevo",
+ "archivo": "docs/tarjetas/2026-12-31-if-0900-cierres-ano-nuevo.jpg",
+ "hora": "2026-12-31 09:00 (Ciudad Juárez)",
+ "utc": "2026-12-31T16:00:00Z",
+ "segmento": "Frontera al Día",
+ "plantilla": "servicio",
+ "origen_imagen": "sin foto (plantilla servicio/clima o arte dibujado en código)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122107864431591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 89,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://www.adiario.mx/estado/juarez/cerraran-oficinas-municipales-de-juarez-el-31-de-diciembre-y-1-de-enero/",
+  "https://juarezhoy.com.mx/no-habra-servicio-en-oficinas-municipales-el-24-y-25-de-diciembre-ni-el-31-y-1-de-enero/",
+  "https://laopcion.com.mx/juarez/ajustara-juarez-bus-horarios-de-servicio-por-fiestas-decembrinas-20261223-536149.html",
+  "https://segundoasegundo.com/juarez-bus-ajusta-horarios-por-fiestas-decembrinas/"
+ ],
+ "error": null
+}

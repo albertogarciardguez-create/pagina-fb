@@ -1,0 +1,22 @@
+{
+ "id": "2026-12-31-if-1700-disparos-al-aire",
+ "archivo": "docs/tarjetas/2026-12-31-if-1700-disparos-al-aire.jpg",
+ "hora": "2026-12-31 17:00 (Ciudad Juárez)",
+ "utc": "2027-01-01T00:00:00Z",
+ "segmento": "Juárez en la Tarde",
+ "plantilla": "servicio",
+ "origen_imagen": "sin foto (plantilla servicio/clima o arte dibujado en código)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122107864479591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 87,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://www.adiario.mx/estado/juarez/exhorta-sspm-a-evitar-disparos-al-aire-durante-celebraciones-de-ano-nuevo/",
+  "https://nortedigital.mx/piensalo-dos-veces-antes-de-disparar-al-aire-habra-operativo-especial-en-juarez-este-fin-de-ano/"
+ ],
+ "error": null
+}
