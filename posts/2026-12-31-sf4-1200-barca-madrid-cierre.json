@@ -1,0 +1,64 @@
+{
+ "id": "2026-12-31-sf4-1200-barca-madrid-cierre",
+ "plantilla": "comparativa",
+ "liga": "LALIGA",
+ "titulo": "BARÇA VS MADRID: ASÍ CIERRAN 2026",
+ "l": {
+  "t": "BARCELONA",
+  "c": "#A50044"
+ },
+ "r": {
+  "t": "REAL MADRID",
+  "c": "#F2F1EB"
+ },
+ "filas": [
+  {
+   "label": "Puntos",
+   "l": 51,
+   "r": 43,
+   "mejor": "l"
+  },
+  {
+   "label": "Lugar en LaLiga",
+   "l": 1,
+   "r": 2,
+   "mejor": "l"
+  },
+  {
+   "label": "Raphinha / Mbappé 2026",
+   "l": 43,
+   "r": 38,
+   "mejor": "l"
+  },
+  {
+   "label": "Vuelve contra",
+   "l": "ESPANYOL",
+   "r": "GETAFE"
+  },
+  {
+   "label": "Cuándo",
+   "l": "SÁB 13:00",
+   "r": "DOM 8:15"
+  }
+ ],
+ "fuente": "Fuentes: El Debate · La Grada · F365 · ESPN",
+ "actualizado": "31 dic · 6:30 a. m.",
+ "post": "⚔️ Barça vs Madrid: así cierran 2026 en LaLiga.\n\n🔵🔴 Barcelona, líder con 51 puntos\n⚪ Real Madrid, segundo con 43: 8 puntos abajo\n\nSus estrellas en 2026 (goles con el club): Raphinha 43 · Mbappé 38.\n\nVuelven así (hora de Cd. Juárez):\nSáb 2 · 13:00 Espanyol vs Barcelona (derbi catalán)\nDom 3 · 8:15 Real Madrid vs Getafe\n\n¿El Madrid de Mourinho le recorta los 8 puntos al Barça en 2027?",
+ "hashtags": [
+  "#LaLiga",
+  "#Barcelona",
+  "#RealMadrid",
+  "#Mbappe"
+ ],
+ "sources": [
+  "https://www.eldebate.com/deportes/futbol/la-liga/20261220/asi-queda-clasificacion-liga-jornada-17-barca-paron-ocho-puntos-madrid_493809.html",
+  "https://lagrada.org/laliga-26-27-jornada-17-resultados-clasificacion-cronica-resumen-partidos-valencia-espanyol-lunes/",
+  "https://www.elgoldigital.com/futbol/clasificacion-laliga-jornada-17-barca-real-madrid-2026-27",
+  "https://www.football365.com/news/top-scorers-2026-mbappe-haaland-kane",
+  "https://footmundo.co.uk/top-scorers-2026-club-and-country-harry-kane-mbappe-haaland/",
+  "https://www.espn.com.mx/futbol/espana/nota/_/id/17682638/espanyol-vs-barcelona-laliga-2026-2027-equipo-fecha-hora-y-tv-en-vivo",
+  "https://www.espn.com.mx/futbol/espana/nota/_/id/17683628/real-madrid-vs-getafe-laliga-2026-2027-equipo-fecha-hora-y-tv-en-vivo",
+  "https://okdiario.com/deportes/que-no-hay-jornada-este-fin-semana-liga-cuando-vuelve-competicion-que-partidos-jugaran-21465440",
+  "https://sports.yahoo.com/soccer/articles/daily-thoughts-31-dec-2026-233759157.html"
+ ]
+}

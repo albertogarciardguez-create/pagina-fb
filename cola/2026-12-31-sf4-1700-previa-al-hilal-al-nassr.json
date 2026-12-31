@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-31-sf4-1700-previa-al-hilal-al-nassr",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-31-sf4-1700-previa-al-hilal-al-nassr.json",
+ "hora": "2026-12-31 17:00",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen comparativa (previa)",
+ "serie": "Previa",
+ "tema": "Previa Al Nassr vs Al Hilal vie 1 ene 9:30: Al Hilal 43, Al Nassr 40; Cristiano 992, a 8 de los 1,000",
+ "objetivo": "alcance",
+ "calidad": {"total": 85, "gancho": 17, "actualidad": 17, "exactitud": 15, "valor_informativo": 13, "conversacion": 9, "visual": 8, "monetizable": 6},
+ "costo": "$0"
+}

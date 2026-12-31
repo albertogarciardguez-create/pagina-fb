@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-31-sf4-1700-previa-al-hilal-al-nassr",
+ "plantilla": "comparativa",
+ "etiqueta": "LA PREVIA",
+ "liga": "LIGA SAUDÍ",
+ "fuente": "Fuentes: 365Scores · Khel Now · WST",
+ "actualizado": "31 dic · 6:30 a. m.",
+ "post": "🔥 2027 arranca con el clásico de Riad: Al Nassr vs Al Hilal, líder contra segundo.\n\n🕤 Mañana viernes 1 de enero, 9:30 a. m. (Cd. Juárez)\n🏟️ Al-Awwal Park, Riad\n📊 Al Hilal 43 puntos · Al Nassr 40 (16 partidos cada uno)\n\nSi gana el Al Nassr, lo iguala en puntos. Y Cristiano llega a 992 goles: le faltan 8 para los 1,000.\n\n¿Cristiano le mete gol al Al Hilal en el primer partido del año?",
+ "hashtags": [
+  "#CristianoRonaldo",
+  "#AlNassr",
+  "#AlHilal",
+  "#Cristiano1000"
+ ],
+ "sources": [
+  "https://www.365scores.com/news/four-years-992-goals-and-a-title-on-the-line-cristiano-ronaldo-takes-center-stage-ahead-of-the-riyadh-derby",
+  "https://khelnow.com/football/al-nassr-vs-al-hilal-preview-saudi-pro-league-202612",
+  "https://diariodopara.com.br/bola/cristiano-ronaldo-fecha-2026-oito-gols-milesimo-fora-al-nassr/",
+  "https://worldsoccertalk.com/news/cristiano-ronaldo-learns-new-kick-off-times-for-three-2027-al-nassr-saudi-pro-league-fixtures-after-seeing-al-fayha-clash-brought-forward/",
+  "https://bolavip.com/en/amp/soccer/cristiano-ronaldo-al-nassr-to-finish-2026-behind-al-hilal-but-can-catch-them-on-new-years-day",
+  "https://worldsoccertalk.com/news/cristiano-ronaldos-numbers-in-2026-goals-and-assists-for-al-nassr-and-portugal-this-year/"
+ ],
+ "titulo": "MAÑANA 9:30 A. M.: EL CLÁSICO DE RIAD",
+ "l": {
+  "t": "AL HILAL",
+  "c": "#1E4FB0"
+ },
+ "r": {
+  "t": "AL NASSR",
+  "c": "#F5D000"
+ },
+ "filas": [
+  {
+   "label": "Puntos",
+   "l": 43,
+   "r": 40,
+   "mejor": "l"
+  },
+  {
+   "label": "Lugar",
+   "l": 1,
+   "r": 2,
+   "mejor": "l"
+  },
+  {
+   "label": "Partidos jugados",
+   "l": 16,
+   "r": 16
+  },
+  {
+   "label": "Goles de Cristiano",
+   "l": "—",
+   "r": 992
+  },
+  {
+   "label": "Le faltan para los 1,000",
+   "l": "—",
+   "r": 8
+  }
+ ]
+}

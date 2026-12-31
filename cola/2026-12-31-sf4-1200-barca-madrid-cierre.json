@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-31-sf4-1200-barca-madrid-cierre",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-31-sf4-1200-barca-madrid-cierre.json",
+ "hora": "2026-12-31 12:00",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen comparativa",
+ "serie": "Estadística",
+ "tema": "Barça vs Madrid cierran 2026: 51-43 en LaLiga, Raphinha 43 y Mbappé 38 goles de club; vuelven sáb vs Espanyol y dom vs Getafe",
+ "objetivo": "alcance",
+ "calidad": {"total": 86, "gancho": 17, "actualidad": 16, "exactitud": 15, "valor_informativo": 14, "conversacion": 9, "visual": 9, "monetizable": 6},
+ "costo": "$0"
+}
