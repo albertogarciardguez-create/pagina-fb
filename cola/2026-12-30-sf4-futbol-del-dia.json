@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-30-sf4-futbol-del-dia",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-30-sf4-futbol-del-dia.json",
+ "hora": "2026-12-30 22:00",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · El Fútbol del Día (video deportivo, tema mesa)",
+ "serie": "El Fútbol del Día",
+ "tema": "Villa 2-5 Liverpool (roja a Mings, 5 seguidos), Fulham 1-2 Arsenal, United 2-0 Sunderland (Bruno 19 asistencias, a 1 de Özil), Ipswich 0-4 Chelsea; tabla (Arsenal 41, +6); Cowell al Atlas; agenda 1–3 ene",
+ "objetivo": "alcance",
+ "calidad": {"total": 88, "gancho": 19, "actualidad": 17, "exactitud": 15, "valor_informativo": 14, "conversacion": 9, "visual": 9, "monetizable": 5},
+ "costo": "$0",
+ "experimento": "Arranque con el resultado más fuerte (remontada) y 60 s en vez de 62–63 s; reel al momento (create_reel)"
+}

@@ -1,0 +1,465 @@
+{
+ "id": "2026-12-30-sf4-futbol-del-dia",
+ "titulo": "EL FÚTBOL DEL DÍA · 30 dic: remontada del Liverpool y el Arsenal, seis arriba",
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.07,
+ "pausaFrase": 0.22,
+ "pausaEscena": 0.3,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "liga": "EL FÚTBOL DEL DÍA",
+ "colores": [
+  "#C4F52B",
+  "#C8102E"
+ ],
+ "nota": "Corrida 21:03 del 30 dic. Ningún partido de los 8 temas terminó después de la corrida de las 15:37 (la Premier acabó ~15:10; no hubo partidos de noche). Datos verificados con 2+ fuentes en las corridas de hoy: Villa 2-5 Liverpool (Torres 21', McGinn 26' p; roja a Mings 40' por VAR; Nyoni 45+8', Mac Allister 62', Chiesa 71', Koumas 87', Wirtz 89'; 101GG, EPL Index, Dave, Vavel). Fulham 1-2 Arsenal (Bassey 12'; Hincapié 20', Tzolis 1T; Arseblog, The Analyst, ESPN, Yahoo; Arsenal 41, +6 sobre el City). United 2-0 Sunderland (Rashford 2', Bruno 2T tras fallar un penal; Sky, Yahoo, Dave); Bruno 19 asistencias en 2026, récord Özil 20 en 2015 (Sports Mole, Goal, Khel Now). Ipswich 0-4 Chelsea (Caicedo 37' y 50', Rogers y João Pedro 2T; NewsBytes, My Football Facts, SportsNewsReport). Tabla: Arsenal 41, City 35, Brighton 34 (no jugaron hoy), Liverpool 33 (30+3; EPL Index: 4.º a 2 del City), Leeds 30. Cowell al Atlas oficial, dorsal 7, 23 años (TUDN, El Informador, En Juego, ESTO). Agenda en hora de Juárez: vie 1 Al Nassr–Al Hilal 09:30 (WST + Bolavip; Cristiano en 992), sáb 2 Espanyol–Barça 13:00, dom 3 Madrid–Getafe 08:15 (Okdiario + ESPN), City–Spurs 09:30 (SI + mancity.com).",
+ "scenes": [
+  {
+   "say": "¡Remontada brutal! El Liverpool perdía dos a cero en Villa Park… y terminó ganando cinco a dos.",
+   "mus": "deportivo",
+   "resalta": [
+    "remontada",
+    "cinco",
+    "dos"
+   ],
+   "chip": {
+    "t": "EL FÚTBOL DEL DÍA · 30 DIC",
+    "r": 0
+   },
+   "colores": [
+    "#95BFE5",
+    "#C8102E"
+   ],
+   "graf": [
+    {
+     "k": "marcador",
+     "local": "ASTON VILLA",
+     "visita": "LIVERPOOL",
+     "cl": "#95BFE5",
+     "cv": "#C8102E",
+     "gl": 2,
+     "gv": 5,
+     "min": "FINAL",
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "golpes": [
+    {
+     "r": 0.05
+    }
+   ],
+   "fuente": "Fuentes: 101 Great Goals · EPL Index"
+  },
+  {
+   "say": "Roja a Mings al minuto cuarenta y, con uno más, el Liverpool metió cinco seguidos.",
+   "mus": "deportivo",
+   "resalta": [
+    "mings",
+    "cinco"
+   ],
+   "chip": {
+    "t": "ROJA A MINGS · 40'",
+    "rojo": true,
+    "s": 0,
+    "at": 0.1
+   },
+   "colores": [
+    "#C8102E",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "CINCO GOLES SEGUIDOS",
+     "items": [
+      {
+       "a": "45+8'",
+       "t": "NYONI",
+       "c": "#C8102E"
+      },
+      {
+       "a": "62'",
+       "t": "MAC ALLISTER",
+       "c": "#C8102E"
+      },
+      {
+       "a": "71'",
+       "t": "CHIESA",
+       "c": "#C8102E"
+      },
+      {
+       "a": "87'",
+       "t": "KOUMAS",
+       "c": "#C8102E"
+      },
+      {
+       "a": "89'",
+       "t": "WIRTZ",
+       "c": "#C8102E"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: 101 Great Goals · Dave"
+  },
+  {
+   "say": "El líder tampoco falla: el Arsenal le dio la vuelta al Fulham con goles de Hincapié y Tzolis.",
+   "mus": "deportivo",
+   "resalta": [
+    "arsenal",
+    "hincapié",
+    "tzolis"
+   ],
+   "colores": [
+    "#F2F1EB",
+    "#EF0107"
+   ],
+   "graf": [
+    {
+     "k": "marcador",
+     "local": "FULHAM",
+     "visita": "ARSENAL",
+     "cl": "#F2F1EB",
+     "cv": "#EF0107",
+     "gl": 0,
+     "gv": 0,
+     "min": "FINAL",
+     "goles": [
+      {
+       "lado": "l",
+       "s": 0,
+       "at": 0.35
+      },
+      {
+       "lado": "v",
+       "s": 0,
+       "at": 0.7
+      },
+      {
+       "lado": "v",
+       "s": 0,
+       "at": 0.88
+      }
+     ],
+     "autores": {
+      "l": [
+       "Bassey 12'"
+      ],
+      "v": [
+       "Hincapié 20'",
+       "Tzolis (1T)"
+      ]
+     },
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: Arseblog · The Analyst"
+  },
+  {
+   "say": "El United le ganó dos a cero al Sunderland, con goles de Rashford y Bruno.",
+   "mus": "deportivo",
+   "resalta": [
+    "united",
+    "rashford",
+    "bruno"
+   ],
+   "colores": [
+    "#DA291C",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "marcador",
+     "local": "MAN UNITED",
+     "visita": "SUNDERLAND",
+     "cl": "#DA291C",
+     "cv": "#EB172B",
+     "gl": 2,
+     "gv": 0,
+     "min": "FINAL",
+     "ya": true,
+     "autores": {
+      "l": [
+       "Rashford 2'",
+       "Bruno (2T)"
+      ]
+     },
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: Sky Sports · Dave"
+  },
+  {
+   "say": "Y Bruno cierra el año con diecinueve asistencias: a una del récord de Özil.",
+   "mus": "deportivo",
+   "resalta": [
+    "diecinueve",
+    "özil",
+    "veinte"
+   ],
+   "colores": [
+    "#DA291C",
+    "#C4F52B"
+   ],
+   "graf": [
+    {
+     "k": "dato",
+     "n": 19,
+     "l": "ASISTENCIAS DE BRUNO EN 2026 · RÉCORD: ÖZIL 20",
+     "cuenta": true,
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.3
+    }
+   ],
+   "fuente": "Fuentes: Sports Mole · Goal"
+  },
+  {
+   "say": "Y el Chelsea goleó cuatro a cero al Ipswich, con doblete de Moisés Caicedo.",
+   "mus": "deportivo",
+   "resalta": [
+    "chelsea",
+    "cuatro",
+    "caicedo"
+   ],
+   "chip": {
+    "t": "GOLEADA",
+    "s": 0,
+    "at": 0
+   },
+   "colores": [
+    "#3A64A3",
+    "#034694"
+   ],
+   "graf": [
+    {
+     "k": "marcador",
+     "local": "IPSWICH",
+     "visita": "CHELSEA",
+     "cl": "#3A64A3",
+     "cv": "#034694",
+     "gl": 0,
+     "gv": 4,
+     "min": "FINAL",
+     "ya": true,
+     "autores": {
+      "v": [
+       "Caicedo (2)",
+       "Rogers",
+       "João Pedro"
+      ]
+     },
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: NewsBytes · MFF"
+  },
+  {
+   "say": "Arriba: Arsenal cuarenta y uno, seis más que el City… y el Liverpool ya es cuarto.",
+   "mus": "deportivo",
+   "resalta": [
+    "arsenal",
+    "seis",
+    "liverpool"
+   ],
+   "chip": {
+    "t": "PREMIER LEAGUE",
+    "s": 0,
+    "at": 0
+   },
+   "colores": [
+    "#EF0107",
+    "#6CABDD"
+   ],
+   "graf": [
+    {
+     "k": "tabla",
+     "titulo": "ARRIBA DE LA PREMIER",
+     "filas": [
+      {
+       "pos": 1,
+       "t": "ARSENAL",
+       "pts": 41,
+       "hl": true,
+       "c": "#EF0107"
+      },
+      {
+       "pos": 2,
+       "t": "MAN CITY",
+       "pts": 35,
+       "c": "#6CABDD"
+      },
+      {
+       "pos": 3,
+       "t": "BRIGHTON",
+       "pts": 34,
+       "c": "#0057B8"
+      },
+      {
+       "pos": 4,
+       "t": "LIVERPOOL",
+       "pts": 33,
+       "hl": true,
+       "c": "#C8102E"
+      },
+      {
+       "pos": 5,
+       "t": "LEEDS",
+       "pts": 30,
+       "c": "#FFCD00"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: Arseblog · EPL Index"
+  },
+  {
+   "say": "En la Liga MX, el Atlas hizo oficial al ex Chivas Cade Cowell: usará el número siete.",
+   "mus": "deportivo",
+   "resalta": [
+    "atlas",
+    "cowell",
+    "siete"
+   ],
+   "chip": {
+    "t": "OFICIAL",
+    "s": 0,
+    "at": 0
+   },
+   "colores": [
+    "#C8102E",
+    "#0B0D10"
+   ],
+   "graf": [
+    {
+     "k": "titular",
+     "t": "CADE COWELL\nYA ES DEL ATLAS",
+     "hl": [
+      1
+     ],
+     "sub": "EX CHIVAS · 23 AÑOS · DORSAL 7",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: TUDN · El Informador"
+  },
+  {
+   "say": "Lo que viene: el viernes, Cristiano contra el Al Hilal; el sábado, Espanyol contra Barça; y el domingo, Madrid y City.",
+   "mus": "deportivo",
+   "resalta": [
+    "cristiano",
+    "barça",
+    "madrid",
+    "city"
+   ],
+   "colores": [
+    "#FFD100",
+    "#A50044"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "HORA DE JUÁREZ",
+     "items": [
+      {
+       "a": "VIE 09:30",
+       "t": "AL NASSR vs AL HILAL",
+       "c": "#FFD100"
+      },
+      {
+       "a": "SÁB 13:00",
+       "t": "ESPANYOL vs BARCELONA",
+       "c": "#A50044"
+      },
+      {
+       "a": "DOM 08:15",
+       "t": "REAL MADRID vs GETAFE",
+       "c": "#F2F1EB"
+      },
+      {
+       "a": "DOM 09:30",
+       "t": "MAN CITY vs TOTTENHAM",
+       "c": "#6CABDD"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: ESPN · Okdiario · SI"
+  },
+  {
+   "tipo": "cierre",
+   "say": "Seis puntos de ventaja: ¿el Arsenal ya tiene la Premier? ¡Te leo en los comentarios!",
+   "mus": "deportivo",
+   "q": [
+    "¿EL ARSENAL YA",
+    "TIENE LA PREMIER?"
+   ],
+   "opts": [
+    "SÍ, YA ES SUYA",
+    "EL CITY LO ALCANZA"
+   ]
+  }
+ ],
+ "post": "⚽ EL FÚTBOL DEL DÍA · miércoles 30 de diciembre\n\nPremier League, jornada 18:\n• Aston Villa 2-5 Liverpool: el Villa ganaba 2-0 (Torres y McGinn de penal); roja a Mings al 40' y cinco goles seguidos del Liverpool: Nyoni, Mac Allister, Chiesa, Koumas y Wirtz.\n• Fulham 1-2 Arsenal: Bassey abrió; Hincapié y Tzolis le dieron la vuelta.\n• Man United 2-0 Sunderland: Rashford al 2' y Bruno, que antes falló un penal. Bruno cierra 2026 con 19 asistencias, a una del récord de Özil (20, 2015).\n• Ipswich 0-4 Chelsea: doblete de Moisés Caicedo, Rogers y João Pedro.\n\nArriba: Arsenal 41 · City 35 · Brighton 34 · Liverpool 33 · Leeds 30.\n\nLiga MX: el Atlas hizo oficial al ex Chivas Cade Cowell (23 años, dorsal 7).\n\nLo que viene (hora de Juárez): vie 1, Al Nassr vs Al Hilal 09:30 (Cristiano en 992) · sáb 2, Espanyol vs Barcelona 13:00 · dom 3, Real Madrid vs Getafe 08:15 y Man City vs Tottenham 09:30.\n\nSeis puntos de ventaja: ¿el Arsenal ya tiene la Premier o el City lo alcanza? 👇",
+ "hashtags": [
+  "#PremierLeague",
+  "#Liverpool",
+  "#Arsenal",
+  "#ManUnited",
+  "#LigaMX"
+ ],
+ "sources": [
+  "https://www.101greatgoals.com/match-reports/aston-villa-2-5-liverpool-report-result-goals/",
+  "https://eplindex.com/154555/aston-villa-2-5-liverpool-reds-stage-remarkable-comeback-in-seven-goal-thriller.html",
+  "https://dave.sport/news/aston-villa-vs-liverpool-match-report/",
+  "https://www.vavel.com/en-us/soccer/2026/12/30/1285472-aston-villa-vs-liverpool-live-latest-score-goals-and-premier-league-updates.html",
+  "https://arseblog.news/2026/12/report-fulham-1-2-arsenal-inc-goals/",
+  "https://theanalyst.com/articles/fulham-vs-arsenal-stats-premier-league-12-2026",
+  "https://www.skysports.com/football/news/13626750/man-utd-2-0-sunderland-bruno-fernandes-scores-after-penalty-miss-as-united-ease-relegation-fears-with-back-to-back-wins",
+  "https://dave.sport/news/man-utd-vs-sunderland-match-report/",
+  "https://www.sportsmole.co.uk/football/man-utd/news/better-than-henry-fernandes-closes-in-on-pl-history_611932.html",
+  "https://www.goal.com/en/news/bruno-fernandes-closes-in-on-the-impossible-as-manchester-united-legends-pay-the-price/bltcd30aa2f5fc461de",
+  "https://www.newsbytesapp.com/news/sports/chelsea-overcome-managerless-ipswich-4-0-in-premier-league/story",
+  "https://www.myfootballfacts.com/match/english-premier-league-2026-2027-ipswich-town-vs-chelsea-2026-12-30/",
+  "https://www.tudn.com/futbol/liga-mx/es-oficial-cade-cowell-es-nuevo-jugador-del-atlas-para-el-clausura-2027",
+  "https://www.informador.mx/deportes/atlas-los-rojinegros-hacen-oficial-el-fichaje-de-cade-cowell-refuerzo-con-cara-al-clausura-2027-20261229-0092.html",
+  "https://worldsoccertalk.com/news/cristiano-ronaldo-learns-new-kick-off-times-for-three-2027-al-nassr-saudi-pro-league-fixtures-after-seeing-al-fayha-clash-brought-forward/",
+  "https://bolavip.com/en/amp/soccer/cristiano-ronaldo-al-nassr-to-finish-2026-behind-al-hilal-but-can-catch-them-on-new-years-day",
+  "https://www.espn.com.mx/futbol/espana/nota/_/id/17682638/espanyol-vs-barcelona-laliga-2026-2027-equipo-fecha-hora-y-tv-en-vivo",
+  "https://www.espn.com.mx/futbol/espana/nota/_/id/17683628/real-madrid-vs-getafe-laliga-2026-2027-equipo-fecha-hora-y-tv-en-vivo",
+  "https://okdiario.com/deportes/que-no-hay-jornada-este-fin-semana-liga-cuando-vuelve-competicion-que-partidos-jugaran-21465440",
+  "https://www.si.com/soccer/full-premier-league-2026-27-christmas-schedule",
+  "https://www.mancity.com/news/mens/city-new-year-and-christmas-fixtures-63924639"
+ ],
+ "redes_textos": {
+  "youtube": {
+   "titulo": "Liverpool remonta 5-2 en Villa Park y el Arsenal cierra el año 6 arriba · El Fútbol del Día #Shorts",
+   "descripcion": "Villa 2-5 Liverpool, Fulham 1-2 Arsenal, United 2-0 Sunderland e Ipswich 0-4 Chelsea; la tabla, Bruno a una del récord de Özil, Cowell al Atlas y lo que viene.\n¿El Arsenal ya tiene la Premier?\n#PremierLeague #Liverpool #Arsenal"
+  },
+  "tiktok": "El Liverpool perdía 2-0 en Villa Park y ganó 5-2. El Arsenal le da la vuelta al Fulham y queda 6 arriba del City. Bruno cierra 2026 con 19 asistencias, a una de Özil. ¿El Arsenal ya tiene la Premier? #premierleague #liverpool #arsenal #manutd #futbol",
+  "facebook": "⚽ EL FÚTBOL DEL DÍA · miércoles 30 de diciembre\n\nPremier League, jornada 18:\n• Aston Villa 2-5 Liverpool: el Villa ganaba 2-0 (Torres y McGinn de penal); roja a Mings al 40' y cinco goles seguidos del Liverpool: Nyoni, Mac Allister, Chiesa, Koumas y Wirtz.\n• Fulham 1-2 Arsenal: Bassey abrió; Hincapié y Tzolis le dieron la vuelta.\n• Man United 2-0 Sunderland: Rashford al 2' y Bruno, que antes falló un penal. Bruno cierra 2026 con 19 asistencias, a una del récord de Özil (20, 2015).\n• Ipswich 0-4 Chelsea: doblete de Moisés Caicedo, Rogers y João Pedro.\n\nArriba: Arsenal 41 · City 35 · Brighton 34 · Liverpool 33 · Leeds 30.\n\nLiga MX: el Atlas hizo oficial al ex Chivas Cade Cowell (23 años, dorsal 7).\n\nLo que viene (hora de Juárez): vie 1, Al Nassr vs Al Hilal 09:30 (Cristiano en 992) · sáb 2, Espanyol vs Barcelona 13:00 · dom 3, Real Madrid vs Getafe 08:15 y Man City vs Tottenham 09:30.\n\nSeis puntos de ventaja: ¿el Arsenal ya tiene la Premier o el City lo alcanza? 👇\n\n#PremierLeague #Liverpool #Arsenal #ManUnited #LigaMX"
+ }
+}
