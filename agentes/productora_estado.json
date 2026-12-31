@@ -65,6 +65,17 @@
    "short_yt": "NO subido: Windsor ahora limita a 1 subida por semana (se reinicia lunes 00:00 PT). Archivo v2 listo en la rama videos: ysi/ysi-short-meteorito.mp4",
    "youtube_txt": "ysi/ysi-ep01-youtube.txt",
    "v2": "Ep v2 (ElevenLabs Edgardo, sin personaje, 5:56) en videos: ysi/ysi-ep01-meteorito-v2.mp4; pendiente decisión de Alberto si reemplaza al v1"
+  },
+  "marte01": {
+   "fb_video": "2706572809779530",
+   "fb_programado": "2027-01-01T02:00:00Z",
+   "yt": "manual (Alberto) — Windsor sin cupo semanal",
+   "reel": "send_later 31 dic 19:20 Juárez",
+   "archivos": "videos: ysi/ysi-marte-ep01.mp4, ysi/ysi-short-marte01.mp4, ysi/ysi-marte-ep01-miniatura.jpg"
+  },
+  "ep02": {
+   "fb_video": "2021757222131762 (re-programado con subtítulos corregidos)",
+   "fb_programado": "2027-01-08T02:00:00Z"
   }
  }
 }
