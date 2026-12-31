@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-31-sf4-0900-messi-cristiano-2026",
+ "plantilla": "comparativa",
+ "liga": "BALANCE 2026",
+ "titulo": "MESSI VS CRISTIANO: ASÍ CERRARON 2026",
+ "l": {"t": "MESSI", "c": "#F7B5CD"},
+ "r": {"t": "CRISTIANO", "c": "#F5D000"},
+ "filas": [
+  {"label": "Goles en 2026", "l": 41, "r": 35, "mejor": "l"},
+  {"label": "Asistencias en 2026", "l": 21, "r": 3, "mejor": "l"},
+  {"label": "Goles con su club en 2026", "l": 30, "r": 32, "mejor": "r"},
+  {"label": "Goles en el Mundial 2026", "l": 8, "r": 3, "mejor": "l"},
+  {"label": "Goles con su selección", "l": 126, "r": 146, "mejor": "r"}
+ ],
+ "fuente": "Fuentes: 442 · ESPN · WST · Bolavip",
+ "actualizado": "31 dic · 6:30 a. m.",
+ "post": "🐐 Messi vs Cristiano: así cerraron 2026.\n\n⚽ Goles: Messi 41 · Cristiano 35\n🎯 Asistencias: Messi 21 · Cristiano 3\n🏟️ Con su club: Messi 30 (Inter Miami) · Cristiano 32 (Al Nassr)\n🌎 Mundial 2026: Messi 8 · Cristiano 3\n🏳️ Los dos se despidieron de su selección este año: Messi con 126 goles con Argentina y Cristiano con 146 con Portugal.\n\nCristiano empieza 2027 a 8 goles de los 1,000: mañana juega contra Al Hilal.\n\n¿Quién tuvo el mejor 2026?",
+ "hashtags": ["#Messi", "#CristianoRonaldo", "#InterMiami", "#AlNassr"],
+ "sources": [
+  "https://442.perfil.com/noticias/futbol/lionel-messi-inoxidable-la-despedida-los-numeros-records-y-titulos-que-marcaron-su-2026.phtml",
+  "https://www.espn.com.mx/futbol/mundial/nota/_/id/17642582/messi-2026-adios-seleccion-irregularidad-inter-miami",
+  "https://worldsoccertalk.com/news/lionel-messi-closes-2026-with-41-goals-despite-inter-miamis-mls-heartbreak-when-will-he-play-again/",
+  "https://worldsoccertalk.com/news/cristiano-ronaldos-numbers-in-2026-goals-and-assists-for-al-nassr-and-portugal-this-year/",
+  "https://bolavip.com/en/soccer/cristiano-ronaldos-2026-goals-best-and-worst-moments-with-portugal-and-al-nassr",
+  "https://ballondor.com/news/posts/kane-mbappe-messi-or-cristiano-who-was-the-top-goalscorer-in-2026",
+  "https://diariodopara.com.br/bola/cristiano-ronaldo-fecha-2026-oito-gols-milesimo-fora-al-nassr/"
+ ]
+}

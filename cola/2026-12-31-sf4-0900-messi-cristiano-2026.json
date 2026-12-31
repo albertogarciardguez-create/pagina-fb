@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-31-sf4-0900-messi-cristiano-2026",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-31-sf4-0900-messi-cristiano-2026.json",
+ "hora": "2026-12-31 09:00",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen comparativa",
+ "serie": "Noticia internacional",
+ "tema": "Messi vs Cristiano en 2026: 41-35 goles, 21-3 asistencias, 30-32 con su club, 8-3 en el Mundial, 126-146 con su selección",
+ "objetivo": "conversación",
+ "calidad": {"total": 88, "gancho": 18, "actualidad": 16, "exactitud": 15, "valor_informativo": 14, "conversacion": 10, "visual": 9, "monetizable": 6},
+ "costo": "$0"
+}
