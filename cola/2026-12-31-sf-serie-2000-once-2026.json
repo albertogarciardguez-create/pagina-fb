@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-31-sf-serie-2000-once-2026",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-31-sf-serie-2000-once-2026.json",
+ "hora": "2026-12-31 20:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF Series · El once de la afición (imagen)",
+ "serie": "El once de la afición",
+ "tema": "Arma el once ideal del 2026 (4-3-3) con pistas verificadas: Unai Simón, Ferran Torres, Kane, Quiñones",
+ "objetivo": "interacción",
+ "calidad": {
+  "total": 85,
+  "gancho": 16,
+  "actualidad": 16,
+  "exactitud": 15,
+  "valor_informativo": 11,
+  "conversacion": 10,
+  "visual": 9,
+  "monetizable": 8
+ },
+ "costo": "$0"
+}

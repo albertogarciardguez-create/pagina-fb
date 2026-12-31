@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-31-sf-serie-1100-humor-leeds-everton",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-31-sf-serie-1100-humor-leeds-everton.json",
+ "hora": "2026-12-31 11:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF Series · Humor de la jornada (imagen)",
+ "serie": "Humor de la jornada",
+ "tema": "1 de enero: todo México con recalentado / Leeds y Everton a jugar Premier (único partido de Premier del 1 ene, 1:00 p. m.)",
+ "objetivo": "interacción",
+ "calidad": {
+  "total": 86,
+  "gancho": 17,
+  "actualidad": 17,
+  "exactitud": 15,
+  "valor_informativo": 12,
+  "conversacion": 9,
+  "visual": 9,
+  "monetizable": 7
+ },
+ "costo": "$0"
+}
