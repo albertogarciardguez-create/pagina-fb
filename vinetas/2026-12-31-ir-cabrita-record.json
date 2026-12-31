@@ -1,0 +1,182 @@
+{
+ "id": "2026-12-31-ir-cabrita-record",
+ "tema": "trabajo",
+ "titulo": "EL RÉCORD DEL AÑO",
+ "filas": [
+  {
+   "alto": 1,
+   "paneles": [
+    {
+     "personajes": [
+      {
+       "k": "cabra",
+       "x": 0.3,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "feliz",
+       "mira": 1,
+       "tono": "gris",
+       "acc": [
+        "corbata",
+        "lentes"
+       ],
+       "brazos": "celebra"
+      },
+      {
+       "k": "cabra",
+       "x": 0.73,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "plano",
+       "mira": -1,
+       "tono": "blanca",
+       "acc": [
+        "campana"
+       ]
+      }
+     ],
+     "globos": [
+      {
+       "t": "¡Cerramos 2026 con récord de productividad!",
+       "x": 0.5,
+       "y": 0.15,
+       "w": 0.88,
+       "de": 0,
+       "tam": 38
+      }
+     ]
+    },
+    {
+     "personajes": [
+      {
+       "k": "cabra",
+       "x": 0.3,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "feliz",
+       "mira": 1,
+       "tono": "gris",
+       "acc": [
+        "corbata",
+        "lentes"
+       ]
+      },
+      {
+       "k": "cabra",
+       "x": 0.73,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "plano",
+       "mira": -1,
+       "tono": "blanca",
+       "acc": [
+        "campana"
+       ]
+      }
+     ],
+     "globos": [
+      {
+       "t": "¿Y qué hicimos diferente?",
+       "x": 0.5,
+       "y": 0.15,
+       "w": 0.88,
+       "de": 1,
+       "tam": 40
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "alto": 1,
+   "paneles": [
+    {
+     "personajes": [
+      {
+       "k": "cabra",
+       "x": 0.3,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "feliz",
+       "mira": 1,
+       "tono": "gris",
+       "acc": [
+        "corbata",
+        "lentes"
+       ],
+       "brazos": "senala"
+      },
+      {
+       "k": "cabra",
+       "x": 0.73,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "sorpresa",
+       "mira": -1,
+       "tono": "blanca",
+       "acc": [
+        "campana"
+       ]
+      }
+     ],
+     "globos": [
+      {
+       "t": "Nadie tomó vacaciones.",
+       "x": 0.5,
+       "y": 0.15,
+       "w": 0.88,
+       "de": 0,
+       "tam": 40
+      }
+     ]
+    },
+    {
+     "personajes": [
+      {
+       "k": "cabra",
+       "x": 0.3,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "sorpresa",
+       "mira": 1,
+       "tono": "gris",
+       "acc": [
+        "corbata",
+        "lentes"
+       ]
+      },
+      {
+       "k": "cabra",
+       "x": 0.73,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "harto",
+       "mira": -1,
+       "tono": "blanca",
+       "acc": [
+        "campana"
+       ],
+       "brazos": "cruzados"
+      }
+     ],
+     "globos": [
+      {
+       "t": "Por eso el récord se nota… en mis ojeras.",
+       "x": 0.5,
+       "y": 0.15,
+       "w": 0.88,
+       "de": 1,
+       "tam": 38
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "post": "Récord de productividad: se nota en el reporte… y en las ojeras.\n\nCerrar el año también es buen momento para apartar días de descanso en el calendario de 2027.\n\n¿Te ha pasado?",
+ "hashtags": [
+  "#Humor",
+  "#Trabajo",
+  "#Oficina"
+ ]
+}

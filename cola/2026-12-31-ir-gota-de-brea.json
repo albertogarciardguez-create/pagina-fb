@@ -1,0 +1,42 @@
+{
+ "id": "2026-12-31-ir-gota-de-brea",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-31-ir-gota-de-brea.json",
+ "hora": "2026-12-31 19:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Historias que parecen inventadas",
+ "modelo": "A · minidocumental (en lugar de Paper Cut)",
+ "tema": "Experimento de la gota de brea (UQ, 1927): 9 gotas y ningún testigo (1979 fin de semana, 1988 salida por una bebida, 2000 apagón); Mainstone 52 años; Dublín la grabó en 2013; cumple 100 años en 2027",
+ "titulo": "La gota que nadie ha visto caer (en casi 100 años) #Shorts",
+ "texto": "Hay un experimento que lleva casi 100 años esperando que caiga una gota… y nadie ha visto caer ninguna.\n\nEn 1927, en la Universidad de Queensland (Australia), el profesor Thomas Parnell vació brea caliente en un embudo de vidrio; en 1930 cortó la punta. La brea parece sólida, pero es un líquido: un cálculo de 1984 la estima más de 200 mil millones de veces más espesa que el agua. La primera gota tardó ocho años. Desde entonces han caído nueve, y ninguna con testigos: en 1979 el encargado, John Mainstone, la vigiló todo el fin de semana, se fue a casa y el lunes ya había caído; en 1988 cayó en los minutos en que la gente salió por algo de tomar; en el 2000 un apagón dejó sin grabar a la cámara. Mainstone murió en 2013 tras 52 años sin ver una. Ese mismo año, en Dublín, otro experimento de brea por fin grabó una gota cayendo, después de 69 años.\n\nLa décima de Australia podría caer en los próximos años, y en 2027 el experimento cumple 100.\n\n¿Tú tendrías la paciencia de esperarla?\n\nFuentes: Universidad de Queensland (explicador, 2014); ABC News (8 nov 2026); Nature (2013, blog y nota). Recreación ilustrativa. Voz generada con IA.\n\n#Ciencia #Historias #Curiosidades #ImpulsoReal",
+ "redes_textos": {
+  "tiktok": "Casi 100 años, 9 gotas… y nadie ha visto caer una sola. La historia del experimento más lento del mundo. ¿Tendrías la paciencia? #Ciencia #Historias #Curiosidades",
+  "youtube": {
+   "titulo": "La gota que nadie ha visto caer (en casi 100 años) #Shorts",
+   "descripcion": "En 1927 un profesor australiano puso brea en un embudo. Han caído nueve gotas y nadie ha visto caer una: un fin de semana, una salida por algo de tomar y un apagón. En 2027 el experimento cumple 100 años.\n\n#Ciencia #Historias #Curiosidades"
+  }
+ },
+ "gancho": "Hay un experimento que lleva casi cien años… esperando que caiga una gota.",
+ "estilo": "presentador Jorge; embudo de brea bajo campana de vidrio con gota que crece y cae (nuevo), cámara con REC que se apaga (nuevo), sellos y contadores",
+ "costo": "$0 de generación (voz edge)",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 15,
+  "valor": 15,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 92,
+  "evaluador": "autoevaluación del agente"
+ },
+ "auditoria": "visual (revision.png revisada; se corrigieron cifras/sellos encimados, utilería nueva revisada cuadro por cuadro), narrativa, ortográfica, factual (fuentes en comic/<id>.json → nota) y de derechos (todo dibujado en código, sin fotos, clips ni logos; recreación rotulada): OK",
+ "solo_render": true
+}

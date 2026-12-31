@@ -1,0 +1,42 @@
+{
+ "id": "2026-12-31-ir-doce-uvas",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-31-ir-doce-uvas.json",
+ "hora": "2026-12-31 12:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "El porqué de las cosas",
+ "modelo": "C · porqué / historia real (día «probado»)",
+ "tema": "Origen de las 12 uvas: 1909 excedente en Alicante vs. registros desde 1896 y la moda francesa con respuesta irónica en la Puerta del Sol; TV desde 1962",
+ "titulo": "¿Por qué comemos 12 uvas? Quizá empezó como una burla #Shorts",
+ "texto": "Esta noche millones van a comer 12 uvas a toda prisa… y la costumbre quizá empezó como una burla.\n\nLa versión famosa: en 1909 sobraron uvas en Alicante, España, y los productores las vendieron como «uvas de la suerte». Pero periódicos de Madrid ya hablaban de comer uvas en Año Nuevo desde 1896. La otra versión: las familias ricas copiaban una moda francesa (champán y uvas en sus cenas de gala) y grupos de madrileños respondieron con ironía yendo a la Puerta del Sol a comerse las suyas al ritmo del reloj. En 1962 la televisión española empezó a transmitir las campanadas y la costumbre cruzó el mar. Lo más probable es que las dos historias sean ciertas: la moda ya existía y la cosecha la hizo popular.\n\n¿Tú alcanzas a comerte las 12 a tiempo?\n\nFuentes: Wikipedia «Twelve Grapes» (cita La Correspondencia de España, 1 ene 1896; Spicer, 2008; RTVE, 2020); El Debate (29 dic 2026); Directo al Paladar (El Imparcial, 29 dic 1898). Recreación ilustrativa. Voz generada con IA.\n\n#AñoNuevo #12Uvas #Historia #ImpulsoReal",
+ "redes_textos": {
+  "tiktok": "¿Por qué comemos 12 uvas en Año Nuevo? Hay dos historias… y una empezó como burla. ¿Tú alcanzas a comerte las 12? #AñoNuevo #12Uvas #Historia",
+  "youtube": {
+   "titulo": "¿Por qué comemos 12 uvas? Quizá empezó como una burla #Shorts",
+   "descripcion": "La versión famosa habla de una cosecha de sobra en Alicante en 1909, pero en Madrid ya se comían uvas en Año Nuevo desde 1896. La otra versión: una moda francesa… y una respuesta irónica en la Puerta del Sol.\n\n#AñoNuevo #12Uvas #Historia"
+  }
+ },
+ "gancho": "Esta noche, millones van a comer doce uvas a toda prisa… y quizá todo empezó como una burla.",
+ "estilo": "presentador Jorge; plato de 12 uvas que se comen al ritmo del reloj con contador, nota de periódico 1896, multitud y reloj 11:59→12:00, pantalla CRT 1962",
+ "costo": "$0 de generación (voz edge)",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 16,
+  "originalidad": 13,
+  "valor": 14,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 88,
+  "evaluador": "autoevaluación del agente"
+ },
+ "auditoria": "visual (revision.png revisada; se corrigieron cifras/sellos encimados, utilería nueva revisada cuadro por cuadro), narrativa, ortográfica, factual (fuentes en comic/<id>.json → nota) y de derechos (todo dibujado en código, sin fotos, clips ni logos; recreación rotulada): OK",
+ "solo_render": true
+}

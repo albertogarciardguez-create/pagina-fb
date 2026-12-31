@@ -1,0 +1,725 @@
+{
+ "id": "2026-12-31-ir-doce-uvas",
+ "titulo": "¿Por qué comemos 12 uvas? Quizá empezó como una burla",
+ "categoria": "El porqué de las cosas",
+ "serie": "El porqué de las cosas",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+8%",
+ "edge_tono": "-1Hz",
+ "cola": 1.4,
+ "hashtags": [
+  "#AñoNuevo",
+  "#12Uvas",
+  "#Historia",
+  "#ImpulsoReal"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Twelve_Grapes",
+  "https://www.eldebate.com/sociedad/20261229/toman-12-uvas-nochevieja-verdadero-origen-esta-tradicion-espanola-cnsm_496256.html",
+  "https://www.directoalpaladar.com/cultura-gastronomica/las-uvas-de-nochevieja-el-origen-de-la-tradicion"
+ ],
+ "nota": "1909: viticultores de Alicante promovieron las uvas por excedente (Wikipedia, cita Spicer 2008 y McCann & Benedict 2001; El Debate la llama versión popular). Al menos desde 1895: La Correspondencia de España, 1 ene 1896 (Wikipedia); El Imparcial 29 dic 1898 anuncia «Las uvas de la suerte» (Directo al Paladar). Imitación de la burguesía francesa (champán y uvas) y respuesta irónica de madrileños en la Puerta del Sol al ritmo del reloj (El Debate 29 dic 2026; Directo al Paladar: familias ricas influenciadas por la burguesía francesa). TV desde 1962 en TVE (Wikipedia cita RTVE 2020 y La Vanguardia 2019). 'Lo más probable: las dos' = síntesis prudente de Wikipedia (existía desde 1895, popularizada en 1909). En pantalla, la nota del periódico es recreación (no reproduce el texto real).",
+ "scenes": [
+  {
+   "say": "Esta noche, millones van a comer doce uvas a toda prisa… y quizá todo empezó como una burla.",
+   "fondo": [
+    "#1E1630",
+    "#4A2C6E"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "Las 12 uvas",
+     "x": 560,
+     "y": -1330,
+     "tam": 120,
+     "rot": -0.03,
+     "c": "#8DBA3C",
+     "linea": 1
+    },
+    {
+     "k": "uvas",
+     "x": 740,
+     "y": -760,
+     "esc": 0.95,
+     "come": {
+      "p": "prisa",
+      "d": -0.1
+     },
+     "cada": 0.28,
+     "cuenta": true,
+     "r": 0
+    },
+    {
+     "k": "sello",
+     "t": "¿UNA BURLA?",
+     "x": 720,
+     "y": -300,
+     "tam": 90,
+     "c": "#D8392B",
+     "p": "burla",
+     "d": -0.15
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_der",
+     "cara": "picaro",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "p": "burla",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tick",
+     "p": "prisa",
+     "d": 0
+    },
+    {
+     "k": "tambor",
+     "p": "burla",
+     "d": -0.15
+    }
+   ]
+  },
+  {
+   "say": "La historia famosa dice que en mil novecientos nueve, en Alicante, España, sobraron uvas por una gran cosecha.",
+   "fondo": [
+    "#FFF1D6",
+    "#8DBA3C"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "1909 · ALICANTE",
+     "l": "COSECHA DE SOBRA",
+     "x": 720,
+     "y": -1300,
+     "w": 560,
+     "h": 180,
+     "tam": 72,
+     "tl": 30,
+     "c": "#2E4B8F",
+     "r": 0
+    },
+    {
+     "k": "uvas",
+     "x": 740,
+     "y": -760,
+     "esc": 1.0,
+     "r": 0.3
+    },
+    {
+     "k": "sello",
+     "t": "SOBRARON",
+     "x": 740,
+     "y": -360,
+     "tam": 80,
+     "c": "#D8392B",
+     "p": "sobraron",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "sobraron",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: Wikipedia (Spicer, 2008) · El Debate, 29 dic 2026"
+  },
+  {
+   "say": "Y los productores las vendieron como uvas de la suerte para Fin de Año.",
+   "fondo": [
+    "#FFF1D6",
+    "#FFB066"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "«UVAS DE LA SUERTE»",
+     "l": "PARA FIN DE AÑO",
+     "x": 720,
+     "y": -1300,
+     "w": 600,
+     "h": 180,
+     "tam": 64,
+     "tl": 30,
+     "c": "#FF6B00",
+     "r": 0
+    },
+    {
+     "k": "uvas",
+     "x": 740,
+     "y": -760,
+     "esc": 0.85,
+     "r": 0.1
+    },
+    {
+     "k": "sello",
+     "t": "¡A LA VENTA!",
+     "x": 740,
+     "y": -330,
+     "tam": 80,
+     "c": "#2E9E5F",
+     "p": "suerte",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "picaro",
+     "yaw": 0.8,
+     "p": "suerte",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: Wikipedia (Spicer, 2008) · El Debate, 29 dic 2026"
+  },
+  {
+   "say": "Pero hay periódicos de Madrid que ya hablaban de las uvas años antes, desde mil ochocientos noventa y seis.",
+   "fondo": [
+    "#F2F1EB",
+    "#C9B98F"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "nota",
+     "x": 740,
+     "y": -900,
+     "w": 500,
+     "h": 420,
+     "t": "LAS UVAS\nDE AÑO NUEVO",
+     "firma": "Periódico de Madrid",
+     "fecha": "1 de enero de 1896",
+     "r": 0
+    },
+    {
+     "k": "sello",
+     "t": "ANTES DE 1909",
+     "x": 700,
+     "y": -430,
+     "tam": 64,
+     "c": "#D8392B",
+     "p": "antes",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "p": "antes",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "papel",
+     "r": 0.2
+    }
+   ],
+   "fuente": "Fuente: La Correspondencia de España, 1896 · El Imparcial, 1898"
+  },
+  {
+   "say": "Ahí aparece otra versión: las familias ricas copiaban una moda francesa, cenar con champán y uvas.",
+   "fondo": [
+    "#2A1C2E",
+    "#8E2F4F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "MODA FRANCESA",
+     "l": "CHAMPÁN Y UVAS EN CENAS DE GALA",
+     "x": 720,
+     "y": -1300,
+     "w": 620,
+     "h": 180,
+     "tam": 70,
+     "tl": 26,
+     "c": "#8E2F4F",
+     "r": 0
+    },
+    {
+     "k": "uvas",
+     "x": 740,
+     "y": -760,
+     "esc": 0.85,
+     "r": 0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "picaro",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "francesa",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: El Debate (29 dic 2026) · Directo al Paladar"
+  },
+  {
+   "say": "Y, como respuesta irónica, grupos de madrileños fueron a la Puerta del Sol… a comerse las suyas al ritmo del reloj.",
+   "fondo": [
+    "#14202B",
+    "#1F3B6B"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "despertador",
+     "x": 740,
+     "y": -1180,
+     "esc": 0.85,
+     "t": "11:59",
+     "t2": "12:00",
+     "ap": "PM",
+     "cambia": {
+      "p": "reloj",
+      "d": 0
+     }
+    },
+    {
+     "k": "gente",
+     "x": 620,
+     "y": -260,
+     "cuantos": 7,
+     "r": 0.2
+    },
+    {
+     "k": "uvas",
+     "x": 760,
+     "y": -720,
+     "esc": 0.7,
+     "come": {
+      "p": "comerse",
+      "d": 0
+     },
+     "cada": 0.22,
+     "r": 0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "picaro",
+     "yaw": 0.8,
+     "p": "reloj",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "campana",
+     "p": "reloj",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: El Debate (29 dic 2026) · Directo al Paladar"
+  },
+  {
+   "say": "En mil novecientos sesenta y dos, la televisión empezó a transmitir las campanadas, y la costumbre cruzó el mar.",
+   "fondo": [
+    "#0E1A14",
+    "#1E4D33"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "crt",
+     "x": 740,
+     "y": -860,
+     "esc": 0.85,
+     "lineas": [
+      "CAMPANADAS",
+      "EN TV · 1962"
+     ],
+     "tam": 60,
+     "il": 90,
+     "r": 0
+    },
+    {
+     "k": "cartel",
+     "t": "ESPAÑA → AMÉRICA",
+     "l": "LA COSTUMBRE CRUZÓ EL MAR",
+     "x": 720,
+     "y": -380,
+     "w": 600,
+     "h": 170,
+     "tam": 64,
+     "tl": 26,
+     "c": "#1F7A7C",
+     "p": "cruzó",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "mar",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: RTVE (2020) y La Vanguardia (2019), vía Wikipedia"
+  },
+  {
+   "say": "Lo más probable es que las dos historias sean ciertas: la moda ya existía, y la cosecha la hizo popular.",
+   "fondo": [
+    "#FFF1D6",
+    "#8DBA3C"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "marcax",
+     "x": 620,
+     "y": -1150,
+     "tipo": "ok",
+     "r": 0.2
+    },
+    {
+     "k": "marcax",
+     "x": 860,
+     "y": -1150,
+     "tipo": "ok",
+     "p": "cosecha",
+     "d": 0
+    },
+    {
+     "k": "cartel",
+     "t": "MODA + COSECHA",
+     "l": "LAS DOS VERSIONES SE JUNTAN",
+     "x": 740,
+     "y": -760,
+     "w": 560,
+     "h": 180,
+     "tam": 72,
+     "tl": 26,
+     "c": "#FF6B00",
+     "r": 0.1
+    },
+    {
+     "k": "uvas",
+     "x": 740,
+     "y": -400,
+     "esc": 0.6,
+     "r": 0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "junta",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "popular",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: Wikipedia (Spicer, 2008) · El Debate, 29 dic 2026"
+  },
+  {
+   "say": "Y tú, ¿alcanzas a comerte las doce a tiempo?",
+   "fondo": [
+    "#FFE3C9",
+    "#FF6D19"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "¿Alcanzas las 12\na tiempo?",
+     "x": 560,
+     "y": -1330,
+     "tam": 92,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1
+    },
+    {
+     "k": "uvas",
+     "x": 740,
+     "y": -780,
+     "esc": 0.85,
+     "come": {
+      "r": 0.4
+     },
+     "cada": 0.2,
+     "cuenta": true
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "picaro",
+     "yaw": 0.8,
+     "p": "tiempo",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "r": 0
+    }
+   ],
+   "marca": true,
+   "rayos": true
+  }
+ ],
+ "post": "Esta noche millones van a comer 12 uvas a toda prisa… y la costumbre quizá empezó como una burla.\n\nLa versión famosa: en 1909 sobraron uvas en Alicante, España, y los productores las vendieron como «uvas de la suerte». Pero periódicos de Madrid ya hablaban de comer uvas en Año Nuevo desde 1896. La otra versión: las familias ricas copiaban una moda francesa (champán y uvas en sus cenas de gala) y grupos de madrileños respondieron con ironía yendo a la Puerta del Sol a comerse las suyas al ritmo del reloj. En 1962 la televisión española empezó a transmitir las campanadas y la costumbre cruzó el mar. Lo más probable es que las dos historias sean ciertas: la moda ya existía y la cosecha la hizo popular.\n\n¿Tú alcanzas a comerte las 12 a tiempo?\n\nFuentes: Wikipedia «Twelve Grapes» (cita La Correspondencia de España, 1 ene 1896; Spicer, 2008; RTVE, 2020); El Debate (29 dic 2026); Directo al Paladar (El Imparcial, 29 dic 1898). Recreación ilustrativa. Voz generada con IA.",
+ "redes_textos": {
+  "tiktok": "¿Por qué comemos 12 uvas en Año Nuevo? Hay dos historias… y una empezó como burla. ¿Tú alcanzas a comerte las 12? #AñoNuevo #12Uvas #Historia",
+  "youtube": {
+   "titulo": "¿Por qué comemos 12 uvas? Quizá empezó como una burla #Shorts",
+   "descripcion": "La versión famosa habla de una cosecha de sobra en Alicante en 1909, pero en Madrid ya se comían uvas en Año Nuevo desde 1896. La otra versión: una moda francesa… y una respuesta irónica en la Puerta del Sol.\n\n#AñoNuevo #12Uvas #Historia"
+  }
+ }
+}

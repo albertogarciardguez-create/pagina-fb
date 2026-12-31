@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-31-ir-cabrita-record",
+ "pagina": "impulsoreal",
+ "motor": "vineta",
+ "historia": "vinetas/2026-12-31-ir-cabrita-record.json",
+ "hora": "2026-12-31 18:30",
+ "redes": [
+  "facebook"
+ ],
+ "formato": "IR · Viñeta",
+ "serie": "La Cabrita",
+ "tema": "Trabajo (jueves): «Cerramos 2026 con récord de productividad» — «Nadie tomó vacaciones» — «Por eso el récord se nota… en mis ojeras»",
+ "texto": "Récord de productividad: se nota en el reporte… y en las ojeras.\n\nCerrar el año también es buen momento para apartar días de descanso en el calendario de 2027.\n\n¿Te ha pasado?\n\n#Humor #Trabajo #Oficina",
+ "imagen": "https://raw.githubusercontent.com/albertogarciardguez-create/pagina-fb/main/docs/tarjetas/2026-12-31-ir-cabrita-record.jpg",
+ "costo": "$0",
+ "calidad": {
+  "gancho": 17,
+  "retencion": 15,
+  "originalidad": 15,
+  "valor": 13,
+  "interaccion": 10,
+  "audiovisual": 9,
+  "monetizable": 8,
+  "total": 87,
+  "evaluador": "autoevaluación del agente"
+ },
+ "solo_render": true
+}

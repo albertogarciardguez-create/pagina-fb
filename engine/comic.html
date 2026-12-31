@@ -542,6 +542,46 @@ const GR = {
     g.restore(); const tx = sal ? (o.t2 || '') : (o.t || ''); if (tx) texto(tx, o.x, o.y + 230 * (o.esc || 1), o.tt || 40, { f: 'MB', c: sal ? K.ama : K.blanco, e: sal ? back((t - ts) / .3) : 1 }); },
   // corazon (30 dic): corazón que late. x, y, esc, c, t (texto adentro)
   corazon(o, r, t) { const q = back(r / .35) * (o.esc || 1) * (1 + .06 * Math.max(0, Math.sin(t * 7.5))); g.save(); g.translate(o.x, o.y); g.scale(q, q); const p = new Path2D(); p.moveTo(0, 150); p.bezierCurveTo(-60, 100, -200, 20, -200, -70); p.bezierCurveTo(-200, -160, -90, -190, 0, -100); p.bezierCurveTo(90, -190, 200, -160, 200, -70); p.bezierCurveTo(200, 20, 60, 100, 0, 150); p.closePath(); forma([p], o.c || K.rojo, { som: '#8E2219', d: [-14, -10] }); g.fillStyle = 'rgba(255,255,255,.55)'; g.fill(circ(-110, -95, 34, 22)); if (o.t) texto(o.t, 0, -20, o.tam || 64, { c: K.blanco }); g.restore(); },
+  // ---- 31 dic 2026: uvas, brea y carrera ----
+  // uvas: racimo de n uvas (12) sobre un plato; come {<tiempo>} = desde ahí desaparecen una por una cada `cada` s; cuenta (muestra el número de campanada)
+  uvas(o, r, t) { const q = back(r / .35) * (o.esc || 1), n = o.n || 12, t0 = tw(o._i, o.come, 1e9), cada = o.cada || .32, quedan = t < t0 ? n : Math.max(0, n - Math.floor((t - t0) / cada) - 1); g.save(); g.translate(o.x, o.y + Math.sin(t * 1.8) * 5); g.rotate(o.rot ?? -.04); g.scale(q, q);
+    forma([circ(0, 150, 250, 58)], K.blanco, { som: '#CFC6B6', d: [-14, -10] }); g.strokeStyle = '#D6C9AE'; g.lineWidth = 5; g.beginPath(); g.ellipse(0, 150, 200, 40, 0, 0, 7); g.stroke();
+    const P = [[-120, 110], [-40, 118], [40, 118], [120, 110], [-80, 50], [0, 56], [80, 50], [-40, -8], [40, -8], [-80, -12], [80, -12], [0, -62]];
+    trazo([[0, -70], [6, -140], [-18, -190]], [8, 11, 6], '#6B4A2B'); forma([suave([[6, -150], [70, -200], [130, -180], [90, -130], [30, -120]])], '#3E8E4A', { l: 5, som: '#24603A', d: [-8, -6], tp: 8, tr: 3 });
+    for (let k = n - 1; k >= 0; k--) { if (k >= quedan) continue; const [x, y] = P[k % 12]; forma([circ(x, y, 46, 50)], o.c || '#8DBA3C', { l: 5, som: o.cs || '#5E8A22', d: [-12, -10], tp: 8, tr: 3 }); g.fillStyle = 'rgba(255,255,255,.6)'; g.fill(circ(x - 16, y - 18, 10, 7)); }
+    if (o.cuenta && t >= t0) { const c = Math.min(n, Math.floor((t - t0) / cada) + 1); texto(String(c), 210, -150, 150, { c: K.nar, sombra: K.tinta, rot: .08, e: back(((t - t0) % cada) / .12) }); }
+    g.restore(); if (o.id) ANC[o.id] = [o.x - 220 * q, o.y]; },
+  // embudo: experimento de la gota de brea (embudo de vidrio, brea negra, frasco abajo, campana de vidrio). x, y (base), esc,
+  //   gota 0–1 (tamaño inicial de la gota), crece {<tiempo>} (crece hasta 1 en `dur` s), cae {<tiempo>} (la gota se suelta y cae al frasco), t (letrero abajo)
+  embudo(o, r, t) { const q = back(r / .4) * (o.esc || 1), c0 = tw(o._i, o.crece, 1e9), gt = lerp(o.gota ?? .3, 1, ease((t - c0) / (o.dur || 2.5))), ca = t - tw(o._i, o.cae, 1e9); g.save(); g.translate(o.x, o.y); g.scale(q, q);
+    { const gr = g.createRadialGradient(0, -380, 40, 0, -380, 420); gr.addColorStop(0, 'rgba(255,236,190,.85)'); gr.addColorStop(1, 'rgba(255,236,190,0)'); g.fillStyle = gr; g.fillRect(-430, -820, 860, 860); }
+    forma([caja(-170, -40, 340, 40, 6)], '#6B4A2B', { som: '#3E2A18', d: [-10, 0] }); trazo([[-120, -40], [-120, -560]], [10, 10], '#8A98A8'); trazo([[-120, -520], [-30, -520]], [9, 9], '#8A98A8'); // base y soporte
+    g.fillStyle = 'rgba(190,225,240,.35)'; g.fill(caja(-60, -190, 120, 150, 10)); g.strokeStyle = K.tinta; g.lineWidth = 7; g.stroke(caja(-60, -190, 120, 150, 10)); // frasco
+    g.fillStyle = '#141014'; g.fill(caja(-54, -78, 108, 32, 6)); if (ca > .35) { g.fill(circ(0, -80, 34, 16)); }
+    const emb = poli([[-110, -640], [110, -640], [20, -520], [20, -440], [-20, -440], [-20, -520]]); g.fillStyle = 'rgba(190,225,240,.4)'; g.fill(emb); g.save(); g.clip(emb); g.fillStyle = '#141014'; g.fillRect(-120, -650, 240, 220); g.fillStyle = 'rgba(255,255,255,.28)'; g.fillRect(-90, -640, 18, 120); g.restore(); g.strokeStyle = K.tinta; g.lineWidth = 7; g.stroke(emb);
+    const gy = -440, R = 40 * gt, L2 = 90 * gt; if (ca < 0) { const p = new Path2D(); p.moveTo(-18, gy); p.bezierCurveTo(-20, gy + L2 * .5, -R, gy + L2 * .6, -R, gy + L2 + R * .4); p.arc(0, gy + L2 + R * .4, R, Math.PI, 0, true); p.bezierCurveTo(R, gy + L2 * .6, 20, gy + L2 * .5, 18, gy); p.closePath(); g.fillStyle = '#141014'; g.fill(p); g.fillStyle = 'rgba(255,255,255,.35)'; g.fill(circ(-R * .4, gy + L2 + R * .1, R * .25, R * .18)); }
+    else if (ca < .35) { const y = gy + 96 + 900 * ca * ca * 3; g.fillStyle = '#141014'; g.fill(circ(0, Math.min(y, -90), 34, 42)); }
+    g.strokeStyle = 'rgba(23,20,26,.55)'; g.lineWidth = 5; g.beginPath(); g.moveTo(-180, -40); g.lineTo(-180, -660); g.arc(0, -660, 180, Math.PI, 0); g.lineTo(180, -40); g.stroke(); g.fillStyle = 'rgba(200,230,245,.12)'; g.fill(); // campana de vidrio
+    g.fillStyle = 'rgba(255,255,255,.35)'; g.fillRect(140, -760, 12, 260);
+    if (o.t) texto(o.t, 0, 40, o.tam || 46, { c: K.blanco, f: 'MB' }); g.restore(); if (o.id) ANC[o.id] = [o.x - 180 * q, o.y - 500 * q]; },
+  // camarav: cámara de video sobre tripié con luz REC; falla {<tiempo>} (pantalla con estática y «SIN SEÑAL»), t (texto en pantalla)
+  camarav(o, r, t) { const q = back(r / .35) * (o.esc || 1), f = t - tw(o._i, o.falla, 1e9); g.save(); g.translate(o.x, o.y); g.rotate(o.rot ?? .04); g.scale(q, q);
+    for (const a of [-.35, 0, .35]) trazo([[0, 40], [Math.sin(a) * 260, 330]], [12, 9], '#2A2833');
+    forma([caja(-170, -110, 300, 170, 22), poli([[130, -80], [230, -120], [230, 90], [130, 50]])], '#3A3746', { som: '#17141A', d: [-14, -10] }); forma([caja(-130, -230, 210, 140, 12)], '#120D12');
+    if (f > 0) { for (let k = 0; k < 40; k++) { g.fillStyle = `rgba(255,255,255,${rnd(k + Math.floor(t * 20)) * .7})`; g.fillRect(-124 + rnd(k * 3 + Math.floor(t * 20)) * 190, -224 + rnd(k * 7 + 1 + Math.floor(t * 20)) * 125, 14, 5); } texto('SIN SEÑAL', -25, -160, 40, { c: K.rojo, borde: .2 }); }
+    else { texto(o.t || 'REC', -25, -160, 44, { c: '#7CFF9B', borde: 0 }); if (Math.floor(t * 2) % 2) forma([circ(-90, -70, 14)], K.rojo, { l: 3 }); }
+    g.restore(); if (o.id) ANC[o.id] = [o.x - 170 * q, o.y - 60 * q]; },
+  // corredor: silueta genérica corriendo en su lugar (sin rasgos). x, y (pie), esc, c (playera), num (dorsal), avanza (px/s), espejo
+  corredor(o, r, t) { const q = back(r / .35) * (o.esc || 1), f = t * 8.5, s = Math.sin(f), c = Math.cos(f), x = o.x + (o.avanza || 0) * r; g.save(); g.translate(x, o.y - Math.abs(c) * 16); g.scale(q * (o.espejo ? -1 : 1), q);
+    const P = (p, a, l) => [p[0] + Math.sin(a) * l, p[1] + Math.cos(a) * l], cad = [0, -300], hom = [22, -520];
+    const pierna = (u, col) => { const a1 = .62 * u, a2 = a1 - .25 - 1.25 * Math.max(0, -u), rod = P(cad, a1, 150), pie = P(rod, a2, 148); forma([cinta([cad, rod, pie], [54, 40, 30])], col); g.save(); g.translate(...pie); g.rotate(-a2 * .4); forma([caja(-22, -14, 70, 30, 14)], o.tenis || K.nar, { l: 5 }); g.restore(); };
+    const brazo = (u, col) => { const b1 = -.75 * u, co = P(hom, b1, 112), m = P(co, b1 + 1.75, 96); forma([cinta([hom, co, m], [36, 30, 26])], col); forma([circ(m[0], m[1], 22)], K.piel, { l: 4.5 }); };
+    pierna(-s, K.pielS); brazo(s, o.c ? '#145456' : K.teal2);
+    forma([suave([[-50, -290], [50, -290], [64, -420], [72, -530], [24, -560], [-38, -548], [-58, -420]])], o.c || K.teal, { som: 'rgba(23,20,26,.35)', d: [-14, -8] });
+    forma([suave([[-56, -330], [56, -330], [60, -262], [-60, -262]])], o.short || '#2C3E57', { l: 5 }); if (o.num) texto(String(o.num), -6, -372, String(o.num).length > 3 ? 46 : 56, { c: K.blanco });
+    pierna(s, K.piel); forma([caja(8, -585, 34, 40, 10)], K.pielS, { l: 4 }); forma([circ(34, -628, 56, 60)], K.piel, { som: K.pielS, d: [-10, -8] });
+    forma([suave([[-22, -640], [-14, -676], [24, -696], [70, -690], [92, -660], [70, -668], [30, -664], [0, -650]])], o.pelo || K.pelo, { l: 5 }); g.fillStyle = K.tinta; g.fill(circ(68, -632, 6, 8)); g.fill(circ(10, -628, 9, 14));
+    brazo(-s, o.c || K.teal); g.restore(); if (o.id) ANC[o.id] = [x - 60 * q, o.y - 420 * q]; },
   golpe(o, r, t) { if (r > (o.dura || .7)) return; const p = back(r / .16), q = []; for (let k = 0; k < 22; k++) { const a = k / 22 * Math.PI * 2, R = (k % 2 ? 80 : 150 + rnd(k) * 40) * (o.e || 1) * p; q.push([o.x + Math.cos(a) * R * 1.25, o.y + Math.sin(a) * R]); } forma([poli(q)], o.c || K.ama); texto(o.t, o.x, o.y, (o.tam || 84) * p, { c: K.rojo, rot: -.12, borde: .16 }); },
 };
 

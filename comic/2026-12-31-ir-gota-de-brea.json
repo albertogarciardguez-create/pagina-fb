@@ -1,0 +1,1028 @@
+{
+ "id": "2026-12-31-ir-gota-de-brea",
+ "titulo": "La gota que nadie ha visto caer (en casi 100 años)",
+ "categoria": "Historias que parecen inventadas",
+ "serie": "Historias que parecen inventadas",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+11%",
+ "edge_tono": "-2Hz",
+ "cola": 1.2,
+ "hashtags": [
+  "#Ciencia",
+  "#Historias",
+  "#Curiosidades",
+  "#ImpulsoReal"
+ ],
+ "sources": [
+  "https://news.uq.edu.au/2014-11-10-explainer-pitch-drop-experiment",
+  "https://www.abc.net.au/news/2026-11-08/queensland-pitch-drop-experiment/107337784",
+  "https://blogs.nature.com/blog/pitch-drop-custodian-dies-without-witnessing-a-drop-fall/",
+  "https://www.nature.com/news/world-s-slowest-moving-drop-caught-on-camera-at-last-1.13418"
+ ],
+ "nota": "UQ (2014): Parnell, 1927; embudo cortado en oct 1930; primera gota 8 años; viscosidad ~2.3×10^8 Pa·s (1984) ≈ 2.3×10^11 veces el agua (se dice 'más de 200 mil millones'); 2000 apagón impidió grabar la 8.ª; Guinness. ABC News (8 nov 2026): 100 años en 2027; 9 gotas desde 1930, ninguna presenciada; Mainstone 1979 vigiló viernes–domingo, se fue y el lunes ya había caído; 1988 (Expo) cayó en los pocos minutos que salieron por una bebida; c. 2000 apagón; custodio actual Andrew White; décima 'en los próximos años'. Nature blog (2013): Mainstone murió 23 ago 2013, 78 años, 52 años sin ver una gota; Ig Nobel 2005. Nature (2013): Trinity College Dublin (1944) grabó una gota el 11 jul 2013 tras 69 años. 'Ese mismo año' = 2013. Laboratorio dibujado; Parnell/Mainstone no aparecen (sin parecido).",
+ "scenes": [
+  {
+   "say": "Hay un experimento que lleva casi cien años… esperando que caiga una gota.",
+   "fondo": [
+    "#141A22",
+    "#2B3A4E"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "La gota que nadie\nha visto caer",
+     "x": 560,
+     "y": -1330,
+     "tam": 96,
+     "rot": -0.03,
+     "c": "#F8C53A",
+     "linea": 1
+    },
+    {
+     "k": "embudo",
+     "x": 760,
+     "y": -300,
+     "esc": 1.0,
+     "r": 0,
+     "gota": 0.7,
+     "crece": {
+      "p": "gota",
+      "d": -0.4
+     },
+     "dur": 1.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_der",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "p": "gota",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tick",
+     "p": "gota",
+     "d": 0
+    }
+   ],
+   "fuente": "Recreación ilustrativa"
+  },
+  {
+   "say": "En mil novecientos veintisiete, en Australia, un profesor puso brea caliente en un embudo de vidrio.",
+   "fondo": [
+    "#F2F1EB",
+    "#C9B98F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "1927 · BRISBANE",
+     "l": "UNIVERSIDAD DE QUEENSLAND",
+     "x": 720,
+     "y": -1300,
+     "w": 580,
+     "h": 180,
+     "tam": 76,
+     "tl": 28,
+     "c": "#2E4B8F",
+     "r": 0
+    },
+    {
+     "k": "embudo",
+     "x": 760,
+     "y": -300,
+     "esc": 1.0,
+     "r": 0,
+     "gota": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "embudo",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: Universidad de Queensland (2014) · ABC News (8 nov 2026)"
+  },
+  {
+   "say": "La brea parece sólida, pero es un líquido: doscientos mil millones de veces más espeso que el agua.",
+   "fondo": [
+    "#141A22",
+    "#2B3A4E"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "PARECE SÓLIDA…",
+     "l": "PERO ES UN LÍQUIDO",
+     "x": 720,
+     "y": -1300,
+     "w": 560,
+     "h": 180,
+     "tam": 72,
+     "tl": 30,
+     "c": "#D8392B",
+     "r": 0
+    },
+    {
+     "k": "sello",
+     "t": "× 200 MIL MILLONES",
+     "x": 790,
+     "y": -1020,
+     "tam": 56,
+     "c": "#D8392B",
+     "p": "doscientos",
+     "d": -0.1
+    },
+    {
+     "k": "cartel",
+     "t": "VECES MÁS ESPESA QUE EL AGUA",
+     "l": "CÁLCULO DE 1984",
+     "x": 760,
+     "y": -850,
+     "w": 560,
+     "h": 120,
+     "tam": 40,
+     "tl": 24,
+     "c": "#1F7A7C",
+     "p": "espeso",
+     "d": -0.3
+    },
+    {
+     "k": "embudo",
+     "x": 780,
+     "y": -150,
+     "esc": 0.75,
+     "r": 0,
+     "gota": 0.1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "p": "líquido",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: Universidad de Queensland (2014)"
+  },
+  {
+   "say": "En mil novecientos treinta cortó la punta del embudo… y empezó la espera.",
+   "fondo": [
+    "#141A22",
+    "#2B3A4E"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "sello",
+     "t": "1930: ¡CORTE!",
+     "x": 740,
+     "y": -1250,
+     "tam": 84,
+     "c": "#D8392B",
+     "p": "cortó",
+     "d": 0
+    },
+    {
+     "k": "embudo",
+     "x": 760,
+     "y": -300,
+     "esc": 1.0,
+     "r": 0,
+     "gota": 0,
+     "crece": {
+      "p": "espera",
+      "d": 0
+     },
+     "dur": 3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "p": "espera",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tick",
+     "p": "cortó",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Universidad de Queensland (2014) · ABC News (8 nov 2026)"
+  },
+  {
+   "say": "La primera gota tardó ocho años en caer.",
+   "fondo": [
+    "#F2F1EB",
+    "#C9B98F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "numero",
+     "v": 8,
+     "suf": " AÑOS",
+     "x": 740,
+     "y": -1220,
+     "tam": 190,
+     "p": "ocho",
+     "d": -0.1,
+     "dur": 0.8
+    },
+    {
+     "k": "embudo",
+     "x": 760,
+     "y": -300,
+     "esc": 1.0,
+     "r": 0,
+     "gota": 0.9,
+     "cae": {
+      "p": "caer",
+      "d": -0.2
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "p": "años",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "pop",
+     "p": "caer",
+     "d": 0.1
+    }
+   ],
+   "fuente": "Fuente: Universidad de Queensland (2014)"
+  },
+  {
+   "say": "Y aquí viene lo increíble: en casi cien años han caído nueve gotas… y nadie ha visto caer ni una.",
+   "fondo": [
+    "#1E1630",
+    "#4A2C6E"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "sello",
+     "t": "9 GOTAS",
+     "x": 740,
+     "y": -1250,
+     "tam": 130,
+     "c": "#FF6B00",
+     "p": "nueve",
+     "d": -0.1
+    },
+    {
+     "k": "sello",
+     "t": "0 TESTIGOS",
+     "x": 740,
+     "y": -900,
+     "tam": 110,
+     "c": "#D8392B",
+     "p": "nadie",
+     "d": 0
+    },
+    {
+     "k": "embudo",
+     "x": 760,
+     "y": -200,
+     "esc": 0.8,
+     "r": 0,
+     "gota": 0.5
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "para",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "nadie",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "nadie",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: ABC News (8 nov 2026)",
+   "rayos": true
+  },
+  {
+   "say": "En mil novecientos setenta y nueve, el encargado la vigiló todo un fin de semana. Se fue a casa… y el lunes ya había caído.",
+   "fondo": [
+    "#141A22",
+    "#2B3A4E"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "1979",
+     "l": "VIERNES · SÁBADO · DOMINGO: NADA",
+     "x": 720,
+     "y": -1300,
+     "w": 580,
+     "h": 180,
+     "tam": 96,
+     "tl": 26,
+     "c": "#2E4B8F",
+     "r": 0
+    },
+    {
+     "k": "embudo",
+     "x": 760,
+     "y": -300,
+     "esc": 1.0,
+     "r": 0,
+     "gota": 0.95,
+     "cae": {
+      "p": "lunes",
+      "d": -0.6
+     }
+    },
+    {
+     "k": "sello",
+     "t": "LUNES: ¡YA CAYÓ!",
+     "x": 740,
+     "y": -1000,
+     "tam": 74,
+     "c": "#D8392B",
+     "p": "lunes",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "preocupado",
+     "yaw": 0.8,
+     "p": "lunes",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "lunes",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: ABC News (8 nov 2026)"
+  },
+  {
+   "say": "En mil novecientos ochenta y ocho, la gente salió unos minutos por algo de tomar… y cayó justo entonces.",
+   "fondo": [
+    "#F2F1EB",
+    "#C9B98F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "1988",
+     "l": "UNOS MINUTOS FUERA DE LA SALA",
+     "x": 720,
+     "y": -1300,
+     "w": 560,
+     "h": 180,
+     "tam": 96,
+     "tl": 26,
+     "c": "#8E2F4F",
+     "r": 0
+    },
+    {
+     "k": "embudo",
+     "x": 760,
+     "y": -300,
+     "esc": 1.0,
+     "r": 0,
+     "gota": 0.95,
+     "cae": {
+      "p": "entonces",
+      "d": -0.3
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "picaro",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "p": "entonces",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "pop",
+     "p": "entonces",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: ABC News (8 nov 2026)"
+  },
+  {
+   "say": "En el dos mil pusieron una cámara… y un apagón la dejó sin grabar.",
+   "fondo": [
+    "#0B0B10",
+    "#22222E"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "camarav",
+     "x": 740,
+     "y": -900,
+     "esc": 0.95,
+     "t": "REC",
+     "falla": {
+      "p": "apagón",
+      "d": 0
+     },
+     "r": 0
+    },
+    {
+     "k": "sello",
+     "t": "SIN VIDEO",
+     "x": 740,
+     "y": -380,
+     "tam": 90,
+     "c": "#D8392B",
+     "p": "grabar",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_der",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "preocupado",
+     "yaw": 0.8,
+     "p": "apagón",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "apagón",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Universidad de Queensland (2014) · ABC News (2026)"
+  },
+  {
+   "say": "John Mainstone, aquel encargado, murió en dos mil trece tras cincuenta y dos años cuidándolo… sin ver caer ninguna.",
+   "fondo": [
+    "#1A1418",
+    "#3A2A30"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "numero",
+     "v": 52,
+     "suf": " AÑOS",
+     "x": 740,
+     "y": -1200,
+     "tam": 180,
+     "p": "cincuenta",
+     "d": -0.1,
+     "dur": 0.9
+    },
+    {
+     "k": "embudo",
+     "x": 760,
+     "y": -200,
+     "esc": 0.85,
+     "r": 0,
+     "gota": 0.6
+    }
+   ],
+   "gestos": [
+    {
+     "g": "junta",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "serio",
+     "yaw": 0.8,
+     "p": "ninguna",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: Nature (blog, ago 2013)"
+  },
+  {
+   "say": "Ese año, en Dublín, otro experimento de brea por fin grabó una gota cayendo… tras sesenta y nueve años.",
+   "fondo": [
+    "#0E1A14",
+    "#1E4D33"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "camarav",
+     "x": 870,
+     "y": -1150,
+     "esc": 0.6,
+     "t": "DUBLÍN",
+     "r": 0
+    },
+    {
+     "k": "embudo",
+     "x": 680,
+     "y": -180,
+     "esc": 0.85,
+     "gota": 0.95,
+     "cae": {
+      "p": "cayendo",
+      "d": 0
+     },
+     "r": 0
+    },
+    {
+     "k": "sello",
+     "t": "¡GRABADA!",
+     "x": 700,
+     "y": -1380,
+     "tam": 90,
+     "c": "#2E9E5F",
+     "p": "cayendo",
+     "d": 0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "cayendo",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "pop",
+     "p": "cayendo",
+     "d": 0.2
+    }
+   ],
+   "fuente": "Fuente: Nature (2013)",
+   "rayos": true
+  },
+  {
+   "say": "La décima gota de Australia podría caer en los próximos años. Y en dos mil veintisiete, el experimento cumple cien.",
+   "fondo": [
+    "#F2F1EB",
+    "#C9B98F"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "100 AÑOS",
+     "l": "1927 – 2027",
+     "x": 720,
+     "y": -1300,
+     "w": 520,
+     "h": 180,
+     "tam": 100,
+     "tl": 30,
+     "c": "#FF6B00",
+     "p": "cien",
+     "d": -0.4
+    },
+    {
+     "k": "embudo",
+     "x": 760,
+     "y": -300,
+     "esc": 1.0,
+     "r": 0,
+     "gota": 0.6,
+     "crece": {
+      "r": 0.2
+     },
+     "dur": 4
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "cien",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: ABC News (8 nov 2026)"
+  },
+  {
+   "say": "Sígueme: cada noche, una historia real que parece inventada. ¿Tú tendrías la paciencia de esperarla?",
+   "fondo": [
+    "#FFE3C9",
+    "#FF6D19"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "¿Tendrías la paciencia\nde esperarla?",
+     "x": 560,
+     "y": -1330,
+     "tam": 80,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1
+    },
+    {
+     "k": "embudo",
+     "x": 760,
+     "y": -250,
+     "esc": 0.85,
+     "r": 0,
+     "gota": 0.8
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "historia",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "Sígueme",
+     "d": 0
+    }
+   ],
+   "marca": true,
+   "rayos": true
+  }
+ ],
+ "post": "Hay un experimento que lleva casi 100 años esperando que caiga una gota… y nadie ha visto caer ninguna.\n\nEn 1927, en la Universidad de Queensland (Australia), el profesor Thomas Parnell vació brea caliente en un embudo de vidrio; en 1930 cortó la punta. La brea parece sólida, pero es un líquido: un cálculo de 1984 la estima más de 200 mil millones de veces más espesa que el agua. La primera gota tardó ocho años. Desde entonces han caído nueve, y ninguna con testigos: en 1979 el encargado, John Mainstone, la vigiló todo el fin de semana, se fue a casa y el lunes ya había caído; en 1988 cayó en los minutos en que la gente salió por algo de tomar; en el 2000 un apagón dejó sin grabar a la cámara. Mainstone murió en 2013 tras 52 años sin ver una. Ese mismo año, en Dublín, otro experimento de brea por fin grabó una gota cayendo, después de 69 años.\n\nLa décima de Australia podría caer en los próximos años, y en 2027 el experimento cumple 100.\n\n¿Tú tendrías la paciencia de esperarla?\n\nFuentes: Universidad de Queensland (explicador, 2014); ABC News (8 nov 2026); Nature (2013, blog y nota). Recreación ilustrativa. Voz generada con IA.",
+ "redes_textos": {
+  "tiktok": "Casi 100 años, 9 gotas… y nadie ha visto caer una sola. La historia del experimento más lento del mundo. ¿Tendrías la paciencia? #Ciencia #Historias #Curiosidades",
+  "youtube": {
+   "titulo": "La gota que nadie ha visto caer (en casi 100 años) #Shorts",
+   "descripcion": "En 1927 un profesor australiano puso brea en un embudo. Han caído nueve gotas y nadie ha visto caer una: un fin de semana, una salida por algo de tomar y un apagón. En 2027 el experimento cumple 100 años.\n\n#Ciencia #Historias #Curiosidades"
+  }
+ }
+}
