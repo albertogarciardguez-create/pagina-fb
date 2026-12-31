@@ -1,0 +1,534 @@
+{
+ "id": "2026-12-31-ysi-marte-ep01",
+ "formato": "horizontal",
+ "plantilla": "ysi",
+ "marca": "impulso",
+ "serie": "¿Venimos de Marte? · Parte 1 de 3",
+ "tts": "elevenlabs",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "pausaFrase": 0.3,
+ "pausaEscena": 0.6,
+ "inicio": 0.6,
+ "cola": 1.2,
+ "cc": {
+  "dos mil trece": "2013",
+  "cien gramos": "100 gramos",
+  "tres mil y cuatro mil millones": "3,000 y 4,000 millones",
+  "trescientos mil": "300,000",
+  "noventa y nueve por ciento": "99%",
+  "dos mil dos": "2002",
+  "veintiséis meses": "26 meses",
+  "dos mil veintiséis": "2026",
+  "dos mil veintiocho": "2028",
+  "mil novecientos ochenta y cuatro": "1984",
+  "mil novecientos noventa y seis": "1996",
+  "dos kilos": "2 kilos",
+  "tres partes": "3 partes",
+  "parte dos": "Parte 2",
+  "cuatro patas": "4 patas",
+  "dos piernas": "2 piernas",
+  "veinticinco horas": "25 horas",
+  "veinticuatro horas con cuarenta minutos": "24 horas con 40 minutos",
+  "cinco naves": "5 naves",
+  "dieciséis millones": "16 millones",
+  "trece mil": "13,000",
+  "uno por ciento": "1%"
+ },
+ "scenes": [
+  {
+   "vis": "cifra",
+   "say": "Mira a tu alrededor. Los árboles dan oxígeno. Las abejas polinizan. Los gusanos limpian la tierra. Cada ser vivo de este planeta cumple una función. Menos uno. Nosotros.",
+   "fondo": "monte",
+   "pal": "rojo",
+   "disco": true,
+   "cap": {
+    "n": 1,
+    "t": "LA TEORÍA PROHIBIDA"
+   },
+   "chip": "PARTE 1 DE 3",
+   "bigs": [
+    {
+     "s": 4,
+     "t": "MENOS UNO",
+     "sub": ""
+    },
+    {
+     "s": 5,
+     "t": "NOSOTROS",
+     "sub": ""
+    }
+   ],
+   "mus": "foso",
+   "nivel": 0.7,
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "vis": "cara",
+   "say": "Hay una teoría que corre por internet y que a mucha gente le pone la piel chinita: que los humanos no somos de aquí. Que venimos de Marte. Que nuestro planeta se secó, que huimos, y que la Tierra es el lugar que invadimos. Hoy la vamos a poner a prueba, pieza por pieza. Y al final te voy a contar qué dice la ciencia, porque la respuesta real es todavía más rara.",
+   "frase": "¿INVASORES?",
+   "pal": "rojo"
+  },
+  {
+   "vis": "radar",
+   "say": "Los que la defienden tienen argumentos que, la verdad, suenan convincentes. Vamos uno por uno.",
+   "big": "LAS PRUEBAS",
+   "sub": "SEGÚN LA TEORÍA",
+   "bigAt": [
+    0,
+    0.2
+   ],
+   "rojo": true
+  },
+  {
+   "vis": "cifra",
+   "say": "Primero: el dolor de espalda. Casi todos lo hemos sufrido. Y la teoría dice que es porque nuestro cuerpo se formó en un planeta con menos gravedad. Marte tiene poco más de un tercio de la gravedad de la Tierra.",
+   "bigs": [
+    {
+     "s": 0,
+     "t": "PRUEBA 1",
+     "sub": "EL DOLOR DE ESPALDA"
+    },
+    {
+     "s": 3,
+     "t": "1/3",
+     "sub": "LA GRAVEDAD DE MARTE"
+    }
+   ],
+   "pal": "ambar",
+   "fondo": "monte"
+  },
+  {
+   "vis": "cifra",
+   "say": "Segundo: el sol. Nos quemamos con facilidad, y la luz directa nos daña la piel y los ojos. ¿Por qué un animal de este planeta no aguantaría el sol de su propio planeta?",
+   "bigs": [
+    {
+     "s": 0,
+     "t": "PRUEBA 2",
+     "sub": "EL SOL NOS QUEMA"
+    }
+   ],
+   "pal": "ambar",
+   "fondo": "nada",
+   "disco": true,
+   "fuego": 20
+  },
+  {
+   "vis": "ciudad",
+   "say": "Y tercero, el que más se comparte: que somos la única especie que destruye su propia casa. Talamos, contaminamos, llenamos el mar de plástico. Como un invasor que no se siente parte del lugar.",
+   "fase": "calma",
+   "big": "PRUEBA 3",
+   "sub": "DESTRUIMOS NUESTRA CASA",
+   "bigAt": [
+    0,
+    0.3
+   ]
+  },
+  {
+   "vis": "cifra",
+   "say": "Y hay una cuarta que suena todavía más extraña: que nuestro reloj interno funciona mejor con días de veinticinco horas, como si viniéramos de un planeta con días más largos. ¿Casualidad?",
+   "big": "25 HORAS",
+   "sub": "EL RELOJ DEL CUERPO, SEGÚN LA TEORÍA",
+   "bigAt": [
+    0,
+    0.5
+   ],
+   "pal": "violeta",
+   "fondo": "nada",
+   "disco": true
+  },
+  {
+   "vis": "radar",
+   "say": "Muchas de estas ideas vienen de un libro de dos mil trece, llamado «Los humanos no son de la Tierra», firmado por un tal Ellis Silver, presentado como ecólogo estadounidense. Hasta hoy nadie ha podido confirmar bien quién es. Y el propio autor dijo que su libro buscaba provocar debate, más que ser un estudio científico.",
+   "big": "2013",
+   "sub": "EL LIBRO QUE LO HIZO VIRAL",
+   "bigAt": [
+    0,
+    0.5
+   ],
+   "chips": [
+    "«HUMANS ARE NOT FROM EARTH»"
+   ]
+  },
+  {
+   "vis": "cara",
+   "say": "Ahora, la segunda pieza de la teoría: que Marte se secó y tuvimos que huir. Y aquí viene lo inquietante. Porque esa parte sí pasó.",
+   "frase": "¿Y MARTE?",
+   "pal": "rojo",
+   "fraseAt": [
+    0,
+    0.2
+   ],
+   "mus": "foso",
+   "nivel": 0.8
+  },
+  {
+   "vis": "cifra",
+   "say": "Hace miles de millones de años, Marte tenía lagos, ríos y una atmósfera más gruesa. Era un planeta que pudo haber sido habitable.",
+   "big": "LAGOS Y RÍOS",
+   "sub": "EL MARTE ANTIGUO",
+   "bigAt": [
+    0,
+    0.4
+   ],
+   "pal": "teal",
+   "fondo": "monte",
+   "cap": {
+    "n": 2,
+    "t": "EL PLANETA QUE SE SECÓ"
+   }
+  },
+  {
+   "vis": "radar",
+   "say": "Y no es teoría: hoy mismo el robot Perseverance de la NASA recorre el fondo de lo que fue un lago, en el cráter Jezero. Marte guarda las cicatrices de su agua por todas partes.",
+   "big": "JEZERO",
+   "sub": "EL LAGO QUE SE SECÓ",
+   "bigAt": [
+    0,
+    0.5
+   ],
+   "chips": [
+    "ROBOT PERSEVERANCE · NASA"
+   ]
+  },
+  {
+   "vis": "cifra",
+   "say": "Pero perdió su campo magnético. Y sin ese escudo, el viento del Sol empezó a arrancarle la atmósfera, poco a poco.",
+   "big": "SIN ESCUDO",
+   "sub": "EL VIENTO SOLAR LO DESNUDA",
+   "bigAt": [
+    1,
+    0.2
+   ],
+   "pal": "ambar",
+   "fondo": "nada",
+   "disco": true,
+   "fuego": 50
+  },
+  {
+   "vis": "radar",
+   "say": "La sonda MAVEN de la NASA lo midió: el viento solar le arranca a Marte unos cien gramos de gas cada segundo. Parece nada. Pero súmalo durante miles de millones de años.",
+   "big": "100 G/SEG",
+   "sub": "MEDIDO POR LA SONDA MAVEN",
+   "bigAt": [
+    0,
+    0.5
+   ],
+   "rojo": true
+  },
+  {
+   "vis": "cifra",
+   "say": "El resultado es el Marte de hoy: un desierto frío y seco. Sin océanos. Sin ríos. Un planeta que se quedó sin agua. Hoy su atmósfera es tan delgada que tiene menos del uno por ciento de la presión que sentimos en la Tierra.",
+   "big": "DESIERTO",
+   "sub": "FRÍO Y SECO",
+   "bigAt": [
+    0,
+    0.4
+   ],
+   "pal": "rojo",
+   "fondo": "monte"
+  },
+  {
+   "vis": "cara",
+   "say": "Entonces la teoría parece cerrar perfecto. Un planeta muere, sus habitantes escapan, y llegan a uno nuevo y verde. ¿Te suena a película? Espera, porque aquí aparece el primer problema.",
+   "frase": "¿HUIMOS?",
+   "pal": "ambar"
+  },
+  {
+   "vis": "radar",
+   "say": "Marte perdió la mayor parte de su atmósfera hace entre tres mil y cuatro mil millones de años. ¿Y cuándo aparecimos nosotros? Los fósiles más antiguos de nuestra especie, encontrados en Marruecos, tienen unos trescientos mil años.",
+   "bigs": [],
+   "cap": {
+    "n": 3,
+    "t": "EL PROBLEMA DEL RELOJ"
+   },
+   "big": "",
+   "chips": [
+    "MARTE SE SECA: HACE 3,000–4,000 MILLONES DE AÑOS",
+    "HOMO SAPIENS: HACE ~300,000 AÑOS"
+   ],
+   "mus": "foso",
+   "nivel": 0.6
+  },
+  {
+   "vis": "cifra",
+   "say": "Es decir: cuando Marte se secó, faltaban miles de millones de años para que existiera el primer ser humano. No había nadie allá arriba que pudiera huir.",
+   "big": "NO CUADRA",
+   "sub": "NO HABÍA NADIE PARA HUIR",
+   "bigAt": [
+    1,
+    0.0
+   ],
+   "pal": "rojo",
+   "fondo": "nada"
+  },
+  {
+   "vis": "radar",
+   "say": "Y hay otro detalle. Desde los años setenta, robots de la NASA han aterrizado en Marte y han tomado miles de fotos. Ni una sola muestra una ciudad, una herramienta o un hueso.",
+   "big": "CERO",
+   "sub": "CIUDADES, HERRAMIENTAS O HUESOS",
+   "bigAt": [
+    1,
+    0.3
+   ],
+   "rojo": true
+  },
+  {
+   "vis": "cifra",
+   "say": "Segundo problema: nuestro ADN. Compartimos casi el noventa y nueve por ciento de nuestros genes con los chimpancés. Y usamos el mismo código genético que los perros, los árboles y las bacterias de este planeta.",
+   "big": "≈ 99%",
+   "sub": "GENES COMPARTIDOS CON EL CHIMPANCÉ",
+   "bigAt": [
+    1,
+    0.3
+   ],
+   "pal": "teal",
+   "fondo": "selva"
+  },
+  {
+   "vis": "cara",
+   "say": "Un invasor de otro planeta no tendría la misma familia que los monos de África. Nosotros sí. Somos parientes de todo lo que vive aquí.",
+   "frase": "SOMOS\nDE AQUÍ",
+   "pal": "teal"
+  },
+  {
+   "vis": "cifra",
+   "say": "¿Y el dolor de espalda? Los científicos lo explican de forma mucho más terrenal: caminamos en dos piernas con una columna que heredamos de ancestros que caminaban en cuatro patas.",
+   "big": "2 PIERNAS",
+   "sub": "UNA COLUMNA HECHA PARA 4",
+   "bigAt": [
+    1,
+    0.3
+   ],
+   "pal": "ambar",
+   "fondo": "monte"
+  },
+  {
+   "vis": "cifra",
+   "say": "¿Y lo del reloj de veinticinco horas? El día en Marte dura unas veinticuatro horas con cuarenta minutos. Ni siquiera eso cuadra con la teoría.",
+   "big": "24 H 40 MIN",
+   "sub": "LO QUE DURA UN DÍA EN MARTE",
+   "bigAt": [
+    1,
+    0.0
+   ],
+   "pal": "rojo",
+   "fondo": "monte"
+  },
+  {
+   "vis": "ciudad",
+   "say": "¿Y lo de no tener función? Tampoco es tan simple. Todas las especies cambian su entorno; nosotros solo lo hacemos más rápido y más fuerte que ninguna otra. Eso no nos hace extraterrestres. Nos hace responsables.",
+   "fase": "calma",
+   "big": "RESPONSABLES",
+   "sub": "NO EXTRATERRESTRES",
+   "bigAt": [
+    3,
+    0.0
+   ]
+  },
+  {
+   "vis": "cara",
+   "say": "Antes de seguir: esta es una serie de tres partes. Si quieres ver la segunda, donde te cuento la prueba más extraña de todas, suscríbete y activa la campanita.",
+   "frase": "SUSCRÍBETE",
+   "pal": "violeta"
+  },
+  {
+   "vis": "dart",
+   "say": "Y ahora, la parte que más le gusta a la teoría. Hay humanos que sí quieren ir a Marte. Elon Musk fundó SpaceX en dos mil dos con una meta declarada: hacer de la humanidad una especie multiplanetaria.",
+   "big": "2002",
+   "sub": "NACE SPACEX",
+   "chip": "SPACEX · MARTE",
+   "cap": {
+    "n": 4,
+    "t": "LOS QUE QUIEREN VOLVER"
+   },
+   "mus": "mayor",
+   "nivel": 0.5
+  },
+  {
+   "vis": "apophis",
+   "say": "Marte y la Tierra se alinean para el viaje más corto solo una vez cada veintiséis meses, más o menos. Y Musk había apuntado a la ventana de finales de dos mil veintiséis para mandar naves sin tripulación.",
+   "chips": [
+    "VENTANA A MARTE",
+    "CADA ~26 MESES"
+   ],
+   "big": ""
+  },
+  {
+   "vis": "cifra",
+   "say": "Su plan era mandar hasta cinco naves sin tripulación, con carga, experimentos y hasta robots humanoides, para preparar la llegada de personas.",
+   "big": "5 NAVES",
+   "sub": "EL PLAN PARA FINALES DE 2026",
+   "bigAt": [
+    0,
+    0.3
+   ],
+   "pal": "ambar",
+   "fondo": "nada",
+   "disco": true
+  },
+  {
+   "vis": "cifra",
+   "say": "Pero el desarrollo de la nave Starship se retrasó, y esa ventana se les fue. El propio Musk llegó a decir que un lanzamiento en dos mil veintiocho era más probable.",
+   "big": "2028",
+   "sub": "LA NUEVA META",
+   "bigAt": [
+    1,
+    0.3
+   ],
+   "pal": "ambar",
+   "fondo": "tierra"
+  },
+  {
+   "vis": "cara",
+   "say": "Para los que creen la teoría, esto es la prueba final: no vamos a Marte, regresamos. Pero la ciencia tiene otra respuesta. Y es todavía más extraña.",
+   "frase": "¿VOLVER\nA CASA?",
+   "pal": "rojo",
+   "mus": "foso",
+   "nivel": 0.7
+  },
+  {
+   "vis": "radar",
+   "say": "En mil novecientos ochenta y cuatro, en la Antártida, encontraron una piedra de casi dos kilos. Resultó ser un meteorito que vino de Marte. Y en mil novecientos noventa y seis, científicos de la NASA anunciaron algo que dio la vuelta al mundo: adentro había estructuras que parecían fósiles microscópicos.",
+   "big": "ALH84001",
+   "sub": "EL METEORITO DE MARTE",
+   "bigAt": [
+    1,
+    0.2
+   ],
+   "chips": [
+    "ANTÁRTIDA · 1984"
+   ]
+  },
+  {
+   "vis": "impacto",
+   "say": "Y su viaje parece de película. Hace unos dieciséis millones de años, un impacto en Marte arrancó esa roca y la lanzó al espacio. Viajó millones de años, y entró a la atmósfera de la Tierra hace unos trece mil años, para caer en el hielo de la Antártida.",
+   "big": "16 MILLONES",
+   "sub": "DE AÑOS VIAJANDO",
+   "tiembla": true,
+   "sfx": [
+    {
+     "k": "trueno",
+     "s": 0,
+     "at": 0.25,
+     "g": 0.9
+    }
+   ]
+  },
+  {
+   "vis": "cifra",
+   "say": "La idea de los fósiles sigue siendo polémica. Pero abrió una puerta: si las rocas de Marte pueden llegar a la Tierra, ¿qué más pudo venir en ellas?",
+   "big": "¿VIDA?",
+   "sub": "TODAVÍA EN DEBATE",
+   "bigAt": [
+    0,
+    0.2
+   ],
+   "pal": "violeta",
+   "fondo": "nada",
+   "disco": true
+  },
+  {
+   "vis": "impacto",
+   "say": "En dos mil trece, el químico Steven Benner presentó una idea que sacudió a muchos: que los ingredientes para que empezara la vida pudieron estar en Marte, no en la Tierra, y que la vida pudo llegar aquí dentro de un meteorito.",
+   "big": "2013",
+   "sub": "LA IDEA DE STEVEN BENNER",
+   "tiembla": true,
+   "sfx": [
+    {
+     "k": "trueno",
+     "s": 0,
+     "at": 0.5,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "vis": "cifra",
+   "say": "Su argumento: la Tierra joven estaba casi cubierta de agua, y el agua le hace daño a las primeras moléculas de la vida. Marte, en cambio, tenía tierra seca, y probablemente minerales con boro y una forma de molibdeno que ayudan a que esas moléculas se armen.",
+   "bigs": [
+    {
+     "s": 0,
+     "t": "TIERRA: AGUA",
+     "sub": "MALA PARA LAS PRIMERAS MOLÉCULAS"
+    },
+    {
+     "s": 1,
+     "t": "MARTE: BORO",
+     "sub": "Y MOLIBDENO, LOS INGREDIENTES"
+    }
+   ],
+   "pal": "rojo",
+   "fondo": "tierra",
+   "fuego": 20
+  },
+  {
+   "vis": "cara",
+   "say": "Si eso fuera cierto, no seríamos invasores que huyeron en naves. Seríamos algo más raro: descendientes de una chispa de vida que viajó en una roca, hace miles de millones de años. En palabras de Benner: quizá todos somos marcianos.",
+   "frase": "¿TODOS SOMOS\nMARCIANOS?",
+   "pal": "rojo",
+   "fraseAt": [
+    2,
+    0.0
+   ],
+   "mus": "mayor",
+   "nivel": 0.6
+  },
+  {
+   "vis": "pregunta",
+   "say": "En la parte dos vamos a abrir ese meteorito: qué encontraron exactamente, por qué los científicos siguen discutiendo, y qué tendría que pasar para probarlo.",
+   "frase": "PARTE 2:\nLA PRUEBA",
+   "mus": "foso",
+   "nivel": 0.6
+  },
+  {
+   "vis": "cierre",
+   "say": "Ahora dime tú: ¿crees que somos de aquí, o que venimos de Marte? Te leo en los comentarios. Si tienes un amigo que ama estos temas, compártele el video, y suscríbete. Feliz año nuevo, y nos vemos en la parte dos.",
+   "tipo": "cierre",
+   "chip": "¿Y SI…? · PARTE 1 DE 3",
+   "mus": "foso",
+   "nivel": 0.6
+  }
+ ],
+ "post": "¿Y si mañana cayera otro meteorito como el de Yucatán? Piloto de la serie «¿Y SI…?» de Impulso Real.",
+ "hashtags": [
+  "#YSi",
+  "#Apophis",
+  "#Chicxulub",
+  "#ImpulsoReal"
+ ],
+ "sources": [
+  "https://www.myjoyonline.com/humans-do-not-come-from-earth-expert-claims/",
+  "https://scienceblogs.com/pharyngula/2015/11/01/humans-are-not-from-earth",
+  "https://www.nasa.gov/news-release/nasa-mission-reveals-speed-of-solar-wind-stripping-martian-atmosphere",
+  "https://svs.gsfc.nasa.gov/14846",
+  "https://www.aip.org/inside-science/mars-atmosphere-blew-away-billions-of-years-ago",
+  "https://www.nhm.ac.uk/discover/news/2017/june/oldest-known-homo-sapiens-fossils-discovered-in-morocco.html",
+  "https://www.livescience.com/archaeology/human-evolution-facts-about-the-past-300-000-years-of-homo-sapiens",
+  "https://www.amnh.org/learn-teach/curriculum-collections/cosmic-horizons-book/fossil-microbes-mars",
+  "https://wikipedia.com/wiki/ALH84001",
+  "https://phys.org/news/2013-08-martians-theory-life-mars.pdf",
+  "https://www.nationalgeographic.com/science/article/130905-mars-origin-of-life-earth-panspermia-astrobiology",
+  "https://spacedaily.com/?p=767448",
+  "https://www.19fortyfive.com/2026/08/the-mars-launch-window-opens-in-november-2026-and-closes-about-a-month-later-the-next-one-is-in-2029/",
+  "https://wccftech.com/elon-musk-sours-on-starship-2026-mars-launch-says-2028-flight-is-more-likely/",
+  "https://dailytimes.com.pk/?p=610576",
+  "https://nssdc.gsfc.nasa.gov/planetary/text/mars_life.txt",
+  "https://corpora.tika.apache.org/base/docs/govdocs1/362/362749.html",
+  "https://www.space.com/22577-earth-life-from-mars-theory.html"
+ ],
+ "tts_respaldo": "edge",
+ "hook": [
+  "¿Y SI SOMOS",
+  "DE MARTE?"
+ ],
+ "voz": "Dylan Arony (ElevenLabs)",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/29b3e9fd63584d4c8b371c3cf279dd9b/content_generation/oyn52kNP5x8XGiAoDrvS/Ndawh1wamLvtje09aNYr/content.mp3?Expires=1798830000&KeyName=assets-cdn-key-1&Signature=PKwVDbteLZbv1JHjoTMy8zSMsn8="
+}

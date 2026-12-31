@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-31-ysi-short-marte01",
+ "formato": "vertical",
+ "plantilla": "ysi",
+ "marca": "impulso",
+ "serie": "Episodio completo en el canal",
+ "tts": "elevenlabs",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "pausaFrase": 0.2,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.2,
+ "cc": {
+  "parte uno": "Parte 1"
+ },
+ "scenes": [
+  {
+   "vis": "cifra",
+   "say": "Cada ser vivo de este planeta cumple una función. Menos uno. Nosotros.",
+   "fondo": "monte",
+   "pal": "rojo",
+   "disco": true,
+   "bigs": [
+    {
+     "s": 1,
+     "t": "MENOS UNO",
+     "sub": ""
+    },
+    {
+     "s": 2,
+     "t": "NOSOTROS",
+     "sub": ""
+    }
+   ],
+   "mus": "foso",
+   "nivel": 0.8
+  },
+  {
+   "vis": "cara",
+   "say": "Hay una teoría que dice que no somos de aquí. Que venimos de Marte, que nuestro planeta se secó, y que huimos.",
+   "frase": "¿INVASORES?",
+   "pal": "rojo"
+  },
+  {
+   "vis": "cifra",
+   "say": "Y Marte sí se secó. Pero hace miles de millones de años, cuando todavía no existía ningún humano.",
+   "bigs": [
+    {
+     "s": 0,
+     "t": "SE SECÓ",
+     "sub": "HACE MILES DE MILLONES DE AÑOS"
+    },
+    {
+     "s": 1,
+     "t": "NO CUADRA",
+     "sub": "NO EXISTÍAN HUMANOS"
+    }
+   ],
+   "pal": "ambar",
+   "fondo": "monte"
+  },
+  {
+   "vis": "cara",
+   "say": "Lo más raro es lo que dice la ciencia: quizá todos somos marcianos. La parte uno completa ya está en el canal.",
+   "frase": "¿TODOS SOMOS\nMARCIANOS?",
+   "pal": "violeta",
+   "mus": "mayor",
+   "nivel": 0.6
+  },
+  {
+   "vis": "cierre",
+   "tipo": "cierre",
+   "say": "Te leo en los comentarios.",
+   "chip": "¿Y SI…? · PARTE 1 DE 3"
+  }
+ ],
+ "post": "¿Y si mañana cayera otro meteorito como el de Yucatán? Piloto de la serie «¿Y SI…?» de Impulso Real.",
+ "hashtags": [
+  "#YSi",
+  "#Apophis",
+  "#Chicxulub",
+  "#ImpulsoReal"
+ ],
+ "sources": [
+  "https://science.nasa.gov/solar-system/asteroids/apophis-facts/",
+  "https://www.smithsonianmag.com/smart-news/in-2022-nasa-intentionally-slammed-a-spacecraft-into-an-asteroid-new-images-reveal-the-collision-created-a-stadium-size-crater-180989955/",
+  "https://www.livescience.com/space/asteroids/science-history-dart-humanitys-first-ever-asteroid-deflection-mission-punches-a-space-rock-in-the-face-sept-26-2022"
+ ],
+ "tts_respaldo": "edge",
+ "hook": [
+  "¿Y SI SOMOS",
+  "DE MARTE?"
+ ],
+ "titulo": [
+  "¿Y SI…? · PARTE 1",
+  "¿SOMOS DE MARTE?"
+ ],
+ "voz": "Dylan Arony (ElevenLabs)",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/29b3e9fd63584d4c8b371c3cf279dd9b/content_generation/Ewvb7YF6Py09ayMe82yF/LeCbVLnKkoU3Qc78wkM4/content.mp3?Expires=1798830000&KeyName=assets-cdn-key-1&Signature=YUiFDcND2_AvmmD8qcso5DhnHlk="
+}
