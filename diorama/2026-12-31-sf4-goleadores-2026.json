@@ -1,0 +1,237 @@
+{
+ "id": "2026-12-31-sf4-goleadores-2026",
+ "titulo": "SF 4.0 · Ni Messi ni Cristiano: Kane, el que más goles metió en 2026 (56); Mbappé 50, Haaland 48, Raphinha 44",
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "liga": "GOLEADORES 2026",
+ "colores": [
+  "#DC052D",
+  "#F2F1EB"
+ ],
+ "nota": "Verificado 31 dic 06:40. Año natural 2026, club + selección: Kane 56 goles en 57 partidos, 1.º (ballondor.com 30 dic + Footmundo 30 dic con datos de Transfermarkt); 41 con el Bayern (Football365 26 dic + Footmundo). Mbappé 50 (ballondor + Footmundo), 38 con el Real Madrid (Football365 + Footmundo) y 12 con Francia (Footmundo; 50-38). Haaland 48 (ballondor + Footmundo; partidos no coinciden 64/65, no se usan). Raphinha 44 (ballondor + Footmundo), 43 con el Barça (Football365 + Footmundo). Messi 41 (ballondor, Footmundo, 442, WST). Cristiano 35 (ballondor, WST, Bolavip), a 8 de los 1,000 (WST, Diário do Pará). No se dice que sean los 6 primeros: ballondor pone a Mbappé 4.º, Haaland 5.º, Raphinha 7.º y Messi 8.º (no se usan los lugares 2, 3 y 6 porque no se leyeron). Asistencias: Messi 21 (442 + WST), Cristiano 3 (WST + Bolavip).",
+ "scenes": [
+  {
+   "say": "Ni Messi ni Cristiano: el que más goles metió en dos mil veintiséis fue Harry Kane.",
+   "mus": "deportivo",
+   "resalta": [
+    "kane",
+    "messi",
+    "cristiano"
+   ],
+   "chip": {
+    "t": "GOLEADORES DEL AÑO",
+    "r": 0
+   },
+   "graf": [
+    {
+     "k": "titular",
+     "t": "NI MESSI\nNI CRISTIANO",
+     "hl": [
+      1
+     ],
+     "sub": "EL QUE MÁS GOLES METIÓ EN 2026: HARRY KANE",
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "golpes": [
+    {
+     "r": 0.05
+    }
+   ],
+   "fuente": "Ballon d'Or · Footmundo"
+  },
+  {
+   "say": "Cincuenta y seis goles en cincuenta y siete partidos: cuarenta y uno con el Bayern, y el resto con Inglaterra.",
+   "mus": "deportivo",
+   "resalta": [
+    "cincuenta",
+    "seis",
+    "bayern"
+   ],
+   "colores": [
+    "#DC052D",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "dato",
+     "n": "56",
+     "l": "GOLES DE KANE EN 2026\nEN 57 PARTIDOS",
+     "cuenta": true,
+     "s": 0,
+     "at": 0.05
+    }
+   ],
+   "fuente": "Ballon d'Or · Footmundo"
+  },
+  {
+   "say": "Kylian Mbappé metió cincuenta: treinta y ocho con el Real Madrid y doce con Francia.",
+   "mus": "deportivo",
+   "resalta": [
+    "mbappé",
+    "cincuenta",
+    "madrid"
+   ],
+   "colores": [
+    "#F2F1EB",
+    "#1E4FB0"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "MBAPPÉ · 2026",
+     "items": [
+      {
+       "a": "50",
+       "t": "GOLES EN TOTAL"
+      },
+      {
+       "a": "38",
+       "t": "CON EL REAL MADRID"
+      },
+      {
+       "a": "12",
+       "t": "CON FRANCIA"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Football365 · Footmundo"
+  },
+  {
+   "say": "Haaland, cuarenta y ocho. Raphinha, cuarenta y cuatro… cuarenta y tres con el Barça.",
+   "mus": "deportivo",
+   "resalta": [
+    "haaland",
+    "raphinha",
+    "barça"
+   ],
+   "colores": [
+    "#6CABDD",
+    "#A50044"
+   ],
+   "graf": [
+    {
+     "k": "barras",
+     "titulo": "GOLES EN 2026",
+     "items": [
+      {
+       "t": "KANE",
+       "v": 56,
+       "c": "#DC052D"
+      },
+      {
+       "t": "MBAPPÉ",
+       "v": 50,
+       "c": "#FEBE10"
+      },
+      {
+       "t": "HAALAND",
+       "v": 48,
+       "c": "#6CABDD"
+      },
+      {
+       "t": "RAPHINHA",
+       "v": 44,
+       "c": "#A50044"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Ballon d'Or · Footmundo"
+  },
+  {
+   "say": "¿Y los de siempre? Messi cerró con cuarenta y uno… y Cristiano con treinta y cinco, a ocho de los mil.",
+   "mus": "deportivo",
+   "resalta": [
+    "messi",
+    "cristiano",
+    "mil"
+   ],
+   "colores": [
+    "#F7B5CD",
+    "#F5D000"
+   ],
+   "graf": [
+    {
+     "k": "versus",
+     "l": {
+      "t": "MESSI",
+      "c": "#F7B5CD"
+     },
+     "r": {
+      "t": "CRISTIANO",
+      "c": "#F5D000"
+     },
+     "filas": [
+      {
+       "label": "GOLES EN 2026",
+       "l": "41",
+       "r": "35",
+       "mejor": "l"
+      },
+      {
+       "label": "ASISTENCIAS EN 2026",
+       "l": "21",
+       "r": "3",
+       "mejor": "l"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Ballon d'Or · WST"
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Quién fue el mejor goleador del año: Kane o Mbappé?",
+   "mus": "deportivo",
+   "q": [
+    "¿QUIÉN FUE EL MEJOR",
+    "GOLEADOR DE 2026?"
+   ],
+   "opts": [
+    "KANE · 56",
+    "MBAPPÉ · 50"
+   ]
+  }
+ ],
+ "post": "Ni Messi ni Cristiano: el que más goles metió en 2026 fue Harry Kane 👇\n\n⚽ Kane: 56 goles en 57 partidos (41 con el Bayern)\n⚽ Mbappé: 50 (38 con el Real Madrid y 12 con Francia)\n⚽ Haaland: 48\n⚽ Raphinha: 44 (43 con el Barça)\n⚽ Messi: 41\n⚽ Cristiano: 35, a 8 de los 1,000\n\nGoles de club y selección en el año natural.\n\n¿Quién fue el mejor goleador de 2026: Kane o Mbappé?",
+ "hashtags": [
+  "#Mbappe",
+  "#Haaland",
+  "#Messi",
+  "#CristianoRonaldo"
+ ],
+ "redes_textos": {
+  "tiktok": "Ni Messi ni Cristiano: el goleador de 2026 fue Kane con 56. Mbappé 50, Haaland 48, Raphinha 44, Messi 41, Cristiano 35 ⚽ ¿Quién fue el mejor? #futbol #mbappe #haaland #messi #cristianoronaldo",
+  "youtube": {
+   "titulo": "Ni Messi ni Cristiano: el máximo goleador de 2026 #Shorts",
+   "descripcion": "Kane 56, Mbappé 50, Haaland 48, Raphinha 44, Messi 41 y Cristiano 35: los goles de 2026 (club y selección).\n#Mbappe #Haaland"
+  }
+ },
+ "sources": [
+  "https://ballondor.com/news/posts/kane-mbappe-messi-or-cristiano-who-was-the-top-goalscorer-in-2026",
+  "https://footmundo.co.uk/top-scorers-2026-club-and-country-harry-kane-mbappe-haaland/",
+  "https://www.football365.com/news/top-scorers-2026-mbappe-haaland-kane",
+  "https://worldsoccertalk.com/news/cristiano-ronaldos-numbers-in-2026-goals-and-assists-for-al-nassr-and-portugal-this-year/",
+  "https://bolavip.com/en/soccer/cristiano-ronaldos-2026-goals-best-and-worst-moments-with-portugal-and-al-nassr",
+  "https://worldsoccertalk.com/news/lionel-messi-closes-2026-with-41-goals-despite-inter-miamis-mls-heartbreak-when-will-he-play-again/"
+ ]
+}

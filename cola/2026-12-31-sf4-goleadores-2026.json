@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-31-sf4-goleadores-2026",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-31-sf4-goleadores-2026.json",
+ "hora": "2026-12-31 14:00",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · video corto deportivo (tema mesa)",
+ "serie": "Actualidad",
+ "tema": "Ni Messi ni Cristiano: Kane, máximo goleador de 2026 (56); Mbappé 50, Haaland 48, Raphinha 44, Messi 41, Cristiano 35",
+ "objetivo": "alcance",
+ "calidad": {"total": 88, "gancho": 18, "actualidad": 16, "exactitud": 15, "valor_informativo": 14, "conversacion": 9, "visual": 9, "monetizable": 7},
+ "costo": "$0"
+}
