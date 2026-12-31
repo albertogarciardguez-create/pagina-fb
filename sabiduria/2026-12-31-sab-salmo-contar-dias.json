@@ -1,0 +1,51 @@
+{
+ "serie": "Sabiduría en 15 segundos",
+ "voz": "jorge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "cola": 2.4,
+ "edge_rate": "+2%",
+ "id": "2026-12-31-sab-salmo-contar-dias",
+ "estilo": "biblia",
+ "categoria": "Sabiduría bíblica",
+ "vis": "camino",
+ "escena": "desierto",
+ "clave": "sabiduría.",
+ "accion": "contar",
+ "etiqueta": "LA BIBLIA · SALMOS",
+ "referencia": "SALMO 90, 12 · REINA-VALERA 1909",
+ "gancho_voz": "¿Qué hiciste con los días del año?",
+ "frase": "Enséñanos de tal modo á contar nuestros días, que traigamos al corazón sabiduría.",
+ "resaltar": [
+  "días",
+  "año?",
+  "contar",
+  "corazón",
+  "sabiduría."
+ ],
+ "autor": "Salmo 90, 12",
+ "obra": "Reina-Valera 1909",
+ "fuente": {
+  "cita": "Salmos 90:12, Reina-Valera 1909 (dominio público): «Enséñanos de tal modo á contar nuestros días, que traigamos al corazón sabiduría.»",
+  "urls": [
+   "https://blueletterbible.org/rvr09/psa/90",
+   "https://bibliaparalela.com/psalms/90-12.htm"
+  ]
+ },
+ "post": "¿Qué hiciste con los días del año?\n\n«Enséñanos de tal modo á contar nuestros días, que traigamos al corazón sabiduría.» (Salmo 90:12, Reina-Valera 1909)\n\nEl último día del año es buen momento para contar los días sin culpa: no para lamentar los que se fueron, sino para aprender de ellos y vivir mejor los que vienen.\n\n¿Qué aprendiste este año que quieres llevarte al próximo?",
+ "hashtags": [
+  "#ImpulsoReal",
+  "#SabiduriaDiaria",
+  "#Fe",
+  "#Biblia",
+  "#FinDeAño"
+ ],
+ "redes_textos": {
+  "tiktok": "«Enséñanos de tal modo á contar nuestros días, que traigamos al corazón sabiduría.» — Salmo 90:12. ¿Qué aprendiste este año que quieres llevarte al próximo? #Fe #Biblia #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "Salmo 90:12: enséñanos a contar nuestros días #Shorts",
+   "descripcion": "Salmo 90:12, Reina-Valera 1909 (dominio público). Voz generada con IA.\n\n#Fe #Biblia #SabiduriaDiaria"
+  }
+ },
+ "cierre": "«que traigamos al\ncorazón sabiduría»"
+}

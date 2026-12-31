@@ -1,0 +1,61 @@
+{
+ "serie": "Sabiduría en 15 segundos",
+ "voz": "jorge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "cola": 3.0,
+ "edge_rate": "+6%",
+ "id": "2026-12-31-sab-tennyson-campanas",
+ "estilo": "hud",
+ "categoria": "Reflexión de vida · año nuevo",
+ "vis": "campana",
+ "clave": "verdadero.",
+ "etiquetas": [
+  "LO VIEJO",
+  "LO NUEVO"
+ ],
+ "hud": {
+  "tr": "SABIDURÍA 018",
+  "bl": "REFLEXIÓN DE VIDA"
+ },
+ "gancho": {
+  "kicker": "TENNYSON · 1850",
+  "titulo": "¿Qué dejas ir?",
+  "sub": "el año ya se va"
+ },
+ "gancho_voz": "¿Qué vas a dejar ir con este año?",
+ "frase": "Despidan lo viejo, campanas, anuncien lo nuevo. El año se va: déjenlo ir. Despidan lo falso, anuncien lo verdadero.",
+ "resaltar": [
+  "ir",
+  "viejo,",
+  "nuevo.",
+  "déjenlo",
+  "verdadero."
+ ],
+ "autor": "Alfred Tennyson",
+ "obra": "In Memoriam CVI · traducción libre",
+ "fuente": {
+  "cita": "Alfred Tennyson, In Memoriam A. H. H. (1850), canto CVI: «Ring out the old, ring in the new, / Ring, happy bells, across the snow: / The year is going, let him go; / Ring out the false, ring in the true.» Traducción libre al español.",
+  "urls": [
+   "https://poets.org/poem/memoriam-ring-out-wild-bells",
+   "https://en.wikisource.org/wiki/Ring_Out,_Wild_Bells"
+  ]
+ },
+ "post": "Despidan lo viejo, campanas, anuncien lo nuevo. El año se va: déjenlo ir. Despidan lo falso, anuncien lo verdadero.\n\nAlfred Tennyson lo escribió en «In Memoriam» (1850), pensando en las campanas de fin de año. No todo lo que cargamos merece cruzar la medianoche con nosotros.\n\n¿Qué vas a dejar ir con este año?",
+ "hashtags": [
+  "#ImpulsoReal",
+  "#SabiduriaDiaria",
+  "#AñoNuevo",
+  "#Tennyson"
+ ],
+ "redes_textos": {
+  "tiktok": "«El año se va: déjenlo ir. Despidan lo falso, anuncien lo verdadero.» — Alfred Tennyson, In Memoriam CVI (1850). ¿Qué vas a dejar ir con este año? #AñoNuevo #Tennyson #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "Tennyson: el año se va, déjalo ir #Shorts",
+   "descripcion": "Alfred Tennyson, In Memoriam A. H. H. (1850), canto CVI «Ring out, wild bells» (traducción libre). Voz generada con IA.\n\n#AñoNuevo #Tennyson #SabiduriaDiaria"
+  }
+ },
+ "tam": 72,
+ "vis_y": 1500,
+ "sub_y": 1650
+}

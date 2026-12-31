@@ -140,6 +140,22 @@ const VIS = {
     const lb = ease((t - tq) / .5); if (lb > 0) { g.globalAlpha = lb; tx('TÚ', 300, y + 60, '500 26px MO', C.tenue, 'center', 4);
       g.globalAlpha = lb * (1 - re); tx((S.etiquetas || [])[0] || 'LO QUE IMAGINAS', cx, y + 60, '500 26px MO', C.tenue, 'center', 4);
       g.globalAlpha = re; tx((S.etiquetas || [])[1] || 'LO QUE ES', cx, y + 60, '500 26px MO', C.acento, 'center', 4); g.globalAlpha = 1; } },
+  // campana: cuelga de una viga y repica (ondas de sonido); con la palabra clave se enciende naranja; «LO VIEJO» se tacha y aparece «LO NUEVO» (`etiquetas` [izq, der]: fin de año, dejar ir, comenzar)
+  campana(t) { const y = S.vis_y || 1380, a = ease(t / .6), re = ease((t - at(S.clave || '') + .1) / .6), py = y - 380;
+    const vi = new Path2D(); vi.moveTo(330, py); vi.lineTo(750, py); vi.moveTo(380, py); vi.lineTo(380, y + 20); vi.moveTo(700, py); vi.lineTo(700, y + 20); traza(vi, 1400, a, C.tenue, 4);
+    const ang = Math.sin(t * 3.4) * lerp(.26, .14, re) * ease((t - .2) / .5), col = re > .5 ? C.acento : C.linea;
+    g.save(); g.translate(540, py); g.rotate(ang);
+    const b = new Path2D(); b.moveTo(0, 0); b.lineTo(0, 28); b.moveTo(-32, 30); b.lineTo(32, 30); b.bezierCurveTo(98, 40, 88, 175, 145, 245); b.lineTo(-145, 245); b.bezierCurveTo(-88, 175, -98, 40, -32, 30);
+    if (re > 0) { g.globalAlpha = .22 * re; g.fillStyle = C.acento; g.fill(b); g.globalAlpha = 1; }
+    traza(b, 1200, ease((t - .1) / .7), col, 6);
+    const cb = ease((t - .5) / .3); if (cb > 0) { g.save(); g.rotate(-ang * 1.6); g.globalAlpha = cb; g.strokeStyle = col; g.lineWidth = 4; g.beginPath(); g.moveTo(0, 30); g.lineTo(0, 248); g.stroke(); g.fillStyle = C.acento; g.beginPath(); g.arc(0, 262, 17, 0, 6.283); g.fill(); g.restore(); }
+    g.restore();
+    const cy = py + 150; for (let k = 0; k < 3; k++) { const ph = (t * .9 + k / 3) % 1, r = 190 + ph * 150, op = (1 - ph) * ease((t - .6) / .4);
+      if (op > 0) { g.save(); g.globalAlpha = op * (.55 + .45 * re); g.strokeStyle = re > .5 ? C.acento : C.tenue; g.lineWidth = 4; g.lineCap = 'round'; g.beginPath(); g.arc(540, cy, r, -.45, .45); g.stroke(); g.beginPath(); g.arc(540, cy, r, Math.PI - .45, Math.PI + .45); g.stroke(); g.restore(); } }
+    const lb = ease((t - tq) / .5); if (lb > 0) { const e0 = (S.etiquetas || [])[0] || 'LO VIEJO', yl = y + 80; g.globalAlpha = lb * (1 - .5 * re); tx(e0, 300, yl, '500 26px MO', C.tenue, 'center', 4);
+      if (re > 0) { g.font = '500 26px MO'; g.letterSpacing = '4px'; const w = g.measureText(e0).width; g.letterSpacing = '0px'; g.strokeStyle = C.tenue; g.lineWidth = 3; g.beginPath(); g.moveTo(300 - w / 2 - 6, yl); g.lineTo(300 - w / 2 - 6 + (w + 12) * re, yl); g.stroke(); }
+      g.globalAlpha = 1; }
+    if (re > 0) { g.globalAlpha = re; tx((S.etiquetas || [])[1] || 'LO NUEVO', 780, y + 80, '500 26px MO', C.acento, 'center', 4); g.globalAlpha = 1; } },
   // Josué con su bastón frente a montañas; el sol abre sus rayos cuando se dice «contigo»
   camino(t) { const y = S.vis_y || 980, k = 1.15, sol = ease((t - at(S.clave || 'contigo') + .3) / .8);
     g.save(); g.translate(540, y); g.scale(k, k);
