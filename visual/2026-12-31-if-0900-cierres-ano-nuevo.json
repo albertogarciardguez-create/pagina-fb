@@ -1,0 +1,58 @@
+{
+ "id": "2026-12-31-if-0900-cierres-ano-nuevo",
+ "plantilla": "servicio",
+ "segmento": "09:00 Frontera al Día",
+ "seccion": "Frontera al Día",
+ "lugar": "Ciudad Juárez",
+ "titulo": "Oficinas municipales cierran hoy; <em>Juárez Bus</em> opera hasta las 8 p. m.",
+ "bajada": "Horarios de Año Nuevo anunciados por el Municipio y Juárez Bus.",
+ "indicadores": [
+  {
+   "t": "Oficinas municipales · 31 dic y 1 ene",
+   "v": "Cerradas"
+  },
+  {
+   "t": "Atención al público · lunes 4 ene",
+   "v": "8:00 a. m."
+  },
+  {
+   "t": "Juárez Bus BRT-1, 2 y 3 · hoy",
+   "v": "Hasta 8 p. m.",
+   "color": "rojo"
+  },
+  {
+   "t": "Juárez Bus · 1 de enero",
+   "v": "6 a. m.–8 p. m."
+  },
+  {
+   "t": "Policía, Bomberos, Rescate y PC",
+   "v": "Operan",
+   "color": "verde"
+  }
+ ],
+ "actualizado": "31 dic, 6:20",
+ "fuente": "Fuentes: ADN · Juárez Hoy · La Opción",
+ "post": "Oficinas municipales cierran hoy; Juárez Bus opera hasta las 8 p. m.\n\nLas oficinas administrativas del Gobierno Municipal de Juárez están cerradas hoy, jueves 31 de diciembre, y mañana, viernes 1 de enero, por Año Nuevo. La atención al público se reanuda el lunes 4 de enero de 2027 a partir de las 8:00 de la mañana, informó el Municipio.\n\nSiguen trabajando la Secretaría de Seguridad Pública Municipal, Protección Civil, Bomberos, Rescate y Seguridad Vial.\n\nJuárez Bus: hoy las rutas BRT-1, BRT-2 y BRT-3 terminan operaciones a las 8:00 de la noche (las primeras salidas fueron desde las 4:27 a. m.). Mañana, 1 de enero, todas las rutas operan de 6:00 de la mañana a 8:00 de la noche.\n\nSi te mueves en Juárez Bus para ir a una cena de fin de año, planea cómo vas a regresar después de las 8 p. m.\n\nFuentes:\nADN, cierre de oficinas municipales (29 dic): https://www.adiario.mx/estado/juarez/cerraran-oficinas-municipales-de-juarez-el-31-de-diciembre-y-1-de-enero/\nJuárez Hoy, cierre de oficinas municipales (18 dic): https://juarezhoy.com.mx/no-habra-servicio-en-oficinas-municipales-el-24-y-25-de-diciembre-ni-el-31-y-1-de-enero/\nLa Opción, horarios de Juárez Bus (23 dic): https://laopcion.com.mx/juarez/ajustara-juarez-bus-horarios-de-servicio-por-fiestas-decembrinas-20261223-536149.html\nSegundo a Segundo, horarios de Juárez Bus (23 dic): https://segundoasegundo.com/juarez-bus-ajusta-horarios-por-fiestas-decembrinas/",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#CiudadJuárez",
+  "#JuárezBus",
+  "#AñoNuevo"
+ ],
+ "sources": [
+  "https://www.adiario.mx/estado/juarez/cerraran-oficinas-municipales-de-juarez-el-31-de-diciembre-y-1-de-enero/",
+  "https://juarezhoy.com.mx/no-habra-servicio-en-oficinas-municipales-el-24-y-25-de-diciembre-ni-el-31-y-1-de-enero/",
+  "https://laopcion.com.mx/juarez/ajustara-juarez-bus-horarios-de-servicio-por-fiestas-decembrinas-20261223-536149.html",
+  "https://segundoasegundo.com/juarez-bus-ajusta-horarios-por-fiestas-decembrinas/"
+ ],
+ "puntaje": {
+  "veracidad": 24,
+  "diseno": 17,
+  "originalidad": 12,
+  "relevancia": 15,
+  "titular": 9,
+  "interaccion": 7,
+  "marca": 5,
+  "total": 89
+ }
+}
