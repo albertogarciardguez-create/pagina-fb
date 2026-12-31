@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-31-if-0700-clima",
+ "plantilla": "clima",
+ "segmento": "07:00 El Clima de Hoy",
+ "seccion": "El Clima de Hoy",
+ "lugar": "Juárez–El Paso",
+ "clima": {
+  "cielo": "amanecer",
+  "etiqueta": "Jueves 31 de diciembre · pronóstico",
+  "ciudad": "Ciudad Juárez",
+  "temp": 20,
+  "estado": "Máxima de hoy · nubes y claros",
+  "max": 20,
+  "min": 5,
+  "f": true,
+  "alerta": {
+   "titulo": "Aviso preventivo",
+   "t": "Por bajas temperaturas; hoy es su último día (29 al 31 dic).",
+   "fuente": "Protección Civil Municipal de Juárez"
+  }
+ },
+ "titulo": "Fin de año con <em>20 °C</em> de máxima y 5 °C al amanecer",
+ "fuente": "Fuentes: Meteored · Climaya · PC Juárez",
+ "actualizado": "31 dic · 6:05 a. m.",
+ "post": "Fin de año con 20 °C de máxima y 5 °C al amanecer\n\nPara hoy, jueves 31 de diciembre, los pronósticos de Meteored y Climaya coinciden para Ciudad Juárez: mínima de 5 °C y máxima de 20 °C, sin lluvia. Meteored prevé nubes y claros y viento flojo del suroeste. Es un pronóstico: la temperatura real puede variar unos grados.\n\nHoy es el último día del aviso preventivo por bajas temperaturas que Protección Civil Municipal emitió para el 29, 30 y 31 de diciembre. La noche de Año Nuevo será fría: abrígate si vas a estar afuera, usa calentones con seguridad, ventila la casa y no uses anafres ni braseros en espacios cerrados por el riesgo de intoxicación por monóxido de carbono.\n\n¿Vas a recibir el Año Nuevo en casa o afuera?\n\nFuentes:\nMeteored, pronóstico para Juárez: https://www.meteored.mx/clima_Juarez-America+Norte-Mexico-Chihuahua--1-70041.html\nClimaya, pronóstico para Ciudad Juárez: https://climaya.com/mexico/ciudad-juarez\nProtección Civil Municipal, vía Notiregión (29 dic): https://www.notiregion.com/2026/12/29/emite-proteccion-civil-aviso-preventivo-por-bajas-temperaturas-en-ciudad-juarez-2/",
+ "hashtags": ["#ImpulsoFronterizo", "#ClimaJuárez", "#CiudadJuárez", "#AñoNuevo"],
+ "sources": [
+  "https://www.meteored.mx/clima_Juarez-America+Norte-Mexico-Chihuahua--1-70041.html",
+  "https://climaya.com/mexico/ciudad-juarez",
+  "https://www.notiregion.com/2026/12/29/emite-proteccion-civil-aviso-preventivo-por-bajas-temperaturas-en-ciudad-juarez-2/"
+ ],
+ "puntaje": {"veracidad": 21, "diseno": 17, "originalidad": 12, "relevancia": 15, "titular": 9, "interaccion": 7, "marca": 5, "total": 86}
+}
