@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-31-sf4-0700-tabla-premier-cierre",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-31-sf4-0700-tabla-premier-cierre.json",
+ "hora": "2026-12-31 07:00",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen tabla",
+ "serie": "Agenda",
+ "tema": "Así cierra 2026 la Premier: Arsenal 41, City 35, Brighton 34, Liverpool 33 (hoy no hay partidos de los 8 temas)",
+ "objetivo": "alcance",
+ "calidad": {"total": 86, "gancho": 17, "actualidad": 17, "exactitud": 15, "valor_informativo": 14, "conversacion": 8, "visual": 9, "monetizable": 6},
+ "costo": "$0"
+}

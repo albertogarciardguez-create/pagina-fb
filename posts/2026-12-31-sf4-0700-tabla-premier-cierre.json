@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-31-sf4-0700-tabla-premier-cierre",
+ "plantilla": "tabla",
+ "liga": "PREMIER LEAGUE",
+ "etiqueta": "ASÍ CIERRA 2026",
+ "titulo": "EL ARSENAL TERMINA EL AÑO LÍDER",
+ "filas": [
+  {"pos": 1, "t": "ARSENAL", "pj": 18, "pts": 41, "c": "#EF0107", "hl": true},
+  {"pos": 2, "t": "MANCHESTER CITY", "pj": 18, "pts": 35, "c": "#6CABDD"},
+  {"pos": 3, "t": "BRIGHTON", "pj": 18, "pts": 34, "c": "#0057B8"},
+  {"pos": 4, "t": "LIVERPOOL", "pj": 18, "pts": 33, "c": "#C8102E"},
+  {"pos": 5, "t": "LEEDS", "pj": 18, "pts": 30, "c": "#FFCD00"},
+  {"pos": 6, "t": "BRENTFORD", "pj": 18, "pts": 29, "c": "#E30613"},
+  {"pos": 7, "t": "CHELSEA", "pj": 18, "pts": 29, "c": "#034694"},
+  {"pos": 8, "t": "ASTON VILLA", "pj": 18, "pts": 28, "c": "#670E36"},
+  {"pos": 9, "t": "NEWCASTLE", "pj": 18, "pts": 26, "c": "#F2F1EB"},
+  {"pos": 10, "t": "BOURNEMOUTH", "pj": 18, "pts": 26, "c": "#DA291C"}
+ ],
+ "pie_tabla": "Man United, 15.º con 17 · Vuelve el sáb 2 de enero",
+ "fuente": "Fuentes: Sky Sports · Football Web Pages",
+ "actualizado": "31 dic · 6:30 a. m.",
+ "post": "📊 Así cierra 2026 la Premier League: el Arsenal termina el año líder con 41 puntos, 6 más que el City (35).\n\n1. Arsenal 41\n2. Man City 35\n3. Brighton 34\n4. Liverpool 33\n5. Leeds 30\n6. Brentford 29\n7. Chelsea 29\n8. Aston Villa 28\n9. Newcastle 26\n10. Bournemouth 26\n\nTodos con 18 partidos. El Man United cierra el año 15.º con 17. Hoy no hay Premier; vuelve el sábado 2 de enero (Arsenal vs Ipswich, 8:00 a. m. de Cd. Juárez).\n\n¿Alguien le quita la Premier al Arsenal en 2027?",
+ "hashtags": ["#PremierLeague", "#Arsenal", "#ManCity", "#Liverpool"],
+ "sources": [
+  "https://www.skysports.com/premier-league-table",
+  "https://www.footballwebpages.co.uk/premier-league/20261230"
+ ]
+}
