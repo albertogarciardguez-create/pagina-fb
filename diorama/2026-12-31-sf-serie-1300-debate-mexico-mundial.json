@@ -1,0 +1,223 @@
+{
+ "id": "2026-12-31-sf-serie-1300-debate-mexico-mundial",
+ "titulo": "SF Series · El Debate: el Mundial 2026 de México, ¿fracaso o paso adelante?",
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "liga": "EL DEBATE DE SEÑOR FÚTBOL",
+ "colores": [
+  "#006847",
+  "#C4F52B"
+ ],
+ "nota": "Verificado 31 dic 07:25. Grupo 2-0 Sudáfrica, 1-0 Corea del Sur, 3-0 Rep. Checa; dieciseisavos 2-0 Ecuador; octavos 2-3 Inglaterra en el Estadio Azteca (La Silla Rota + Yahoo + 365Scores + Expansión + KPBS). 5 partidos, el quinto fue octavos por el formato de 48 (Expansión + 365Scores). 10 goles (La Silla Rota + Yahoo). 4 partidos sin recibir gol (La Silla Rota + ESPN; sale de los marcadores). Quiñones 4 goles en el Mundial (ESPN + La Silla Rota + Expansión + 365Scores). Cuartos solo en 1970 y 1986, como anfitrión (Expansión + KPBS); no supera octavos desde 1986 (La Silla Rota). No usado: «récord de goles superando a 1986» (La Silla Rota; en 1986 México hizo 6, no 8), goleadores de Inglaterra y fecha exacta (una fuente o no coinciden).",
+ "scenes": [
+  {
+   "say": "México por fin jugó el quinto partido… y aun así se quedó en octavos. ¿Fracaso o paso adelante?",
+   "mus": "deportivo",
+   "resalta": [
+    "quinto",
+    "octavos"
+   ],
+   "chip": {
+    "t": "EL DEBATE",
+    "r": 0
+   },
+   "graf": [
+    {
+     "k": "titular",
+     "t": "MÉXICO 2026:\n¿FRACASO O\nPASO ADELANTE?",
+     "hl": [
+      2
+     ],
+     "sub": "EL MUNDIAL EN CASA · 5 PARTIDOS",
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "golpes": [
+    {
+     "r": 0.05
+    }
+   ],
+   "fuente": "Fuente: Expansión"
+  },
+  {
+   "say": "Con cuarenta y ocho selecciones, el quinto partido fue octavos… e Inglaterra ganó tres a dos en el Azteca.",
+   "mus": "deportivo",
+   "resalta": [
+    "octavos",
+    "Inglaterra"
+   ],
+   "colores": [
+    "#006847",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "marcador",
+     "local": "MÉXICO",
+     "visita": "INGLATERRA",
+     "cl": "#006847",
+     "cv": "#F2F1EB",
+     "gl": 2,
+     "gv": 3,
+     "min": "OCTAVOS · FINAL",
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "golpes": [
+    {
+     "s": 1,
+     "at": 0.6
+    }
+   ],
+   "fuente": "Fuente: 365Scores"
+  },
+  {
+   "say": "Opción A: fracaso. Era en casa… y otra vez sin cuartos. La última vez fue en mil novecientos ochenta y seis.",
+   "mus": "deportivo",
+   "resalta": [
+    "fracaso",
+    "cuartos"
+   ],
+   "colores": [
+    "#CE1126",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "A · FRACASO",
+     "items": [
+      {
+       "a": "2-3",
+       "t": "ANTE INGLATERRA, EN CASA",
+       "c": "#CE1126"
+      },
+      {
+       "a": "1986",
+       "t": "ÚLTIMA VEZ EN CUARTOS",
+       "c": "#CE1126"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuente: Expansión"
+  },
+  {
+   "say": "Opción B: paso adelante. Cuatro triunfos en cinco partidos, diez goles… y cuatro seguidos sin recibir gol.",
+   "mus": "deportivo",
+   "resalta": [
+    "adelante",
+    "diez"
+   ],
+   "colores": [
+    "#006847",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "B · PASO ADELANTE",
+     "items": [
+      {
+       "a": "4",
+       "t": "TRIUNFOS EN 5 PARTIDOS",
+       "c": "#006847"
+      },
+      {
+       "a": "10",
+       "t": "GOLES A FAVOR",
+       "c": "#006847"
+      },
+      {
+       "a": "4",
+       "t": "SEGUIDOS SIN RECIBIR GOL",
+       "c": "#006847"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuente: Yahoo"
+  },
+  {
+   "say": "Y Julián Quiñones fue el goleador del Tri, con cuatro.",
+   "mus": "deportivo",
+   "resalta": [
+    "Quiñones",
+    "cuatro"
+   ],
+   "colores": [
+    "#006847",
+    "#C4F52B"
+   ],
+   "graf": [
+    {
+     "k": "dato",
+     "n": "4",
+     "l": "GOLES DE QUIÑONES\nEN EL MUNDIAL",
+     "cuenta": true,
+     "c": "#C4F52B",
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.4
+    }
+   ],
+   "fuente": "Fuente: ESPN"
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿El Mundial de México fue un fracaso… o un paso adelante? ¡Te leo en los comentarios!",
+   "mus": "deportivo",
+   "q": [
+    "¿FRACASO O",
+    "PASO ADELANTE?"
+   ],
+   "opts": [
+    "FRACASO",
+    "PASO ADELANTE"
+   ]
+  }
+ ],
+ "post": "El Debate de Señor Fútbol 🔥 México por fin jugó el quinto partido… y aun así se quedó en octavos.\n\nCon el Mundial de 48 selecciones, el quinto partido fue octavos: Inglaterra ganó 3-2 en el Azteca.\n\nA) Fracaso: en casa y otra vez sin cuartos. Solo los ha jugado como anfitrión (1970 y 1986).\nB) Paso adelante: 4 triunfos en 5 partidos, 10 goles y 4 seguidos sin recibir gol. Quiñones, goleador del Tri con 4.\n\n¿A o B? Te leo 👇",
+ "hashtags": [
+  "#SelecciónMexicana",
+  "#ElTri",
+  "#Mundial2026",
+  "#Quiñones"
+ ],
+ "redes_textos": {
+  "tiktok": "México por fin jugó el quinto partido… y se quedó en octavos. ¿Fracaso o paso adelante? 🔥 #seleccionmexicana #eltri #mundial2026 #futbolmexicano",
+  "youtube": {
+   "titulo": "México en el Mundial 2026: ¿fracaso o paso adelante? #Shorts",
+   "descripcion": "4 triunfos, 10 goles y fuera en octavos ante Inglaterra (2-3). ¿Tú qué dices?\n#ElTri #Mundial2026"
+  }
+ },
+ "sources": [
+  "https://lasillarota.com/deportes/2026/12/26/mexico-en-el-mundial-2026-records-goles-y-otra-eliminacion-543202.html",
+  "https://es-us.noticias.yahoo.com/mundial-2026-posici%C3%B3n-final-selecci%C3%B3n-124944221.html",
+  "https://www.365scores.com/es/news/mexico-seleccion-estadisticas-2026-datos/",
+  "https://expansion.mx/tendencias/2026/07/06/cuantos-partidos-jugo-mexico-mundial-2026",
+  "https://www.kpbs.org/news/2026/07/06/mexico-naufraga-en-el-mundial-otra-vez-antes-de-cuartos-al-caer-ante-inglaterra-en-el-azteca",
+  "https://www.espn.com.mx/futbol/selecciones/nota/_/id/17531537/mexico-como-fue-el-2026-javier-aguirre-rafa-marquez"
+ ]
+}

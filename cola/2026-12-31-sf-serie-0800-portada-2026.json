@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-31-sf-serie-0800-portada-2026",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-31-sf-serie-0800-portada-2026.json",
+ "hora": "2026-12-31 08:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF Series · La portada del día (imagen)",
+ "serie": "La portada del día",
+ "tema": "La portada del 2026: España campeona del mundo; PSG bicampeón; Cruz Azul ganó los dos torneos; América femenil bicampeón ante 74,095",
+ "objetivo": "informar",
+ "calidad": {
+  "total": 87,
+  "gancho": 17,
+  "actualidad": 15,
+  "exactitud": 15,
+  "valor_informativo": 14,
+  "conversacion": 9,
+  "visual": 9,
+  "monetizable": 8
+ },
+ "costo": "$0"
+}

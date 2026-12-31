@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-31-sf-serie-1300-debate-mexico-mundial",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2026-12-31-sf-serie-1300-debate-mexico-mundial.json",
+ "hora": "2026-12-31 13:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF Series · El Debate (reel)",
+ "serie": "El Debate",
+ "tema": "Mundial 2026 de México: ¿fracaso o paso adelante? 4 triunfos, 10 goles, fuera en octavos 2-3 ante Inglaterra (el quinto partido fue octavos)",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 88,
+  "gancho": 18,
+  "actualidad": 15,
+  "exactitud": 15,
+  "valor_informativo": 13,
+  "conversacion": 10,
+  "visual": 9,
+  "monetizable": 8
+ },
+ "costo": "$0"
+}
