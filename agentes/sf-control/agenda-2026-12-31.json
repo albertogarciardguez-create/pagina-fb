@@ -1,0 +1,11 @@
+{
+ "fecha": "2026-12-31",
+ "partidos": [],
+ "nota": "Jueves 31 dic: sin partidos de los 8 temas (Premier sin jornada el 31 ni el 1 ene según Football Web Pages; LaLiga vuelve el sáb 2; Liga MX el vie 8; Champions en pausa). No hay corrida extra.",
+ "proximos": [
+  {"hora": "2027-01-01 09:30", "local": "Al Nassr", "visita": "Al Hilal", "liga": "Liga saudí (Cristiano)", "prioridad": 1, "fuentes": ["https://khelnow.com/football/al-nassr-vs-al-hilal-preview-saudi-pro-league-202612", "https://worldsoccertalk.com/news/cristiano-ronaldo-learns-new-kick-off-times-for-three-2027-al-nassr-saudi-pro-league-fixtures-after-seeing-al-fayha-clash-brought-forward/"], "aviso": "365Scores da 6:30 PM IST (= 6:00 Juárez); Khel Now (11:30 ET), WST y Bolavip dan 9:30 Juárez. Confirmar en la corrida del 1 ene."},
+  {"hora": "2027-01-02 08:00", "local": "Arsenal", "visita": "Ipswich", "liga": "Premier League", "prioridad": 2, "fuentes": ["SI", "Football Web Pages (verificado 30 dic)"]},
+  {"hora": "2027-01-02 13:00", "local": "Espanyol", "visita": "Barcelona", "liga": "LaLiga", "prioridad": 1, "fuentes": ["ESPN", "Okdiario (verificado 30 dic)"]},
+  {"hora": "2027-01-03 08:15", "local": "Real Madrid", "visita": "Getafe", "liga": "LaLiga", "prioridad": 1, "fuentes": ["ESPN", "Okdiario (verificado 30 dic)"]}
+ ]
+}
