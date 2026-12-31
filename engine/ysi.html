@@ -189,8 +189,8 @@ function subtitulo(t, i) { const st = (T.scenes[i] || {}).sents || []; const se 
   const tot = ws.join(' ').length + ch.length, dur = Math.max(0.3, se.end - se.start); let acc = 0, ci = 0, wi = 0, q = (t - se.start) / dur * tot;
   for (let k = 0; k < ch.length; k++) { const L = ch[k].join(' ').length + 1; if (q < acc + L || k === ch.length - 1) { ci = k; let a2 = acc; for (let j = 0; j < ch[k].length; j++) { a2 += ch[k][j].length + 1; if (q < a2) { wi = j; break; } wi = j; } break; } acc += L; }
   const c = ch[ci], y = V ? H * 0.8 : H - BAR - 64; g.save(); g.font = (V ? 150 : 92) + 'px BB'; g.textBaseline = 'alphabetic'; g.lineJoin = 'round';
-  const sp = g.measureText(' ').width, wd = c.map(w => g.measureText(w).width), tw = wd.reduce((a, b) => a + b, 0) + sp * (c.length - 1); let x = W / 2 - tw / 2;
-  const ws0 = st.indexOf(se); c.forEach((w, j) => { const on = j === wi, pop = on ? 1 + 0.14 * (1 - ss(((t - se.start) / dur * tot % 6) / 2)) : 1;
+  const sp = g.measureText(' ').width * 1.9, wd = c.map(w => g.measureText(w).width), tw = wd.reduce((a, b) => a + b, 0) + sp * (c.length - 1); let x = W / 2 - tw / 2;
+  const ws0 = st.indexOf(se); c.forEach((w, j) => { const on = j === wi, pop = on ? 1 + 0.07 * (1 - ss(((t - se.start) / dur * tot % 6) / 2)) : 1;
     g.save(); g.translate(x + wd[j] / 2, y); g.scale(pop, pop); g.textAlign = 'center'; g.strokeStyle = '#000'; g.lineWidth = 12 * FS; g.strokeText(w, 0, 0); g.fillStyle = on ? '#FF6A3D' : '#fff'; g.fillText(w, 0, 0); g.restore(); x += wd[j] + sp; });
   g.restore(); }
 function gancho(t) { if (!S.hook || t > 3.0) return; const a = ss(t / 0.25) * (1 - ss((t - 2.6) / 0.4)); g.save(); g.globalAlpha = a; g.fillStyle = 'rgba(0,0,0,.5)'; g.fillRect(0, BAR, W, H - 2 * BAR);
