@@ -1,5 +1,14 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1622521579640989",
+   "url": "https://www.facebook.com/1622521579640989",
+   "programado": "2026-12-31 07:00",
+   "via": "windsor"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-31-sab-salmo-contar-dias.mp4",
- "actualizado": "2026-12-31 05:23"
+ "actualizado": "2026-12-31 05:40",
+ "estado": "completo"
 }

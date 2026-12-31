@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1206224861768779",
+   "url": "https://www.facebook.com/1206224861768779",
+   "programado": "2026-12-31 11:00",
+   "via": "windsor",
+   "nota": "Windsor confirmó la programación; aún no aparecía en la lista de programados al revisar (Facebook seguía procesando el video)"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-31-sab-seneca-brevedad.mp4",
- "actualizado": "2026-12-31 05:23"
+ "actualizado": "2026-12-31 05:40",
+ "estado": "completo"
 }
