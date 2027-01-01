@@ -1,0 +1,28 @@
+{
+ "id": "2027-01-01-ir-cabrita-propositos",
+ "pagina": "impulsoreal",
+ "motor": "vineta",
+ "historia": "vinetas/2027-01-01-ir-cabrita-propositos.json",
+ "hora": "2027-01-01 18:30",
+ "redes": [
+  "facebook"
+ ],
+ "formato": "IR · Viñeta",
+ "serie": "La Cabrita",
+ "tema": "Vida diaria (viernes): «¡Año nuevo, vida nueva! ¿Tu propósito?» — «Terminar lo que empecé» — «¿Qué empezaste?» — «Los propósitos de 2026»",
+ "texto": "Año nuevo, vida nueva… y la misma lista de propósitos del año pasado.\n\nA veces el mejor propósito no es uno nuevo: es terminar uno que dejaste a medias.\n\n¿Tú cuál vas a retomar?\n\n#Humor #AñoNuevo #Propositos",
+ "imagen": "https://raw.githubusercontent.com/albertogarciardguez-create/pagina-fb/main/docs/tarjetas/2027-01-01-ir-cabrita-propositos.jpg",
+ "costo": "$0",
+ "calidad": {
+  "gancho": 17,
+  "retencion": 15,
+  "originalidad": 15,
+  "valor": 13,
+  "interaccion": 10,
+  "audiovisual": 9,
+  "monetizable": 8,
+  "total": 87,
+  "evaluador": "autoevaluación del agente"
+ },
+ "solo_render": true
+}

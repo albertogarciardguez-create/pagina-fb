@@ -1,0 +1,902 @@
+{
+ "id": "2027-01-01-ir-pregunta-abuela",
+ "titulo": "La pregunta que mi abuela hacía cada 1 de enero",
+ "serie": "Historias que cambian tu manera de pensar",
+ "categoria": "Historias que cambian tu manera de pensar",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+12%",
+ "edge_tono": "-3Hz",
+ "cola": 1.2,
+ "post": "Cada 1 de enero, mi abuela no preguntaba por propósitos. Preguntaba: «¿A quién le debes un gracias?».\n\nHabía que escribirlo en un papel y entregarlo. Un estudio de 2018 (Kumar y Epley, Psychological Science) encontró que quienes escriben una carta de agradecimiento creen que el otro se sentirá incómodo… y se equivocan: quien la recibe se siente más feliz y menos incómodo de lo que imaginaban.\n\nLos propósitos cambian tu año. Un gracias puede cambiar el de otra persona.\n\n¿A quién le debes uno este año?\n\nHistoria original de Impulso Real (personajes ficticios); el dato del estudio es real. Voz generada con IA.",
+ "hashtags": [
+  "#Historias",
+  "#Gratitud",
+  "#AñoNuevo",
+  "#ImpulsoReal"
+ ],
+ "sources": [
+  "https://news.uchicago.edu/story/people-underestimate-value-sending-letters-appreciation",
+  "https://www.psychologicalscience.org/publications/observer/obsonline/people-underestimate-the-power-of-saying-thanks.html",
+  "https://pubmed.ncbi.nlm.nih.gov/29949445/"
+ ],
+ "nota": "Historia ORIGINAL (ficción rotulada en pantalla y en el post). Dato real: Kumar y Epley, 'Undervaluing Gratitude', Psychological Science (jun 2018): 4 experimentos; quienes escriben cartas de gratitud subestiman la felicidad/sorpresa del receptor y sobreestiman su incomodidad. Sin cifras (las fuentes no dan números).",
+ "scenes": [
+  {
+   "say": "Cada primero de enero, mi abuela no preguntaba por propósitos. Preguntaba otra cosa.",
+   "fondo": [
+    "#F2F1EB",
+    "#C9B98F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "La pregunta\nde mi abuela",
+     "x": 560,
+     "y": -1330,
+     "tam": 96,
+     "rot": -0.03,
+     "c": "#FF6B00",
+     "linea": 1
+    },
+    {
+     "k": "dia",
+     "mes": "ENERO",
+     "de": "1",
+     "x": 770,
+     "y": -620,
+     "esc": 1.1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "picaro",
+     "yaw": 0.8,
+     "p": "otra",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "pop",
+     "p": "enero",
+     "d": 0.1
+    }
+   ],
+   "fuente": "Historia original"
+  },
+  {
+   "say": "¿A quién le debes un gracias?",
+   "fondo": [
+    "#141A22",
+    "#2B3A4E"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "sello",
+     "t": "¿A QUIÉN LE DEBES\nUN GRACIAS?",
+     "x": 560,
+     "y": -1240,
+     "tam": 72,
+     "c": "#FF6B00",
+     "r": 0.1
+    },
+    {
+     "k": "corazon",
+     "x": 780,
+     "y": -620,
+     "esc": 1.0,
+     "r": 0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "gracias",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "gracias",
+     "d": 0
+    }
+   ],
+   "fuente": "Historia original"
+  },
+  {
+   "say": "Y no bastaba con decirlo: había que escribirlo en un papel… y entregarlo.",
+   "fondo": [
+    "#F2F1EB",
+    "#C9B98F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "nota",
+     "t": "Gracias por\nesperarme\ncada tarde.",
+     "firma": "Beto, 9 años",
+     "x": 770,
+     "y": -760,
+     "w": 460,
+     "h": 330,
+     "tam": 44,
+     "r": 0,
+     "escribe": {
+      "p": "escribirlo",
+      "d": -0.2,
+      "dur": 1.6
+     }
+    },
+    {
+     "k": "cartel",
+     "t": "REGLA DE LA ABUELA",
+     "l": "ESCRIBIRLO Y ENTREGARLO",
+     "x": 720,
+     "y": -1290,
+     "w": 600,
+     "h": 170,
+     "tam": 54,
+     "tl": 28,
+     "c": "#2E4B8F",
+     "r": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "papel",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Historia original"
+  },
+  {
+   "say": "De niño me daba vergüenza. De grande, flojera.",
+   "fondo": [
+    "#1E1630",
+    "#4A2C6E"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "sello",
+     "t": "VERGÜENZA",
+     "x": 720,
+     "y": -1230,
+     "tam": 80,
+     "c": "#D8392B",
+     "p": "vergüenza",
+     "d": -0.1
+    },
+    {
+     "k": "sello",
+     "t": "FLOJERA",
+     "x": 780,
+     "y": -900,
+     "tam": 90,
+     "c": "#FF6B00",
+     "p": "flojera",
+     "d": -0.1,
+     "rot": 0.08
+    }
+   ],
+   "gestos": [
+    {
+     "g": "encoge",
+     "cara": "duda",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "picaro",
+     "yaw": 0.8,
+     "p": "flojera",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "pop",
+     "p": "flojera",
+     "d": 0
+    }
+   ],
+   "fuente": "Historia original"
+  },
+  {
+   "say": "Un primero de enero le dije que eso era cosa de niños. Ella sacó una libreta.",
+   "fondo": [
+    "#F2F1EB",
+    "#C9B98F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "libreta",
+     "x": 770,
+     "y": -720,
+     "esc": 0.95,
+     "r": 0,
+     "items": [
+      {
+       "t": "1984 · Mi maestra",
+       "p": "libreta",
+       "d": 0.1,
+       "dur": 0.5
+      },
+      {
+       "t": "1985 · El cartero",
+       "p": "libreta",
+       "d": 0.5,
+       "dur": 0.5
+      },
+      {
+       "t": "1986 · Don Chuy",
+       "p": "libreta",
+       "d": 0.9,
+       "dur": 0.5
+      }
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "duda",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "p": "libreta",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "pop",
+     "p": "libreta",
+     "d": 0
+    }
+   ],
+   "fuente": "Historia original",
+   "gap": 0.6
+  },
+  {
+   "say": "Cuarenta años de nombres. Y junto a cada uno, lo que pasó después.",
+   "fondo": [
+    "#141A22",
+    "#2B3A4E"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "numero",
+     "v": 40,
+     "suf": " AÑOS",
+     "x": 740,
+     "y": -1290,
+     "tam": 150,
+     "r": 0,
+     "dur": 0.8
+    },
+    {
+     "k": "libreta",
+     "x": 770,
+     "y": -820,
+     "esc": 0.85,
+     "r": 0,
+     "items": [
+      {
+       "t": "1984 · Maestra\n   → lloró",
+       "r": 0,
+       "dur": 0.1
+      },
+      {
+       "t": "1985 · Cartero\n   → la guardó",
+       "r": 0,
+       "dur": 0.1
+      },
+      {
+       "t": "1986 · Don Chuy\n   → me llamó",
+       "p": "junto",
+       "d": 0,
+       "dur": 0.8
+      }
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "ancho",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "p": "después",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Historia original"
+  },
+  {
+   "say": "«Nadie lo vio raro», me dijo. «Todos lo guardaron.»",
+   "fondo": [
+    "#1E1630",
+    "#4A2C6E"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "cajazap",
+     "t": "GRACIAS",
+     "x": 770,
+     "y": -250,
+     "esc": 0.9,
+     "r": 0,
+     "abre": {
+      "p": "guardaron",
+      "d": -0.3
+     },
+     "lluvia": {
+      "p": "guardaron",
+      "d": 0
+     },
+     "n": 9
+    },
+    {
+     "k": "sello",
+     "t": "TODOS LO\nGUARDARON",
+     "x": 740,
+     "y": -1230,
+     "tam": 80,
+     "c": "#FF6B00",
+     "p": "guardaron",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "junta",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "guardaron",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "guardaron",
+     "d": 0
+    }
+   ],
+   "fuente": "Historia original",
+   "rayos": true
+  },
+  {
+   "say": "Y tenía razón. En un estudio de dos mil dieciocho, quienes escribieron una carta de agradecimiento creyeron que incomodarían al otro.",
+   "fondo": [
+    "#F2F1EB",
+    "#C9B98F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "LO QUE CREÍAN:",
+     "l": "«LE VA A INCOMODAR»",
+     "x": 730,
+     "y": -1230,
+     "w": 580,
+     "h": 190,
+     "tam": 64,
+     "tl": 34,
+     "c": "#D8392B",
+     "r": 0
+    },
+    {
+     "k": "marcax",
+     "tipo": "no",
+     "x": 780,
+     "y": -760,
+     "esc": 1.1,
+     "p": "incomodarían",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "duda",
+     "yaw": 0.8,
+     "p": "incomodarían",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: Kumar y Epley, Psychological Science (2018)"
+  },
+  {
+   "say": "Se equivocaron: quien la recibió se sintió más feliz… y menos incómodo de lo que creían.",
+   "fondo": [
+    "#12261E",
+    "#2C5A46"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "LO QUE PASÓ:",
+     "l": "MÁS FELIZ · MENOS INCÓMODO",
+     "x": 730,
+     "y": -1230,
+     "w": 600,
+     "h": 190,
+     "tam": 64,
+     "tl": 30,
+     "c": "#2E9E5F",
+     "r": 0
+    },
+    {
+     "k": "marcax",
+     "tipo": "ok",
+     "x": 780,
+     "y": -760,
+     "esc": 1.1,
+     "p": "feliz",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "feliz",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "pop",
+     "p": "feliz",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Kumar y Epley, Psychological Science (2018)"
+  },
+  {
+   "say": "Ese día escribí mi primera nota en años. Para mi maestra de primaria.",
+   "fondo": [
+    "#F2F1EB",
+    "#C9B98F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "nota",
+     "t": "Maestra:\ngracias por creer\nen mí.",
+     "firma": "Beto",
+     "x": 760,
+     "y": -780,
+     "w": 480,
+     "h": 340,
+     "tam": 44,
+     "r": 0,
+     "escribe": {
+      "p": "nota",
+      "d": 0,
+      "dur": 1.6
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "g": "piensa",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "maestra",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Historia original"
+  },
+  {
+   "say": "Me contestó con una foto: mi nota de cuando tenía nueve años… seguía en su cajón.",
+   "fondo": [
+    "#141A22",
+    "#2B3A4E"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "marco",
+     "t": "SU CAJÓN",
+     "l": "TREINTA AÑOS DESPUÉS",
+     "x": 760,
+     "y": -780,
+     "w": 500,
+     "h": 620,
+     "tam": 54,
+     "r": 0,
+     "hijo": {
+      "k": "nota",
+      "t": "Gracias por\nenseñarme\na leer.",
+      "firma": "Beto, 9 años",
+      "x": 0,
+      "y": -210,
+      "w": 400,
+      "h": 300,
+      "tam": 40,
+      "rot": 0.05
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "p": "cajón",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "cajón",
+     "d": 0
+    }
+   ],
+   "fuente": "Historia original",
+   "rayos": true
+  },
+  {
+   "say": "Los propósitos cambian tu año. Un gracias puede cambiar el de otra persona. ¿A quién le debes uno?",
+   "fondo": [
+    "#F2F1EB",
+    "#C9B98F"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "t": "¿A quién le\ndebes un gracias?",
+     "x": 560,
+     "y": -1330,
+     "tam": 88,
+     "rot": -0.03,
+     "c": "#FF6B00",
+     "linea": 1,
+     "p": "quién",
+     "d": -0.3
+    },
+    {
+     "k": "corazon",
+     "x": 780,
+     "y": -650,
+     "esc": 0.9,
+     "r": 0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "quién",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Historia original"
+  }
+ ]
+}

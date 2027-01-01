@@ -1,0 +1,178 @@
+{
+ "id": "2027-01-01-ir-cabrita-propositos",
+ "tema": "vida diaria",
+ "titulo": "1 DE ENERO",
+ "filas": [
+  {
+   "alto": 1,
+   "paneles": [
+    {
+     "personajes": [
+      {
+       "k": "cabra",
+       "x": 0.3,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "feliz",
+       "mira": 1,
+       "tono": "cafe",
+       "acc": [
+        "banda"
+       ],
+       "brazos": "arriba"
+      },
+      {
+       "k": "cabra",
+       "x": 0.73,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "plano",
+       "mira": -1,
+       "tono": "blanca",
+       "acc": [
+        "campana"
+       ]
+      }
+     ],
+     "globos": [
+      {
+       "t": "¡Año nuevo, vida nueva! ¿Cuál es tu propósito?",
+       "x": 0.5,
+       "y": 0.15,
+       "w": 0.88,
+       "de": 0,
+       "tam": 38
+      }
+     ]
+    },
+    {
+     "personajes": [
+      {
+       "k": "cabra",
+       "x": 0.3,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "feliz",
+       "mira": 1,
+       "tono": "cafe",
+       "acc": [
+        "banda"
+       ]
+      },
+      {
+       "k": "cabra",
+       "x": 0.73,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "plano",
+       "mira": -1,
+       "tono": "blanca",
+       "acc": [
+        "campana"
+       ]
+      }
+     ],
+     "globos": [
+      {
+       "t": "Terminar lo que empecé.",
+       "x": 0.5,
+       "y": 0.15,
+       "w": 0.88,
+       "de": 1,
+       "tam": 40
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "alto": 1,
+   "paneles": [
+    {
+     "personajes": [
+      {
+       "k": "cabra",
+       "x": 0.3,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "sorpresa",
+       "mira": 1,
+       "tono": "cafe",
+       "acc": [
+        "banda"
+       ],
+       "brazos": "celebra"
+      },
+      {
+       "k": "cabra",
+       "x": 0.73,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "plano",
+       "mira": -1,
+       "tono": "blanca",
+       "acc": [
+        "campana"
+       ]
+      }
+     ],
+     "globos": [
+      {
+       "t": "¡Eso es disciplina! ¿Qué empezaste?",
+       "x": 0.5,
+       "y": 0.15,
+       "w": 0.88,
+       "de": 0,
+       "tam": 38
+      }
+     ]
+    },
+    {
+     "personajes": [
+      {
+       "k": "cabra",
+       "x": 0.3,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "sorpresa",
+       "mira": 1,
+       "tono": "cafe",
+       "acc": [
+        "banda"
+       ]
+      },
+      {
+       "k": "cabra",
+       "x": 0.73,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "harto",
+       "mira": -1,
+       "tono": "blanca",
+       "acc": [
+        "campana"
+       ],
+       "brazos": "cruzados"
+      }
+     ],
+     "globos": [
+      {
+       "t": "Los propósitos de 2026.",
+       "x": 0.5,
+       "y": 0.15,
+       "w": 0.88,
+       "de": 1,
+       "tam": 40
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "post": "Año nuevo, vida nueva… y la misma lista de propósitos del año pasado.\n\nA veces el mejor propósito no es uno nuevo: es terminar uno que dejaste a medias.\n\n¿Tú cuál vas a retomar?",
+ "hashtags": [
+  "#Humor",
+  "#AñoNuevo",
+  "#Propositos"
+ ]
+}
