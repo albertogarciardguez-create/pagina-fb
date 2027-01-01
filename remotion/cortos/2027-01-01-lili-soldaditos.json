@@ -1,0 +1,315 @@
+{
+ "id": "2027-01-01-lili-soldaditos",
+ "titulo": [
+  "LA BROMA",
+  "DE LILI"
+ ],
+ "aviso": "Recreación generada con IA",
+ "clips": [
+  {
+   "url": "https://elevenlabsusercontent.com/database/workspace/29b3e9fd63584d4c8b371c3cf279dd9b/content_generation/Hcb439WKDdAt62J4hvaV/BTs53p1IC80pvtmPit6Q/content.mp4?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_video_kling-3-0-pro_Live-action%20cin_2027-01-01T21%3A06%3A37.mp4%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_video_kling-3-0-pro_Live-action%2520cin_2027-01-01T21%253A06%253A37.mp4&Expires=1798930800&KeyName=assets-cdn-key-1&Signature=YpBlnX2pJMYdSMW8jwllnyBl3b4="
+  },
+  {
+   "url": "https://elevenlabsusercontent.com/database/workspace/29b3e9fd63584d4c8b371c3cf279dd9b/content_generation/hB5dz87GkcbwsSltXwMM/mYoDXLWc3qnkF6BczFsI/content.mp4?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_video_kling-3-0-pro_Live-action%20cin_2027-01-01T21%3A40%3A26.mp4%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_video_kling-3-0-pro_Live-action%2520cin_2027-01-01T21%253A40%253A26.mp4&Expires=1798930800&KeyName=assets-cdn-key-1&Signature=1nDxK4MKf0zVuRMGAZqXDlCgYz4="
+  },
+  {
+   "url": "https://elevenlabsusercontent.com/database/workspace/29b3e9fd63584d4c8b371c3cf279dd9b/content_generation/YggxahWxZTQju9KLlB0p/JDJgd4EXPle1pqFclLP4/content.mp4?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_video_kling-3-0-pro_Live-action%20cin_2027-01-01T21%3A35%3A39.mp4%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_video_kling-3-0-pro_Live-action%2520cin_2027-01-01T21%253A35%253A39.mp4&Expires=1798930800&KeyName=assets-cdn-key-1&Signature=_bkeuecBP6CDT_WrmnIbJMawzz8="
+  },
+  {
+   "url": "https://elevenlabsusercontent.com/database/workspace/29b3e9fd63584d4c8b371c3cf279dd9b/content_generation/lEiKcXMfRy6gBEcYQJMK/khSvJy4XhqqRqTItxByB/content.mp4?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_video_kling-3-0-pro_Live-action%20cin_2027-01-01T21%3A39%3A18.mp4%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_video_kling-3-0-pro_Live-action%2520cin_2027-01-01T21%253A39%253A18.mp4&Expires=1798930800&KeyName=assets-cdn-key-1&Signature=fx2nEXRal3qQYb8J_kbT5Ym165k="
+  },
+  {
+   "url": "https://elevenlabsusercontent.com/database/workspace/29b3e9fd63584d4c8b371c3cf279dd9b/content_generation/1mZOU464x4kKdRwvsSNr/8TSJcOFY5gnvNlZgVWgf/content.mp4?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_video_kling-3-0-pro_Live-action%20cin_2027-01-01T21%3A36%3A08.mp4%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_video_kling-3-0-pro_Live-action%2520cin_2027-01-01T21%253A36%253A08.mp4&Expires=1798930800&KeyName=assets-cdn-key-1&Signature=0MWeStjBNUO3Jc3F4HYlCOGm4pU="
+  }
+ ],
+ "voz_url": "https://elevenlabsusercontent.com/database/workspace/29b3e9fd63584d4c8b371c3cf279dd9b/content_generation/XhCpBsg8slUxfRkLN3Qx/ORqr8it27XDgzSrrwKuc/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-multilingual-v2_Esta%20es%20Lili.%20E_2027-01-01T21%3A33%3A58.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-multilingual-v2_Esta%2520es%2520Lili.%2520E_2027-01-01T21%253A33%253A58.mp3&Expires=1798930800&KeyName=assets-cdn-key-1&Signature=PtjBriHgosTphVH7s1L2cgxK20M=",
+ "voz_words": [
+  {
+   "text": "Esta",
+   "type": "word",
+   "start": 0.0,
+   "end": 0.255
+  },
+  {
+   "text": "es",
+   "type": "word",
+   "start": 0.279,
+   "end": 0.337
+  },
+  {
+   "text": "Lili.",
+   "type": "word",
+   "start": 0.418,
+   "end": 0.906
+  },
+  {
+   "text": "En",
+   "type": "word",
+   "start": 1.416,
+   "end": 1.567
+  },
+  {
+   "text": "el",
+   "type": "word",
+   "start": 1.625,
+   "end": 1.672
+  },
+  {
+   "text": "recreo,",
+   "type": "word",
+   "start": 1.73,
+   "end": 2.241
+  },
+  {
+   "text": "su",
+   "type": "word",
+   "start": 2.415,
+   "end": 2.554
+  },
+  {
+   "text": "plan",
+   "type": "word",
+   "start": 2.601,
+   "end": 2.763
+  },
+  {
+   "text": "favorito",
+   "type": "word",
+   "start": 2.81,
+   "end": 3.216
+  },
+  {
+   "text": "era",
+   "type": "word",
+   "start": 3.262,
+   "end": 3.39
+  },
+  {
+   "text": "hacer",
+   "type": "word",
+   "start": 3.413,
+   "end": 3.68
+  },
+  {
+   "text": "hoyos",
+   "type": "word",
+   "start": 3.715,
+   "end": 3.936
+  },
+  {
+   "text": "con",
+   "type": "word",
+   "start": 3.982,
+   "end": 4.087
+  },
+  {
+   "text": "Matías.",
+   "type": "word",
+   "start": 4.122,
+   "end": 4.76
+  },
+  {
+   "text": "Hasta",
+   "type": "word",
+   "start": 5.364,
+   "end": 5.642
+  },
+  {
+   "text": "que",
+   "type": "word",
+   "start": 5.7,
+   "end": 5.77
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 5.793,
+   "end": 5.817
+  },
+  {
+   "text": "Matías",
+   "type": "word",
+   "start": 5.851,
+   "end": 6.211
+  },
+  {
+   "text": "le",
+   "type": "word",
+   "start": 6.258,
+   "end": 6.327
+  },
+  {
+   "text": "cayó",
+   "type": "word",
+   "start": 6.362,
+   "end": 6.594
+  },
+  {
+   "text": "mal",
+   "type": "word",
+   "start": 6.653,
+   "end": 6.792
+  },
+  {
+   "text": "el",
+   "type": "word",
+   "start": 6.838,
+   "end": 6.896
+  },
+  {
+   "text": "almuerzo…",
+   "type": "word",
+   "start": 6.954,
+   "end": 7.767
+  },
+  {
+   "text": "justo",
+   "type": "word",
+   "start": 8.046,
+   "end": 8.475
+  },
+  {
+   "text": "en",
+   "type": "word",
+   "start": 8.522,
+   "end": 8.58
+  },
+  {
+   "text": "los",
+   "type": "word",
+   "start": 8.638,
+   "end": 8.8
+  },
+  {
+   "text": "hoyos.",
+   "type": "word",
+   "start": 8.858,
+   "end": 9.346
+  },
+  {
+   "text": "La",
+   "type": "word",
+   "start": 9.52,
+   "end": 9.648
+  },
+  {
+   "text": "maestra",
+   "type": "word",
+   "start": 9.718,
+   "end": 10.066
+  },
+  {
+   "text": "se",
+   "type": "word",
+   "start": 10.101,
+   "end": 10.182
+  },
+  {
+   "text": "lo",
+   "type": "word",
+   "start": 10.217,
+   "end": 10.31
+  },
+  {
+   "text": "llevó.",
+   "type": "word",
+   "start": 10.333,
+   "end": 10.832
+  },
+  {
+   "text": "Y",
+   "type": "word",
+   "start": 11.076,
+   "end": 11.157
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 11.25,
+   "end": 11.273
+  },
+  {
+   "text": "Lili…",
+   "type": "word",
+   "start": 11.331,
+   "end": 11.958
+  },
+  {
+   "text": "se",
+   "type": "word",
+   "start": 12.341,
+   "end": 12.457
+  },
+  {
+   "text": "le",
+   "type": "word",
+   "start": 12.516,
+   "end": 12.574
+  },
+  {
+   "text": "ocurrió",
+   "type": "word",
+   "start": 12.608,
+   "end": 12.968
+  },
+  {
+   "text": "algo.",
+   "type": "word",
+   "start": 13.015,
+   "end": 13.514
+  }
+ ],
+ "narracion": [
+  {
+   "w": [
+    0,
+    13
+   ],
+   "en": 0.2
+  },
+  {
+   "w": [
+    14,
+    26
+   ],
+   "en": 5.5
+  },
+  {
+   "w": [
+    27,
+    38
+   ],
+   "en": 10.4
+  }
+ ],
+ "dialogo": [
+  {
+   "text": "¡En ese montón hay soldaditos enterrados! ¡Muchísimos!",
+   "en": 15.5,
+   "hasta": 18.6
+  },
+  {
+   "text": "¡Guácala!",
+   "en": 21.6,
+   "hasta": 22.6
+  }
+ ],
+ "cierre": {
+  "dur": 2.8,
+  "q": [
+   "¿QUIÉN CAYÓ",
+   "EN TU ESCUELA?"
+  ]
+ },
+ "publicacion": {
+  "titulo": "La broma de Lili 😂 (los soldaditos enterrados)",
+  "portada": [
+   "LA BROMA",
+   "DE LILI"
+  ],
+  "facebook": "Lili tenía un plan perfecto en el recreo… y un montón de tierra con una sorpresa 😂🪖\n\n¿A quién le hicieron una broma así en la escuela? Te leo 👇\n\n*Recreación generada con IA.\n#ImpulsoReal #Recreo #Bromas #HistoriasDeEscuela",
+  "tiktok": "Nunca le creas a Lili cuando dice que hay soldaditos enterrados 😂 #bromas #escuela #recreo #historias #impulsoreal",
+  "youtube_titulo": "La broma de Lili en el recreo 😂 #shorts",
+  "youtube": "Lili y Matías hacían hoyos en el recreo… hasta que a Matías le cayó mal el almuerzo. Lo que Lili hizo después fue legendario 😂\n\nRecreación generada con IA.\n#shorts #bromas #escuela #impulsoreal"
+ }
+}

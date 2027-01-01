@@ -7,7 +7,7 @@ name: Cómo funcionan las cosas (Remotion)
 on:
   push:
     branches: [main]
-    paths: ["remotion/temas/*.json"]
+    paths: ["remotion/temas/*.json", "remotion/cortos/*.json"]
   workflow_dispatch:
     inputs:
       temas:
@@ -32,7 +32,7 @@ jobs:
           ANTES: ${{ github.event.before }}
         run: |
           git cat-file -e "$ANTES^{commit}" 2>/dev/null || ANTES=HEAD~1
-          if [ -n "$PEDIDOS" ]; then F="$PEDIDOS"; else F=$(git diff --name-only --diff-filter=AM "$ANTES" HEAD -- 'remotion/temas/*.json'); fi
+          if [ -n "$PEDIDOS" ]; then F="$PEDIDOS"; else F=$(git diff --name-only --diff-filter=AM "$ANTES" HEAD -- 'remotion/temas/*.json' 'remotion/cortos/*.json'); fi
           echo "temas=$(echo $F)" >> "$GITHUB_OUTPUT"
       - name: Dependencias
         if: steps.l.outputs.temas != ''
@@ -48,7 +48,16 @@ jobs:
         run: |
           gh release view cola >/dev/null 2>&1 || gh release create cola --title cola --notes "Videos listos para publicar"
           for f in $TEMAS; do
-            id=$(jq -r .id "$f"); U=$(jq -r '.audio_url // empty' "$f")
+            id=$(jq -r .id "$f")
+            if [[ "$f" == remotion/cortos/* ]]; then
+              python3 remotion/preparar_corto.py "$f"
+              (cd remotion && npx remotion render src/index.js Corto "out/$id.mp4" --props="build/$id.json" \
+                 --codec=h264 --crf=18 --audio-codec=aac --audio-bitrate=192k --concurrency=4 --log=error \
+               && npx remotion still src/index.js Corto "out/$id-portada.jpg" --frame=20 --props="build/$id.json" --image-format=jpeg --log=error)
+              gh release upload cola "remotion/out/$id.mp4" "remotion/out/$id-portada.jpg" --clobber
+              continue
+            fi
+            U=$(jq -r '.audio_url // empty' "$f")
             rm -f /tmp/voz.mp3; [ -n "$U" ] && curl -sfL -o /tmp/voz.mp3 "$U" && echo "voz: $id"
             python3 remotion/preparar.py "$f" /tmp/voz.mp3
             (cd remotion && npx remotion render src/index.js ComoFunciona "out/$id.mp4" --props="build/$id.json" \
