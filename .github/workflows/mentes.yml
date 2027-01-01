@@ -1,0 +1,59 @@
+# Render de «Mentes que cambiaron el mundo» (Impulso Real) con Remotion, 1080x1920 a 30 fps.
+# Al subir mentes/episodios/<id>.json: voz edge (gratis), música y efectos sintetizados, render del MP4 y la portada.
+# Los deja en el release "cola" como mentes-<id>.mp4 y mentes-<id>-portada.jpg. NO publica nada. Guía: mentes/LEEME.md
+name: Mentes que cambiaron el mundo (Remotion)
+
+on:
+  push:
+    branches: [main]
+    paths: ["mentes/episodios/*.json"]
+  workflow_dispatch:
+    inputs:
+      episodios:
+        description: "Archivos separados por espacio, p. ej. mentes/episodios/02-socrates.json"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - id: l
+        env:
+          PEDIDOS: ${{ inputs.episodios }}
+          ANTES: ${{ github.event.before }}
+        run: |
+          git cat-file -e "$ANTES^{commit}" 2>/dev/null || ANTES=HEAD~1
+          if [ -n "$PEDIDOS" ]; then F="$PEDIDOS"; else F=$(git diff --name-only --diff-filter=AM "$ANTES" HEAD -- 'mentes/episodios/*.json'); fi
+          echo "eps=$(echo $F)" >> "$GITHUB_OUTPUT"
+      - name: Dependencias
+        if: steps.l.outputs.eps != ''
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji >/dev/null
+          python3 -m pip install --break-system-packages -q numpy scipy pillow edge-tts
+          cd mentes && npm install --no-audit --no-fund && npx remotion browser ensure
+      - name: Voz, sonido y render
+        if: steps.l.outputs.eps != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EPS: ${{ steps.l.outputs.eps }}
+          CHROME: ""
+          PROCESOS: "4"
+        run: |
+          gh release view cola >/dev/null 2>&1 || gh release create cola --title cola --notes "Videos listos para publicar"
+          cd mentes
+          for f in $EPS; do
+            f=${f#mentes/}; id=$(jq -r .id "$f")
+            python3 preparar.py "$f"
+            node render.mjs "$f"
+            cp "salida/$id/$id.mp4" "salida/mentes-$id.mp4"; cp "salida/$id/portada.jpg" "salida/mentes-$id-portada.jpg"
+            gh release upload cola "salida/mentes-$id.mp4" "salida/mentes-$id-portada.jpg" --clobber
+            echo "listo: mentes-$id.mp4"
+          done

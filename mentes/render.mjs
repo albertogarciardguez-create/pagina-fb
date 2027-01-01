@@ -12,8 +12,8 @@ const linea = JSON.parse(fs.readFileSync(`public/${ep.id}/linea.json`, 'utf8'));
 const props = {ep, linea};
 const salida = path.join('salida', ep.id);
 fs.mkdirSync(salida, {recursive: true});
-const browserExecutable = process.env.CHROME || (fs.existsSync('/usr/bin/google-chrome') ? '/usr/bin/google-chrome' : undefined);
-const chromiumOptions = {gl: 'swangle'};
+const browserExecutable = process.env.CHROME === '' ? undefined : (process.env.CHROME || (fs.existsSync('/usr/bin/google-chrome') ? '/usr/bin/google-chrome' : undefined));
+const chromiumOptions = process.env.CHROME === '' ? {} : {gl: 'swangle'};
 
 const serveUrl = await bundle({entryPoint: path.resolve('src/index.ts')});
 const comp = await selectComposition({serveUrl, id: 'Documental', inputProps: props, browserExecutable, chromiumOptions});
