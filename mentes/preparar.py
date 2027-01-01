@@ -352,7 +352,7 @@ def main(ruta):
         mp3 = os.path.join(out, f"voz_{i:02d}.mp3")
         clave = os.path.join(out, f"voz_{i:02d}.json")
         firma = f"{voz}|{rate}|{pitch}|{esc['say']}"
-        if os.path.exists(clave) and json.load(open(clave)).get("firma") == firma:
+        if os.path.exists(clave) and os.path.exists(mp3) and json.load(open(clave)).get("firma") == firma:
             bounds = json.load(open(clave))["bounds"]
         else:
             bounds = asyncio.run(tts(esc["say"], voz, rate, pitch, mp3))
