@@ -1,0 +1,25 @@
+{
+ "id": "2027-01-01-if-0800-dolar",
+ "plantilla": "servicio",
+ "segmento": "08:00 Así Amanece el Dólar",
+ "seccion": "El Dólar Hoy",
+ "lugar": "México",
+ "titulo": "Sin mercado por Año Nuevo: el dólar cerró 2026 en <em>$20.05</em>",
+ "bajada": "Hoy no hay FIX: rige la referencia del 31 de diciembre.",
+ "indicadores": [
+  {"t": "FIX Banxico · jueves 31 dic", "v": "$20.03"},
+  {"t": "FIX Banxico · miércoles 30 dic", "v": "$20.01"},
+  {"t": "Cierre oficial · 31 dic", "v": "$20.05", "nota": "↑ 0.07 %", "color": "rojo"},
+  {"t": "Cierre del 30 dic", "v": "$20.03"}
+ ],
+ "actualizado": "1 ene · datos del 31 dic 2026",
+ "fuente": "Fuentes: Banxico vía El Nacional · Es Noticia · Heraldo Binario",
+ "post": "Sin mercado por Año Nuevo: el dólar cerró 2026 en $20.05\n\nHoy, viernes 1 de enero, es día de descanso obligatorio y no hay operaciones ni tipo de cambio FIX nuevo. La referencia que rige es la del último día hábil de 2026.\n\nEl jueves 31 de diciembre, el Banco de México fijó el FIX en 20.0343 pesos por dólar, según El Nacional, Es Noticia y Heraldo Binario; el miércoles 30 había sido de 20.0067.\n\nAl cierre oficial del jueves, el dólar quedó en 20.0453 pesos, 0.07 % (1.4 centavos) más que el cierre previo de 20.0310, según Heraldo Binario con datos de Banxico.\n\nEl FIX es una referencia de mediodía: en bancos y casas de cambio de Juárez el precio lo fija cada negocio y puede ser distinto. El mercado vuelve a operar el lunes.\n\n¿Cambiaste dólares para las fiestas? ¿A cuánto te tocó?\n\nFuentes:\nEl Nacional, FIX del 31 de diciembre: https://www.elnacionaldiario.com/principal/dolar-fix-cierre-2026-banxico/\nEs Noticia, cierre del año: https://esnoticia.mx/2026/12/cierra-al-filo-de-los-20-pesos-por-dolar-el-peso-mexicano-concluye-el-ano-bajo-la-mirada-de-los-mercados/\nHeraldo Binario, cierre del 31 de diciembre: https://www.heraldobinario.com.mx/tendencias/2026/12/31/precio-dolar-peso-cierra-con-ligera-depreciacion-este-jueves-31-de-diciembre-44849.html",
+ "hashtags": ["#ImpulsoFronterizo", "#Dólar", "#TipoDeCambio", "#CiudadJuárez"],
+ "sources": [
+  "https://www.elnacionaldiario.com/principal/dolar-fix-cierre-2026-banxico/",
+  "https://esnoticia.mx/2026/12/cierra-al-filo-de-los-20-pesos-por-dolar-el-peso-mexicano-concluye-el-ano-bajo-la-mirada-de-los-mercados/",
+  "https://www.heraldobinario.com.mx/tendencias/2026/12/31/precio-dolar-peso-cierra-con-ligera-depreciacion-este-jueves-31-de-diciembre-44849.html"
+ ],
+ "puntaje": {"veracidad": 23, "diseno": 17, "originalidad": 12, "relevancia": 14, "titular": 9, "interaccion": 6, "marca": 5, "total": 86}
+}
