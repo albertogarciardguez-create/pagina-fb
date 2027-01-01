@@ -19,6 +19,7 @@ Escena: say; fondo [papel, banda]; rayos; x (dónde se para, 540 = centro); cam 
   memoria y mirada (29 dic): espejo {mejora {<tiempo>}, dur, cuenta, l} (dibujo en espejo: la estrella sale cada vez más limpia), hipocampo {quita {<tiempo>}, t} (cerebro desde arriba), rebanadas {corta {<tiempo>}, n, t}, camiseta {c, brilla {<tiempo>}, t} (cara de caricatura genérica); gente acepta solo [índices] (marcos solo a esos).
   salud, deporte y tecnología (30 dic): podometro {tipo retro|reloj, de, a, dur, cuenta {<tiempo>}, l, t}, huellas {dx, dy, n, cada}, pelota {vuela {<tiempo>}, golpe} (béisbol), crt {lineas, lineas2, cambia {<tiempo>}, alerta, tam, il} (pantalla de fósforo verde), binario {llena, dur, salta {<tiempo>}, t, t2, tt} (32 bits que se desbordan), corazon {t, c}.
   fin de año, ciencia y deporte (31 dic): uvas {n, come {<tiempo>}, cada, cuenta} (12 uvas que se comen una por una con contador), embudo {gota, crece {<tiempo>}, dur, cae {<tiempo>}, t} (experimento de la gota de brea bajo campana de vidrio), camarav {t, falla {<tiempo>}} (cámara de video con REC; se va a «SIN SEÑAL»), corredor {c, num, short, tenis, avanza, espejo} (corredor genérico sin rasgos, ciclo de carrera).
+  Plantilla "acuarela" (31 dic, piloto YouTube de IR): "plantilla": "acuarela" usa engine/acuarela.html (caricatura suave pintada, cuarto con ventana, tablero de corcho y chica original). Escena: say, cam {x,y,z} y cam2, chica {x, cara feliz|sorpresa|pensativa|seria, pose normal|pin (mano [x,y])|senala|brazos|piensa|hola, tilt} o false, tablero (false = sin tablero), obj (mundo) y hud (pantalla) [{k, <tiempo>, hasta, …}]: foto {tipo avion|casa|ahorro|libro|correr, x, y, rot, esc, t}, nota {t, k2, c, x, y, rot, esc, tam}, hilo {de, a}, titulo {t, x, y, tam}, bateria {de, a, baja, dur, l}, lista {titulo, items [{t, ok, <tiempo>}]}, woop {pasos [4 tiempos]}, comparar {izq {e, t}, der {e, t}, gana}, corazones {x, y}, sello {t, x, y}, marca {y}; fuente. Historia: subY (altura de subtítulos).
   Sin presentador en una escena: "x": -700 (silencio con la escena clave: "gap" largo).
 Historia: "persona": "ella" = presentadora (úsala con es-MX-DaliaNeural); sin ese campo, el presentador de siempre.
 Tiempo: {"p": "palabra", "n": 2 (segunda vez), "d": ±s} = cuando dice esa palabra · {"r": s} = segundos desde el inicio de la escena.
@@ -82,7 +83,7 @@ def main():
     from PIL import Image
     from playwright.sync_api import sync_playwright
     with sync_playwright() as pw:
-        br = pw.chromium.launch(args=["--disable-gpu", "--allow-file-access-from-files"]); pg = br.new_page(viewport={"width": 1080, "height": 1920}); er = []; pg.on("pageerror", lambda e: er.append(str(e))); pg.add_init_script(f"window.STORY={json.dumps(h, ensure_ascii=False)};window.TIMING={json.dumps(tm, ensure_ascii=False)};"); pg.goto(f"file://{ENGINE}/comic.html")
+        br = pw.chromium.launch(args=["--disable-gpu", "--allow-file-access-from-files"]); pg = br.new_page(viewport={"width": 1080, "height": 1920}); er = []; pg.on("pageerror", lambda e: er.append(str(e))); pg.add_init_script(f"window.STORY={json.dumps(h, ensure_ascii=False)};window.TIMING={json.dumps(tm, ensure_ascii=False)};"); pg.goto(f"file://{ENGINE}/{h.get('plantilla', 'comic')}.html")
         try:
             pg.wait_for_function("window.READY===true", timeout=30000)
         except Exception:

@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-31-ir-yt-vision-board",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2026-12-31-ir-yt-vision-board.json",
+ "hora": "2026-12-31 13:00",
+ "redes": [
+  "youtube"
+ ],
+ "formato": "IR · Piloto YouTube Shorts (acuarela)",
+ "serie": "Piloto YouTube Shorts (acuarela)",
+ "modelo": "C · conocimiento práctico (psicología)",
+ "tema": "Vision board: imaginar solo el final feliz baja la energía (Kappes y Oettingen 2011); agregar obstáculo y plan (WOOP) y visualizar el proceso (Taylor y Pham 1999)",
+ "titulo": "Tu vision board no funciona… si le falta esto #Shorts",
+ "texto": "¿Vas a hacer un vision board para 2027? Hay un detalle que puede hacer que no funcione.\n\nEn estudios de la psicóloga Gabriele Oettingen, imaginar solo el final feliz bajó la energía de las personas (se notó hasta en la presión arterial), y quienes fantasearon con una semana perfecta cumplieron menos metas. Según los autores, el cerebro disfruta el logro como si ya hubiera pasado. La solución: junto a cada foto, escribe tu obstáculo y un plan «si pasa esto, entonces hago esto». Se llama WOOP (deseo, resultado, obstáculo y plan). Y en vez de imaginar solo la meta, imagina el camino: estudiantes que visualizaron cómo estudiar sacaron mejores notas que los que imaginaron su calificación.\n\n¿Cuál será la primera foto de tu vision board?\n\nFuentes: Kappes y Oettingen (2011), Journal of Experimental Social Psychology; Oettingen y Schwörer (2013), Frontiers in Psychology; Taylor y Pham (1999), Personality and Social Psychology Bulletin. Ilustración original. Voz generada con IA.\n\n#VisionBoard #Metas2027 #Psicología #ImpulsoReal",
+ "redes_textos": {
+  "tiktok": "Tu vision board puede quitarte energía… si solo tiene el final feliz. Agrégale esto. ¿Cuál será tu primera foto? #VisionBoard #Metas2027 #Psicología",
+  "youtube": {
+   "titulo": "Tu vision board no funciona… si le falta esto #Shorts",
+   "descripcion": "Imaginar solo el final feliz puede bajar tu energía (Oettingen). La clave: junto a cada foto, tu obstáculo y un plan «si… entonces…» (WOOP), y visualizar el camino, no solo la meta.\n\nFuentes: Kappes y Oettingen (2011); Oettingen y Schwörer (2013); Taylor y Pham (1999).\n\n#VisionBoard #Metas2027 #Psicología"
+  }
+ },
+ "gancho": "¿Vas a hacer un vision board para este año? Espera… hay un detalle que puede hacer que no funcione.",
+ "estilo": "plantilla nueva «acuarela»: caricatura suave pintada (inspiración general de animación artesanal, personajes propios), cuarto con ventana y nubes, tablero de corcho con fotos que se clavan, batería, lista, WOOP y comparación",
+ "costo": "$0 de generación (voz edge Dalia)",
+ "pedido": "Alberto, 31 dic en vivo: «agrégame videos con el mismo estilo [Short de referencia] alineados a Impulso Real para YouTube… prueba piloto»; eligió tema vision board, estilo caricatura tipo Ghibli, un solo video",
+ "calidad": {
+  "gancho": 17,
+  "retencion": 16,
+  "originalidad": 15,
+  "valor": 15,
+  "interaccion": 9,
+  "audiovisual": 8,
+  "monetizable": 9,
+  "total": 89,
+  "evaluador": "autoevaluación del agente"
+ },
+ "auditoria": "visual (revision.png; se corrigieron mano sobre el ojo, etiquetas WOOP encimadas, cámara que cortaba a la chica), narrativa, ortográfica, factual (3 estudios con fuente en pantalla) y de derechos (todo dibujado en código; nada de personajes, escenas ni música de terceros): OK",
+ "solo_render": true
+}

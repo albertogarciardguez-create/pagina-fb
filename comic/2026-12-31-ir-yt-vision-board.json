@@ -1,0 +1,732 @@
+{
+ "id": "2026-12-31-ir-yt-vision-board",
+ "plantilla": "acuarela",
+ "titulo": "Tu vision board no funciona… si le falta esto",
+ "categoria": "Piloto YouTube · Vision board (estilo acuarela)",
+ "serie": "Piloto YouTube Shorts (acuarela)",
+ "edge_voz": "es-MX-DaliaNeural",
+ "rate": "+4%",
+ "edge_tono": "+0Hz",
+ "cola": 1.6,
+ "subY": 1410,
+ "hashtags": [
+  "#VisionBoard",
+  "#Metas2027",
+  "#Psicología",
+  "#ImpulsoReal"
+ ],
+ "sources": [
+  "https://www.bps.org.uk/research-digest/why-positive-fantasies-make-your-dreams-less-likely-come-true",
+  "https://researchonline.lse.ac.uk/id/eprint/46284",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC3759023",
+  "https://journals.sagepub.com/doi/10.1177/0146167299025002010",
+  "https://www.npr.org/2020/08/21/904680577/you-2-0-woop-woop"
+ ],
+ "nota": "Tema pedido por Alberto (31 dic, en vivo): vision board, estilo caricatura suave tipo acuarela (inspiración general, personajes propios), un solo Short piloto para YouTube. Kappes & Oettingen (2011, JESP 47(4)): 4 estudios; fantasías positivas bajaron la energía (presión arterial, estudios 1 y 4; autorreporte, 2 y 3); estudio 3: fantasía positiva de la semana → menos metas cumplidas que el control; explicación de los autores: disfrutar mentalmente el resultado relaja (BPS Research Digest). Oettingen & Schwörer (2013, Frontiers in Psychology 4:562): contraste mental (deseo + obstáculo) y su combinación con intenciones de implementación (si… entonces…) produce más cambio de conducta que cada una sola o que solo fantasear; WOOP = Wish, Outcome, Obstacle, Plan (NPR 2020). Taylor & Pham (1999, PSPB 25(2)): simular el proceso de estudio aumentó el estudio y mejoró calificaciones frente a simular el resultado. Las notas del tablero son ejemplos (no consejo financiero).",
+ "scenes": [
+  {
+   "say": "¿Vas a hacer un vision board para este año? Espera… hay un detalle que puede hacer que no funcione.",
+   "cam": {
+    "x": 540,
+    "y": 900,
+    "z": 1.0
+   },
+   "cam2": {
+    "x": 500,
+    "y": 990,
+    "z": 1.14
+   },
+   "chica": {
+    "cara": "sorpresa",
+    "pose": "brazos"
+   },
+   "obj": [
+    {
+     "k": "foto",
+     "tipo": "avion",
+     "x": 590,
+     "y": 400,
+     "t": "viajar",
+     "esc": 0.9,
+     "rot": -0.04
+    },
+    {
+     "k": "foto",
+     "tipo": "casa",
+     "x": 870,
+     "y": 390,
+     "t": "mi casa",
+     "esc": 0.9,
+     "rot": 0.05
+    }
+   ],
+   "hud": [
+    {
+     "k": "titulo",
+     "t": "Vision board 2027",
+     "y": 150,
+     "tam": 96
+    },
+    {
+     "k": "sello",
+     "t": "¿NO FUNCIONA?",
+     "x": 720,
+     "y": 560,
+     "tam": 64,
+     "p": "funcione",
+     "d": -0.2
+    }
+   ],
+   "mus": "foso"
+  },
+  {
+   "say": "Recortas fotos de lo que sueñas: un viaje, tu casa, ahorrar, aprender algo nuevo.",
+   "cam": {
+    "x": 600,
+    "y": 860,
+    "z": 1.06
+   },
+   "cam2": {
+    "x": 640,
+    "y": 800,
+    "z": 1.14
+   },
+   "chica": {
+    "cara": "feliz",
+    "pose": "pin",
+    "mano": [
+     290,
+     -640
+    ]
+   },
+   "obj": [
+    {
+     "k": "foto",
+     "tipo": "avion",
+     "x": 590,
+     "y": 400,
+     "t": "viajar",
+     "esc": 0.9,
+     "rot": -0.04,
+     "p": "viaje",
+     "d": -0.1
+    },
+    {
+     "k": "foto",
+     "tipo": "casa",
+     "x": 870,
+     "y": 390,
+     "t": "mi casa",
+     "esc": 0.9,
+     "rot": 0.05,
+     "p": "casa",
+     "d": -0.1
+    },
+    {
+     "k": "foto",
+     "tipo": "ahorro",
+     "x": 590,
+     "y": 690,
+     "t": "ahorrar",
+     "esc": 0.9,
+     "rot": 0.03,
+     "p": "ahorrar",
+     "d": -0.1
+    },
+    {
+     "k": "foto",
+     "tipo": "libro",
+     "x": 870,
+     "y": 700,
+     "t": "aprender",
+     "esc": 0.9,
+     "rot": -0.05,
+     "p": "aprender",
+     "d": -0.1
+    }
+   ],
+   "mus": "mayor"
+  },
+  {
+   "say": "Se siente increíble… pero ahí está el problema.",
+   "cam": {
+    "x": 520,
+    "y": 900,
+    "z": 1.05
+   },
+   "cam2": {
+    "x": 420,
+    "y": 1000,
+    "z": 1.2
+   },
+   "chica": {
+    "cara": "feliz",
+    "pose": "brazos",
+    "tilt": 0.08
+   },
+   "obj": [
+    {
+     "k": "foto",
+     "tipo": "avion",
+     "x": 590,
+     "y": 400,
+     "t": "viajar",
+     "esc": 0.9,
+     "rot": -0.04
+    },
+    {
+     "k": "foto",
+     "tipo": "casa",
+     "x": 870,
+     "y": 390,
+     "t": "mi casa",
+     "esc": 0.9,
+     "rot": 0.05
+    },
+    {
+     "k": "foto",
+     "tipo": "ahorro",
+     "x": 590,
+     "y": 690,
+     "t": "ahorrar",
+     "esc": 0.9,
+     "rot": 0.03
+    },
+    {
+     "k": "foto",
+     "tipo": "libro",
+     "x": 870,
+     "y": 700,
+     "t": "aprender",
+     "esc": 0.9,
+     "rot": -0.05
+    },
+    {
+     "k": "corazones",
+     "x": 250,
+     "y": 800,
+     "r": 0
+    }
+   ],
+   "hud": [
+    {
+     "k": "sello",
+     "t": "EL PROBLEMA",
+     "x": 700,
+     "y": 520,
+     "tam": 70,
+     "p": "problema",
+     "d": -0.1
+    }
+   ],
+   "mus": "foso"
+  },
+  {
+   "say": "En estudios de la psicóloga Gabriele Oettingen, imaginar solo el final feliz bajó la energía de la gente; se notó hasta en la presión arterial.",
+   "cam": {
+    "x": 540,
+    "y": 960,
+    "z": 1.0
+   },
+   "cam2": {
+    "x": 540,
+    "y": 960,
+    "z": 1.06
+   },
+   "chica": {
+    "cara": "pensativa",
+    "pose": "piensa"
+   },
+   "obj": [
+    {
+     "k": "foto",
+     "tipo": "avion",
+     "x": 590,
+     "y": 400,
+     "t": "viajar",
+     "esc": 0.9,
+     "rot": -0.04
+    },
+    {
+     "k": "foto",
+     "tipo": "casa",
+     "x": 870,
+     "y": 390,
+     "t": "mi casa",
+     "esc": 0.9,
+     "rot": 0.05
+    },
+    {
+     "k": "foto",
+     "tipo": "ahorro",
+     "x": 590,
+     "y": 690,
+     "t": "ahorrar",
+     "esc": 0.9,
+     "rot": 0.03
+    },
+    {
+     "k": "foto",
+     "tipo": "libro",
+     "x": 870,
+     "y": 700,
+     "t": "aprender",
+     "esc": 0.9,
+     "rot": -0.05
+    }
+   ],
+   "hud": [
+    {
+     "k": "bateria",
+     "x": 700,
+     "y": 560,
+     "de": 100,
+     "a": 25,
+     "baja": {
+      "p": "bajó",
+      "d": 0
+     },
+     "dur": 2.2,
+     "r": 0.1
+    }
+   ],
+   "fuente": "Fuente: Kappes y Oettingen (2011), J. of Experimental Social Psychology",
+   "mus": "menor"
+  },
+  {
+   "say": "Según los autores, el cerebro lo disfruta como si ya lo hubieras logrado. Quienes soñaron con una semana perfecta cumplieron menos metas.",
+   "cam": {
+    "x": 540,
+    "y": 960,
+    "z": 1.06
+   },
+   "cam2": {
+    "x": 560,
+    "y": 930,
+    "z": 1.12
+   },
+   "chica": {
+    "cara": "seria",
+    "pose": "normal"
+   },
+   "obj": [
+    {
+     "k": "foto",
+     "tipo": "avion",
+     "x": 590,
+     "y": 400,
+     "t": "viajar",
+     "esc": 0.9,
+     "rot": -0.04
+    },
+    {
+     "k": "foto",
+     "tipo": "casa",
+     "x": 870,
+     "y": 390,
+     "t": "mi casa",
+     "esc": 0.9,
+     "rot": 0.05
+    },
+    {
+     "k": "foto",
+     "tipo": "ahorro",
+     "x": 590,
+     "y": 690,
+     "t": "ahorrar",
+     "esc": 0.9,
+     "rot": 0.03
+    },
+    {
+     "k": "foto",
+     "tipo": "libro",
+     "x": 870,
+     "y": 700,
+     "t": "aprender",
+     "esc": 0.9,
+     "rot": -0.05
+    }
+   ],
+   "hud": [
+    {
+     "k": "lista",
+     "x": 690,
+     "y": 600,
+     "titulo": "Mi semana",
+     "items": [
+      {
+       "t": "Ejercicio",
+       "ok": true,
+       "p": "perfecta",
+       "d": 0
+      },
+      {
+       "t": "Ahorrar",
+       "ok": false,
+       "p": "cumplieron",
+       "d": 0
+      },
+      {
+       "t": "Leer",
+       "ok": false,
+       "p": "menos",
+       "d": 0
+      }
+     ],
+     "r": 0.2
+    }
+   ],
+   "fuente": "Fuente: Kappes y Oettingen (2011), J. of Experimental Social Psychology",
+   "mus": "menor"
+  },
+  {
+   "say": "La solución: junto a cada foto, pega tu obstáculo… y tu plan: si pasa esto, entonces hago esto.",
+   "cam": {
+    "x": 640,
+    "y": 800,
+    "z": 1.12
+   },
+   "cam2": {
+    "x": 680,
+    "y": 760,
+    "z": 1.2
+   },
+   "chica": {
+    "cara": "feliz",
+    "pose": "pin",
+    "mano": [
+     450,
+     -640
+    ]
+   },
+   "obj": [
+    {
+     "k": "foto",
+     "tipo": "avion",
+     "x": 590,
+     "y": 400,
+     "t": "viajar",
+     "esc": 0.9,
+     "rot": -0.04
+    },
+    {
+     "k": "foto",
+     "tipo": "casa",
+     "x": 870,
+     "y": 390,
+     "t": "mi casa",
+     "esc": 0.9,
+     "rot": 0.05
+    },
+    {
+     "k": "foto",
+     "tipo": "ahorro",
+     "x": 590,
+     "y": 690,
+     "t": "ahorrar",
+     "esc": 0.9,
+     "rot": 0.03
+    },
+    {
+     "k": "foto",
+     "tipo": "libro",
+     "x": 870,
+     "y": 700,
+     "t": "aprender",
+     "esc": 0.9,
+     "rot": -0.05
+    },
+    {
+     "k": "nota",
+     "k2": "OBSTÁCULO",
+     "t": "gasto en\nantojos",
+     "x": 690,
+     "y": 540,
+     "rot": 0.08,
+     "esc": 0.7,
+     "c": "#F7D774",
+     "p": "obstáculo",
+     "d": 0,
+     "capa": "atras"
+    },
+    {
+     "k": "nota",
+     "k2": "PLAN",
+     "t": "si cobro,\naparto primero",
+     "kc": "#5E8F4E",
+     "x": 760,
+     "y": 790,
+     "rot": -0.06,
+     "esc": 0.7,
+     "c": "#CFE8B8",
+     "p": "plan",
+     "d": 0
+    },
+    {
+     "k": "hilo",
+     "de": [
+      690,
+      470
+     ],
+     "a": [
+      760,
+      720
+     ],
+     "p": "entonces",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Oettingen y Schwörer (2013), Frontiers in Psychology",
+   "mus": "mayor"
+  },
+  {
+   "say": "Se llama WOOP: deseo, resultado, obstáculo y plan. Junto con un plan concreto, cambió más hábitos que solo soñar.",
+   "cam": {
+    "x": 540,
+    "y": 960,
+    "z": 1.0
+   },
+   "cam2": {
+    "x": 540,
+    "y": 960,
+    "z": 1.05
+   },
+   "chica": {
+    "cara": "feliz",
+    "pose": "senala"
+   },
+   "obj": [
+    {
+     "k": "foto",
+     "tipo": "avion",
+     "x": 590,
+     "y": 400,
+     "t": "viajar",
+     "esc": 0.9,
+     "rot": -0.04
+    },
+    {
+     "k": "foto",
+     "tipo": "casa",
+     "x": 870,
+     "y": 390,
+     "t": "mi casa",
+     "esc": 0.9,
+     "rot": 0.05
+    },
+    {
+     "k": "foto",
+     "tipo": "ahorro",
+     "x": 590,
+     "y": 690,
+     "t": "ahorrar",
+     "esc": 0.9,
+     "rot": 0.03
+    },
+    {
+     "k": "foto",
+     "tipo": "libro",
+     "x": 870,
+     "y": 700,
+     "t": "aprender",
+     "esc": 0.9,
+     "rot": -0.05
+    }
+   ],
+   "hud": [
+    {
+     "k": "woop",
+     "y": 600,
+     "pasos": [
+      {
+       "p": "deseo",
+       "d": -0.1
+      },
+      {
+       "p": "resultado",
+       "d": -0.1
+      },
+      {
+       "p": "obstáculo",
+       "d": -0.1
+      },
+      {
+       "p": "plan",
+       "d": -0.1
+      }
+     ],
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: Oettingen y Schwörer (2013), Frontiers in Psychology",
+   "mus": "mayor"
+  },
+  {
+   "say": "Y no imagines solo la meta: imagina el camino. Los estudiantes que visualizaron cómo estudiar sacaron mejores notas que los que imaginaron su calificación.",
+   "cam": {
+    "x": 540,
+    "y": 960,
+    "z": 1.0
+   },
+   "cam2": {
+    "x": 540,
+    "y": 960,
+    "z": 1.04
+   },
+   "chica": {
+    "cara": "pensativa",
+    "pose": "piensa"
+   },
+   "obj": [
+    {
+     "k": "foto",
+     "tipo": "avion",
+     "x": 590,
+     "y": 400,
+     "t": "viajar",
+     "esc": 0.9,
+     "rot": -0.04
+    },
+    {
+     "k": "foto",
+     "tipo": "casa",
+     "x": 870,
+     "y": 390,
+     "t": "mi casa",
+     "esc": 0.9,
+     "rot": 0.05
+    },
+    {
+     "k": "foto",
+     "tipo": "ahorro",
+     "x": 590,
+     "y": 690,
+     "t": "ahorrar",
+     "esc": 0.9,
+     "rot": 0.03
+    },
+    {
+     "k": "foto",
+     "tipo": "libro",
+     "x": 870,
+     "y": 700,
+     "t": "aprender",
+     "esc": 0.9,
+     "rot": -0.05
+    }
+   ],
+   "hud": [
+    {
+     "k": "comparar",
+     "y": 600,
+     "izq": {
+      "e": "10",
+      "t": "imaginar\nla calificación"
+     },
+     "der": {
+      "e": "1·2·3",
+      "t": "imaginar\ncómo estudiar"
+     },
+     "gana": {
+      "p": "mejores",
+      "d": 0
+     },
+     "r": 0.2
+    }
+   ],
+   "fuente": "Fuente: Taylor y Pham (1999), Pers. and Social Psychology Bulletin",
+   "mus": "menor"
+  },
+  {
+   "say": "Tu vision board sí funciona… si tiene un camino. ¿Cuál será la primera foto del tuyo?",
+   "cam": {
+    "x": 600,
+    "y": 760,
+    "z": 1.12
+   },
+   "cam2": {
+    "x": 540,
+    "y": 900,
+    "z": 1.0
+   },
+   "chica": {
+    "cara": "feliz",
+    "pose": "hola"
+   },
+   "obj": [
+    {
+     "k": "foto",
+     "tipo": "avion",
+     "x": 590,
+     "y": 400,
+     "t": "viajar",
+     "esc": 0.9,
+     "rot": -0.04
+    },
+    {
+     "k": "foto",
+     "tipo": "casa",
+     "x": 870,
+     "y": 390,
+     "t": "mi casa",
+     "esc": 0.9,
+     "rot": 0.05
+    },
+    {
+     "k": "foto",
+     "tipo": "ahorro",
+     "x": 590,
+     "y": 690,
+     "t": "ahorrar",
+     "esc": 0.9,
+     "rot": 0.03
+    },
+    {
+     "k": "foto",
+     "tipo": "libro",
+     "x": 870,
+     "y": 700,
+     "t": "aprender",
+     "esc": 0.9,
+     "rot": -0.05
+    },
+    {
+     "k": "nota",
+     "k2": "PLAN",
+     "t": "un paso\npor semana",
+     "kc": "#5E8F4E",
+     "x": 730,
+     "y": 560,
+     "rot": -0.05,
+     "esc": 0.7,
+     "c": "#CFE8B8",
+     "r": 0.3
+    }
+   ],
+   "hud": [
+    {
+     "k": "titulo",
+     "t": "¿Cuál será tu\nprimera foto?",
+     "y": 170,
+     "tam": 84
+    },
+    {
+     "k": "marca",
+     "y": 1580,
+     "p": "tuyo",
+     "d": 0.2
+    }
+   ],
+   "mus": "mayor",
+   "gap": 0.6
+  }
+ ],
+ "post": "¿Vas a hacer un vision board para 2027? Hay un detalle que puede hacer que no funcione.\n\nEn estudios de la psicóloga Gabriele Oettingen, imaginar solo el final feliz bajó la energía de las personas (se notó hasta en la presión arterial), y quienes fantasearon con una semana perfecta cumplieron menos metas. Según los autores, el cerebro disfruta el logro como si ya hubiera pasado. La solución: junto a cada foto, escribe tu obstáculo y un plan «si pasa esto, entonces hago esto». Se llama WOOP (deseo, resultado, obstáculo y plan). Y en vez de imaginar solo la meta, imagina el camino: estudiantes que visualizaron cómo estudiar sacaron mejores notas que los que imaginaron su calificación.\n\n¿Cuál será la primera foto de tu vision board?\n\nFuentes: Kappes y Oettingen (2011), Journal of Experimental Social Psychology; Oettingen y Schwörer (2013), Frontiers in Psychology; Taylor y Pham (1999), Personality and Social Psychology Bulletin. Ilustración original. Voz generada con IA.",
+ "redes_textos": {
+  "tiktok": "Tu vision board puede quitarte energía… si solo tiene el final feliz. Agrégale esto. ¿Cuál será tu primera foto? #VisionBoard #Metas2027 #Psicología",
+  "youtube": {
+   "titulo": "Tu vision board no funciona… si le falta esto #Shorts",
+   "descripcion": "Imaginar solo el final feliz puede bajar tu energía (Oettingen). La clave: junto a cada foto, tu obstáculo y un plan «si… entonces…» (WOOP), y visualizar el camino, no solo la meta.\n\nFuentes: Kappes y Oettingen (2011); Oettingen y Schwörer (2013); Taylor y Pham (1999).\n\n#VisionBoard #Metas2027 #Psicología"
+  }
+ }
+}
