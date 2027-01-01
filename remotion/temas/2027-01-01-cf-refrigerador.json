@@ -1,0 +1,1153 @@
+{
+ "id": "2027-01-01-cf-refrigerador",
+ "serie": "¿CÓMO FUNCIONAN LAS COSAS?",
+ "titulo": "¿Cómo funciona un refrigerador?",
+ "marca": "IMPULSO REAL",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/29b3e9fd63584d4c8b371c3cf279dd9b/content_generation/PAOTNTDp9jbMlvGLen95/Qi5e0HF3QSPiW6jMmh5S/content.mp3?Expires=1798862400&KeyName=assets-cdn-key-1&Signature=m6mlIj4IvdoNK3Bt5b7yhfX0k6Q=",
+ "ajuste": {
+  "voz_max": 58.2,
+  "pausa_max": 0.3,
+  "tempo_max": 1.12,
+  "intro": 0.25,
+  "cola": 1.5
+ },
+ "tema": {
+  "fondo": "#0D1320",
+  "fondo2": "#15203A",
+  "tinta": "#EAF1FF",
+  "tenue": "#7F8DAA",
+  "acento": "#FF6A3D",
+  "calor": "#FF4B3A",
+  "tibio": "#FF9A3C",
+  "frio": "#3FB4F5",
+  "frio2": "#8E7CFF",
+  "linea": "#2A3A5E",
+  "fuente": "Montserrat",
+  "fuenteTitulo": "Bebas"
+ },
+ "claves": {
+  "calor": [
+   "calor",
+   "caliente",
+   "calor:",
+   "caliente."
+  ],
+  "frio": [
+   "frío",
+   "frío,",
+   "frío?",
+   "enfría",
+   "enfría:",
+   "muchísimo."
+  ],
+  "acento": [
+   "compresor.",
+   "compresor",
+   "serpentines",
+   "válvula",
+   "refrigerante",
+   "presión",
+   "presión.",
+   "evapora",
+   "líquido."
+  ]
+ },
+ "mundo": {
+  "piezas": [
+   {
+    "id": "piso",
+    "k": "rect",
+    "x": -200,
+    "y": 1445,
+    "w": 1480,
+    "h": 500,
+    "fill": "#101A2E"
+   },
+   {
+    "id": "zoclo",
+    "k": "linea",
+    "pts": [
+     [
+      -200,
+      1445
+     ],
+     [
+      1280,
+      1445
+     ]
+    ],
+    "col": "#2A3A5E",
+    "w": 4
+   },
+   {
+    "id": "termometro",
+    "k": "termometro",
+    "x": -10,
+    "y": 640,
+    "h": 300,
+    "t": "COCINA"
+   },
+   {
+    "id": "cuerpo",
+    "k": "rect",
+    "x": 330,
+    "y": 520,
+    "w": 390,
+    "h": 820,
+    "r": 26,
+    "fill": "#17233D",
+    "stroke": "#C9D6F2",
+    "sw": 6
+   },
+   {
+    "id": "division",
+    "k": "rect",
+    "x": 336,
+    "y": 760,
+    "w": 378,
+    "h": 18,
+    "fill": "#22314F"
+   },
+   {
+    "id": "aislante",
+    "k": "rect",
+    "x": 676,
+    "y": 526,
+    "w": 38,
+    "h": 808,
+    "fill": "#1D2B48"
+   },
+   {
+    "id": "repisa1",
+    "k": "linea",
+    "pts": [
+     [
+      345,
+      1000
+     ],
+     [
+      670,
+      1000
+     ]
+    ],
+    "col": "#52648C",
+    "w": 5
+   },
+   {
+    "id": "repisa2",
+    "k": "linea",
+    "pts": [
+     [
+      345,
+      1180
+     ],
+     [
+      670,
+      1180
+     ]
+    ],
+    "col": "#52648C",
+    "w": 5
+   },
+   {
+    "id": "comida",
+    "k": "comida",
+    "items": [
+     {
+      "k": "botella",
+      "x": 380,
+      "y": 1000
+     },
+     {
+      "k": "leche",
+      "x": 450,
+      "y": 1000
+     },
+     {
+      "k": "manzana",
+      "x": 560,
+      "y": 1000
+     },
+     {
+      "k": "caja",
+      "x": 400,
+      "y": 1180
+     },
+     {
+      "k": "manzana",
+      "x": 520,
+      "y": 1180
+     },
+     {
+      "k": "botella",
+      "x": 610,
+      "y": 1180
+     }
+    ]
+   },
+   {
+    "id": "cuarto_motor",
+    "k": "rect",
+    "x": 600,
+    "y": 1340,
+    "w": 230,
+    "h": 100,
+    "r": 10,
+    "fill": "#121C31",
+    "stroke": "#3A4C74",
+    "sw": 3
+   },
+   {
+    "id": "compresor",
+    "k": "motor",
+    "x": 760,
+    "y": 1392,
+    "r": 44
+   },
+   {
+    "id": "valvula",
+    "k": "valvula",
+    "x": 712,
+    "y": 640
+   },
+   {
+    "id": "puerta",
+    "k": "puerta",
+    "x": 300,
+    "y": 520,
+    "w": 34,
+    "h": 820
+   },
+   {
+    "id": "tapa",
+    "k": "tapa",
+    "x": 300,
+    "y": 515,
+    "w": 430,
+    "h": 830
+   },
+   {
+    "id": "ondas_in",
+    "k": "ondas",
+    "col": "tibio",
+    "lista": [
+     [
+      [
+       420,
+       980
+      ],
+      [
+       440,
+       730
+      ]
+     ],
+     [
+      [
+       520,
+       975
+      ],
+      [
+       540,
+       730
+      ]
+     ],
+     [
+      [
+       610,
+       1160
+      ],
+      [
+       640,
+       730
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "ondas_out",
+    "k": "ondas",
+    "col": "calor",
+    "lista": [
+     [
+      [
+       900,
+       760
+      ],
+      [
+       1040,
+       700
+      ]
+     ],
+     [
+      [
+       905,
+       980
+      ],
+      [
+       1050,
+       960
+      ]
+     ],
+     [
+      [
+       900,
+       1200
+      ],
+      [
+       1040,
+       1230
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "aire_frio",
+    "k": "ondas",
+    "col": "frio",
+    "lista": [
+     [
+      [
+       310,
+       1250
+      ],
+      [
+       120,
+       1330
+      ]
+     ],
+     [
+      [
+       310,
+       1080
+      ],
+      [
+       110,
+       1100
+      ]
+     ]
+    ]
+   },
+   {
+    "id": "ondas_motor",
+    "k": "ondas",
+    "col": "calor",
+    "lista": [
+     [
+      [
+       830,
+       1420
+      ],
+      [
+       1010,
+       1440
+      ]
+     ]
+    ]
+   }
+  ],
+  "tramos": [
+   {
+    "id": "descarga",
+    "pts": [
+     [
+      790,
+      1372
+     ],
+     [
+      872,
+      1372
+     ],
+     [
+      872,
+      556
+     ],
+     [
+      845,
+      556
+     ]
+    ],
+    "c": [
+     "calor",
+     "calor"
+    ],
+    "w": 11
+   },
+   {
+    "id": "condensador",
+    "serp": {
+     "x0": 845,
+     "x1": 745,
+     "y0": 580,
+     "y1": 1290,
+     "paso": 48
+    },
+    "c": [
+     "calor",
+     "tibio"
+    ],
+    "w": 11
+   },
+   {
+    "id": "capilar",
+    "pts": [
+     [
+      745,
+      1305
+     ],
+     [
+      712,
+      1305
+     ],
+     [
+      712,
+      660
+     ]
+    ],
+    "c": [
+     "tibio",
+     "tibio"
+    ],
+    "w": 5
+   },
+   {
+    "id": "evaporador",
+    "serp": {
+     "x0": 690,
+     "x1": 380,
+     "y0": 640,
+     "y1": 735,
+     "paso": 24,
+     "desde": [
+      712,
+      640
+     ]
+    },
+    "c": [
+     "frio",
+     "frio2"
+    ],
+    "w": 9
+   },
+   {
+    "id": "succion",
+    "pts": [
+     [
+      694,
+      712
+     ],
+     [
+      694,
+      1400
+     ],
+     [
+      716,
+      1400
+     ]
+    ],
+    "c": [
+     "frio2",
+     "frio2"
+    ],
+    "w": 10
+   }
+  ]
+ },
+ "escenas": [
+  {
+   "tipo": "pregunta",
+   "say": "¿Sabías que tu refrigerador no produce frío?",
+   "cam": {
+    "x": 540,
+    "y": 850,
+    "z": 0.74
+   },
+   "big": {
+    "t": "TU REFRI <em>NO</em>\nPRODUCE FRÍO",
+    "y": 250
+   },
+   "v": {
+    "tapa": 1,
+    "flujo": 0,
+    "termo": 0.45
+   },
+   "sfx": [
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.0
+    },
+    {
+     "k": "clic",
+     "s": 0,
+     "at": 0.85
+    }
+   ]
+  },
+  {
+   "tipo": "objeto",
+   "say": "Lo que hace es mover el calor: lo saca de adentro y lo echa a tu cocina. Y lo logra con un líquido que viaja en círculos.",
+   "cam": {
+    "x": 580,
+    "y": 960,
+    "z": 0.86
+   },
+   "cam2": {
+    "x": 600,
+    "y": 950,
+    "z": 0.92
+   },
+   "chip": {
+    "n": "LA IDEA",
+    "t": "MOVER EL CALOR",
+    "col": "acento"
+   },
+   "v": {
+    "tapa": {
+     "a": 0,
+     "s": 0,
+     "at": 0.05,
+     "dur": 1.6
+    },
+    "ondas_in": {
+     "a": 1,
+     "s": 0,
+     "at": 0.45
+    },
+    "ondas_out": {
+     "a": 1,
+     "s": 0,
+     "at": 0.75
+    },
+    "flujo": {
+     "a": 1,
+     "s": 1,
+     "at": 0.2
+    }
+   },
+   "etiquetas": [
+    {
+     "p": [
+      540,
+      860
+     ],
+     "t": "ADENTRO",
+     "sub": "le saca el calor",
+     "col": "frio",
+     "s": 0,
+     "at": 0.45
+    },
+    {
+     "p": [
+      930,
+      1080
+     ],
+     "t": "COCINA",
+     "sub": "recibe el calor",
+     "col": "calor",
+     "s": 0,
+     "at": 0.78,
+     "lado": "izq"
+    }
+   ],
+   "insignias": [
+    {
+     "t": "CIRCUITO CERRADO",
+     "col": "acento",
+     "s": 1,
+     "at": 0.55
+    }
+   ],
+   "sfx": [
+    {
+     "k": "escaner",
+     "s": 0,
+     "at": 0.03
+    },
+    {
+     "k": "fluido",
+     "s": 1,
+     "at": 0.2,
+     "d": 3.5
+    }
+   ]
+  },
+  {
+   "tipo": "paso",
+   "say": "Todo empieza en el compresor. Aprieta el gas refrigerante y lo deja caliente y a alta presión.",
+   "cam": {
+    "x": 745,
+    "y": 1330,
+    "z": 1.85
+   },
+   "cam2": {
+    "x": 750,
+    "y": 1320,
+    "z": 2.0
+   },
+   "chip": {
+    "n": "PASO 1",
+    "t": "COMPRESOR",
+    "col": "calor"
+   },
+   "foco": [
+    "compresor",
+    "descarga",
+    "cuarto_motor",
+    "succion"
+   ],
+   "v": {
+    "ondas_in": 0,
+    "ondas_out": 0,
+    "vibra": 1,
+    "vel": 1.3
+   },
+   "etiquetas": [
+    {
+     "p": [
+      760,
+      1392
+     ],
+     "t": "COMPRESOR",
+     "sub": "la bomba del circuito",
+     "col": "acento",
+     "s": 0,
+     "at": 0.55,
+     "lado": "izq"
+    }
+   ],
+   "insignias": [
+    {
+     "t": "ALTA PRESIÓN",
+     "icono": "sube",
+     "col": "calor",
+     "s": 1,
+     "at": 0.75
+    },
+    {
+     "t": "GAS CALIENTE",
+     "icono": "calor",
+     "col": "calor",
+     "s": 1,
+     "at": 0.55
+    }
+   ],
+   "sfx": [
+    {
+     "k": "zumbido",
+     "s": 0,
+     "at": 0.4,
+     "d": 6.5
+    },
+    {
+     "k": "piston",
+     "s": 1,
+     "at": 0.1,
+     "d": 3.0
+    }
+   ]
+  },
+  {
+   "tipo": "paso",
+   "say": "Ese gas pasa por los serpentines de afuera, atrás o debajo del refrigerador. Ahí suelta su calor al aire de la cocina y se vuelve líquido.",
+   "cam": {
+    "x": 800,
+    "y": 990,
+    "z": 1.2
+   },
+   "cam2": {
+    "x": 810,
+    "y": 940,
+    "z": 1.3
+   },
+   "chip": {
+    "n": "PASO 2",
+    "t": "CONDENSADOR",
+    "col": "tibio"
+   },
+   "foco": [
+    "condensador",
+    "descarga",
+    "ondas_out"
+   ],
+   "v": {
+    "vibra": 0,
+    "vel": 1,
+    "ondas_out": {
+     "a": 1,
+     "s": 1,
+     "at": 0.15
+    }
+   },
+   "etiquetas": [
+    {
+     "p": [
+      845,
+      700
+     ],
+     "t": "SERPENTINES",
+     "sub": "atrás o abajo",
+     "col": "tibio",
+     "s": 0,
+     "at": 0.35,
+     "lado": "izq"
+    }
+   ],
+   "insignias": [
+    {
+     "t": "SUELTA CALOR",
+     "icono": "calor",
+     "col": "calor",
+     "s": 1,
+     "at": 0.3
+    },
+    {
+     "t": "GAS → LÍQUIDO",
+     "col": "tibio",
+     "s": 1,
+     "at": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "k": "fluido",
+     "s": 0,
+     "at": 0.1,
+     "d": 4
+    },
+    {
+     "k": "calor",
+     "s": 1,
+     "at": 0.2,
+     "d": 2.5
+    }
+   ]
+  },
+  {
+   "tipo": "paso",
+   "say": "Luego cruza una válvula de expansión, un paso muy estrecho. Al salir, la presión cae de golpe y el refrigerante se enfría muchísimo.",
+   "cam": {
+    "x": 700,
+    "y": 700,
+    "z": 2.0
+   },
+   "cam2": {
+    "x": 690,
+    "y": 680,
+    "z": 2.25
+   },
+   "chip": {
+    "n": "PASO 3",
+    "t": "VÁLVULA DE EXPANSIÓN",
+    "col": "frio"
+   },
+   "foco": [
+    "valvula",
+    "capilar",
+    "evaporador"
+   ],
+   "v": {
+    "ondas_out": 0,
+    "spray": {
+     "a": 1,
+     "s": 1,
+     "at": 0.2
+    }
+   },
+   "etiquetas": [
+    {
+     "p": [
+      712,
+      640
+     ],
+     "t": "PASO ESTRECHO",
+     "sub": "válvula o tubo capilar",
+     "col": "frio",
+     "s": 0,
+     "at": 0.4,
+     "lado": "izq"
+    }
+   ],
+   "insignias": [
+    {
+     "t": "PRESIÓN ABAJO",
+     "icono": "baja",
+     "col": "frio",
+     "s": 1,
+     "at": 0.35
+    },
+    {
+     "t": "SE ENFRÍA",
+     "icono": "frio",
+     "col": "frio",
+     "s": 1,
+     "at": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "k": "siseo",
+     "s": 1,
+     "at": 0.15,
+     "d": 3.2
+    }
+   ]
+  },
+  {
+   "tipo": "paso",
+   "say": "Ya frío, recorre los serpentines de adentro. Ahí se evapora y le roba el calor a tu comida. Y el gas regresa al compresor para empezar otra vez.",
+   "cam": {
+    "x": 530,
+    "y": 820,
+    "z": 1.35
+   },
+   "cam2": {
+    "x": 540,
+    "y": 880,
+    "z": 1.2
+   },
+   "camSteps": [
+    {
+     "s": 2,
+     "at": 0.0,
+     "cam": {
+      "x": 580,
+      "y": 980,
+      "z": 0.86
+     },
+     "dur": 1.6
+    }
+   ],
+   "chip": {
+    "n": "PASO 4",
+    "t": "EVAPORADOR",
+    "col": "frio"
+   },
+   "foco": [
+    "evaporador",
+    "comida",
+    "ondas_in",
+    "succion",
+    "repisa1",
+    "repisa2"
+   ],
+   "focoFin": {
+    "s": 2,
+    "at": 0.0
+   },
+   "v": {
+    "spray": 0,
+    "ondas_in": {
+     "a": 1,
+     "s": 1,
+     "at": 0.35
+    },
+    "vel": {
+     "a": 1.6,
+     "s": 2,
+     "at": 0.1
+    }
+   },
+   "etiquetas": [
+    {
+     "p": [
+      540,
+      680
+     ],
+     "t": "EVAPORADOR",
+     "sub": "serpentines de adentro",
+     "col": "frio",
+     "s": 0,
+     "at": 0.45,
+     "lado": "izq"
+    }
+   ],
+   "insignias": [
+    {
+     "t": "ROBA CALOR",
+     "icono": "calor",
+     "col": "tibio",
+     "s": 1,
+     "at": 0.55
+    },
+    {
+     "t": "Y OTRA VEZ",
+     "icono": "ciclo",
+     "col": "acento",
+     "s": 2,
+     "at": 0.35
+    }
+   ],
+   "sfx": [
+    {
+     "k": "fluido",
+     "s": 0,
+     "at": 0.1,
+     "d": 3
+    },
+    {
+     "k": "burbujas",
+     "s": 1,
+     "at": 0.2,
+     "d": 2.5
+    },
+    {
+     "k": "zumbido",
+     "s": 2,
+     "at": 0.2,
+     "d": 3
+    }
+   ]
+  },
+  {
+   "tipo": "dato",
+   "say": "¿Dato curioso? Si dejas la puerta abierta para refrescar la cocina, pasa lo contrario: el calor que saca lo devuelve por atrás, más el calor del motor. La cocina termina más caliente.",
+   "cam": {
+    "x": 560,
+    "y": 960,
+    "z": 0.8
+   },
+   "cam2": {
+    "x": 560,
+    "y": 960,
+    "z": 0.84
+   },
+   "chip": {
+    "n": "DATO CURIOSO",
+    "t": "LA PUERTA ABIERTA",
+    "col": "acento"
+   },
+   "big": {
+    "t": "¿DATO <em>CURIOSO</em>?",
+    "y": 400,
+    "s": 0,
+    "at": 0,
+    "hasta": [
+     1,
+     0.05
+    ]
+   },
+   "v": {
+    "ondas_in": 0,
+    "vel": 1.3,
+    "puerta": {
+     "a": 1,
+     "s": 1,
+     "at": 0.12,
+     "dur": 1.0
+    },
+    "aire_frio": {
+     "a": 1,
+     "s": 1,
+     "at": 0.3
+    },
+    "ondas_out": {
+     "a": 1,
+     "s": 1,
+     "at": 0.55
+    },
+    "ondas_motor": {
+     "a": 1,
+     "s": 1,
+     "at": 0.82
+    },
+    "vibra": {
+     "a": 1,
+     "s": 1,
+     "at": 0.8
+    },
+    "termo": {
+     "a": 0.9,
+     "s": 2,
+     "at": 0.1,
+     "dur": 2.0
+    }
+   },
+   "etiquetas": [
+    {
+     "p": [
+      170,
+      1330
+     ],
+     "t": "SALE FRÍO",
+     "sub": "por delante",
+     "col": "frio",
+     "s": 1,
+     "at": 0.35
+    },
+    {
+     "p": [
+      960,
+      740
+     ],
+     "t": "SALE CALOR",
+     "sub": "por atrás + motor",
+     "col": "calor",
+     "s": 1,
+     "at": 0.6,
+     "lado": "izq"
+    }
+   ],
+   "insignias": [
+    {
+     "t": "COCINA MÁS CALIENTE",
+     "icono": "sube",
+     "col": "calor",
+     "s": 2,
+     "at": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.0
+    },
+    {
+     "k": "puerta",
+     "s": 1,
+     "at": 0.12
+    },
+    {
+     "k": "zumbido",
+     "s": 1,
+     "at": 0.8,
+     "d": 4
+    },
+    {
+     "k": "sube",
+     "s": 2,
+     "at": 0.1,
+     "d": 2
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "say": "Así que tu refrigerador no enfría: mueve calor. ¿Tú lo sabías? Te leo en los comentarios.",
+   "cam": {
+    "x": 560,
+    "y": 900,
+    "z": 0.62
+   },
+   "cam2": {
+    "x": 560,
+    "y": 900,
+    "z": 0.66
+   },
+   "v": {
+    "puerta": {
+     "a": 0,
+     "s": 0,
+     "at": 0,
+     "dur": 0.8
+    },
+    "aire_frio": 0,
+    "ondas_motor": 0,
+    "vibra": 0,
+    "ondas_in": 1,
+    "ondas_out": 1,
+    "termo": 0.45,
+    "vel": 1,
+    "atenua": {
+     "a": 0.75,
+     "s": 1,
+     "at": 0
+    }
+   },
+   "big": {
+    "t": "NO ENFRÍA:\n<em>MUEVE CALOR</em>",
+    "y": 380,
+    "s": 0,
+    "at": 0.1,
+    "hasta": [
+     1,
+     0.0
+    ]
+   },
+   "pregunta": {
+    "q": "¿TÚ LO\nSABÍAS?",
+    "opts": [
+     "SÍ, YA LO SABÍA",
+     "NO TENÍA IDEA"
+    ],
+    "s": 1,
+    "at": 0
+   },
+   "sfx": [
+    {
+     "k": "golpe",
+     "s": 0,
+     "at": 0.05
+    },
+    {
+     "k": "pop",
+     "s": 1,
+     "at": 0.05
+    },
+    {
+     "k": "ding",
+     "s": 2,
+     "at": 0.3
+    }
+   ]
+  }
+ ],
+ "musica": {
+  "acordes": [
+   [
+    "A2",
+    "E3",
+    "A3",
+    "C4"
+   ],
+   [
+    "F2",
+    "C3",
+    "F3",
+    "A3"
+   ],
+   [
+    "C3",
+    "G3",
+    "C4",
+    "E4"
+   ],
+   [
+    "G2",
+    "D3",
+    "G3",
+    "B3"
+   ]
+  ],
+  "compas": 4.0,
+  "nivel": 0.1,
+  "pulso": 0.05
+ },
+ "publicacion": {
+  "titulo": "¿Cómo funciona un refrigerador? 🧊 (no hace frío)",
+  "portada": [
+   "TU REFRI",
+   "NO HACE FRÍO"
+  ],
+  "facebook": "Tu refrigerador no produce frío: mueve el calor. 🧊🔥\n\nLo saca de adentro y lo echa a tu cocina con un refrigerante que viaja en círculos: compresor → serpentines de atrás → válvula de expansión → serpentines de adentro… y otra vez.\n\nY si dejas la puerta abierta para refrescar la cocina, pasa lo contrario: la cocina termina más caliente.\n\n¿Tú lo sabías? Te leo 👇",
+  "tiktok": "Tu refri NO hace frío 🤯 mueve el calor. Así funciona por dentro 🧊🔥 ¿Lo sabías? #comofunciona #refrigerador #ciencia #datoscuriosos #aprendeentiktok #impulsoreal",
+  "youtube_titulo": "¿Cómo funciona un refrigerador? Tu refri NO hace frío 🧊 #shorts",
+  "youtube": "Tu refrigerador no produce frío: mueve el calor de adentro hacia tu cocina. El compresor aprieta el refrigerante, los serpentines de atrás sueltan el calor, la válvula de expansión baja la presión y lo enfría, y los serpentines de adentro le roban el calor a la comida. ¿Y si dejas la puerta abierta? La cocina se calienta.\n\nSerie: ¿Cómo funcionan las cosas? · Impulso Real\n\n#comofunciona #refrigerador #ciencia #shorts",
+  "hashtags": [
+   "#ComoFunciona",
+   "#Refrigerador",
+   "#Ciencia",
+   "#DatosCuriosos",
+   "#ImpulsoReal"
+  ]
+ },
+ "sources": [
+  "https://courses.ems.psu.edu/egee102/node/2402",
+  "https://courses.ems.psu.edu/egee102/node/1993",
+  "https://www.ifixit.com/Wiki/How_a_Refrigerator_Works",
+  "https://home.howstuffworks.com/refrigerator4.htm",
+  "https://van.physics.illinois.edu/ask/listing/1790",
+  "https://www.physics.usyd.edu.au/super/physics_tut/activities/Thermal_Physics/Bar_Fridge.pdf",
+  "https://www.explainthatstuff.com/airconditioner.html"
+ ]
+}
