@@ -1,5 +1,8 @@
 # Agentes de redes — Señor Fútbol e Impulso Real
 
+
+> **«Mentes que cambiaron el mundo» (IR, desde el 2 ene 2027):** martes, jueves y sábado a las 14:00 (Juárez) en FB, YouTube Shorts y TikTok. Lo produce y programa su propia tarea programada con `mentes/AGENTE.md`; los demás agentes no usan ese horario de IR.
+
 Tres agentes (tareas programadas de Claude) y un publicador (GitHub Actions) trabajan en cadena. Alberto solo autoriza el temario.
 
 ```

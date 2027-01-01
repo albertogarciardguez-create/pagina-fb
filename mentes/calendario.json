@@ -1,0 +1,369 @@
+{
+ "serie": "MENTES QUE CAMBIARON EL MUNDO",
+ "pagina": "Impulso Real",
+ "dias": "martes, jueves y sábado",
+ "hora": "14:00 (Ciudad Juárez)",
+ "regla": "Cada filósofo ocupa 3 episodios seguidos (vida, idea, hoy). Pedido de Alberto, 31 dic 2026: «un día sí y uno no, pero cada semana de un filósofo».",
+ "episodios": [
+  {
+   "n": 1,
+   "fecha": "2027-01-02",
+   "hora": "14:00",
+   "filosofo": "Friedrich Nietzsche",
+   "parte": 1,
+   "enfoque": "Su vida: origen, contexto, lo que lo marcó, ideas principales y legado",
+   "id": "01-nietzsche",
+   "estado": "listo"
+  },
+  {
+   "n": 2,
+   "fecha": "2027-01-05",
+   "hora": "14:00",
+   "filosofo": "Friedrich Nietzsche",
+   "parte": 2,
+   "enfoque": "Su gran idea a fondo: qué dijo exactamente (obra y pasaje), qué quería decir y qué malentendidos circulan",
+   "id": "02-nietzsche-idea",
+   "estado": "pendiente"
+  },
+  {
+   "n": 3,
+   "fecha": "2027-01-07",
+   "hora": "14:00",
+   "filosofo": "Friedrich Nietzsche",
+   "parte": 3,
+   "enfoque": "Su idea en tu vida hoy: cómo aplicarla, con un ejercicio concreto basado en sus textos",
+   "id": "03-nietzsche-hoy",
+   "estado": "pendiente"
+  },
+  {
+   "n": 4,
+   "fecha": "2027-01-09",
+   "hora": "14:00",
+   "filosofo": "Sócrates",
+   "parte": 1,
+   "enfoque": "Su vida: origen, contexto, lo que lo marcó, ideas principales y legado",
+   "id": "04-socrates-vida",
+   "estado": "pendiente"
+  },
+  {
+   "n": 5,
+   "fecha": "2027-01-12",
+   "hora": "14:00",
+   "filosofo": "Sócrates",
+   "parte": 2,
+   "enfoque": "Su gran idea a fondo: qué dijo exactamente (obra y pasaje), qué quería decir y qué malentendidos circulan",
+   "id": "05-socrates-idea",
+   "estado": "pendiente"
+  },
+  {
+   "n": 6,
+   "fecha": "2027-01-14",
+   "hora": "14:00",
+   "filosofo": "Sócrates",
+   "parte": 3,
+   "enfoque": "Su idea en tu vida hoy: cómo aplicarla, con un ejercicio concreto basado en sus textos",
+   "id": "06-socrates-hoy",
+   "estado": "pendiente"
+  },
+  {
+   "n": 7,
+   "fecha": "2027-01-16",
+   "hora": "14:00",
+   "filosofo": "Platón",
+   "parte": 1,
+   "enfoque": "Su vida: origen, contexto, lo que lo marcó, ideas principales y legado",
+   "id": "07-platon-vida",
+   "estado": "pendiente"
+  },
+  {
+   "n": 8,
+   "fecha": "2027-01-19",
+   "hora": "14:00",
+   "filosofo": "Platón",
+   "parte": 2,
+   "enfoque": "Su gran idea a fondo: qué dijo exactamente (obra y pasaje), qué quería decir y qué malentendidos circulan",
+   "id": "08-platon-idea",
+   "estado": "pendiente"
+  },
+  {
+   "n": 9,
+   "fecha": "2027-01-21",
+   "hora": "14:00",
+   "filosofo": "Platón",
+   "parte": 3,
+   "enfoque": "Su idea en tu vida hoy: cómo aplicarla, con un ejercicio concreto basado en sus textos",
+   "id": "09-platon-hoy",
+   "estado": "pendiente"
+  },
+  {
+   "n": 10,
+   "fecha": "2027-01-23",
+   "hora": "14:00",
+   "filosofo": "Aristóteles",
+   "parte": 1,
+   "enfoque": "Su vida: origen, contexto, lo que lo marcó, ideas principales y legado",
+   "id": "10-aristoteles-vida",
+   "estado": "pendiente"
+  },
+  {
+   "n": 11,
+   "fecha": "2027-01-26",
+   "hora": "14:00",
+   "filosofo": "Aristóteles",
+   "parte": 2,
+   "enfoque": "Su gran idea a fondo: qué dijo exactamente (obra y pasaje), qué quería decir y qué malentendidos circulan",
+   "id": "11-aristoteles-idea",
+   "estado": "pendiente"
+  },
+  {
+   "n": 12,
+   "fecha": "2027-01-28",
+   "hora": "14:00",
+   "filosofo": "Aristóteles",
+   "parte": 3,
+   "enfoque": "Su idea en tu vida hoy: cómo aplicarla, con un ejercicio concreto basado en sus textos",
+   "id": "12-aristoteles-hoy",
+   "estado": "pendiente"
+  },
+  {
+   "n": 13,
+   "fecha": "2027-01-30",
+   "hora": "14:00",
+   "filosofo": "Marco Aurelio",
+   "parte": 1,
+   "enfoque": "Su vida: origen, contexto, lo que lo marcó, ideas principales y legado",
+   "id": "13-marco-aurelio-vida",
+   "estado": "pendiente"
+  },
+  {
+   "n": 14,
+   "fecha": "2027-02-02",
+   "hora": "14:00",
+   "filosofo": "Marco Aurelio",
+   "parte": 2,
+   "enfoque": "Su gran idea a fondo: qué dijo exactamente (obra y pasaje), qué quería decir y qué malentendidos circulan",
+   "id": "14-marco-aurelio-idea",
+   "estado": "pendiente"
+  },
+  {
+   "n": 15,
+   "fecha": "2027-02-04",
+   "hora": "14:00",
+   "filosofo": "Marco Aurelio",
+   "parte": 3,
+   "enfoque": "Su idea en tu vida hoy: cómo aplicarla, con un ejercicio concreto basado en sus textos",
+   "id": "15-marco-aurelio-hoy",
+   "estado": "pendiente"
+  },
+  {
+   "n": 16,
+   "fecha": "2027-02-06",
+   "hora": "14:00",
+   "filosofo": "Séneca",
+   "parte": 1,
+   "enfoque": "Su vida: origen, contexto, lo que lo marcó, ideas principales y legado",
+   "id": "16-seneca-vida",
+   "estado": "pendiente"
+  },
+  {
+   "n": 17,
+   "fecha": "2027-02-09",
+   "hora": "14:00",
+   "filosofo": "Séneca",
+   "parte": 2,
+   "enfoque": "Su gran idea a fondo: qué dijo exactamente (obra y pasaje), qué quería decir y qué malentendidos circulan",
+   "id": "17-seneca-idea",
+   "estado": "pendiente"
+  },
+  {
+   "n": 18,
+   "fecha": "2027-02-11",
+   "hora": "14:00",
+   "filosofo": "Séneca",
+   "parte": 3,
+   "enfoque": "Su idea en tu vida hoy: cómo aplicarla, con un ejercicio concreto basado en sus textos",
+   "id": "18-seneca-hoy",
+   "estado": "pendiente"
+  },
+  {
+   "n": 19,
+   "fecha": "2027-02-13",
+   "hora": "14:00",
+   "filosofo": "Epicteto",
+   "parte": 1,
+   "enfoque": "Su vida: origen, contexto, lo que lo marcó, ideas principales y legado",
+   "id": "19-epicteto-vida",
+   "estado": "pendiente"
+  },
+  {
+   "n": 20,
+   "fecha": "2027-02-16",
+   "hora": "14:00",
+   "filosofo": "Epicteto",
+   "parte": 2,
+   "enfoque": "Su gran idea a fondo: qué dijo exactamente (obra y pasaje), qué quería decir y qué malentendidos circulan",
+   "id": "20-epicteto-idea",
+   "estado": "pendiente"
+  },
+  {
+   "n": 21,
+   "fecha": "2027-02-18",
+   "hora": "14:00",
+   "filosofo": "Epicteto",
+   "parte": 3,
+   "enfoque": "Su idea en tu vida hoy: cómo aplicarla, con un ejercicio concreto basado en sus textos",
+   "id": "21-epicteto-hoy",
+   "estado": "pendiente"
+  },
+  {
+   "n": 22,
+   "fecha": "2027-02-20",
+   "hora": "14:00",
+   "filosofo": "Arthur Schopenhauer",
+   "parte": 1,
+   "enfoque": "Su vida: origen, contexto, lo que lo marcó, ideas principales y legado",
+   "id": "22-schopenhauer-vida",
+   "estado": "pendiente"
+  },
+  {
+   "n": 23,
+   "fecha": "2027-02-23",
+   "hora": "14:00",
+   "filosofo": "Arthur Schopenhauer",
+   "parte": 2,
+   "enfoque": "Su gran idea a fondo: qué dijo exactamente (obra y pasaje), qué quería decir y qué malentendidos circulan",
+   "id": "23-schopenhauer-idea",
+   "estado": "pendiente"
+  },
+  {
+   "n": 24,
+   "fecha": "2027-02-25",
+   "hora": "14:00",
+   "filosofo": "Arthur Schopenhauer",
+   "parte": 3,
+   "enfoque": "Su idea en tu vida hoy: cómo aplicarla, con un ejercicio concreto basado en sus textos",
+   "id": "24-schopenhauer-hoy",
+   "estado": "pendiente"
+  },
+  {
+   "n": 25,
+   "fecha": "2027-02-27",
+   "hora": "14:00",
+   "filosofo": "Immanuel Kant",
+   "parte": 1,
+   "enfoque": "Su vida: origen, contexto, lo que lo marcó, ideas principales y legado",
+   "id": "25-kant-vida",
+   "estado": "pendiente"
+  },
+  {
+   "n": 26,
+   "fecha": "2027-03-02",
+   "hora": "14:00",
+   "filosofo": "Immanuel Kant",
+   "parte": 2,
+   "enfoque": "Su gran idea a fondo: qué dijo exactamente (obra y pasaje), qué quería decir y qué malentendidos circulan",
+   "id": "26-kant-idea",
+   "estado": "pendiente"
+  },
+  {
+   "n": 27,
+   "fecha": "2027-03-04",
+   "hora": "14:00",
+   "filosofo": "Immanuel Kant",
+   "parte": 3,
+   "enfoque": "Su idea en tu vida hoy: cómo aplicarla, con un ejercicio concreto basado en sus textos",
+   "id": "27-kant-hoy",
+   "estado": "pendiente"
+  },
+  {
+   "n": 28,
+   "fecha": "2027-03-06",
+   "hora": "14:00",
+   "filosofo": "René Descartes",
+   "parte": 1,
+   "enfoque": "Su vida: origen, contexto, lo que lo marcó, ideas principales y legado",
+   "id": "28-descartes-vida",
+   "estado": "pendiente"
+  },
+  {
+   "n": 29,
+   "fecha": "2027-03-09",
+   "hora": "14:00",
+   "filosofo": "René Descartes",
+   "parte": 2,
+   "enfoque": "Su gran idea a fondo: qué dijo exactamente (obra y pasaje), qué quería decir y qué malentendidos circulan",
+   "id": "29-descartes-idea",
+   "estado": "pendiente"
+  },
+  {
+   "n": 30,
+   "fecha": "2027-03-11",
+   "hora": "14:00",
+   "filosofo": "René Descartes",
+   "parte": 3,
+   "enfoque": "Su idea en tu vida hoy: cómo aplicarla, con un ejercicio concreto basado en sus textos",
+   "id": "30-descartes-hoy",
+   "estado": "pendiente"
+  },
+  {
+   "n": 31,
+   "fecha": "2027-03-13",
+   "hora": "14:00",
+   "filosofo": "Confucio",
+   "parte": 1,
+   "enfoque": "Su vida: origen, contexto, lo que lo marcó, ideas principales y legado",
+   "id": "31-confucio-vida",
+   "estado": "pendiente"
+  },
+  {
+   "n": 32,
+   "fecha": "2027-03-16",
+   "hora": "14:00",
+   "filosofo": "Confucio",
+   "parte": 2,
+   "enfoque": "Su gran idea a fondo: qué dijo exactamente (obra y pasaje), qué quería decir y qué malentendidos circulan",
+   "id": "32-confucio-idea",
+   "estado": "pendiente"
+  },
+  {
+   "n": 33,
+   "fecha": "2027-03-18",
+   "hora": "14:00",
+   "filosofo": "Confucio",
+   "parte": 3,
+   "enfoque": "Su idea en tu vida hoy: cómo aplicarla, con un ejercicio concreto basado en sus textos",
+   "id": "33-confucio-hoy",
+   "estado": "pendiente"
+  },
+  {
+   "n": 34,
+   "fecha": "2027-03-20",
+   "hora": "14:00",
+   "filosofo": "Lao-Tsé",
+   "parte": 1,
+   "enfoque": "Su vida: origen, contexto, lo que lo marcó, ideas principales y legado",
+   "id": "34-lao-tse-vida",
+   "estado": "pendiente"
+  },
+  {
+   "n": 35,
+   "fecha": "2027-03-23",
+   "hora": "14:00",
+   "filosofo": "Lao-Tsé",
+   "parte": 2,
+   "enfoque": "Su gran idea a fondo: qué dijo exactamente (obra y pasaje), qué quería decir y qué malentendidos circulan",
+   "id": "35-lao-tse-idea",
+   "estado": "pendiente"
+  },
+  {
+   "n": 36,
+   "fecha": "2027-03-25",
+   "hora": "14:00",
+   "filosofo": "Lao-Tsé",
+   "parte": 3,
+   "enfoque": "Su idea en tu vida hoy: cómo aplicarla, con un ejercicio concreto basado en sus textos",
+   "id": "36-lao-tse-hoy",
+   "estado": "pendiente"
+  }
+ ]
+}
