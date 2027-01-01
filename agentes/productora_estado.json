@@ -67,10 +67,10 @@
    "v2": "Ep v2 (ElevenLabs Edgardo, sin personaje, 5:56) en videos: ysi/ysi-ep01-meteorito-v2.mp4; pendiente decisión de Alberto si reemplaza al v1"
   },
   "marte01": {
-   "fb_video": "2706572809779530",
-   "fb_programado": "2027-01-01T02:00:00Z",
+   "fb_video": "2267660887468075",
+   "fb_programado": "2027-01-01T20:00:00Z (1 p. m. Juárez)",
    "yt": "manual (Alberto) — Windsor sin cupo semanal",
-   "reel": "send_later 31 dic 19:20 Juárez",
+   "reel": "1 ene 13:20 Juárez",
    "archivos": "videos: ysi/ysi-marte-ep01.mp4, ysi/ysi-short-marte01.mp4, ysi/ysi-marte-ep01-miniatura.jpg"
   },
   "ep02": {
@@ -78,9 +78,13 @@
    "fb_programado": "2027-01-08T02:00:00Z"
   },
   "marte02": {
-   "estado": "listo, sin programar (esperando fecha de Alberto)",
+   "estado": "programado",
    "archivos": "videos: ysi/ysi-marte-ep02.mp4, ysi/ysi-short-marte02.mp4, ysi/ysi-marte-ep02-miniatura.jpg",
-   "duracion": "8:02 (incluye 12.7 s de pantalla final)"
+   "duracion": "8:02 (incluye 12.7 s de pantalla final)",
+   "fb_video": "1726207432492586",
+   "fb_programado": "2027-01-02T02:00:00Z (1 ene 7 p. m. Juárez)",
+   "reel": "1 ene 19:20 Juárez",
+   "yt": "manual (Alberto)"
   }
  }
 }
