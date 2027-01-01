@@ -1,0 +1,644 @@
+{
+ "id": "2027-01-01-ir-celular-9-suspension",
+ "titulo": "¿Tu celular termina en 9? Te lo pueden cortar entre hoy y el domingo",
+ "serie": "Noticia explicada (servicio)",
+ "categoria": "Noticia de servicio",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+10%",
+ "edge_tono": "+0Hz",
+ "cola": 1.2,
+ "post": "Si tu celular termina en 9 y no lo vinculaste a tu CURP, te lo pueden suspender entre hoy y el domingo 3 de enero.\n\nEl plazo venció el 31 de diciembre y no hubo prórroga. Las compañías tienen hasta 72 horas para suspender: sin llamadas, mensajes, datos ni recargas. Siguen funcionando el 911 y el 089, y WhatsApp solo con wifi.\n\nNo pierdes tu número: la Comisión Reguladora de Telecomunicaciones (CRT) dice que la línea se reactiva en cualquier momento y sin costo. Se hace en registratulinea.crt.gob.mx (identificación oficial y CURP) o en una tienda de tu compañía.\n\n¿Ya revisaste la línea de tus papás?\n\nFuentes: CRT (portal y publicaciones del 27 y 31 dic); TV Azteca (31 dic 2026); Global Media (23 dic 2026). Voz generada con IA.",
+ "hashtags": [
+  "#Noticias",
+  "#CURP",
+  "#Celular",
+  "#México"
+ ],
+ "sources": [
+  "https://www.tvazteca.com/aztecanoticias/termina-el-registro-obligatorio-de-celulares-en-mexico-a-que-hora-podrian-suspender-tu-linea/",
+  "https://www.globalmedia.mx/articles/registro_de_lineas_celulares_crt_descarta_prorroga_y_mantiene_el_31_de_diciembre_como_limite",
+  "https://registratulinea.crt.gob.mx"
+ ],
+ "nota": "Seguimiento con hecho nuevo del 24 dic (registro-celular-9): el plazo ya venció y empieza la ventana de suspensión de 72 h (1–3 ene). TV Azteca 31 dic: sin hora fija, hasta 72 h; se cortan llamadas, SMS, datos y recargas; siguen 911/079/089 y apps por wifi; reactivación en registratulinea.crt.gob.mx o tienda con identificación y CURP. Global Media 23 dic (cita a CRT): 'puede ser reactivada en cualquier momento sin costo'; sin prórroga. Número ilustrativo 55 1234 5679 (ficticio).",
+ "scenes": [
+  {
+   "say": "Si tu celular termina en nueve y no lo registraste, te lo pueden cortar entre hoy y el domingo.",
+   "fondo": [
+    "#141A22",
+    "#2B3A4E"
+   ],
+   "x": 900,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "¿Tu celular\ntermina en 9?",
+     "x": 520,
+     "y": -1330,
+     "tam": 96,
+     "rot": -0.03,
+     "c": "#FF6B00",
+     "linea": 1
+    },
+    {
+     "k": "telefono",
+     "x": 360,
+     "y": -640,
+     "esc": 0.75,
+     "r": 0,
+     "cab": "55 1234 5679",
+     "c": "#D8392B",
+     "msj": [
+      {
+       "t": "¿Ya registraste\ntu línea?",
+       "r": 0
+      },
+      {
+       "t": "SIN SERVICIO",
+       "p": "cortar",
+       "d": -0.1
+      }
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_izq",
+     "cara": "serio",
+     "yaw": -0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "para",
+     "cara": "preocupado",
+     "yaw": -0.8,
+     "p": "cortar",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "cortar",
+     "d": 0
+    }
+   ],
+   "fuente": "Recreación ilustrativa · Fuente: TV Azteca (31 dic 2026) · CRT"
+  },
+  {
+   "say": "El plazo venció el treinta y uno de diciembre… y no hubo prórroga.",
+   "fondo": [
+    "#F2F1EB",
+    "#C9B98F"
+   ],
+   "x": 900,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "dia",
+     "mes": "DICIEMBRE",
+     "de": "31",
+     "x": 360,
+     "y": -820,
+     "esc": 1.1,
+     "r": 0
+    },
+    {
+     "k": "sello",
+     "t": "SIN PRÓRROGA",
+     "x": 450,
+     "y": -1260,
+     "tam": 70,
+     "c": "#D8392B",
+     "p": "prórroga",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": -0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "serio",
+     "yaw": -0.8,
+     "p": "prórroga",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "pop",
+     "p": "prórroga",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Global Media (23 dic 2026) · CRT"
+  },
+  {
+   "say": "Las compañías tienen hasta setenta y dos horas para suspenderlas.",
+   "fondo": [
+    "#141A22",
+    "#2B3A4E"
+   ],
+   "x": 900,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "reloj24",
+     "x": 370,
+     "y": -850,
+     "rad": 230,
+     "noche": 18,
+     "t": "72 H",
+     "l": "1 AL 3 DE ENERO",
+     "tam": 110,
+     "tl": 34,
+     "r": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_izq",
+     "cara": "enfasis",
+     "yaw": -0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre_izq",
+     "cara": "serio",
+     "yaw": -0.8,
+     "p": "horas",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: TV Azteca (31 dic 2026) · CRT"
+  },
+  {
+   "say": "Sin registro, no hay llamadas, ni mensajes, ni datos, ni recargas.",
+   "fondo": [
+    "#1E1630",
+    "#4A2C6E"
+   ],
+   "x": 900,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "LLAMADAS",
+     "x": 360,
+     "y": -1280,
+     "w": 420,
+     "h": 120,
+     "tam": 60,
+     "c": "#D8392B",
+     "p": "llamadas",
+     "d": -0.2
+    },
+    {
+     "k": "cartel",
+     "t": "MENSAJES",
+     "x": 360,
+     "y": -1110,
+     "w": 420,
+     "h": 120,
+     "tam": 60,
+     "c": "#D8392B",
+     "p": "mensajes",
+     "d": -0.2,
+     "rot": 0.04
+    },
+    {
+     "k": "cartel",
+     "t": "DATOS",
+     "x": 360,
+     "y": -940,
+     "w": 420,
+     "h": 120,
+     "tam": 60,
+     "c": "#D8392B",
+     "p": "datos",
+     "d": -0.2
+    },
+    {
+     "k": "cartel",
+     "t": "RECARGAS",
+     "x": 360,
+     "y": -770,
+     "w": 420,
+     "h": 120,
+     "tam": 60,
+     "c": "#D8392B",
+     "p": "recargas",
+     "d": -0.2,
+     "rot": 0.04
+    },
+    {
+     "k": "marcax",
+     "tipo": "no",
+     "x": 600,
+     "y": -620,
+     "esc": 1.0,
+     "p": "recargas",
+     "d": 0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "para",
+     "cara": "serio",
+     "yaw": -0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "ancho",
+     "cara": "preocupado",
+     "yaw": -0.8,
+     "p": "recargas",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "pop",
+     "p": "mensajes",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "recargas",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: TV Azteca (31 dic 2026) · CRT"
+  },
+  {
+   "say": "Lo que sí funciona: el nueve uno uno y el cero ochenta y nueve. Y WhatsApp, solo con wifi.",
+   "fondo": [
+    "#12261E",
+    "#2C5A46"
+   ],
+   "x": 900,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "911 · 089",
+     "l": "SIGUEN FUNCIONANDO",
+     "x": 370,
+     "y": -1250,
+     "w": 480,
+     "h": 190,
+     "tam": 80,
+     "tl": 30,
+     "c": "#2E9E5F",
+     "r": 0
+    },
+    {
+     "k": "marcax",
+     "tipo": "ok",
+     "x": 370,
+     "y": -980,
+     "esc": 1.0,
+     "p": "funciona",
+     "d": 0
+    },
+    {
+     "k": "cartel",
+     "t": "WHATSAPP",
+     "l": "SOLO CON WIFI",
+     "x": 370,
+     "y": -740,
+     "w": 440,
+     "h": 170,
+     "tam": 64,
+     "tl": 30,
+     "c": "#1F7A7C",
+     "p": "WhatsApp",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre_izq",
+     "cara": "feliz",
+     "yaw": -0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_izq",
+     "cara": "enfasis",
+     "yaw": -0.8,
+     "p": "WhatsApp",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: TV Azteca (31 dic 2026) · CRT"
+  },
+  {
+   "say": "Lo bueno: no pierdes tu número. Según la Comisión, se reactiva cuando quieras… y sin costo.",
+   "fondo": [
+    "#F2F1EB",
+    "#C9B98F"
+   ],
+   "x": 900,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "sello",
+     "t": "REACTIVACIÓN\nSIN COSTO",
+     "x": 450,
+     "y": -1200,
+     "tam": 62,
+     "c": "#2E9E5F",
+     "p": "costo",
+     "d": -0.2,
+     "rot": -0.08
+    },
+    {
+     "k": "telefono",
+     "x": 360,
+     "y": -560,
+     "esc": 0.55,
+     "r": 0,
+     "cab": "55 1234 5679",
+     "c": "#2E9E5F",
+     "msj": [
+      {
+       "t": "LÍNEA ACTIVA",
+       "p": "reactiva",
+       "d": 0
+      }
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "feliz",
+     "yaw": -0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "camara",
+     "cara": "feliz",
+     "yaw": -0.8,
+     "p": "costo",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "pop",
+     "p": "reactiva",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Global Media (23 dic 2026) · CRT"
+  },
+  {
+   "say": "Regístrala en el portal de la Comisión, con tu identificación y tu CURP… o en la tienda de tu compañía.",
+   "fondo": [
+    "#141A22",
+    "#2B3A4E"
+   ],
+   "x": 900,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "registratulinea.crt.gob.mx",
+     "l": "IDENTIFICACIÓN OFICIAL + CURP",
+     "x": 540,
+     "y": -1280,
+     "w": 860,
+     "h": 180,
+     "tam": 52,
+     "tl": 32,
+     "c": "#FF6B00",
+     "r": 0
+    },
+    {
+     "k": "solicitud",
+     "t": "CURP",
+     "x": 360,
+     "y": -720,
+     "esc": 0.9,
+     "p": "CURP",
+     "d": -0.2,
+     "y2": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": -0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_izq",
+     "cara": "enfasis",
+     "yaw": -0.8,
+     "p": "CURP",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: CRT (portal oficial) · TV Azteca (31 dic 2026)"
+  },
+  {
+   "say": "¿Ya revisaste la línea de tus papás?",
+   "fondo": [
+    "#F2F1EB",
+    "#C9B98F"
+   ],
+   "x": 900,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "t": "¿Y la línea\nde tus papás?",
+     "x": 520,
+     "y": -1330,
+     "tam": 96,
+     "rot": -0.03,
+     "c": "#FF6B00",
+     "linea": 1,
+     "r": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "picaro",
+     "yaw": -0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_izq",
+     "cara": "feliz",
+     "yaw": -0.8,
+     "p": "papás",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Impulso Real · información de servicio"
+  }
+ ]
+}

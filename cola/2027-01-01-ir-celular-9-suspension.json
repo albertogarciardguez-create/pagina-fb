@@ -1,0 +1,42 @@
+{
+ "id": "2027-01-01-ir-celular-9-suspension",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2027-01-01-ir-celular-9-suspension.json",
+ "hora": "2027-01-01 16:00",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Noticia explicada (cómic)",
+ "serie": "Noticia explicada · servicio",
+ "modelo": "C · servicio con fecha límite (1–3 ene)",
+ "tema": "Registro de celulares: venció el plazo de los números terminados en 9 (31 dic), sin prórroga; suspensión en hasta 72 h (1–3 ene); qué se corta, qué sigue (911/089, WhatsApp con wifi); reactivación sin costo (seguimiento del 24 dic con hecho nuevo)",
+ "titulo": "¿Tu celular termina en 9? Qué pasa del 1 al 3 de enero #Shorts",
+ "texto": "Si tu celular termina en 9 y no lo vinculaste a tu CURP, te lo pueden suspender entre hoy y el domingo 3 de enero.\n\nEl plazo venció el 31 de diciembre y no hubo prórroga. Las compañías tienen hasta 72 horas para suspender: sin llamadas, mensajes, datos ni recargas. Siguen funcionando el 911 y el 089, y WhatsApp solo con wifi.\n\nNo pierdes tu número: la Comisión Reguladora de Telecomunicaciones (CRT) dice que la línea se reactiva en cualquier momento y sin costo. Se hace en registratulinea.crt.gob.mx (identificación oficial y CURP) o en una tienda de tu compañía.\n\n¿Ya revisaste la línea de tus papás?\n\nFuentes: CRT (portal y publicaciones del 27 y 31 dic); TV Azteca (31 dic 2026); Global Media (23 dic 2026). Voz generada con IA.\n\n#Noticias #CURP #Celular #México",
+ "redes_textos": {
+  "tiktok": "¿Tu celular termina en 9? Si no lo registraste, te lo pueden suspender entre hoy y el domingo. No pierdes tu número. #CURP #Celular #México",
+  "youtube": {
+   "titulo": "¿Tu celular termina en 9? Qué pasa del 1 al 3 de enero #Shorts",
+   "descripcion": "Venció el registro de líneas terminadas en 9 y no hubo prórroga: las compañías tienen hasta 72 horas para suspender. Qué se corta, qué sigue funcionando y cómo reactivarla sin costo.\n\n#CURP #Celular #México"
+  }
+ },
+ "gancho": "Si tu celular termina en nueve y no lo registraste, te lo pueden cortar entre hoy y el domingo.",
+ "estilo": "presentador Jorge a la derecha; celular que pasa a SIN SERVICIO y luego LÍNEA ACTIVA, calendario 31, reloj 72 H, carteles tachados, credencial CURP",
+ "costo": "$0 de generación (voz edge)",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 16,
+  "originalidad": 12,
+  "valor": 15,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 88,
+  "evaluador": "autoevaluación del agente"
+ },
+ "auditoria": "visual (se corrigieron sellos cortados en el borde y un sello «NO» sobrante en la credencial), narrativa, ortográfica, factual (2 fuentes + portal CRT; «hasta 72 h» y «sin costo» citados a la CRT; número de celular ficticio), derechos (todo dibujado): OK. Nota: seguimiento del 24 dic con hecho nuevo (venció el plazo y empieza la suspensión).",
+ "solo_render": true
+}
