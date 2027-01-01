@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1819219876874419",
+   "url": "https://www.facebook.com/325163200942174/videos/1819219876874419",
+   "programado": "2027-01-01 14:00",
+   "via": "windsor",
+   "fecha": "2027-01-01 06:33"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2027-01-01-sf4-1400-mercado-abierto.mp4",
- "actualizado": "2027-01-01 06:20"
+ "actualizado": "2027-01-01 06:35",
+ "estado": "completo"
 }

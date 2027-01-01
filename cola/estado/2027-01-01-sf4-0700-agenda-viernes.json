@@ -1,6 +1,16 @@
 {
- "redes": {},
- "error_video": "el motor falló (1): Traceback (most recent call last):\n  File \"/home/runner/work/pagina-fb/pagina-fb/engine/build_post.py\", line 534, in <module>\n    construir(sys.argv[1])\n    ~~~~~~~~~^^^^^^^^^^^^^\n  File \"/home/runner/work/pagina-fb/pagina-fb/engine/build_post.py\", line 395, in construir\n    m = MARCA[h[\"pagina\"]]\n              ~^^^^^^^^^^\nKeyError: 'pagina'\n",
- "intentos_video": 1,
- "actualizado": "2027-01-01 06:18"
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1559671849543489",
+   "post_id": "325163200942174_1559671849543489",
+   "url": "https://www.facebook.com/325163200942174/posts/1559671849543489",
+   "programado": "2027-01-01 07:00",
+   "via": "windsor",
+   "fecha": "2027-01-01 06:30",
+   "imagen": "https://raw.githubusercontent.com/albertogarciardguez-create/pagina-fb/main/docs/tarjetas/2027-01-01-sf4-0700-agenda-viernes.jpg"
+  }
+ },
+ "estado": "completo",
+ "actualizado": "2027-01-01 06:35"
 }
