@@ -1,0 +1,25 @@
+{
+ "id": "2027-01-01-sf4-1245-res-al-nassr-al-hilal",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2027-01-01-sf4-1245-res-al-nassr-al-hilal.json",
+ "hora": "2027-01-01 12:45",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen resultado",
+ "tema": "FINAL Al Nassr 0-1 Al Hilal (Mandash); Cristiano a la madera, sigue en 992; Al Hilal +6",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 88,
+  "gancho": 18,
+  "actualidad": 19,
+  "exactitud": 15,
+  "valor_informativo": 14,
+  "conversacion": 8,
+  "visual": 8,
+  "monetizable": 6
+ },
+ "costo": "$0"
+}

@@ -1,0 +1,239 @@
+{
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "id": "2027-01-01-sf4-res-al-nassr-al-hilal",
+ "titulo": "SF 4.0 · Al Nassr 0-1 Al Hilal: Mandash, Cristiano a la madera y sigue en 992; Al Hilal +6",
+ "liga": "LIGA SAUDÍ",
+ "colores": [
+  "#F5D000",
+  "#1E4FB0"
+ ],
+ "nota": "Verificado 1 ene 12:45. Final 0-1 (ESPN FT + Excélsior 12:27 CDMX; dsn.pe y Polsat titulares). Gol de Mandash (ESPN, Excélsior, Bolavip, 101GG); minuto 28 (Excélsior, Bolavip) vs 29 (ESPN, 101GG) → sin minuto. Entró por Martinelli (101GG + Bolavip). Centro de Summerville (Excélsior, Bolavip, 101GG). Cristiano: disparo a la madera (Excélsior larguero, 101GG woodwork); cambio 82' (Excélsior) vs 83' (ESPN) → «en la recta final». Al Hilal 46 y +6 (Excélsior + Polsat). Antes: 43 y 40 (ESPN, Africa Soccer). 992 goles (WST, Diário do Pará, 31 dic). Próximo: Al Fateh 7 ene (The Week + Bolavip, 28 dic).",
+ "scenes": [
+  {
+   "say": "¡Cristiano se quedó sin gol en el derbi… y el Al Hilal ganó uno a cero para escaparse en la cima!",
+   "mus": "deportivo",
+   "resalta": [
+    "cristiano",
+    "derbi",
+    "al hilal"
+   ],
+   "chip": {
+    "t": "FINAL · DERBI DE RIAD",
+    "r": 0
+   },
+   "graf": [
+    {
+     "k": "marcador",
+     "local": "AL NASSR",
+     "visita": "AL HILAL",
+     "cl": "#F5D000",
+     "cv": "#1E4FB0",
+     "gl": 0,
+     "gv": 1,
+     "min": "FINAL",
+     "autores": {
+      "v": [
+       "Mandash"
+      ]
+     },
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "golpes": [
+    {
+     "r": 0.05
+    }
+   ],
+   "fuente": "ESPN · Excélsior"
+  },
+  {
+   "say": "El gol lo hizo Sultan Mandash, que había entrado de cambio por Gabriel Martinelli, tras un centro de Summerville.",
+   "mus": "deportivo",
+   "resalta": [
+    "mandash",
+    "martinelli",
+    "summerville"
+   ],
+   "colores": [
+    "#1E4FB0",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "titular",
+     "t": "ENTRÓ DE CAMBIO\nY LO GANÓ",
+     "hl": [
+      1
+     ],
+     "sub": "SULTAN MANDASH, EN EL PRIMER TIEMPO",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Bolavip · 101 Great Goals"
+  },
+  {
+   "say": "Cristiano estrelló un disparo en la madera y salió de cambio en la recta final.",
+   "mus": "deportivo",
+   "resalta": [
+    "madera",
+    "cambio"
+   ],
+   "colores": [
+    "#F5D000",
+    "#0B1F4B"
+   ],
+   "graf": [
+    {
+     "k": "titular",
+     "t": "CRISTIANO\nA LA MADERA",
+     "hl": [
+      1
+     ],
+     "sub": "Y SALIÓ DE CAMBIO EN LA RECTA FINAL",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Excélsior · 101 Great Goals"
+  },
+  {
+   "say": "Sigue en novecientos noventa y dos goles: le faltan ocho para los mil.",
+   "mus": "deportivo",
+   "resalta": [
+    "novecientos",
+    "ocho",
+    "mil"
+   ],
+   "colores": [
+    "#F5D000",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "dato",
+     "n": "992",
+     "l": "GOLES DE CRISTIANO\nA 8 DE LOS 1,000",
+     "cuenta": true,
+     "s": 0,
+     "at": 0.05
+    }
+   ],
+   "fuente": "Excélsior · WST"
+  },
+  {
+   "say": "Con el triunfo, el Al Hilal llega a cuarenta y seis puntos y le saca seis al Al Nassr.",
+   "mus": "deportivo",
+   "resalta": [
+    "cuarenta",
+    "seis"
+   ],
+   "colores": [
+    "#1E4FB0",
+    "#F5D000"
+   ],
+   "graf": [
+    {
+     "k": "tabla",
+     "titulo": "LIGA SAUDÍ",
+     "filas": [
+      {
+       "pos": 1,
+       "t": "AL HILAL",
+       "pts": 46,
+       "hl": true,
+       "c": "#1E4FB0"
+      },
+      {
+       "pos": 2,
+       "t": "AL NASSR",
+       "pts": 40,
+       "c": "#F5D000"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Excélsior · Polsat Sport"
+  },
+  {
+   "say": "Cristiano vuelve a buscar el gol novecientos noventa y tres el jueves siete, contra el Al Fateh.",
+   "mus": "deportivo",
+   "resalta": [
+    "jueves",
+    "fateh"
+   ],
+   "colores": [
+    "#F5D000",
+    "#0B1F4B"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "LO QUE VIENE",
+     "items": [
+      {
+       "a": "JUE 7",
+       "t": "AL NASSR VS AL FATEH · LIGA"
+      },
+      {
+       "a": "MAR 12",
+       "t": "VS AL KHOLOOD · COPA DEL REY"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "The Week · Bolavip"
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Todavía le alcanza al Al Nassr para pelear la liga?",
+   "mus": "deportivo",
+   "q": [
+    "¿LE ALCANZA AL AL NASSR",
+    "PARA PELEAR LA LIGA?"
+   ],
+   "opts": [
+    "SÍ, QUEDA MUCHO",
+    "NO, YA ES DEL AL HILAL"
+   ]
+  }
+ ],
+ "post": "⚽ FINAL: Al Nassr 0-1 Al Hilal\n\nSultan Mandash, que entró por Gabriel Martinelli, le dio el derbi de Riad al líder. Cristiano pegó en la madera, salió de cambio en la recta final y sigue en 992 goles.\n\nAl Hilal 46 · Al Nassr 40. Cristiano vuelve el jueves 7 ante el Al Fateh.\n\n¿Todavía le alcanza al Al Nassr para pelear la liga?",
+ "hashtags": [
+  "#Cristiano",
+  "#AlNassr",
+  "#AlHilal",
+  "#SeñorFútbol"
+ ],
+ "redes_textos": {
+  "tiktok": "Al Nassr 0-1 Al Hilal: Cristiano pegó en la madera y sigue en 992 goles; el Al Hilal se va a 6 puntos ⚽ ¿Le alcanza al Al Nassr? #futbol #cristianoronaldo #alnassr #alhilal",
+  "youtube": {
+   "titulo": "Cristiano sin gol: Al Hilal gana el derbi y se va a 6 #Shorts",
+   "descripcion": "Al Nassr 0-1 Al Hilal: Mandash decide el derbi de Riad; Cristiano sigue en 992.\n#Cristiano #AlNassr"
+  }
+ },
+ "sources": [
+  "https://www.espn.com.au/football/match/_/gameId/401900840/al-hilal-al-nassr",
+  "https://www.excelsior.com.mx/deportes/video-cristiano-ronaldo-deja-ir-gol-993-y-nassr-inicia-2027-con-derrota",
+  "https://www.101greatgoals.com/football/al-nassr-vs-al-hilal-live-watch-video-mandash-cristiano-ronaldo-goal-saudi-pro-league-martinelli/",
+  "https://bolavip.com/mx/futbol-internacional/sigue-en-vivo-y-online-a-cristiano-ronaldo-en-al-nassr-vs-al-hilal-por-la-saudi-pro-league-minuto-a-minuto",
+  "https://www.polsatsport.pl/wiadomosc/2027-01-01/ronaldo-bez-gola-al-nassr-z-porazka-w-derbach-lider-odskoczyl-na-szesc-punktow/",
+  "https://www.theweek.in/news/sports/2026/12/24/cristiano-ronaldo-score-his-1000th-career-goal-al-nassr-fixtures-date-venue-ist.html"
+ ]
+}

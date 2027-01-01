@@ -1,0 +1,26 @@
+{
+ "id": "2027-01-01-sf4-res-al-nassr-al-hilal",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2027-01-01-sf4-res-al-nassr-al-hilal.json",
+ "hora": "2027-01-01 13:15",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF 4.0 · video corto deportivo (tema mesa) · resultado",
+ "serie": "Resultado",
+ "tema": "Al Nassr 0-1 Al Hilal: Mandash; Cristiano a la madera y sigue en 992; Al Hilal 46, +6",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 88,
+  "gancho": 18,
+  "actualidad": 19,
+  "exactitud": 15,
+  "valor_informativo": 13,
+  "conversacion": 9,
+  "visual": 9,
+  "monetizable": 5
+ },
+ "costo": "$0"
+}
