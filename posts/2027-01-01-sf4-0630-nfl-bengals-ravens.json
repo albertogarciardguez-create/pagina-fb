@@ -1,0 +1,23 @@
+{
+ "id": "2027-01-01-sf4-0630-nfl-bengals-ravens",
+ "plantilla": "resultado",
+ "etiqueta": "FUERA DEL FÚTBOL",
+ "liga": "NFL · SEMANA 17",
+ "estado": "FINAL · TIEMPO EXTRA",
+ "local": "BENGALS",
+ "visita": "RAVENS",
+ "cl": "#FB4F14",
+ "cv": "#5A3FC0",
+ "gl": 37,
+ "gv": 30,
+ "autores": {"l": ["TD de Iosivas en el tiempo extra", "Chase: 3 TD"], "v": ["Henry: 2 TD por tierra"]},
+ "nota": "<em>Cincinnati es campeón de la AFC Norte</em> y vuelve a playoffs por primera vez desde 2022",
+ "fuente": "Fuentes: AP · ESPN",
+ "actualizado": "1 ene · 6:30 a. m.",
+ "post": "🏈 Fuera del fútbol · FINAL en tiempo extra: Bengals 37-30 Ravens\n\nJoe Burrow encontró a Andrei Iosivas con un pase de touchdown de 8 yardas en el tiempo extra y Cincinnati (11-5) se quedó con la AFC Norte. Ja'Marr Chase atrapó 3 touchdowns; Derrick Henry anotó 2 por tierra para Baltimore (5-10-1).\n\nLos Bengals vuelven a playoffs por primera vez desde 2022.\n\n¿Cincinnati llega para pelear el Super Bowl o se queda en la primera ronda? 👇",
+ "hashtags": ["#NFL", "#FueraDelFútbol", "#Bengals", "#Ravens", "#SeñorFútbol"],
+ "sources": [
+  "https://abcnews.com/Sports/wireStory/bengals-clinch-afc-north-title-37-30-victory-139295259",
+  "https://www.espn.com/nfl/story/_/id/50931670/2026-nfl-baltimore-ravens-cincinnati-bengals-week-17"
+ ]
+}

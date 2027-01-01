@@ -1,0 +1,26 @@
+{
+ "id": "2027-01-01-sf4-0630-nfl-bengals-ravens",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2027-01-01-sf4-0630-nfl-bengals-ravens.json",
+ "hora": "2027-01-01 06:35",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen resultado (Fuera del fútbol)",
+ "tema": "Bengals 37-30 Ravens en tiempo extra: Cincinnati campeón de la AFC Norte",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 86,
+  "gancho": 16,
+  "actualidad": 19,
+  "exactitud": 15,
+  "valor_informativo": 14,
+  "conversacion": 8,
+  "visual": 8,
+  "monetizable": 6
+ },
+ "costo": "$0",
+ "serie": "Fuera del fútbol · NFL"
+}

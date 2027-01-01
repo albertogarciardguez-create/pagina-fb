@@ -1,0 +1,25 @@
+{
+ "id": "2027-01-01-sf4-0700-agenda-viernes",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2027-01-01-sf4-0700-agenda-viernes.json",
+ "hora": "2027-01-01 07:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen agenda",
+ "tema": "Agenda del 1 ene: Al Nassr–Al Hilal 9:30 y Leeds–Everton 13:00, y el fin de semana",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 86,
+  "gancho": 16,
+  "actualidad": 19,
+  "exactitud": 15,
+  "valor_informativo": 14,
+  "conversacion": 8,
+  "visual": 8,
+  "monetizable": 6
+ },
+ "costo": "$0"
+}

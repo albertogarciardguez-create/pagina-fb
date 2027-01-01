@@ -1,0 +1,25 @@
+{
+ "id": "2027-01-01-sf4-0700-agenda-viernes",
+ "plantilla": "agenda",
+ "liga": "AGENDA · HOY",
+ "etiqueta": "LA JORNADA DE HOY",
+ "fecha": "VIERNES 1 DE ENERO",
+ "items": [
+  {"h": "9:30", "partido": "AL NASSR VS AL HILAL", "liga": "Liga saudí · Cristiano, a 8 goles de los 1,000"},
+  {"h": "13:00", "partido": "LEEDS VS EVERTON", "liga": "Premier League · único partido del día"},
+  {"h": "SÁB 8:00", "partido": "ARSENAL VS IPSWICH", "liga": "Premier League · el líder abre el 2027"},
+  {"h": "SÁB 13:00", "partido": "ESPANYOL VS BARCELONA", "liga": "LaLiga · derbi catalán"},
+  {"h": "DOM 8:15", "partido": "REAL MADRID VS GETAFE", "liga": "LaLiga"}
+ ],
+ "fuente": "Fuentes: Khel Now · Africa Soccer · Sports Mole",
+ "actualizado": "1 ene · 6:30 a. m.",
+ "post": "📅 Arranca el 2027 con Cristiano y Premier (hora de Cd. Juárez)\n\nHOY\n9:30 a. m. Al Nassr vs Al Hilal · Liga saudí (Al-Awwal Park)\n1:00 p. m. Leeds vs Everton · Premier League (Elland Road)\n\nEL FIN DE SEMANA\nSáb 8:00 a. m. Arsenal vs Ipswich · Premier League\nSáb 1:00 p. m. Espanyol vs Barcelona · LaLiga\nDom 8:15 a. m. Real Madrid vs Getafe · LaLiga\n\nAl Hilal (43) le saca 3 puntos al Al Nassr (40) y Cristiano llega con 992 goles: le faltan 8 para los 1,000.\n\n¿Cristiano le mete gol al Al Hilal en el primer partido del año? 👇",
+ "hashtags": ["#Cristiano", "#AlNassr", "#PremierLeague", "#LaLiga", "#SeñorFútbol"],
+ "sources": [
+  "https://africasoccer.com/al-nassr-v-al-hilal-what-time-is-the-2027-riyadh-derby-and-how-can-you-watch-it/",
+  "https://khelnow.com/football/al-nassr-vs-al-hilal-preview-saudi-pro-league-202612",
+  "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
+  "https://www.leedsunited.com/news/festive-fixtures-confirmed-for-leeds-united",
+  "https://www.footballwebpages.co.uk/premier-league/20270101"
+ ]
+}
