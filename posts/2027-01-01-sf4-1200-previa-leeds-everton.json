@@ -1,0 +1,55 @@
+{
+ "id": "2027-01-01-sf4-1200-previa-leeds-everton",
+ "plantilla": "comparativa",
+ "liga": "PREMIER LEAGUE",
+ "etiqueta": "LA PREVIA",
+ "titulo": "HOY 1:00 P. M. · ELLAND ROAD",
+ "l": {
+  "t": "LEEDS",
+  "c": "#FFCD00"
+ },
+ "r": {
+  "t": "EVERTON",
+  "c": "#274488"
+ },
+ "filas": [
+  {
+   "label": "Puntos",
+   "l": "30",
+   "r": "19",
+   "mejor": "l"
+  },
+  {
+   "label": "Último partido",
+   "l": "5-0",
+   "r": "0-0",
+   "mejor": "l"
+  },
+  {
+   "label": "Sin ganar en liga",
+   "l": "0",
+   "r": "8",
+   "mejor": "l"
+  },
+  {
+   "label": "Sin perder en casa",
+   "l": "8",
+   "r": "—",
+   "mejor": "l"
+  }
+ ],
+ "fuente": "Fuentes: Sports Mole · Africa Soccer",
+ "actualizado": "1 ene · 7:30 a. m.",
+ "post": "⚽ El único partido de Premier del Año Nuevo: Leeds vs Everton, hoy 1:00 p. m. (hora de Cd. Juárez) en Elland Road\n\n🟡 Leeds: 30 puntos, invicto en casa (5 ganados y 3 empatados) y solo 4 goles recibidos en Elland Road. Viene de golear 5-0 al Hull.\n🔵 Everton: 19 puntos y 8 partidos de Premier sin ganar (desde principios de noviembre). Viene de empatar 0-0 con el City.\n\n¿Leeds sigue invicto en casa o el Everton por fin rompe la mala racha? 👇",
+ "hashtags": [
+  "#PremierLeague",
+  "#Leeds",
+  "#Everton",
+  "#SeñorFútbol"
+ ],
+ "sources": [
+  "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
+  "https://africasoccer.com/leeds-united-seek-fifth-straight-home-league-win-against-struggling-everton/",
+  "https://khelnow.com/football/leeds-united-vs-everton-preview-premier-league-202612"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "id": "2027-01-01-sf4-1200-previa-leeds-everton",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2027-01-01-sf4-1200-previa-leeds-everton.json",
+ "hora": "2027-01-01 12:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen comparativa (LA PREVIA)",
+ "tema": "Previa Leeds (30, invicto en casa) vs Everton (19, 8 sin ganar), hoy 13:00",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 85,
+  "gancho": 16,
+  "actualidad": 19,
+  "exactitud": 14,
+  "valor_informativo": 14,
+  "conversacion": 8,
+  "visual": 8,
+  "monetizable": 6
+ },
+ "costo": "$0"
+}

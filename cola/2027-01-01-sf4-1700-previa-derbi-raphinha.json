@@ -1,0 +1,25 @@
+{
+ "id": "2027-01-01-sf4-1700-previa-derbi-raphinha",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2027-01-01-sf4-1700-previa-derbi-raphinha.json",
+ "hora": "2027-01-01 17:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen destacado (LA PREVIA)",
+ "tema": "Previa del derbi Espanyol–Barça (sáb 13:00): Raphinha 24 goles en 17; Barça 51; bajas De Jong y Christensen",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 85,
+  "gancho": 16,
+  "actualidad": 17,
+  "exactitud": 15,
+  "valor_informativo": 14,
+  "conversacion": 8,
+  "visual": 8,
+  "monetizable": 7
+ },
+ "costo": "$0"
+}
