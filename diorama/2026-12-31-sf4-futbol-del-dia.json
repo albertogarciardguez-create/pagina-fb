@@ -1,0 +1,436 @@
+{
+ "id": "2026-12-31-sf4-futbol-del-dia",
+ "titulo": "EL FÚTBOL DEL DÍA · 31 dic: así cierra el 2026",
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.07,
+ "pausaFrase": 0.22,
+ "pausaEscena": 0.3,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "liga": "EL FÚTBOL DEL DÍA",
+ "colores": [
+  "#C4F52B",
+  "#EF0107"
+ ],
+ "nota": "Corrida 21:03 del 31 dic. No hubo partidos de los 8 temas hoy (ni resultados de la noche). Ravens–Bengals (NFL) seguía sin final confirmado a las 21:10: lo publica la corrida de las 06:07. Todos los datos salen de piezas verificadas hoy con 2+ fuentes (control 2026-12-31): tabla Premier (Sky + FWP), LaLiga (El Debate + La Grada + El Gol Digital), PSG 1-1 Arsenal y penales (ESPN + Euronews), Cruz Azul 10.ª ante Pumas y 11.ª ante Chivas (ADN40, La Razón, Uno TV, Publimetro), goleadores 2026 (ballondor.com + Footmundo + F365), Cristiano 992 (365Scores + Diário do Pará). Hora de Al Nassr–Al Hilal: 9:30 Juárez confirmada con SpaceMoney (13:30 Brasília) + WST + Bolavip + Khel Now. Leeds–Everton vie 13:00 (Leeds oficial + FWP). Arsenal–Ipswich sáb 8:00 (SI + FWP). Espanyol–Barça sáb 13:00 y Madrid–Getafe dom 8:15 (ESPN + Okdiario).",
+ "scenes": [
+  {
+   "say": "¡Se acaba el dos mil veintiséis! Y el fútbol lo cierra así: Arsenal, Barça y Al Hilal terminan el año como líderes.",
+   "mus": "deportivo",
+   "resalta": [
+    "arsenal",
+    "barça",
+    "hilal",
+    "líderes"
+   ],
+   "chip": {
+    "t": "EL FÚTBOL DEL DÍA · 31 DIC",
+    "r": 0
+   },
+   "colores": [
+    "#EF0107",
+    "#A50044"
+   ],
+   "graf": [
+    {
+     "k": "titular",
+     "t": "ASÍ CIERRA\nEL 2026",
+     "hl": [
+      1
+     ],
+     "sub": "ARSENAL, BARÇA Y AL HILAL: LÍDERES",
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "golpes": [
+    {
+     "r": 0.05
+    }
+   ],
+   "fuente": "Fuentes: Sky · El Debate · 365Scores"
+  },
+  {
+   "say": "En la Premier, el Arsenal llega a enero con cuarenta y uno: seis más que el City. Y el United cierra en el lugar quince.",
+   "mus": "deportivo",
+   "resalta": [
+    "arsenal",
+    "seis",
+    "united"
+   ],
+   "chip": {
+    "t": "PREMIER LEAGUE",
+    "s": 0,
+    "at": 0
+   },
+   "colores": [
+    "#EF0107",
+    "#6CABDD"
+   ],
+   "graf": [
+    {
+     "k": "tabla",
+     "titulo": "ASÍ TERMINA 2026",
+     "filas": [
+      {
+       "pos": 1,
+       "t": "ARSENAL",
+       "pts": 41,
+       "hl": true,
+       "c": "#EF0107"
+      },
+      {
+       "pos": 2,
+       "t": "MAN CITY",
+       "pts": 35,
+       "c": "#6CABDD"
+      },
+      {
+       "pos": 3,
+       "t": "BRIGHTON",
+       "pts": 34,
+       "c": "#0057B8"
+      },
+      {
+       "pos": 4,
+       "t": "LIVERPOOL",
+       "pts": 33,
+       "c": "#C8102E"
+      },
+      {
+       "pos": 15,
+       "t": "MAN UNITED",
+       "pts": 17,
+       "hl": true,
+       "c": "#DA291C"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: Sky Sports · FWP"
+  },
+  {
+   "say": "En LaLiga manda el Barça con cincuenta y uno; el Real Madrid, segundo, a ocho puntos.",
+   "mus": "deportivo",
+   "resalta": [
+    "barça",
+    "madrid",
+    "ocho"
+   ],
+   "chip": {
+    "t": "LALIGA",
+    "s": 0,
+    "at": 0
+   },
+   "colores": [
+    "#A50044",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "tabla",
+     "titulo": "ARRIBA DE LALIGA",
+     "filas": [
+      {
+       "pos": 1,
+       "t": "BARCELONA",
+       "pts": 51,
+       "hl": true,
+       "c": "#A50044"
+      },
+      {
+       "pos": 2,
+       "t": "REAL MADRID",
+       "pts": 43,
+       "c": "#F2F1EB"
+      },
+      {
+       "pos": 3,
+       "t": "ATLÉTICO",
+       "pts": 38,
+       "c": "#CB3524"
+      },
+      {
+       "pos": 4,
+       "t": "BETIS",
+       "pts": 31,
+       "c": "#00954C"
+      },
+      {
+       "pos": 5,
+       "t": "SEVILLA",
+       "pts": 29,
+       "c": "#D71920"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: El Debate · La Grada"
+  },
+  {
+   "say": "El año de la Champions fue del PSG: bicampeón, tras empatar uno a uno con el Arsenal en la final y ganar en penales.",
+   "mus": "deportivo",
+   "resalta": [
+    "psg",
+    "bicampeón",
+    "penales"
+   ],
+   "chip": {
+    "t": "CHAMPIONS",
+    "s": 0,
+    "at": 0
+   },
+   "colores": [
+    "#004170",
+    "#DA291C"
+   ],
+   "graf": [
+    {
+     "k": "titular",
+     "t": "PSG,\nBICAMPEÓN",
+     "hl": [
+      1
+     ],
+     "sub": "1-1 CON EL ARSENAL Y GANÓ EN PENALES",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: ESPN · Euronews"
+  },
+  {
+   "say": "Y en la Liga MX, el año fue de Cruz Azul: ganó los dos torneos, la décima ante Pumas y la once ante Chivas.",
+   "mus": "deportivo",
+   "resalta": [
+    "cruz",
+    "azul",
+    "dos",
+    "torneos"
+   ],
+   "chip": {
+    "t": "LIGA MX",
+    "s": 0,
+    "at": 0
+   },
+   "colores": [
+    "#0047AB",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "titular",
+     "t": "CRUZ AZUL,\nBICAMPEÓN",
+     "hl": [
+      1
+     ],
+     "sub": "LA 10.ª ANTE PUMAS · LA 11.ª ANTE CHIVAS",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.4
+    }
+   ],
+   "fuente": "Fuentes: ADN40 · Uno TV"
+  },
+  {
+   "say": "El goleador del año: Harry Kane, con cincuenta y seis. Mbappé metió cincuenta, Messi cuarenta y uno y Cristiano treinta y cinco.",
+   "mus": "deportivo",
+   "resalta": [
+    "kane",
+    "cincuenta",
+    "seis"
+   ],
+   "chip": {
+    "t": "GOLES EN 2026",
+    "s": 0,
+    "at": 0
+   },
+   "colores": [
+    "#DC052D",
+    "#FEBE10"
+   ],
+   "graf": [
+    {
+     "k": "barras",
+     "titulo": "GOLES EN 2026 · CLUB + SELECCIÓN",
+     "items": [
+      {
+       "t": "KANE",
+       "v": 56,
+       "c": "#DC052D"
+      },
+      {
+       "t": "MBAPPÉ",
+       "v": 50,
+       "c": "#FEBE10"
+      },
+      {
+       "t": "MESSI",
+       "v": 41,
+       "c": "#F7B5CD"
+      },
+      {
+       "t": "CRISTIANO",
+       "v": 35,
+       "c": "#F5D000"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: Ballon d'Or · Footmundo"
+  },
+  {
+   "say": "Y Cristiano empieza el dos mil veintisiete con novecientos noventa y dos: le faltan ocho para los mil.",
+   "mus": "deportivo",
+   "resalta": [
+    "cristiano",
+    "ocho",
+    "mil"
+   ],
+   "colores": [
+    "#F5D000",
+    "#1E4FB0"
+   ],
+   "graf": [
+    {
+     "k": "dato",
+     "n": 992,
+     "l": "GOLES DE CRISTIANO\nLE FALTAN 8 PARA LOS 1,000",
+     "cuenta": true,
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.45
+    }
+   ],
+   "fuente": "Fuentes: 365Scores · Diário do Pará"
+  },
+  {
+   "say": "Lo que viene: mañana a las nueve y media, Al Nassr contra Al Hilal; el sábado juegan Arsenal y Barça; y el domingo, el Madrid recibe al Getafe.",
+   "mus": "deportivo",
+   "resalta": [
+    "nassr",
+    "hilal",
+    "arsenal",
+    "barça",
+    "madrid"
+   ],
+   "colores": [
+    "#F5D000",
+    "#A50044"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "HORA DE JUÁREZ",
+     "items": [
+      {
+       "a": "VIE 09:30",
+       "t": "AL NASSR vs AL HILAL",
+       "c": "#F5D000"
+      },
+      {
+       "a": "VIE 13:00",
+       "t": "LEEDS vs EVERTON",
+       "c": "#FFCD00"
+      },
+      {
+       "a": "SÁB 08:00",
+       "t": "ARSENAL vs IPSWICH",
+       "c": "#EF0107"
+      },
+      {
+       "a": "SÁB 13:00",
+       "t": "ESPANYOL vs BARCELONA",
+       "c": "#A50044"
+      },
+      {
+       "a": "DOM 08:15",
+       "t": "REAL MADRID vs GETAFE",
+       "c": "#F2F1EB"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: WST · ESPN · Okdiario"
+  },
+  {
+   "tipo": "cierre",
+   "say": "Cristiano está a ocho de los mil: ¿llega en enero? ¡Feliz año y te leo en los comentarios!",
+   "mus": "deportivo",
+   "q": [
+    "¿CRISTIANO LLEGA A",
+    "LOS 1,000 EN ENERO?"
+   ],
+   "opts": [
+    "SÍ, EN ENERO",
+    "NO, TARDA MÁS"
+   ]
+  }
+ ],
+ "post": "⚽ EL FÚTBOL DEL DÍA · jueves 31 de diciembre: así cierra el 2026\n\n🏴 Premier: Arsenal 41 · City 35 · Brighton 34 · Liverpool 33 (18 partidos). El Man United cierra 15.º con 17.\n🇪🇸 LaLiga: Barcelona 51 · Real Madrid 43 · Atlético 38 · Betis 31 · Sevilla 29.\n⭐ Champions: el PSG, bicampeón: 1-1 con el Arsenal en la final y ganó en penales.\n🇲🇽 Liga MX: Cruz Azul ganó los dos torneos del año (la 10.ª ante Pumas y la 11.ª ante Chivas).\n⚽ Goles en 2026 (club + selección): Kane 56 · Mbappé 50 · Messi 41 · Cristiano 35.\n🐐 Cristiano empieza 2027 con 992: le faltan 8 para los 1,000.\n\nLo que viene (hora de Cd. Juárez):\nVie 1 · 9:30 Al Nassr vs Al Hilal\nVie 1 · 13:00 Leeds vs Everton\nSáb 2 · 8:00 Arsenal vs Ipswich\nSáb 2 · 13:00 Espanyol vs Barcelona\nDom 3 · 8:15 Real Madrid vs Getafe\n\n¡Feliz año! ¿Cristiano llega a los 1,000 en enero o tarda más? 👇",
+ "hashtags": [
+  "#Fútbol2026",
+  "#PremierLeague",
+  "#LaLiga",
+  "#LigaMX",
+  "#CristianoRonaldo"
+ ],
+ "sources": [
+  "https://www.skysports.com/premier-league-table",
+  "https://www.footballwebpages.co.uk/premier-league/20261230",
+  "https://www.eldebate.com/deportes/futbol/la-liga/20261220/asi-queda-clasificacion-liga-jornada-17-barca-paron-ocho-puntos-madrid_493809.html",
+  "https://lagrada.org/laliga-26-27-jornada-17-resultados-clasificacion-cronica-resumen-partidos-valencia-espanyol-lunes/",
+  "https://www.elgoldigital.com/futbol/clasificacion-laliga-jornada-17-barca-real-madrid-2026-27",
+  "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/16765643/psg-vencio-en-penales-a-arsenal-y-se-corono-bicampeon-de-la-champions",
+  "https://es.euronews.com/2026/05/31/el-paris-saint-germain-gana-la-champions-league-en-los-penaltis-ante-el-arsenal",
+  "https://www.adn40.mx/deportes/2026-05-24/tenemos-campeon-cruz-azul-se-corona-en-el-clausura-2026-de-la-liga-mx/",
+  "https://www.razon.com.mx/deportes/2026/05/24/cuantos-titulos-de-liga-mx-tiene-cruz-azul-tras-ganar-la-final-del-clausura-2026/",
+  "https://www.unotv.com/deportes/cruz-azul-hace-historia-la-maquina-vence-a-chivas-y-rompe-46-anos-sin-bicampeonato/",
+  "https://www.publimetro.com.mx/deportes/2026/12/14/cruz-azul-alcanza-la-estrella-11-y-firma-un-bicampeonato-que-espero-46-anos/",
+  "https://ballondor.com/news/posts/kane-mbappe-messi-or-cristiano-who-was-the-top-goalscorer-in-2026",
+  "https://footmundo.co.uk/top-scorers-2026-club-and-country-harry-kane-mbappe-haaland/",
+  "https://www.football365.com/news/top-scorers-2026-mbappe-haaland-kane",
+  "https://www.365scores.com/news/four-years-992-goals-and-a-title-on-the-line-cristiano-ronaldo-takes-center-stage-ahead-of-the-riyadh-derby",
+  "https://diariodopara.com.br/bola/cristiano-ronaldo-fecha-2026-oito-gols-milesimo-fora-al-nassr/",
+  "https://worldsoccertalk.com/news/cristiano-ronaldo-learns-new-kick-off-times-for-three-2027-al-nassr-saudi-pro-league-fixtures-after-seeing-al-fayha-clash-brought-forward/",
+  "https://bolavip.com/en/amp/soccer/cristiano-ronaldo-al-nassr-to-finish-2026-behind-al-hilal-but-can-catch-them-on-new-years-day",
+  "https://www.spacemoney.com.br/esportes/jogo/al-nassr-x-al-hilal-saudi-fc-01-01-2027-1603122/",
+  "https://www.leedsunited.com/news/festive-fixtures-confirmed-for-leeds-united",
+  "https://www.footballwebpages.co.uk/premier-league/20270101",
+  "https://www.espn.com.mx/futbol/espana/nota/_/id/17682638/espanyol-vs-barcelona-laliga-2026-2027-equipo-fecha-hora-y-tv-en-vivo",
+  "https://www.espn.com.mx/futbol/espana/nota/_/id/17683628/real-madrid-vs-getafe-laliga-2026-2027-equipo-fecha-hora-y-tv-en-vivo",
+  "https://okdiario.com/deportes/que-no-hay-jornada-este-fin-semana-liga-cuando-vuelve-competicion-que-partidos-jugaran-21465440"
+ ],
+ "redes_textos": {
+  "youtube": {
+   "titulo": "Así cierra el 2026: Arsenal y Barça líderes, Kane goleador y Cristiano a 8 de los 1,000 · El Fútbol del Día #Shorts",
+   "descripcion": "La Premier y LaLiga al cierre del año, el PSG bicampeón de Champions, Cruz Azul bicampeón de la Liga MX, los goleadores de 2026 y lo que viene del 1 al 3 de enero.\n¿Cristiano llega a los 1,000 en enero?\n#Fútbol2026 #PremierLeague #CristianoRonaldo"
+  },
+  "tiktok": "Así cierra el 2026: Arsenal 6 arriba en la Premier, Barça 8 arriba del Madrid, PSG bicampeón de Champions, Cruz Azul bicampeón en la Liga MX y Kane el goleador del año con 56. Cristiano arranca 2027 a 8 de los 1,000. ¿Llega en enero? #futbol #premierleague #laliga #cristianoronaldo #ligamx",
+  "facebook": "⚽ EL FÚTBOL DEL DÍA · jueves 31 de diciembre: así cierra el 2026\n\n🏴 Premier: Arsenal 41 · City 35 · Brighton 34 · Liverpool 33 (18 partidos). El Man United cierra 15.º con 17.\n🇪🇸 LaLiga: Barcelona 51 · Real Madrid 43 · Atlético 38 · Betis 31 · Sevilla 29.\n⭐ Champions: el PSG, bicampeón: 1-1 con el Arsenal en la final y ganó en penales.\n🇲🇽 Liga MX: Cruz Azul ganó los dos torneos del año (la 10.ª ante Pumas y la 11.ª ante Chivas).\n⚽ Goles en 2026 (club + selección): Kane 56 · Mbappé 50 · Messi 41 · Cristiano 35.\n🐐 Cristiano empieza 2027 con 992: le faltan 8 para los 1,000.\n\nLo que viene (hora de Cd. Juárez):\nVie 1 · 9:30 Al Nassr vs Al Hilal\nVie 1 · 13:00 Leeds vs Everton\nSáb 2 · 8:00 Arsenal vs Ipswich\nSáb 2 · 13:00 Espanyol vs Barcelona\nDom 3 · 8:15 Real Madrid vs Getafe\n\n¡Feliz año! ¿Cristiano llega a los 1,000 en enero o tarda más? 👇\n\n#Fútbol2026 #PremierLeague #LaLiga #LigaMX #CristianoRonaldo"
+ }
+}
