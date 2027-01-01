@@ -1,0 +1,48 @@
+{
+ "id": "2027-01-01-sf-serie-0800-portada-2027",
+ "plantilla": "portada",
+ "serie": "La portada del día",
+ "etiqueta": "LA PORTADA DEL 2027",
+ "liga": "AÑO NUEVO",
+ "actualizado": "1 ene · 7:30 a. m.",
+ "fecha": "Viernes 1 de enero de 2027",
+ "principal": {
+  "titulo": "EL 2027 YA RUEDA: <em>ESTO ES LO QUE VIENE</em>",
+  "bajada": "Liga MX, Champions y Mundial Femenil: las fechas que hay que apartar este año."
+ },
+ "secundarias": [
+  {
+   "tag": "LIGA MX",
+   "t": "Clausura 2027: arranca el vie 8 ene; ese día FC Juárez recibe a Cruz Azul"
+  },
+  {
+   "tag": "LIGA MX",
+   "t": "La final del Clausura: jueves 27 y domingo 30 de mayo"
+  },
+  {
+   "tag": "CHAMPIONS",
+   "t": "Final el sábado 5 de junio en el Metropolitano de Madrid"
+  },
+  {
+   "tag": "FEMENIL",
+   "t": "Mundial en Brasil del 24 de junio al 25 de julio; la final, en el Maracaná"
+  }
+ ],
+ "fuente": "Fuentes: Excélsior · Uno TV · beIN · El Universo",
+ "post": "La portada del 2027 📰 Feliz año, afición. Estas son las fechas que hay que apartar:\n\n🇲🇽 Liga MX: el Clausura 2027 arranca el viernes 8 de enero. FC Juárez recibe al bicampeón Cruz Azul en el Olímpico Benito Juárez, 8:00 p. m. (hora de Cd. Juárez).\n🏆 La final del Clausura se juega el jueves 27 y el domingo 30 de mayo.\n⭐ Champions: la final es el sábado 5 de junio en el Metropolitano de Madrid.\n💜 Mundial Femenil: Brasil, del 24 de junio al 25 de julio, con la final en el Maracaná.\n\n¿Qué partido del 2027 ya tienes marcado en el calendario?",
+ "hashtags": [
+  "#Fútbol2027",
+  "#LigaMX",
+  "#Clausura2027",
+  "#FCJuárez"
+ ],
+ "sources": [
+  "https://www.excelsior.com.mx/deportes/calendario-oficial-clausura-2027-liga-mx-fechas-jornadas",
+  "https://www.unotv.com/deportes/clausura-2027-cuando-inicia-y-cuales-son-las-fechas-importantes-calendario-de-partidos-y-clasicos/",
+  "https://www.publimetro.com.mx/deportes/2026/12/30/cuando-regresa-la-liga-mx-fecha-de-inicio-y-partidos-del-clausura-2027/",
+  "https://www.beinsports.com/en-us/soccer/uefa-champions-league/articles/when-and-where-will-the-2026-27-uefa-champions-league-final-be-played-2026-08-20",
+  "https://eluniverso.com/deportes/futbol/champions-league-2027-a-que-hora-sera-la-final-en-ecuador-nota/",
+  "https://www.excelsior.com.mx/deportes/mundial-femenil-2027-fifa-confirma-calendario-y-sedes",
+  "https://es.soccerway.com/noticias/futbol-mundial-femenino-el-mundial-femenino-de-brasil-2027-se-celebrara-entre-el-24-de-junio-y-el-25-de-julio/IJTIcjim"
+ ]
+}
