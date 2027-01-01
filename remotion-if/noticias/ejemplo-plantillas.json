@@ -1,0 +1,193 @@
+{
+ "id": "ejemplo-plantillas",
+ "nota": "Muestra de TODOS los tipos de escena para revisar el diseño. Los datos de puentes son de relleno (EJEMPLO): no publicar.",
+ "plantilla": "movilidad",
+ "fecha": "31 DIC 2026",
+ "lugar": "JUÁREZ–EL PASO",
+ "seccion": "Movilidad fronteriza",
+ "banda": {
+  "titulo": "EJEMPLO de banda inferior",
+  "fuente": "Fuente: ejemplo"
+ },
+ "ticker": [
+  "EJEMPLO de cintillo",
+  "Segundo elemento"
+ ],
+ "escenas": [
+  {
+   "tipo": "titular",
+   "kicker": "EJEMPLO",
+   "titulo": "Así van los <em>puentes</em>",
+   "lugar": "Juárez–El Paso",
+   "dur": 2
+  },
+  {
+   "tipo": "mapa",
+   "titulo": "PUENTES INTERNACIONALES",
+   "centro": [
+    31.73,
+    -106.5
+   ],
+   "zoom": 0.9,
+   "dur": 2,
+   "pines": [
+    {
+     "lugar": "sanjeronimo",
+     "at": 0,
+     "lado": "der",
+     "dy": -70
+    },
+    {
+     "lugar": "pdn",
+     "at": 0,
+     "lado": "izq",
+     "dy": 50
+    },
+    {
+     "lugar": "bota",
+     "at": 0,
+     "dy": -60
+    },
+    {
+     "lugar": "zaragoza",
+     "at": 0,
+     "lado": "izq"
+    }
+   ]
+  },
+  {
+   "tipo": "puentes",
+   "titulo": "Tiempo de espera (EJEMPLO)",
+   "hora": "Lectura de EJEMPLO · no es dato real",
+   "dur": 2,
+   "filas": [
+    {
+     "puente": "Paso del Norte",
+     "valores": [
+      "—",
+      "—",
+      "—"
+     ]
+    },
+    {
+     "puente": "Córdova–Américas",
+     "valores": [
+      "—",
+      "—",
+      "—"
+     ]
+    },
+    {
+     "puente": "Zaragoza–Ysleta",
+     "valores": [
+      "—",
+      "—",
+      "—"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "clima",
+   "ciudad": "Ciudad Juárez",
+   "temp": 20,
+   "max": 20,
+   "min": 5,
+   "estado": "Nubes y claros",
+   "dur": 2,
+   "horas": [
+    {
+     "h": "9 a. m.",
+     "temp": 5,
+     "icono": "sol"
+    },
+    {
+     "h": "12 p. m.",
+     "temp": 13,
+     "icono": "sol_nube"
+    },
+    {
+     "h": "3 p. m.",
+     "temp": 17,
+     "icono": "sol"
+    },
+    {
+     "h": "6 p. m.",
+     "temp": 15,
+     "icono": "luna"
+    },
+    {
+     "h": "9 p. m.",
+     "temp": 11,
+     "icono": "luna"
+    }
+   ],
+   "alerta": {
+    "titulo": "EJEMPLO de alerta",
+    "t": "Texto de la alerta oficial"
+   }
+  },
+  {
+   "tipo": "linea",
+   "titulo": "FIX de Banxico",
+   "pre": "$",
+   "dec": 2,
+   "dur": 2,
+   "nota": "Ejemplo de gráfica de línea",
+   "puntos": [
+    {
+     "t": "29 dic",
+     "v": 19.8885
+    },
+    {
+     "t": "30 dic",
+     "v": 20.0067
+    }
+   ]
+  },
+  {
+   "tipo": "barras",
+   "titulo": "Venta en ventanilla",
+   "pre": "$",
+   "dec": 2,
+   "dur": 2,
+   "items": [
+    {
+     "t": "BBVA",
+     "v": 20.33
+    },
+    {
+     "t": "Banamex",
+     "v": 20.54
+    },
+    {
+     "t": "Banorte",
+     "v": 20.8,
+     "hl": true
+    }
+   ]
+  },
+  {
+   "tipo": "cifras",
+   "titulo": "Cifras",
+   "dur": 2,
+   "items": [
+    {
+     "v": 158564,
+     "label": "empleos (EJEMPLO)"
+    },
+    {
+     "v": 1.8,
+     "dec": 1,
+     "suf": " %",
+     "label": "anual",
+     "color": "verde"
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "dur": 2
+  }
+ ]
+}

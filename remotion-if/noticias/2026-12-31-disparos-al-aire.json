@@ -1,0 +1,160 @@
+{
+ "id": "2026-12-31-disparos-al-aire",
+ "plantilla": "general",
+ "fecha": "31 DIC 2026",
+ "lugar": "CIUDAD JUÁREZ, CHIH.",
+ "seccion": "Seguridad y comunidad",
+ "banda": {
+  "titulo": "SSPM: disparar al aire es delito; operativo especial esta noche",
+  "fuente": "Fuentes: SSPM vía ADN (30 dic) · Norte Digital (26 dic)"
+ },
+ "ticker": [
+  "Oficinas municipales cerradas hoy y mañana; reabren el lunes 4 de enero",
+  "Juárez Bus: BRT-1, 2 y 3 operan hoy hasta las 8 p. m.",
+  "Pronóstico para hoy: máxima de 20 °C y mínima de 5 °C",
+  "Dólar interbancario: $20.02 a las 4:44 a. m. (Tribuna)"
+ ],
+ "portada": {
+  "kicker": "AÑO NUEVO 2027",
+  "titulo": "Disparar al aire <em>es delito</em>"
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "kicker": "AÑO NUEVO 2027",
+   "titulo": "Operativo contra <em>disparos al aire</em>",
+   "lugar": "Ciudad Juárez · 31 de diciembre",
+   "pines": [
+    {
+     "lugar": "juarez",
+     "at": 0
+    }
+   ],
+   "zoom": 1.2,
+   "say": "Juárez recibe el Año Nuevo con un operativo contra los disparos al aire."
+  },
+  {
+   "tipo": "mapa",
+   "titulo": "ESTA NOCHE · 31 DE DICIEMBRE",
+   "zoom": 1.0,
+   "zoom2": 1.45,
+   "centro": [
+    31.71,
+    -106.44
+   ],
+   "zona": {
+    "lat": 31.69,
+    "lon": -106.43,
+    "r": 0.075,
+    "at": 0.15
+   },
+   "pines": [
+    {
+     "lugar": "juarez",
+     "sub": "Operativo de la SSPM",
+     "at": 0.35,
+     "lado": "izq"
+    },
+    {
+     "lugar": "elpaso",
+     "at": 0.55
+    }
+   ],
+   "say": "Esta noche, durante los festejos, la Secretaría de Seguridad Pública Municipal de Ciudad Juárez tendrá un operativo especial."
+  },
+  {
+   "tipo": "puntos",
+   "titulo": "Lo que advierte la SSPM",
+   "items": [
+    {
+     "t": "Es un delito",
+     "sub": "Disparar un arma de fuego al aire",
+     "icono": "⚖",
+     "color": "rojo",
+     "at": 0.05
+    },
+    {
+     "t": "Pone en peligro a la población",
+     "sub": "Las balas caen en otro lugar",
+     "icono": "⚠",
+     "at": 0.35
+    },
+    {
+     "t": "Se atenderán los reportes",
+     "sub": "Durante los festejos de Año Nuevo",
+     "icono": "🚓",
+     "at": 0.68
+    }
+   ],
+   "say": "La corporación recordó que disparar un arma al aire es un delito y un peligro para la población, y que atenderá los reportes."
+  },
+  {
+   "tipo": "cita",
+   "autor": "César Omar Muñoz Morales",
+   "cargo": "Secretario de Seguridad Pública Municipal",
+   "q": "Más que la presencia que vamos a tener nosotros en la calle, es concientizar a la gente.",
+   "say": "Su titular, César Omar Muñoz Morales, dijo que más que la presencia en la calle, el objetivo es concientizar a la gente."
+  },
+  {
+   "tipo": "linea_tiempo",
+   "titulo": "Antecedentes en Juárez",
+   "items": [
+    {
+     "fecha": "Inicio de 2025",
+     "t": "Dos hombres heridos por disparos y un menor por bala perdida durante los festejos",
+     "at": 0.2
+    },
+    {
+     "fecha": "1 de enero de 2026",
+     "t": "Hombre de la colonia Portal del Roble, herido en el hombro por una bala perdida",
+     "color": "rojo",
+     "at": 0.55
+    }
+   ],
+   "say": "No es una advertencia menor. A inicios de dos mil veinticinco hubo dos hombres heridos por disparos y un menor por una bala perdida. Y el primero de enero de dos mil veintiséis, un hombre de la colonia Portal del Roble fue herido en el hombro."
+  },
+  {
+   "tipo": "puntos",
+   "titulo": "Para esta noche",
+   "items": [
+    {
+     "t": "Evita la pirotecnia",
+     "sub": "Previene quemaduras, incendios y lesiones",
+     "icono": "🎆",
+     "at": 0.05
+    },
+    {
+     "t": "Emergencias: 911",
+     "sub": "Si escuchas disparos o ves una emergencia",
+     "icono": "☎",
+     "color": "rojo",
+     "at": 0.5
+    }
+   ],
+   "say": "La SSPM también pidió evitar la pirotecnia. Y si escuchas disparos o ves una emergencia, llama al nueve, uno, uno."
+  },
+  {
+   "tipo": "cierre",
+   "say": "Impulso Fronterizo. Dos países. Una frontera. Toda la información.",
+   "min": 3.6
+  }
+ ],
+ "post": "Operativo esta noche en Juárez: disparar al aire es delito\n\nLa Secretaría de Seguridad Pública Municipal (SSPM) tendrá un operativo especial esta noche del 31 de diciembre para inhibir los disparos al aire durante los festejos de Año Nuevo y atenderá los reportes. Recordó que disparar un arma de fuego al aire es un delito y un peligro para la población, y pidió evitar la pirotecnia.\n\nSu titular, César Omar Muñoz Morales, dijo que el objetivo es sobre todo concientizar: «Más que la presencia que vamos a tener nosotros en la calle, es concientizar a la gente».\n\nAntecedentes: a inicios de 2025, dos hombres resultaron heridos por disparos y un menor por una bala perdida; el 1 de enero de 2026, un hombre de la colonia Portal del Roble fue herido en el hombro por una bala perdida (Norte Digital).\n\nEn una emergencia, llama al 911.\n\n¿Cómo vas a recibir el 2027 con tu familia?",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#CiudadJuárez",
+  "#AñoNuevo",
+  "#SeguridadJuárez"
+ ],
+ "fuentes": [
+  {
+   "nombre": "ADN, «Exhorta SSPM a evitar disparos al aire durante celebraciones de Año Nuevo» (30 dic 2026)",
+   "url": "https://www.adiario.mx/estado/juarez/exhorta-sspm-a-evitar-disparos-al-aire-durante-celebraciones-de-ano-nuevo/"
+  },
+  {
+   "nombre": "Norte Digital, «¡Piénsalo dos veces antes de disparar al aire! Habrá operativo especial en Juárez este fin de año» (26 dic 2026)",
+   "url": "https://nortedigital.mx/piensalo-dos-veces-antes-de-disparar-al-aire-habra-operativo-especial-en-juarez-este-fin-de-ano/"
+  }
+ ],
+ "rate": "+10%"
+}
