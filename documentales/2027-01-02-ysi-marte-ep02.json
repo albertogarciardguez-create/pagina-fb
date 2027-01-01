@@ -1,0 +1,489 @@
+{
+ "id": "2027-01-02-ysi-marte-ep02",
+ "formato": "horizontal",
+ "plantilla": "ysi",
+ "marca": "impulso",
+ "serie": "¿Venimos de Marte? · Parte 2 de 3",
+ "tts": "elevenlabs",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "pausaFrase": 0.3,
+ "pausaEscena": 0.6,
+ "inicio": 0.6,
+ "cola": 1.2,
+ "cc": {
+  "Mil novecientos ochenta y cuatro": "1984",
+  "dos kilos": "2 kilos",
+  "A L H ochenta y cuatro cero cero uno": "ALH84001",
+  "Doce años": "12 años",
+  "cuatro mil quinientos millones": "4,500 millones",
+  "mil novecientos noventa y seis": "1996",
+  "siete de agosto": "7 de agosto",
+  "ochenta y cuatro cero cero uno": "84001",
+  "treinta años": "30 años",
+  "tres partes": "3 partes",
+  "dos mil veintidós": "2022",
+  "cuatro mil millones": "4,000 millones",
+  "cuatrocientos kilómetros": "400 kilómetros",
+  "tres años": "3 años",
+  "Tres años": "3 años",
+  "dos mil veinticuatro": "2024",
+  "diez de septiembre de dos mil veinticinco": "10 de septiembre de 2025",
+  "veintisiete": "27",
+  "parte tres": "Parte 3",
+  "cinco hojas": "5 hojas",
+  "un milímetro": "1 milímetro",
+  "entre dos y ocho años": "entre 2 y 8 años"
+ },
+ "scenes": [
+  {
+   "vis": "radar",
+   "say": "Mil novecientos ochenta y cuatro. Antártida. Un grupo de cazadores de meteoritos recoge del hielo una piedra de casi dos kilos. La guardan con un número: A L H ochenta y cuatro cero cero uno. Doce años después, esa piedra iba a hacer que el presidente de Estados Unidos hablara de vida en Marte.",
+   "cap": {
+    "n": 1,
+    "t": "LA PIEDRA QUE HABLÓ"
+   },
+   "chip": "PARTE 2 DE 3",
+   "big": "ALH84001",
+   "sub": "ANTÁRTIDA · 1984",
+   "bigAt": [
+    1,
+    0.2
+   ],
+   "rojo": true,
+   "mus": "foso",
+   "nivel": 0.7,
+   "sfx": [
+    {
+     "k": "whoosh",
+     "s": 0,
+     "at": 0.1,
+     "g": 0.8
+    }
+   ]
+  },
+  {
+   "vis": "cara",
+   "say": "En la primera parte pusimos a prueba la teoría de que somos invasores que huyeron de Marte, y vimos que el reloj no cuadra. Pero también vimos que la ciencia tiene una idea todavía más rara: que la vida pudo viajar de Marte a la Tierra dentro de una roca. Hoy vamos a abrir esa roca.",
+   "frase": "ABRIR\nLA ROCA",
+   "pal": "rojo"
+  },
+  {
+   "vis": "cifra",
+   "say": "Cuando los científicos la estudiaron, confirmaron que venía de Marte. Es una roca de unos cuatro mil quinientos millones de años, una de las más antiguas que conocemos de ese planeta.",
+   "big": "4,500 M",
+   "sub": "AÑOS DE ANTIGÜEDAD",
+   "bigAt": [
+    1,
+    0.2
+   ],
+   "pal": "ambar",
+   "fondo": "nada",
+   "disco": true
+  },
+  {
+   "vis": "radar",
+   "say": "Un equipo de la NASA y de la Universidad de Stanford, dirigido por David McKay, la abrió y la revisó con microscopios potentísimos. Y empezó a encontrar cosas que no esperaba.",
+   "big": "EL EQUIPO",
+   "sub": "NASA + STANFORD",
+   "bigAt": [
+    1,
+    0.2
+   ]
+  },
+  {
+   "vis": "cifra",
+   "say": "Primero, moléculas orgánicas llamadas hidrocarburos aromáticos policíclicos. Así, con ese nombre tan largo. Lo importante: son compuestos con carbono, como los que está hecha la vida.",
+   "bigs": [
+    {
+     "s": 0,
+     "t": "PISTA 1",
+     "sub": "MOLÉCULAS ORGÁNICAS"
+    },
+    {
+     "s": 2,
+     "t": "CARBONO",
+     "sub": "LA BASE DE LA VIDA"
+    }
+   ],
+   "pal": "ambar",
+   "fondo": "nada"
+  },
+  {
+   "vis": "cifra",
+   "say": "Segundo, unos glóbulos de carbonato, como pequeñas lunas naranjas dentro de la roca. En la Tierra, estructuras así se parecen a las que dejan algunas bacterias.",
+   "bigs": [
+    {
+     "s": 0,
+     "t": "PISTA 2",
+     "sub": "GLÓBULOS DE CARBONATO"
+    }
+   ],
+   "pal": "ambar",
+   "fondo": "monte"
+  },
+  {
+   "vis": "cara",
+   "say": "Y aquí hay un detalle de película. Una investigadora del equipo, Kathie Thomas-Keprta, al principio quería demostrar que no había nada. Su plan era salvar a sus compañeros de hacer el ridículo. Pero mientras revisaba la roca, encontró algo que la dejó intrigada.",
+   "frase": "LA ESCÉPTICA",
+   "pal": "violeta"
+  },
+  {
+   "vis": "cifra",
+   "say": "Y tercero, lo más inquietante: cristales diminutos de magnetita, un mineral de hierro. Cristales muy parecidos a las brújulas microscópicas que fabrican algunas bacterias de la Tierra para orientarse.",
+   "bigs": [
+    {
+     "s": 0,
+     "t": "PISTA 3",
+     "sub": "CRISTALES DE MAGNETITA"
+    },
+    {
+     "s": 1,
+     "t": "BRÚJULAS",
+     "sub": "COMO LAS DE ALGUNAS BACTERIAS"
+    }
+   ],
+   "pal": "violeta",
+   "fondo": "nada",
+   "disco": true
+  },
+  {
+   "vis": "radar",
+   "say": "Y las imágenes. Bajo el microscopio aparecían formas alargadas, como gusanitos, que algunos interpretaron como fósiles de microbios. El propio McKay reconoció que esa era la parte más débil y polémica de la evidencia.",
+   "big": "¿FÓSILES?",
+   "sub": "LA PRUEBA MÁS DÉBIL",
+   "bigAt": [
+    2,
+    0.1
+   ],
+   "rojo": true
+  },
+  {
+   "vis": "cifra",
+   "say": "Ninguna pista sola probaba nada. Pero juntas, para el equipo, eran demasiada coincidencia. Así que en mil novecientos noventa y seis publicaron su estudio en la revista Science.",
+   "big": "1996",
+   "sub": "EL ESTUDIO EN SCIENCE",
+   "bigAt": [
+    2,
+    0.2
+   ],
+   "pal": "rojo",
+   "fondo": "tierra"
+  },
+  {
+   "vis": "ciudad",
+   "say": "Y el siete de agosto de ese año, el presidente Bill Clinton habló frente a las cámaras. Dijo que la roca ochenta y cuatro cero cero uno nos hablaba a través de miles de millones de años y millones de kilómetros. Que hablaba de la posibilidad de vida. Y que, si se confirmaba, sería uno de los descubrimientos más asombrosos de la ciencia.",
+   "fase": "calma",
+   "big": "7 AGO 1996",
+   "sub": "EL MUNDO ESCUCHA",
+   "bigAt": [
+    0,
+    0.4
+   ],
+   "mus": "foso",
+   "nivel": 0.8
+  },
+  {
+   "vis": "cara",
+   "say": "¿Te imaginas ese día? El presidente del país más poderoso del mundo diciendo que tal vez encontramos vida en Marte. Pero en la ciencia, un anuncio no es una prueba. Y lo que vino después fue una pelea de casi treinta años.",
+   "frase": "¿Y DESPUÉS?",
+   "pal": "rojo"
+  },
+  {
+   "vis": "radar",
+   "say": "Muchos científicos dudaron desde el principio. Decían que las formas eran demasiado pequeñas para ser células, y que esos minerales y moléculas también se pueden formar sin vida, solo con química.",
+   "cap": {
+    "n": 2,
+    "t": "LA PELEA"
+   },
+   "big": "DUDAS",
+   "sub": "¿DEMASIADO PEQUEÑO PARA SER VIDA?",
+   "bigAt": [
+    0,
+    0.5
+   ],
+   "rojo": true,
+   "mus": "foso",
+   "nivel": 0.6
+  },
+  {
+   "vis": "cara",
+   "say": "Antes de seguir: esta es una serie de tres partes. En la tercera vamos a ver qué cambiaría en tu vida si se confirma que hubo vida en Marte. Si no te la quieres perder, suscríbete y activa la campanita.",
+   "frase": "SUSCRÍBETE",
+   "pal": "violeta"
+  },
+  {
+   "vis": "cifra",
+   "say": "La respuesta más fuerte llegó en dos mil veintidós. Un equipo dirigido por Andrew Steele, del Instituto Carnegie, analizó la roca con técnicas que en mil novecientos noventa y seis no existían.",
+   "big": "2022",
+   "sub": "EL NUEVO ESTUDIO",
+   "bigAt": [
+    0,
+    0.3
+   ],
+   "pal": "teal",
+   "fondo": "tierra"
+  },
+  {
+   "vis": "cifra",
+   "say": "Su conclusión: las moléculas orgánicas de la roca no las hizo ningún ser vivo. Se formaron cuando agua, probablemente salada, corrió por las grietas de la roca en Marte hace unos cuatro mil millones de años.",
+   "bigs": [
+    {
+     "s": 0,
+     "t": "NO FUE VIDA",
+     "sub": "FUE AGUA CONTRA ROCA"
+    },
+    {
+     "s": 1,
+     "t": "4,000 M",
+     "sub": "DE AÑOS, EN MARTE"
+    }
+   ],
+   "pal": "teal",
+   "fondo": "monte"
+  },
+  {
+   "vis": "radar",
+   "say": "Aun así, uno de los autores originales, el químico Richard Zare, de Stanford, sigue diciendo que para él la pregunta está abierta. Y lo resume con una frase: saber las cosas con total seguridad en la ciencia es algo peligroso.",
+   "big": "«ABIERTA»",
+   "sub": "RICHARD ZARE, STANFORD",
+   "bigAt": [
+    0,
+    0.5
+   ]
+  },
+  {
+   "vis": "cara",
+   "say": "Entonces, ¿se acabó la historia? No tan rápido. Porque esa misma química, agua reaccionando con roca, es justo el tipo de química que se cree que preparó el terreno para la vida. En la Tierra y tal vez en Marte.",
+   "frase": "¿SE ACABÓ?",
+   "pal": "teal"
+  },
+  {
+   "vis": "radar",
+   "say": "Por eso esta roca sigue siendo tan importante. Es una de las rocas más estudiadas de la historia. No probó que hubiera marcianos, pero cambió para siempre la forma en que la NASA busca vida en otros planetas.",
+   "big": "LA ROCA",
+   "sub": "MÁS ESTUDIADA",
+   "bigAt": [
+    1,
+    0.2
+   ]
+  },
+  {
+   "vis": "impacto",
+   "say": "Ahora viene la otra gran pregunta. Aunque en Marte hubiera habido microbios, ¿podrían sobrevivir un viaje por el espacio? Radiación, vacío, frío extremo, durante millones de años.",
+   "cap": {
+    "n": 3,
+    "t": "¿LA VIDA PUEDE VIAJAR?"
+   },
+   "big": "¿SOBREVIVIR?",
+   "sub": "RADIACIÓN, VACÍO Y FRÍO",
+   "tiembla": true,
+   "sfx": [
+    {
+     "k": "trueno",
+     "s": 0,
+     "at": 0.2,
+     "g": 0.8
+    }
+   ],
+   "mus": "foso",
+   "nivel": 0.6
+  },
+  {
+   "vis": "cifra",
+   "say": "Japón lo puso a prueba con una misión llamada Tanpopo, que en japonés significa diente de león, como la flor que suelta sus semillas al viento.",
+   "big": "TANPOPO",
+   "sub": "«DIENTE DE LEÓN» EN JAPONÉS",
+   "bigAt": [
+    0,
+    0.4
+   ],
+   "pal": "ambar",
+   "fondo": "nada"
+  },
+  {
+   "vis": "apophis",
+   "say": "Pegaron bolitas secas de una bacteria muy resistente, llamada Deinococcus, por fuera de la Estación Espacial Internacional, a unos cuatrocientos kilómetros sobre la Tierra. Sin protección. Expuestas al espacio.",
+   "chips": [
+    "ESTACIÓN ESPACIAL INTERNACIONAL",
+    "~400 KM DE ALTURA"
+   ],
+   "big": ""
+  },
+  {
+   "vis": "cifra",
+   "say": "Después de tres años, las bacterias del centro de las bolitas más gruesas seguían vivas. Y al cultivarlas, repararon el daño en su ADN. Las capas de afuera murieron, pero protegieron a las de adentro. Esas bolitas eran tan delgadas como unas cinco hojas de papel. Y los científicos calcularon que bolitas de un milímetro podrían aguantar en el espacio entre dos y ocho años: suficiente, dicen, para un viaje entre Marte y la Tierra.",
+   "big": "3 AÑOS",
+   "sub": "VIVAS FUERA DE LA ESTACIÓN",
+   "bigAt": [
+    0,
+    0.4
+   ],
+   "pal": "teal",
+   "fondo": "tierra"
+  },
+  {
+   "vis": "cara",
+   "say": "Tres años no son millones de años, claro. Pero el líder de la misión lo dijo así: si la panspermia es posible, la vida debe existir mucho más seguido de lo que creíamos.",
+   "frase": "LA VIDA\nVIAJA",
+   "pal": "ambar",
+   "fraseAt": [
+    1,
+    0.2
+   ]
+  },
+  {
+   "vis": "radar",
+   "say": "Y ahora, lo más cerca que hemos estado. En julio de dos mil veinticuatro, el robot Perseverance encontró en Marte una roca en forma de punta de flecha, a la que llamaron Cheyava Falls.",
+   "cap": {
+    "n": 4,
+    "t": "LO MÁS CERCA QUE HEMOS ESTADO"
+   },
+   "big": "CHEYAVA FALLS",
+   "sub": "JULIO 2024",
+   "bigAt": [
+    1,
+    0.3
+   ],
+   "chips": [
+    "ROBOT PERSEVERANCE · JEZERO"
+   ],
+   "mus": "foso",
+   "nivel": 0.6
+  },
+  {
+   "vis": "cifra",
+   "say": "La roca tenía unas manchas que los científicos apodaron manchas de leopardo. En la Tierra, manchas así se relacionan con reacciones químicas que usan algunos microbios para obtener energía.",
+   "big": "MANCHAS",
+   "sub": "DE LEOPARDO",
+   "bigAt": [
+    0,
+    0.5
+   ],
+   "pal": "rojo",
+   "fondo": "monte"
+  },
+  {
+   "vis": "cifra",
+   "say": "Y no es cualquier roca. Está hecha de arcilla y limo, que en la Tierra son excelentes para conservar rastros de vida microscópica. Además, es rica en carbono orgánico, azufre y fósforo: ingredientes que un microbio podría usar como fuente de energía.",
+   "bigs": [
+    {
+     "s": 0,
+     "t": "ARCILLA",
+     "sub": "CONSERVA RASTROS DE VIDA"
+    },
+    {
+     "s": 2,
+     "t": "C · S · P",
+     "sub": "CARBONO, AZUFRE, FÓSFORO"
+    }
+   ],
+   "pal": "ambar",
+   "fondo": "monte"
+  },
+  {
+   "vis": "cifra",
+   "say": "El robot perforó la roca y guardó una muestra, llamada Sapphire Canyon. Y el diez de septiembre de dos mil veinticinco, después de un año de análisis, la NASA anunció que contiene una posible biofirma.",
+   "big": "10 SEP 2025",
+   "sub": "POSIBLE BIOFIRMA",
+   "bigAt": [
+    1,
+    0.4
+   ],
+   "pal": "violeta",
+   "fondo": "tierra"
+  },
+  {
+   "vis": "cara",
+   "say": "Ojo: posible. Una biofirma posible es algo que podría tener origen biológico, pero que necesita más datos antes de concluir si hubo vida o no. Esos minerales también se pueden formar sin vida, aunque esta roca no muestra señales de las altas temperaturas o del ácido que harían falta.",
+   "frase": "POSIBLE",
+   "pal": "violeta"
+  },
+  {
+   "vis": "radar",
+   "say": "Aun así, la NASA lo dijo claro: es lo más cerca que hemos estado de descubrir vida en Marte. Y esa muestra hoy está sellada en un tubo, una de veintisiete que el robot ha guardado, esperando a que algún día alguien la traiga a la Tierra.",
+   "big": "27 TUBOS",
+   "sub": "ESPERANDO EN MARTE",
+   "bigAt": [
+    1,
+    0.3
+   ],
+   "mus": "mayor",
+   "nivel": 0.5
+  },
+  {
+   "vis": "cifra",
+   "say": "Así que junta las piezas. Rocas de Marte que llegan a la Tierra. Bacterias que aguantan años en el espacio. Y una roca en Marte con la mejor pista de vida antigua que hemos encontrado.",
+   "bigs": [
+    {
+     "s": 1,
+     "t": "ROCAS QUE VIAJAN",
+     "sub": ""
+    },
+    {
+     "s": 2,
+     "t": "VIDA QUE AGUANTA",
+     "sub": ""
+    },
+    {
+     "s": 3,
+     "t": "UNA PISTA EN MARTE",
+     "sub": ""
+    }
+   ],
+   "pal": "rojo",
+   "fondo": "nada",
+   "disco": true
+  },
+  {
+   "vis": "pregunta",
+   "say": "En la parte tres vamos a lo más personal: si mañana la NASA confirmara que hubo vida en Marte, ¿qué cambiaría para ti? Para tu fe, para la ciencia, para la forma en que ves el cielo. Sale muy pronto.",
+   "frase": "PARTE 3:\nTÚ",
+   "mus": "foso",
+   "nivel": 0.6
+  },
+  {
+   "vis": "cierre",
+   "say": "Y ahora dime tú: ¿crees que la vida pudo viajar de Marte a la Tierra? Te leo en los comentarios. Si te gustó, compártelo con alguien, suscríbete, y nos vemos en la parte tres.",
+   "tipo": "cierre",
+   "chip": "¿Y SI…? · PARTE 2 DE 3",
+   "mus": "foso",
+   "nivel": 0.6
+  }
+ ],
+ "post": "¿Y si mañana cayera otro meteorito como el de Yucatán? Piloto de la serie «¿Y SI…?» de Impulso Real.",
+ "hashtags": [
+  "#YSi",
+  "#Apophis",
+  "#Chicxulub",
+  "#ImpulsoReal"
+ ],
+ "sources": [
+  "https://www.cs.cmu.edu/%7Emwm/96-160.txt",
+  "https://ntrs.nasa.gov/citations/19970003266",
+  "https://time.com/archive/6729456/life-on-mars",
+  "https://www.sciencefocus.com/space/life-on-mars-the-story-of-meteorite-alh84001",
+  "https://astrobiology.nasa.gov/news/an-update-from-alh84001/",
+  "https://ui.adsabs.harvard.edu/abs/2022Sci...375..172S",
+  "https://www.cbsnews.com/sanfrancisco/news/study-contradicts-25-year-old-announcement-of-mars-life-in-antarctic-meteorite/",
+  "https://www.livescience.com/mars-meteorite-evidence-water-rock-interactions",
+  "https://www.universetoday.com/articles/remember-when-life-was-found-in-a-martian-meteorite-turns-out-it-was-just-geology",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC7479814",
+  "https://www.eurekalert.org/news-releases/847880",
+  "https://www.smithsonianmag.com/science-nature/scientists-discover-exposed-bacteria-can-survive-space-years-180975660/",
+  "https://www.jpl.nasa.gov/news/nasa-says-mars-rover-discovered-potential-biosignature-last-year/",
+  "https://www.nasa.gov/news-release/nasa-says-mars-rover-discovered-potential-biosignature-last-year/",
+  "https://www.planetary.org/articles/nasa-perseverance-found-possible-biosignatures-in-martian-rock",
+  "https://inverse.com/science/1996-alan-hills-meteorite-true-story",
+  "https://www.sciencenews.org/?p=3090768",
+  "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2020.02050/epub",
+  "https://researchmagazine.uga.edu/summer2001/mars.html"
+ ],
+ "tts_respaldo": "edge",
+ "hook": [
+  "¿Y SI LA VIDA",
+  "VINO EN UNA ROCA?"
+ ],
+ "voz": "Dylan Arony (ElevenLabs)",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/29b3e9fd63584d4c8b371c3cf279dd9b/content_generation/agraRyXPCWVZLgoh47Ws/crFAHR6rhhqRKAn1z8N2/content.mp3?Expires=1798855200&KeyName=assets-cdn-key-1&Signature=_S3h6x18mQQV5-ADGHAAU_0xwtc="
+}

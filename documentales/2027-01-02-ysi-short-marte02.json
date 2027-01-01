@@ -1,0 +1,97 @@
+{
+ "id": "2027-01-02-ysi-short-marte02",
+ "formato": "vertical",
+ "plantilla": "ysi",
+ "marca": "impulso",
+ "serie": "Episodio completo en el canal",
+ "tts": "elevenlabs",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "pausaFrase": 0.2,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.2,
+ "cc": {
+  "mil novecientos noventa y seis": "1996",
+  "dos mil veinticinco": "2025",
+  "parte dos": "Parte 2"
+ },
+ "scenes": [
+  {
+   "vis": "radar",
+   "say": "En mil novecientos noventa y seis, el presidente de Estados Unidos anunció que una roca de Marte podría tener vida.",
+   "big": "ALH84001",
+   "sub": "LA ROCA DE MARTE",
+   "bigAt": [
+    0,
+    0.5
+   ],
+   "rojo": true,
+   "mus": "foso",
+   "nivel": 0.8
+  },
+  {
+   "vis": "cifra",
+   "say": "Tenía moléculas con carbono, y cristales como las brújulas que fabrican algunas bacterias.",
+   "bigs": [
+    {
+     "s": 0,
+     "t": "CARBONO",
+     "sub": "Y CRISTALES DE MAGNETITA"
+    }
+   ],
+   "pal": "violeta",
+   "fondo": "nada",
+   "disco": true
+  },
+  {
+   "vis": "cifra",
+   "say": "Y en dos mil veinticinco, la NASA encontró en Marte la mejor pista de vida antigua que hemos visto.",
+   "big": "2025",
+   "sub": "POSIBLE BIOFIRMA EN MARTE",
+   "bigAt": [
+    0,
+    0.4
+   ],
+   "pal": "rojo",
+   "fondo": "monte"
+  },
+  {
+   "vis": "cara",
+   "frase": "¿VINO EN\nUNA ROCA?",
+   "pal": "rojo",
+   "say": "¿Y si la vida vino de Marte en una roca? La parte dos completa ya está en el canal.",
+   "mus": "mayor",
+   "nivel": 0.6
+  },
+  {
+   "vis": "cierre",
+   "tipo": "cierre",
+   "say": "Te leo en los comentarios.",
+   "chip": "¿Y SI…? · PARTE 2 DE 3"
+  }
+ ],
+ "post": "¿Y si mañana cayera otro meteorito como el de Yucatán? Piloto de la serie «¿Y SI…?» de Impulso Real.",
+ "hashtags": [
+  "#YSi",
+  "#Apophis",
+  "#Chicxulub",
+  "#ImpulsoReal"
+ ],
+ "sources": [
+  "https://science.nasa.gov/solar-system/asteroids/apophis-facts/",
+  "https://www.smithsonianmag.com/smart-news/in-2022-nasa-intentionally-slammed-a-spacecraft-into-an-asteroid-new-images-reveal-the-collision-created-a-stadium-size-crater-180989955/",
+  "https://www.livescience.com/space/asteroids/science-history-dart-humanitys-first-ever-asteroid-deflection-mission-punches-a-space-rock-in-the-face-sept-26-2022"
+ ],
+ "tts_respaldo": "edge",
+ "hook": [
+  "¿Y SI LA VIDA",
+  "VINO EN UNA ROCA?"
+ ],
+ "titulo": [
+  "¿Y SI…? · PARTE 2",
+  "LA ROCA DE MARTE"
+ ],
+ "voz": "Dylan Arony (ElevenLabs)",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/29b3e9fd63584d4c8b371c3cf279dd9b/content_generation/pMsAvgRNpnUrKsqHnAwZ/zgGvCP6mbNFb3jdIDRr0/content.mp3?Expires=1798855200&KeyName=assets-cdn-key-1&Signature=7ULPYYwwoO4TOScsYwRzt3vltAI="
+}
