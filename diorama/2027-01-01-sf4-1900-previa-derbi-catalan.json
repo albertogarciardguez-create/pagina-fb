@@ -1,0 +1,256 @@
+{
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "id": "2027-01-01-sf4-1900-previa-derbi-catalan",
+ "titulo": "SF 4.0 · Previa Espanyol–Barça: Raphinha 24 goles, Barça 51 (+8), bajas De Jong y Christensen",
+ "liga": "LALIGA",
+ "colores": [
+  "#A50044",
+  "#1E5AA8"
+ ],
+ "nota": "Datos verificados por la corrida de la mañana (posts/2027-01-01-sf4-1700-previa-derbi-raphinha.json y control §3): Raphinha 24 goles en 17 (Razón y Saber/EFE + WST); Barça 51, Madrid 43 (El Debate + La Grada); bajas De Jong y Christensen (EFE vía Razón y Saber); Lamine Yamal y Joan Garcia entrenan con el grupo sin confirmación de que jueguen (EFE); sáb 13:00 Juárez (Razón y Saber 21:00 España + ESPN 17:00 Argentina); Madrid–Getafe dom 8:15 (Okdiario + ESPN). 'Once arriba hasta el domingo' = cálculo 54-43 si gana.",
+ "scenes": [
+  {
+   "say": "¡Raphinha llega al derbi catalán con veinticuatro goles en diecisiete partidos!",
+   "mus": "deportivo",
+   "resalta": [
+    "raphinha",
+    "derbi",
+    "veinticuatro"
+   ],
+   "chip": {
+    "t": "LA PREVIA · SÁB 1:00 P. M.",
+    "r": 0
+   },
+   "graf": [
+    {
+     "k": "dato",
+     "n": "24",
+     "l": "GOLES DE RAPHINHA\nEN 17 PARTIDOS DE LIGA",
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "golpes": [
+    {
+     "r": 0.05
+    }
+   ],
+   "fuente": "EFE · World Soccer Talk"
+  },
+  {
+   "say": "El Barcelona abre el dos mil veintisiete este sábado en casa del Espanyol, a la una de la tarde, hora de Juárez.",
+   "mus": "deportivo",
+   "resalta": [
+    "sábado",
+    "espanyol",
+    "una"
+   ],
+   "colores": [
+    "#1E5AA8",
+    "#A50044"
+   ],
+   "graf": [
+    {
+     "k": "titular",
+     "t": "ESPANYOL\nVS BARCELONA",
+     "hl": [
+      1
+     ],
+     "sub": "SÁBADO 2 · 1:00 P. M. (CD. JUÁREZ)",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "EFE · ESPN"
+  },
+  {
+   "say": "Llega como líder, con cincuenta y un puntos: ocho más que el Real Madrid.",
+   "mus": "deportivo",
+   "resalta": [
+    "líder",
+    "cincuenta",
+    "ocho"
+   ],
+   "colores": [
+    "#A50044",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "tabla",
+     "titulo": "LALIGA",
+     "filas": [
+      {
+       "pos": 1,
+       "t": "BARCELONA",
+       "pts": 51,
+       "hl": true,
+       "c": "#A50044"
+      },
+      {
+       "pos": 2,
+       "t": "REAL MADRID",
+       "pts": 43,
+       "c": "#F2F1EB"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "El Debate · La Grada"
+  },
+  {
+   "say": "Pero no tendrá a Frenkie de Jong ni a Andreas Christensen.",
+   "mus": "deportivo",
+   "resalta": [
+    "de jong",
+    "christensen"
+   ],
+   "colores": [
+    "#A50044",
+    "#1E5AA8"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "BAJAS DEL BARÇA",
+     "items": [
+      {
+       "a": "✕",
+       "t": "FRENKIE DE JONG"
+      },
+      {
+       "a": "✕",
+       "t": "ANDREAS CHRISTENSEN"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "EFE"
+  },
+  {
+   "say": "Lamine Yamal y Joan Garcia ya entrenan con el grupo, pero todavía no se sabe si juegan.",
+   "mus": "deportivo",
+   "resalta": [
+    "lamine",
+    "joan garcia"
+   ],
+   "colores": [
+    "#A50044",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "titular",
+     "t": "LAMINE Y JOAN GARCIA\n¿JUEGAN?",
+     "hl": [
+      1
+     ],
+     "sub": "YA ENTRENAN CON EL GRUPO",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "EFE"
+  },
+  {
+   "say": "Si gana, se pone once puntos arriba… al menos hasta el domingo, cuando el Madrid recibe al Getafe.",
+   "mus": "deportivo",
+   "resalta": [
+    "once",
+    "domingo",
+    "getafe"
+   ],
+   "colores": [
+    "#A50044",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "barras",
+     "titulo": "SI EL BARÇA GANA",
+     "items": [
+      {
+       "t": "BARCELONA",
+       "v": 54,
+       "c": "#A50044"
+      },
+      {
+       "t": "REAL MADRID",
+       "v": 43,
+       "c": "#F2F1EB"
+      }
+     ],
+     "base": 58,
+     "s": 0,
+     "at": 0
+    },
+    {
+     "k": "dato",
+     "n": "+11",
+     "l": "HASTA EL DOMINGO",
+     "y": 1120,
+     "z": 200,
+     "s": 0,
+     "at": 0.5
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.5
+    }
+   ],
+   "fuente": "El Debate · ESPN"
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Raphinha le mete gol al Espanyol?",
+   "mus": "deportivo",
+   "q": [
+    "¿RAPHINHA LE METE",
+    "GOL AL ESPANYOL?"
+   ],
+   "opts": [
+    "SÍ, Y EL BARÇA GANA",
+    "NO, EL DERBI SE COMPLICA"
+   ]
+  }
+ ],
+ "post": "🔥 Raphinha llega al derbi catalán con 24 goles en 17 partidos de LaLiga.\n\nEspanyol vs Barcelona: sábado 2, 1:00 p. m. (hora de Cd. Juárez). El Barça es líder con 51 puntos, 8 más que el Real Madrid; si gana, se pone 11 arriba al menos hasta el domingo, cuando el Madrid recibe al Getafe.\n\nBajas: Frenkie de Jong y Andreas Christensen. Lamine Yamal y Joan Garcia ya entrenan con el grupo.\n\n¿Raphinha le mete gol al Espanyol? 👇",
+ "hashtags": [
+  "#Barcelona",
+  "#Raphinha",
+  "#LaLiga",
+  "#DerbiCatalán",
+  "#SeñorFútbol"
+ ],
+ "redes_textos": {
+  "tiktok": "Raphinha llega al derbi catalán con 24 goles en 17 partidos ⚽ Espanyol vs Barça, sábado 1:00 p. m. (Cd. Juárez). ¿Le mete gol al Espanyol? #Barcelona #Raphinha #LaLiga #DerbiCatalán",
+  "youtube": {
+   "titulo": "Raphinha y sus 24 goles llegan al derbi catalán #Shorts",
+   "descripcion": "Espanyol vs Barcelona, sábado 2 de enero. Barça líder con 51 puntos.\n#Barcelona #Raphinha"
+  }
+ },
+ "sources": [
+  "https://www.razonysaber.com/en/2026/laliga/espanyol-barcelona-preview-derby-january-2-2027/",
+  "https://worldsoccertalk.com/news/fc-barcelona-news-and-rumors-today-december-31-2026/",
+  "https://www.eldebate.com/deportes/futbol/la-liga/20261220/asi-queda-clasificacion-liga-jornada-17-barca-paron-ocho-puntos-madrid_493809.html",
+  "https://lagrada.org/laliga-26-27-jornada-17-resultados-clasificacion-cronica-resumen-partidos-valencia-espanyol-lunes/",
+  "https://www.espn.com.mx/futbol/espana/nota/_/id/17682638/espanyol-vs-barcelona-laliga-2026-2027-equipo-fecha-hora-y-tv-en-vivo"
+ ]
+}

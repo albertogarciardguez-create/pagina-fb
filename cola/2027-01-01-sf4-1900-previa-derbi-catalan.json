@@ -1,0 +1,26 @@
+{
+ "id": "2027-01-01-sf4-1900-previa-derbi-catalan",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2027-01-01-sf4-1900-previa-derbi-catalan.json",
+ "hora": "2027-01-01 19:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF 4.0 · video corto deportivo (tema mesa) · reel extra 19:00",
+ "serie": "Previa",
+ "tema": "Espanyol–Barça sáb 13:00: Raphinha 24 goles en 17; Barça 51 (+8); bajas De Jong y Christensen",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 86,
+  "gancho": 18,
+  "actualidad": 17,
+  "exactitud": 15,
+  "valor_informativo": 14,
+  "conversacion": 9,
+  "visual": 9,
+  "monetizable": 4
+ },
+ "costo": "$0"
+}
