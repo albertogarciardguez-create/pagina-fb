@@ -1,0 +1,82 @@
+{
+ "id": "2027-01-01-sf-serie-1300-debate-juarez-fondo",
+ "titulo": "SF Series · El Debate: ¿FC Juárez sale del fondo en el Clausura 2027?",
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "liga": "EL DEBATE DE SEÑOR FÚTBOL",
+ "colores": ["#5BBF21", "#C4F52B"],
+ "nota": "Verificado 1 ene 08:10. J1 Juárez vs Cruz Azul vie 8 ene 21:00 centro = 20:00 Juárez, Olímpico Benito Juárez (Excélsior + Uno TV). Cruz Azul ganó Clausura 2026 y Apertura 2026 (TUDN + portada del 31 dic: ADN40, Uno TV, Publimetro). Juárez Apertura 2026: 12 puntos, 3 triunfos, 17 jornadas, último (Telemundo + TUDN). 4 puntos tras 13 jornadas (Claro Sports, 20 oct) → 8 de 12 en las últimas 4 (cálculo con Claro + TUDN/Telemundo). Germán Barrios, uruguayo de 22 años, 3 temporadas (Plano/Mediotiempo + TUDN + Milenio, verificado el 29 dic). No usado: continuidad de Gustavo Lema (sin nota reciente legible), Luca Martínez (sitio con aviso de clon), goles 16-37 (una fuente).",
+ "scenes": [
+  {
+   "say": "El último lugar del Apertura abre el año contra el bicampeón. ¿FC Juárez puede salir del fondo en el Clausura?",
+   "mus": "deportivo",
+   "resalta": ["último", "bicampeón"],
+   "chip": {"t": "EL DEBATE", "r": 0},
+   "graf": [{"k": "titular", "t": "¿JUÁREZ SALE\nDEL FONDO\nEN 2027?", "hl": [1], "sub": "J1 · VIE 8 ENE · VS CRUZ AZUL", "ya": true, "r": 0}],
+   "golpes": [{"r": 0.05}],
+   "fuente": "Fuente: Excélsior"
+  },
+  {
+   "say": "El viernes ocho de enero, a las ocho de la noche, los Bravos reciben a Cruz Azul, que ganó los dos torneos del dos mil veintiséis.",
+   "mus": "deportivo",
+   "resalta": ["Cruz Azul", "dos torneos"],
+   "colores": ["#5BBF21", "#1D4FA0"],
+   "graf": [{"k": "lista", "titulo": "JORNADA 1 · CLAUSURA 2027", "items": [
+     {"a": "8 ENE", "t": "JUÁREZ VS CRUZ AZUL", "c": "#5BBF21"},
+     {"a": "8 PM", "t": "HORA DE CD. JUÁREZ", "c": "#5BBF21"},
+     {"a": "2", "t": "TÍTULOS DE CRUZ AZUL EN 2026", "c": "#1D4FA0"}], "s": 0, "at": 0}],
+   "fuente": "Fuente: Uno TV"
+  },
+  {
+   "say": "Opción A: no sale. En el Apertura sumó doce puntos y solo tres triunfos en diecisiete partidos. Fue el último.",
+   "mus": "deportivo",
+   "resalta": ["doce", "último"],
+   "colores": ["#FF3B30", "#F2F1EB"],
+   "graf": [{"k": "dato", "n": "12", "l": "PUNTOS EN 17 PARTIDOS\nÚLTIMO LUGAR", "cuenta": true, "c": "#FF3B30", "s": 0, "at": 0.1}],
+   "golpes": [{"s": 0, "at": 0.4}],
+   "fuente": "Fuente: TUDN"
+  },
+  {
+   "say": "Opción B: sí sale. Cerró mejor: ocho de sus doce puntos llegaron en las últimas cuatro jornadas. Y ya firmó al uruguayo Germán Barrios.",
+   "mus": "deportivo",
+   "resalta": ["ocho", "Barrios"],
+   "colores": ["#5BBF21", "#F2F1EB"],
+   "graf": [{"k": "lista", "titulo": "B · SÍ SALE", "items": [
+     {"a": "8", "t": "PUNTOS EN LAS ÚLTIMAS 4 FECHAS", "c": "#5BBF21"},
+     {"a": "22", "t": "AÑOS: GERMÁN BARRIOS, REFUERZO", "c": "#5BBF21"}], "s": 0, "at": 0}],
+   "fuente": "Fuente: Claro Sports"
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Juárez sale del fondo este torneo… o vuelve a sufrir? ¡Te leo en los comentarios!",
+   "mus": "deportivo",
+   "q": ["¿JUÁREZ SALE", "DEL FONDO?"],
+   "opts": ["SÍ SALE", "OTRA VEZ ABAJO"]
+  }
+ ],
+ "post": "El Debate de Señor Fútbol 🔥 El último lugar del Apertura abre el 2027 contra el bicampeón.\n\nJornada 1 del Clausura: FC Juárez vs Cruz Azul, viernes 8 de enero, 8:00 p. m. (hora de Cd. Juárez), en el Olímpico Benito Juárez.\n\nA) No sale: en el Apertura 2026 sumó 12 puntos, con 3 triunfos en 17 partidos, y terminó último.\nB) Sí sale: cerró mejor (8 de sus 12 puntos llegaron en las últimas 4 jornadas) y ya firmó al uruguayo Germán Barrios, de 22 años, por tres temporadas.\n\n¿A o B? Te leo, afición brava 👇",
+ "hashtags": ["#FCJuárez", "#Bravos", "#LigaMX", "#Clausura2027", "#CruzAzul"],
+ "redes_textos": {
+  "tiktok": "El último lugar abre el 2027 contra el bicampeón. ¿FC Juárez sale del fondo en el Clausura? 🔥 #fcjuarez #bravos #ligamx #cruzazul",
+  "youtube": {"titulo": "¿FC Juárez sale del fondo en el Clausura 2027? #Shorts", "descripcion": "12 puntos en el Apertura, pero 8 en las últimas 4 fechas. Debuta ante Cruz Azul el 8 de enero. ¿Tú qué dices?\n#FCJuárez #LigaMX"}
+ },
+ "sources": [
+  "https://www.excelsior.com.mx/deportes/calendario-oficial-clausura-2027-liga-mx-fechas-jornadas",
+  "https://www.unotv.com/deportes/clausura-2027-cuando-inicia-y-cuales-son-las-fechas-importantes-calendario-de-partidos-y-clasicos/",
+  "https://www.telemundo.com/deportes/liga-mx/juarez-se-despide-de-cinco-jugadores-tras-terminar-su-participacion-en-rcna611371",
+  "https://www.tudn.com/futbol/liga-mx/los-mejores-y-los-peores-equipos-del-2026-en-la-liga-mx",
+  "https://www.clarosports.com/futbol/liga-mx/tras-los-pasos-de-veracruz-y-puebla-juarez-podria-entrar-en-la-historia-de-los-peores-equipos-de-la-liga-mx-en-torneos-cortos/",
+  "https://www.tudn.com/futbol/liga-mx/un-nuevo-refuerzo-se-suma-filas-del-fc-juarez-para-clausura-2027-de-la-liga-mx",
+  "https://planoinformativo.com/planodeportivo/348485/fc-juarez-anuncia-al-uruguayo-german-barrios-como-refuerzo-para-el-clausura-2027"
+ ]
+}

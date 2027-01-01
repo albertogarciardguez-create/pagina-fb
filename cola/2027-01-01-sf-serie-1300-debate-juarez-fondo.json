@@ -1,0 +1,15 @@
+{
+ "id": "2027-01-01-sf-serie-1300-debate-juarez-fondo",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2027-01-01-sf-serie-1300-debate-juarez-fondo.json",
+ "hora": "2027-01-01 13:00",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF Series · El Debate (reel)",
+ "serie": "El Debate",
+ "tema": "¿FC Juárez sale del fondo en el Clausura 2027? 12 puntos y último en el Apertura, pero 8 en las últimas 4 fechas y refuerzo Germán Barrios; J1 vs Cruz Azul (bicampeón) vie 8 ene 20:00",
+ "objetivo": "alcance",
+ "calidad": {"total": 87, "gancho": 18, "actualidad": 15, "exactitud": 15, "valor_informativo": 13, "conversacion": 10, "visual": 9, "monetizable": 7},
+ "costo": "$0"
+}
