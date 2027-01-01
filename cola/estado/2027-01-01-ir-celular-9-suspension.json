@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "programado": "2027-01-01 16:00",
+   "via": "windsor",
+   "id": "148464441688589_122277919904101860",
+   "url": "https://www.facebook.com/148464441688589_122277919904101860",
+   "video_id": "1222900896739066"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2027-01-01-ir-celular-9-suspension.mp4",
- "actualizado": "2027-01-01 07:37"
+ "actualizado": "2027-01-01 08:05",
+ "estado": "completo"
 }

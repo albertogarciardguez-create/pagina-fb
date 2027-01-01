@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "programado": "2027-01-01 12:30",
+   "via": "windsor",
+   "id": "148464441688589_122277919874101860",
+   "url": "https://www.facebook.com/148464441688589_122277919874101860",
+   "video_id": "1716076100246718"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2027-01-01-ir-pregunta-abuela.mp4",
- "actualizado": "2027-01-01 07:39"
+ "actualizado": "2027-01-01 08:05",
+ "estado": "completo"
 }
