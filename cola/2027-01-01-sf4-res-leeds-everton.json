@@ -1,0 +1,26 @@
+{
+ "id": "2027-01-01-sf4-res-leeds-everton",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2027-01-01-sf4-res-leeds-everton.json",
+ "hora": "2027-01-01 16:30",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF 4.0 · video corto deportivo (tema mesa) · resultado",
+ "serie": "Resultado",
+ "tema": "Leeds 3-1 Everton: Okafor, Longstaff, Calvert-Lewin (pase y gol ante su ex); Alcaraz; Leeds 4.º con 33",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 87,
+  "gancho": 17,
+  "actualidad": 19,
+  "exactitud": 15,
+  "valor_informativo": 14,
+  "conversacion": 9,
+  "visual": 9,
+  "monetizable": 4
+ },
+ "costo": "$0"
+}

@@ -1,0 +1,290 @@
+{
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "id": "2027-01-01-sf4-res-leeds-everton",
+ "titulo": "SF 4.0 · Leeds 3-1 Everton: Okafor, Longstaff y Calvert-Lewin; Leeds 4.º con 33",
+ "liga": "PREMIER LEAGUE",
+ "colores": [
+  "#FFCD00",
+  "#274488"
+ ],
+ "nota": "Verificado 1 ene 15:45. Final 3-1 y goles Okafor 9', Longstaff 24', Calvert-Lewin 45' (al descanso), Alcaraz 80' (ESPN + Premier League + Goal + 101GG). Pase de Calvert-Lewin a Okafor (Premier League + 101GG). Exequipo (Goal). Leeds 4.º 33, Everton 14.º 19 (ESPN, Premier League, Goal). 5.º triunfo seguido en casa (101GG + previa de Africa Soccer: 'seek fifth straight home league win'). Próximos: Everton–Villa mar 5 y Leeds–City mié 6 (Goal + 101GG). Racha del Everton: 5 (Goal) vs 9 (PL, 101GG) → no se usa. Posesión/xG solo ESPN → no se usa.",
+ "scenes": [
+  {
+   "say": "¡El Leeds le metió tres al Everton y arranca el dos mil veintisiete en zona de Champions!",
+   "mus": "deportivo",
+   "resalta": [
+    "leeds",
+    "tres",
+    "champions"
+   ],
+   "chip": {
+    "t": "FINAL · JORNADA 19",
+    "r": 0
+   },
+   "graf": [
+    {
+     "k": "marcador",
+     "local": "LEEDS",
+     "visita": "EVERTON",
+     "cl": "#FFCD00",
+     "cv": "#274488",
+     "gl": 3,
+     "gv": 1,
+     "min": "FINAL",
+     "autores": {
+      "l": [
+       "Okafor",
+       "Longstaff",
+       "Calvert-Lewin"
+      ],
+      "v": [
+       "Alcaraz"
+      ]
+     },
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "golpes": [
+    {
+     "r": 0.05
+    }
+   ],
+   "fuente": "Premier League · ESPN"
+  },
+  {
+   "say": "Le bastaron nueve minutos para abrir el marcador, y al descanso ya ganaba tres a cero.",
+   "mus": "deportivo",
+   "resalta": [
+    "nueve",
+    "tres",
+    "cero"
+   ],
+   "colores": [
+    "#FFCD00",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "LOS GOLES",
+     "items": [
+      {
+       "a": "9'",
+       "t": "NOAH OKAFOR · LEEDS"
+      },
+      {
+       "a": "24'",
+       "t": "SEAN LONGSTAFF · LEEDS"
+      },
+      {
+       "a": "45'",
+       "t": "CALVERT-LEWIN · LEEDS"
+      },
+      {
+       "a": "80'",
+       "t": "CHARLY ALCARAZ · EVERTON"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Premier League · Goal"
+  },
+  {
+   "say": "Charly Alcaraz descontó al minuto ochenta, pero ya no alcanzó.",
+   "mus": "deportivo",
+   "resalta": [
+    "alcaraz",
+    "ochenta"
+   ],
+   "colores": [
+    "#274488",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "titular",
+     "t": "EL EVERTON\nLLEGÓ TARDE",
+     "hl": [
+      1
+     ],
+     "sub": "ALCARAZ DESCONTÓ AL 80'",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "ESPN · Goal"
+  },
+  {
+   "say": "Y Dominic Calvert-Lewin, contra su exequipo, dio el pase del primero y metió el tercero.",
+   "mus": "deportivo",
+   "resalta": [
+    "calvert-lewin",
+    "exequipo",
+    "tercero"
+   ],
+   "colores": [
+    "#FFCD00",
+    "#274488"
+   ],
+   "graf": [
+    {
+     "k": "titular",
+     "t": "CALVERT-LEWIN\nCASTIGA A SU EX",
+     "hl": [
+      1
+     ],
+     "sub": "PASE Y GOL · SELECCIÓN EDITORIAL DE SEÑOR FÚTBOL",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Premier League · Goal"
+  },
+  {
+   "say": "Es el quinto triunfo seguido del Leeds en casa en la Premier.",
+   "mus": "deportivo",
+   "resalta": [
+    "quinto",
+    "casa"
+   ],
+   "colores": [
+    "#FFCD00",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "dato",
+     "n": "5",
+     "l": "TRIUNFOS SEGUIDOS\nDEL LEEDS EN CASA",
+     "cuenta": true,
+     "s": 0,
+     "at": 0.05
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.05
+    }
+   ],
+   "fuente": "101GG · Africa Soccer"
+  },
+  {
+   "say": "Con treinta y tres puntos sube al cuarto lugar; el Everton se queda en el catorce, con diecinueve.",
+   "mus": "deportivo",
+   "resalta": [
+    "cuarto",
+    "treinta",
+    "catorce"
+   ],
+   "colores": [
+    "#FFCD00",
+    "#274488"
+   ],
+   "graf": [
+    {
+     "k": "tabla",
+     "titulo": "PREMIER LEAGUE",
+     "filas": [
+      {
+       "pos": 4,
+       "t": "LEEDS",
+       "pts": 33,
+       "hl": true,
+       "c": "#FFCD00"
+      },
+      {
+       "pos": 14,
+       "t": "EVERTON",
+       "pts": 19,
+       "c": "#274488"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Premier League · ESPN"
+  },
+  {
+   "say": "Y ahora viene lo difícil: el miércoles seis recibe al Manchester City.",
+   "mus": "deportivo",
+   "resalta": [
+    "miércoles",
+    "city"
+   ],
+   "colores": [
+    "#6CABDD",
+    "#FFCD00"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "LO QUE VIENE",
+     "items": [
+      {
+       "a": "MAR 5",
+       "t": "EVERTON VS ASTON VILLA"
+      },
+      {
+       "a": "MIÉ 6",
+       "t": "LEEDS VS MANCHESTER CITY"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Goal · 101 Great Goals"
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿El Leeds aguanta en el top cuatro hasta mayo?",
+   "mus": "deportivo",
+   "q": [
+    "¿EL LEEDS AGUANTA",
+    "EN EL TOP 4 HASTA MAYO?"
+   ],
+   "opts": [
+    "SÍ, SE QUEDA",
+    "NO, SE CAE"
+   ]
+  }
+ ],
+ "post": "⚽ FINAL: Leeds 3-1 Everton\n\nOkafor (9'), Longstaff (24') y Calvert-Lewin (45'), que además le dio el pase del primero a Okafor contra su exequipo. Alcaraz descontó al 80'.\n\nLeeds sube al 4.º lugar con 33 puntos; Everton, 14.º con 19. El miércoles 6 el Leeds recibe al Manchester City.\n\n¿El Leeds aguanta en el top 4 hasta mayo? 👇",
+ "hashtags": [
+  "#PremierLeague",
+  "#Leeds",
+  "#Everton",
+  "#CalvertLewin",
+  "#SeñorFútbol"
+ ],
+ "redes_textos": {
+  "tiktok": "Leeds 3-1 Everton: Calvert-Lewin castiga a su exequipo y el Leeds se mete al top 4 de la Premier ⚽ ¿Aguanta hasta mayo? #PremierLeague #Leeds #Everton #CalvertLewin",
+  "youtube": {
+   "titulo": "Leeds 3-1 Everton: Calvert-Lewin castiga a su ex y el Leeds es 4.º #Shorts",
+   "descripcion": "Okafor, Longstaff y Calvert-Lewin; Alcaraz descontó. Leeds 4.º con 33 puntos.\n#PremierLeague #Leeds"
+  }
+ },
+ "sources": [
+  "https://www.premierleague.com/en/news/4815157/report",
+  "https://www.espn.co.uk/football/match/_/gameId/401879182",
+  "https://www.goal.com/en-gb/news/dominic-calvert-lewin-haunts-former-club-leeds-everton-premier-league-top-four/blta3cf4fc5fd562493",
+  "https://www.101greatgoals.com/football/premier-league/leeds-everton-report-result-goals/",
+  "https://africasoccer.com/leeds-united-seek-fifth-straight-home-league-win-against-struggling-everton/"
+ ]
+}
