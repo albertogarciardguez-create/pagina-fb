@@ -1,5 +1,16 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1059972070484914",
+   "post_id": "325163200942174_1559958349514839",
+   "url": "https://www.facebook.com/325163200942174/posts/1559958349514839",
+   "programado": "2027-01-01 11:50 (publicado al momento)",
+   "via": "windsor",
+   "fecha": "2027-01-01 11:50"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2027-01-01-sf4-res-al-nassr-al-hilal.mp4",
- "actualizado": "2027-01-01 11:44"
+ "actualizado": "2027-01-01 11:50",
+ "estado": "completo"
 }
