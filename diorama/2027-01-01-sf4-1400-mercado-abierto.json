@@ -1,0 +1,236 @@
+{
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "id": "2027-01-01-sf4-1400-mercado-abierto",
+ "titulo": "SF 4.0 · Se abrió el mercado: Richarlison al equipo de Salah en Turquía, Araujo a Rayados, JJ Gabriel al Madrid",
+ "liga": "MERCADO DE INVIERNO",
+ "colores": [
+  "#F2F1EB",
+  "#132257"
+ ],
+ "nota": "Verificado 1 ene 07:00. Richarlison: Tottenham confirmó el acuerdo el 24 dic y se une al Trabzonspor el 1 ene (Goal + 101 Great Goals); 32 goles en 134 partidos desde 2022 (ambos); €12 M / £10 M (Goal cita a ESPN; 101GG £10 M); Salah en el Trabzonspor (Goal + 101GG). TeamTalk da £8.4 M → se usa «unos 12 millones de euros» de Goal/ESPN = £10 M de 101GG. Araujo: Rayados lo hizo oficial el 27 dic, cedido por el Bournemouth para el Clausura 2027 (Infobae, Publimetro, La Jornada); préstamo de 6 meses con opción de compra (Publimetro + Tribuna); cifras de la opción solo de reportes → no se usan. JJ Gabriel: comunicado oficial del Real Madrid 31 dic + ESPN + SB Nation; 16 años (ESPN + SB Nation).",
+ "scenes": [
+  {
+   "say": "¡Se abrió el mercado de invierno… y Richarlison ya es compañero de Mohamed Salah, pero en Turquía!",
+   "mus": "deportivo",
+   "resalta": [
+    "mercado",
+    "richarlison",
+    "salah",
+    "turquía"
+   ],
+   "chip": {
+    "t": "MERCADO ABIERTO",
+    "r": 0
+   },
+   "graf": [
+    {
+     "k": "titular",
+     "t": "SE ABRIÓ\nEL MERCADO",
+     "hl": [
+      1
+     ],
+     "sub": "RICHARLISON SE VA CON SALAH AL TRABZONSPOR",
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "golpes": [
+    {
+     "r": 0.05
+    }
+   ],
+   "fuente": "Goal · 101 Great Goals"
+  },
+  {
+   "say": "Llegó al Tottenham en dos mil veintidós y se va con treinta y dos goles en ciento treinta y cuatro partidos.",
+   "mus": "deportivo",
+   "resalta": [
+    "tottenham",
+    "treinta",
+    "dos"
+   ],
+   "colores": [
+    "#F2F1EB",
+    "#132257"
+   ],
+   "graf": [
+    {
+     "k": "dato",
+     "n": "32",
+     "l": "GOLES EN 134 PARTIDOS\nCON EL TOTTENHAM",
+     "cuenta": true,
+     "s": 0,
+     "at": 0.05
+    }
+   ],
+   "fuente": "Goal · 101 Great Goals"
+  },
+  {
+   "say": "El Tottenham lo vendió por unos doce millones de euros.",
+   "mus": "deportivo",
+   "resalta": [
+    "doce",
+    "millones"
+   ],
+   "colores": [
+    "#F2F1EB",
+    "#A6192E"
+   ],
+   "graf": [
+    {
+     "k": "dato",
+     "n": "€12M",
+     "l": "POR RICHARLISON\nAL TRABZONSPOR",
+     "s": 0,
+     "at": 0.05
+    }
+   ],
+   "fuente": "Goal (ESPN) · 101 Great Goals"
+  },
+  {
+   "say": "En la Liga MX, Rayados trajo a un lateral de la Premier: Julián Araujo, cedido por el Bournemouth.",
+   "mus": "deportivo",
+   "resalta": [
+    "rayados",
+    "araujo",
+    "premier"
+   ],
+   "colores": [
+    "#0B1F4B",
+    "#DA291C"
+   ],
+   "graf": [
+    {
+     "k": "titular",
+     "t": "JULIÁN ARAUJO\nA RAYADOS",
+     "hl": [
+      1
+     ],
+     "sub": "CEDIDO POR EL BOURNEMOUTH PARA EL CLAUSURA 2027",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Infobae · Publimetro"
+  },
+  {
+   "say": "Es un préstamo de seis meses, con opción de compra.",
+   "mus": "deportivo",
+   "resalta": [
+    "seis",
+    "compra"
+   ],
+   "colores": [
+    "#0B1F4B",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "ARAUJO · RAYADOS",
+     "items": [
+      {
+       "a": "6",
+       "t": "MESES DE PRÉSTAMO"
+      },
+      {
+       "a": "✓",
+       "t": "CON OPCIÓN DE COMPRA"
+      },
+      {
+       "a": "MX",
+       "t": "CLAUSURA 2027"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Publimetro · Tribuna"
+  },
+  {
+   "say": "Y el Real Madrid abrió el año con una joya de dieciséis años que le quitó al Manchester United.",
+   "mus": "deportivo",
+   "resalta": [
+    "madrid",
+    "dieciséis",
+    "united"
+   ],
+   "colores": [
+    "#F2F1EB",
+    "#DA291C"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "YA SON OFICIALES",
+     "items": [
+      {
+       "a": "→",
+       "t": "RICHARLISON · TRABZONSPOR"
+      },
+      {
+       "a": "→",
+       "t": "ARAUJO · RAYADOS"
+      },
+      {
+       "a": "→",
+       "t": "JJ GABRIEL · REAL MADRID"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Real Madrid · ESPN"
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Quién hizo el mejor movimiento: Rayados con Araujo, o el Trabzonspor con Richarlison?",
+   "mus": "deportivo",
+   "q": [
+    "¿QUIÉN HIZO EL MEJOR",
+    "MOVIMIENTO?"
+   ],
+   "opts": [
+    "RAYADOS · ARAUJO",
+    "TRABZONSPOR · RICHARLISON"
+   ]
+  }
+ ],
+ "post": "Se abrió el mercado de invierno y ya hay movimientos oficiales 👇\n\n✈️ Richarlison deja al Tottenham (32 goles en 134 partidos) y se va al Trabzonspor de Mohamed Salah, por unos 12 millones de euros\n🇲🇽 Julián Araujo llega a Rayados cedido por el Bournemouth: 6 meses con opción de compra\n⚪ El Real Madrid se quedó con JJ Gabriel, la joya de 16 años del Manchester United\n\n¿Quién hizo el mejor movimiento: Rayados o el Trabzonspor?",
+ "hashtags": [
+  "#MercadoDeFichajes",
+  "#Rayados",
+  "#Tottenham",
+  "#RealMadrid",
+  "#SeñorFútbol"
+ ],
+ "redes_textos": {
+  "tiktok": "Se abrió el mercado: Richarlison se va con Salah al Trabzonspor, Araujo llega a Rayados y el Madrid fichó a JJ Gabriel (16) del United ⚽ ¿Quién hizo el mejor movimiento? #futbol #fichajes #rayados #richarlison #realmadrid",
+  "youtube": {
+   "titulo": "Se abrió el mercado: Richarlison con Salah, Araujo a Rayados #Shorts",
+   "descripcion": "Los primeros fichajes oficiales del mercado de invierno 2027.\n#Fichajes #Rayados"
+  }
+ },
+ "sources": [
+  "https://www.goal.com/en/news/richarlison-tottenham-12m-transfer-trabzonspor/blt818255d5271e1f26",
+  "https://www.101greatgoals.com/football/premier-league/tottenham-confirm-10m-richarlison-transfer/",
+  "https://www.infobae.com/mexico/deportes/2026/12/27/rayados-presenta-a-julian-araujo-como-su-nuevo-refuerzo-para-el-clausura-2027-las-condiciones-de-su-prestamo/",
+  "https://www.publimetro.com.mx/deportes/2026/12/27/monterrey-apuesta-por-julian-araujo-para-reforzar-su-defensa-en-el-clausura-2027/",
+  "https://tribuna.com.mx/deportes/2026/12/27/rayados-hace-oficial-el-fichaje-de-julian-araujo-llega-cedido-del-bournemouth-para-el-clausura-2027_739980/",
+  "https://www.realmadrid.com/en-US/news/club/announcements/comunicado-oficial-jj-gabriel-31-12-2026",
+  "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid"
+ ]
+}

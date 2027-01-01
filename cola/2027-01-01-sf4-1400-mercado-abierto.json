@@ -1,0 +1,26 @@
+{
+ "id": "2027-01-01-sf4-1400-mercado-abierto",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2027-01-01-sf4-1400-mercado-abierto.json",
+ "hora": "2027-01-01 14:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF 4.0 · video corto deportivo (tema mesa)",
+ "serie": "Actualidad",
+ "tema": "Se abrió el mercado: Richarlison al Trabzonspor de Salah, Araujo a Rayados, JJ Gabriel al Madrid",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 86,
+  "gancho": 17,
+  "actualidad": 18,
+  "exactitud": 15,
+  "valor_informativo": 13,
+  "conversacion": 8,
+  "visual": 9,
+  "monetizable": 6
+ },
+ "costo": "$0"
+}

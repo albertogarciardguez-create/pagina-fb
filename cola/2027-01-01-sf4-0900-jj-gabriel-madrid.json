@@ -1,0 +1,25 @@
+{
+ "id": "2027-01-01-sf4-0900-jj-gabriel-madrid",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2027-01-01-sf4-0900-jj-gabriel-madrid.json",
+ "hora": "2027-01-01 09:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen fichaje",
+ "tema": "Oficial: JJ Gabriel (16) del Man United al Real Madrid",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 86,
+  "gancho": 17,
+  "actualidad": 18,
+  "exactitud": 15,
+  "valor_informativo": 13,
+  "conversacion": 8,
+  "visual": 8,
+  "monetizable": 7
+ },
+ "costo": "$0"
+}
