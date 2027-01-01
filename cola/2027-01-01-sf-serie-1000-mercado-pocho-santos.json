@@ -1,0 +1,26 @@
+{
+ "id": "2027-01-01-sf-serie-1000-mercado-pocho-santos",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2027-01-01-sf-serie-1000-mercado-pocho-santos.json",
+ "hora": "2027-01-01 10:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF Series · Mercado caliente (imagen)",
+ "serie": "Mercado caliente",
+ "tema": "OFICIAL: Víctor «Pocho» Guzmán, de Toluca a Santos (31, 4 títulos); Toluca anuncia a Daniel Villaseca (23, de Chivas)",
+ "objetivo": "informar",
+ "calidad": {
+  "total": 86,
+  "gancho": 17,
+  "actualidad": 17,
+  "exactitud": 15,
+  "valor_informativo": 14,
+  "conversacion": 9,
+  "visual": 8,
+  "monetizable": 6
+ },
+ "costo": "$0"
+}

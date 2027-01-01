@@ -1,0 +1,26 @@
+{
+ "id": "2027-01-01-sf-serie-1500-cara-arsenal-city",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2027-01-01-sf-serie-1500-cara-arsenal-city.json",
+ "hora": "2027-01-01 15:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF Series · Cara a cara (imagen)",
+ "serie": "Cara a cara",
+ "tema": "Arsenal (41 pts, 12-5-1, 31-16) vs Man City (35, 10-5-3, 34-22) tras 18 jornadas",
+ "objetivo": "informar",
+ "calidad": {
+  "total": 85,
+  "gancho": 16,
+  "actualidad": 15,
+  "exactitud": 15,
+  "valor_informativo": 14,
+  "conversacion": 9,
+  "visual": 9,
+  "monetizable": 7
+ },
+ "costo": "$0"
+}

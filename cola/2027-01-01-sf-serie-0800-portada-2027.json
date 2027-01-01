@@ -1,0 +1,26 @@
+{
+ "id": "2027-01-01-sf-serie-0800-portada-2027",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2027-01-01-sf-serie-0800-portada-2027.json",
+ "hora": "2027-01-01 08:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF Series · La portada del día (imagen)",
+ "serie": "La portada del día",
+ "tema": "La portada del 2027: Clausura arranca vie 8 ene (FC Juárez vs Cruz Azul), final 27 y 30 may; final de Champions sáb 5 jun en el Metropolitano; Mundial Femenil Brasil 24 jun–25 jul (final en el Maracaná)",
+ "objetivo": "informar",
+ "calidad": {
+  "total": 86,
+  "gancho": 17,
+  "actualidad": 15,
+  "exactitud": 15,
+  "valor_informativo": 14,
+  "conversacion": 9,
+  "visual": 9,
+  "monetizable": 7
+ },
+ "costo": "$0"
+}

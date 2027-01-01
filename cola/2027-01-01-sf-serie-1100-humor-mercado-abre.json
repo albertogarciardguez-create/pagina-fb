@@ -1,0 +1,26 @@
+{
+ "id": "2027-01-01-sf-serie-1100-humor-mercado-abre",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2027-01-01-sf-serie-1100-humor-mercado-abre.json",
+ "hora": "2027-01-01 11:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF Series · Humor de la jornada (imagen)",
+ "serie": "Humor de la jornada",
+ "tema": "Se abre el mercado (1 ene–9 feb 19:00 centro): la afición actualizando cada 5 min / tu equipo: «estamos analizando opciones»",
+ "objetivo": "conversacion",
+ "calidad": {
+  "total": 85,
+  "gancho": 17,
+  "actualidad": 17,
+  "exactitud": 15,
+  "valor_informativo": 10,
+  "conversacion": 10,
+  "visual": 9,
+  "monetizable": 7
+ },
+ "costo": "$0"
+}

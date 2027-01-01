@@ -1,0 +1,26 @@
+{
+ "id": "2027-01-01-sf-serie-1600-historia-mexico-femenil-mundial",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2027-01-01-sf-serie-1600-historia-mexico-femenil-mundial.json",
+ "hora": "2027-01-01 16:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF Series · Historia y curiosidades (imagen)",
+ "serie": "Historia y curiosidades",
+ "tema": "México vuelve al Mundial Femenil tras 12 años: jugó 1999, 2011 y 2015 sin pasar de grupos; Grupo G con Japón, Países Bajos y Argelia",
+ "objetivo": "informar",
+ "calidad": {
+  "total": 86,
+  "gancho": 17,
+  "actualidad": 14,
+  "exactitud": 15,
+  "valor_informativo": 15,
+  "conversacion": 9,
+  "visual": 9,
+  "monetizable": 7
+ },
+ "costo": "$0"
+}

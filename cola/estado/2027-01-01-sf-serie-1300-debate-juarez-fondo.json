@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1831896788070341",
+   "url": "https://www.facebook.com/325163200942174/videos/1831896788070341",
+   "programado": "2027-01-01 13:00",
+   "via": "windsor",
+   "fecha": "2027-01-01 07:33"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2027-01-01-sf-serie-1300-debate-juarez-fondo.mp4",
- "actualizado": "2027-01-01 07:24"
+ "actualizado": "2027-01-01 07:35",
+ "estado": "completo"
 }
