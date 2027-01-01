@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-31-sf4-1805-nfl-semana17-agenda",
+ "plantilla": "agenda",
+ "etiqueta": "FUERA DEL FÚTBOL",
+ "liga": "NFL · SEMANA 17",
+ "fecha": "DEL JUEVES 31 AL LUNES 4",
+ "items": [
+  {"h": "JUE 6:15 PM", "partido": "RAVENS EN BENGALS", "liga": "Hoy · Prime Video"},
+  {"h": "SÁB 2:30 PM", "partido": "COMMANDERS EN JAGUARS", "liga": "NBC"},
+  {"h": "SÁB 6:00 PM", "partido": "CHIEFS EN CHARGERS", "liga": "Peacock"},
+  {"h": "DOM 11:00 AM", "partido": "GIANTS EN COWBOYS", "liga": "FOX · y 7 juegos más"},
+  {"h": "DOM 2:25 PM", "partido": "EAGLES EN 49ERS", "liga": "FOX · y Lions en Bears"},
+  {"h": "DOM 6:20 PM", "partido": "BRONCOS EN PATRIOTS", "liga": "NBC"},
+  {"h": "LUN 6:15 PM", "partido": "TEXANS EN PACKERS", "liga": "ESPN"}
+ ],
+ "fuente": "Fuentes: NFL.com · ESPN · FBSchedules",
+ "actualizado": "31 dic · 6:00 p. m.",
+ "post": "🏈 Fuera del fútbol: así se juega la Semana 17 de la NFL (hora de Cd. Juárez)\n\nJUEVES 31\n6:15 p. m. Ravens en Bengals (Prime Video)\n\nSÁBADO 2\n2:30 p. m. Commanders en Jaguars (NBC)\n6:00 p. m. Chiefs en Chargers (Peacock)\n\nDOMINGO 3\n11:00 a. m. Giants en Cowboys · Saints en Falcons · Colts en Browns · Steelers en Titans · Bills en Dolphins · Vikings en Jets · Rams en Buccaneers · Seahawks en Panthers\n2:05 p. m. Raiders en Cardinals\n2:25 p. m. Lions en Bears · Eagles en 49ers\n6:20 p. m. Broncos en Patriots (NBC)\n\nLUNES 4\n6:15 p. m. Texans en Packers (ESPN)\n\nLos resultados, aquí mismo en cuanto terminen.\n\n¿Qué juego no te pierdes este fin de semana? 👇",
+ "hashtags": ["#NFL", "#FueraDelFútbol", "#Cowboys", "#Chiefs", "#SeñorFútbol"],
+ "sources": [
+  "https://www.nfl.com/news/week-17-schedule-change",
+  "https://www.espn.com/nfl/schedule/_/week/17/year/2026/seasontype/2",
+  "https://fbschedules.com/nfl-schedule-2026-week-17-tv-slate-finalized/"
+ ]
+}
