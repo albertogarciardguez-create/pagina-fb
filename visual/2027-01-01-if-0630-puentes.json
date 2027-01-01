@@ -1,0 +1,26 @@
+{
+ "id": "2027-01-01-if-0630-puentes",
+ "plantilla": "servicio",
+ "segmento": "06:30 La Línea",
+ "seccion": "La Línea",
+ "lugar": "Juárez–El Paso",
+ "titulo": "Año Nuevo en la línea: Américas, <em>22 minutos</em>",
+ "bajada": "Esperas para entrar a El Paso. Lecturas de CBP publicadas a las 5:39–5:48 a. m.",
+ "indicadores": [
+  {"t": "Américas · autos general (3 de 14)", "v": "22 min", "color": "rojo"},
+  {"t": "Américas · Ready Lane (5)", "v": "20 min", "color": "rojo"},
+  {"t": "Ysleta · Ready Lane (2)", "v": "10 min"},
+  {"t": "Ysleta · SENTRI (1)", "v": "1 min", "color": "verde"},
+  {"t": "Peatones · Américas 0 · Ysleta 1", "v": "0–1 min", "color": "verde"}
+ ],
+ "actualizado": "1 ene · 5:39–5:48 a. m.",
+ "fuente": "Fuente: CBP (bwt.cbp.gov)",
+ "post": "Año Nuevo en la línea: Américas, 22 minutos\n\nEsto reportó la Oficina de Aduanas y Protección Fronteriza (CBP) en las lecturas publicadas entre las 5:39 y las 5:48 a. m. de hoy, viernes 1 de enero, para entrar a El Paso:\n\nCórdova–Américas: autos general 22 min (3 de 14 carriles), Ready Lane 20 min (5 carriles); peatones general 0 min (3 carriles).\nYsleta–Zaragoza: autos SENTRI 1 min (1 carril), Ready Lane 10 min (2 carriles); carril general de autos cerrado; peatones general 1 min.\nPaso del Norte y Stanton: CBP aún no publicaba tiempos a esa hora.\n\nEs día festivo y los tiempos cambian rápido durante la mañana: revisa la lectura en vivo antes de salir.\n\n¿Por cuál puente vas a cruzar hoy?\n\nFuentes:\nCBP, Córdova–Américas: https://bwt.cbp.gov/api/bwtrss/rssbyportnum/HTML/ALL/240201\nCBP, Ysleta–Zaragoza: https://bwt.cbp.gov/api/bwtrss/rssbyportnum/HTML/ALL/240203\nCBP, Stanton: https://bwt.cbp.gov/api/bwtrss/rssbyportnum/HTML/ALL/240204",
+ "hashtags": ["#ImpulsoFronterizo", "#PuentesJuárez", "#CiudadJuárez", "#ElPaso"],
+ "sources": [
+  "https://bwt.cbp.gov/api/bwtrss/rssbyportnum/HTML/ALL/240201",
+  "https://bwt.cbp.gov/api/bwtrss/rssbyportnum/HTML/ALL/240203",
+  "https://bwt.cbp.gov/api/bwtrss/rssbyportnum/HTML/ALL/240204"
+ ],
+ "puntaje": {"veracidad": 23, "diseno": 17, "originalidad": 12, "relevancia": 15, "titular": 9, "interaccion": 7, "marca": 5, "total": 88}
+}
