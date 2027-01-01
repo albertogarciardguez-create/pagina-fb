@@ -1,0 +1,61 @@
+{
+ "serie": "Sabiduría en 15 segundos",
+ "voz": "jorge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "cola": 3.0,
+ "edge_rate": "+4%",
+ "id": "2027-01-01-sab-emerson-mejor-dia",
+ "estilo": "hud",
+ "categoria": "Reflexión de vida",
+ "vis": "puerta",
+ "clave": "año.",
+ "hud": {
+  "tr": "SABIDURÍA 020",
+  "bl": "REFLEXIÓN DE VIDA"
+ },
+ "gancho": {
+  "kicker": "EMERSON · 1870",
+  "titulo": "¿Esperas otro día?",
+  "sub": "la hora decisiva es hoy"
+ },
+ "gancho_voz": "¿Crees que tu gran momento llegará después?",
+ "frase": "Una de las ilusiones es creer que la hora presente no es la decisiva. Escribe en tu corazón que cada día es el mejor del año.",
+ "resaltar": [
+  "después?",
+  "ilusiones",
+  "presente",
+  "decisiva.",
+  "corazón",
+  "mejor",
+  "año."
+ ],
+ "autor": "Ralph Waldo Emerson",
+ "obra": "Obras y días (1870) · traducción libre",
+ "fuente": {
+  "cita": "Ralph Waldo Emerson, «Works and Days», en Society and Solitude (1870): «One of the illusions is that the present hour is not the critical, decisive hour. Write it on your heart that every day is the best day in the year.» Traducción libre al español. (El párrafo viral más largo que circula con esta frase es un collage no verificado; aquí solo se usan estas dos oraciones del ensayo.)",
+  "urls": [
+   "https://www.gutenberg.org/files/69258/old/69258-h/69258-h.htm",
+   "https://americanliterature.com/author/ralph-waldo-emerson/book/society-and-solitude-twelve-chapters/vii-works-and-days"
+  ]
+ },
+ "post": "Una de las ilusiones es creer que la hora presente no es la decisiva. Escribe en tu corazón que cada día es el mejor del año.\n\nRalph Waldo Emerson lo escribió en su ensayo «Obras y días» (1870). Hoy empieza un año completo, pero se vive igual que todos: un día a la vez, y el de hoy cuenta.\n\n¿Qué vas a hacer con el primer día del año?",
+ "hashtags": [
+  "#ImpulsoReal",
+  "#SabiduriaDiaria",
+  "#Emerson",
+  "#AñoNuevo"
+ ],
+ "redes_textos": {
+  "tiktok": "«Escribe en tu corazón que cada día es el mejor del año.» — Ralph Waldo Emerson, «Obras y días» (1870). ¿Qué vas a hacer con el primer día del año? #Emerson #AñoNuevo #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "Emerson: cada día es el mejor del año #Shorts",
+   "descripcion": "Ralph Waldo Emerson, «Works and Days», Society and Solitude (1870) (traducción libre). Voz generada con IA.\n\n#Emerson #AñoNuevo #SabiduriaDiaria"
+  }
+ },
+ "tam": 72,
+ "vis_y": 1560,
+ "fig_dy": -80,
+ "sub_y": 1670,
+ "seguir_y": 1730
+}
