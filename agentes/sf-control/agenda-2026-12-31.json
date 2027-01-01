@@ -1,6 +1,20 @@
 {
  "fecha": "2026-12-31",
- "partidos": [],
+ "partidos": [
+  {
+   "hora": "2026-12-31 18:15",
+   "local": "Bengals",
+   "visita": "Ravens",
+   "liga": "NFL (Fuera del fútbol) · Semana 17",
+   "prioridad": 2,
+   "fuentes": [
+    "https://www.nfl.com/news/week-17-schedule-change",
+    "https://www.espn.com/nfl/schedule/_/week/17/year/2026/seasontype/2",
+    "https://fbschedules.com/nfl-schedule-2026-week-17-tv-slate-finalized/"
+   ],
+   "aviso": "Pedido de Alberto (31 dic, 17:50): resultados de la NFL con etiqueta FUERA DEL FÚTBOL. Termina ≈21:30: si la corrida de las 21:03 no lo alcanza, lo publica la de las 06:07 del 1 ene. Ver agentes/SF-4.0.md §12."
+  }
+ ],
  "nota": "Jueves 31 dic: sin partidos de los 8 temas (Premier sin jornada el 31 ni el 1 ene según Football Web Pages; LaLiga vuelve el sáb 2; Liga MX el vie 8; Champions en pausa). No hay corrida extra.",
  "proximos": [
   {
@@ -50,6 +64,30 @@
    ]
   },
   {
+   "hora": "2027-01-02 14:30",
+   "local": "Jaguars",
+   "visita": "Commanders",
+   "liga": "NFL (Fuera del fútbol) · Semana 17",
+   "prioridad": 2,
+   "fuentes": [
+    "https://www.nfl.com/news/week-17-schedule-change",
+    "https://www.espn.com/nfl/schedule/_/week/17/year/2026/seasontype/2",
+    "https://fbschedules.com/nfl-schedule-2026-week-17-tv-slate-finalized/"
+   ]
+  },
+  {
+   "hora": "2027-01-02 18:00",
+   "local": "Chargers",
+   "visita": "Chiefs",
+   "liga": "NFL (Fuera del fútbol) · Semana 17",
+   "prioridad": 2,
+   "fuentes": [
+    "https://www.nfl.com/news/week-17-schedule-change",
+    "https://www.espn.com/nfl/schedule/_/week/17/year/2026/seasontype/2",
+    "https://fbschedules.com/nfl-schedule-2026-week-17-tv-slate-finalized/"
+   ]
+  },
+  {
    "hora": "2027-01-03 08:15",
    "local": "Real Madrid",
    "visita": "Getafe",
@@ -59,6 +97,82 @@
     "ESPN",
     "Okdiario (verificado 30 dic)"
    ]
+  },
+  {
+   "hora": "2027-01-03 11:00",
+   "local": "Cowboys",
+   "visita": "Giants",
+   "liga": "NFL (Fuera del fútbol) · Semana 17",
+   "prioridad": 2,
+   "fuentes": [
+    "https://www.nfl.com/news/week-17-schedule-change",
+    "https://www.espn.com/nfl/schedule/_/week/17/year/2026/seasontype/2",
+    "https://fbschedules.com/nfl-schedule-2026-week-17-tv-slate-finalized/"
+   ],
+   "aviso": "Bloque de las 11:00 (8 juegos): Giants en Cowboys, Saints en Falcons, Colts en Browns, Steelers en Titans, Bills en Dolphins, Vikings en Jets, Rams en Buccaneers, Seahawks en Panthers → resultados en la corrida de las 15:37 (Cowboys con imagen propia; el resto en tarjeta de resumen)."
+  },
+  {
+   "hora": "2027-01-03 14:05",
+   "local": "Cardinals",
+   "visita": "Raiders",
+   "liga": "NFL (Fuera del fútbol) · Semana 17",
+   "prioridad": 2,
+   "fuentes": [
+    "https://www.nfl.com/news/week-17-schedule-change",
+    "https://www.espn.com/nfl/schedule/_/week/17/year/2026/seasontype/2",
+    "https://fbschedules.com/nfl-schedule-2026-week-17-tv-slate-finalized/"
+   ],
+   "aviso": "Con Lions en Bears y Eagles en 49ers (14:25) → corrida de las 21:03."
+  },
+  {
+   "hora": "2027-01-03 14:25",
+   "local": "49ers",
+   "visita": "Eagles",
+   "liga": "NFL (Fuera del fútbol) · Semana 17",
+   "prioridad": 2,
+   "fuentes": [
+    "https://www.nfl.com/news/week-17-schedule-change",
+    "https://www.espn.com/nfl/schedule/_/week/17/year/2026/seasontype/2",
+    "https://fbschedules.com/nfl-schedule-2026-week-17-tv-slate-finalized/"
+   ]
+  },
+  {
+   "hora": "2027-01-03 14:25",
+   "local": "Bears",
+   "visita": "Lions",
+   "liga": "NFL (Fuera del fútbol) · Semana 17",
+   "prioridad": 2,
+   "fuentes": [
+    "https://www.nfl.com/news/week-17-schedule-change",
+    "https://www.espn.com/nfl/schedule/_/week/17/year/2026/seasontype/2",
+    "https://fbschedules.com/nfl-schedule-2026-week-17-tv-slate-finalized/"
+   ]
+  },
+  {
+   "hora": "2027-01-03 18:20",
+   "local": "Patriots",
+   "visita": "Broncos",
+   "liga": "NFL (Fuera del fútbol) · Semana 17",
+   "prioridad": 2,
+   "fuentes": [
+    "https://www.nfl.com/news/week-17-schedule-change",
+    "https://www.espn.com/nfl/schedule/_/week/17/year/2026/seasontype/2",
+    "https://fbschedules.com/nfl-schedule-2026-week-17-tv-slate-finalized/"
+   ],
+   "aviso": "Sunday Night Football: termina ≈21:35 → corrida de las 21:03 si ya acabó; si no, la de las 06:07 del lunes."
+  },
+  {
+   "hora": "2027-01-04 18:15",
+   "local": "Packers",
+   "visita": "Texans",
+   "liga": "NFL (Fuera del fútbol) · Semana 17",
+   "prioridad": 2,
+   "fuentes": [
+    "https://www.nfl.com/news/week-17-schedule-change",
+    "https://www.espn.com/nfl/schedule/_/week/17/year/2026/seasontype/2",
+    "https://fbschedules.com/nfl-schedule-2026-week-17-tv-slate-finalized/"
+   ],
+   "aviso": "Monday Night Football: termina ≈21:30 → corrida de las 06:07 del martes."
   }
  ]
 }

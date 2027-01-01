@@ -1,0 +1,15 @@
+{
+ "id": "2026-12-31-sf4-1805-nfl-semana17-agenda",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2026-12-31-sf4-1805-nfl-semana17-agenda.json",
+ "hora": "2026-12-31 18:05",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen agenda (Fuera del fútbol)",
+ "serie": "Fuera del fútbol · NFL",
+ "tema": "Agenda de la Semana 17 de la NFL (31 dic–4 ene), pedido de Alberto el 31 dic",
+ "objetivo": "alcance",
+ "calidad": {"total": 86, "gancho": 16, "actualidad": 19, "exactitud": 15, "valor_informativo": 14, "conversacion": 8, "visual": 8, "monetizable": 6},
+ "costo": "$0"
+}
