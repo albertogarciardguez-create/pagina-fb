@@ -1,0 +1,46 @@
+{
+ "id": "2027-01-01-if-0700-clima",
+ "plantilla": "clima",
+ "segmento": "07:00 El Clima de Hoy",
+ "seccion": "El Clima de Hoy",
+ "lugar": "Juárez–El Paso",
+ "clima": {
+  "cielo": "amanecer",
+  "etiqueta": "Viernes 1 de enero · 6:00 a. m.",
+  "ciudad": "Ciudad Juárez",
+  "temp": 6,
+  "estado": "Despejado · sensación de 4 °C",
+  "max": 22,
+  "min": 5,
+  "f": true,
+  "nota": {
+   "titulo": "Sábado 2 de enero: posible lluvia",
+   "t": "Tormenta con lluvia y ráfagas de viento (pronóstico).",
+   "fuente": "Meteored (70 %) · KVIA ABC-7"
+  }
+ },
+ "titulo": "Año Nuevo templado: <em>22 °C</em> hoy y lluvia el sábado",
+ "fuente": "Fuentes: Meteored · KVIA (ABC-7)",
+ "actualizado": "1 ene · 6:00 a. m.",
+ "post": "Año Nuevo templado: 22 °C hoy y lluvia el sábado\n\nCiudad Juárez empieza 2027 con 6 °C y sensación térmica de 4 °C, según la lectura de Meteored de las 6:00 a. m. de este viernes 1 de enero. Para hoy, Meteored pronostica cielo soleado, mínima de 5 °C, máxima de 22 °C y viento flojo del sureste.\n\nEl pronóstico de ABC-7 (KVIA) para la región coincide: el viernes será el día más cálido de la semana, con temperaturas de 10 a 15 grados Fahrenheit arriba de lo normal y vientos ligeros.\n\nMañana cambia el tiempo: ABC-7 prevé una tormenta con lluvia en las partes bajas de la región, nieve en las montañas y ráfagas de 30 a 40 millas por hora; Meteored da 70 % de probabilidad de lluvia para Juárez el sábado 2 de enero. Son pronósticos y pueden cambiar.\n\nSi vas a salir temprano, lleva chamarra: la mañana sigue fría.\n\n¿Cómo vas a pasar el primer día del año?\n\nFuentes:\nMeteored, pronóstico para Ciudad Juárez: https://www.meteored.com.ar/tiempo-en_Ciudad+Juarez-America+Norte-Mexico-Chihuahua-MMCS-1-22387.html\nKVIA ABC-7 Storm Track Weather: https://kvia.com/weather/2026/12/29/abc-7-storm-track-weather-beautiful-finish-to-2026-rain-and-mountain-snow-possible-to-start-2027/",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#ClimaJuárez",
+  "#CiudadJuárez",
+  "#AñoNuevo"
+ ],
+ "sources": [
+  "https://www.meteored.com.ar/tiempo-en_Ciudad+Juarez-America+Norte-Mexico-Chihuahua-MMCS-1-22387.html",
+  "https://kvia.com/weather/2026/12/29/abc-7-storm-track-weather-beautiful-finish-to-2026-rain-and-mountain-snow-possible-to-start-2027/"
+ ],
+ "puntaje": {
+  "veracidad": 21,
+  "diseno": 17,
+  "originalidad": 12,
+  "relevancia": 15,
+  "titular": 9,
+  "interaccion": 7,
+  "marca": 5,
+  "total": 86
+ }
+}

@@ -406,8 +406,8 @@ def construir_clima(h):
     if c.get("hora_dato"):
         d.text((cx, y), f'Temperatura de las {c["hora_dato"]}', font=F("i", 24), fill=(210, 216, 230), anchor="mt"); y += 34
     tope = H - 118; x0, w = M, W - 2 * M; gap = 18
-    bloques = [k for k in ("alerta", "aire", "horas") if c.get(k)]
-    altos = {"alerta": 140, "aire": 166, "horas": 188}
+    bloques = [k for k in ("alerta", "aire", "nota", "horas") if c.get(k)]
+    altos = {"alerta": 140, "aire": 166, "nota": 150, "horas": 188}
     total = sum(altos[k] for k in bloques) + gap * (len(bloques) - 1)
     y = max(y + 6, tope - total)  # tarjetas ancladas abajo
     if c.get("alerta"):
@@ -437,6 +437,13 @@ def construir_clima(h):
         parrafo(d, a.get("t", ""), x0 + 36, y + 100, w - 72, F("i", 26), BLA, maxl=1)
         if a.get("fuente"):
             d.text((x0 + 36, y + hh - 14), a["fuente"], font=F("i", 20), fill=(190, 198, 216), anchor="ls")
+        y += hh + gap
+    if c.get("nota"):  # tarjeta informativa sin ícono de alerta (p. ej., pronóstico de mañana)
+        a = c["nota"]; hh = altos["nota"]; tarjeta(d, x0, y, w, hh)
+        d.text((x0 + 36, y + 42), a.get("titulo", ""), font=F("xb", 36), fill=BLA, anchor="lm")
+        parrafo(d, a.get("t", ""), x0 + 36, y + 70, w - 72, F("i", 27), BLA, maxl=1)
+        if a.get("fuente"):
+            d.text((x0 + 36, y + hh - 14), a["fuente"], font=F("i", 21), fill=(190, 198, 216), anchor="ls")
         y += hh + gap
     if c.get("horas"):
         hs = c["horas"][:6]; hh = altos["horas"]; tarjeta(d, x0, y, w, hh)
