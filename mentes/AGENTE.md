@@ -42,9 +42,12 @@ La tarea programada corre **martes, jueves y sábado a las 13:57** y hace, en es
 6. **Programa** para la fecha del episodio a las 14:00 de Juárez (en UTC: +7 h en invierno, +6 h desde el 14 mar):
    - Facebook: `facebook_organic_create_video_post` con `title` = `titulo`, `description` = `descripcion` + hashtags,
      `scheduled_publish_time`, `is_ai_generated: true`. Luego confirma con `list_scheduled_posts` que sale una vez.
-   - YouTube: `youtube_upload_video` (cuenta 216051) con `title` = `titulo` + « #Shorts» (≤100), `description`,
-     `tags`, `made_for_kids: false`, `privacy_status: private`, `publish_at` (ISO con zona), `default_language: es`,
-     `default_audio_language: es`, `category_id: 27`.
+   - YouTube Shorts: **NO lo subas por Windsor mientras Windsor siga en el plan gratis** (1 subida por semana para
+     todo el equipo, y la usa el documental de los miércoles). En su lugar pon en el mensaje final el link del MP4
+     y el título y la descripción listos para copiar, para que Alberto lo suba a mano. Si Alberto mejora el plan de
+     Windsor (anótalo aquí), usa `youtube_upload_video` (cuenta 216051): `title` = `titulo` + « #Shorts» (≤100),
+     `description`, `tags`, `made_for_kids: false`, `privacy_status: private`, `publish_at` (ISO con zona),
+     `default_language: es`, `default_audio_language: es`, `category_id: 27`.
 7. En `calendario.json`: `estado` = `programado`, `fb`, `yt` (ids). Commit y push.
 
 ## Mensaje y aviso

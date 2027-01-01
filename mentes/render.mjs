@@ -36,7 +36,7 @@ console.log('portada lista');
 
 let ultimo = -1;
 await renderMedia({
-  composition: comp, serveUrl, inputProps: props, codec: 'h264', crf: 18, pixelFormat: 'yuv420p',
+  composition: comp, serveUrl, inputProps: props, codec: 'h264', crf: 21, pixelFormat: 'yuv420p',
   audioCodec: 'aac', audioBitrate: '256k', outputLocation: `${salida}/${ep.id}.mp4`,
   browserExecutable, chromiumOptions, concurrency: Number(process.env.PROCESOS || 2),
   onProgress: ({progress}) => { const p = Math.floor(progress * 20); if (p !== ultimo) { ultimo = p; console.log(`render ${Math.round(progress * 100)}%`); } },
