@@ -18,7 +18,8 @@ RAIZ = Path(__file__).resolve().parent
 SALIDA = RAIZ.parent / "salida"
 CACHE = Path.home() / ".cache" / "impulsofronterizo" / "voz"
 SR = 48000
-CHROME = next((p for p in ["/opt/pw-browsers/chromium-1243/chrome-linux64/chrome"] if os.path.exists(p)), None)
+import glob
+CHROME = os.environ.get("CHROME") or next(iter(sorted(glob.glob("/opt/pw-browsers/chromium-*/chrome-linux64/chrome"), reverse=True)), None)
 
 
 def sh(cmd, **kw):
