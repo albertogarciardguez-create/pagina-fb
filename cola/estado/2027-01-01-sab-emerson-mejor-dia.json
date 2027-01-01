@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1194812186430532",
+   "url": "https://www.facebook.com/1194812186430532",
+   "programado": "2027-01-01 21:30",
+   "via": "windsor",
+   "nota": "Windsor confirmó la programación; aún no aparecía en la lista de programados al revisar (Facebook seguía procesando el video)"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2027-01-01-sab-emerson-mejor-dia.mp4",
- "actualizado": "2027-01-01 05:19"
+ "actualizado": "2027-01-01 05:27",
+ "estado": "completo"
 }
