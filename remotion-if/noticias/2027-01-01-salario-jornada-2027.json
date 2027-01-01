@@ -1,0 +1,198 @@
+{
+ "id": "2027-01-01-salario-jornada-2027",
+ "plantilla": "economia",
+ "fecha": "1 ENE 2027",
+ "lugar": "CIUDAD JUÁREZ, CHIH.",
+ "seccion": "Economía y trabajo",
+ "banda": {
+  "titulo": "Desde hoy: salario mínimo fronterizo de $462.91 y jornada de 46 horas",
+  "fuente": "Fuentes: Conasami (DOF) · IDC Online · Expansión · N+"
+ },
+ "ticker": [
+  "Puente Córdova–Américas: 22 min en autos (CBP, lectura de las 5:39 a. m.)",
+  "Pronóstico para hoy en Juárez: máxima de 22 °C; posible lluvia el sábado",
+  "Dólar: FIX del 31 de diciembre en $20.03; hoy no hay mercado"
+ ],
+ "portada": {
+  "kicker": "DESDE HOY · 2027",
+  "titulo": "Salario sube, <em>jornada</em> baja"
+ },
+ "escenas": [
+  {
+   "tipo": "titular",
+   "kicker": "DESDE HOY · 1 DE ENERO",
+   "titulo": "Sube el salario y baja la <em>jornada</em>",
+   "lugar": "Ciudad Juárez · Zona Libre de la Frontera Norte",
+   "pines": [
+    {
+     "lugar": "juarez",
+     "at": 0
+    }
+   ],
+   "zoom": 1.2,
+   "say": "Dos cambios entran en vigor hoy para quienes trabajan en Juárez."
+  },
+  {
+   "tipo": "mapa",
+   "titulo": "ZONA LIBRE DE LA FRONTERA NORTE",
+   "zoom": 1.0,
+   "zoom2": 1.35,
+   "centro": [
+    31.71,
+    -106.44
+   ],
+   "zona": {
+    "lat": 31.69,
+    "lon": -106.43,
+    "r": 0.08,
+    "at": 0.15
+   },
+   "pines": [
+    {
+     "lugar": "juarez",
+     "sub": "Salario mínimo fronterizo",
+     "at": 0.35,
+     "lado": "izq"
+    },
+    {
+     "lugar": "elpaso",
+     "at": 0.6
+    }
+   ],
+   "say": "Juárez está en la Zona Libre de la Frontera Norte, donde el salario mínimo es más alto."
+  },
+  {
+   "tipo": "cifras",
+   "titulo": "Salario mínimo 2027 en la frontera",
+   "items": [
+    {
+     "v": 462.91,
+     "dec": 2,
+     "pre": "$",
+     "label": "pesos diarios"
+    },
+    {
+     "v": 14080.18,
+     "dec": 2,
+     "pre": "$",
+     "label": "pesos al mes"
+    },
+    {
+     "v": 5,
+     "suf": " %",
+     "label": "de aumento",
+     "color": "verde"
+    }
+   ],
+   "say": "Desde hoy, el salario mínimo en la frontera es de cuatrocientos sesenta y dos pesos con noventa y un centavos diarios: catorce mil ochenta pesos al mes. Son cinco por ciento más que en dos mil veintiséis."
+  },
+  {
+   "tipo": "barras",
+   "titulo": "Salario mínimo diario 2027",
+   "pre": "$",
+   "dec": 2,
+   "items": [
+    {
+     "t": "Frontera norte",
+     "v": 462.91,
+     "hl": true
+    },
+    {
+     "t": "Resto del país",
+     "v": 348.12
+    }
+   ],
+   "nota": "Resolución de la Conasami publicada en el DOF",
+   "say": "En el resto del país sube diez punto cinco por ciento, a trescientos cuarenta y ocho pesos con doce centavos, según la Conasami."
+  },
+  {
+   "tipo": "linea_tiempo",
+   "titulo": "Jornada laboral máxima por semana",
+   "items": [
+    {
+     "fecha": "2026",
+     "t": "48 horas",
+     "at": 0.05
+    },
+    {
+     "fecha": "2027 · desde hoy",
+     "t": "46 horas",
+     "color": "verde",
+     "at": 0.3
+    },
+    {
+     "fecha": "2028 y 2029",
+     "t": "44 y 42 horas",
+     "at": 0.55
+    },
+    {
+     "fecha": "2030",
+     "t": "40 horas",
+     "at": 0.75
+    }
+   ],
+   "say": "Además, la jornada máxima baja de cuarenta y ocho a cuarenta y seis horas por semana, y bajará dos horas cada año hasta cuarenta en dos mil treinta."
+  },
+  {
+   "tipo": "puntos",
+   "titulo": "Lo que dice la reforma",
+   "items": [
+    {
+     "t": "Sin recorte de sueldo",
+     "sub": "Ni de salarios ni de prestaciones",
+     "icono": "✔",
+     "color": "verde",
+     "at": 0.05
+    },
+    {
+     "t": "Horas extra al doble",
+     "sub": "Hasta 12 por semana",
+     "icono": "⏱",
+     "at": 0.5
+    }
+   ],
+   "say": "La reforma prohíbe bajar sueldos o prestaciones, y las horas extra se pagan al doble, máximo doce por semana."
+  },
+  {
+   "tipo": "cierre",
+   "say": "Impulso Fronterizo. Dos países. Una frontera. Toda la información.",
+   "min": 3.6
+  }
+ ],
+ "post": "Desde hoy en Juárez: salario mínimo de $462.91 y jornada de 46 horas\n\nDos cambios laborales entran en vigor este 1 de enero de 2027.\n\nSalario: en la Zona Libre de la Frontera Norte, que incluye a Juárez, el salario mínimo general sube 5 %, de 440.87 a 462.91 pesos diarios (14,080.18 al mes), según la resolución de la Comisión Nacional de los Salarios Mínimos (Conasami) publicada en el Diario Oficial de la Federación. En el resto del país sube 10.5 %, a 348.12 pesos diarios.\n\nJornada: por la reforma constitucional de 2026, la jornada máxima baja de 48 a 46 horas por semana y seguirá bajando 2 horas cada año hasta llegar a 40 en 2030. La reducción no puede implicar recortes de sueldos, salarios ni prestaciones; el tiempo extra se paga al doble y no puede pasar de 12 horas por semana.\n\nEn una ciudad con miles de trabajadores de la maquila, los dos cambios se sienten en la nómina y en los turnos desde esta semana.\n\n¿En tu trabajo ya te dijeron cómo quedará tu horario?",
+ "hashtags": [
+  "#ImpulsoFronterizo",
+  "#SalarioMínimo",
+  "#CiudadJuárez",
+  "#Jornada40Horas"
+ ],
+ "fuentes": [
+  {
+   "nombre": "Resolución del Consejo de Representantes de la Conasami, salarios mínimos 2027 (DOF)",
+   "url": "https://sidof.segob.gob.mx/notas/docFuente/5808309"
+  },
+  {
+   "nombre": "IDC Online, «Salarios mínimos 2027: oficializan nuevos montos» (21 dic 2026)",
+   "url": "https://idconline.mx/laboral/2026/12/21/salarios-minimos-2027-oficializan-nuevos-montos"
+  },
+  {
+   "nombre": "Expansión Política, jornada laboral de 40 horas publicada en el DOF",
+   "url": "https://politica.expansion.mx/mexico/2026/03/04/jornada-laboral-40-horas-publicada-dof-entra-en-vigor"
+  },
+  {
+   "nombre": "N+, salario mínimo 2027 en la zona fronteriza (7 dic 2026)",
+   "url": "https://www.nmas.com.mx/economia/salario-minimo-2027-zona-fronteriza-que-municipios-mexico-tendran-ajuste-conasami/"
+  }
+ ],
+ "rate": "+8%",
+ "puntaje": {
+  "veracidad": 24,
+  "diseno": 17,
+  "originalidad": 12,
+  "relevancia": 15,
+  "titular": 9,
+  "interaccion": 8,
+  "marca": 5,
+  "total": 90
+ }
+}
