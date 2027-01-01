@@ -858,7 +858,11 @@
      "col": "frio",
      "s": 0,
      "at": 0.45,
-     "lado": "izq"
+     "lado": "izq",
+     "hasta": [
+      2,
+      0.0
+     ]
     }
    ],
    "insignias": [

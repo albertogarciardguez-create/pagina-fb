@@ -66,7 +66,7 @@ def cargar(mp3, aj):
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmp, "-filter:a", f"atempo={tempo:.4f}", tmp + ".b.wav"], check=True)
         y, _ = sf.read(tmp + ".b.wav", dtype="float32")
     print(f"voz: {dur:.1f} s sin pausas largas → {len(y) / SR:.1f} s (ritmo x{tempo:.3f})")
-    return y / max(1e-6, np.abs(y).max()) * 0.95
+    return y / max(1e-6, np.abs(y).max()) * 0.82
 
 
 def alinear(y, sents):
@@ -251,7 +251,7 @@ def main():
         for e in sc.get("etiquetas", []) + sc.get("insignias", []):
             poner(sfx("pop", 0), T(i, e.get("s", 0), e.get("at", 0)), .45)
     mus = musica(total, tema["musica"], scenes[-1]["start"])
-    fondo = np.clip(mus + fx, -1, 1)
+    fondo = np.clip((mus + fx) * 0.8, -0.6, 0.6)
     pub = os.path.join(AQUI, "public", tema["id"]); os.makedirs(pub, exist_ok=True)
     voz = np.concatenate([np.zeros(int(intro * SR), np.float32), y, np.zeros(int(cola * SR), np.float32)])
     sf.write(os.path.join(pub, "voz.wav"), voz, SR)

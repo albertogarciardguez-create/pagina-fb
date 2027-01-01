@@ -329,7 +329,7 @@ export const Video = ({ tema, timing }) => {
   // etiquetas con línea guía (en pantalla, ancladas al mundo)
   const etiquetas = (sc.etiquetas || []).map((e, k) => {
     const a = M.T(i, e.s || 0, e.at || 0); if (t < a) return null;
-    const p = out(clamp((t - a) / 0.45)); const fade = clamp((sT.until - t) / 0.3);
+    const p = out(clamp((t - a) / 0.45)); const zE = e.hasta ? M.T(i, e.hasta[0], e.hasta[1]) : sT.until; if (t > zE + 0.3) return null; const fade = clamp((zE - t) / 0.3 + 1) * clamp((sT.until - t) / 0.3);
     const [x, y] = scr(e.p); const izq = e.lado === 'izq'; const col = C[e.col] || C.acento;
     const lx = izq ? x - 150 : x + 150, ly = y - 110;
     return (
