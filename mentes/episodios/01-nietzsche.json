@@ -1,0 +1,357 @@
+{
+  "id": "01-nietzsche",
+  "serie": "MENTES QUE CAMBIARON EL MUNDO",
+  "numero": 1,
+  "filosofo": {
+    "nombre": "Friedrich Nietzsche",
+    "corto": "NIETZSCHE",
+    "vida": "1844 – 1900",
+    "origen": "Röcken, Prusia",
+    "rasgos": {
+      "pelo": "atras",
+      "bigote": "grande",
+      "barba": false,
+      "ropa": "levita",
+      "gafas": false
+    }
+  },
+  "aviso": "ILUSTRACIONES: RECREACIÓN ARTÍSTICA",
+  "voz": {
+    "motor": "edge",
+    "voz": "es-MX-JorgeNeural",
+    "rate": "+3%",
+    "pitch": "-5Hz"
+  },
+  "musica": {
+    "raiz": 38,
+    "modo": "menor",
+    "tempo": 56
+  },
+  "escenas": [
+    {
+      "acto": 1,
+      "tipo": "retrato",
+      "sello": "HECHO",
+      "say": "Anunció que Dios había muerto. Once años antes de morir, su mente se quebró.",
+      "nombre": "FRIEDRICH\nNIETZSCHE",
+      "sub": "1844 – 1900",
+      "clave": [
+        "muerto",
+        "quebró"
+      ]
+    },
+    {
+      "acto": 2,
+      "tipo": "mapa",
+      "sello": "HECHO",
+      "kicker": "ORIGEN",
+      "say": "Nació en Prusia en mil ochocientos cuarenta y cuatro. A los cuatro años perdió a su padre, un pastor luterano.",
+      "region": {
+        "lat": [
+          44.0,
+          56.0
+        ],
+        "lon": [
+          3.0,
+          20.0
+        ]
+      },
+      "lugares": [
+        {
+          "n": "RÖCKEN",
+          "sub": "1844",
+          "lat": 51.24,
+          "lon": 12.12,
+          "at": 0.15
+        }
+      ],
+      "clave": [
+        "1844",
+        "padre,"
+      ]
+    },
+    {
+      "acto": 2,
+      "tipo": "escenario",
+      "fondo": "aula",
+      "sello": "HECHO",
+      "kicker": "BASILEA · 1869",
+      "say": "A los veinticuatro ya era profesor en Basilea.",
+      "rotulo": {
+        "t": "24 AÑOS",
+        "sub": "PROFESOR EN BASILEA"
+      },
+      "clave": [
+        "24",
+        "Basilea"
+      ]
+    },
+    {
+      "acto": 3,
+      "tipo": "escenario",
+      "fondo": "guerra",
+      "sello": "HECHO",
+      "kicker": "1870 · GUERRA FRANCO-PRUSIANA",
+      "say": "Fue enfermero en la guerra franco-prusiana, y volvió enfermo.",
+      "clave": [
+        "enfermero"
+      ]
+    },
+    {
+      "acto": 3,
+      "tipo": "linea",
+      "sello": "HECHO",
+      "kicker": "LOS AÑOS DIFÍCILES",
+      "say": "Rompió con Wagner, y su salud lo obligó a dejar la cátedra.",
+      "desde": 1868,
+      "hasta": 1880,
+      "hitos": [
+        {
+          "anio": "1868",
+          "t": "CONOCE A WAGNER",
+          "at": 0.02
+        },
+        {
+          "anio": "1870",
+          "t": "ENFERMERO EN LA GUERRA",
+          "at": 0.14
+        },
+        {
+          "anio": "c. 1876–78",
+          "t": "RUPTURA CON WAGNER",
+          "at": 0.3
+        },
+        {
+          "anio": "1879",
+          "t": "DEJA LA CÁTEDRA",
+          "at": 0.68
+        }
+      ],
+      "clave": [
+        "Wagner",
+        "cátedra"
+      ]
+    },
+    {
+      "acto": 3,
+      "tipo": "mapa",
+      "sello": "HECHO",
+      "kicker": "1879–1889 · SUIZA, ITALIA, FRANCIA",
+      "say": "Sin patria, vagó casi diez años por Suiza, Italia y Francia, escribiendo sin parar.",
+      "clave": [
+        "patria",
+        "parar."
+      ],
+      "region": {
+        "lat": [
+          42.6,
+          49.6
+        ],
+        "lon": [
+          4.6,
+          13.4
+        ]
+      },
+      "lugares": [
+        {
+          "n": "BASILEA",
+          "lat": 47.56,
+          "lon": 7.59,
+          "at": 0.05
+        },
+        {
+          "n": "SILS-MARIA",
+          "sub": "VERANOS",
+          "lat": 46.43,
+          "lon": 9.77,
+          "at": 0.28
+        },
+        {
+          "n": "GÉNOVA",
+          "lat": 44.41,
+          "lon": 8.93,
+          "at": 0.45
+        },
+        {
+          "n": "NIZA",
+          "sub": "INVIERNOS",
+          "lat": 43.7,
+          "lon": 7.27,
+          "at": 0.6
+        },
+        {
+          "n": "TURÍN",
+          "lat": 45.07,
+          "lon": 7.69,
+          "at": 0.78
+        }
+      ],
+      "ruta": true
+    },
+    {
+      "acto": 3,
+      "tipo": "manuscrito",
+      "sello": "CITA VERIFICADA",
+      "say": "Lo que no me mata me hace más fuerte.",
+      "cita": "Lo que no me mata\nme hace más fuerte.",
+      "original": "Was mich nicht umbringt, macht mich stärker.",
+      "ref": "El ocaso de los ídolos (1888) · Sentencias y flechas, 8",
+      "clave": [
+        "fuerte."
+      ],
+      "sinSubt": true
+    },
+    {
+      "acto": 4,
+      "tipo": "manuscrito",
+      "sello": "CITA VERIFICADA",
+      "say": "Y escribió: Dios ha muerto. No lo celebraba: lo advertía.",
+      "cita": "Dios ha muerto.",
+      "original": "Gott ist todt.",
+      "ref": "La gaya ciencia (1882) · § 125",
+      "clave": [
+        "muerto.",
+        "advertía."
+      ]
+    },
+    {
+      "acto": 4,
+      "tipo": "idea",
+      "figura": "vacio",
+      "sello": "INTERPRETACIÓN",
+      "say": "Sin esa fe, ¿qué sostiene nuestros valores? Ese vacío es el nihilismo.",
+      "concepto": "NIHILISMO",
+      "sub": "CUANDO LOS VALORES SUPREMOS PIERDEN SU VALOR",
+      "clave": [
+        "valores?",
+        "nihilismo."
+      ]
+    },
+    {
+      "acto": 4,
+      "tipo": "idea",
+      "figura": "circulo",
+      "sello": "IDEA CENTRAL",
+      "say": "Su prueba: imagina que tu vida se repite, idéntica, para siempre. ¿Podrías amarla? Eso es amor fati.",
+      "concepto": "AMOR FATI",
+      "sub": "EL ETERNO RETORNO · LA GAYA CIENCIA § 276 Y § 341",
+      "conceptoAt": 0.82,
+      "clave": [
+        "idéntica,",
+        "amarla?",
+        "fati."
+      ]
+    },
+    {
+      "acto": 4,
+      "tipo": "idea",
+      "figura": "escalera",
+      "sello": "INTERPRETACIÓN",
+      "say": "Su superhombre no es alguien superior a otros, sino, para muchos estudiosos, quien crea sus propios valores.",
+      "concepto": "SUPERHOMBRE",
+      "sub": "ÜBERMENSCH · ASÍ HABLÓ ZARATUSTRA · 1883–85",
+      "clave": [
+        "superhombre",
+        "valores."
+      ]
+    },
+    {
+      "acto": 5,
+      "tipo": "escenario",
+      "fondo": "ciudad",
+      "sello": "HECHO",
+      "kicker": "TURÍN · 3 DE ENERO DE 1889",
+      "say": "En mil ochocientos ochenta y nueve se desplomó en Turín. Murió en mil novecientos.",
+      "rotulo": {
+        "t": "1889",
+        "sub": "EL COLAPSO",
+        "at": 0.1
+      },
+      "clave": [
+        "Turín."
+      ]
+    },
+    {
+      "acto": 5,
+      "tipo": "archivo",
+      "sello": "HECHO",
+      "say": "Su hermana, antisemita, controló su obra y recibió a Hitler. Pero él criticó a los antisemitas de su tiempo.",
+      "clave": [
+        "Hitler.",
+        "criticó"
+      ],
+      "izq": {
+        "t": "SU HERMANA",
+        "sub": "ELISABETH FÖRSTER-NIETZSCHE",
+        "items": [
+          "CONTROLÓ SU ARCHIVO",
+          "RECIBIÓ A HITLER"
+        ]
+      },
+      "der": {
+        "t": "ÉL",
+        "sub": "FRIEDRICH NIETZSCHE",
+        "items": [
+          "CRITICÓ A LOS",
+          "ANTISEMITAS DE SU ÉPOCA"
+        ],
+        "at": 0.55
+      }
+    },
+    {
+      "acto": 5,
+      "tipo": "legado",
+      "sello": "LEGADO",
+      "say": "Su obra marcó al existencialismo, la literatura y la psicología.",
+      "ramas": [
+        "EXISTENCIALISMO",
+        "LITERATURA",
+        "PSICOLOGÍA"
+      ],
+      "clave": [
+        "existencialismo,"
+      ]
+    },
+    {
+      "acto": 6,
+      "tipo": "cierre",
+      "say": "Nietzsche no da consuelo, sino una pregunta: si vivieras esta vida una y otra vez, ¿qué cambiarías hoy?",
+      "pregunta": "Si vivieras esta vida\nuna y otra vez,\n¿qué cambiarías hoy?",
+      "clave": [
+        "pregunta:",
+        "hoy?"
+      ],
+      "firma": "MENTES QUE CAMBIARON EL MUNDO",
+      "lead": "NIETZSCHE NO DA CONSUELO.\nDA UNA PREGUNTA."
+    }
+  ],
+  "titulo": "Nietzsche: el hombre que anunció la muerte de Dios",
+  "portada": {
+    "linea1": "ANUNCIÓ LA",
+    "linea2": "MUERTE DE DIOS",
+    "sub": "Y SU MENTE SE QUEBRÓ"
+  },
+  "descripcion": "Escribió «Dios ha muerto»… y no lo estaba celebrando. 🕯️\n\nFriedrich Nietzsche (1844–1900) perdió a su padre a los 4 años, fue profesor universitario a los 24, enfermero en una guerra y, enfermo, vagó casi diez años por Europa escribiendo sin parar. En 1889 se desplomó en Turín y nunca volvió a trabajar.\n\nEn este episodio: qué quiso decir con la muerte de Dios, por qué temía al nihilismo, la prueba del eterno retorno, el amor fati, el superhombre… y cómo su hermana ligó su nombre al nazismo aunque él criticó a los antisemitas.\n\nSi tuvieras que vivir esta misma vida una y otra vez, ¿qué cambiarías hoy? 👇\n\nEpisodio 1 de «Mentes que cambiaron el mundo». Ilustraciones: recreación artística. Voz generada con IA.\nFuentes: Stanford Encyclopedia of Philosophy; Nietzsche, La gaya ciencia §125, §276, §341; Así habló Zaratustra, Prólogo §3; El ocaso de los ídolos, Sentencias y flechas §8.",
+  "hashtags": [
+    "#Nietzsche",
+    "#Filosofía",
+    "#MentesQueCambiaronElMundo",
+    "#AmorFati",
+    "#Historia",
+    "#ImpulsoReal"
+  ],
+  "fuentes": [
+    "https://plato.stanford.edu/entries/nietzsche-life-works/",
+    "https://plato.stanford.edu/entries/nietzsche/",
+    "https://sourcebooks.web.fordham.edu/mod/1891nietzsche-zara.asp",
+    "https://www.thecollector.com/nietzsche-what-doesnt-kill-makes-stronger/"
+  ],
+  "tiempos": {
+    "pre": 0.15,
+    "gap": 0.35,
+    "gapActo": 0.6,
+    "gapCita": 0.75,
+    "final": 2.5
+  },
+  "inicio": 0.4
+}

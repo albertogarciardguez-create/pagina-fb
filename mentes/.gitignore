@@ -1,0 +1,4 @@
+node_modules/
+salida/
+public/*/voz_*.mp3
+public/*/mezcla.wav
