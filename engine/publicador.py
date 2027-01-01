@@ -34,7 +34,8 @@ MOTORES = {"reel": "engine/build.py", "diorama": "engine/build_diorama.py", "ani
            "plastilina": "engine/build_plastilina.py",  # documental 3D de IR; plastilina.yml deja el MP4 en el release antes
            "comic": "engine/build_comic.py",  # presentador ilustrado de IR (2D, lip sync)
            "sabiduria": "engine/build_sabiduria.py",  # IR · Sabiduría en 15 segundos (frase + ElevenLabs, 23 dic 2026)
-           "vineta": "engine/build_vineta.py"}  # IR · viñetas de La Cabrita (foto 1080×1350, 30 dic 2026)
+           "vineta": "engine/build_vineta.py",
+           "remotion": "engine/build_remotion.py"}  # SF · El Debate y Leyendas de la Liga MX (Remotion, 31 dic 2026; agentes/SF-REMOTION.md)
 FOTOS = ("post", "visual", "if", "vineta")  # motores que producen una foto (JPG), no un video
 PREF = {"senorfutbol": "SF", "impulsoreal": "IR", "pulsofronterizo": "PF",
         "impulsofronterizo": "PF"}  # misma página de Facebook («Pulso Fronterizo»): secretos PF_

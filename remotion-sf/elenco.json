@@ -1,0 +1,47 @@
+{
+ "_nota": "Elenco FIJO de las series de Señor Fútbol en Remotion (31 dic 2026). Personajes ficticios originales: no se parecen ni imitan a periodistas reales. No cambiar entre episodios: así el programa es reconocible.",
+ "A": {
+  "nombre": "NACHO ARREDONDO",
+  "rol": "EL APASIONADO",
+  "lado": "izq",
+  "voz": "es-MX-JorgeNeural",
+  "rate": "+9%",
+  "pitch": "-3Hz",
+  "piel": "#C98E67",
+  "pielSombra": "#A86E4C",
+  "pelo": "#1D1612",
+  "peinado": "corto",
+  "barba": true,
+  "lentes": false,
+  "saco": "#1C2433",
+  "camisa": "#E9ECEF",
+  "corbata": null,
+  "ojos": "#3B2416",
+  "acento": "#C4F52B"
+ },
+ "B": {
+  "nombre": "REGINA SALDÍVAR",
+  "rol": "LA ANALISTA",
+  "lado": "der",
+  "voz": "es-MX-DaliaNeural",
+  "rate": "+4%",
+  "pitch": "+0Hz",
+  "piel": "#D9A982",
+  "pielSombra": "#B7865F",
+  "pelo": "#2A1A12",
+  "peinado": "largo",
+  "barba": false,
+  "lentes": true,
+  "saco": "#5B1E2B",
+  "camisa": "#F4EFE6",
+  "corbata": null,
+  "ojos": "#4A2C18",
+  "acento": "#7FD3FF"
+ },
+ "narrador": {
+  "nombre": "SEÑOR FÚTBOL",
+  "voz": "es-MX-JorgeNeural",
+  "rate": "+9%",
+  "pitch": "-2Hz"
+ }
+}

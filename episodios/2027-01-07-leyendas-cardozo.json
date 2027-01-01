@@ -1,0 +1,205 @@
+{
+ "id": "2027-01-07-leyendas-cardozo",
+ "serie": "leyendas",
+ "composicion": "Leyenda",
+ "chip": "TOLUCA",
+ "titulo_video": "249 goles con una sola camiseta: José Saturnino Cardozo | Leyendas de la Liga MX",
+ "jugador": {
+  "nombre": "JOSÉ SATURNINO CARDOZO",
+  "corto": "CARDOZO",
+  "apodo": "EL PRÍNCIPE GUARANÍ",
+  "c1": "#D0102B",
+  "c2": "#FFFFFF"
+ },
+ "resalta": [
+  "Cardozo",
+  "Toluca",
+  "récord",
+  "Príncipe",
+  "Guaraní"
+ ],
+ "cc": {
+  "doscientos cuarenta y nueve": "249",
+  "doscientos seis": "206",
+  "mil novecientos setenta y uno": "1971",
+  "noventa y ocho": "98",
+  "noventa y nueve": "99",
+  "dos mil dos": "2002",
+  "dos mil tres": "2003",
+  "dos mil cuatro": "2004",
+  "dos mil": "2000",
+  "veintinueve": "29",
+  "cuarenta y tres": "43",
+  "cincuenta y ocho": "58",
+  "cuatro": "4",
+  "nueve": "9"
+ },
+ "escenas": [
+  {
+   "say": "Doscientos cuarenta y nueve goles. Todos con la misma camiseta.",
+   "vis": {
+    "k": "gancho",
+    "t": "249 GOLES.\n<em>UNA SOLA\nCAMISETA.</em>",
+    "tam": 190
+   }
+  },
+  {
+   "say": "Es José Saturnino Cardozo, el Príncipe Guaraní. Nació en Nueva Italia, Paraguay, en mil novecientos setenta y uno.",
+   "vis": {
+    "k": "retrato",
+    "t": "JOSÉ SATURNINO\nCARDOZO",
+    "sub": "EL PRÍNCIPE GUARANÍ"
+   }
+  },
+  {
+   "say": "Jugó en Suiza y en Chile, y a mediados de los noventa el Toluca lo fue a buscar al Olimpia. No quería venir: el equipo peleaba el descenso y él llegaba lesionado de la rodilla.",
+   "vis": {
+    "k": "ruta",
+    "de": "OLIMPIA",
+    "deSub": "ASUNCIÓN · PARAGUAY",
+    "a": "TOLUCA",
+    "aSub": "MÉXICO · MEDIADOS DE LOS 90"
+   }
+  },
+  {
+   "say": "Y se volvió el dueño del área. Campeón en el Verano noventa y ocho, en el Verano noventa y nueve, en el Verano dos mil y en el Apertura dos mil dos. ¡Cuatro títulos de liga con el Toluca!",
+   "vis": {
+    "k": "titulos",
+    "titulo": "CAMPEÓN DE LIGA CON EL TOLUCA",
+    "items": [
+     {
+      "a": "VERANO 1998",
+      "t": "vs Necaxa"
+     },
+     {
+      "a": "VERANO 1999",
+      "t": "vs Atlas"
+     },
+     {
+      "a": "VERANO 2000",
+      "t": "vs Santos"
+     },
+     {
+      "a": "APERTURA 2002",
+      "t": "vs Morelia"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En el Apertura dos mil dos metió veintinueve goles en la fase regular: el récord de los torneos cortos, y nadie lo ha podido romper. Fue campeón de goleo cuatro veces.",
+   "vis": {
+    "k": "cifras",
+    "titulo": "EL GOLEADOR",
+    "items": [
+     {
+      "n": 29,
+      "l": "goles en el Apertura 2002: récord de los torneos cortos"
+     },
+     {
+      "n": 4,
+      "l": "títulos de goleo: Verano 98, Verano 99, Apertura 2002 y Clausura 2003"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y en Liguilla era otro: cuarenta y tres goles, el récord histórico, y nueve en finales.",
+   "vis": {
+    "k": "cifras",
+    "titulo": "EL HOMBRE DE LAS LIGUILLAS",
+    "items": [
+     {
+      "n": 43,
+      "l": "goles en Liguilla: récord histórico"
+     },
+     {
+      "n": 9,
+      "l": "goles en finales: récord"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Con Paraguay jugó los Mundiales de noventa y ocho y dos mil dos. Fue Rey de América en dos mil dos, la IFFHS lo nombró máximo goleador del mundo en dos mil tres, y ganó la plata olímpica en Atenas dos mil cuatro.",
+   "vis": {
+    "k": "linea",
+    "titulo": "MÁS ALLÁ DE MÉXICO",
+    "puntos": [
+     {
+      "a": "1998",
+      "t": "Mundial de Francia con Paraguay"
+     },
+     {
+      "a": "2002",
+      "t": "Mundial de Corea-Japón · Rey de América"
+     },
+     {
+      "a": "2003",
+      "t": "IFFHS: máximo goleador del mundo (58)"
+     },
+     {
+      "a": "2004",
+      "t": "Plata olímpica en Atenas"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Se retiró en San Lorenzo, pero su casa fue Toluca: doscientos cuarenta y nueve goles. Nadie ha metido más en la historia del club.",
+   "vis": {
+    "k": "legado",
+    "tag": "SU LEGADO",
+    "t": "MÁXIMO GOLEADOR\nEN LA HISTORIA\n<em>DEL TOLUCA</em>",
+    "sub": "249 goles: 206 en fase regular y 43 en Liguilla",
+    "tam": 140
+   }
+  }
+ ],
+ "cierre": {
+  "say": "Ahora dime tú: ¿fue José Saturnino Cardozo el mejor delantero extranjero en la historia del fútbol mexicano? ¡Te leo en los comentarios!",
+  "q": [
+   "¿EL MEJOR DELANTERO",
+   "EXTRANJERO DE LA HISTORIA?"
+  ],
+  "opts": [
+   "SÍ, CARDOZO",
+   "HUBO OTRO MEJOR"
+  ]
+ },
+ "portada": {
+  "etiqueta": "LEYENDAS DE LA LIGA MX",
+  "titulo": "249 GOLES.\n<em>UNA SOLA\nCAMISETA.</em>"
+ },
+ "post": "👑 LEYENDAS DE LA LIGA MX | José Saturnino Cardozo, el Príncipe Guaraní.\n\n⚽ 249 goles en el fútbol mexicano, todos con el Toluca: 206 en fase regular y 43 en Liguilla (récord).\n🏆 4 títulos de liga: Verano 98, Verano 99, Verano 2000 y Apertura 2002.\n🔥 29 goles en el Apertura 2002: el récord de los torneos cortos sigue vigente.\n\n¿Fue el mejor delantero extranjero en la historia del fútbol mexicano? 👇\n\n🎙️ Narración con voz de IA",
+ "redes_textos": {
+  "tiktok": "249 goles con una sola camiseta 👑 José Saturnino Cardozo, leyenda del Toluca. ¿El mejor delantero extranjero de la historia de la Liga MX? #Toluca #LigaMX #Cardozo #LeyendasLigaMX",
+  "youtube_titulo": "249 goles con una sola camiseta: Cardozo, leyenda del Toluca #Shorts",
+  "youtube": "José Saturnino Cardozo: 249 goles con el Toluca, 4 títulos de liga, 29 goles en el Apertura 2002 (récord de torneos cortos) y 43 en Liguilla (récord). Narración con voz de IA.\n#Toluca #LigaMX #Cardozo"
+ },
+ "hashtags": [
+  "#Toluca",
+  "#LigaMX",
+  "#Cardozo",
+  "#LeyendasLigaMX",
+  "#SeñorFútbol"
+ ],
+ "sources": [
+  "https://rsssf.org/players/jscardozodata.html",
+  "https://www.11v11.com/players/jose-cardozo-18986/",
+  "https://www.excelsior.com.mx/adrenalina/2017/02/12/1145825",
+  "https://www.elgrafico.com.ar/articulo/las-entrevistas-de-el-grafico/34140/en-argentina-jugaria-gratis",
+  "https://www.diariodemexico.com/arena-deportiva/saturnino-cardozo-se-negaba-jugar-en-club-toluca",
+  "https://www.clarosports.com/futbol/liga-mx/por-que-jose-saturnino-cardozo-nunca-salio-del-toluca-para-jugar-en-el-futbol-de-europa/",
+  "https://www.goal.com/es-mx/noticias/cuantos-goles-metio-cardozo-en-el-futbol-mexicano-y-cuales/3t4eobemxe7q1lcbtwiakiilm",
+  "https://www.tudn.com/futbol/los-records-en-los-torneos-cortos-de-la-liga-mx-fotos",
+  "https://espndeportes.espn.com/futbol/mexico/nota/_/id/16075570/toluca-liga-mx-todos-los-titulos-lista-campeonatos",
+  "https://www.tudn.com/futbol/liga-mx/cuantos-titulos-liga-mx-tiene-toluca-en-su-historia",
+  "https://espndeportes.espn.com/futbol/mexico/nota/_/id/15935175/liga-mx-todos-los-campeones-de-goleo-individual",
+  "https://www.record.com.mx/historia/salomon-rondon-alcanza-registro-historico-liga-mx-2026110916335957575",
+  "https://rsssf.org/miscellaneous/sampoy02.html",
+  "https://www.ultimahora.com/reyes-del-continente-n2882040",
+  "https://iffhs.com/posts/32",
+  "https://rsssf.org/miscellaneous/iffhs-various.html"
+ ]
+}

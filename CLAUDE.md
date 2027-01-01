@@ -2,6 +2,8 @@
 
 > **Señor Fútbol 4.0 (desde el 26 dic 2026):** sin mascota ni personajes; noticias, resultados y estadísticas con `engine/build_sf4.py` (gráficas) y la plantilla `deportivo` (video). Guía: `agentes/SF-4.0.md`; manda sobre lo de SF que sigue. **Capa adicional (29 dic): `agentes/SF-SERIES.md`** — 10 series permanentes y 8 publicaciones extra al día.
 >
+> **Series en Remotion (31 dic 2026):** «El Debate de Señor Fútbol» (martes 20:30) y «Leyendas de la Liga MX» (jueves 20:30), adicionales a la programación: `agentes/SF-REMOTION.md`, motor `engine/build_remotion.py`, plantillas en `remotion-sf/` (la carpeta `remotion/` es de otra serie: «¿Cómo funcionan las cosas?»), episodios en `episodios/`.
+>
 > **Agentes de redes:** si te lanzó una tarea programada de “Agentes de redes” (planeador, agente Señor Fútbol o agente Impulso Real), sigue **`agentes/AGENTES.md`**: solo se produce lo que Alberto autorizó en la hoja de temario, y la publicación la hace GitHub Actions a partir de `cola/*.json`. Cuentas y secretos: `agentes/CONFIGURAR.md`.
 
 Este repositorio genera los reels animados de la página de Facebook **Señor Fútbol** (facebook.com/senorfutbol), de Alberto García (Ciudad Juárez). Formato: video vertical 1080×1920, 25–35 s, gráficas animadas estilo papel/tinta, voz en off en español, música y efectos, subtítulos. **Nadie sale a cuadro.** Todo el contenido es original (sin escudos, fotos ni clips de transmisiones), para que la página pueda monetizar.

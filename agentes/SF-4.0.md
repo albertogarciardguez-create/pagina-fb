@@ -118,3 +118,6 @@ Excepción a la lista de temas de la sección 2, **mientras Alberto no diga otra
 - **Verificación:** marcador final con 2 fuentes (NFL.com, ESPN, CBS Sports, AP, Pro-Football-Reference); nada de apuestas, cuotas ni líneas. Calidad ≥ 85 con la misma rúbrica.
 - **Qué corrida publica qué:** 06:07 → lo que terminó la noche anterior (jueves y lunes en la noche, SNF); 15:37 → bloque dominical de las 11:00; 21:03 → juegos de la tarde (sábado 14:30, domingo 14:05/14:25) y los de la noche si ya terminaron. Agenda de la Semana 17 y sus juegos: `agentes/sf-control/agenda-2026-12-31.json` (partidos y próximos); cada corrida de la mañana copia a su agenda los juegos NFL de su día.
 - Sin video por ahora (los reels siguen siendo para los 8 temas) salvo que Alberto lo pida.
+
+## 13. Series en Remotion (31 dic 2026, adicionales)
+«El Debate de Señor Fútbol» (martes 20:30) y «Leyendas de la Liga MX» (jueves 20:30), un episodio por semana de cada una. Guía completa: `agentes/SF-REMOTION.md`. Las corridas de SF 4.0 y de Series no las producen ni cambian nada por ellas (la pieza de Series de las 20:00 sigue igual); solo evitan poner otra pieza nueva a las 20:30 esos días.

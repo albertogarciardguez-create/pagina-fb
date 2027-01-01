@@ -1,0 +1,18 @@
+{
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1161314113571473",
+   "programado": "2027-01-07 20:30",
+   "via": "windsor",
+   "fecha": "2026-12-31 22:45",
+   "video": "https://raw.githubusercontent.com/albertogarciardguez-create/pagina-fb/videos/sf-series/2027-01-07-leyendas-cardozo.mp4",
+   "portada": "https://raw.githubusercontent.com/albertogarciardguez-create/pagina-fb/videos/sf-series/2027-01-07-leyendas-cardozo-portada.jpg",
+   "ai_label": true
+  }
+ },
+ "estado": "completo",
+ "serie": "Leyendas de la Liga MX (Remotion)",
+ "calidad": {"total": 87, "gancho": 18, "actualidad": 14, "exactitud": 15, "valor_informativo": 14, "conversacion": 9, "visual": 9, "monetizable": 8},
+ "actualizado": "2026-12-31 22:45"
+}

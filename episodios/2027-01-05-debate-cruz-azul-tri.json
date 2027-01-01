@@ -1,0 +1,157 @@
+{
+ "id": "2027-01-05-debate-cruz-azul-tri",
+ "serie": "debate",
+ "composicion": "Debate",
+ "chip": "LIGA MX",
+ "titulo": "¿CRUZ AZUL SERÁ TRICAMPEÓN?",
+ "titulo_video": "¿Cruz Azul será tricampeón? | El Debate de Señor Fútbol",
+ "pregunta": "CRUZ AZUL ES BICAMPEÓN.\n¿VA POR EL <em>TRI</em>?",
+ "resalta": [
+  "tri",
+  "tricampeón",
+  "bicampeón",
+  "Concachampions",
+  "América"
+ ],
+ "cc": {
+  "cinco": "5",
+  "uno": "1",
+  "un solo": "1 solo",
+  "la doce": "la 12",
+  "dos torneos": "2 torneos"
+ },
+ "turnos": [
+  {
+   "quien": "B",
+   "say": "Cruz Azul es bicampeón. ¿Puede ser el segundo tricampeón de los torneos cortos?"
+  },
+  {
+   "quien": "A",
+   "say": "¡Claro que sí! Le ganó la final a Pumas, le ganó a Chivas en penales, y con el mismo técnico, Joel Huiqui. Este equipo ya sabe ganar finales. ¡Va por la doce!"
+  },
+  {
+   "quien": "B",
+   "say": "Nacho, ojo con la historia. Antes hubo cinco bicampeones y solo uno logró el tri: el América. Pumas, León y Atlas ni siquiera llegaron a la Liguilla.",
+   "graf": {
+    "k": "lista",
+    "titulo": "BICAMPEONES QUE FALLARON EL TRI",
+    "seguido": true,
+    "items": [
+     {
+      "a": "PUMAS",
+      "t": "Clausura 2005: 16.º lugar"
+     },
+     {
+      "a": "LEÓN",
+      "t": "Apertura 2014: 10.º lugar"
+     },
+     {
+      "a": "ATLAS",
+      "t": "Apertura 2022: 17.º lugar"
+     },
+     {
+      "a": "TOLUCA",
+      "t": "Clausura 2026: fuera en cuartos"
+     }
+    ],
+    "fuente": "ESPN · Claro Sports"
+   }
+  },
+  {
+   "quien": "A",
+   "interrumpe": true,
+   "reaccion": true,
+   "say": "Pero este Cruz Azul no es aquel Atlas. Quedó segundo, a un punto de Chivas, y en la Liguilla eliminó a León y a Toluca."
+  },
+  {
+   "quien": "B",
+   "say": "Y justo Toluca es la advertencia. Fue bicampeón, se metió de lleno a la Concachampions, la ganó… y en la liga se quedó en cuartos."
+  },
+  {
+   "quien": "A",
+   "interrumpe": true,
+   "plano": "dividida",
+   "say": "¡Pues que Cruz Azul gane las dos!"
+  },
+  {
+   "quien": "B",
+   "say": "Ahí está el problema. Cruz Azul entra directo a octavos de la Concachampions, y su rival sale del Inter Miami contra Cartaginés. Le puede tocar Messi a media temporada.",
+   "graf": {
+    "k": "lista",
+    "titulo": "LO QUE VIENE PARA CRUZ AZUL",
+    "seguido": true,
+    "items": [
+     {
+      "a": "8 ENE",
+      "t": "J1: FC Juárez vs Cruz Azul"
+     },
+     {
+      "a": "16 ENE",
+      "t": "J2: vs Pachuca, en casa"
+     },
+     {
+      "a": "9–18 MAR",
+      "t": "Octavos de la Concachampions"
+     }
+    ],
+    "fuente": "TUDN · Récord"
+   }
+  },
+  {
+   "quien": "A",
+   "reaccion": true,
+   "say": "Yo digo que sí. Tiene técnico, tiene hambre y tiene los goles de Nico Ibáñez. Si arranca bien el viernes en Juárez, nadie lo para."
+  },
+  {
+   "quien": "B",
+   "plano": "cerca",
+   "say": "Yo digo que es muy difícil. Cinco intentos, un solo tri. La historia no juega, pero pesa."
+  }
+ ],
+ "cierre": {
+  "quien": "A",
+  "say": "¿Y tú qué dices? ¿Cruz Azul será tricampeón? ¡Te leo en los comentarios!",
+  "q": [
+   "¿CRUZ AZUL SERÁ",
+   "TRICAMPEÓN?"
+  ],
+  "opts": [
+   "SÍ, VA POR LA 12",
+   "NO, LA HISTORIA PESA"
+  ]
+ },
+ "portada": {
+  "etiqueta": "EL DEBATE",
+  "titulo": "¿CRUZ AZUL\nSERÁ <em>TRI</em>CAMPEÓN?",
+  "sub": "5 bicampeones antes que él. Solo 1 logró el tri."
+ },
+ "post": "🔥 EL DEBATE | Cruz Azul es bicampeón (Clausura 2026 ante Pumas y Apertura 2026 ante Chivas). ¿Puede ser el segundo tricampeón de los torneos cortos?\n\n📊 Antes hubo 5 bicampeones y solo el América logró el tri (Apertura 2023, Clausura 2024 y Apertura 2024).\n⚽ El Clausura 2027 arranca el viernes 8 de enero: FC Juárez vs Cruz Azul.\n\nNacho dice que sí. Regina dice que la historia pesa. ¿Tú con quién estás?\n\n🤖 Analistas ficticios · video hecho con IA",
+ "redes_textos": {
+  "tiktok": "¿Cruz Azul será tricampeón? 5 bicampeones antes y solo 1 tri 🔥 ¿Tú con quién estás? #CruzAzul #LigaMX #Clausura2027 #ElDebate",
+  "youtube_titulo": "¿Cruz Azul será tricampeón? 🔥 El Debate #Shorts",
+  "youtube": "Cruz Azul ganó el Clausura 2026 y el Apertura 2026. Antes hubo 5 bicampeones en torneos cortos y solo el América logró el tri. ¿Puede Cruz Azul? Analistas ficticios, video hecho con IA.\n#CruzAzul #LigaMX #Clausura2027"
+ },
+ "hashtags": [
+  "#CruzAzul",
+  "#LigaMX",
+  "#Clausura2027",
+  "#ElDebate",
+  "#SeñorFútbol"
+ ],
+ "sources": [
+  "https://www.clarosports.com/futbol/liga-mx/la-decima-cruz-azul-es-campeon-del-clausura-2026-de-la-liga-mx-con-una-voltereta-sobre-pumas/",
+  "https://www.record.com.mx/historia/cruz-azul-entra-al-club-de-los-10-titulos-tras-coronarse-en-ciudad-universitaria-2026052504050501459",
+  "https://www.record.com.mx/historia/llego-la-onceava-en-una-final-muy-sufrida-cruz-azul-vencio-en-penales-a-chivas-2026121405122189335",
+  "https://www.clarosports.com/us/cruz-azul-hizo-historia-las-claves-de-su-bicampeonato-ante-chivas/",
+  "https://www.espn.com.mx/futbol/mexico/nota/_/id/17659852/cruz-azul-liga-mx-bicampeon-siguiente-torneo-tricampeonato-2027",
+  "https://www.clarosports.com/futbol/liga-mx/america-con-mejores-numeros-que-pumas-leon-y-atlas-tras-el-bicampeonato/",
+  "https://www.cronica.com.mx/deportes/2026/12/14/60-campeones-15-clubes-y-61-torneos-los-campeones-de-los-torneos-cortos-del-futbol-mexicano/",
+  "https://www.clarosports.com/futbol/liga-mx/america-unico-tricampeon-en-torneos-cortos-toluca-cae-ante-pachuca-y-la-liga-mx-tendra-nuevo-monarca/",
+  "https://www.tudn.com/futbol/liga-mx/final-liga-mx-cual-fue-el-resultado-del-chivas-vs-cruz-azul-en-el-apertura-2026",
+  "https://www.clarosports.com/futbol/liga-mx/una-maquina-de-ganar-titulos-nicolas-ibanez-agranda-su-leyenda-en-la-liga-mx-tras-bicampeonato-con-cruz-azul/",
+  "https://www.tudn.com/futbol/concacaf-champions-cup/este-es-el-calendario-de-la-concacaf-champions-cup-2027",
+  "https://www.record.com.mx/historia/messi-en-el-estadio-azteca-asi-quedo-la-llave-de-cruz-azul-para-la-concachampions-2027-2026122201453840513",
+  "https://www.tudn.com/futbol/liga-mx/calendario-del-cruz-azul-para-la-liga-mx-clausura-2027-fechas-y-horarios-de-todos-los-partidos",
+  "https://www.record.com.mx/historia/calendario-del-cruz-azul-clausura-2027-fechas-horarios-y-partidos-importantes-2026121501462988230"
+ ]
+}
