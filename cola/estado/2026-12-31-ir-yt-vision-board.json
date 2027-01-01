@@ -1,0 +1,12 @@
+{
+ "redes": {
+  "youtube": {
+   "ok": false,
+   "error": "Windsor (plan Free): límite de 1 subida a YouTube por semana ya usado; se reinicia el lunes 4 ene (medianoche, hora del Pacífico). El publicador no tiene IR_YT_REFRESH. Subir a mano.",
+   "via": "manual pendiente"
+  }
+ },
+ "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2026-12-31-ir-yt-vision-board.mp4",
+ "estado": "pendiente_manual",
+ "actualizado": "2026-12-31 11:45"
+}
