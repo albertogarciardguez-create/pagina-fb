@@ -1,0 +1,23 @@
+{
+ "id": "2027-01-01-if-0800-dolar",
+ "archivo": "docs/tarjetas/2027-01-01-if-0800-dolar.jpg",
+ "hora": "2027-01-01 08:00 (Ciudad Juárez)",
+ "utc": "2027-01-01T15:00:00Z",
+ "segmento": "Así Amanece el Dólar",
+ "plantilla": "servicio",
+ "origen_imagen": "sin foto (plantilla servicio/clima/comunidad o arte dibujado en código)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122108190711591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 86,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://www.elnacionaldiario.com/principal/dolar-fix-cierre-2026-banxico/",
+  "https://esnoticia.mx/2026/12/cierra-al-filo-de-los-20-pesos-por-dolar-el-peso-mexicano-concluye-el-ano-bajo-la-mirada-de-los-mercados/",
+  "https://www.heraldobinario.com.mx/tendencias/2026/12/31/precio-dolar-peso-cierra-con-ligera-depreciacion-este-jueves-31-de-diciembre-44849.html"
+ ],
+ "error": null
+}

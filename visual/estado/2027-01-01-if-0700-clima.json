@@ -1,0 +1,22 @@
+{
+ "id": "2027-01-01-if-0700-clima",
+ "archivo": "docs/tarjetas/2027-01-01-if-0700-clima.jpg",
+ "hora": "2027-01-01 07:00 (Ciudad Juárez)",
+ "utc": "2027-01-01T14:00:00Z",
+ "segmento": "El Clima de Hoy",
+ "plantilla": "clima",
+ "origen_imagen": "sin foto (plantilla servicio/clima/comunidad o arte dibujado en código)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122108190465591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 86,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://www.meteored.com.ar/tiempo-en_Ciudad+Juarez-America+Norte-Mexico-Chihuahua-MMCS-1-22387.html",
+  "https://kvia.com/weather/2026/12/29/abc-7-storm-track-weather-beautiful-finish-to-2026-rain-and-mountain-snow-possible-to-start-2027/"
+ ],
+ "error": null
+}

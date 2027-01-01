@@ -1,0 +1,25 @@
+{
+ "id": "2027-01-01-salario-jornada-2027",
+ "archivo": "videos:if/2027-01-01-salario-jornada-2027.mp4",
+ "hora": "2027-01-01 13:00 (Ciudad Juárez)",
+ "utc": "2027-01-01T20:00:00Z",
+ "segmento": "Noticiero en video (sustituye a 12:00 Impulso Económico)",
+ "plantilla": "remotion-economia",
+ "origen_imagen": "mapa y gráficas en código",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578 (create_video_post)",
+ "post_id": null,
+ "video_id": "30123696313892661",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 90,
+ "confirmado_en_lista": false,
+ "fuentes": [
+  "https://sidof.segob.gob.mx/notas/docFuente/5808309",
+  "https://idconline.mx/laboral/2026/12/21/salarios-minimos-2027-oficializan-nuevos-montos",
+  "https://politica.expansion.mx/mexico/2026/03/04/jornada-laboral-40-horas-publicada-dof-entra-en-vigor",
+  "https://www.nmas.com.mx/economia/salario-minimo-2027-zona-fronteriza-que-municipios-mexico-tendran-ajuste-conasami/"
+ ],
+ "error": "Windsor confirmó la programación (video id 30123696313892661), pero list_scheduled_posts no muestra videos; sin reintento para no duplicar."
+}

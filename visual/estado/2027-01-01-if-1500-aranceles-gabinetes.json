@@ -1,0 +1,23 @@
+{
+ "id": "2027-01-01-if-1500-aranceles-gabinetes",
+ "archivo": "docs/tarjetas/2027-01-01-if-1500-aranceles-gabinetes.jpg",
+ "hora": "2027-01-01 15:00 (Ciudad Juárez)",
+ "utc": "2027-01-01T22:00:00Z",
+ "segmento": "Economía Global y Frontera",
+ "plantilla": "economia",
+ "origen_imagen": "sin foto (plantilla servicio/clima/comunidad o arte dibujado en código)",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122108192379591018",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 86,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://www.nahb.org/blog/2026/12/tariff-hikes",
+  "https://businessofhome.com/articles/the-industry-braces-for-tariff-hikes-in-the-new-year",
+  "https://juareznoticias.com/estrena-eu-nuevos-aranceles-en-2027-cuales-son-y-a-quienes-afectan/"
+ ],
+ "error": null
+}
