@@ -1,0 +1,42 @@
+{
+ "id": "2027-01-01-ir-voyager-muda",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2027-01-01-ir-voyager-muda.json",
+ "hora": "2027-01-01 19:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Historias que parecen inventadas",
+ "modelo": "A · minidocumental (en lugar de Paper Cut)",
+ "tema": "Voyager 1: se quedó sin datos el 14 nov, 4 días antes de ser el primer objeto humano a un día luz (18 nov); ingeniería volvió el 8 dic; la pista estaba en la documentación de una falla de 1981; ciencia de vuelta el 19 dic",
+ "titulo": "La nave que se quedó muda justo antes de su récord #Shorts",
+ "texto": "La nave más lejana de la humanidad se quedó muda… justo antes de romper un récord.\n\nLa Voyager 1 despegó en 1977 para una misión de cinco años a Júpiter y Saturno. 49 años después sigue viajando: en 2012 salió de la burbuja del Sol. El 14 de noviembre de 2026 dejó de mandar datos, y el 18 se convirtió en el primer objeto humano a un día luz de la Tierra (unos 25,900 millones de km)… en silencio. Cada orden tarda un día en llegar y la respuesta, otro.\n\nEl 8 de diciembre volvieron los datos de ingeniería; la pista para lo demás estaba en la documentación de una falla parecida de 1981. El 19 de diciembre volvieron a llegar sus datos científicos. Pierde unos 4 watts de energía al año y en las primeras semanas de enero le esperan más ajustes.\n\n¿Tú guardas notas de cómo resolviste tus problemas?\n\nFuentes: NASA/JPL (19 nov 2026); NASA, blog de Voyager (22 dic 2026); CNN (23 dic 2026). Recreación ilustrativa. Voz generada con IA.\n\n#Ciencia #Espacio #Voyager #ImpulsoReal",
+ "redes_textos": {
+  "tiktok": "La Voyager 1 se quedó muda justo antes de llegar a un día luz. La solución estaba en un archivo de 1981. #Ciencia #Espacio #Voyager",
+  "youtube": {
+   "titulo": "La Voyager 1 se quedó muda… y un archivo de 1981 la salvó #Shorts",
+   "descripcion": "Días antes de ser el primer objeto humano a un día luz de la Tierra, la Voyager 1 dejó de mandar datos. La pista para arreglarla estaba en la documentación de una falla de 1981.\n\n#Ciencia #Espacio #Voyager"
+  }
+ },
+ "gancho": "La nave más lejana de la humanidad se quedó muda… justo antes de romper un récord.",
+ "estilo": "presentador Jorge; sonda Voyager, cohete 1977, pantalla de control que pasa a SIN DATOS, dos relojes de 24 h (ida y vuelta), impreso de 1981 con marca roja, radiotelescopio que capta la señal",
+ "costo": "$0 de generación (voz edge)",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 14,
+  "valor": 15,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 91,
+  "evaluador": "autoevaluación del agente"
+ },
+ "auditoria": "visual (se corrigieron escena de «1 día luz» vacía al inicio, cartel tapado por la mano, radiotelescopio sobre los subtítulos y cifra cortada), narrativa (re-gancho a ~28 s, revelación del archivo de 1981 a ~49–54 s, «Sígueme» después del segundo 65), ortográfica, factual (3 fuentes; fecha del corte según NASA, 14 nov, no el 17 de CNN), derechos (todo dibujado, sin logos de NASA): OK",
+ "solo_render": true
+}

@@ -1,0 +1,968 @@
+{
+ "id": "2027-01-01-ir-voyager-muda",
+ "titulo": "La nave que se quedó muda justo antes de su récord",
+ "serie": "Historias que parecen inventadas",
+ "categoria": "Historias que parecen inventadas",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+9%",
+ "edge_tono": "-2Hz",
+ "cola": 1.2,
+ "post": "La nave más lejana de la humanidad se quedó muda… justo antes de romper un récord.\n\nLa Voyager 1 despegó en 1977 para una misión de cinco años a Júpiter y Saturno. 49 años después sigue viajando: en 2012 salió de la burbuja del Sol. El 14 de noviembre de 2026 dejó de mandar datos, y el 18 se convirtió en el primer objeto humano a un día luz de la Tierra (unos 25,900 millones de km)… en silencio. Cada orden tarda un día en llegar y la respuesta, otro.\n\nEl 8 de diciembre volvieron los datos de ingeniería; la pista para lo demás estaba en la documentación de una falla parecida de 1981. El 19 de diciembre volvieron a llegar sus datos científicos. Pierde unos 4 watts de energía al año y en las primeras semanas de enero le esperan más ajustes.\n\n¿Tú guardas notas de cómo resolviste tus problemas?\n\nFuentes: NASA/JPL (19 nov 2026); NASA, blog de Voyager (22 dic 2026); CNN (23 dic 2026). Recreación ilustrativa. Voz generada con IA.",
+ "hashtags": [
+  "#Ciencia",
+  "#Espacio",
+  "#Voyager",
+  "#ImpulsoReal"
+ ],
+ "sources": [
+  "https://www.jpl.nasa.gov/news/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/",
+  "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/",
+  "https://keyt.com/news/national-world/cnn-other/2026/12/23/voyager-1-comes-back-to-life-thanks-to-a-45-year-old-fix/"
+ ],
+ "nota": "NASA/JPL 19 nov 2026: 1 día luz el 18 nov (2:16 a.m. PST), ≈16.1 mil millones de millas (25.9 mil millones de km); señal 24 h cada sentido; sin datos desde el 14 nov; pierden ~4 W/año; lanzamiento 1977. NASA blog 22 dic: problema en el subsistema de datos de vuelo; ingeniería volvió el 8 dic; ciencia ordenada el 17 y recibida el 19 dic; documentación de un episodio similar de hace 45 años; ajustes de reloj y apuntado en las primeras semanas de 2027. CNN 23 dic: misión original de 5 años a Júpiter y Saturno; salió de la heliosfera en 2012; cita de Badaruddin sobre 'the 1981 documentation'. CNN dice 17 nov para el corte; se usa el 14 nov de NASA (fuente primaria).",
+ "scenes": [
+  {
+   "say": "La nave más lejana de la humanidad se quedó muda… justo antes de romper un récord.",
+   "fondo": [
+    "#070B18",
+    "#1B2346"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "La nave que\nse quedó muda",
+     "x": 560,
+     "y": -1330,
+     "tam": 96,
+     "rot": -0.03,
+     "c": "#F8C53A",
+     "linea": 1
+    },
+    {
+     "k": "sonda",
+     "x": 760,
+     "y": -760,
+     "esc": 1.0,
+     "r": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_der",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "para",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "p": "muda",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "muda",
+     "d": 0
+    }
+   ],
+   "fuente": "Recreación ilustrativa"
+  },
+  {
+   "say": "Es la Voyager uno. Despegó en mil novecientos setenta y siete para una misión de cinco años: Júpiter y Saturno.",
+   "fondo": [
+    "#F2F1EB",
+    "#C9B98F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "1977",
+     "l": "MISIÓN: 5 AÑOS",
+     "x": 720,
+     "y": -1290,
+     "w": 460,
+     "h": 190,
+     "tam": 96,
+     "tl": 32,
+     "c": "#2E4B8F",
+     "r": 0
+    },
+    {
+     "k": "cohete",
+     "x": 780,
+     "y": -300,
+     "esc": 0.8,
+     "r": 0,
+     "sube": {
+      "p": "Despegó",
+      "d": 0.2
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "Despegó",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "whoosh",
+     "p": "Despegó",
+     "d": 0.2
+    }
+   ],
+   "fuente": "Fuente: CNN (23 dic 2026) · NASA"
+  },
+  {
+   "say": "Cuarenta y nueve años después, sigue viajando. En dos mil doce salió de la burbuja del Sol.",
+   "fondo": [
+    "#070B18",
+    "#1B2346"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "numero",
+     "v": 49,
+     "suf": " AÑOS",
+     "x": 740,
+     "y": -1260,
+     "tam": 170,
+     "r": 0,
+     "dur": 0.8
+    },
+    {
+     "k": "sonda",
+     "x": 780,
+     "y": -700,
+     "esc": 0.7,
+     "r": 0
+    },
+    {
+     "k": "cartel",
+     "t": "2012",
+     "l": "FUERA DE LA BURBUJA DEL SOL",
+     "x": 720,
+     "y": -380,
+     "w": 560,
+     "h": 160,
+     "tam": 70,
+     "tl": 26,
+     "c": "#FF6B00",
+     "p": "doce",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "burbuja",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: CNN (23 dic 2026) · NASA"
+  },
+  {
+   "say": "Y en noviembre iba a ser el primer objeto humano a un día luz de la Tierra.",
+   "fondo": [
+    "#1E1630",
+    "#4A2C6E"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "sello",
+     "t": "1 DÍA LUZ",
+     "x": 740,
+     "y": -1240,
+     "tam": 110,
+     "c": "#F8C53A",
+     "r": 0.3
+    },
+    {
+     "k": "sonda",
+     "x": 780,
+     "y": -560,
+     "esc": 0.6,
+     "r": 0
+    },
+    {
+     "k": "cartel",
+     "t": "25,900 MILLONES DE KM",
+     "l": "LO QUE RECORRE LA LUZ EN 24 HORAS",
+     "x": 760,
+     "y": -980,
+     "w": 560,
+     "h": 170,
+     "tam": 46,
+     "tl": 22,
+     "c": "#2E4B8F",
+     "p": "objeto",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "ancho",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "p": "luz",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "pop",
+     "p": "día",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: NASA/JPL (19 nov 2026)"
+  },
+  {
+   "say": "Pero cuatro días antes, el catorce de noviembre… dejó de mandar datos. Solo un tono vacío.",
+   "fondo": [
+    "#141A22",
+    "#2B3A4E"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "crt",
+     "x": 760,
+     "y": -860,
+     "esc": 0.85,
+     "r": 0,
+     "tam": 50,
+     "lineas": [
+      "VOYAGER 1",
+      "DATOS: OK"
+     ],
+     "lineas2": [
+      "VOYAGER 1",
+      "14 NOV",
+      "SIN DATOS"
+     ],
+     "alerta": true,
+     "cambia": {
+      "p": "datos",
+      "d": -0.2
+     },
+     "t": "CENTRO DE CONTROL"
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_der",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "para",
+     "cara": "preocupado",
+     "yaw": 0.8,
+     "p": "datos",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "datos",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: NASA (22 dic 2026)"
+  },
+  {
+   "say": "Y aquí está el problema: cada orden tarda un día entero en llegar… y la respuesta, otro día.",
+   "fondo": [
+    "#070B18",
+    "#1B2346"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "reloj24",
+     "x": 560,
+     "y": -1050,
+     "rad": 190,
+     "noche": 24,
+     "t": "24 H",
+     "l": "IDA",
+     "tam": 96,
+     "tl": 32,
+     "r": 0
+    },
+    {
+     "k": "reloj24",
+     "x": 860,
+     "y": -620,
+     "rad": 190,
+     "noche": 24,
+     "t": "24 H",
+     "l": "VUELTA",
+     "tam": 96,
+     "tl": 32,
+     "p": "respuesta",
+     "d": -0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "para",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre",
+     "cara": "preocupado",
+     "yaw": 0.8,
+     "p": "respuesta",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: NASA (22 dic 2026)",
+   "rayos": true
+  },
+  {
+   "say": "El dieciocho de noviembre cruzó el día luz… en silencio.",
+   "fondo": [
+    "#1E1630",
+    "#4A2C6E"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "sello",
+     "t": "RÉCORD\nEN SILENCIO",
+     "x": 740,
+     "y": -1200,
+     "tam": 90,
+     "c": "#D8392B",
+     "p": "silencio",
+     "d": -0.2
+    },
+    {
+     "k": "sonda",
+     "x": 780,
+     "y": -600,
+     "esc": 0.7,
+     "r": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "preocupado",
+     "yaw": 0.8,
+     "p": "silencio",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "silencio",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: NASA/JPL (19 nov 2026)",
+   "gap": 0.5
+  },
+  {
+   "say": "Veinticuatro días después volvieron los datos de ingeniería. Pero la ciencia… no.",
+   "fondo": [
+    "#141A22",
+    "#2B3A4E"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "dia",
+     "mes": "DICIEMBRE",
+     "de": "8",
+     "x": 760,
+     "y": -1120,
+     "esc": 0.9,
+     "r": 0
+    },
+    {
+     "k": "crt",
+     "x": 760,
+     "y": -560,
+     "esc": 0.7,
+     "r": 0,
+     "tam": 50,
+     "lineas": [
+      "INGENIERIA: OK",
+      "CIENCIA: --"
+     ],
+     "alerta": false
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "encoge",
+     "cara": "duda",
+     "yaw": 0.8,
+     "p": "ciencia",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: NASA (22 dic 2026)"
+  },
+  {
+   "say": "La pista no estaba en una computadora nueva. Estaba en un archivo de mil novecientos ochenta y uno.",
+   "fondo": [
+    "#F2F1EB",
+    "#C9B98F"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "impreso",
+     "x": 760,
+     "y": -820,
+     "esc": 0.95,
+     "r": 0,
+     "codigo": "1981",
+     "t": "VOYAGER · REGISTRO DE FALLA",
+     "marca": {
+      "p": "archivo",
+      "d": 0
+     }
+    },
+    {
+     "k": "sello",
+     "t": "1981",
+     "x": 800,
+     "y": -1330,
+     "tam": 100,
+     "c": "#D8392B",
+     "p": "ochenta",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "p": "archivo",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "archivo",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: CNN (23 dic 2026) · NASA"
+  },
+  {
+   "say": "Hace cuarenta y cinco años, la nave tuvo una falla parecida… y alguien lo documentó todo.",
+   "fondo": [
+    "#F2F1EB",
+    "#C9B98F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "impreso",
+     "x": 760,
+     "y": -820,
+     "esc": 0.95,
+     "r": 0,
+     "codigo": "1981",
+     "t": "VOYAGER · REGISTRO DE FALLA",
+     "marca": {
+      "r": 0
+     }
+    },
+    {
+     "k": "cartel",
+     "t": "45 AÑOS DESPUÉS",
+     "l": "ESA NOTA LES DIO LA PISTA",
+     "x": 700,
+     "y": -1320,
+     "w": 560,
+     "h": 160,
+     "tam": 60,
+     "tl": 26,
+     "c": "#2E9E5F",
+     "p": "documentó",
+     "d": -0.3
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "documentó",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: CNN (23 dic 2026) · NASA"
+  },
+  {
+   "say": "El diecinueve de diciembre, la ciencia de la Voyager uno volvió a llegar a la Tierra.",
+   "fondo": [
+    "#070B18",
+    "#1B2346"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "radiotel",
+     "x": 740,
+     "y": -470,
+     "esc": 0.65,
+     "r": 0,
+     "capta": {
+      "p": "volvió",
+      "d": 0
+     }
+    },
+    {
+     "k": "sello",
+     "t": "19 DIC: ¡HAY DATOS!",
+     "x": 700,
+     "y": -1270,
+     "tam": 70,
+     "c": "#2E9E5F",
+     "p": "volvió",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_der",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "ancho",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "volvió",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "pop",
+     "p": "volvió",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: NASA (22 dic 2026)"
+  },
+  {
+   "say": "Pierde unos cuatro watts al año, y en enero le esperan más ajustes. Pero sigue hablando.",
+   "fondo": [
+    "#141A22",
+    "#2B3A4E"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "numero",
+     "v": 4,
+     "pre": "−",
+     "suf": " W/AÑO",
+     "x": 790,
+     "y": -1240,
+     "tam": 125,
+     "r": 0
+    },
+    {
+     "k": "sonda",
+     "x": 780,
+     "y": -700,
+     "esc": 0.7,
+     "r": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "hablando",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: NASA/JPL (19 nov 2026) · NASA (22 dic 2026)"
+  },
+  {
+   "say": "A veces, la solución de hoy es lo que alguien tuvo la paciencia de anotar ayer. Sígueme: cada noche, una historia real que parece inventada.",
+   "fondo": [
+    "#F2F1EB",
+    "#C9B98F"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "t": "Lo que anotas hoy\npuede salvar mañana",
+     "x": 560,
+     "y": -1330,
+     "tam": 84,
+     "rot": -0.03,
+     "c": "#FF6B00",
+     "linea": 1,
+     "r": 0
+    },
+    {
+     "k": "sonda",
+     "x": 780,
+     "y": -720,
+     "esc": 0.6,
+     "r": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "camara",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "Sígueme",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Impulso Real · recreación ilustrativa"
+  }
+ ]
+}
