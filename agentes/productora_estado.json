@@ -76,6 +76,11 @@
   "ep02": {
    "fb_video": "2021757222131762 (re-programado con subtítulos corregidos)",
    "fb_programado": "2027-01-08T02:00:00Z"
+  },
+  "marte02": {
+   "estado": "listo, sin programar (esperando fecha de Alberto)",
+   "archivos": "videos: ysi/ysi-marte-ep02.mp4, ysi/ysi-short-marte02.mp4, ysi/ysi-marte-ep02-miniatura.jpg",
+   "duracion": "8:02 (incluye 12.7 s de pantalla final)"
   }
  }
 }

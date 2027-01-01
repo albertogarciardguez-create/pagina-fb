@@ -29,7 +29,7 @@ Pedido de Alberto (30 dic 2026): cada tema es una **mini serie de 3–4 capítul
 2. **Chernóbil** — 1 La noche que explotó · 2 ¿Y si vivieras hoy en la zona? · 3 ¿Qué le pasaría a tu cuerpo? · 4 ¿Podría pasar en México? (Laguna Verde).
 3. **Vivir en Marte** — 1 Cómo llegaríamos · 2 Un día normal en Marte · 3 ¿Qué le pasaría a tu cuerpo? · 4 ¿Volverías?
 4. **Otro planeta para vivir** — 1 Los candidatos · 2 El viaje · 3 Tu vida allá.
-5. **¿Venimos de Marte?** — 1 ¿Y si somos de Marte? (la teoría de los «invasores» vs. el reloj, el ADN y la idea de Benner) ✅ (31 dic 2026, pedido de Alberto) · 2 La prueba: abrir el meteorito ALH84001 y la panspermia · 3 ¿Qué cambiaría para ti?
+5. **¿Venimos de Marte?** — 1 ¿Y si somos de Marte? (la teoría de los «invasores» vs. el reloj, el ADN y la idea de Benner) ✅ (31 dic 2026, pedido de Alberto) · 2 La roca (ALH84001, Tanpopo y Cheyava Falls) ✅ (producida 31 dic 2026) · 3 ¿Qué cambiaría para ti?
 6. **Viajar en el tiempo** — 1 Lo que dice la física · 2 Las paradojas · 3 Si viajaras tú.
 7. **Dinosaurios en nuestro tiempo** — 1 Cómo sería la Tierra · 2 Tu ciudad con dinosaurios · 3 ¿Sobrevivirías un día?
 8. **¿Venimos del mono?** — 1 Lo que dice la evidencia (ancestro común) · 2 El camino hasta nosotros · 3 Lo que queda de ese ancestro en ti.
@@ -37,5 +37,5 @@ Pedido de Alberto (30 dic 2026): cada tema es una **mini serie de 3–4 capítul
 
 ## Orden de producción (jueves)
 1. Meteorito Parte 3 (14 ene) y Parte 4 (21 ene).
-2. Marte Parte 2 (28 ene) y Parte 3 (4 feb).
+2. Marte Parte 3 (la Parte 2 ya está producida).
 3. Luego el siguiente tema de la lista, en Parte 1.
