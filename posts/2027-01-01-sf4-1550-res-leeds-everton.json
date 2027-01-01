@@ -1,0 +1,40 @@
+{
+ "id": "2027-01-01-sf4-1550-res-leeds-everton",
+ "plantilla": "resultado",
+ "etiqueta": "MARCADOR FINAL",
+ "liga": "PREMIER LEAGUE · JORNADA 19",
+ "estado": "FINAL",
+ "local": "LEEDS",
+ "visita": "EVERTON",
+ "cl": "#FFCD00",
+ "cv": "#274488",
+ "gl": 3,
+ "gv": 1,
+ "autores": {
+  "l": [
+   "Okafor 9' · Longstaff 24'",
+   "Calvert-Lewin 45'"
+  ],
+  "v": [
+   "Alcaraz 80'"
+  ]
+ },
+ "nota": "<em>Leeds sube al 4.º lugar</em> con 33 puntos · Everton, 14.º con 19",
+ "proximo": "LEEDS VS MAN CITY · MIÉ 6",
+ "fuente": "Fuentes: Premier League · ESPN · Goal",
+ "actualizado": "1 ene · 3:50 p. m.",
+ "post": "⚽ FINAL: Leeds 3-1 Everton\n\nEl Leeds arrancó el 2027 en zona de Champions: goles de Noah Okafor (9'), Sean Longstaff (24') y Dominic Calvert-Lewin (45'), que además le dio el pase del primero a Okafor… contra su exequipo. Charly Alcaraz descontó al 80'.\n\nLeeds sube al 4.º lugar con 33 puntos; el Everton se queda 14.º con 19.\n\nLo que viene: Everton recibe al Aston Villa el martes 5 y el Leeds al Manchester City el miércoles 6.\n\n¿El Leeds aguanta en el top 4 hasta mayo? 👇",
+ "hashtags": [
+  "#PremierLeague",
+  "#Leeds",
+  "#Everton",
+  "#CalvertLewin",
+  "#SeñorFútbol"
+ ],
+ "sources": [
+  "https://www.premierleague.com/en/news/4815157/report",
+  "https://www.espn.co.uk/football/match/_/gameId/401879182",
+  "https://www.goal.com/en-gb/news/dominic-calvert-lewin-haunts-former-club-leeds-everton-premier-league-top-four/blta3cf4fc5fd562493",
+  "https://www.101greatgoals.com/football/premier-league/leeds-everton-report-result-goals/"
+ ]
+}
