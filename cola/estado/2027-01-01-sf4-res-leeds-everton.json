@@ -1,5 +1,16 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1789922262693458",
+   "post_id": "325163200942174_1560105596166781",
+   "url": "https://www.facebook.com/325163200942174/posts/1560105596166781",
+   "programado": "2027-01-01 15:53 (publicado al momento)",
+   "via": "windsor",
+   "fecha": "2027-01-01 15:53"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2027-01-01-sf4-res-leeds-everton.mp4",
- "actualizado": "2027-01-01 15:43"
+ "actualizado": "2027-01-01 15:53",
+ "estado": "completo"
 }

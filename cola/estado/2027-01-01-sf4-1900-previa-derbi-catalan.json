@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "2220319628561090",
+   "url": "https://www.facebook.com/325163200942174/videos/2220319628561090",
+   "programado": "2027-01-01 19:00",
+   "via": "windsor",
+   "fecha": "2027-01-01 15:53"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2027-01-01-sf4-1900-previa-derbi-catalan.mp4",
- "actualizado": "2027-01-01 15:49"
+ "actualizado": "2027-01-01 15:53",
+ "estado": "completo"
 }
