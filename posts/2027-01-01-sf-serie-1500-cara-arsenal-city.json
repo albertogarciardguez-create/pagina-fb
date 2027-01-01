@@ -1,0 +1,61 @@
+{
+ "id": "2027-01-01-sf-serie-1500-cara-arsenal-city",
+ "plantilla": "comparativa",
+ "serie": "Cara a cara",
+ "etiqueta": "CARA A CARA",
+ "liga": "PREMIER LEAGUE · 18 JORNADAS",
+ "actualizado": "1 ene · 8:30 a. m.",
+ "titulo": "ARSENAL ABRE 2027 CON 6 DE VENTAJA",
+ "l": {
+  "t": "ARSENAL",
+  "c": "#EF0107"
+ },
+ "r": {
+  "t": "MAN CITY",
+  "c": "#6CABDD"
+ },
+ "filas": [
+  {
+   "label": "Puntos",
+   "l": 41,
+   "r": 35,
+   "mejor": "l"
+  },
+  {
+   "label": "Ganados",
+   "l": 12,
+   "r": 10,
+   "mejor": "l"
+  },
+  {
+   "label": "Perdidos",
+   "l": 1,
+   "r": 3,
+   "mejor": "l"
+  },
+  {
+   "label": "Goles a favor",
+   "l": 31,
+   "r": 34,
+   "mejor": "r"
+  },
+  {
+   "label": "Goles en contra",
+   "l": 16,
+   "r": 22,
+   "mejor": "l"
+  }
+ ],
+ "fuente": "Fuentes: Sports Mole · Goal",
+ "post": "Cara a cara 🆚 Así arrancan el 2027 los dos primeros de la Premier, con 18 partidos cada uno:\n\n🔴 Arsenal: 41 puntos, 12 ganados, 5 empatados y 1 perdido. 31 goles a favor y 16 en contra.\n🔵 Manchester City: 35 puntos, 10 ganados, 5 empatados y 3 perdidos. 34 goles a favor y 22 en contra.\n\nEl City mete más goles; el Arsenal recibe menos y solo ha perdido una vez. El Arsenal vuelve mañana: recibe al Ipswich a las 8:00 a. m. (hora de Cd. Juárez).\n\n¿Los 6 puntos le alcanzan al Arsenal o el City lo alcanza antes de marzo?",
+ "hashtags": [
+  "#PremierLeague",
+  "#Arsenal",
+  "#ManCity",
+  "#CaraACara"
+ ],
+ "sources": [
+  "https://www.sportsmole.co.uk/football/Premier-League/table.html",
+  "https://www.goal.com/en-in/premier-league/table/2kwbbcootiqqgmrzs6o5inle5"
+ ]
+}
