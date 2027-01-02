@@ -1,0 +1,29 @@
+{
+ "id": "2027-01-02-sf4-0700-agenda-sabado",
+ "plantilla": "agenda",
+ "liga": "AGENDA · HOY",
+ "etiqueta": "LA JORNADA DE HOY",
+ "fecha": "SÁBADO 2 DE ENERO",
+ "items": [
+  {"h": "8:00", "partido": "ARSENAL VS IPSWICH", "liga": "Premier League · el líder abre el 2027"},
+  {"h": "8:00", "partido": "LIVERPOOL VS COVENTRY", "liga": "Premier League · Anfield"},
+  {"h": "10:30", "partido": "BOURNEMOUTH VS ASTON VILLA", "liga": "Premier League"},
+  {"h": "13:00", "partido": "ESPANYOL VS BARCELONA", "liga": "LaLiga · derbi catalán"},
+  {"h": "14:30", "partido": "COMMANDERS EN JAGUARS", "liga": "NFL · fuera del fútbol"},
+  {"h": "18:00", "partido": "CHIEFS EN CHARGERS", "liga": "NFL · fuera del fútbol"},
+  {"h": "DOM 8:15", "partido": "REAL MADRID VS GETAFE", "liga": "LaLiga · Bernabéu"}
+ ],
+ "fuente": "Fuentes: Football Web Pages · SportBusy · ESPN",
+ "actualizado": "2 ene · 6:30 a. m.",
+ "post": "📅 Sábado de Premier, derbi catalán y NFL (hora de Cd. Juárez)\n\nPREMIER LEAGUE\n5:30 a. m. Brighton vs Man United (ya en juego: el resultado, en cuanto termine)\n8:00 a. m. Arsenal vs Ipswich\n8:00 a. m. Liverpool vs Coventry\n8:00 a. m. Brentford vs Crystal Palace · Nottingham Forest vs Fulham · Sunderland vs Hull\n10:30 a. m. Bournemouth vs Aston Villa\n\nLALIGA\n1:00 p. m. Espanyol vs Barcelona\nDom 8:15 a. m. Real Madrid vs Getafe\n\nFUERA DEL FÚTBOL · NFL SEMANA 17\n2:30 p. m. Commanders en Jaguars\n6:00 p. m. Chiefs en Chargers\n\n¿Qué partido no te pierdes hoy? 👇",
+ "hashtags": ["#PremierLeague", "#LaLiga", "#Barça", "#NFL", "#SeñorFútbol"],
+ "sources": [
+  "https://www.footballwebpages.co.uk/premier-league/20270102",
+  "https://www.sportbusy.com/premier-league-schedule-january-2027/",
+  "https://www.razonysaber.com/en/2026/laliga/espanyol-barcelona-preview-derby-january-2-2027/",
+  "https://www.espn.com.mx/futbol/espana/nota/_/id/17682638/espanyol-vs-barcelona-laliga-2026-2027-equipo-fecha-hora-y-tv-en-vivo",
+  "https://www.vozpopuli.com/deportes/los-derbis-gallego-barcelones-valenciano-y-canario-marcan-el-regreso-de-laliga-en-2027.html",
+  "https://www.nfl.com/news/week-17-schedule-change",
+  "https://www.espn.com/nfl/schedule/_/week/17/year/2026/seasontype/2"
+ ]
+}

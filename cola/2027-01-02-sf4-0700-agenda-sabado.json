@@ -1,0 +1,14 @@
+{
+ "id": "2027-01-02-sf4-0700-agenda-sabado",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2027-01-02-sf4-0700-agenda-sabado.json",
+ "hora": "2027-01-02 07:00",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen agenda",
+ "tema": "Agenda del sáb 2 ene: Premier (Arsenal, Liverpool, Villa), Espanyol–Barça 13:00, NFL y Madrid–Getafe dom",
+ "objetivo": "alcance",
+ "calidad": {"total": 86, "gancho": 16, "actualidad": 19, "exactitud": 15, "valor_informativo": 15, "conversacion": 8, "visual": 8, "monetizable": 5},
+ "costo": "$0"
+}
