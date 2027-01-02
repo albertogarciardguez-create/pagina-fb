@@ -1,0 +1,192 @@
+{
+ "id": "2027-01-02-sf-serie-1300-debate-cristiano-mil",
+ "titulo": "SF Series · El Debate: ¿Cuándo llega Cristiano al gol 1000?",
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "liga": "EL DEBATE DE SEÑOR FÚTBOL",
+ "colores": [
+  "#F5D000",
+  "#1D4FA0"
+ ],
+ "nota": "Verificado 2 ene 08:00. 992 goles y faltan 8: Claro Sports (23 dic, desglose que suma 992), Libero (27 dic), Mundiario (26 dic); sin gol en el derbi del 1 ene ante Al Hilal (control SF 1 ene: ESPN + Excélsior). 35 goles en el año 2026: Libero (32 Al Nassr + 3 Portugal) + Mundiario. Calendario del Al Nassr del 7 ene al 15 feb = 7 partidos (Al Fateh 7 ene, Al Kholood copa 11/12 ene, Al Riyadh 15, Al Ettifaq 21, Al Taawon 29, Al Shamal AFC 8 feb, Shabab Al Ahli AFC 15 feb) en Libero y Mundiario; la fecha del partido de copa no coincide (11 vs 12) → no se dice. No usado: 16 goles en 21 partidos de la temporada (solo Mundiario), 51 partidos en 2026 (solo Libero).",
+ "scenes": [
+  {
+   "say": "Cristiano se quedó en novecientos noventa y dos goles. ¿Cuándo llega al gol mil?",
+   "mus": "deportivo",
+   "resalta": [
+    "novecientos noventa y dos",
+    "mil"
+   ],
+   "chip": {
+    "t": "EL DEBATE",
+    "r": 0
+   },
+   "graf": [
+    {
+     "k": "titular",
+     "t": "¿CUÁNDO LLEGA\nCRISTIANO\nAL GOL 1000?",
+     "hl": [
+      2
+     ],
+     "sub": "HOY: 992 GOLES",
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "golpes": [
+    {
+     "r": 0.05
+    }
+   ],
+   "fuente": "Fuente: Claro Sports"
+  },
+  {
+   "say": "Le faltan ocho. En el dos mil veintiséis metió treinta y cinco goles entre el Al Nassr y Portugal.",
+   "mus": "deportivo",
+   "resalta": [
+    "ocho",
+    "treinta y cinco"
+   ],
+   "graf": [
+    {
+     "k": "dato",
+     "n": "35",
+     "l": "GOLES EN 2026\nAL NASSR Y PORTUGAL",
+     "cuenta": true,
+     "c": "#C4F52B",
+     "s": 0,
+     "at": 0.1
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.45
+    }
+   ],
+   "fuente": "Fuente: Libero · Mundiario"
+  },
+  {
+   "say": "Opción A: antes de marzo. Del siete de enero al quince de febrero, el Al Nassr juega siete partidos, y en el dos mil veintiséis Cristiano promedió casi tres goles por mes.",
+   "mus": "deportivo",
+   "resalta": [
+    "antes de marzo",
+    "siete partidos",
+    "casi tres goles"
+   ],
+   "colores": [
+    "#C4F52B",
+    "#F5D000"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "A · ANTES DE MARZO",
+     "items": [
+      {
+       "a": "7 ENE",
+       "t": "AL FATEH VS AL NASSR",
+       "c": "#F5D000"
+      },
+      {
+       "a": "7",
+       "t": "PARTIDOS HASTA EL 15 DE FEBRERO",
+       "c": "#F5D000"
+      },
+      {
+       "a": "8",
+       "t": "GOLES QUE LE FALTAN",
+       "c": "#C4F52B"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuente: Libero · Mundiario"
+  },
+  {
+   "say": "Opción B: después. Son ocho goles en siete partidos: más de uno por juego. Y en el derbi contra el Al Hilal se quedó en cero.",
+   "mus": "deportivo",
+   "resalta": [
+    "más de uno por juego",
+    "cero"
+   ],
+   "colores": [
+    "#FF3B30",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "B · HAY QUE ESPERAR",
+     "items": [
+      {
+       "a": "8",
+       "t": "GOLES QUE LE FALTAN",
+       "c": "#FF3B30"
+      },
+      {
+       "a": "7",
+       "t": "PARTIDOS HASTA EL 15 DE FEBRERO",
+       "c": "#FF3B30"
+      },
+      {
+       "a": "0",
+       "t": "GOLES EN EL DERBI DEL 1 DE ENERO",
+       "c": "#F2F1EB"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuente: ESPN · Excélsior"
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿El gol mil llega antes de marzo… o hay que esperar más? ¡Te leo en los comentarios!",
+   "mus": "deportivo",
+   "q": [
+    "¿EL GOL 1000 LLEGA",
+    "ANTES DE MARZO?"
+   ],
+   "opts": [
+    "SÍ, ANTES",
+    "HAY QUE ESPERAR"
+   ]
+  }
+ ],
+ "post": "El Debate de Señor Fútbol 🔥 Cristiano Ronaldo se quedó en 992 goles oficiales: le faltan 8 para los 1,000.\n\n📊 En el año 2026 metió 35 goles entre el Al Nassr y Portugal. En el derbi del 1 de enero ante el Al Hilal se quedó sin anotar.\n\nA) Antes de marzo: del 7 de enero (Al Fateh) al 15 de febrero, el Al Nassr juega 7 partidos entre liga, copa y Champions de Asia, y en 2026 Cristiano promedió casi 3 goles por mes.\nB) Hay que esperar: son 8 goles en 7 partidos, más de uno por juego.\n\n¿Cuándo cae el gol 1,000? Dinos la fecha 👇",
+ "hashtags": [
+  "#CristianoRonaldo",
+  "#CR7",
+  "#AlNassr",
+  "#Gol1000",
+  "#SeñorFútbol"
+ ],
+ "redes_textos": {
+  "tiktok": "Cristiano está en 992. ¿El gol 1000 llega antes de marzo? 🔥 #cristiano #cr7 #alnassr #futbol",
+  "youtube": {
+   "titulo": "¿Cuándo llega Cristiano al gol 1000? #Shorts",
+   "descripcion": "992 goles, faltan 8. 35 goles en 2026 y 7 partidos del Al Nassr hasta el 15 de febrero. ¿Tú qué dices?\n#Cristiano #CR7"
+  }
+ },
+ "sources": [
+  "https://www.clarosports.com/futbol/liga-arabia-saudi/cuantos-goles-lleva-cristiano-ronaldo-en-su-carrera-hoy-estadisticas-en-vivo-y-totales-actualizados/",
+  "https://libero.pe/futbol-internacional/2026/12/27/cristiano-ronaldo-puede-alcanzar-1000-goles-en-febrero-de-2027-calendario-del-alnassr-2483919",
+  "https://www.mundiario.com/deportes/cuando-puede-llegar-cristiano-ronaldo-historica-cifra-1000-goles/20261226053555460664.html",
+  "https://www.espn.com.au/football/match/_/gameId/401900840/al-hilal-al-nassr",
+  "https://www.excelsior.com.mx/deportes/video-cristiano-ronaldo-deja-ir-gol-993-y-nassr-inicia-2027-con-derrota"
+ ]
+}

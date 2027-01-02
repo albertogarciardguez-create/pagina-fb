@@ -1,0 +1,15 @@
+{
+ "id": "2027-01-02-sf-serie-1300-debate-cristiano-mil",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2027-01-02-sf-serie-1300-debate-cristiano-mil.json",
+ "hora": "2027-01-02 13:00",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF Series · El Debate (reel)",
+ "serie": "El Debate",
+ "tema": "¿Cuándo llega Cristiano al gol 1000? 992 goles, faltan 8; 35 goles en 2026; 7 partidos del Al Nassr del 7 ene al 15 feb; sin gol en el derbi del 1 ene",
+ "objetivo": "alcance",
+ "calidad": {"total": 86, "gancho": 18, "actualidad": 15, "exactitud": 14, "valor_informativo": 13, "conversacion": 10, "visual": 9, "monetizable": 7},
+ "costo": "$0"
+}
