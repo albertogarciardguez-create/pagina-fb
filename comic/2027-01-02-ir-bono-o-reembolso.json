@@ -1,0 +1,792 @@
+{
+ "id": "2027-01-02-ir-bono-o-reembolso",
+ "titulo": "El mismo dinero, con otro nombre, se gasta cuatro veces más",
+ "serie": "Psicología de todos los días",
+ "categoria": "Psicología de todos los días",
+ "persona": "ella",
+ "edge_voz": "es-MX-DaliaNeural",
+ "rate": "+10%",
+ "edge_tono": "+0Hz",
+ "cola": 1.3,
+ "post": "Si a un dinero le llamas «bono», lo gastas más de cuatro veces más.\n\nEn un experimento del psicólogo Nicholas Epley (Universidad de Chicago) le dieron 25 dólares a cada participante. A unos les dijeron que era un «reembolso»; a otros, un «bono». Después podían comprar cosas ahí mismo: los del reembolso gastaron 2.43 dólares en promedio y los del bono, 11.16. Mismo dinero; solo cambió el nombre. «La gente ve un bono como dinero caído del cielo, y un reembolso como parte de su ingreso normal», explicó Epley.\n\nPor eso el aguinaldo se va tan rápido: se siente como regalo, pero es sueldo que ganaste en el año. Un truco para la cuesta de enero: antes de gastar lo que te queda, ponle nombre (renta, deuda, ahorro).\n\n¿Tú a qué dinero le dices «extra»?\n\nFuente: Epley, Mak e Idson (2006); resumen de la National Science Foundation (2008). Recreación ilustrativa. Voz generada con IA.",
+ "hashtags": [
+  "#Psicología",
+  "#Dinero",
+  "#CuestaDeEnero",
+  "#ImpulsoReal"
+ ],
+ "sources": [
+  "https://www.eurekalert.org/pub_releases/2008-03/nsf-trv031308.php",
+  "https://phys.org/news/2008-02-tax-rebates-bonuses.pdf"
+ ],
+ "nota": "NSF/EurekAlert (mar 2008) y phys.org (28 feb 2008): Epley (U. de Chicago) con Idson y Mak; experimentos con cheques de 50 USD o 25 USD en efectivo llamados rebate o bonus; en el laboratorio, con 25 USD, rebate gastó 2.43 y bonus 11.16 ('over 400 percent more'; 11.16/2.43 = 4.59). Cita de Epley: 'People consider a tax bonus a windfall, but consider a tax rebate more like their regular income.' Artículo: Epley, Mak & Idson (2006), Journal of Behavioral Decision Making. El truco de ponerle nombre al dinero es recomendación general, no asesoría.",
+ "scenes": [
+  {
+   "say": "Si a un dinero le llamas «bono»… lo gastas más de cuatro veces más. Y lo midieron.",
+   "fondo": [
+    "#FFF4E0",
+    "#FF7A1A"
+   ],
+   "x": 170,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "¿Bono o\nreembolso?",
+     "x": 580,
+     "y": -1330,
+     "tam": 104,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1
+    },
+    {
+     "k": "sobre",
+     "x": 740,
+     "y": -640,
+     "esc": 1.0,
+     "r": 0,
+     "t": "BONO",
+     "sale": {
+      "p": "gastas",
+      "d": 0
+     }
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_der",
+     "cara": "picaro",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "p": "cuatro",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "cuatro",
+     "d": 0
+    }
+   ],
+   "fuente": "Recreación ilustrativa"
+  },
+  {
+   "say": "En un experimento del psicólogo Nicholas Epley, de la Universidad de Chicago, le dieron veinticinco dólares a cada persona.",
+   "fondo": [
+    "#F2F1EB",
+    "#C9B98F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "numero",
+     "v": 25,
+     "pre": "$",
+     "x": 730,
+     "y": -1150,
+     "tam": 240,
+     "r": 0,
+     "l": "A CADA PERSONA"
+    },
+    {
+     "k": "sobre",
+     "x": 740,
+     "y": -520,
+     "esc": 0.8,
+     "p": "veinticinco",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "veinticinco",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: Epley, Mak e Idson · U. de Chicago (NSF, 2008)"
+  },
+  {
+   "say": "A unas les dijeron: «es un reembolso, te lo regresamos». A otras: «es un bono».",
+   "fondo": [
+    "#E9F1F7",
+    "#2E6FA8"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "REEMBOLSO",
+     "l": "«TE LO REGRESAMOS»",
+     "x": 720,
+     "y": -1180,
+     "w": 560,
+     "h": 190,
+     "tam": 76,
+     "tl": 30,
+     "c": "#2E6FA8",
+     "p": "reembolso",
+     "d": -0.1
+    },
+    {
+     "k": "cartel",
+     "t": "BONO",
+     "l": "«ES UN EXTRA»",
+     "x": 740,
+     "y": -760,
+     "w": 560,
+     "h": 190,
+     "tam": 96,
+     "tl": 30,
+     "c": "#FF6B00",
+     "p": "bono",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre_izq",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "picaro",
+     "yaw": 0.8,
+     "p": "bono",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: Epley, Mak e Idson · U. de Chicago (NSF, 2008)"
+  },
+  {
+   "say": "Luego les ofrecieron cosas para comprar ahí mismo.",
+   "fondo": [
+    "#F2F1EB",
+    "#C9B98F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "regalos",
+     "x": 760,
+     "y": -520,
+     "cajas": 5,
+     "r": 0,
+     "esc": 1.7
+    },
+    {
+     "k": "cartel",
+     "t": "¿GASTAR O GUARDAR?",
+     "l": "TÚ DECIDES",
+     "x": 740,
+     "y": -1150,
+     "w": 560,
+     "h": 170,
+     "tam": 56,
+     "tl": 28,
+     "c": "#FF6B00",
+     "r": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "comprar",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: Epley, Mak e Idson · U. de Chicago (NSF, 2008)"
+  },
+  {
+   "say": "Las del reembolso gastaron dos dólares con cuarenta y tres. Las del bono… once dólares con dieciséis.",
+   "fondo": [
+    "#E9F1F7",
+    "#2E6FA8"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "numero",
+     "v": 2.43,
+     "dec": 2,
+     "pre": "$",
+     "x": 720,
+     "y": -1240,
+     "tam": 170,
+     "r": 0.3,
+     "c": "#2E6FA8",
+     "l": "REEMBOLSO"
+    },
+    {
+     "k": "numero",
+     "v": 11.16,
+     "dec": 2,
+     "pre": "$",
+     "x": 800,
+     "y": -860,
+     "tam": 220,
+     "p": "once",
+     "d": -0.2,
+     "l": "BONO"
+    },
+    {
+     "k": "golpe",
+     "x": 820,
+     "y": -440,
+     "t": "×4.6",
+     "p": "dieciséis",
+     "d": 0.1,
+     "tam": 90
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_der",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "ancho",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "p": "once",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "once",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: Epley, Mak e Idson · U. de Chicago (NSF, 2008)"
+  },
+  {
+   "say": "Mismo dinero. Mismo lugar. Solo cambió el nombre.",
+   "fondo": [
+    "#FFF4E0",
+    "#FF7A1A"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "cartel",
+     "t": "MISMO DINERO",
+     "l": "$25",
+     "x": 740,
+     "y": -1250,
+     "w": 520,
+     "h": 160,
+     "tam": 64,
+     "tl": 30,
+     "c": "#2E6FA8",
+     "r": 0
+    },
+    {
+     "k": "cartel",
+     "t": "MISMO LUGAR",
+     "l": "EL LABORATORIO",
+     "x": 760,
+     "y": -1020,
+     "w": 520,
+     "h": 160,
+     "tam": 64,
+     "tl": 26,
+     "c": "#2E6FA8",
+     "p": "lugar",
+     "d": -0.1
+    },
+    {
+     "k": "sello",
+     "t": "SOLO CAMBIÓ\nEL NOMBRE",
+     "x": 740,
+     "y": -660,
+     "tam": 84,
+     "c": "#D62828",
+     "p": "cambió",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "para",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "nombre",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "Mismo",
+     "d": 0
+    },
+    {
+     "k": "tambor",
+     "p": "cambió",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "¿Por qué? Porque un bono se siente como dinero que te cayó del cielo. Y un reembolso, como algo que ya era tuyo.",
+   "fondo": [
+    "#F2F1EB",
+    "#C9B98F"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "sobre",
+     "x": 760,
+     "y": -1000,
+     "esc": 0.8,
+     "t": "BONO",
+     "sale": {
+      "p": "cielo",
+      "d": -0.2
+     }
+    },
+    {
+     "k": "cartel",
+     "t": "YA ERA TUYO",
+     "l": "REEMBOLSO",
+     "x": 740,
+     "y": -470,
+     "w": 520,
+     "h": 170,
+     "tam": 64,
+     "tl": 28,
+     "c": "#2E6FA8",
+     "p": "reembolso",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_arriba",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "cielo",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: Epley, Mak e Idson · U. de Chicago (NSF, 2008)"
+  },
+  {
+   "say": "Por eso el aguinaldo se va tan rápido: se siente como regalo… pero lo ganaste trabajando todo el año.",
+   "fondo": [
+    "#FFE3C9",
+    "#FF6D19"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "sobre",
+     "x": 740,
+     "y": -1060,
+     "esc": 0.9,
+     "t": "AGUINALDO",
+     "sale": {
+      "p": "rápido",
+      "d": 0
+     }
+    },
+    {
+     "k": "cartel",
+     "t": "ES TU SUELDO",
+     "l": "GANADO EN TODO EL AÑO",
+     "x": 740,
+     "y": -500,
+     "w": 540,
+     "h": 180,
+     "tam": 70,
+     "tl": 28,
+     "c": "#FF6B00",
+     "p": "ganaste",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "preocupado",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "ganaste",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "pop",
+     "p": "ganaste",
+     "d": 0
+    }
+   ],
+   "fuente": "Recreación ilustrativa"
+  },
+  {
+   "say": "Un truco para esta cuesta de enero: antes de gastar lo que te queda, ponle nombre. Renta. Deuda. Ahorro.",
+   "fondo": [
+    "#E9F1F7",
+    "#2E6FA8"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "libreta",
+     "x": 740,
+     "y": -860,
+     "esc": 0.95,
+     "r": 0,
+     "tapa": "ENERO",
+     "items": [
+      {
+       "t": "Renta",
+       "p": "Renta",
+       "d": -0.1
+      },
+      {
+       "t": "Deuda",
+       "p": "Deuda",
+       "d": -0.1
+      },
+      {
+       "t": "Ahorro",
+       "p": "Ahorro",
+       "d": -0.1,
+       "c": "#2E9E5F"
+      }
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "nombre",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "pop",
+     "p": "Renta",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "Deuda",
+     "d": 0
+    },
+    {
+     "k": "pop",
+     "p": "Ahorro",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "El dinero con nombre… se queda. ¿Tú a qué dinero le dices «extra»?",
+   "fondo": [
+    "#FFE3C9",
+    "#FF6D19"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "El dinero con nombre\nse queda.",
+     "x": 560,
+     "y": -1330,
+     "tam": 84,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1
+    },
+    {
+     "k": "alcancia",
+     "x": 740,
+     "y": -560,
+     "esc": 1.2,
+     "r": 0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "extra",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "queda",
+     "d": 0
+    }
+   ],
+   "marca": true,
+   "rayos": true
+  }
+ ],
+ "redes_textos": {
+  "tiktok": "Le dieron 25 dólares a cada quien. Si le decían «bono», gastaban 11.16; si le decían «reembolso», 2.43. Mismo dinero, otro nombre. #Psicología #Dinero #CuestaDeEnero",
+  "youtube": {
+   "titulo": "El mismo dinero, con otro nombre, se gasta 4 veces más #Shorts",
+   "descripcion": "En un experimento de Nicholas Epley (U. de Chicago), quienes recibieron 25 dólares como «bono» gastaron 11.16; como «reembolso», 2.43. Por eso el aguinaldo se va tan rápido.\n\nFuente: Epley, Mak e Idson (2006); NSF (2008). Recreación ilustrativa. Voz generada con IA.\n\n#Psicología #Dinero #CuestaDeEnero"
+  }
+ }
+}

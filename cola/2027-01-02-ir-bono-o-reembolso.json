@@ -1,0 +1,43 @@
+{
+ "id": "2027-01-02-ir-bono-o-reembolso",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2027-01-02-ir-bono-o-reembolso.json",
+ "hora": "2027-01-02 12:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Psicología de todos los días",
+ "modelo": "C · conocimiento práctico (psicología y dinero)",
+ "tema": "Bono vs. reembolso (Epley, U. de Chicago): con 25 USD, «reembolso» gastó 2.43 y «bono» 11.16; por qué el aguinaldo se va rápido y el truco de ponerle nombre al dinero",
+ "titulo": "El mismo dinero, con otro nombre, se gasta 4 veces más #Shorts",
+ "texto": "Si a un dinero le llamas «bono», lo gastas más de cuatro veces más.\n\nEn un experimento del psicólogo Nicholas Epley (Universidad de Chicago) le dieron 25 dólares a cada participante. A unos les dijeron que era un «reembolso»; a otros, un «bono». Después podían comprar cosas ahí mismo: los del reembolso gastaron 2.43 dólares en promedio y los del bono, 11.16. Mismo dinero; solo cambió el nombre. «La gente ve un bono como dinero caído del cielo, y un reembolso como parte de su ingreso normal», explicó Epley.\n\nPor eso el aguinaldo se va tan rápido: se siente como regalo, pero es sueldo que ganaste en el año. Un truco para la cuesta de enero: antes de gastar lo que te queda, ponle nombre (renta, deuda, ahorro).\n\n¿Tú a qué dinero le dices «extra»?\n\nFuente: Epley, Mak e Idson (2006); resumen de la National Science Foundation (2008). Recreación ilustrativa. Voz generada con IA.\n\n#Psicología #Dinero #CuestaDeEnero #ImpulsoReal",
+ "redes_textos": {
+  "tiktok": "Le dieron 25 dólares a cada quien. Si le decían «bono», gastaban 11.16; si le decían «reembolso», 2.43. Mismo dinero, otro nombre. #Psicología #Dinero #CuestaDeEnero",
+  "youtube": {
+   "titulo": "El mismo dinero, con otro nombre, se gasta 4 veces más #Shorts",
+   "descripcion": "En un experimento de Nicholas Epley (U. de Chicago), quienes recibieron 25 dólares como «bono» gastaron 11.16; como «reembolso», 2.43. Por eso el aguinaldo se va tan rápido.\n\nFuente: Epley, Mak e Idson (2006); NSF (2008). Recreación ilustrativa. Voz generada con IA.\n\n#Psicología #Dinero #CuestaDeEnero"
+  }
+ },
+ "gancho": "Si a un dinero le llamas «bono»… lo gastas más de cuatro veces más.",
+ "estilo": "presentadora Dalia; sobre con billetes, carteles BONO/REEMBOLSO, contadores $2.43 y $11.16 con estallido ×4.6, sello SOLO CAMBIÓ EL NOMBRE, sobre AGUINALDO, libreta de enero, alcancía",
+ "duracion": 60.6,
+ "costo": "$0 de generación (voz edge)",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 16,
+  "originalidad": 14,
+  "valor": 15,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 90,
+  "evaluador": "autoevaluación del agente"
+ },
+ "auditoria": "visual (se corrigieron regalos diminutos, $11.16 tapado por la mano, escena «mismo dinero» vacía, etiqueta cortada en el borde y moneda de la alcancía sobre el título), narrativa, ortográfica, factual (NSF/EurekAlert y phys.org; ×4.6 = 11.16/2.43), derechos (todo dibujado): OK; el consejo es general, sin asesoría financiera específica",
+ "solo_render": true
+}
