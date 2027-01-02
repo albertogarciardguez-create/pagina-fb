@@ -1,0 +1,33 @@
+{
+ "id": "2027-01-02-if-0700-clima",
+ "plantilla": "clima",
+ "segmento": "07:00 El Clima de Hoy",
+ "seccion": "El Clima de Hoy",
+ "lugar": "Juárez–El Paso",
+ "clima": {
+  "cielo": "amanecer",
+  "etiqueta": "Sábado 2 de enero · 6:00 a. m.",
+  "ciudad": "Ciudad Juárez",
+  "temp": 8,
+  "estado": "Despejado · sensación de 5 °C",
+  "max": 18,
+  "min": 7,
+  "f": true,
+  "nota": {
+   "titulo": "Esta tarde: lluvia ligera y viento",
+   "t": "Rachas del oeste de hasta 72 km/h (pronóstico).",
+   "fuente": "Meteored (90 %) · Climaya · KVIA ABC-7"
+  }
+ },
+ "titulo": "Sábado de viento y <em>lluvia ligera</em> en la tarde",
+ "fuente": "Fuentes: Meteored · Climaya · KVIA (ABC-7)",
+ "actualizado": "2 ene · 6:00 a. m.",
+ "post": "Sábado de viento y lluvia ligera en la tarde\n\nCiudad Juárez amaneció con 8 °C y sensación térmica de 5 °C, con cielo despejado, según la lectura de Meteored de las 6:00 a. m. de este sábado 2 de enero.\n\nEl tiempo cambia en la tarde. Meteored pronostica para hoy máxima de 18 °C, mínima de 7 °C, lluvia ligera con cielo cubierto en la tarde (90 % de probabilidad, unos 2.5 mm) y viento del oeste con rachas de hasta 72 km/h. Climaya coincide: máxima de 17 °C, mínima de 5 °C, unos 3 mm de lluvia entre las 10:00 y las 14:00 y rachas de 53 km/h.\n\nDel otro lado, ABC-7 (KVIA) prevé periodos de lluvia ligera en El Paso al llegar el sistema a partir de la primera hora de la tarde, sin lluvias fuertes generalizadas, con los vientos más intensos en las montañas; el sistema se aleja esta noche. Son pronósticos y pueden cambiar.\n\nSi vas a manejar por la tarde, ojo con el viento y el pavimento mojado. Para el domingo, Meteored prevé máxima de 13 °C y mínima de 4 °C.\n\n¿Ya sacaste la chamarra?\n\nFuentes:\nMeteored, Ciudad Juárez: https://www.meteored.mx/clima_Ciudad+Juarez-America+Norte-Mexico-Chihuahua-MMCS-1-22387.html\nClimaya, Ciudad Juárez: https://climaya.com/mexico/ciudad-juarez\nKVIA ABC-7 First Alert: https://kvia.com/weather/2026/12/31/abc-7-first-alert-continues-strong-winds-mountain-snow-and-rain-expected-across-the-borderland-this-weekend/",
+ "hashtags": ["#ImpulsoFronterizo", "#ClimaJuárez", "#CiudadJuárez", "#ElPaso"],
+ "sources": [
+  "https://www.meteored.mx/clima_Ciudad+Juarez-America+Norte-Mexico-Chihuahua-MMCS-1-22387.html",
+  "https://climaya.com/mexico/ciudad-juarez",
+  "https://kvia.com/weather/2026/12/31/abc-7-first-alert-continues-strong-winds-mountain-snow-and-rain-expected-across-the-borderland-this-weekend/"
+ ],
+ "puntaje": {"veracidad": 21, "diseno": 17, "originalidad": 12, "relevancia": 15, "titular": 9, "interaccion": 7, "marca": 5, "total": 86}
+}
