@@ -1,0 +1,686 @@
+{
+ "id": "2027-01-02-ir-jaguar-seis",
+ "titulo": "Una cámara en Arizona encontró a un jaguar que nadie conocía",
+ "serie": "El mundo también tiene buenas noticias",
+ "categoria": "El mundo también tiene buenas noticias",
+ "edge_voz": "es-MX-JorgeNeural",
+ "rate": "+12%",
+ "edge_tono": "-2Hz",
+ "cola": 1.0,
+ "post": "Una cámara escondida en el sur de Arizona fotografió a un jaguar que nadie conocía. 🐆\n\nFue el 21 de diciembre, poco después de las 5 de la mañana. Es un macho joven, de entre 2 y 5 años, y lo reconocieron por el dibujo de sus manchas, que es único en cada jaguar. Lo llamaron «Seis»: es el sexto que registra el proyecto de monitoreo de la Universidad de Arizona desde 2011 y el tercero en menos de 18 meses. Como los anteriores, llegó desde México. Detrás hay 15 años de cámaras trampa y unos 50 voluntarios revisando fotos.\n\n«Detectar un nuevo jaguar en el solsticio de invierno parece una buena forma de cerrar 2026», escribió el equipo.\n\n¿Sabías que todavía hay jaguares que cruzan de México a Estados Unidos?\n\nFuentes: Universidad de Arizona, vía AZFamily (30 dic 2026), Infobae (30 dic 2026) y PetaPixel (30 dic 2026). Recreación ilustrativa. Voz generada con IA.",
+ "hashtags": [
+  "#BuenasNoticias",
+  "#Jaguar",
+  "#Naturaleza",
+  "#ImpulsoReal"
+ ],
+ "sources": [
+  "https://www.azfamily.com/2026/12/30/third-new-jaguar-less-than-18-months-spotted-southern-arizona/",
+  "https://www.infobae.com/estados-unidos/2026/12/30/detectan-en-arizona-al-tercer-jaguar-en-peligro-de-extincion-que-cruza-desde-mexico-en-18-meses/",
+  "https://petapixel.com/2026/12/30/after-five-million-wildlife-camera-trap-photos-in-15-years-researchers-spot-a-sixth-jaguar/"
+ ],
+ "nota": "AZFamily 30 dic (comunicado de Susan Malusa, Wild Cat Research & Conservation Center, U. de Arizona): foto 21 dic, sexto individuo desde 2011, identificado por manchas, 15 años de monitoreo, cita del solsticio; Cinco 30+ detecciones y 49 fotos en 2026. Infobae 30 dic: macho joven 2–5 años, llegó desde México como sus predecesores, >100 cámaras y ~50 voluntarios. PetaPixel 30 dic: poco después de las 5 a.m., macho, 2–5 años, tercero en menos de 18 meses, ~50 científicos ciudadanos. Ubicación exacta no divulgada.",
+ "scenes": [
+  {
+   "say": "Una cámara escondida en el desierto de Arizona captó algo que casi nadie ve: un jaguar que nadie conocía.",
+   "fondo": [
+    "#10161A",
+    "#2C3B33"
+   ],
+   "x": 150,
+   "mus": "foso",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "Un jaguar\nque nadie conocía",
+     "x": 580,
+     "y": -1340,
+     "tam": 92,
+     "rot": -0.03,
+     "c": "#F8C53A",
+     "linea": 1
+    },
+    {
+     "k": "fototrampa",
+     "x": 560,
+     "y": -60,
+     "esc": 0.75,
+     "r": 0,
+     "flash": {
+      "p": "captó",
+      "d": 0
+     },
+     "foto": {
+      "p": "jaguar",
+      "d": -0.1
+     },
+     "fx": 220,
+     "fy": -1000,
+     "fecha": "21/12/2026 · 05:0X"
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_der",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "para",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "p": "jaguar",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "pop",
+     "p": "captó",
+     "d": 0
+    },
+    {
+     "k": "tambor",
+     "p": "jaguar",
+     "d": 0
+    }
+   ],
+   "fuente": "Recreación ilustrativa · sur de Arizona"
+  },
+  {
+   "say": "Fue el veintiuno de diciembre, poco después de las cinco de la mañana.",
+   "fondo": [
+    "#EFE6D2",
+    "#C98B4E"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "dia",
+     "x": 740,
+     "y": -1000,
+     "esc": 1.0,
+     "r": 0,
+     "mes": "DIC",
+     "de": "21"
+    },
+    {
+     "k": "cartel",
+     "t": "5:00 A. M.",
+     "l": "CÁMARA TRAMPA",
+     "x": 740,
+     "y": -520,
+     "w": 460,
+     "h": 170,
+     "tam": 76,
+     "tl": 28,
+     "c": "#2E4B8F",
+     "p": "cinco",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "veintiuno",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: U. de Arizona vía AZFamily, Infobae y PetaPixel (30 dic 2026)"
+  },
+  {
+   "say": "Es un macho joven, de entre dos y cinco años.",
+   "fondo": [
+    "#F2F1EB",
+    "#8FB07A"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "jaguar",
+     "x": 640,
+     "y": -300,
+     "esc": 0.9,
+     "r": 0
+    },
+    {
+     "k": "cartel",
+     "t": "MACHO",
+     "l": "ENTRE 2 Y 5 AÑOS",
+     "x": 740,
+     "y": -1150,
+     "w": 460,
+     "h": 170,
+     "tam": 80,
+     "tl": 30,
+     "c": "#FF6B00",
+     "p": "macho",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "abre_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "joven",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: U. de Arizona vía AZFamily, Infobae y PetaPixel (30 dic 2026)"
+  },
+  {
+   "say": "¿Cómo saben que es nuevo? Por sus manchas: cada jaguar tiene un dibujo único, como una huella digital.",
+   "fondo": [
+    "#EFE6D2",
+    "#C98B4E"
+   ],
+   "x": -700,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "jaguar",
+     "x": 520,
+     "y": -420,
+     "esc": 1.1,
+     "r": 0,
+     "quieto": true
+    },
+    {
+     "k": "cartel",
+     "t": "MANCHAS ÚNICAS",
+     "l": "COMO UNA HUELLA DIGITAL",
+     "x": 560,
+     "y": -1200,
+     "w": 620,
+     "h": 180,
+     "tam": 72,
+     "tl": 28,
+     "c": "#FF6B00",
+     "p": "manchas",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "piensa",
+     "cara": "duda",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "manchas",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "pop",
+     "p": "único",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: U. de Arizona vía AZFamily, Infobae y PetaPixel (30 dic 2026)"
+  },
+  {
+   "say": "Lo llamaron «Seis»: es el sexto que registra el proyecto desde dos mil once… y el tercero en menos de dieciocho meses.",
+   "fondo": [
+    "#FFE3C9",
+    "#FF6D19"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "numero",
+     "v": 6,
+     "x": 740,
+     "y": -1150,
+     "tam": 300,
+     "r": 0,
+     "l": "«SEIS»"
+    },
+    {
+     "k": "cartel",
+     "t": "3.º EN 18 MESES",
+     "l": "DESDE 2011, SEIS EN TOTAL",
+     "x": 740,
+     "y": -560,
+     "w": 560,
+     "h": 170,
+     "tam": 64,
+     "tl": 26,
+     "c": "#2E9E5F",
+     "p": "tercero",
+     "d": -0.1
+    }
+   ],
+   "gestos": [
+    {
+     "g": "senala_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "ancho",
+     "cara": "sorpresa",
+     "yaw": 0.8,
+     "p": "tercero",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    },
+    {
+     "k": "tambor",
+     "p": "tercero",
+     "d": 0
+    }
+   ],
+   "fuente": "Fuente: U. de Arizona vía AZFamily, Infobae y PetaPixel (30 dic 2026)"
+  },
+  {
+   "say": "Y como los anteriores, llegó desde México.",
+   "fondo": [
+    "#F2F1EB",
+    "#8FB07A"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "ruta",
+     "x": 740,
+     "y": -860,
+     "w": 600,
+     "h": 760,
+     "r": 0,
+     "dur": 1.8,
+     "icono": "jaguar",
+     "linea": {
+      "y": 40,
+      "t": "FRONTERA"
+     },
+     "pts": [
+      [
+       -100,
+       290,
+       "MÉXICO"
+      ],
+      [
+       40,
+       60
+      ],
+      [
+       120,
+       -250,
+       "ARIZONA"
+      ]
+     ]
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "enfasis",
+     "yaw": 0.8,
+     "p": "México",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: Infobae (30 dic 2026) · mapa ilustrativo"
+  },
+  {
+   "say": "Detrás hay quince años de monitoreo de la Universidad de Arizona, con unos cincuenta voluntarios revisando fotos.",
+   "fondo": [
+    "#EFE6D2",
+    "#C98B4E"
+   ],
+   "x": 170,
+   "mus": "menor",
+   "graficos": [
+    {
+     "k": "numero",
+     "v": 15,
+     "suf": " AÑOS",
+     "x": 740,
+     "y": -1200,
+     "tam": 170,
+     "r": 0,
+     "l": "DE MONITOREO"
+    },
+    {
+     "k": "gente",
+     "x": 740,
+     "y": -250,
+     "cuantos": 4,
+     "sep": 190,
+     "esc": 1.35,
+     "p": "Universidad",
+     "d": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "explica",
+     "cara": "neutral",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "abre_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "voluntarios",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "fuente": "Fuente: U. de Arizona vía AZFamily, Infobae y PetaPixel (30 dic 2026)"
+  },
+  {
+   "say": "Quince años mirando fotos vacías… hasta que un día aparece. La paciencia también es una forma de esperanza.",
+   "fondo": [
+    "#10161A",
+    "#2C3B33"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": -0.3,
+     "t": "La paciencia también\nes esperanza.",
+     "x": 560,
+     "y": -1330,
+     "tam": 84,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1
+    },
+    {
+     "k": "jaguar",
+     "x": 630,
+     "y": -330,
+     "esc": 0.85,
+     "r": 0
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "serio",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "pecho",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "esperanza",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 560,
+     "y": 935,
+     "z": 1.02
+    },
+    {
+     "x": 600,
+     "y": 895,
+     "z": 1.1,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "pop",
+     "p": "aparece",
+     "d": 0
+    }
+   ]
+  },
+  {
+   "say": "Sígueme: aquí también hay buenas noticias.",
+   "fondo": [
+    "#FFE3C9",
+    "#FF6D19"
+   ],
+   "x": 170,
+   "mus": "mayor",
+   "graficos": [
+    {
+     "k": "titulo",
+     "r": 0,
+     "t": "Buenas noticias\nque sí pasaron",
+     "x": 560,
+     "y": -1300,
+     "tam": 90,
+     "rot": -0.03,
+     "c": "#FFFFFF",
+     "linea": 1
+    },
+    {
+     "k": "cartel",
+     "t": "SÍGUEME",
+     "l": "BUENAS NOTICIAS VERIFICADAS",
+     "x": 740,
+     "y": -760,
+     "w": 540,
+     "h": 190,
+     "tam": 96,
+     "tl": 28,
+     "c": "#2E9E5F",
+     "r": 0.2
+    }
+   ],
+   "gestos": [
+    {
+     "g": "camara",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "r": 0,
+     "dur": 0.3
+    },
+    {
+     "g": "senala_der",
+     "cara": "feliz",
+     "yaw": 0.8,
+     "p": "buenas",
+     "d": 0
+    }
+   ],
+   "cam": [
+    {
+     "x": 600,
+     "y": 900,
+     "z": 1.1
+    },
+    {
+     "x": 560,
+     "y": 940,
+     "z": 1.02,
+     "dur": 3.2
+    }
+   ],
+   "sfx": [
+    {
+     "k": "whoosh",
+     "r": 0
+    }
+   ],
+   "marca": true,
+   "rayos": true
+  }
+ ],
+ "redes_textos": {
+  "tiktok": "Una cámara trampa en Arizona fotografió a «Seis»: un jaguar macho que nadie conocía. Es el tercero en menos de 18 meses y, como los anteriores, llegó desde México. #BuenasNoticias #Jaguar #Naturaleza",
+  "youtube": {
+   "titulo": "Una cámara en Arizona encontró un jaguar que nadie conocía #Shorts",
+   "descripcion": "El 21 de diciembre, una cámara trampa del proyecto de la Universidad de Arizona fotografió a «Seis», un jaguar macho de 2 a 5 años. Es el sexto desde 2011 y el tercero en menos de 18 meses; como los anteriores, llegó desde México.\n\nFuentes: U. de Arizona vía AZFamily, Infobae y PetaPixel (30 dic 2026). Recreación ilustrativa. Voz generada con IA.\n\n#BuenasNoticias #Jaguar #Naturaleza"
+  }
+ }
+}
