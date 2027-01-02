@@ -1,0 +1,26 @@
+{
+ "id": "2027-01-02-sf4-1200-tabla-premier",
+ "plantilla": "tabla",
+ "liga": "PREMIER LEAGUE",
+ "etiqueta": "ASÍ VA LA CIMA",
+ "titulo": "EL ARSENAL SE ESCAPA",
+ "filas": [
+  {"pos": 1, "t": "ARSENAL", "pj": 19, "pts": 44, "hl": true, "c": "#EF0107"},
+  {"pos": 2, "t": "BRIGHTON", "pj": 19, "pts": 37, "c": "#0057B8"},
+  {"pos": 3, "t": "LIVERPOOL", "pj": 19, "pts": 36, "c": "#C8102E"},
+  {"pos": 4, "t": "MANCHESTER CITY", "pj": 18, "pts": 35, "c": "#6CABDD"},
+  {"pos": 5, "t": "LEEDS", "pj": 19, "pts": 33, "c": "#FFCD00"}
+ ],
+ "pie_tabla": "Tras la mañana del sábado · el City tiene un partido menos",
+ "fuente": "Fuentes: Goal · ESPN · 101 Great Goals · YSScores",
+ "actualizado": "2 ene · 12:00 p. m.",
+ "post": "📊 Así va la cima de la Premier tras la mañana del sábado\n\n1. Arsenal 44 (19 PJ)\n2. Brighton 37 (19)\n3. Liverpool 36 (19)\n4. Manchester City 35 (18)\n5. Leeds 33 (19)\n\nArsenal le ganó 2-0 al Ipswich con doblete de Ødegaard, Brighton goleó 4-2 al United y Liverpool remontó 2-1 al Coventry en el agregado. El City tiene un partido menos.\n\n¿El City todavía puede alcanzar al Arsenal? 👇",
+ "hashtags": ["#PremierLeague", "#Arsenal", "#Liverpool", "#ManCity", "#SeñorFútbol"],
+ "sources": [
+  "https://www.goal.com/en-us/premier-league/table/2kwbbcootiqqgmrzs6o5inle5",
+  "https://www.espn.com/soccer/match/_/gameId/401879185",
+  "https://www.101greatgoals.com/match-reports/arsenal-2-0-ipswich-report-result-goals/",
+  "https://www.101greatgoals.com/match-reports/liverpool-2-1-coventry-report-result-goals/",
+  "https://www.ysscores.com/en/news/14140649/manchester-united-fall-to-brighton-in-the-premier-league"
+ ]
+}

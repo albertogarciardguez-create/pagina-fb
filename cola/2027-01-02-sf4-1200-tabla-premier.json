@@ -1,0 +1,14 @@
+{
+ "id": "2027-01-02-sf4-1200-tabla-premier",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2027-01-02-sf4-1200-tabla-premier.json",
+ "hora": "2027-01-02 12:00",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen tabla",
+ "tema": "Así va la cima de la Premier: Arsenal 44, Brighton 37, Liverpool 36, City 35 (18 PJ), Leeds 33",
+ "objetivo": "alcance",
+ "calidad": {"total": 85, "gancho": 16, "actualidad": 19, "exactitud": 15, "valor_informativo": 15, "conversacion": 8, "visual": 7, "monetizable": 5},
+ "costo": "$0"
+}
