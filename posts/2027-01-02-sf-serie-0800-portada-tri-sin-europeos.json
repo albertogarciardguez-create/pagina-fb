@@ -1,0 +1,27 @@
+{
+ "id": "2027-01-02-sf-serie-0800-portada-tri-sin-europeos",
+ "plantilla": "portada",
+ "serie": "La portada del día",
+ "liga": "SELECCIÓN MEXICANA",
+ "actualizado": "2 ene · 7:35 a. m.",
+ "fecha": "Sábado 2 de enero de 2027",
+ "principal": {
+  "titulo": "EL TRI ARRANCA EL 2027 <em>SIN SUS EUROPEOS</em>",
+  "bajada": "Los amistosos de enero no caen en Fecha FIFA: Rafa Márquez armará la lista solo con jugadores de la Liga MX."
+ },
+ "secundarias": [
+  {"tag": "31 ENE", "t": "México vs Guatemala de Luis Fernando Tena, en el Q2 Stadium de Austin"},
+  {"tag": "28 ENE", "t": "Se reporta México vs Uruguay en Querétaro; falta el anuncio oficial"},
+  {"tag": "8 ENE", "t": "Antes, arranca el Clausura 2027: la vitrina para entrar a la lista"}
+ ],
+ "fuente": "Fuentes: Excélsior · Claro Sports · Plano Informativo",
+ "post": "La portada del día 📰 El Tri de Rafa Márquez arranca el 2027 sin sus europeos.\n\n🇲🇽 Los amistosos de enero no caen en Fecha FIFA, así que los clubes de Europa no están obligados a prestar a sus jugadores: la lista saldrá de la Liga MX.\n\n✅ Domingo 31 de enero: México vs Guatemala, dirigida por Luis Fernando Tena, en el Q2 Stadium de Austin, Texas.\n🟡 Jueves 28 de enero: se reporta un México vs Uruguay en el Estadio Corregidora de Querétaro; el acuerdo estaría cerrado, pero falta el anuncio oficial.\n⚽ Antes, el viernes 8 de enero, arranca el Clausura 2027: la vitrina para ganarse un lugar.\n\n¿Qué jugador de la Liga MX merece su oportunidad en estos partidos? 👇",
+ "hashtags": ["#SelecciónMexicana", "#ElTri", "#RafaMárquez", "#LigaMX", "#SeñorFútbol"],
+ "sources": [
+  "https://www.excelsior.com.mx/deportes/seleccion-mexicana-tendra-amistoso-vs-uruguay-enero-2027",
+  "https://www.clarosports.com/futbol/seleccion-mexicana/quienes-serian-los-convocados-de-mexico-ante-guatemala-la-posible-lista-para-enero-de-2027/",
+  "https://planoinformativo.com/planodeportivo/347835/seleccion-mexicana-inicia-el-2027-contra-uruguay-en-queretaro-confirma-amistoso",
+  "https://www.excelsior.com.mx/deportes/calendario-oficial-clausura-2027-liga-mx-fechas-jornadas",
+  "https://www.unotv.com/deportes/clausura-2027-cuando-inicia-y-cuales-son-las-fechas-importantes-calendario-de-partidos-y-clasicos/"
+ ]
+}
