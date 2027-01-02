@@ -1,0 +1,43 @@
+{
+ "id": "2027-01-02-ir-zona-del-silencio",
+ "pagina": "impulsoreal",
+ "motor": "comic",
+ "historia": "comic/2027-01-02-ir-zona-del-silencio.json",
+ "hora": "2027-01-02 19:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Reel cómic",
+ "serie": "Historias que parecen inventadas",
+ "modelo": "A · minidocumental (en lugar de Paper Cut)",
+ "tema": "Zona del Silencio (Mapimí): la leyenda de radios y brújulas; en julio de 1970 un cohete Athena lanzado desde Utah hacia Nuevo México se desvió ~640 km y cayó con 2 contenedores de cobalto-57; vía de tren y toneladas de tierra; la búsqueda discreta y un vigilante alimentaron el mito; Andrea Kaus: radios y brújulas funcionaban",
+ "titulo": "La Zona del Silencio: lo que sí cayó en Mapimí #Shorts",
+ "texto": "En el desierto del norte de México hay un lugar donde, dicen, las radios se quedan mudas. 📻\n\nLe llaman la Zona del Silencio y está en el Bolsón de Mapimí, donde se juntan Durango, Chihuahua y Coahuila. La leyenda habla de brújulas locas, relojes que se detienen, meteoritos y ovnis.\n\nLo que sí pasó: en julio de 1970, un cohete de prueba Athena lanzado desde Utah, que debía caer en Nuevo México, se desvió unos 640 km al sur y cayó en Mapimí. Llevaba dos pequeños contenedores de cobalto-57 radiactivo. Lo hallaron clavado en una duna; para sacarlo tendieron una vía de tren y se llevaron toneladas de tierra. La búsqueda fue discreta, los rumores crecieron y, según se cuenta, un hombre contratado para cuidar los restos ayudó a esparcirlos.\n\nAños después, la investigadora Andrea Kaus, que hizo su doctorado en la reserva, escribió que a ella y a sus colegas nunca les fallaron el radio ni la brújula. Hoy es la Reserva de la Biosfera de Mapimí.\n\n¿Tú habías escuchado de la Zona del Silencio?\n\nFuentes: Wikipedia (Mapimí Silent Zone); Gizmodo; HowStuffWorks; MexConnect (texto de Andrea Kaus); México Desconocido. Recreación ilustrativa. Voz generada con IA.\n\n#Misterios #ZonaDelSilencio #Durango #ImpulsoReal",
+ "redes_textos": {
+  "tiktok": "La Zona del Silencio: dicen que ahí las radios se callan. Lo que sí pasó: en 1970 un cohete de prueba de EE. UU. se desvió 640 km y cayó en Mapimí. #Misterios #ZonaDelSilencio #Durango",
+  "youtube": {
+   "titulo": "La Zona del Silencio: el cohete que cayó en Mapimí en 1970 #Shorts",
+   "descripcion": "Dicen que en la Zona del Silencio las radios se callan y las brújulas se vuelven locas. Lo que sí pasó: en julio de 1970 un cohete de prueba lanzado desde Utah se desvió unos 640 km y cayó en el desierto de Mapimí con cobalto radiactivo. Así nació el mito.\n\nFuentes: Wikipedia; Gizmodo; HowStuffWorks; MexConnect (Andrea Kaus); México Desconocido. Recreación ilustrativa. Voz generada con IA.\n\n#Misterios #ZonaDelSilencio #Durango"
+  }
+ },
+ "gancho": "En el desierto del norte de México hay un lugar donde, dicen, las radios se quedan mudas.",
+ "estilo": "presentador Jorge; desierto de dunas con nopales y gobernadoras (nuevo), radio que se calla y vuelve (nuevo), brújula loca (nueva), reloj 3:17 y ovni, cohete que cae y se clava en una duna (nuevo), mapa Utah–Nuevo México–Mapimí con frontera (nuevo), tren con vagones de tierra (nuevo), nube de rumores, sello ASÍ NACIÓ EL MITO, cierre Sígueme",
+ "duracion": 74.0,
+ "costo": "$0 de generación (voz edge)",
+ "calidad": {
+  "gancho": 18,
+  "retencion": 17,
+  "originalidad": 15,
+  "valor": 14,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 9,
+  "total": 91,
+  "evaluador": "autoevaluación del agente"
+ },
+ "auditoria": "visual (se corrigieron desierto tapado por los subtítulos, escena de relojes vacía, cohete y tren bajo los subtítulos, punta del cohete saliendo por debajo de la duna y etiqueta MAPIMÍ tapada), narrativa (giro «se desvió 640 km» a ~28 s, revelación del mito a ~45–55 s y de Kaus a ~55 s, Sígueme después del 64), ortográfica, factual (5 fuentes; sin día exacto porque discrepan; «según se cuenta» en lo del vigilante; lo demás rotulado como leyenda), derechos (todo dibujado): OK",
+ "solo_render": true
+}
