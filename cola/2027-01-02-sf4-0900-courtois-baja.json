@@ -1,0 +1,14 @@
+{
+ "id": "2027-01-02-sf4-0900-courtois-baja",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2027-01-02-sf4-0900-courtois-baja.json",
+ "hora": "2027-01-02 09:00",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen ultima",
+ "tema": "Courtois, esguince de tobillo derecho: baja ≈3 semanas (ESPN); Lunin ante el Getafe",
+ "objetivo": "alcance",
+ "calidad": {"total": 85, "gancho": 17, "actualidad": 16, "exactitud": 15, "valor_informativo": 14, "conversacion": 9, "visual": 8, "monetizable": 6},
+ "costo": "$0"
+}
