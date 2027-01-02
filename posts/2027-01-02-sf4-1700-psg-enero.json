@@ -1,0 +1,26 @@
+{
+ "id": "2027-01-02-sf4-1700-psg-enero",
+ "plantilla": "agenda",
+ "liga": "PSG · ENERO 2027",
+ "etiqueta": "VUELVE EL PSG",
+ "fecha": "7 PARTIDOS EN 28 DÍAS",
+ "items": [
+  {"h": "DOM 3 · 12:45", "partido": "LENS VS PSG", "liga": "Ligue 1 · el regreso, mañana"},
+  {"h": "SÁB 9 · 13:00", "partido": "CONCARNEAU VS PSG", "liga": "Copa de Francia · dieciseisavos"},
+  {"h": "SÁB 16 · 9:15", "partido": "ANGERS VS PSG", "liga": "Ligue 1"},
+  {"h": "MIÉ 20 · 13:00", "partido": "COMO VS PSG", "liga": "Champions League · jornada 7"},
+  {"h": "SÁB 23 · 12:45", "partido": "PSG VS AUXERRE", "liga": "Ligue 1 · Parque de los Príncipes"},
+  {"h": "MIÉ 27 · 13:00", "partido": "PSG VS GALATASARAY", "liga": "Champions League · jornada 8"},
+  {"h": "SÁB 30 · 9:15", "partido": "MÓNACO VS PSG", "liga": "Ligue 1"}
+ ],
+ "fuente": "Fuentes: PSG · Sortir à Paris · beIN",
+ "actualizado": "2 ene · 5:00 p. m.",
+ "post": "🔵🔴 Vuelve el PSG de Luis Enrique: 7 partidos en 28 días y 5 de ellos lejos de París (hora de Cd. Juárez)\n\nDom 3 · 12:45 p. m. Lens vs PSG · Ligue 1\nSáb 9 · 1:00 p. m. Concarneau vs PSG · Copa de Francia\nSáb 16 · 9:15 a. m. Angers vs PSG · Ligue 1\nMié 20 · 1:00 p. m. Como vs PSG · Champions League\nSáb 23 · 12:45 p. m. PSG vs Auxerre · Ligue 1\nMié 27 · 1:00 p. m. PSG vs Galatasaray · Champions League\nSáb 30 · 9:15 a. m. Mónaco vs PSG · Ligue 1\n\nLas dos últimas jornadas de la fase de liga de la Champions caen en este mes.\n\n¿Qué partido es el más peligroso para el PSG en enero? 👇",
+ "hashtags": ["#PSG", "#Ligue1", "#ChampionsLeague", "#LuisEnrique", "#SeñorFútbol"],
+ "sources": [
+  "https://www.psg.fr/en/mens-football/fixtures/season/2026-27?period=Jan",
+  "https://www.sortiraparis.com/es/que-hacer-en-paris/psg/articles/362691-psg-los-siete-partidos-de-enero-de-2027-calendario-completo-de-la-vuelta-a-la-competicion",
+  "https://www.beinsports.com/en-us/soccer/ligue-1/articles/psg-s-demanding-january-seven-matches-in-28-days-across-three-competitions-2026-12-31"
+ ],
+ "colores": ["#004170", "#DA291C"]
+}

@@ -1,0 +1,14 @@
+{
+ "id": "2027-01-02-sf4-1700-psg-enero",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2027-01-02-sf4-1700-psg-enero.json",
+ "hora": "2027-01-02 17:00",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen agenda (previa)",
+ "tema": "Vuelve el PSG: 7 partidos en 28 días (Lens dom 3 12:45; Champions Como 20 y Galatasaray 27)",
+ "objetivo": "alcance",
+ "calidad": {"total": 85, "gancho": 16, "actualidad": 17, "exactitud": 15, "valor_informativo": 15, "conversacion": 8, "visual": 8, "monetizable": 6},
+ "costo": "$0"
+}
