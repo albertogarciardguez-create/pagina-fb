@@ -1,0 +1,23 @@
+{
+ "id": "2027-01-02-if-0900-alerta-viento",
+ "archivo": "docs/tarjetas/2027-01-02-if-0900-alerta-viento.jpg",
+ "hora": "2027-01-02 09:00 (Ciudad Juárez)",
+ "utc": "2027-01-02T16:00:00Z",
+ "segmento": "Frontera al Día",
+ "plantilla": "servicio",
+ "origen_imagen": "sin foto (plantilla servicio/clima)",
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122108485743591018",
+ "programado": true,
+ "puntaje": 87,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://www.adiario.mx/estado/frente-frio-16-chihuahua-alerta-enero-2027/",
+  "https://www.tiempo.com.mx/local/claudia-sheinbaum-tercera-tormenta-invernal-chihuahua-2027/",
+  "https://kvia.com/weather/2026/12/31/abc-7-first-alert-continues-strong-winds-mountain-snow-and-rain-expected-across-the-borderland-this-weekend/"
+ ],
+ "costo": 0,
+ "licencia": "propia",
+ "verificado": true,
+ "error": null
+}

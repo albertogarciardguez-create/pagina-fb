@@ -1,0 +1,23 @@
+{
+ "id": "2027-01-02-adeudos-vehiculares-enero",
+ "archivo": "videos:if/2027-01-02-adeudos-vehiculares-enero.mp4",
+ "hora": "2027-01-02 13:00 (Ciudad Juárez)",
+ "utc": "2027-01-02T20:00:00Z",
+ "segmento": "Noticiero en video",
+ "plantilla": "remotion-general",
+ "origen_imagen": "mapa y gráficas en código",
+ "licencia": "propia",
+ "costo": 0,
+ "via": "windsor facebook_organic 1597061963481578 (create_video_post)",
+ "post_id": null,
+ "video_id": "2106116927458398",
+ "programado": true,
+ "verificado": true,
+ "puntaje": 90,
+ "confirmado_en_lista": false,
+ "fuentes": [
+  "https://laparadadigital.com/mantienen-70-descuento-vehicular/",
+  "https://enblancoynegro.com.mx/2026/12/26/ultimos-dias-ofrecen-hasta-80-de-descuento-en-adeudos-vehiculares-en-chihuahua-con-borron-y-cuenta-nueva/"
+ ],
+ "error": "Windsor confirmó la programación (video id 2106116927458398), pero list_scheduled_posts no muestra videos; sin reintento para no duplicar."
+}

@@ -1,0 +1,23 @@
+{
+ "id": "2027-01-02-if-0630-puentes",
+ "archivo": "docs/tarjetas/2027-01-02-if-0630-puentes.jpg",
+ "hora": "2027-01-02 06:30 (Ciudad Juárez)",
+ "utc": "2027-01-02T13:30:00Z",
+ "segmento": "La Línea",
+ "plantilla": "servicio",
+ "origen_imagen": "sin foto (plantilla servicio/clima)",
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122108483781591018",
+ "programado": true,
+ "puntaje": 88,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://bwt.cbp.gov/api/bwtrss/rssbyportnum/HTML/ALL/240202",
+  "https://bwt.cbp.gov/api/bwtrss/rssbyportnum/HTML/ALL/240203",
+  "https://bwt.cbp.gov/api/bwtrss/rssbyportnum/HTML/ALL/240204"
+ ],
+ "costo": 0,
+ "licencia": "propia",
+ "verificado": true,
+ "error": null
+}

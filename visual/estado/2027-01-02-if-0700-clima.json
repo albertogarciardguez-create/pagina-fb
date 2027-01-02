@@ -1,0 +1,23 @@
+{
+ "id": "2027-01-02-if-0700-clima",
+ "archivo": "docs/tarjetas/2027-01-02-if-0700-clima.jpg",
+ "hora": "2027-01-02 07:00 (Ciudad Juárez)",
+ "utc": "2027-01-02T14:00:00Z",
+ "segmento": "El Clima de Hoy",
+ "plantilla": "clima",
+ "origen_imagen": "sin foto (plantilla servicio/clima)",
+ "via": "windsor facebook_organic 1597061963481578",
+ "post_id": "1597061963481578_122108484363591018",
+ "programado": true,
+ "puntaje": 86,
+ "confirmado_en_lista": true,
+ "fuentes": [
+  "https://www.meteored.mx/clima_Ciudad+Juarez-America+Norte-Mexico-Chihuahua-MMCS-1-22387.html",
+  "https://climaya.com/mexico/ciudad-juarez",
+  "https://kvia.com/weather/2026/12/31/abc-7-first-alert-continues-strong-winds-mountain-snow-and-rain-expected-across-the-borderland-this-weekend/"
+ ],
+ "costo": 0,
+ "licencia": "propia",
+ "verificado": true,
+ "error": null
+}
