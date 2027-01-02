@@ -1,0 +1,38 @@
+{
+ "id": "2027-01-02-sf4-res-brighton-united",
+ "plantilla": "resultado",
+ "liga": "PREMIER LEAGUE",
+ "local": "BRIGHTON",
+ "visita": "MAN UNITED",
+ "cl": "#0057B8",
+ "cv": "#DA291C",
+ "gl": 4,
+ "gv": 2,
+ "estado": "FINAL",
+ "autores": {
+  "l": [
+   "De Cuyper 9' · Hinshelwood 49'",
+   "Gómez 69' · Gross 82'"
+  ],
+  "v": [
+   "Struijk (AG) 47'",
+   "Mbeumo 51'"
+  ]
+ },
+ "nota": "Brighton sube al 2.º lugar (provisional) con 37 puntos, a 4 del Arsenal. El United se queda en 17.",
+ "fuente": "Fuentes: ESPN · YSScores · Dimsum Daily · Khel Now",
+ "actualizado": "2 ene · 7:45 a. m.",
+ "post": "⚽ FINAL: Brighton 4-2 Manchester United\n\nDe Cuyper (9'), Hinshelwood (49'), Diego Gómez (69') y Pascal Gross (82') para el Brighton. Por el United, autogol de Struijk (47') y Mbeumo (51').\n\nEl United lo empató 2-2 al arranque del segundo tiempo, pero el Brighton volvió a despegarse.\n\nBrighton sube al segundo lugar, provisional, con 37 puntos, a 4 del líder Arsenal. El United se queda con 17.\n\n¿Qué le falta a este Manchester United? 👇",
+ "hashtags": [
+  "#PremierLeague",
+  "#ManchesterUnited",
+  "#Brighton",
+  "#SeñorFútbol"
+ ],
+ "sources": [
+  "https://www.espn.com/soccer/match/_/gameId/401878728",
+  "https://www.ysscores.com/en/news/14140649/manchester-united-fall-to-brighton-in-the-premier-league",
+  "https://www.dimsumdaily.hk/brighton-hove-albion-defeat-manchester-united-4-2-to-move-into-second-place-in-the-premier-league/",
+  "https://khelnow.com/football/brighton-vs-manchester-united-key-takeaways-premier-league-202701"
+ ]
+}

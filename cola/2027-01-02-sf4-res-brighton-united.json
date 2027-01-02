@@ -1,0 +1,14 @@
+{
+ "id": "2027-01-02-sf4-res-brighton-united",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2027-01-02-sf4-res-brighton-united.json",
+ "hora": "2027-01-02 07:50",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen resultado",
+ "tema": "FINAL Brighton 4-2 Man United: De Cuyper, Hinshelwood, Gómez, Gross; Struijk (AG), Mbeumo; Brighton 2.º provisional con 37",
+ "objetivo": "alcance",
+ "calidad": {"total": 87, "gancho": 18, "actualidad": 20, "exactitud": 15, "valor_informativo": 14, "conversacion": 9, "visual": 8, "monetizable": 3},
+ "costo": "$0"
+}
