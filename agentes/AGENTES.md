@@ -44,6 +44,9 @@ Guía completa: **`agentes/SF-4.0.md`**. Resumen: se suspenden la mascota, el De
 - Nunca pongas tokens ni llaves en el repositorio, en la hoja ni en mensajes. Los secretos viven solo en GitHub.
 - Clona con `git clone --depth 30 https://github.com/albertogarciardguez-create/pagina-fb ~/pagina-fb` (tiempo de espera generoso) y corre `bash setup.sh` antes de generar.
 
+## 🎥 REALISMO HUMANO Y CINE 3D (pedido de Alberto, 1 ene 2027)
+Toda pieza de IR o SF que busque realismo humano o acabado de cine 3D sigue `agentes/ESTANDAR-REALISMO-3D.md`: sus 10 reglas obligatorias, las herramientas gratuitas con licencia apta y los niveles de render (N1 Remotion · N2 Three.js en la nube · N3 Blender EEVEE en la Mac · N4 Cycles solo fotos fijas; Cycles en la nube mide 218 s por cuadro, no sirve para video). No cambia los formatos 2D aprobados ni lo programado.
+
 ## 🟣 IMPULSO REAL · ESTRATEGIA EDITORIAL 27 DIC 2026 (pedido de Alberto: «agrega este prompt para los videos siguientes») — manda sobre lo de IR que choque
 Guía completa y texto original: **`agentes/IR-ESTRATEGIA-2026-12-27.md`**. Resumen: 8 series (Palabras que dejan huella, El mundo también tiene buenas noticias, Sabiduría de los estoicos, Historias que cambian tu manera de pensar, Impulso Saludable, Fe que transforma, El porqué de las cosas y potenciar lo ganador), **dentro de los 3 reels diarios del agente** (decisión de Alberto), 70 % formatos probados / 30 % series nuevas, ajuste semanal con datos reales. No se elimina nada que funcione; Sabiduría en 15 segundos sigue igual con su tarea.
 
