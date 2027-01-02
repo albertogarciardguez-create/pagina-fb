@@ -1,0 +1,61 @@
+{
+ "serie": "Sabiduría en 15 segundos",
+ "voz": "jorge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "cola": 3.6,
+ "edge_rate": "+0%",
+ "id": "2027-01-02-sab-marco-aurelio-se-uno",
+ "estilo": "hud",
+ "categoria": "Estoicismo",
+ "vis": "espejo",
+ "clave": "uno.",
+ "hud": {
+  "tr": "SABIDURÍA 021",
+  "bl": "ESTOICISMO"
+ },
+ "gancho": {
+  "kicker": "MARCO AURELIO · MEDITACIONES",
+  "titulo": "¿Hablas o lo eres?",
+  "sub": "menos discurso, más hechos"
+ },
+ "gancho_voz": "¿Hablas mucho de ser mejor persona?",
+ "frase": "Deja ya de discutir cómo debe ser un hombre bueno. Sé uno.",
+ "resaltar": [
+  "mejor",
+  "discutir",
+  "bueno.",
+  "Sé",
+  "uno."
+ ],
+ "autor": "Marco Aurelio",
+ "obra": "Meditaciones X, 16 · traducción libre",
+ "etiquetas": [
+  "TÚ",
+  "UN HOMBRE BUENO"
+ ],
+ "fuente": {
+  "cita": "Marco Aurelio, Meditaciones X, 16: «Μηκέθ' ὅλως περὶ τοῦ οἷόν τινα εἶναι τὸν ἀγαθὸν ἄνδρα διαλέγεσθαι, ἀλλὰ εἶναι τοιοῦτον.» Trad. George Long (1862): «No longer talk at all about the kind of man that a good man ought to be, but be such.» Trad. Staniforth (1964): «Waste no more time arguing what a good man should be. Be one.» Traducción libre al español.",
+  "urls": [
+   "https://classics.mit.edu/Antoninus/meditations.mb.txt",
+   "https://wist.info/marcus-aureleus/28892/"
+  ]
+ },
+ "post": "Deja ya de discutir cómo debe ser un hombre bueno. Sé uno.\n\nMarco Aurelio, emperador de Roma, se lo escribió a sí mismo en sus Meditaciones (libro X). No era un consejo para los demás: era un recordatorio para él. Saber lo que está bien no sirve de mucho si no lo haces.\n\n¿En qué parte de tu vida te toca dejar de hablar y empezar a hacer?",
+ "hashtags": [
+  "#ImpulsoReal",
+  "#SabiduriaDiaria",
+  "#Estoicismo",
+  "#MarcoAurelio"
+ ],
+ "redes_textos": {
+  "tiktok": "«Deja ya de discutir cómo debe ser un hombre bueno. Sé uno.» — Marco Aurelio, Meditaciones X, 16. ¿Dónde te toca dejar de hablar y empezar a hacer? #Estoicismo #MarcoAurelio #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "Marco Aurelio: deja de discutir y sé uno #Shorts",
+   "descripcion": "Marco Aurelio, Meditaciones X, 16 (traducción libre a partir del griego y de las versiones de George Long y Maxwell Staniforth). Voz generada con IA.\n\n#Estoicismo #MarcoAurelio #SabiduriaDiaria"
+  }
+ },
+ "vis_y": 1360,
+ "sub_y": 1700,
+ "seguir_y": 1740
+}

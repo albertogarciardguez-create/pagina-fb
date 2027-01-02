@@ -1,0 +1,50 @@
+{
+ "serie": "Sabiduría en 15 segundos",
+ "voz": "jorge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "cola": 2.4,
+ "edge_rate": "+4%",
+ "id": "2027-01-02-sab-mateo-dia-manana",
+ "estilo": "biblia",
+ "categoria": "Sabiduría bíblica",
+ "vis": "camino",
+ "escena": "mar",
+ "clave": "basta",
+ "accion": "Así",
+ "etiqueta": "LA BIBLIA · MATEO",
+ "referencia": "MATEO 6, 34 · REINA-VALERA 1909",
+ "gancho_voz": "¿Te quita el sueño lo que viene mañana?",
+ "frase": "Así que, no os congojéis por el día de mañana; que el día de mañana traerá su fatiga: basta al día su afán.",
+ "resaltar": [
+  "sueño",
+  "mañana?",
+  "congojéis",
+  "basta",
+  "afán."
+ ],
+ "autor": "Mateo 6, 34",
+ "obra": "Reina-Valera 1909",
+ "fuente": {
+  "cita": "Mateo 6:34, Reina-Valera 1909 (dominio público): «Así que, no os congojéis por el día de mañana; que el día de mañana traerá su fatiga: basta al día su afán.»",
+  "urls": [
+   "https://www.blueletterbible.org/rvr09/mat/6",
+   "https://bibliaparalela.com/rvs/matthew/6.htm"
+  ]
+ },
+ "post": "¿Te quita el sueño lo que viene mañana?\n\n«Así que, no os congojéis por el día de mañana; que el día de mañana traerá su fatiga: basta al día su afán.» (Mateo 6:34, Reina-Valera 1909)\n\nJesús lo dijo en el Sermón del Monte. No es un llamado a descuidarse, sino a vivir el día que tienes en las manos: el de hoy ya trae suficiente.\n\n¿Qué preocupación vas a dejar para mañana?",
+ "hashtags": [
+  "#ImpulsoReal",
+  "#SabiduriaDiaria",
+  "#Fe",
+  "#Biblia"
+ ],
+ "redes_textos": {
+  "tiktok": "«No os congojéis por el día de mañana… basta al día su afán.» — Mateo 6:34. ¿Qué preocupación vas a dejar para mañana? #Fe #Biblia #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "Mateo 6:34: basta al día su afán #Shorts",
+   "descripcion": "Mateo 6:34, Reina-Valera 1909 (dominio público). Voz generada con IA.\n\n#Fe #Biblia #SabiduriaDiaria"
+  }
+ },
+ "cierre": "«Basta al día\nsu afán»"
+}

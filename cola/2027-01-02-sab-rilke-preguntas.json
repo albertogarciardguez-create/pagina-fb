@@ -1,0 +1,27 @@
+{
+ "id": "2027-01-02-sab-rilke-preguntas",
+ "pagina": "impulsoreal",
+ "motor": "sabiduria",
+ "historia": "sabiduria/2027-01-02-sab-rilke-preguntas.json",
+ "hora": "2027-01-02 21:30",
+ "redes": [
+  "facebook",
+  "instagram",
+  "youtube",
+  "tiktok"
+ ],
+ "formato": "IR · Sabiduría en 15 segundos",
+ "serie": "Sabiduría en 15 segundos",
+ "tema": "Rainer Maria Rilke · Ten paciencia con todo lo que aún no está resuelto en tu corazón, y trata de amar las preguntas mismas.",
+ "titulo": "Rilke: ama las preguntas #Shorts",
+ "texto": "Ten paciencia con todo lo que aún no está resuelto en tu corazón, y trata de amar las preguntas mismas.\n\nRainer Maria Rilke se lo escribió en 1903 a un joven que le pedía respuestas. Le dijo que no las buscara a la fuerza: que viviera las preguntas, y que algún día, sin darse cuenta, iría entrando en la respuesta.\n\n¿Qué pregunta estás viviendo en este momento?\n\n#ImpulsoReal #SabiduriaDiaria #Rilke #Reflexion",
+ "redes_textos": {
+  "tiktok": "«Ten paciencia con todo lo que aún no está resuelto en tu corazón, y trata de amar las preguntas mismas.» — Rainer Maria Rilke, Cartas a un joven poeta (1903). ¿Qué pregunta estás viviendo hoy? #Rilke #Reflexion #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "Rilke: ama las preguntas #Shorts",
+   "descripcion": "Rainer Maria Rilke, Cartas a un joven poeta, carta IV (1903) (traducción libre). Voz generada con IA.\n\n#Rilke #Reflexion #SabiduriaDiaria"
+  }
+ },
+ "costo": "$0",
+ "solo_render": true
+}

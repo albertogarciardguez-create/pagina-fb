@@ -1,0 +1,62 @@
+{
+ "serie": "Sabiduría en 15 segundos",
+ "voz": "jorge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "-4Hz",
+ "cola": 3.0,
+ "edge_rate": "+4%",
+ "id": "2027-01-02-sab-rilke-preguntas",
+ "estilo": "hud",
+ "categoria": "Reflexión de vida · paciencia",
+ "vis": "huellas",
+ "clave": "mismas.",
+ "hud": {
+  "tr": "SABIDURÍA 022",
+  "bl": "REFLEXIÓN DE VIDA"
+ },
+ "gancho": {
+  "kicker": "RILKE · CARTA IV · 1903",
+  "titulo": "¿Sin respuestas aún?",
+  "sub": "ama las preguntas"
+ },
+ "gancho_voz": "¿Tienes preguntas que aún no tienen respuesta?",
+ "frase": "Ten paciencia con todo lo que aún no está resuelto en tu corazón, y trata de amar las preguntas mismas.",
+ "resaltar": [
+  "respuesta?",
+  "paciencia",
+  "resuelto",
+  "corazón,",
+  "amar",
+  "mismas."
+ ],
+ "autor": "Rainer Maria Rilke",
+ "obra": "Cartas a un joven poeta, carta IV (1903) · traducción libre",
+ "etiquetas": [
+  "TUS PASOS",
+  "AMA LA PREGUNTA"
+ ],
+ "tam": 72,
+ "fuente": {
+  "cita": "Rainer Maria Rilke, Cartas a un joven poeta, carta IV (Worpswede, 16 de julio de 1903), a Franz Xaver Kappus: «Geduld zu haben gegen alles Ungelöste in Ihrem Herzen und zu versuchen, die Fragen selbst liebzuhaben…». Trad. inglesa (Herter Norton): «to be patient toward all that is unsolved in your heart and to try to love the questions themselves like locked rooms…». Traducción libre al español.",
+  "urls": [
+   "https://poetryintranslation.com/PITBR/German/RilkeLetters.php",
+   "https://www.themarginalian.org/2012/06/01/rilke-on-questions/"
+  ]
+ },
+ "post": "Ten paciencia con todo lo que aún no está resuelto en tu corazón, y trata de amar las preguntas mismas.\n\nRainer Maria Rilke se lo escribió en 1903 a un joven que le pedía respuestas. Le dijo que no las buscara a la fuerza: que viviera las preguntas, y que algún día, sin darse cuenta, iría entrando en la respuesta.\n\n¿Qué pregunta estás viviendo en este momento?",
+ "hashtags": [
+  "#ImpulsoReal",
+  "#SabiduriaDiaria",
+  "#Rilke",
+  "#Reflexion"
+ ],
+ "redes_textos": {
+  "tiktok": "«Ten paciencia con todo lo que aún no está resuelto en tu corazón, y trata de amar las preguntas mismas.» — Rainer Maria Rilke, Cartas a un joven poeta (1903). ¿Qué pregunta estás viviendo hoy? #Rilke #Reflexion #SabiduriaDiaria",
+  "youtube": {
+   "titulo": "Rilke: ama las preguntas #Shorts",
+   "descripcion": "Rainer Maria Rilke, Cartas a un joven poeta, carta IV (1903) (traducción libre). Voz generada con IA.\n\n#Rilke #Reflexion #SabiduriaDiaria"
+  }
+ },
+ "vis_y": 1400,
+ "sub_y": 1660
+}
