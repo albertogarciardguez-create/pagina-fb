@@ -1,0 +1,28 @@
+{
+ "id": "2027-01-02-ir-cabrita-seneca-lunes",
+ "pagina": "impulsoreal",
+ "motor": "vineta",
+ "historia": "vinetas/2027-01-02-ir-cabrita-seneca-lunes.json",
+ "hora": "2027-01-02 18:30",
+ "redes": [
+  "facebook"
+ ],
+ "formato": "IR · Viñeta",
+ "serie": "La Cabrita",
+ "tema": "Estoicos (sábado): Séneca, carta 1 a Lucilio: «Mientras aplazamos, la vida pasa» — «¿Y cuándo empiezas?» — «El lunes.»",
+ "imagen": "https://raw.githubusercontent.com/albertogarciardguez-create/pagina-fb/main/docs/tarjetas/2027-01-02-ir-cabrita-seneca-lunes.jpg",
+ "texto": "«Mientras aplazamos, la vida pasa». Y la Cabrita, muy inspirada… empieza el lunes.\n\nSéneca se lo escribió a su amigo Lucilio en la primera de sus cartas: el tiempo que dejamos para después es el que más se nos escapa.\n\n¿Tú qué dejaste para el lunes?\n\nFuente: Séneca, Cartas a Lucilio, carta 1 («Dum differtur vita transcurrit»).\n\n#Humor #Estoicismo #Seneca",
+ "calidad": {
+  "gancho": 17,
+  "retencion": 15,
+  "originalidad": 15,
+  "valor": 13,
+  "interaccion": 9,
+  "audiovisual": 9,
+  "monetizable": 8,
+  "total": 86,
+  "evaluador": "autoevaluación del agente"
+ },
+ "auditoria": "visual (globos apuntan a quien habla, nada cortado), ortográfica, factual (Séneca, Epístolas morales a Lucilio, carta 1: «Dum differtur vita transcurrit»), derechos (personaje original): OK",
+ "solo_render": true
+}

@@ -1,0 +1,149 @@
+{
+ "id": "2027-01-02-ir-cabrita-seneca-lunes",
+ "tema": "estoicos",
+ "titulo": "SÁBADO ESTOICO",
+ "filas": [
+  {
+   "alto": 1,
+   "paneles": [
+    {
+     "personajes": [
+      {
+       "k": "cabra",
+       "x": 0.3,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "feliz",
+       "mira": 1,
+       "tono": "cafe",
+       "acc": [
+        "banda"
+       ],
+       "brazos": "senala"
+      },
+      {
+       "k": "cabra",
+       "x": 0.73,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "plano",
+       "mira": -1,
+       "tono": "blanca",
+       "acc": [
+        "campana"
+       ]
+      }
+     ],
+     "globos": [
+      {
+       "t": "Séneca: «Mientras aplazamos, la vida pasa».",
+       "x": 0.5,
+       "y": 0.16,
+       "w": 0.9,
+       "de": 0,
+       "tam": 38
+      }
+     ]
+    },
+    {
+     "personajes": [
+      {
+       "k": "cabra",
+       "x": 0.3,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "feliz",
+       "mira": 1,
+       "tono": "cafe",
+       "acc": [
+        "banda"
+       ]
+      },
+      {
+       "k": "cabra",
+       "x": 0.73,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "sorpresa",
+       "mira": -1,
+       "tono": "blanca",
+       "acc": [
+        "campana"
+       ],
+       "brazos": "arriba"
+      }
+     ],
+     "globos": [
+      {
+       "t": "Qué profundo. Esto me cambia la vida.",
+       "x": 0.5,
+       "y": 0.16,
+       "w": 0.9,
+       "de": 1,
+       "tam": 38
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "alto": 1,
+   "paneles": [
+    {
+     "personajes": [
+      {
+       "k": "cabra",
+       "x": 0.3,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "sorpresa",
+       "mira": 1,
+       "tono": "cafe",
+       "acc": [
+        "banda"
+       ],
+       "brazos": "celebra"
+      },
+      {
+       "k": "cabra",
+       "x": 0.7,
+       "y": 0.93,
+       "esc": 0.72,
+       "cara": "plano",
+       "mira": -1,
+       "tono": "blanca",
+       "acc": [
+        "campana"
+       ],
+       "brazos": "cruzados"
+      }
+     ],
+     "globos": [
+      {
+       "t": "¡Eso! ¿Y cuándo empiezas?",
+       "x": 0.3,
+       "y": 0.16,
+       "w": 0.5,
+       "de": 0,
+       "tam": 40
+      },
+      {
+       "t": "El lunes.",
+       "x": 0.74,
+       "y": 0.34,
+       "w": 0.36,
+       "de": 1,
+       "tam": 46
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "post": "«Mientras aplazamos, la vida pasa». Y la Cabrita, muy inspirada… empieza el lunes.\n\nSéneca se lo escribió a su amigo Lucilio en la primera de sus cartas: el tiempo que dejamos para después es el que más se nos escapa.\n\n¿Tú qué dejaste para el lunes?\n\nFuente: Séneca, Cartas a Lucilio, carta 1 («Dum differtur vita transcurrit»).",
+ "hashtags": [
+  "#Humor",
+  "#Estoicismo",
+  "#Seneca"
+ ]
+}
