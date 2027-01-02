@@ -1,0 +1,26 @@
+{
+ "id": "2027-01-02-sf-serie-1500-femenil-jornada1-bravas",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2027-01-02-sf-serie-1500-femenil-jornada1-bravas.json",
+ "hora": "2027-01-02 15:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF Series · Noticias · Liga MX Femenil (imagen)",
+ "serie": "Noticias · Liga MX Femenil",
+ "tema": "Jornada 1 del Clausura 2027 femenil: Atlas vs FC Juárez abre el sáb 9 (18:06 Juárez); América bicampeón; revancha 21 feb; Clásico 11 abr",
+ "objetivo": "informar",
+ "calidad": {
+  "total": 85,
+  "gancho": 16,
+  "actualidad": 16,
+  "exactitud": 15,
+  "valor_informativo": 15,
+  "conversacion": 8,
+  "visual": 8,
+  "monetizable": 7
+ },
+ "costo": "$0"
+}

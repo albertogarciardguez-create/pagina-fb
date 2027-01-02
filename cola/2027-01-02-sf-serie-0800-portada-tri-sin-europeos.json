@@ -1,0 +1,26 @@
+{
+ "id": "2027-01-02-sf-serie-0800-portada-tri-sin-europeos",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2027-01-02-sf-serie-0800-portada-tri-sin-europeos.json",
+ "hora": "2027-01-02 08:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF Series · La portada del día (imagen)",
+ "serie": "La portada del día",
+ "tema": "El Tri de Rafa Márquez arranca 2027 sin europeos: Guatemala 31 ene (Austin); se reporta Uruguay 28 ene (Querétaro); Clausura 8 ene",
+ "objetivo": "informar",
+ "calidad": {
+  "total": 86,
+  "gancho": 17,
+  "actualidad": 17,
+  "exactitud": 15,
+  "valor_informativo": 14,
+  "conversacion": 9,
+  "visual": 8,
+  "monetizable": 6
+ },
+ "costo": "$0"
+}

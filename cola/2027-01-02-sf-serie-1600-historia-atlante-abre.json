@@ -1,0 +1,26 @@
+{
+ "id": "2027-01-02-sf-serie-1600-historia-atlante-abre",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2027-01-02-sf-serie-1600-historia-atlante-abre.json",
+ "hora": "2027-01-02 16:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF Series · Historia y curiosidades (imagen)",
+ "serie": "Historia y curiosidades",
+ "tema": "Atlante (1916, 3 títulos, último A2007) abre el Clausura 2027 vs Querétaro tras 12 años fuera; volvió con la franquicia del Mazatlán",
+ "objetivo": "informar",
+ "calidad": {
+  "total": 85,
+  "gancho": 16,
+  "actualidad": 15,
+  "exactitud": 15,
+  "valor_informativo": 15,
+  "conversacion": 9,
+  "visual": 8,
+  "monetizable": 7
+ },
+ "costo": "$0"
+}

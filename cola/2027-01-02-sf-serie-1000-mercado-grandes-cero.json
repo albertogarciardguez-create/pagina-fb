@@ -1,0 +1,26 @@
+{
+ "id": "2027-01-02-sf-serie-1000-mercado-grandes-cero",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2027-01-02-sf-serie-1000-mercado-grandes-cero.json",
+ "hora": "2027-01-02 10:00",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF Series · Mercado caliente (imagen)",
+ "serie": "Mercado caliente",
+ "tema": "América, Chivas y Cruz Azul sin refuerzos oficiales a 6 días del Clausura; Atlas 3, Necaxa más de media docena; rumor Cruz Azul–David Rodríguez (ESPN)",
+ "objetivo": "conversacion",
+ "calidad": {
+  "total": 87,
+  "gancho": 18,
+  "actualidad": 17,
+  "exactitud": 15,
+  "valor_informativo": 13,
+  "conversacion": 10,
+  "visual": 8,
+  "monetizable": 6
+ },
+ "costo": "$0"
+}
