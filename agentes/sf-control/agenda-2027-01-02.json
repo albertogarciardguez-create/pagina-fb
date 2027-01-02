@@ -1,0 +1,31 @@
+{
+ "fecha": "2027-01-02",
+ "partidos": [
+  {"hora": "2027-01-02 05:30", "local": "Brighton", "visita": "Manchester United", "liga": "Premier League · J20", "prioridad": 1,
+   "fuentes": ["https://www.footballwebpages.co.uk/premier-league/20270102", "https://www.sportbusy.com/premier-league-schedule-january-2027/"],
+   "aviso": "12:30 de Inglaterra = 7:30 ET = 5:30 Juárez. Termina ≈7:25: lo publica la corrida de la mañana."},
+  {"hora": "2027-01-02 08:00", "local": "Arsenal", "visita": "Ipswich", "liga": "Premier League · J20", "prioridad": 2,
+   "fuentes": ["https://www.footballwebpages.co.uk/premier-league/20270102", "https://www.sportbusy.com/premier-league-schedule-january-2027/"],
+   "aviso": "15:00 Inglaterra. Mismo horario: Liverpool–Coventry, Brentford–Palace, Forest–Fulham, Sunderland–Hull. Termina ≈9:55."},
+  {"hora": "2027-01-02 08:00", "local": "Liverpool", "visita": "Coventry", "liga": "Premier League · J20", "prioridad": 2,
+   "fuentes": ["https://www.footballwebpages.co.uk/premier-league/20270102", "https://www.sportbusy.com/premier-league-schedule-january-2027/"]},
+  {"hora": "2027-01-02 10:30", "local": "Bournemouth", "visita": "Aston Villa", "liga": "Premier League · J20", "prioridad": 3,
+   "fuentes": ["https://www.footballwebpages.co.uk/premier-league/20270102", "https://www.sportbusy.com/premier-league-schedule-january-2027/"],
+   "aviso": "17:30 Inglaterra. Termina ≈12:25."},
+  {"hora": "2027-01-02 13:00", "local": "Espanyol", "visita": "Barcelona", "liga": "LaLiga · J18", "prioridad": 1,
+   "fuentes": ["https://www.razonysaber.com/en/2026/laliga/espanyol-barcelona-preview-derby-january-2-2027/", "https://www.espn.com.mx/futbol/espana/nota/_/id/17682638/espanyol-vs-barcelona-laliga-2026-2027-equipo-fecha-hora-y-tv-en-vivo"],
+   "aviso": "21:00 España. Termina ≈14:55: lo publica la corrida de las 15:37."},
+  {"hora": "2027-01-02 14:30", "local": "Jaguars", "visita": "Commanders", "liga": "NFL (Fuera del fútbol) · Semana 17", "prioridad": 2,
+   "fuentes": ["https://www.nfl.com/news/week-17-schedule-change", "https://www.espn.com/nfl/schedule/_/week/17/year/2026/seasontype/2"]},
+  {"hora": "2027-01-02 18:00", "local": "Chargers", "visita": "Chiefs", "liga": "NFL (Fuera del fútbol) · Semana 17", "prioridad": 2,
+   "fuentes": ["https://www.nfl.com/news/week-17-schedule-change", "https://www.espn.com/nfl/schedule/_/week/17/year/2026/seasontype/2"]}
+ ],
+ "nota": "Sin Liga MX (vuelve vie 8), sin Champions, sin Cristiano ni Messi hoy. LaLiga J18 también: Levante–Valencia, Rayo–Atlético, Real Sociedad–Osasuna (fuera de los 8 temas).",
+ "proximos": [
+  {"hora": "2027-01-03 07:00", "local": "Chelsea", "visita": "Newcastle", "liga": "Premier League", "prioridad": 2, "fuentes": ["https://www.sportbusy.com/premier-league-schedule-january-2027/"], "aviso": "Solo SportBusy (9:00 ET); la página del Newcastle lo pone el sábado → confirmar antes de usar."},
+  {"hora": "2027-01-03 08:15", "local": "Real Madrid", "visita": "Getafe", "liga": "LaLiga · J18", "prioridad": 1, "fuentes": ["ESPN", "Okdiario (verificado 30 dic)", "https://www.vozpopuli.com/deportes/los-derbis-gallego-barcelones-valenciano-y-canario-marcan-el-regreso-de-laliga-en-2027.html"], "aviso": "Sin Courtois (esguince, ESPN ≈3 semanas)."},
+  {"hora": "2027-01-03 09:30", "local": "Manchester City", "visita": "Tottenham", "liga": "Premier League", "prioridad": 2, "fuentes": ["https://www.sportbusy.com/premier-league-schedule-january-2027/"], "aviso": "Solo SportBusy (11:30 ET) → confirmar."},
+  {"hora": "2027-01-03 12:45", "local": "Lens", "visita": "PSG", "liga": "Ligue 1", "prioridad": 2, "fuentes": ["https://www.beinsports.com/en-us/soccer/ligue-1/articles/psg-s-demanding-january-seven-matches-in-28-days-across-three-competitions-2026-12-31"], "aviso": "2:45 pm ET (beIN); PSG líder con 35, +9 sobre el Marsella → confirmar con psg.fr."},
+  {"hora": "2027-01-03 11:00", "local": "Cowboys", "visita": "Giants", "liga": "NFL (Fuera del fútbol) · Semana 17", "prioridad": 2, "fuentes": ["https://www.nfl.com/news/week-17-schedule-change", "https://www.espn.com/nfl/schedule/_/week/17/year/2026/seasontype/2"], "aviso": "Bloque de las 11:00 y de las 14:05/14:25: ver agenda-2026-12-31.json."}
+ ]
+}
