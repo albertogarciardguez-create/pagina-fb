@@ -1,5 +1,16 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1899672414688594",
+   "url": "https://www.facebook.com/325163200942174/videos/1899672414688594",
+   "programado": "2027-01-02 14:00",
+   "via": "windsor",
+   "fecha": "2027-01-02 10:24"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2027-01-02-sf4-1400-sabado-premier.mp4",
- "actualizado": "2027-01-02 10:16"
+ "actualizado": "2027-01-02 10:24",
+ "estado": "completo",
+ "revision": "MP4 1080x1920, 42.9 s, -15.3 dB; 4 cuadros con Read"
 }
