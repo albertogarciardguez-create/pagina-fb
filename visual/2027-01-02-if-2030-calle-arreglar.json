@@ -1,0 +1,13 @@
+{
+ "id": "2027-01-02-if-2030-calle-arreglar",
+ "plantilla": "comunidad",
+ "segmento": "20:30 La Conversación",
+ "seccion": "La Conversación",
+ "lugar": "Ciudad Juárez",
+ "titulo": "¿Qué calle de Juárez urge <em>arreglar</em> este año?",
+ "arte": {"k": "puente", "izq": "JUÁREZ", "der": "EL PASO"},
+ "post": "¿Qué calle de Juárez urge arreglar este año?\n\nEmpieza 2027 y con el año vuelven los trayectos diarios al trabajo, a la escuela y a los puentes. Todos tenemos una calle, un cruce o un tramo que nos complica el día: baches, semáforos, falta de alumbrado, charcos que no se van o filas que no avanzan.\n\nCuéntanos cuál es la tuya y qué le hace falta. Si puedes, di la colonia o el cruce para ubicarla.",
+ "hashtags": ["#ImpulsoFronterizo", "#CiudadJuárez", "#Juárez2027"],
+ "sources": [],
+ "puntaje": {"veracidad": 24, "diseno": 17, "originalidad": 13, "relevancia": 15, "titular": 9, "interaccion": 9, "marca": 5, "total": 92}
+}

@@ -1,0 +1,25 @@
+{
+ "id": "2027-01-02-if-0900-alerta-viento",
+ "plantilla": "servicio",
+ "segmento": "09:00 Frontera al Día",
+ "seccion": "Frontera al Día",
+ "lugar": "Chihuahua",
+ "titulo": "Alerta por viento: rachas de más de <em>80 km/h</em> hoy",
+ "bajada": "Aviso preventivo de Protección Civil Estatal por el frente frío 16 y la tercera tormenta invernal.",
+ "indicadores": [
+  {"t": "Viento sostenido (hoy)", "v": "hasta 60 km/h", "color": "rojo"},
+  {"t": "Rachas en algunas regiones", "v": "+80 km/h", "color": "rojo"},
+  {"t": "Carretera Chihuahua–Juárez", "v": "Tolvaneras"},
+  {"t": "Nieve o aguanieve", "v": "Zonas altas del oeste"}
+ ],
+ "actualizado": "2 ene · aviso emitido el 31 dic y 1 ene",
+ "fuente": "Fuente: CEPC Chihuahua vía ADN y Tiempo",
+ "post": "Alerta por viento: rachas de más de 80 km/h hoy\n\nLa Coordinación Estatal de Protección Civil (CEPC) de Chihuahua mantiene un aviso preventivo por el frente frío número 16 y la tercera tormenta invernal de la temporada. Según el aviso, este sábado 2 de enero es el día con los vientos más fuertes: sostenidos de hasta 60 km/h y rachas superiores a 80 km/h en algunas regiones.\n\nPara Ciudad Juárez, el aviso prevé tolvaneras y poca visibilidad en tramos de la carretera Chihuahua–Juárez. La posible nieve o aguanieve se concentra en zonas altas del oeste del estado, cerca de la frontera con Sonora, Puerto San Luis y partes de Casas Grandes y Madera; el aviso no incluye nieve en la mancha urbana de Juárez. También se espera descenso de temperaturas.\n\nDel lado de El Paso, ABC-7 (KVIA) prevé periodos de lluvia ligera y viento fuerte con la llegada del sistema.\n\nRecomendaciones de Protección Civil: maneja a menor velocidad y guarda distancia; asegura objetos que el viento pueda levantar; aléjate de árboles, postes y estructuras inestables; abrígate, y reporta emergencias al 911.\n\n¿Vas a salir a carretera este fin de semana?\n\nFuentes:\nADN A Diario Network, aviso de la CEPC (31 dic): https://www.adiario.mx/estado/frente-frio-16-chihuahua-alerta-enero-2027/\nTiempo, alerta de la CEPC por la tercera tormenta invernal (1 ene): https://www.tiempo.com.mx/local/claudia-sheinbaum-tercera-tormenta-invernal-chihuahua-2027/\nKVIA ABC-7: https://kvia.com/weather/2026/12/31/abc-7-first-alert-continues-strong-winds-mountain-snow-and-rain-expected-across-the-borderland-this-weekend/",
+ "hashtags": ["#ImpulsoFronterizo", "#CiudadJuárez", "#Chihuahua", "#ProtecciónCivil"],
+ "sources": [
+  "https://www.adiario.mx/estado/frente-frio-16-chihuahua-alerta-enero-2027/",
+  "https://www.tiempo.com.mx/local/claudia-sheinbaum-tercera-tormenta-invernal-chihuahua-2027/",
+  "https://kvia.com/weather/2026/12/31/abc-7-first-alert-continues-strong-winds-mountain-snow-and-rain-expected-across-the-borderland-this-weekend/"
+ ],
+ "puntaje": {"veracidad": 22, "diseno": 17, "originalidad": 12, "relevancia": 15, "titular": 9, "interaccion": 7, "marca": 5, "total": 87}
+}
