@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "id": "1187867504116776",
+   "url": "https://www.facebook.com/1187867504116776",
+   "programado": "2027-01-02 21:30",
+   "via": "windsor",
+   "nota": "Windsor confirmó la programación; aún no aparecía en la lista de programados al revisar (Facebook seguía procesando el video)"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2027-01-02-sab-rilke-preguntas.mp4",
- "actualizado": "2027-01-02 05:26"
+ "actualizado": "2027-01-02 05:40",
+ "estado": "completo"
 }
