@@ -1,0 +1,27 @@
+{
+ "id": "2027-01-01-sf4-futbol-del-dia",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2027-01-01-sf4-futbol-del-dia.json",
+ "hora": "2027-01-01 21:45",
+ "redes": [
+  "facebook"
+ ],
+ "solo_render": true,
+ "formato": "SF 4.0 · El Fútbol del Día (video deportivo, tema mesa)",
+ "serie": "El Fútbol del Día",
+ "tema": "Al Nassr 0-1 Al Hilal (Mandash; Cristiano a la madera, sigue en 992; Al Hilal +6), Leeds 3-1 Everton (4.º con 33), mercado oficial (Richarlison, JJ Gabriel, Araujo, Pocho Guzmán) y agenda sáb–jue",
+ "objetivo": "alcance",
+ "calidad": {
+  "total": 87,
+  "gancho": 18,
+  "actualidad": 18,
+  "exactitud": 15,
+  "valor_informativo": 14,
+  "conversacion": 9,
+  "visual": 9,
+  "monetizable": 4
+ },
+ "costo": "$0",
+ "experimento": "Reel al momento (create_reel) dentro de 21:30–23:00"
+}

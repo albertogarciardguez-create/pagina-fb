@@ -1,0 +1,373 @@
+{
+ "id": "2027-01-01-sf4-futbol-del-dia",
+ "titulo": "EL FÚTBOL DEL DÍA · 1 ene: Al Hilal gana el derbi, el Leeds golea y arranca el mercado",
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "elevenlabs",
+ "tts_respaldo": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.07,
+ "pausaFrase": 0.22,
+ "pausaEscena": 0.3,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "liga": "EL FÚTBOL DEL DÍA",
+ "colores": [
+  "#C4F52B",
+  "#1E4FB0"
+ ],
+ "nota": "Corrida 21:03 del 1 ene. Ningún partido de los 8 temas terminó después de la corrida de la tarde (Leeds–Everton fue el último). Todos los datos salen de piezas verificadas hoy con 2+ fuentes (control 2027-01-01): derbi de Riad (ESPN, Excélsior, 101GG, Bolavip, Polsat), Leeds–Everton (Premier League, ESPN, Goal, 101GG), mercado (Goal, 101GG, Real Madrid, ESPN, Infobae, Publimetro, TV Azteca, Mediotiempo), agenda (SI, FWP, Razón y Saber, ESPN, Okdiario, The Week, Bolavip). Minuto del gol de Mandash no coincide (28'/29') → sin minuto.",
+ "scenes": [
+  {
+   "say": "¡Cristiano se quedó sin gol en el derbi, el Al Hilal ganó uno a cero y se escapa en la cima!",
+   "mus": "deportivo",
+   "resalta": [
+    "cristiano",
+    "hilal",
+    "cima"
+   ],
+   "chip": {
+    "t": "EL FÚTBOL DEL DÍA · 1 ENE",
+    "r": 0
+   },
+   "colores": [
+    "#F5D000",
+    "#1E4FB0"
+   ],
+   "graf": [
+    {
+     "k": "marcador",
+     "local": "AL NASSR",
+     "visita": "AL HILAL",
+     "cl": "#F5D000",
+     "cv": "#1E4FB0",
+     "gl": 0,
+     "gv": 1,
+     "min": "FINAL",
+     "autores": {
+      "v": [
+       "Mandash"
+      ]
+     },
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "golpes": [
+    {
+     "r": 0.05
+    }
+   ],
+   "fuente": "Fuentes: ESPN · Excélsior"
+  },
+  {
+   "say": "El gol lo hizo Sultan Mandash, que entró de cambio por Martinelli. Y Cristiano pegó en la madera: sigue en novecientos noventa y dos.",
+   "mus": "deportivo",
+   "resalta": [
+    "mandash",
+    "madera",
+    "novecientos"
+   ],
+   "chip": {
+    "t": "DERBI DE RIAD",
+    "s": 0,
+    "at": 0
+   },
+   "colores": [
+    "#F5D000",
+    "#1E4FB0"
+   ],
+   "graf": [
+    {
+     "k": "dato",
+     "n": "992",
+     "l": "GOLES DE CRISTIANO\nA 8 DE LOS 1,000",
+     "cuenta": true,
+     "s": 0,
+     "at": 0.05
+    }
+   ],
+   "fuente": "Fuentes: Excélsior · 101 Great Goals"
+  },
+  {
+   "say": "El Al Hilal llega a cuarenta y seis y le saca seis puntos al Al Nassr.",
+   "mus": "deportivo",
+   "resalta": [
+    "cuarenta",
+    "seis"
+   ],
+   "chip": {
+    "t": "LIGA SAUDÍ",
+    "s": 0,
+    "at": 0
+   },
+   "colores": [
+    "#1E4FB0",
+    "#F5D000"
+   ],
+   "graf": [
+    {
+     "k": "tabla",
+     "titulo": "LIGA SAUDÍ",
+     "filas": [
+      {
+       "pos": 1,
+       "t": "AL HILAL",
+       "pts": 46,
+       "hl": true,
+       "c": "#1E4FB0"
+      },
+      {
+       "pos": 2,
+       "t": "AL NASSR",
+       "pts": 40,
+       "c": "#F5D000"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: Excélsior · Polsat Sport"
+  },
+  {
+   "say": "En la Premier, el Leeds le metió tres al Everton: Okafor, Longstaff y Calvert-Lewin, contra su exequipo. Alcaraz descontó al ochenta.",
+   "mus": "deportivo",
+   "resalta": [
+    "leeds",
+    "tres",
+    "calvert-lewin"
+   ],
+   "chip": {
+    "t": "PREMIER LEAGUE · FINAL",
+    "s": 0,
+    "at": 0
+   },
+   "colores": [
+    "#FFCD00",
+    "#274488"
+   ],
+   "graf": [
+    {
+     "k": "marcador",
+     "local": "LEEDS",
+     "visita": "EVERTON",
+     "cl": "#FFCD00",
+     "cv": "#274488",
+     "gl": 3,
+     "gv": 1,
+     "min": "FINAL",
+     "autores": {
+      "l": [
+       "Okafor 9'",
+       "Longstaff 24'",
+       "Calvert-Lewin 45'"
+      ],
+      "v": [
+       "Alcaraz 80'"
+      ]
+     },
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "golpes": [
+    {
+     "s": 0,
+     "at": 0.3
+    }
+   ],
+   "fuente": "Fuentes: Premier League · ESPN"
+  },
+  {
+   "say": "Quinto triunfo seguido en casa: el Leeds sube al cuarto lugar con treinta y tres.",
+   "mus": "deportivo",
+   "resalta": [
+    "quinto",
+    "cuarto",
+    "treinta"
+   ],
+   "chip": {
+    "t": "PREMIER LEAGUE",
+    "s": 0,
+    "at": 0
+   },
+   "colores": [
+    "#FFCD00",
+    "#274488"
+   ],
+   "graf": [
+    {
+     "k": "tabla",
+     "titulo": "PREMIER LEAGUE",
+     "filas": [
+      {
+       "pos": 4,
+       "t": "LEEDS",
+       "pts": 33,
+       "hl": true,
+       "c": "#FFCD00"
+      },
+      {
+       "pos": 14,
+       "t": "EVERTON",
+       "pts": 19,
+       "c": "#274488"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: Premier League · Goal"
+  },
+  {
+   "say": "Y se abrió el mercado: Richarlison se va al Trabzonspor de Salah, el Madrid firmó a JJ Gabriel, de dieciséis años, y Araujo llega a Rayados.",
+   "mus": "deportivo",
+   "resalta": [
+    "mercado",
+    "richarlison",
+    "madrid",
+    "rayados"
+   ],
+   "chip": {
+    "t": "MERCADO DE INVIERNO",
+    "s": 0,
+    "at": 0
+   },
+   "colores": [
+    "#C4F52B",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "YA SON OFICIALES",
+     "items": [
+      {
+       "a": "→",
+       "t": "RICHARLISON · TRABZONSPOR",
+       "c": "#6E1131"
+      },
+      {
+       "a": "→",
+       "t": "JJ GABRIEL · REAL MADRID",
+       "c": "#F2F1EB"
+      },
+      {
+       "a": "→",
+       "t": "JULIÁN ARAUJO · RAYADOS",
+       "c": "#0B2D6B"
+      },
+      {
+       "a": "→",
+       "t": "POCHO GUZMÁN · SANTOS",
+       "c": "#00A651"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: Goal · Real Madrid · Infobae"
+  },
+  {
+   "say": "Lo que viene: mañana a las ocho, Arsenal contra Ipswich; a la una, el derbi Espanyol contra Barça; y el domingo, el Madrid recibe al Getafe.",
+   "mus": "deportivo",
+   "resalta": [
+    "arsenal",
+    "barça",
+    "madrid"
+   ],
+   "colores": [
+    "#A50044",
+    "#EF0107"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "HORA DE JUÁREZ",
+     "items": [
+      {
+       "a": "SÁB 08:00",
+       "t": "ARSENAL vs IPSWICH",
+       "c": "#EF0107"
+      },
+      {
+       "a": "SÁB 13:00",
+       "t": "ESPANYOL vs BARCELONA",
+       "c": "#A50044"
+      },
+      {
+       "a": "DOM 08:15",
+       "t": "REAL MADRID vs GETAFE",
+       "c": "#F2F1EB"
+      },
+      {
+       "a": "JUE 7",
+       "t": "AL NASSR vs AL FATEH",
+       "c": "#F5D000"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Fuentes: ESPN · Razón y Saber"
+  },
+  {
+   "tipo": "cierre",
+   "say": "Si el Barça gana mañana, se va a once del Madrid. ¿Lo logra o el Espanyol da la sorpresa? ¡Te leo en los comentarios!",
+   "mus": "deportivo",
+   "q": [
+    "¿EL BARÇA GANA",
+    "Y SE VA A +11?"
+   ],
+   "opts": [
+    "SÍ, GANA EL BARÇA",
+    "NO, SORPRENDE EL ESPANYOL"
+   ]
+  }
+ ],
+ "post": "⚽ EL FÚTBOL DEL DÍA · viernes 1 de enero\n\n🇸🇦 FINAL: Al Nassr 0-1 Al Hilal. Gol de Sultan Mandash (entró por Martinelli). Cristiano pegó en la madera y sigue en 992, a 8 de los 1,000. Al Hilal 46, Al Nassr 40.\n🏴 FINAL: Leeds 3-1 Everton. Okafor 9', Longstaff 24', Calvert-Lewin 45' (contra su exequipo); Alcaraz 80'. Quinto triunfo seguido del Leeds en casa: 4.º con 33.\n🔁 Mercado, ya oficial: Richarlison al Trabzonspor · JJ Gabriel (16) al Real Madrid · Julián Araujo a Rayados (préstamo) · «Pocho» Guzmán a Santos.\n\nLo que viene (hora de Cd. Juárez):\nSáb 2 · 8:00 Arsenal vs Ipswich\nSáb 2 · 13:00 Espanyol vs Barcelona\nDom 3 · 8:15 Real Madrid vs Getafe\nJue 7 · Al Nassr vs Al Fateh\n\nSi el Barça gana mañana se va a 11 del Madrid. ¿Lo logra o sorprende el Espanyol? 👇",
+ "hashtags": [
+  "#ElFútbolDelDía",
+  "#CristianoRonaldo",
+  "#PremierLeague",
+  "#FCBarcelona",
+  "#LigaMX"
+ ],
+ "sources": [
+  "https://www.espn.com.au/football/match/_/gameId/401900840/al-hilal-al-nassr",
+  "https://www.excelsior.com.mx/deportes/video-cristiano-ronaldo-deja-ir-gol-993-y-nassr-inicia-2027-con-derrota",
+  "https://www.101greatgoals.com/football/al-nassr-vs-al-hilal-live-watch-video-mandash-cristiano-ronaldo-goal-saudi-pro-league-martinelli/",
+  "https://www.polsatsport.pl/wiadomosc/2027-01-01/ronaldo-bez-gola-al-nassr-z-porazka-w-derbach-lider-odskoczyl-na-szesc-punktow/",
+  "https://www.theweek.in/news/sports/2026/12/24/cristiano-ronaldo-score-his-1000th-career-goal-al-nassr-fixtures-date-venue-ist.html",
+  "https://www.premierleague.com/en/news/4815157/report",
+  "https://www.espn.co.uk/football/match/_/gameId/401879182",
+  "https://www.goal.com/en-gb/news/dominic-calvert-lewin-haunts-former-club-leeds-everton-premier-league-top-four/blta3cf4fc5fd562493",
+  "https://www.101greatgoals.com/football/premier-league/leeds-everton-report-result-goals/",
+  "https://www.goal.com/en/news/richarlison-tottenham-12m-transfer-trabzonspor/blt818255d5271e1f26",
+  "https://www.realmadrid.com/en-US/news/club/announcements/comunicado-oficial-jj-gabriel-31-12-2026",
+  "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid",
+  "https://www.infobae.com/mexico/deportes/2026/12/27/rayados-presenta-a-julian-araujo-como-su-nuevo-refuerzo-para-el-clausura-2027-las-condiciones-de-su-prestamo/",
+  "https://www.publimetro.com.mx/deportes/2026/12/27/monterrey-apuesta-por-julian-araujo-para-reforzar-su-defensa-en-el-clausura-2027/",
+  "https://www.razonysaber.com/en/2026/laliga/espanyol-barcelona-preview-derby-january-2-2027/",
+  "https://www.espn.com.mx/futbol/espana/nota/_/id/17682638/espanyol-vs-barcelona-laliga-2026-2027-equipo-fecha-hora-y-tv-en-vivo",
+  "https://www.espn.com.mx/futbol/espana/nota/_/id/17683628/real-madrid-vs-getafe-laliga-2026-2027-equipo-fecha-hora-y-tv-en-vivo",
+  "https://www.footballwebpages.co.uk/premier-league/20261230",
+  "https://www.tvazteca.com/aztecadeportes/oficial-santos-ficha-a-multicampeon-de-la-liga-bbva-mx-y-ex-estrella-de-chivas/",
+  "https://losnoticieristas.com/deportes/2026/12/31/santos-laguna-anuncia-a-victor-guzman-como-refuerzo-para-clausura-2027-167919.html"
+ ],
+ "redes_textos": {
+  "youtube": {
+   "titulo": "Cristiano sin gol en el derbi, el Leeds golea al Everton y se abre el mercado · El Fútbol del Día #Shorts",
+   "descripcion": "Al Nassr 0-1 Al Hilal (Cristiano sigue en 992), Leeds 3-1 Everton, los fichajes oficiales del 1 de enero y lo que viene el fin de semana.\n¿El Barça gana el derbi y se va a 11 del Madrid?\n#CristianoRonaldo #PremierLeague #FCBarcelona"
+  },
+  "tiktok": "Al Hilal le ganó 1-0 el derbi al Al Nassr y Cristiano sigue en 992 (pegó en la madera). El Leeds goleó 3-1 al Everton y ya es 4.º. Y se abrió el mercado: Richarlison al Trabzonspor, JJ Gabriel al Madrid, Araujo a Rayados y el Pocho Guzmán a Santos. Mañana: Espanyol vs Barça. ¿El Barça se va a 11? #futbol #cristianoronaldo #premierleague #barcelona #ligamx",
+  "facebook": "⚽ EL FÚTBOL DEL DÍA · viernes 1 de enero\n\n🇸🇦 FINAL: Al Nassr 0-1 Al Hilal. Gol de Sultan Mandash (entró por Martinelli). Cristiano pegó en la madera y sigue en 992, a 8 de los 1,000. Al Hilal 46, Al Nassr 40.\n🏴 FINAL: Leeds 3-1 Everton. Okafor 9', Longstaff 24', Calvert-Lewin 45' (contra su exequipo); Alcaraz 80'. Quinto triunfo seguido del Leeds en casa: 4.º con 33.\n🔁 Mercado, ya oficial: Richarlison al Trabzonspor · JJ Gabriel (16) al Real Madrid · Julián Araujo a Rayados (préstamo) · «Pocho» Guzmán a Santos.\n\nLo que viene (hora de Cd. Juárez):\nSáb 2 · 8:00 Arsenal vs Ipswich\nSáb 2 · 13:00 Espanyol vs Barcelona\nDom 3 · 8:15 Real Madrid vs Getafe\nJue 7 · Al Nassr vs Al Fateh\n\nSi el Barça gana mañana se va a 11 del Madrid. ¿Lo logra o sorprende el Espanyol? 👇\n\n#ElFútbolDelDía #CristianoRonaldo #PremierLeague #FCBarcelona #LigaMX"
+ }
+}
