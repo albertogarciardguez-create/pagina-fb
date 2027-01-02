@@ -1,6 +1,7 @@
 {
  "redes": {},
  "error_video": "el motor falló (1): Traceback (most recent call last):\n  File \"/home/runner/work/pagina-fb/pagina-fb/engine/build_post.py\", line 534, in <module>\n    construir(sys.argv[1])\n    ~~~~~~~~~^^^^^^^^^^^^^\n  File \"/home/runner/work/pagina-fb/pagina-fb/engine/build_post.py\", line 395, in construir\n    m = MARCA[h[\"pagina\"]]\n              ~^^^^^^^^^^\nKeyError: 'pagina'\n",
- "intentos_video": 2,
- "actualizado": "2027-01-02 07:24"
+ "intentos_video": 3,
+ "actualizado": "2027-01-02 07:33",
+ "estado": "error"
 }
