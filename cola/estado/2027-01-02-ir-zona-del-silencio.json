@@ -1,5 +1,15 @@
 {
- "redes": {},
+ "redes": {
+  "facebook": {
+   "ok": true,
+   "programado": "2027-01-02 19:30",
+   "via": "windsor",
+   "video_id": "1208600351689670",
+   "id": "148464441688589_122278014296101860",
+   "url": "https://www.facebook.com/148464441688589_122278014296101860"
+  }
+ },
  "video": "https://github.com/albertogarciardguez-create/pagina-fb/releases/download/cola/2027-01-02-ir-zona-del-silencio.mp4",
- "actualizado": "2027-01-02 07:45"
+ "actualizado": "2027-01-02 08:05",
+ "estado": "completo"
 }
