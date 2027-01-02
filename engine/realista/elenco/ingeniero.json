@@ -1,0 +1,41 @@
+{
+ "id": "ingeniero",
+ "nota": "Ingeniero de control de misión, 1981. Personaje genérico, sin parecido con personas reales. Suéter de punto café sobre la camisa (años 80).",
+ "macros": {
+  "gender": 1.0,
+  "age": 0.62,
+  "muscle": 0.55,
+  "weight": 0.58,
+  "height": 0.5,
+  "proportions": 0.6,
+  "african": 0.15,
+  "asian": 0.25,
+  "caucasian": 0.6
+ },
+ "piel": [
+  0.56,
+  0.38,
+  0.28
+ ],
+ "camisa": [
+  0.27,
+  0.22,
+  0.17
+ ],
+ "pantalon": [
+  0.22,
+  0.21,
+  0.2
+ ],
+ "zapatos": [
+  0.25,
+  0.14,
+  0.08
+ ],
+ "pelo": [
+  0.09,
+  0.07,
+  0.06
+ ],
+ "barba": 0.35
+}

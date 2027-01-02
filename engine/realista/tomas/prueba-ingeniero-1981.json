@@ -1,0 +1,73 @@
+{
+ "id": "prueba-realista-ingeniero-1981",
+ "personaje": "ingeniero",
+ "duracion": 10,
+ "fps": 24,
+ "res": [
+  1920,
+  1080
+ ],
+ "nota": "Piloto del estándar de realismo (1 ene 2027). Recreación ilustrativa: un ingeniero genérico revisa el impreso de una falla de 1981.",
+ "camara": {
+  "de": [
+   0.75,
+   -2.15,
+   1.42
+  ],
+  "a": [
+   0.5,
+   -1.78,
+   1.45
+  ],
+  "mira": [
+   0.0,
+   -0.3,
+   1.28
+  ],
+  "lente": 40,
+  "f": 2.4
+ },
+ "mira": [
+  {
+   "t": 0,
+   "a": "papel"
+  },
+  {
+   "t": 4.2,
+   "a": "papel",
+   "off": [
+    0.08,
+    0,
+    0
+   ]
+  },
+  {
+   "t": 6.2,
+   "a": "lejos"
+  }
+ ],
+ "gestos": [
+  {
+   "t": 6.4,
+   "dura": 2.5,
+   "huesos": [
+    [
+     "oculi01",
+     0,
+     -6
+    ]
+   ]
+  }
+ ],
+ "impreso": [
+  "VOYAGER 1 - FDS  STATE VECTORS",
+  "REV 03    1981-XX-XX",
+  "",
+  "SV01  0A3F 11C2 0004 7E10",
+  "SV02  0A40 11C2 0004 7E10",
+  "SV03  0A41 11C3 0004 7E12"
+ ],
+ "niebla": 0.035,
+ "muestras": 24,
+ "exposicion": 0.15
+}
