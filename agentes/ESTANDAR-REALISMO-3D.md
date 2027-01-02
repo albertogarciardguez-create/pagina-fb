@@ -44,3 +44,10 @@ Niveles por escena (regla 10): **N1** gráfico informativo plano (Remotion) · *
 
 ## 5. Revisión antes de publicar (se suma a la auditoría de siempre)
 Proporciones y anatomía; que nadie camine ni gesticule en bucle visible; mismo vestuario y escenario entre tomas; que cada imagen corresponda a lo que dice la voz en ese momento; que los gráficos informativos no lleven efectos de cine; rótulo de recreación visible.
+
+## 6. Primer destino elegido por Alberto (1 ene 2027): documentales horizontales (`cine25d`)
+- **Render:** viable. El workflow `documental.yml` reparte cada documental en 20 máquinas; a ~0.7 s por cuadro sobra margen (un documental de 10 min admite hasta ~20 s por cuadro por parte dentro del límite de 6 h). Three.js con PBR, sombras suaves, GTAO, niebla volumétrica, DOF, motion blur y color grading cabe ahí.
+- **Humano realista:** el cuerpo sí se puede hacer aquí. MPFB2 (MakeHuman para Blender, activos CC0) se clona de GitHub y corre con `bpy` 5.3.1: malla base, proporciones por sexo/edad/complexión, rig estándar, expresiones y visemas → exportar glTF a `engine/elenco3d/`.
+- **Bloqueo (medido hoy):** la red de esta nube solo deja pasar GitHub y registros de paquetes. **No hay piel, ojos, pelo ni ropa realistas disponibles:** el paquete `makehuman_system_assets` está en files.makehumancommunity.org, y las texturas y HDRI CC0 de Poly Haven están en dl.polyhaven.org; las dos direcciones están bloqueadas (HTTP 403). Sin eso, el humano saldría como un maniquí gris, y eso rompe la regla 1.
+- **Cómo se destraba (decide Alberto):** (a) permitir esos dominios en claude.ai → Settings → Capabilities (polyhaven.org, dl.polyhaven.org, files.makehumancommunity.org, ambientcg.com); o (b) que Alberto descargue en su Mac el paquete de activos de MakeHuman y las texturas de Poly Haven y los suba a Drive; la parte CC0 que se use se guarda en el repositorio para reutilizarla (regla 8).
+- **Mientras tanto** los documentales programados siguen en `cine25d` como están (personajes 2D aprobados). Nada de lo calendarizado cambia hasta que Alberto apruebe un piloto de ~20 s con el humano realista.
