@@ -1,0 +1,14 @@
+{
+ "id": "2027-01-02-sf4-res-liverpool-coventry",
+ "pagina": "senorfutbol",
+ "motor": "post",
+ "historia": "posts/2027-01-02-sf4-res-liverpool-coventry.json",
+ "hora": "2027-01-02 10:20",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · imagen resultado",
+ "tema": "FINAL Liverpool 2-1 Coventry: Torp 42; Nyoni 69, Mac Allister 90+1; Liverpool 3.º con 36",
+ "objetivo": "alcance",
+ "calidad": {"total": 86, "gancho": 17, "actualidad": 20, "exactitud": 15, "valor_informativo": 14, "conversacion": 9, "visual": 8, "monetizable": 3},
+ "costo": "$0"
+}

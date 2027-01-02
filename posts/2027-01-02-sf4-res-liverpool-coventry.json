@@ -1,0 +1,38 @@
+{
+ "id": "2027-01-02-sf4-res-liverpool-coventry",
+ "plantilla": "resultado",
+ "liga": "PREMIER LEAGUE",
+ "local": "LIVERPOOL",
+ "visita": "COVENTRY",
+ "cl": "#C8102E",
+ "cv": "#6CABDD",
+ "gl": 2,
+ "gv": 1,
+ "estado": "FINAL",
+ "autores": {
+  "l": [
+   "Nyoni 69'",
+   "Mac Allister 90+1'"
+  ],
+  "v": [
+   "Torp 42'"
+  ]
+ },
+ "nota": "Remontada en Anfield con gol en el agregado: Liverpool sube al 3.er lugar con 36 puntos.",
+ "fuente": "Fuentes: 101 Great Goals · Football.com · Tribuna",
+ "actualizado": "2 ene · 10:15 a. m.",
+ "post": "⚽ FINAL: Liverpool 2-1 Coventry\n\nEl Coventry se fue arriba con gol de Victor Torp (42'). Trey Nyoni empató al 69' y Alexis Mac Allister lo ganó en el tiempo agregado (90+1').\n\nCon 36 puntos, el Liverpool sube al tercer lugar, a 8 del líder Arsenal.\n\n¿Le alcanza a este Liverpool para pelear la Premier? 👇",
+ "hashtags": [
+  "#PremierLeague",
+  "#Liverpool",
+  "#MacAllister",
+  "#SeñorFútbol"
+ ],
+ "sources": [
+  "https://www.101greatgoals.com/match-reports/liverpool-2-1-coventry-report-result-goals/",
+  "https://www.football.com/ng/news/193613",
+  "https://tribuna.com/en/news/2027-01-02-liverpool-fight-back-to-beat-coventry-21-with-late-mac-allister-winner-and-climb-to-third/",
+  "https://britbrief.co.uk/sports/football/mac-allister-header-snatches-late-liverpool-win.html",
+  "https://www.thisisanfield.com/2027/01/liverpool-2-1-coventry-match-report-2027/"
+ ]
+}

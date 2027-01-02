@@ -1,0 +1,35 @@
+{
+ "id": "2027-01-02-sf4-res-arsenal-ipswich",
+ "plantilla": "resultado",
+ "liga": "PREMIER LEAGUE",
+ "local": "ARSENAL",
+ "visita": "IPSWICH",
+ "cl": "#EF0107",
+ "cv": "#3A64A3",
+ "gl": 2,
+ "gv": 0,
+ "estado": "FINAL",
+ "autores": {
+  "l": [
+   "Ødegaard",
+   "Ødegaard (olímpico)"
+  ],
+  "v": []
+ },
+ "nota": "El líder llega a 44 puntos y le saca 7 al Brighton. Ipswich se queda con 13.",
+ "fuente": "Fuentes: 101 Great Goals · Hayters · Yahoo Sports · ESPN",
+ "actualizado": "2 ene · 10:15 a. m.",
+ "post": "⚽ FINAL: Arsenal 2-0 Ipswich\n\nDoblete de Martin Ødegaard en el segundo tiempo: el primero, de fuera del área con pase de Max Dowman; el segundo, ¡directo de tiro de esquina!\n\nEl líder llega a 44 puntos y le saca 7 al Brighton, que le ganó 4-2 al United en la mañana. El Ipswich se queda con 13.\n\n¿Alguien le quita la Premier a este Arsenal? 👇",
+ "hashtags": [
+  "#PremierLeague",
+  "#Arsenal",
+  "#Odegaard",
+  "#SeñorFútbol"
+ ],
+ "sources": [
+  "https://www.101greatgoals.com/match-reports/arsenal-2-0-ipswich-report-result-goals/",
+  "https://hayters.com/odegaard-double-sees-arsenal-start-2027-with-victory-over-ipswich/",
+  "https://sports.yahoo.com/soccer/articles/odegaard-double-helps-arsenal-beat-165707825.html",
+  "https://www.espn.com/soccer/match/_/gameId/401879185"
+ ]
+}
