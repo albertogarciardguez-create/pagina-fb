@@ -1,0 +1,15 @@
+{
+ "id": "2027-01-02-sf4-1400-sabado-premier",
+ "pagina": "senorfutbol",
+ "motor": "diorama",
+ "historia": "diorama/2027-01-02-sf4-1400-sabado-premier.json",
+ "hora": "2027-01-02 14:00",
+ "redes": ["facebook"],
+ "solo_render": true,
+ "formato": "SF 4.0 · video corto deportivo (tema mesa) · actualidad",
+ "serie": "Actualidad 14:00",
+ "tema": "Sábado de Premier: gol olímpico de Ødegaard (Arsenal 2-0, +7), Brighton 4-2 United, Liverpool 2-1 Coventry; cima",
+ "objetivo": "alcance",
+ "calidad": {"total": 87, "gancho": 18, "actualidad": 19, "exactitud": 15, "valor_informativo": 14, "conversacion": 9, "visual": 9, "monetizable": 3},
+ "costo": "$0"
+}

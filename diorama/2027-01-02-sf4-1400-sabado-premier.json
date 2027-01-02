@@ -1,0 +1,290 @@
+{
+ "plantilla": "deportivo",
+ "tema": "mesa",
+ "marca": "senorfutbol",
+ "tts": "edge",
+ "edge_voz": "es-MX-JorgeNeural",
+ "edge_tono": "+0Hz",
+ "voice": "em_alex",
+ "speed": 1.05,
+ "pausaFrase": 0.25,
+ "pausaEscena": 0.35,
+ "inicio": 0.3,
+ "cola": 1.6,
+ "id": "2027-01-02-sf4-1400-sabado-premier",
+ "titulo": "SF 4.0 · Sábado de Premier: Ødegaard olímpico, Brighton 4-2 United, remontada del Liverpool",
+ "liga": "PREMIER LEAGUE",
+ "colores": [
+  "#EF0107",
+  "#0057B8"
+ ],
+ "nota": "Verificado 2 ene 10:10. Arsenal 2-0 Ipswich, Ødegaard 2 (2.º directo de córner): 101GG + Hayters + Yahoo; minuto del 1.º 54/55 → sin minutos. Brighton 4-2 United: De Cuyper 9, Struijk AG 47, Hinshelwood 49, Mbeumo 51, Gómez 69, Gross 82 (ESPN + YSScores + Dimsum). Liverpool 2-1 Coventry: Torp 42, Nyoni 69, Mac Allister 90+1 (101GG + Football.com). Tabla: Goal/ESPN previa + resultados: Arsenal 44, Brighton 37, Liverpool 36, City 35 (18 PJ).",
+ "scenes": [
+  {
+   "say": "¡Gol olímpico de Odegaard, y el Arsenal ya le saca siete puntos al segundo lugar!",
+   "mus": "deportivo",
+   "resalta": [
+    "olímpico",
+    "odegaard",
+    "siete"
+   ],
+   "chip": {
+    "t": "FINAL · SÁBADO DE PREMIER",
+    "r": 0
+   },
+   "graf": [
+    {
+     "k": "marcador",
+     "local": "ARSENAL",
+     "visita": "IPSWICH",
+     "cl": "#EF0107",
+     "cv": "#3A64A3",
+     "gl": 2,
+     "gv": 0,
+     "min": "FINAL",
+     "autores": {
+      "l": [
+       "Ødegaard",
+       "Ødegaard"
+      ],
+      "v": []
+     },
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "golpes": [
+    {
+     "r": 0.05
+    }
+   ],
+   "fuente": "101 Great Goals · Hayters"
+  },
+  {
+   "say": "El capitán hizo los dos: uno de fuera del área, y el otro, directo de tiro de esquina.",
+   "mus": "deportivo",
+   "resalta": [
+    "dos",
+    "esquina"
+   ],
+   "colores": [
+    "#EF0107",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "titular",
+     "t": "ØDEGAARD\nDOBLETE OLÍMPICO",
+     "hl": [
+      1
+     ],
+     "sub": "EL SEGUNDO, DIRECTO DE TIRO DE ESQUINA",
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "101GG · Hayters · Yahoo"
+  },
+  {
+   "say": "Su escolta ahora es el Brighton, que le metió cuatro al Manchester United.",
+   "mus": "deportivo",
+   "resalta": [
+    "brighton",
+    "cuatro",
+    "united"
+   ],
+   "colores": [
+    "#0057B8",
+    "#DA291C"
+   ],
+   "graf": [
+    {
+     "k": "marcador",
+     "local": "BRIGHTON",
+     "visita": "MAN UNITED",
+     "cl": "#0057B8",
+     "cv": "#DA291C",
+     "gl": 4,
+     "gv": 2,
+     "min": "FINAL",
+     "autores": {
+      "l": [
+       "De Cuyper",
+       "Hinshelwood",
+       "Gómez",
+       "Gross"
+      ],
+      "v": [
+       "Struijk (AG)",
+       "Mbeumo"
+      ]
+     },
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "fuente": "ESPN · YSScores"
+  },
+  {
+   "say": "El United lo empató dos a dos al arrancar el segundo tiempo, pero Diego Gómez y Pascal Gross lo liquidaron.",
+   "mus": "deportivo",
+   "resalta": [
+    "empató",
+    "gómez",
+    "gross"
+   ],
+   "colores": [
+    "#0057B8",
+    "#F2F1EB"
+   ],
+   "graf": [
+    {
+     "k": "lista",
+     "titulo": "EL SEGUNDO TIEMPO",
+     "items": [
+      {
+       "a": "51'",
+       "t": "MBEUMO · 2-2 DEL UNITED"
+      },
+      {
+       "a": "69'",
+       "t": "DIEGO GÓMEZ · 3-2"
+      },
+      {
+       "a": "82'",
+       "t": "PASCAL GROSS · 4-2"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "ESPN · Dimsum Daily"
+  },
+  {
+   "say": "Y en Anfield, el Liverpool remontó: Nyoni empató y Mac Allister lo ganó en el tiempo agregado.",
+   "mus": "deportivo",
+   "resalta": [
+    "remontó",
+    "mac",
+    "agregado"
+   ],
+   "colores": [
+    "#C8102E",
+    "#6CABDD"
+   ],
+   "graf": [
+    {
+     "k": "marcador",
+     "local": "LIVERPOOL",
+     "visita": "COVENTRY",
+     "cl": "#C8102E",
+     "cv": "#6CABDD",
+     "gl": 2,
+     "gv": 1,
+     "min": "FINAL",
+     "autores": {
+      "l": [
+       "Nyoni 69'",
+       "Mac Allister 90+1'"
+      ],
+      "v": [
+       "Torp 42'"
+      ]
+     },
+     "ya": true,
+     "r": 0
+    }
+   ],
+   "fuente": "101GG · Football.com"
+  },
+  {
+   "say": "Así va la cima: Arsenal cuarenta y cuatro, Brighton treinta y siete, Liverpool treinta y seis, y el City treinta y cinco con un partido menos.",
+   "mus": "deportivo",
+   "resalta": [
+    "arsenal",
+    "cuarenta",
+    "city"
+   ],
+   "colores": [
+    "#EF0107",
+    "#6CABDD"
+   ],
+   "graf": [
+    {
+     "k": "tabla",
+     "titulo": "PREMIER LEAGUE",
+     "filas": [
+      {
+       "pos": 1,
+       "t": "ARSENAL",
+       "pts": 44,
+       "hl": true,
+       "c": "#EF0107"
+      },
+      {
+       "pos": 2,
+       "t": "BRIGHTON",
+       "pts": 37,
+       "c": "#0057B8"
+      },
+      {
+       "pos": 3,
+       "t": "LIVERPOOL",
+       "pts": 36,
+       "c": "#C8102E"
+      },
+      {
+       "pos": 4,
+       "t": "MAN CITY (18 PJ)",
+       "pts": 35,
+       "c": "#6CABDD"
+      }
+     ],
+     "s": 0,
+     "at": 0
+    }
+   ],
+   "fuente": "Goal · ESPN"
+  },
+  {
+   "tipo": "cierre",
+   "say": "¿Alguien le quita la Premier al Arsenal?",
+   "mus": "deportivo",
+   "q": [
+    "¿ALGUIEN LE QUITA",
+    "LA PREMIER AL ARSENAL?"
+   ],
+   "opts": [
+    "SÍ, HAY LIGA",
+    "NO, YA ES SUYA"
+   ]
+  }
+ ],
+ "post": "⚽ Sábado de Premier: gol olímpico de Ødegaard y el Arsenal se escapa\n\n• Arsenal 2-0 Ipswich: doblete de Ødegaard, el segundo directo de tiro de esquina.\n• Brighton 4-2 Man United: De Cuyper, Hinshelwood, Diego Gómez y Gross; Struijk (autogol) y Mbeumo para el United.\n• Liverpool 2-1 Coventry: Torp adelantó al Coventry; Nyoni empató y Mac Allister lo ganó en el agregado.\n\nArsenal 44, Brighton 37, Liverpool 36 y City 35 (con un partido menos).\n\n¿Alguien le quita la Premier al Arsenal? 👇",
+ "hashtags": [
+  "#PremierLeague",
+  "#Arsenal",
+  "#Odegaard",
+  "#ManchesterUnited",
+  "#SeñorFútbol"
+ ],
+ "redes_textos": {
+  "tiktok": "Gol olímpico de Ødegaard y el Arsenal le saca 7 al segundo 🔥 Brighton 4-2 United y remontada del Liverpool. ¿Alguien le quita la Premier al Arsenal? #PremierLeague #Arsenal #Odegaard #ManchesterUnited",
+  "youtube": {
+   "titulo": "Gol olímpico de Ødegaard: el Arsenal se escapa en la Premier #Shorts",
+   "descripcion": "Arsenal 2-0 Ipswich, Brighton 4-2 Man United y Liverpool 2-1 Coventry. Así va la cima.\n#PremierLeague #Arsenal"
+  }
+ },
+ "sources": [
+  "https://www.101greatgoals.com/match-reports/arsenal-2-0-ipswich-report-result-goals/",
+  "https://hayters.com/odegaard-double-sees-arsenal-start-2027-with-victory-over-ipswich/",
+  "https://sports.yahoo.com/soccer/articles/odegaard-double-helps-arsenal-beat-165707825.html",
+  "https://www.espn.com/soccer/match/_/gameId/401878728",
+  "https://www.ysscores.com/en/news/14140649/manchester-united-fall-to-brighton-in-the-premier-league",
+  "https://www.dimsumdaily.hk/brighton-hove-albion-defeat-manchester-united-4-2-to-move-into-second-place-in-the-premier-league/",
+  "https://www.101greatgoals.com/match-reports/liverpool-2-1-coventry-report-result-goals/",
+  "https://www.football.com/ng/news/193613",
+  "https://www.goal.com/en-us/premier-league/table/2kwbbcootiqqgmrzs6o5inle5"
+ ]
+}
