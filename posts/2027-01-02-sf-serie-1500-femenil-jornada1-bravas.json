@@ -1,0 +1,27 @@
+{
+ "id": "2027-01-02-sf-serie-1500-femenil-jornada1-bravas",
+ "plantilla": "agenda",
+ "serie": "Noticias · Liga MX Femenil",
+ "etiqueta": "LIGA MX FEMENIL · JORNADA 1",
+ "liga": "CLAUSURA 2027",
+ "actualizado": "2 ene · 7:40 a. m.",
+ "fecha": "LAS BRAVAS ABREN EL TORNEO",
+ "items": [
+  {"h": "SÁB 9 · 6:06", "partido": "ATLAS VS FC JUÁREZ", "liga": "Partido inaugural · Estadio Jalisco"},
+  {"h": "DOM 10 · 5:00", "partido": "NECAXA VS TIGRES", "liga": "Estadio Victoria"},
+  {"h": "LUN 11 · 4:00", "partido": "LEÓN VS CHIVAS", "liga": "Nou Camp"},
+  {"h": "LUN 11 · 5:00", "partido": "PUMAS VS CRUZ AZUL", "liga": "Olímpico Universitario"},
+  {"h": "LUN 11 · 7:00", "partido": "TOLUCA VS AMÉRICA", "liga": "Las bicampeonas debutan de visita"},
+  {"h": "MAR 12 · 6:00", "partido": "RAYADAS VS XOLOS", "liga": "Las subcampeonas, en el BBVA"}
+ ],
+ "fuente": "Fuentes: Claro Sports · Excélsior · ESPN",
+ "post": "Liga MX Femenil ⚽ El Clausura 2027 arranca el sábado 9 de enero y lo abren las Bravas: Atlas vs FC Juárez en el Estadio Jalisco, 6:06 p. m. (hora de Cd. Juárez).\n\nJornada 1 (hora de Cd. Juárez):\nSáb 9 · 6:06 p. m. Atlas vs FC Juárez\nDom 10 · 4:00 p. m. Atlético de San Luis vs Atlante\nDom 10 · 5:00 p. m. Necaxa vs Tigres\nLun 11 · 2:45 p. m. Puebla vs Santos\nLun 11 · 4:00 p. m. León vs Chivas\nLun 11 · 5:00 p. m. Pumas vs Cruz Azul\nLun 11 · 6:06 p. m. Pachuca vs Querétaro\nLun 11 · 7:00 p. m. Toluca vs América\nMar 12 · 6:00 p. m. Rayadas vs Xolos\n\n🏆 El América llega como bicampeón: ganó el Apertura 2026 ante Rayadas. La revancha de la final es el domingo 21 de febrero y el Clásico Nacional, el domingo 11 de abril.\n\n¿Quién levanta el título en mayo? 👇",
+ "hashtags": ["#LigaMXFemenil", "#Clausura2027", "#FCJuárez", "#Bravas", "#SeñorFútbol"],
+ "sources": [
+  "https://www.clarosports.com/futbol/futbol-femenil/liga-mx-femenil-revela-calendario-del-clausura-2027-fechas-clasicos-y-jornadas/",
+  "https://www.excelsior.com.mx/deportes/calendario-oficial-liga-femenil-bbva-para-clausura-2027",
+  "https://www.espn.com.mx/futbol/mexico/nota/_/id/17669789/liga-femenil-calendario-clausura-2027",
+  "https://www.espn.com.mx/futbol/mexico/nota?id=17670240",
+  "https://www.milenio.com/futbol/liga-mx/america-bicampeonas-de-la-liga-mx-femenil-gana-apertura-2026"
+ ]
+}
